@@ -16128,6 +16128,10 @@
             "move": "Sludge Wave"
           },
           {
+            "level": 34,
+            "move": "Explosion"
+          },
+          {
             "level": 35,
             "move": "Iron Defense"
           },
