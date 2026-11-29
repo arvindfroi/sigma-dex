@@ -871,6 +871,7 @@ span.mergethumb { display: inline-flex; align-items: center; justify-content: ce
 .tanimpv i { font-style: normal; font-size: 11px; color: var(--muted); }
 .twide { display: inline-block; width: 80px; height: 80px; overflow: visible; }
 .twide i { display: block; image-rendering: pixelated; transform-origin: 50% 100%; }
+.troom { color: var(--warn); margin: 0; }
 .basecell.flipped { transform: scaleX(-1); }
 .tanimtop { display: flex; gap: 12px; align-items: center; flex-wrap: wrap; margin: 8px 0; }
 .battlewrap { position: relative; display: inline-block; max-width: 100%; line-height: 0; }
@@ -6287,6 +6288,22 @@ const BATTLE_ROWS = "1890b02090b82090b82090b84098b85898b8609cb868a0b868a0b868a0b
 const tstudios = new Map();          // slot -> what the person has chosen so far (kept while they move around the site)
 const trainerBases = () => (DEX.trainer_bases && DEX.trainer_bases.bases) || [];
 const trainerBase = id => trainerBases().find(b => b.id === id);
+// How much wider and taller a figure can get in its 80x80 frame, exactly as the drawing PC fits it (fit_factors in
+// scripts/trainer_studio.py, 2026-11-29; Arvind: wider/taller trainers came out SMALLER, because a base that already fills
+// the frame was shrunk as a whole and lost the width too). A free pixel at the sides and the top, the feet where they are,
+// each axis on its own, never below 1 for one asked to grow. box = the figure's [x0, y0, x1, y1] (data/trainer_bases.json).
+function baseFit(box, fx, fy) {
+  if (!box) return {fx, fy, maxW: 1.4, maxH: 1.1};
+  const [x0, y0, x1, y1] = box, maxW = 78 / Math.max(1, x1 - x0), maxH = (y1 - 1) / Math.max(1, y1 - y0);
+  return {fx: fx > 1 ? Math.max(1, Math.min(fx, maxW)) : fx, fy: fy > 1 ? Math.max(1, Math.min(fy, maxH)) : fy, maxW, maxH};
+}
+// one line saying where the frame stopped a slider (empty when it did not)
+function roomWords(fit, fx, fy) {
+  const tall = fy > 1 && fit.fy < fy - 0.004, wide = fx > 1 && fit.fx < fx - 0.004;
+  return [tall ? (fit.maxH < 1.005 ? "This figure already fills the frame's height, so it cannot get taller (the game's frame is 80 px). For a taller trainer, pick a base with room above the head."
+      : "Only x" + fit.fy.toFixed(2) + " taller fits in the frame.") : "",
+    wide ? "Only x" + fit.fx.toFixed(2) + " wider fits in the frame." : ""].filter(Boolean).join(" ");
+}
 // A base's cell on its sheet: the first sheet holds the HGSS and Platinum classes in index order; Origin's own trainers
 // (2026-11-24) have a sheet of their own (b.sheet, cell b.i). flip = drawn mirrored (the BASE step's MIRROR).
 function baseCell(b, scale, flip) {
@@ -6709,7 +6726,10 @@ function trainerStudio(slot, opts) {
       const wide = h("input", {type: "range", min: 0.7, max: 1.4, step: 0.05, value: st.width, "aria-label": "Body width", style: "max-width:160px"});
       const wideOut = h("b", {}, "x" + st.width.toFixed(2));
       const wideCell = b ? h("span", {class: "twide"}, baseCell(b, 1)) : null;
-      const shape = () => { if (wideCell) wideCell.firstChild.style.transform = "scale(" + (st.flip ? -st.width : st.width) + ", " + st.height + ")"; };
+      const room = h("div", {class: "hint troom"});
+      const shape = () => { const f = baseFit(b && b.box, st.width, st.height);
+        if (wideCell) wideCell.firstChild.style.transform = "scale(" + (st.flip ? -f.fx : f.fx) + ", " + f.fy + ")";
+        room.textContent = roomWords(f, st.width, st.height); room.hidden = !room.textContent; };
       // the height (2026-11-24): shorter for a child, a little taller; the worker keeps the feet and fits the frame
       const tall = h("input", {type: "range", min: 0.85, max: 1.1, step: 0.05, value: st.height, "aria-label": "Body height", style: "max-width:160px"});
       const tallOut = h("b", {}, "x" + st.height.toFixed(2));
@@ -6724,7 +6744,9 @@ function trainerStudio(slot, opts) {
       fillIn(area, h("div", {class: "tstrength"}, search, game, h("b", {}, b ? "Base: " + b.label + " (" + b.game + ")" : "No base chosen yet")),
         h("div", {class: "hint"}, "Pick a base with the same body type as your trainer: for a stout person, for example the Hiker (HGSS) or the Sailor or Wake (Platinum). Or make a base wider or thinner here:"),
         h("div", {class: "tstrength"}, h("span", {class: "sub"}, "Body width"), wide, wideOut, flip, wideCell, h("span", {class: "sub"}, "1.00 = as the base; below 1 thinner, 1.30-1.40 for a stout person. MIRROR turns the base the other way.")),
-        h("div", {class: "tstrength"}, h("span", {class: "sub"}, "Body height"), tall, tallOut, h("span", {class: "sub"}, "below 1 shorter (a child), up to 1.10 taller; the feet stay on the ground.")),
+        h("div", {class: "tstrength"}, h("span", {class: "sub"}, "Body height"), tall, tallOut, h("span", {class: "sub"}, "below 1 shorter (a child), up to 1.10 taller; the feet stay on the ground." +
+          (b && b.box ? " This base: up to x" + Math.min(1.1, Math.max(1, baseFit(b.box, 1, 1).maxH)).toFixed(2) + " taller, x" + Math.min(1.4, Math.max(1, baseFit(b.box, 1, 1).maxW)).toFixed(2) + " wider." : ""))),
+        room,
         st.base ? h("div", {class: "hint"}, "Tap a base to use it. Tap ＋ on up to 2 more to try them as well (MAKE draws each base): " +
           (st.more.length ? "also " + st.more.map(id => (trainerBase(id) || {}).label || id).join(", ") + "." : "none yet.")) : null,
         h("div", {class: "tbases", role: "list"}, shown.map(x => h("div", {class: "tbasewrap"}, h("button", {type: "button", class: "tbase" + (st.base === x.id ? " on" : "") + (st.more.includes(x.id) ? " also" : ""), title: x.label + " (" + x.game + ")" + ((x.fields || {}).pose ? ": " + x.fields.pose : ""),
@@ -6790,7 +6812,8 @@ function trainerStudio(slot, opts) {
     const from = h("div", {class: "tryctl"},
       h("span", {class: "from"}, "picture ", pic && (pic.thumb || pic.src) ? h("img", {src: pic.thumb || pic.src, alt: ""}) : pic ? "uploaded" : h("button", {type: "button", class: "link", onclick: () => go("picture")}, "choose")),
       h("span", {class: "from"}, "base ", b ? baseCell(b, 0.5, st.flip) : h("button", {type: "button", class: "link", onclick: () => go("base")}, "choose"),
-        b ? b.label + (st.flip ? " (mirrored)" : "") + (st.width !== 1 ? " x" + st.width.toFixed(2) + " wide" : "") + (st.height !== 1 ? " x" + st.height.toFixed(2) + " tall" : "") : null));
+        b ? b.label + (st.flip ? " (mirrored)" : "") + (fit => (st.width !== 1 ? " x" + st.width.toFixed(2) + " wide" + (Math.abs(fit.fx - st.width) > 0.004 ? " (x" + fit.fx.toFixed(2) + " fits)" : "") : "") +
+          (st.height !== 1 ? " x" + st.height.toFixed(2) + " tall" + (Math.abs(fit.fy - st.height) > 0.004 ? " (x" + fit.fy.toFixed(2) + " fits)" : "") : ""))(baseFit(b.box, st.width, st.height)) : null));
     const words = h("textarea", {rows: 2, maxlength: 400, placeholder: npc ? "e.g. holding a wooden staff, a red scarf, green eyes" : "e.g. holding a guitar, a red scarf, my glasses",
       "aria-label": "Anything to add"}, st.words);
     words.addEventListener("input", () => { st.words = words.value; remember.set("trainer-words-" + slot, words.value); });
@@ -6948,9 +6971,15 @@ function trainerStudio(slot, opts) {
       const flip = h("button", {type: "button", class: "small" + (flipNow ? " primary" : ""), "aria-pressed": String(flipNow), title: "Turn the animation the other way (its poses and its moves)",
         onclick: () => { st.animFlip = !flipNow; draw(); }}, flipNow ? "\u21c6 MIRRORED" : "\u21c6 MIRROR");
       const cell = h("canvas", {width: 80, height: 80, class: "px", style: "width:96px;height:96px;transform-origin:50% 100%", "aria-label": cur.name + "'s first pose"});
-      if (posesSheet) loadPicture(posesSheet).then(im => { const x = cell.getContext("2d"); x.imageSmoothingEnabled = false; x.drawImage(im, 0, 80 * trainerAnims().indexOf(cur), 80, 80, 0, 0, 80, 80); }).catch(() => {});
-      const shape = () => { const w = st.animWidth != null ? st.animWidth : widthNow, t = st.animHeight != null ? st.animHeight : heightNow;
-        cell.style.transform = "scale(" + (flipNow ? -w : w) + "," + t + ")"; };
+      let cellBox = null;
+      const room = h("div", {class: "hint troom"});
+      if (posesSheet) loadPicture(posesSheet).then(im => { const x = cell.getContext("2d"); x.imageSmoothingEnabled = false; x.drawImage(im, 0, 80 * trainerAnims().indexOf(cur), 80, 80, 0, 0, 80, 80);
+        try { const d = x.getImageData(0, 0, 80, 80).data; let x0 = 80, y0 = 80, x1 = 0, y1 = 0;      // the first pose's box, for the fit
+          for (let i = 0; i < 6400; i++) if (d[i * 4 + 3]) { const px = i % 80, py = (i / 80) | 0; x0 = Math.min(x0, px); y0 = Math.min(y0, py); x1 = Math.max(x1, px + 1); y1 = Math.max(y1, py + 1); }
+          if (x1 > x0) { cellBox = [x0, y0, x1, y1]; shape(); } } catch (e) { /* no box: the preview shows the sliders as they are */ } }).catch(() => {});
+      const shape = () => { const w = st.animWidth != null ? st.animWidth : widthNow, t = st.animHeight != null ? st.animHeight : heightNow, f = baseFit(cellBox, w, t);
+        cell.style.transform = "scale(" + (flipNow ? -f.fx : f.fx) + "," + f.fy + ")";
+        room.textContent = roomWords(f, w, t); room.hidden = !room.textContent; };
       const wide = h("input", {type: "range", min: 0.7, max: 1.4, step: 0.05, value: widthNow, "aria-label": "Width of the animation's poses", style: "max-width:140px"});
       const wideOut = h("b", {}, "x" + widthNow.toFixed(2));
       wide.addEventListener("input", () => { st.animWidth = Number(wide.value); wideOut.textContent = "x" + st.animWidth.toFixed(2); shape(); });
@@ -6969,7 +6998,7 @@ function trainerStudio(slot, opts) {
           h("div", {class: "tanimcells"}, h("span", {class: "tanimcell"}, cell, h("i", {}, cur.name)), h("span", {class: "tanimcell"}, h("img", {class: "px", src: artUrl(from.image), alt: "your battle sprite", style: "width:96px"}), h("i", {}, "yours"))),
           h("div", {}, h("div", {class: "storyline"}, flip, sameBase && fset.flip ? h("span", {class: "sub"}, "(your front is mirrored)") : null),
             copyNow ? h("div", {class: "tstrength"}, h("span", {class: "sub"}, "Width"), wide, wideOut) : null,
-            copyNow ? h("div", {class: "tstrength"}, h("span", {class: "sub"}, "Height"), tall, tallOut) : null)));
+            copyNow ? h("div", {class: "tstrength"}, h("span", {class: "sub"}, "Height"), tall, tallOut) : null, copyNow ? room : null)));
     }
     return h("div", {},
       h("div", {class: "hint", style: "margin-top:0"}, TSTEPS.find(x => x.id === "anim").what),

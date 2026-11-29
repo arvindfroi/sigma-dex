@@ -63,7 +63,7 @@ def origin():
         if not im.getbbox():
             continue
         entries.append({"id": "origin:%d" % m["n"], "game": "Origin", "label": m["label"], "sheet": "trainer-bases/origin.png", "i": len(cells),
-                        "fields": {k: m[k] for k in ("cls", "who") if m.get(k)}})
+                        "fields": {k: m[k] for k in ("cls", "who") if m.get(k)}, "box": list(im.getbbox())})
         cells.append(im)
     sheet = Image.new("RGBA", (COLS * CELL, -(-len(cells) // COLS) * CELL), (0, 0, 0, 0))
     for i, f in enumerate(cells):
@@ -89,7 +89,8 @@ def main():
         r = rows.get(key) or {}
         label = r.get("cls") or str(key).split("/")[-1].replace("_", " ").title()
         index.append({"id": bid, "game": game, "label": label,
-                      "fields": {k: r.get(k, "") for k in trainer_studio.FIELDS if r.get(k) and r.get(k) != "-"}})
+                      "fields": {k: r.get(k, "") for k in trainer_studio.FIELDS if r.get(k) and r.get(k) != "-"},
+                      "box": list(f1.getbbox())})      # the figure's box: the website shows how much wider/taller it can get (2026-11-29)
         cells.append(f1)
     sheet = Image.new("RGBA", (COLS * CELL, -(-len(cells) // COLS) * CELL), (0, 0, 0, 0))
     for i, f in enumerate(cells):

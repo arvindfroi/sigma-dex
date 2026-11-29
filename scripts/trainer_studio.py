@@ -221,8 +221,9 @@ def run(job, base, key, post, download, folder, log=print):
     f1 = base_frame(recipe)
     if flip:
         f1 = ImageOps.mirror(f1)
-    if width != 1.0 or height != 1.0:                # the BASE step's width and height sliders
-        f1 = reshape_front(f1, width, height)
+    fit_w, fit_h = fit_factors([f1], width, height)  # the BASE step's width and height sliders, as far as the frame has room
+    if fit_w != 1.0 or fit_h != 1.0:
+        f1 = reshape_front(f1, fit_w, fit_h)
     f1.save(folder / "base_start.png")
     start = S.start("file:" + str(folder / "base_start.png"), folder / "start.png")
     row = base_row(recipe)
@@ -243,8 +244,7 @@ def run(job, base, key, post, download, folder, log=print):
             sprite.save(image)
             status = "done" if sprite.getbbox() else "broken"
             files = {"image": image, "raw": raw}
-            note = "base %s%s%s%s, strength %.2f, seed %d" % (recipe, " x%.2f wide" % width if width != 1.0 else "", " x%.2f tall" % height if height != 1.0 else "",
-                                                             " mirrored" if flip else "", strength, seed)
+            note = "base %s%s%s, strength %.2f, seed %d" % (recipe, size_note(width, height, fit_w, fit_h), " mirrored" if flip else "", strength, seed)
             if status == "done" and FRONT_MAP:
                 post(base, key, {"action": "progress", "job_id": job["id"], "state": "drawing a map figure: %d of %d" % (n, count)})
                 try:
@@ -522,24 +522,47 @@ def widen_front(f, fx, fy=1.0):
     return out
 
 
+def fit_factors(frames, fx, fy):
+    """the BASE step's width and height as far as the frames have room, each on its own (2026-11-29). A frame keeps a free
+    pixel at the sides and the top with its feet where they are, so a base that already fills the 80 px height cannot get
+    taller: then the height stays and the width is still as asked. Before, the whole figure was shrunk until it fitted,
+    which ate the width too (Arvind: wider/taller trainers came out smaller; measured: 252 tries asked x1.10 tall and
+    x1.05 wide and came out 3 % shorter and 3 % thinner than their base). One pair for all the frames given, so an
+    animation's poses keep one size. Never below 1 for an axis asked to grow."""
+    for f in frames:
+        bb = f.getbbox()
+        if not bb:
+            continue
+        if fx > 1:
+            fx = max(1.0, min(fx, (f.width - 2) / (bb[2] - bb[0])))
+        if fy > 1:
+            fy = max(1.0, min(fy, (bb[3] - 1) / (bb[3] - bb[1])))
+    return fx, fy
+
+
 def reshape_front(f, fx, fy):
     """the BASE step's body width and height (2026-11-24): the figure scaled by fx and fy around its centre, the feet kept
-    where they were; if the scaled figure would no longer fit the 80x80 frame it is made a little smaller as a whole"""
+    where they were, each axis only as far as the 80x80 frame has room (fit_factors)"""
     f = f.convert("RGBA")
     bb = f.getbbox()
     if not bb:
         return f
     W, H = f.size
+    fx, fy = fit_factors([f], fx, fy)
     fig = f.crop(bb)
     w, h = max(1, round(fig.width * fx)), max(1, round(fig.height * fy))
-    k = min(1.0, (W - 2) / w, (bb[3] - 1) / h)              # keep a pixel free at the sides and the top
-    w, h = max(1, round(w * k)), max(1, round(h * k))
     g = fig.resize((w, h), Image.NEAREST)
     cx = (bb[0] + bb[2]) / 2
-    x0 = min(max(1, round(cx - w / 2)), W - 1 - w)
+    x0 = max(0, min(max(1, round(cx - w / 2)), W - 1 - w))
     out = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     out.alpha_composite(g, (x0, bb[3] - h))
     return out
+
+
+def size_note(asked_w, asked_h, w, h):
+    """' x1.10 wide x1.10 tall (x1.02 fits)': what was asked and, where the frame had less room, what was used"""
+    part = lambda a, u, word: (" x%.2f %s" % (a, word) + (" (x%.2f fits)" % u if abs(u - a) > 0.004 else "")) if a != 1.0 else ""
+    return part(asked_w, w, "wide") + part(asked_h, h, "tall")
 
 
 def widen_back(f, fx):
@@ -778,6 +801,7 @@ def run_anim(job, base, key, post, download, folder, log=print):
     flip = bool(pick("flip", "base_flip", False))
     cwidth = min(1.4, max(0.7, float(pick("width", "base_width", 1.0))))
     cheight = min(1.1, max(0.85, float(pick("height", "base_height", 1.0))))
+    asked_w, asked_h = cwidth, cheight
     copy_cells, copy_starts, copy_texts, ratio_h, ratio_a = {}, {}, {}, {}, {}
     if copy:
         listing = json.loads((Path(__file__).resolve().parent.parent / "data" / "trainer_anims.json").read_text(encoding="utf-8"))
@@ -792,6 +816,7 @@ def run_anim(job, base, key, post, download, folder, log=print):
             crow = {}
         crow = mirrored_row(crow) if flip and crow else crow
         cstrength = min(0.95, max(0.5, float(settings.get("base_strength") or 0.75))) if same_base else 0.75
+        cwidth, cheight = fit_factors([game[j] for j in [0] + drawn], cwidth, cheight)    # one size for every pose
         for j in drawn:
             f = ImageOps.mirror(game[j]) if flip else game[j]
             if cwidth != 1.0 or cheight != 1.0:
@@ -889,7 +914,7 @@ def run_anim(job, base, key, post, download, folder, log=print):
             shrunk = [s for s in scales if s < 1]
             post(base, key, {"action": "try_done", "job_id": job["id"], "try_id": t["id"], "status": "broken" if worst >= 1.0 else "done",
                              "note": ("%s animation (%d poses) %s%s%s from battle sprite #%s, seed %d, build %s%s%s" % (
-                                 script["name"], len(drawn) + 1, ("copied from the game's poses" + (" x%.2f wide" % cwidth if cwidth != 1 else "") + (" x%.2f tall" % cheight if cheight != 1 else "")) if copy else "side by side",
+                                 script["name"], len(drawn) + 1, ("copied from the game's poses" + size_note(asked_w, asked_h, cwidth, cheight)) if copy else "side by side",
                                  " + swap %.2f" % swap if swap > 0 else "", ", mirrored" if flip else "", src.get("id"), used_seed, build,
                                  ", size locked x" + "/".join("%.2f" % s for s in shrunk) if shrunk else "",
                                  ", extra: " + extra if extra else "") + (", kept %d poses from #%s" % (kept, settings.get("frames_try")) if have is not None else "")

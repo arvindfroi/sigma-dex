@@ -17,7 +17,13 @@
 "facing": "turned three-quarters to the left",
 "build": "slim",
 "mood": "determined"
-}
+},
+"box": [
+22,
+14,
+58,
+79
+]
 },
 {
 "id": "hgss:1",
@@ -34,7 +40,13 @@
 "facing": "facing the viewer, body turned a little to the left",
 "build": "slim",
 "mood": "cheerful"
-}
+},
+"box": [
+22,
+14,
+57,
+79
+]
 },
 {
 "id": "hgss:2",
@@ -52,7 +64,13 @@
 "facing": "turned three-quarters to the left",
 "build": "small and slim",
 "mood": "eager"
-}
+},
+"box": [
+22,
+22,
+57,
+80
+]
 },
 {
 "id": "hgss:3",
@@ -69,7 +87,13 @@
 "facing": "turned to the left",
 "build": "small and slim",
 "mood": "playful"
-}
+},
+"box": [
+14,
+12,
+60,
+79
+]
 },
 {
 "id": "hgss:4",
@@ -86,7 +110,13 @@
 "facing": "turned three-quarters to the left",
 "build": "small and slim",
 "mood": "excited"
-}
+},
+"box": [
+15,
+23,
+62,
+79
+]
 },
 {
 "id": "hgss:5",
@@ -102,7 +132,13 @@
 "facing": "turned to the left",
 "build": "small and slim",
 "mood": "cheerful"
-}
+},
+"box": [
+22,
+25,
+57,
+79
+]
 },
 {
 "id": "hgss:6",
@@ -120,7 +156,13 @@
 "facing": "turned to the right",
 "build": "small and slim",
 "mood": "excited"
-}
+},
+"box": [
+12,
+9,
+66,
+80
+]
 },
 {
 "id": "hgss:7",
@@ -137,7 +179,13 @@
 "facing": "facing the viewer, turned a little to the right",
 "build": "slim",
 "mood": "calm and gentle"
-}
+},
+"box": [
+15,
+7,
+63,
+79
+]
 },
 {
 "id": "hgss:8",
@@ -153,7 +201,13 @@
 "facing": "facing the viewer",
 "build": "small",
 "mood": "happy"
-}
+},
+"box": [
+19,
+32,
+63,
+79
+]
 },
 {
 "id": "hgss:9",
@@ -171,7 +225,13 @@
 "facing": "facing the viewer",
 "build": "big and heavy",
 "mood": "jolly"
-}
+},
+"box": [
+14,
+4,
+65,
+80
+]
 },
 {
 "id": "hgss:10",
@@ -187,7 +247,13 @@
 "facing": "turned to the left",
 "build": "athletic",
 "mood": "fierce"
-}
+},
+"box": [
+17,
+10,
+64,
+79
+]
 },
 {
 "id": "hgss:11",
@@ -205,7 +271,13 @@
 "facing": "facing the viewer",
 "build": "average",
 "mood": "focused"
-}
+},
+"box": [
+11,
+2,
+74,
+79
+]
 },
 {
 "id": "hgss:12",
@@ -223,7 +295,13 @@
 "facing": "turned to the left",
 "build": "athletic",
 "mood": "confident"
-}
+},
+"box": [
+15,
+8,
+65,
+79
+]
 },
 {
 "id": "hgss:13",
@@ -241,7 +319,13 @@
 "facing": "turned to the left",
 "build": "slim",
 "mood": "cheerful"
-}
+},
+"box": [
+17,
+6,
+63,
+79
+]
 },
 {
 "id": "hgss:14",
@@ -258,7 +342,13 @@
 "facing": "turned to the left",
 "build": "muscular",
 "mood": "fierce"
-}
+},
+"box": [
+15,
+2,
+65,
+79
+]
 },
 {
 "id": "hgss:15",
@@ -275,7 +365,13 @@
 "facing": "facing the viewer",
 "build": "average",
 "mood": "proud"
-}
+},
+"box": [
+20,
+4,
+60,
+78
+]
 },
 {
 "id": "hgss:16",
@@ -292,7 +388,13 @@
 "facing": "turned three-quarters to the left",
 "build": "slim",
 "mood": "friendly"
-}
+},
+"box": [
+19,
+7,
+61,
+79
+]
 },
 {
 "id": "hgss:17",
@@ -309,7 +411,13 @@
 "facing": "turned three-quarters to the left",
 "build": "slim",
 "mood": "friendly"
-}
+},
+"box": [
+27,
+10,
+54,
+79
+]
 },
 {
 "id": "hgss:18",
@@ -327,7 +435,13 @@
 "facing": "facing the viewer, turned a little to the right",
 "build": "slim",
 "mood": "lively"
-}
+},
+"box": [
+20,
+13,
+61,
+79
+]
 },
 {
 "id": "hgss:19",
@@ -343,7 +457,13 @@
 "facing": "turned to the right",
 "build": "athletic",
 "mood": "focused"
-}
+},
+"box": [
+25,
+6,
+64,
+79
+]
 },
 {
 "id": "hgss:20",
@@ -361,7 +481,13 @@
 "facing": "turned to the left",
 "build": "chubby",
 "mood": "happy"
-}
+},
+"box": [
+13,
+28,
+66,
+79
+]
 },
 {
 "id": "hgss:21",
@@ -379,7 +505,13 @@
 "facing": "facing the viewer",
 "build": "chubby",
 "mood": "happy"
-}
+},
+"box": [
+15,
+27,
+65,
+79
+]
 },
 {
 "id": "hgss:22",
@@ -395,7 +527,13 @@
 "facing": "turned to the left",
 "build": "small",
 "mood": "playful"
-}
+},
+"box": [
+17,
+30,
+63,
+79
+]
 },
 {
 "id": "hgss:23",
@@ -411,7 +549,13 @@
 "facing": "facing the viewer, turned a little to the right",
 "build": "slim",
 "mood": "cold and moody"
-}
+},
+"box": [
+27,
+8,
+54,
+79
+]
 },
 {
 "id": "hgss:24",
@@ -428,7 +572,13 @@
 "facing": "facing the viewer",
 "build": "athletic",
 "mood": "confident"
-}
+},
+"box": [
+21,
+3,
+60,
+79
+]
 },
 {
 "id": "hgss:25",
@@ -445,7 +595,13 @@
 "facing": "turned to the right",
 "build": "slim",
 "mood": "confident"
-}
+},
+"box": [
+18,
+5,
+62,
+80
+]
 },
 {
 "id": "hgss:26",
@@ -462,7 +618,13 @@
 "facing": "turned to the left",
 "build": "slim",
 "mood": "busy"
-}
+},
+"box": [
+20,
+12,
+61,
+79
+]
 },
 {
 "id": "hgss:27",
@@ -479,7 +641,13 @@
 "facing": "turned to the right",
 "build": "slim",
 "mood": "calm and dignified"
-}
+},
+"box": [
+18,
+6,
+63,
+79
+]
 },
 {
 "id": "hgss:28",
@@ -496,7 +664,13 @@
 "facing": "turned to the left",
 "build": "small",
 "mood": "excited"
-}
+},
+"box": [
+14,
+35,
+66,
+79
+]
 },
 {
 "id": "hgss:29",
@@ -513,7 +687,13 @@
 "facing": "turned to the left",
 "build": "tall and slim",
 "mood": "serious"
-}
+},
+"box": [
+19,
+1,
+63,
+79
+]
 },
 {
 "id": "hgss:30",
@@ -531,7 +711,13 @@
 "facing": "facing the viewer",
 "build": "slim",
 "mood": "cheerful"
-}
+},
+"box": [
+19,
+6,
+60,
+79
+]
 },
 {
 "id": "hgss:31",
@@ -548,7 +734,13 @@
 "facing": "facing the viewer",
 "build": "slim",
 "mood": "cheerful"
-}
+},
+"box": [
+11,
+5,
+69,
+79
+]
 },
 {
 "id": "hgss:32",
@@ -565,7 +757,13 @@
 "facing": "turned to the right",
 "build": "slim",
 "mood": "smug"
-}
+},
+"box": [
+30,
+8,
+64,
+79
+]
 },
 {
 "id": "hgss:33",
@@ -583,7 +781,13 @@
 "facing": "facing the viewer, turned a little to the right",
 "build": "slim",
 "mood": "elegant and cheerful"
-}
+},
+"box": [
+19,
+3,
+61,
+79
+]
 },
 {
 "id": "hgss:34",
@@ -600,7 +804,13 @@
 "facing": "turned a little to the left",
 "build": "average",
 "mood": "dignified"
-}
+},
+"box": [
+22,
+3,
+58,
+79
+]
 },
 {
 "id": "hgss:35",
@@ -616,7 +826,13 @@
 "facing": "turned to the right",
 "build": "slim",
 "mood": "refined"
-}
+},
+"box": [
+27,
+9,
+52,
+79
+]
 },
 {
 "id": "hgss:36",
@@ -633,7 +849,13 @@
 "facing": "turned to the right",
 "build": "slim",
 "mood": "confident and flirty"
-}
+},
+"box": [
+19,
+5,
+62,
+79
+]
 },
 {
 "id": "hgss:37",
@@ -651,7 +873,13 @@
 "facing": "turned to the right",
 "build": "chubby",
 "mood": "proud"
-}
+},
+"box": [
+15,
+28,
+67,
+80
+]
 },
 {
 "id": "hgss:38",
@@ -669,7 +897,13 @@
 "facing": "turned to the left",
 "build": "average",
 "mood": "alert"
-}
+},
+"box": [
+16,
+5,
+63,
+79
+]
 },
 {
 "id": "hgss:39",
@@ -686,7 +920,13 @@
 "facing": "facing the viewer",
 "build": "athletic",
 "mood": "confident"
-}
+},
+"box": [
+25,
+4,
+57,
+79
+]
 },
 {
 "id": "hgss:40",
@@ -704,7 +944,13 @@
 "facing": "turned to the left",
 "build": "slim",
 "mood": "lively"
-}
+},
+"box": [
+21,
+9,
+60,
+79
+]
 },
 {
 "id": "hgss:41",
@@ -722,7 +968,13 @@
 "facing": "turned to the left",
 "build": "slim",
 "mood": "sly"
-}
+},
+"box": [
+17,
+12,
+62,
+79
+]
 },
 {
 "id": "hgss:42",
@@ -738,7 +990,13 @@
 "facing": "turned to the right",
 "build": "muscular",
 "mood": "energetic"
-}
+},
+"box": [
+16,
+19,
+65,
+80
+]
 },
 {
 "id": "hgss:43",
@@ -755,7 +1013,13 @@
 "facing": "facing the viewer",
 "build": "slim",
 "mood": "cheerful"
-}
+},
+"box": [
+26,
+4,
+58,
+80
+]
 },
 {
 "id": "hgss:44",
@@ -772,7 +1036,13 @@
 "facing": "facing the viewer",
 "build": "small",
 "mood": "happy"
-}
+},
+"box": [
+23,
+24,
+57,
+79
+]
 },
 {
 "id": "hgss:45",
@@ -789,7 +1059,13 @@
 "facing": "turned to the right",
 "build": "small",
 "mood": "playful"
-}
+},
+"box": [
+20,
+38,
+60,
+79
+]
 },
 {
 "id": "hgss:46",
@@ -806,7 +1082,13 @@
 "facing": "facing the viewer",
 "build": "stout",
 "mood": "friendly"
-}
+},
+"box": [
+20,
+6,
+59,
+79
+]
 },
 {
 "id": "hgss:47",
@@ -823,7 +1105,13 @@
 "facing": "turned to the left",
 "build": "slim",
 "mood": "graceful"
-}
+},
+"box": [
+20,
+5,
+60,
+79
+]
 },
 {
 "id": "hgss:48",
@@ -841,7 +1129,13 @@
 "facing": "turned to the left",
 "build": "stocky",
 "mood": "curious"
-}
+},
+"box": [
+13,
+25,
+65,
+78
+]
 },
 {
 "id": "hgss:49",
@@ -858,7 +1152,13 @@
 "facing": "turned to the right",
 "build": "slim",
 "mood": "focused"
-}
+},
+"box": [
+14,
+3,
+64,
+79
+]
 },
 {
 "id": "hgss:50",
@@ -875,7 +1175,13 @@
 "facing": "turned to the left",
 "build": "slim",
 "mood": "focused"
-}
+},
+"box": [
+17,
+2,
+62,
+79
+]
 },
 {
 "id": "hgss:51",
@@ -892,7 +1198,13 @@
 "facing": "turned to the right",
 "build": "slim",
 "mood": "mysterious"
-}
+},
+"box": [
+16,
+4,
+64,
+79
+]
 },
 {
 "id": "hgss:52",
@@ -909,7 +1221,13 @@
 "facing": "turned to the left",
 "build": "slim",
 "mood": "wild"
-}
+},
+"box": [
+17,
+5,
+64,
+79
+]
 },
 {
 "id": "hgss:53",
@@ -926,7 +1244,13 @@
 "facing": "facing the viewer",
 "build": "athletic",
 "mood": "confident"
-}
+},
+"box": [
+17,
+7,
+63,
+79
+]
 },
 {
 "id": "hgss:54",
@@ -943,7 +1267,13 @@
 "facing": "turned to the left",
 "build": "slim",
 "mood": "confident"
-}
+},
+"box": [
+17,
+9,
+63,
+79
+]
 },
 {
 "id": "hgss:55",
@@ -960,7 +1290,13 @@
 "facing": "turned to the right",
 "build": "slim",
 "mood": "sneaky"
-}
+},
+"box": [
+19,
+14,
+61,
+79
+]
 },
 {
 "id": "hgss:56",
@@ -977,7 +1313,13 @@
 "facing": "turned to the right",
 "build": "slim",
 "mood": "excited"
-}
+},
+"box": [
+1,
+9,
+79,
+80
+]
 },
 {
 "id": "hgss:57",
@@ -995,7 +1337,13 @@
 "facing": "turned to the right",
 "build": "big and heavy",
 "mood": "menacing"
-}
+},
+"box": [
+11,
+8,
+67,
+79
+]
 },
 {
 "id": "hgss:58",
@@ -1013,7 +1361,13 @@
 "facing": "facing the viewer",
 "build": "average",
 "mood": "silly"
-}
+},
+"box": [
+12,
+2,
+70,
+79
+]
 },
 {
 "id": "hgss:59",
@@ -1030,7 +1384,13 @@
 "facing": "turned to the left",
 "build": "average",
 "mood": "focused"
-}
+},
+"box": [
+15,
+26,
+66,
+79
+]
 },
 {
 "id": "hgss:60",
@@ -1048,7 +1408,13 @@
 "facing": "turned to the left",
 "build": "slim",
 "mood": "nervous"
-}
+},
+"box": [
+20,
+23,
+61,
+79
+]
 },
 {
 "id": "hgss:61",
@@ -1065,7 +1431,13 @@
 "facing": "facing the viewer",
 "build": "small and slim",
 "mood": "shy"
-}
+},
+"box": [
+28,
+25,
+55,
+79
+]
 },
 {
 "id": "hgss:62",
@@ -1081,7 +1453,13 @@
 "facing": "turned to the left",
 "build": "slim",
 "mood": "bold"
-}
+},
+"box": [
+14,
+12,
+64,
+79
+]
 },
 {
 "id": "hgss:63",
@@ -1098,7 +1476,13 @@
 "facing": "turned to the left",
 "build": "slim",
 "mood": "sneaky"
-}
+},
+"box": [
+14,
+7,
+58,
+80
+]
 },
 {
 "id": "hgss:64",
@@ -1116,7 +1500,13 @@
 "facing": "turned to the left",
 "build": "heavy",
 "mood": "wild"
-}
+},
+"box": [
+0,
+7,
+80,
+79
+]
 },
 {
 "id": "hgss:65",
@@ -1134,7 +1524,13 @@
 "facing": "facing the viewer",
 "build": "big and muscular",
 "mood": "tough"
-}
+},
+"box": [
+4,
+0,
+79,
+79
+]
 },
 {
 "id": "hgss:66",
@@ -1151,7 +1547,13 @@
 "facing": "turned to the left",
 "build": "slim",
 "mood": "intense"
-}
+},
+"box": [
+17,
+22,
+69,
+80
+]
 },
 {
 "id": "hgss:67",
@@ -1168,7 +1570,13 @@
 "facing": "turned to the right",
 "build": "small and slim",
 "mood": "calm"
-}
+},
+"box": [
+14,
+11,
+50,
+80
+]
 },
 {
 "id": "hgss:68",
@@ -1184,7 +1592,13 @@
 "facing": "facing the viewer",
 "build": "average",
 "mood": "playful"
-}
+},
+"box": [
+8,
+8,
+73,
+79
+]
 },
 {
 "id": "hgss:69",
@@ -1202,7 +1616,13 @@
 "facing": "turned to the right",
 "build": "slim",
 "mood": "friendly"
-}
+},
+"box": [
+15,
+10,
+72,
+79
+]
 },
 {
 "id": "hgss:70",
@@ -1218,7 +1638,13 @@
 "facing": "turned to the left",
 "build": "slim",
 "mood": "cheerful and bubbly"
-}
+},
+"box": [
+21,
+10,
+63,
+80
+]
 },
 {
 "id": "hgss:71",
@@ -1235,7 +1661,13 @@
 "facing": "facing the viewer",
 "build": "stocky",
 "mood": "relaxed"
-}
+},
+"box": [
+20,
+3,
+59,
+79
+]
 },
 {
 "id": "hgss:72",
@@ -1251,7 +1683,13 @@
 "facing": "turned to the left",
 "build": "slim",
 "mood": "quiet and mysterious"
-}
+},
+"box": [
+17,
+0,
+56,
+80
+]
 },
 {
 "id": "hgss:73",
@@ -1268,7 +1706,13 @@
 "facing": "turned to the left",
 "build": "thin",
 "mood": "calm and stern"
-}
+},
+"box": [
+23,
+4,
+58,
+79
+]
 },
 {
 "id": "hgss:74",
@@ -1284,7 +1728,13 @@
 "facing": "facing the viewer",
 "build": "small and slim",
 "mood": "shy"
-}
+},
+"box": [
+21,
+2,
+54,
+80
+]
 },
 {
 "id": "hgss:75",
@@ -1301,7 +1751,13 @@
 "facing": "turned to the left",
 "build": "big and muscular",
 "mood": "fierce and laughing"
-}
+},
+"box": [
+4,
+6,
+73,
+80
+]
 },
 {
 "id": "hgss:76",
@@ -1317,7 +1773,13 @@
 "facing": "turned to the left",
 "build": "slim",
 "mood": "proud"
-}
+},
+"box": [
+11,
+4,
+70,
+80
+]
 },
 {
 "id": "hgss:77",
@@ -1335,7 +1797,13 @@
 "facing": "turned to the left",
 "build": "average",
 "mood": "strict"
-}
+},
+"box": [
+20,
+9,
+59,
+79
+]
 },
 {
 "id": "hgss:78",
@@ -1353,7 +1821,13 @@
 "facing": "turned to the left",
 "build": "slim",
 "mood": "focused"
-}
+},
+"box": [
+10,
+23,
+68,
+79
+]
 },
 {
 "id": "hgss:79",
@@ -1370,7 +1844,13 @@
 "facing": "facing the viewer",
 "build": "slim",
 "mood": "serious"
-}
+},
+"box": [
+14,
+1,
+69,
+80
+]
 },
 {
 "id": "hgss:80",
@@ -1387,7 +1867,13 @@
 "facing": "turned to the left",
 "build": "slim",
 "mood": "cheerful"
-}
+},
+"box": [
+18,
+3,
+60,
+79
+]
 },
 {
 "id": "hgss:81",
@@ -1405,7 +1891,13 @@
 "facing": "facing the viewer",
 "build": "slim",
 "mood": "polite"
-}
+},
+"box": [
+18,
+8,
+54,
+79
+]
 },
 {
 "id": "hgss:82",
@@ -1422,7 +1914,13 @@
 "facing": "facing the viewer",
 "build": "small",
 "mood": "eerie"
-}
+},
+"box": [
+17,
+10,
+62,
+79
+]
 },
 {
 "id": "hgss:83",
@@ -1439,7 +1937,13 @@
 "facing": "turned to the left",
 "build": "slim",
 "mood": "focused"
-}
+},
+"box": [
+19,
+8,
+61,
+78
+]
 },
 {
 "id": "hgss:84",
@@ -1456,7 +1960,13 @@
 "facing": "turned to the left",
 "build": "slim",
 "mood": "lively"
-}
+},
+"box": [
+21,
+11,
+60,
+79
+]
 },
 {
 "id": "hgss:85",
@@ -1473,7 +1983,13 @@
 "facing": "turned to the left",
 "build": "slim",
 "mood": "cheerful"
-}
+},
+"box": [
+20,
+11,
+61,
+79
+]
 },
 {
 "id": "hgss:86",
@@ -1489,7 +2005,13 @@
 "facing": "facing the viewer",
 "build": "athletic",
 "mood": "commanding"
-}
+},
+"box": [
+12,
+6,
+71,
+80
+]
 },
 {
 "id": "hgss:87",
@@ -1505,7 +2027,13 @@
 "facing": "facing the viewer",
 "build": "slim",
 "mood": "theatrical"
-}
+},
+"box": [
+11,
+2,
+68,
+79
+]
 },
 {
 "id": "hgss:88",
@@ -1521,7 +2049,13 @@
 "facing": "facing the viewer",
 "build": "slim",
 "mood": "cool and confident"
-}
+},
+"box": [
+16,
+1,
+51,
+78
+]
 },
 {
 "id": "hgss:89",
@@ -1537,7 +2071,13 @@
 "facing": "turned to the left",
 "build": "athletic",
 "mood": "fierce"
-}
+},
+"box": [
+2,
+14,
+78,
+80
+]
 },
 {
 "id": "hgss:95",
@@ -1554,7 +2094,13 @@
 "facing": "turned to the left",
 "build": "slim",
 "mood": "determined"
-}
+},
+"box": [
+15,
+13,
+51,
+79
+]
 },
 {
 "id": "hgss:96",
@@ -1571,7 +2117,13 @@
 "facing": "turned to the left",
 "build": "slim",
 "mood": "cheerful"
-}
+},
+"box": [
+23,
+14,
+62,
+79
+]
 },
 {
 "id": "hgss:97",
@@ -1587,7 +2139,13 @@
 "facing": "facing the viewer",
 "build": "tall and slim",
 "mood": "cool and confident"
-}
+},
+"box": [
+25,
+0,
+70,
+80
+]
 },
 {
 "id": "hgss:98",
@@ -1603,7 +2161,13 @@
 "facing": "turned to the left",
 "build": "athletic",
 "mood": "calm"
-}
+},
+"box": [
+33,
+20,
+61,
+79
+]
 },
 {
 "id": "hgss:99",
@@ -1619,7 +2183,13 @@
 "facing": "turned to the left",
 "build": "slim",
 "mood": "stern"
-}
+},
+"box": [
+24,
+0,
+50,
+80
+]
 },
 {
 "id": "hgss:100",
@@ -1636,7 +2206,13 @@
 "facing": "facing the viewer",
 "build": "slim",
 "mood": "cocky"
-}
+},
+"box": [
+20,
+8,
+58,
+79
+]
 },
 {
 "id": "hgss:101",
@@ -1652,7 +2228,13 @@
 "facing": "turned to the right",
 "build": "slim",
 "mood": "cool"
-}
+},
+"box": [
+27,
+0,
+63,
+80
+]
 },
 {
 "id": "hgss:102",
@@ -1668,7 +2250,13 @@
 "facing": "facing the viewer",
 "build": "slim",
 "mood": "polite"
-}
+},
+"box": [
+21,
+0,
+76,
+80
+]
 },
 {
 "id": "hgss:103",
@@ -1684,7 +2272,13 @@
 "facing": "turned to the left",
 "build": "slim",
 "mood": "energetic"
-}
+},
+"box": [
+19,
+8,
+70,
+80
+]
 },
 {
 "id": "hgss:104",
@@ -1701,7 +2295,13 @@
 "facing": "facing the viewer",
 "build": "tall and muscular",
 "mood": "cocky"
-}
+},
+"box": [
+9,
+0,
+74,
+80
+]
 },
 {
 "id": "hgss:105",
@@ -1718,7 +2318,13 @@
 "facing": "facing the viewer",
 "build": "slim",
 "mood": "gentle"
-}
+},
+"box": [
+14,
+7,
+57,
+80
+]
 },
 {
 "id": "hgss:106",
@@ -1734,7 +2340,13 @@
 "facing": "turned to the left",
 "build": "slim",
 "mood": "fierce"
-}
+},
+"box": [
+0,
+12,
+66,
+80
+]
 },
 {
 "id": "hgss:107",
@@ -1751,7 +2363,13 @@
 "facing": "facing the viewer",
 "build": "slim",
 "mood": "cold"
-}
+},
+"box": [
+20,
+3,
+72,
+79
+]
 },
 {
 "id": "hgss:108",
@@ -1768,7 +2386,13 @@
 "facing": "turned to the left",
 "build": "thin",
 "mood": "cheeky"
-}
+},
+"box": [
+24,
+0,
+57,
+80
+]
 },
 {
 "id": "hgss:109",
@@ -1785,7 +2409,13 @@
 "facing": "facing the viewer",
 "build": "athletic",
 "mood": "quiet and determined"
-}
+},
+"box": [
+21,
+10,
+58,
+79
+]
 },
 {
 "id": "hgss:110",
@@ -1802,7 +2432,13 @@
 "facing": "turned to the right",
 "build": "slim",
 "mood": "cocky"
-}
+},
+"box": [
+35,
+2,
+69,
+79
+]
 },
 {
 "id": "hgss:111",
@@ -1819,7 +2455,13 @@
 "facing": "facing the viewer",
 "build": "small",
 "mood": "wise and calm"
-}
+},
+"box": [
+19,
+5,
+60,
+80
+]
 },
 {
 "id": "hgss:112",
@@ -1835,7 +2477,13 @@
 "facing": "seen from behind, turned to the left",
 "build": "muscular",
 "mood": "fierce"
-}
+},
+"box": [
+15,
+12,
+80,
+80
+]
 },
 {
 "id": "hgss:113",
@@ -1852,7 +2500,13 @@
 "facing": "turned to the left",
 "build": "slim",
 "mood": "excited"
-}
+},
+"box": [
+17,
+5,
+61,
+79
+]
 },
 {
 "id": "hgss:114",
@@ -1869,7 +2523,13 @@
 "facing": "turned to the left",
 "build": "slim",
 "mood": "cold"
-}
+},
+"box": [
+25,
+1,
+71,
+80
+]
 },
 {
 "id": "hgss:115",
@@ -1887,7 +2547,13 @@
 "facing": "turned to the left",
 "build": "athletic",
 "mood": "excited"
-}
+},
+"box": [
+0,
+1,
+79,
+77
+]
 },
 {
 "id": "hgss:116",
@@ -1903,7 +2569,13 @@
 "facing": "facing the viewer",
 "build": "slim",
 "mood": "calculating"
-}
+},
+"box": [
+27,
+1,
+56,
+80
+]
 },
 {
 "id": "hgss:117",
@@ -1919,7 +2591,13 @@
 "facing": "turned to the right",
 "build": "slim",
 "mood": "cocky"
-}
+},
+"box": [
+19,
+3,
+62,
+79
+]
 },
 {
 "id": "hgss:118",
@@ -1935,13 +2613,25 @@
 "facing": "facing the viewer",
 "build": "slim",
 "mood": "sly"
-}
+},
+"box": [
+23,
+3,
+58,
+79
+]
 },
 {
 "id": "hgss:119",
 "game": "HGSS",
 "label": "119",
-"fields": {}
+"fields": {},
+"box": [
+27,
+8,
+54,
+79
+]
 },
 {
 "id": "hgss:120",
@@ -1957,7 +2647,13 @@
 "facing": "facing the viewer",
 "build": "slim",
 "mood": "mysterious"
-}
+},
+"box": [
+18,
+2,
+62,
+80
+]
 },
 {
 "id": "hgss:121",
@@ -1974,7 +2670,13 @@
 "facing": "facing the viewer",
 "build": "slim",
 "mood": "confident"
-}
+},
+"box": [
+2,
+2,
+77,
+80
+]
 },
 {
 "id": "hgss:122",
@@ -1990,7 +2692,13 @@
 "facing": "facing the viewer",
 "build": "slim",
 "mood": "happy"
-}
+},
+"box": [
+13,
+6,
+67,
+79
+]
 },
 {
 "id": "hgss:123",
@@ -2006,7 +2714,13 @@
 "facing": "seen from behind, turned to the right",
 "build": "tall",
 "mood": "serious"
-}
+},
+"box": [
+4,
+0,
+54,
+80
+]
 },
 {
 "id": "hgss:124",
@@ -2022,7 +2736,13 @@
 "facing": "facing the viewer",
 "build": "tall",
 "mood": "cold and menacing"
-}
+},
+"box": [
+20,
+0,
+59,
+80
+]
 },
 {
 "id": "hgss:125",
@@ -2039,7 +2759,13 @@
 "facing": "facing the viewer",
 "build": "slim",
 "mood": "determined"
-}
+},
+"box": [
+15,
+13,
+51,
+79
+]
 },
 {
 "id": "hgss:126",
@@ -2056,7 +2782,13 @@
 "facing": "turned to the left",
 "build": "slim",
 "mood": "cheerful"
-}
+},
+"box": [
+23,
+14,
+62,
+79
+]
 },
 {
 "id": "hgss:127",
@@ -2073,7 +2805,13 @@
 "facing": "facing the viewer",
 "build": "slim",
 "mood": "calm"
-}
+},
+"box": [
+25,
+13,
+61,
+79
+]
 },
 {
 "id": "hgss:128",
@@ -2090,7 +2828,13 @@
 "facing": "turned to the left",
 "build": "slim",
 "mood": "cheerful"
-}
+},
+"box": [
+24,
+13,
+52,
+79
+]
 },
 {
 "id": "pt:ace_trainer_female",
@@ -2107,7 +2851,13 @@
 "facing": "facing the viewer, turned a little to the right",
 "build": "slim",
 "mood": "confident"
-}
+},
+"box": [
+22,
+6,
+61,
+79
+]
 },
 {
 "id": "pt:ace_trainer_male",
@@ -2124,43 +2874,85 @@
 "facing": "facing the viewer, turned a little to the right",
 "build": "slim",
 "mood": "calm"
-}
+},
+"box": [
+24,
+4,
+56,
+79
+]
 },
 {
 "id": "pt:ace_trainer_snow_female",
 "game": "Pt",
 "label": "Ace Trainer Snow Female",
-"fields": {}
+"fields": {},
+"box": [
+17,
+9,
+63,
+79
+]
 },
 {
 "id": "pt:ace_trainer_snow_male",
 "game": "Pt",
 "label": "Ace Trainer Snow Male",
-"fields": {}
+"fields": {},
+"box": [
+17,
+7,
+63,
+79
+]
 },
 {
 "id": "pt:arcade_star",
 "game": "Pt",
 "label": "Arcade Star",
-"fields": {}
+"fields": {},
+"box": [
+27,
+0,
+63,
+80
+]
 },
 {
 "id": "pt:aroma_lady",
 "game": "Pt",
 "label": "Aroma Lady",
-"fields": {}
+"fields": {},
+"box": [
+15,
+7,
+63,
+79
+]
 },
 {
 "id": "pt:artist",
 "game": "Pt",
 "label": "Artist",
-"fields": {}
+"fields": {},
+"box": [
+20,
+4,
+60,
+78
+]
 },
 {
 "id": "pt:battle_girl",
 "game": "Pt",
 "label": "Battle Girl",
-"fields": {}
+"fields": {},
+"box": [
+17,
+10,
+64,
+79
+]
 },
 {
 "id": "pt:beauty",
@@ -2178,7 +2970,13 @@
 "facing": "turned to the right",
 "build": "slim",
 "mood": "flirty"
-}
+},
+"box": [
+19,
+7,
+60,
+79
+]
 },
 {
 "id": "pt:belle_and_pa",
@@ -2195,13 +2993,25 @@
 "facing": "facing the viewer",
 "build": "he stocky, she slim",
 "mood": "friendly"
-}
+},
+"box": [
+8,
+3,
+74,
+79
+]
 },
 {
 "id": "pt:bird_keeper",
 "game": "Pt",
 "label": "Bird Keeper",
-"fields": {}
+"fields": {},
+"box": [
+19,
+6,
+60,
+79
+]
 },
 {
 "id": "pt:black_belt",
@@ -2217,19 +3027,37 @@
 "facing": "facing the viewer",
 "build": "muscular",
 "mood": "fierce"
-}
+},
+"box": [
+13,
+11,
+70,
+79
+]
 },
 {
 "id": "pt:breeder_female",
 "game": "Pt",
 "label": "Breeder Female",
-"fields": {}
+"fields": {},
+"box": [
+27,
+10,
+54,
+79
+]
 },
 {
 "id": "pt:breeder_male",
 "game": "Pt",
 "label": "Breeder Male",
-"fields": {}
+"fields": {},
+"box": [
+19,
+7,
+61,
+79
+]
 },
 {
 "id": "pt:bug_catcher",
@@ -2247,25 +3075,49 @@
 "facing": "turned to the left",
 "build": "small and slim",
 "mood": "focused"
-}
+},
+"box": [
+14,
+12,
+67,
+78
+]
 },
 {
 "id": "pt:cameraman",
 "game": "Pt",
 "label": "Cameraman",
-"fields": {}
+"fields": {},
+"box": [
+19,
+8,
+61,
+78
+]
 },
 {
 "id": "pt:camper",
 "game": "Pt",
 "label": "Camper",
-"fields": {}
+"fields": {},
+"box": [
+15,
+23,
+62,
+79
+]
 },
 {
 "id": "pt:castle_valet",
 "game": "Pt",
 "label": "Castle Valet",
-"fields": {}
+"fields": {},
+"box": [
+21,
+0,
+78,
+80
+]
 },
 {
 "id": "pt:champion_cynthia",
@@ -2281,19 +3133,37 @@
 "facing": "turned to the right",
 "build": "tall and slim",
 "mood": "calm and confident"
-}
+},
+"box": [
+18,
+0,
+69,
+80
+]
 },
 {
 "id": "pt:clown",
 "game": "Pt",
 "label": "Clown",
-"fields": {}
+"fields": {},
+"box": [
+12,
+2,
+70,
+79
+]
 },
 {
 "id": "pt:collector",
 "game": "Pt",
 "label": "Collector",
-"fields": {}
+"fields": {},
+"box": [
+15,
+28,
+67,
+80
+]
 },
 {
 "id": "pt:commander_jupiter",
@@ -2310,7 +3180,13 @@
 "facing": "facing the viewer",
 "build": "slim",
 "mood": "cool and smug"
-}
+},
+"box": [
+22,
+1,
+60,
+79
+]
 },
 {
 "id": "pt:commander_mars",
@@ -2327,7 +3203,13 @@
 "facing": "turned to the left",
 "build": "slim",
 "mood": "cheeky"
-}
+},
+"box": [
+19,
+1,
+60,
+79
+]
 },
 {
 "id": "pt:commander_saturn",
@@ -2344,25 +3226,49 @@
 "facing": "facing the viewer",
 "build": "slim",
 "mood": "calm"
-}
+},
+"box": [
+19,
+1,
+62,
+79
+]
 },
 {
 "id": "pt:cowgirl",
 "game": "Pt",
 "label": "Cowgirl",
-"fields": {}
+"fields": {},
+"box": [
+20,
+13,
+61,
+79
+]
 },
 {
 "id": "pt:cyclist_female",
 "game": "Pt",
 "label": "Cyclist Female",
-"fields": {}
+"fields": {},
+"box": [
+17,
+6,
+63,
+79
+]
 },
 {
 "id": "pt:cyclist_male",
 "game": "Pt",
 "label": "Cyclist Male",
-"fields": {}
+"fields": {},
+"box": [
+15,
+8,
+65,
+79
+]
 },
 {
 "id": "pt:double_team",
@@ -2379,37 +3285,73 @@
 "facing": "facing the viewer",
 "build": "slim",
 "mood": "confident"
-}
+},
+"box": [
+11,
+4,
+75,
+79
+]
 },
 {
 "id": "pt:dp_player_female",
 "game": "Pt",
 "label": "Dp Player Female",
-"fields": {}
+"fields": {},
+"box": [
+23,
+14,
+62,
+79
+]
 },
 {
 "id": "pt:dp_player_female_2",
 "game": "Pt",
 "label": "Dp Player Female 2",
-"fields": {}
+"fields": {},
+"box": [
+23,
+14,
+62,
+79
+]
 },
 {
 "id": "pt:dp_player_male",
 "game": "Pt",
 "label": "Dp Player Male",
-"fields": {}
+"fields": {},
+"box": [
+15,
+13,
+51,
+79
+]
 },
 {
 "id": "pt:dp_player_male_2",
 "game": "Pt",
 "label": "Dp Player Male 2",
-"fields": {}
+"fields": {},
+"box": [
+15,
+13,
+51,
+79
+]
 },
 {
 "id": "pt:dragon_tamer",
 "game": "Pt",
 "label": "Dragon Tamer",
-"fields": {}
+"fields": {},
+"box": [
+19,
+1,
+63,
+79
+]
 },
 {
 "id": "pt:elite_four_aaron",
@@ -2425,7 +3367,13 @@
 "facing": "seen from behind",
 "build": "slim",
 "mood": "energetic"
-}
+},
+"box": [
+13,
+1,
+68,
+52
+]
 },
 {
 "id": "pt:elite_four_bertha",
@@ -2441,7 +3389,13 @@
 "facing": "facing the viewer",
 "build": "stout",
 "mood": "kind"
-}
+},
+"box": [
+19,
+14,
+59,
+78
+]
 },
 {
 "id": "pt:elite_four_flint",
@@ -2458,7 +3412,13 @@
 "facing": "facing the viewer",
 "build": "athletic",
 "mood": "cheerful"
-}
+},
+"box": [
+26,
+3,
+59,
+79
+]
 },
 {
 "id": "pt:elite_four_lucian",
@@ -2474,19 +3434,37 @@
 "facing": "turned to the left",
 "build": "tall and slim",
 "mood": "calm and aloof"
-}
+},
+"box": [
+31,
+0,
+52,
+79
+]
 },
 {
 "id": "pt:factory_head",
 "game": "Pt",
 "label": "Factory Head",
-"fields": {}
+"fields": {},
+"box": [
+20,
+8,
+58,
+79
+]
 },
 {
 "id": "pt:fisherman",
 "game": "Pt",
 "label": "Fisherman",
-"fields": {}
+"fields": {},
+"box": [
+11,
+2,
+74,
+79
+]
 },
 {
 "id": "pt:galactic_boss",
@@ -2502,7 +3480,13 @@
 "facing": "facing the viewer",
 "build": "tall",
 "mood": "cold"
-}
+},
+"box": [
+29,
+0,
+60,
+80
+]
 },
 {
 "id": "pt:galactic_grunt_female",
@@ -2519,7 +3503,13 @@
 "facing": "turned to the right",
 "build": "slim",
 "mood": "theatrical"
-}
+},
+"box": [
+10,
+11,
+67,
+79
+]
 },
 {
 "id": "pt:galactic_grunt_male",
@@ -2536,7 +3526,13 @@
 "facing": "turned to the right",
 "build": "slim",
 "mood": "cocky"
-}
+},
+"box": [
+20,
+6,
+57,
+79
+]
 },
 {
 "id": "pt:gentleman",
@@ -2553,31 +3549,61 @@
 "facing": "turned to the left",
 "build": "average",
 "mood": "polite"
-}
+},
+"box": [
+11,
+4,
+70,
+79
+]
 },
 {
 "id": "pt:guitarist",
 "game": "Pt",
 "label": "Guitarist",
-"fields": {}
+"fields": {},
+"box": [
+17,
+5,
+64,
+79
+]
 },
 {
 "id": "pt:hall_matron",
 "game": "Pt",
 "label": "Hall Matron",
-"fields": {}
+"fields": {},
+"box": [
+24,
+0,
+50,
+80
+]
 },
 {
 "id": "pt:hiker",
 "game": "Pt",
 "label": "Hiker",
-"fields": {}
+"fields": {},
+"box": [
+14,
+4,
+65,
+80
+]
 },
 {
 "id": "pt:idol",
 "game": "Pt",
 "label": "Idol",
-"fields": {}
+"fields": {},
+"box": [
+20,
+11,
+61,
+79
+]
 },
 {
 "id": "pt:interviewers",
@@ -2594,19 +3620,37 @@
 "facing": "turned to the left",
 "build": "slim",
 "mood": "busy and lively"
-}
+},
+"box": [
+6,
+8,
+77,
+79
+]
 },
 {
 "id": "pt:jogger",
 "game": "Pt",
 "label": "Jogger",
-"fields": {}
+"fields": {},
+"box": [
+25,
+6,
+64,
+79
+]
 },
 {
 "id": "pt:lady",
 "game": "Pt",
 "label": "Lady",
-"fields": {}
+"fields": {},
+"box": [
+19,
+3,
+61,
+79
+]
 },
 {
 "id": "pt:lass",
@@ -2623,7 +3667,13 @@
 "facing": "turned to the left",
 "build": "small and slim",
 "mood": "cheerful"
-}
+},
+"box": [
+18,
+14,
+56,
+79
+]
 },
 {
 "id": "pt:leader_byron",
@@ -2641,7 +3691,13 @@
 "facing": "facing the viewer",
 "build": "big and stocky",
 "mood": "proud"
-}
+},
+"box": [
+22,
+1,
+62,
+80
+]
 },
 {
 "id": "pt:leader_candice",
@@ -2657,7 +3713,13 @@
 "facing": "facing the viewer",
 "build": "slim",
 "mood": "energetic"
-}
+},
+"box": [
+14,
+20,
+56,
+80
+]
 },
 {
 "id": "pt:leader_fantina",
@@ -2673,7 +3735,13 @@
 "facing": "turned to the left, bowing",
 "build": "slim",
 "mood": "graceful"
-}
+},
+"box": [
+3,
+4,
+66,
+79
+]
 },
 {
 "id": "pt:leader_gardenia",
@@ -2689,7 +3757,13 @@
 "facing": "facing the viewer",
 "build": "slim",
 "mood": "confident"
-}
+},
+"box": [
+28,
+5,
+58,
+79
+]
 },
 {
 "id": "pt:leader_maylene",
@@ -2706,7 +3780,13 @@
 "facing": "facing the viewer",
 "build": "slim and athletic",
 "mood": "cheerful"
-}
+},
+"box": [
+21,
+6,
+48,
+79
+]
 },
 {
 "id": "pt:leader_roark",
@@ -2723,7 +3803,13 @@
 "facing": "facing the viewer",
 "build": "athletic",
 "mood": "confident"
-}
+},
+"box": [
+18,
+4,
+60,
+79
+]
 },
 {
 "id": "pt:leader_volkner",
@@ -2739,7 +3825,13 @@
 "facing": "turned to the right",
 "build": "slim",
 "mood": "bored"
-}
+},
+"box": [
+21,
+23,
+66,
+80
+]
 },
 {
 "id": "pt:leader_wake",
@@ -2756,7 +3848,13 @@
 "facing": "facing the viewer",
 "build": "big and muscular",
 "mood": "loud and excited"
-}
+},
+"box": [
+4,
+1,
+77,
+80
+]
 },
 {
 "id": "pt:maid",
@@ -2772,109 +3870,217 @@
 "facing": "facing the viewer",
 "build": "slim",
 "mood": "polite and shy"
-}
+},
+"box": [
+26,
+12,
+56,
+79
+]
 },
 {
 "id": "pt:ninja_boy",
 "game": "Pt",
 "label": "Ninja Boy",
-"fields": {}
+"fields": {},
+"box": [
+14,
+35,
+66,
+79
+]
 },
 {
 "id": "pt:parasol_lady",
 "game": "Pt",
 "label": "Parasol Lady",
-"fields": {}
+"fields": {},
+"box": [
+18,
+3,
+60,
+79
+]
 },
 {
 "id": "pt:pi",
 "game": "Pt",
 "label": "Pi",
-"fields": {}
+"fields": {},
+"box": [
+16,
+4,
+64,
+79
+]
 },
 {
 "id": "pt:picnicker",
 "game": "Pt",
 "label": "Picnicker",
-"fields": {}
+"fields": {},
+"box": [
+22,
+25,
+57,
+79
+]
 },
 {
 "id": "pt:player_female",
 "game": "Pt",
 "label": "Player Female",
-"fields": {}
+"fields": {},
+"box": [
+24,
+13,
+52,
+79
+]
 },
 {
 "id": "pt:player_male",
 "game": "Pt",
 "label": "Player Male",
-"fields": {}
+"fields": {},
+"box": [
+25,
+13,
+61,
+79
+]
 },
 {
 "id": "pt:poke_kid",
 "game": "Pt",
 "label": "Poke Kid",
-"fields": {}
+"fields": {},
+"box": [
+17,
+30,
+63,
+79
+]
 },
 {
 "id": "pt:pokefan_female",
 "game": "Pt",
 "label": "Pokefan Female",
-"fields": {}
+"fields": {},
+"box": [
+15,
+27,
+65,
+79
+]
 },
 {
 "id": "pt:pokefan_male",
 "game": "Pt",
 "label": "Pokefan Male",
-"fields": {}
+"fields": {},
+"box": [
+13,
+28,
+66,
+79
+]
 },
 {
 "id": "pt:policeman",
 "game": "Pt",
 "label": "Policeman",
-"fields": {}
+"fields": {},
+"box": [
+16,
+5,
+63,
+79
+]
 },
 {
 "id": "pt:psychic_female",
 "game": "Pt",
 "label": "Psychic Female",
-"fields": {}
+"fields": {},
+"box": [
+17,
+2,
+62,
+79
+]
 },
 {
 "id": "pt:psychic_male",
 "game": "Pt",
 "label": "Psychic Male",
-"fields": {}
+"fields": {},
+"box": [
+14,
+3,
+64,
+79
+]
 },
 {
 "id": "pt:rancher",
 "game": "Pt",
 "label": "Rancher",
-"fields": {}
+"fields": {},
+"box": [
+20,
+3,
+59,
+79
+]
 },
 {
 "id": "pt:ranger_female",
 "game": "Pt",
 "label": "Ranger Female",
-"fields": {}
+"fields": {},
+"box": [
+21,
+9,
+60,
+79
+]
 },
 {
 "id": "pt:ranger_male",
 "game": "Pt",
 "label": "Ranger Male",
-"fields": {}
+"fields": {},
+"box": [
+25,
+4,
+57,
+79
+]
 },
 {
 "id": "pt:reporter",
 "game": "Pt",
 "label": "Reporter",
-"fields": {}
+"fields": {},
+"box": [
+21,
+11,
+60,
+79
+]
 },
 {
 "id": "pt:rich_boy",
 "game": "Pt",
 "label": "Rich Boy",
-"fields": {}
+"fields": {},
+"box": [
+30,
+8,
+64,
+79
+]
 },
 {
 "id": "pt:rival",
@@ -2891,31 +4097,61 @@
 "facing": "turned to the left",
 "build": "slim",
 "mood": "impatient"
-}
+},
+"box": [
+16,
+15,
+60,
+79
+]
 },
 {
 "id": "pt:roughneck",
 "game": "Pt",
 "label": "Roughneck",
-"fields": {}
+"fields": {},
+"box": [
+11,
+8,
+67,
+79
+]
 },
 {
 "id": "pt:ruin_maniac",
 "game": "Pt",
 "label": "Ruin Maniac",
-"fields": {}
+"fields": {},
+"box": [
+13,
+25,
+65,
+78
+]
 },
 {
 "id": "pt:sailor",
 "game": "Pt",
 "label": "Sailor",
-"fields": {}
+"fields": {},
+"box": [
+20,
+6,
+59,
+79
+]
 },
 {
 "id": "pt:school_kid_female",
 "game": "Pt",
 "label": "School Kid Female",
-"fields": {}
+"fields": {},
+"box": [
+28,
+25,
+55,
+79
+]
 },
 {
 "id": "pt:school_kid_male",
@@ -2932,13 +4168,25 @@
 "facing": "turned to the right",
 "build": "slim",
 "mood": "smart"
-}
+},
+"box": [
+25,
+23,
+55,
+79
+]
 },
 {
 "id": "pt:scientist",
 "game": "Pt",
 "label": "Scientist",
-"fields": {}
+"fields": {},
+"box": [
+17,
+12,
+62,
+79
+]
 },
 {
 "id": "pt:sis_and_bro",
@@ -2955,7 +4203,13 @@
 "facing": "turned to the right",
 "build": "he athletic, she small",
 "mood": "excited"
-}
+},
+"box": [
+3,
+17,
+68,
+79
+]
 },
 {
 "id": "pt:skier_female",
@@ -2972,7 +4226,13 @@
 "facing": "facing the viewer",
 "build": "slim",
 "mood": "cheerful"
-}
+},
+"box": [
+7,
+6,
+78,
+79
+]
 },
 {
 "id": "pt:skier_male",
@@ -2989,13 +4249,25 @@
 "facing": "turned to the left",
 "build": "athletic",
 "mood": "focused"
-}
+},
+"box": [
+5,
+12,
+79,
+79
+]
 },
 {
 "id": "pt:socialite",
 "game": "Pt",
 "label": "Socialite",
-"fields": {}
+"fields": {},
+"box": [
+27,
+9,
+52,
+79
+]
 },
 {
 "id": "pt:swimmer_female",
@@ -3012,7 +4284,13 @@
 "facing": "facing the viewer",
 "build": "slim",
 "mood": "cheerful"
-}
+},
+"box": [
+24,
+10,
+56,
+79
+]
 },
 {
 "id": "pt:swimmer_male",
@@ -3028,13 +4306,25 @@
 "facing": "facing the viewer",
 "build": "athletic",
 "mood": "cocky"
-}
+},
+"box": [
+27,
+17,
+60,
+79
+]
 },
 {
 "id": "pt:tower_tycoon",
 "game": "Pt",
 "label": "Tower Tycoon",
-"fields": {}
+"fields": {},
+"box": [
+25,
+0,
+70,
+80
+]
 },
 {
 "id": "pt:trainer_buck",
@@ -3050,7 +4340,13 @@
 "facing": "turned to the left",
 "build": "slim",
 "mood": "energetic"
-}
+},
+"box": [
+27,
+5,
+60,
+79
+]
 },
 {
 "id": "pt:trainer_cheryl",
@@ -3067,7 +4363,13 @@
 "facing": "facing the viewer",
 "build": "slim",
 "mood": "gentle"
-}
+},
+"box": [
+19,
+0,
+48,
+80
+]
 },
 {
 "id": "pt:trainer_marley",
@@ -3084,7 +4386,13 @@
 "facing": "facing the viewer",
 "build": "small and slim",
 "mood": "quiet"
-}
+},
+"box": [
+22,
+3,
+53,
+80
+]
 },
 {
 "id": "pt:trainer_mira",
@@ -3100,7 +4408,13 @@
 "facing": "facing the viewer",
 "build": "small",
 "mood": "cheerful"
-}
+},
+"box": [
+24,
+13,
+77,
+76
+]
 },
 {
 "id": "pt:trainer_riley",
@@ -3116,19 +4430,37 @@
 "facing": "turned to the left",
 "build": "tall and slim",
 "mood": "cool"
-}
+},
+"box": [
+26,
+0,
+63,
+80
+]
 },
 {
 "id": "pt:tuber_female",
 "game": "Pt",
 "label": "Tuber Female",
-"fields": {}
+"fields": {},
+"box": [
+20,
+38,
+60,
+79
+]
 },
 {
 "id": "pt:tuber_male",
 "game": "Pt",
 "label": "Tuber Male",
-"fields": {}
+"fields": {},
+"box": [
+23,
+24,
+57,
+79
+]
 },
 {
 "id": "pt:twins",
@@ -3144,37 +4476,73 @@
 "facing": "facing the viewer",
 "build": "small",
 "mood": "happy"
-}
+},
+"box": [
+13,
+31,
+67,
+79
+]
 },
 {
 "id": "pt:veteran",
 "game": "Pt",
 "label": "Veteran",
-"fields": {}
+"fields": {},
+"box": [
+18,
+6,
+63,
+79
+]
 },
 {
 "id": "pt:waiter",
 "game": "Pt",
 "label": "Waiter",
-"fields": {}
+"fields": {},
+"box": [
+18,
+8,
+54,
+79
+]
 },
 {
 "id": "pt:waitress",
 "game": "Pt",
 "label": "Waitress",
-"fields": {}
+"fields": {},
+"box": [
+20,
+12,
+61,
+79
+]
 },
 {
 "id": "pt:worker",
 "game": "Pt",
 "label": "Worker",
-"fields": {}
+"fields": {},
+"box": [
+15,
+26,
+66,
+79
+]
 },
 {
 "id": "pt:young_couple",
 "game": "Pt",
 "label": "Young Couple",
-"fields": {}
+"fields": {},
+"box": [
+13,
+6,
+67,
+79
+]
 },
 {
 "id": "pt:youngster",
@@ -3191,7 +4559,13 @@
 "facing": "turned to the right",
 "build": "small and slim",
 "mood": "eager"
-}
+},
+"box": [
+20,
+25,
+61,
+80
+]
 },
 {
 "id": "origin:0",
@@ -3202,7 +4576,13 @@
 "fields": {
 "cls": "Pokemon Trainer",
 "who": "a teenage boy in a red cap and red vest"
-}
+},
+"box": [
+22,
+10,
+58,
+79
+]
 },
 {
 "id": "origin:1",
@@ -3213,7 +4593,13 @@
 "fields": {
 "cls": "Pokemon Trainer",
 "who": "a teenage girl with long brown hair"
-}
+},
+"box": [
+16,
+5,
+53,
+75
+]
 },
 {
 "id": "origin:15",
@@ -3224,7 +4610,13 @@
 "fields": {
 "cls": "Team Rocket",
 "who": "a young man with blue hair in a black uniform"
-}
+},
+"box": [
+19,
+15,
+61,
+79
+]
 },
 {
 "id": "origin:16",
@@ -3235,7 +4627,13 @@
 "fields": {
 "cls": "Karate King",
 "who": "a martial artist man in a white gi and headband"
-}
+},
+"box": [
+12,
+9,
+69,
+77
+]
 },
 {
 "id": "origin:17",
@@ -3246,7 +4644,13 @@
 "fields": {
 "cls": "Executive",
 "who": "a man in a captain's cap and dark uniform"
-}
+},
+"box": [
+4,
+0,
+67,
+80
+]
 },
 {
 "id": "origin:27",
@@ -3257,7 +4661,13 @@
 "fields": {
 "cls": "Veteran",
 "who": "a young man with green hair"
-}
+},
+"box": [
+22,
+4,
+54,
+79
+]
 },
 {
 "id": "origin:29",
@@ -3268,7 +4678,13 @@
 "fields": {
 "cls": "Veteran",
 "who": "a young woman with green hair"
-}
+},
+"box": [
+27,
+5,
+66,
+78
+]
 },
 {
 "id": "origin:30",
@@ -3279,7 +4695,13 @@
 "fields": {
 "cls": "Bird Keeper",
 "who": "a young man carrying a bird cage"
-}
+},
+"box": [
+15,
+10,
+72,
+79
+]
 },
 {
 "id": "origin:37",
@@ -3290,7 +4712,13 @@
 "fields": {
 "cls": "Ninja Girl",
 "who": "a girl ninja with purple hair and a pink scarf"
-}
+},
+"box": [
+7,
+20,
+73,
+79
+]
 },
 {
 "id": "origin:39",
@@ -3301,7 +4729,13 @@
 "fields": {
 "cls": "Rocket Elite",
 "who": "a woman with purple hair in a purple outfit"
-}
+},
+"box": [
+11,
+2,
+68,
+79
+]
 },
 {
 "id": "origin:40",
@@ -3312,7 +4746,13 @@
 "fields": {
 "cls": "Rocket Elite",
 "who": "a woman with very long blue hair"
-}
+},
+"box": [
+16,
+1,
+51,
+78
+]
 },
 {
 "id": "origin:44",
@@ -3323,7 +4763,13 @@
 "fields": {
 "cls": "Rocket Elite",
 "who": "a woman with orange hair in a black Rocket dress"
-}
+},
+"box": [
+20,
+9,
+66,
+78
+]
 },
 {
 "id": "origin:45",
@@ -3334,7 +4780,13 @@
 "fields": {
 "cls": "Rocket Elite",
 "who": "a young man with teal hair in a black Rocket uniform"
-}
+},
+"box": [
+16,
+7,
+60,
+79
+]
 },
 {
 "id": "origin:51",
@@ -3345,7 +4797,13 @@
 "fields": {
 "cls": "Executive",
 "who": "an old man with grey hair in a long white lab coat"
-}
+},
+"box": [
+15,
+0,
+54,
+80
+]
 },
 {
 "id": "origin:58",
@@ -3356,7 +4814,13 @@
 "fields": {
 "cls": "Team Rocket",
 "who": "a young woman with long magenta hair in a black uniform"
-}
+},
+"box": [
+14,
+12,
+64,
+79
+]
 },
 {
 "id": "origin:68",
@@ -3367,7 +4831,13 @@
 "fields": {
 "cls": "Ace Trainer",
 "who": "a young man with black hair in a red jacket"
-}
+},
+"box": [
+14,
+3,
+60,
+78
+]
 },
 {
 "id": "origin:69",
@@ -3378,7 +4848,13 @@
 "fields": {
 "cls": "Rocket Elite",
 "who": "a girl with pink hair in a light blue dress"
-}
+},
+"box": [
+31,
+7,
+57,
+79
+]
 },
 {
 "id": "origin:77",
@@ -3389,7 +4865,13 @@
 "fields": {
 "cls": "One-Ball Man",
 "who": "a young man with black hair in a black Rocket uniform"
-}
+},
+"box": [
+22,
+5,
+60,
+75
+]
 },
 {
 "id": "origin:83",
@@ -3400,7 +4882,13 @@
 "fields": {
 "cls": "Executive",
 "who": "a man with red hair in a long red Rocket coat"
-}
+},
+"box": [
+16,
+2,
+54,
+79
+]
 },
 {
 "id": "origin:84",
@@ -3411,7 +4899,13 @@
 "fields": {
 "cls": "Executive",
 "who": "a man with grey hair in a grey Rocket jacket"
-}
+},
+"box": [
+22,
+0,
+53,
+80
+]
 },
 {
 "id": "origin:86",
@@ -3422,7 +4916,13 @@
 "fields": {
 "cls": "Rocket Boss",
 "who": "a man in a black suit, holding a black hat"
-}
+},
+"box": [
+8,
+1,
+59,
+80
+]
 },
 {
 "id": "origin:87",
@@ -3433,7 +4933,13 @@
 "fields": {
 "cls": "Elite Four",
 "who": "a woman with long orange hair"
-}
+},
+"box": [
+26,
+3,
+62,
+80
+]
 },
 {
 "id": "origin:88",
@@ -3444,7 +4950,13 @@
 "fields": {
 "cls": "Elite Four",
 "who": "a man with spiky red hair and a long cape"
-}
+},
+"box": [
+12,
+6,
+71,
+80
+]
 },
 {
 "id": "origin:89",
@@ -3455,7 +4967,13 @@
 "fields": {
 "cls": "Elite Four",
 "who": "an old woman with a cane"
-}
+},
+"box": [
+19,
+14,
+53,
+78
+]
 },
 {
 "id": "origin:90",
@@ -3466,7 +4984,13 @@
 "fields": {
 "cls": "Rival",
 "who": "a young woman with long brown hair and a green skirt"
-}
+},
+"box": [
+15,
+8,
+63,
+79
+]
 },
 {
 "id": "origin:91",
@@ -3477,7 +5001,13 @@
 "fields": {
 "cls": "Hoenn Trainer",
 "who": "a young man with spiky blue hair and a grey vest"
-}
+},
+"box": [
+20,
+2,
+51,
+77
+]
 },
 {
 "id": "origin:92",
@@ -3488,7 +5018,13 @@
 "fields": {
 "cls": "Sinnoh Trainer",
 "who": "a girl with blond hair and a grey skirt"
-}
+},
+"box": [
+22,
+1,
+50,
+78
+]
 },
 {
 "id": "origin:93",
@@ -3499,7 +5035,13 @@
 "fields": {
 "cls": "Cerulean Trainer",
 "who": "a boy in a green cap"
-}
+},
+"box": [
+22,
+23,
+57,
+79
+]
 },
 {
 "id": "origin:94",
@@ -3510,7 +5052,13 @@
 "fields": {
 "cls": "Viridian Trainer",
 "who": "a girl with a long blond ponytail and a straw hat"
-}
+},
+"box": [
+17,
+7,
+60,
+73
+]
 },
 {
 "id": "origin:95",
@@ -3521,7 +5069,13 @@
 "fields": {
 "cls": "Executive",
 "who": "a man with purple hair and a white coat"
-}
+},
+"box": [
+19,
+7,
+64,
+79
+]
 },
 {
 "id": "origin:96",
@@ -3532,7 +5086,13 @@
 "fields": {
 "cls": "Executive",
 "who": "a man in a masked helmet and red and black armour"
-}
+},
+"box": [
+12,
+0,
+60,
+80
+]
 },
 {
 "id": "origin:103",
@@ -3543,7 +5103,13 @@
 "fields": {
 "cls": "Cerulean Trainer",
 "who": "a girl with an orange side ponytail and shorts"
-}
+},
+"box": [
+19,
+9,
+70,
+80
+]
 },
 {
 "id": "origin:107",
@@ -3554,7 +5120,13 @@
 "fields": {
 "cls": "Leader",
 "who": "a woman with long green hair in a red dress"
-}
+},
+"box": [
+27,
+3,
+57,
+79
+]
 },
 {
 "id": "origin:109",
@@ -3565,7 +5137,13 @@
 "fields": {
 "cls": "Pokemon Trainer",
 "who": "a boy in a black and yellow cap and red jacket"
-}
+},
+"box": [
+22,
+14,
+58,
+79
+]
 },
 {
 "id": "origin:124",
@@ -3576,7 +5154,13 @@
 "fields": {
 "cls": "Rocket Boss",
 "who": "a man in a black suit"
-}
+},
+"box": [
+11,
+1,
+59,
+80
+]
 },
 {
 "id": "origin:125",
@@ -3587,7 +5171,13 @@
 "fields": {
 "cls": "Johto Trainer",
 "who": "a boy in a black and yellow cap and red jacket"
-}
+},
+"box": [
+22,
+14,
+58,
+79
+]
 },
 {
 "id": "origin:126",
@@ -3598,7 +5188,13 @@
 "fields": {
 "cls": "Johto Trainer",
 "who": "a girl with blue hair in two tails"
-}
+},
+"box": [
+28,
+11,
+53,
+78
+]
 },
 {
 "id": "origin:127",
@@ -3609,7 +5205,13 @@
 "fields": {
 "cls": "Hoenn Champion",
 "who": "a man with light blue hair in a dark suit"
-}
+},
+"box": [
+13,
+2,
+57,
+79
+]
 },
 {
 "id": "origin:128",
@@ -3620,7 +5222,13 @@
 "fields": {
 "cls": "Sinnoh Champion",
 "who": "a woman with very long blond hair in a black coat"
-}
+},
+"box": [
+12,
+2,
+65,
+79
+]
 }
 ]
 }
