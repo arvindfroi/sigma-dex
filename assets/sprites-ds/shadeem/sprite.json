@@ -4,7 +4,7 @@
     "icon.png": "[ds-icon] sprite #195",
     "follower.png": "[ds-follower] sprite #195",
     "front.png": "[ds-front] sprite #242",
-    "front2.png": "[ds-front2] sprite #807",
-    "back2.png": "[ds-back2] sprite #807"
+    "back2.png": "[ds-back2] sprite #807",
+    "front2.png": "[ds-front2] sprite #1168"
   }
 }

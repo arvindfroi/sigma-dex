@@ -131,7 +131,7 @@ design:
     tutor moves: 52
   body_shape:            # for the sprite studio, e.g. a quadruped body (docs/ART.md#the-sprite-studio)
   movement:              # e.g. It walks on four legs. / It floats in the air.
-  look:                  # what it looks like, a few plain sentences: It is a ...
+  look: A portfal with three worms comming out of it
 
 # --- Assets (paths inside this repo, leave empty until the file exists) ---
 assets:
@@ -152,4 +152,4 @@ engine:
   back_y_offset:         # pixels the back sprite is moved down
   icon_palette:          # 0, 1 or 2 - which shared icon palette fits best
   safari_flee_rate: 0
-  anim_from: Alakazam    # the official Pokemon whose battle animation it borrows
+  anim_from: Gligar      # the official Pokemon whose battle animation it borrows

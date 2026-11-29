@@ -8820,13 +8820,6 @@
     "editor": "Arvind"
   },
   {
-    "id": 3118,
-    "species": "cloudjester",
-    "file": "assets/concept-art/cloudjester/3118.png",
-    "caption": "[ds-front2] sprite #607",
-    "editor": "Arvind"
-  },
-  {
     "id": 3124,
     "species": "cloudjester",
     "file": "assets/concept-art/cloudjester/3124.png",
@@ -9013,13 +9006,6 @@
     "species": "beatld",
     "file": "assets/concept-art/beatld/3279.png",
     "caption": "[ds-back2] sprite #636",
-    "editor": "Arvind"
-  },
-  {
-    "id": 3284,
-    "species": "fleuroom",
-    "file": "assets/concept-art/fleuroom/3284.png",
-    "caption": "[ds-front2] sprite #638",
     "editor": "Arvind"
   },
   {
@@ -9293,13 +9279,6 @@
     "species": "iglomodo",
     "file": "assets/concept-art/iglomodo/3510.png",
     "caption": "[ds-front2] sprite #691",
-    "editor": "Arvind"
-  },
-  {
-    "id": 3515,
-    "species": "furamire",
-    "file": "assets/concept-art/furamire/3515.png",
-    "caption": "[ds-back2] sprite #693",
     "editor": "Arvind"
   },
   {
@@ -9744,13 +9723,6 @@
     "editor": "Arvind"
   },
   {
-    "id": 3902,
-    "species": "shadeem",
-    "file": "assets/concept-art/shadeem/3902.png",
-    "caption": "[ds-front2] sprite #807",
-    "editor": "Arvind"
-  },
-  {
     "id": 3907,
     "species": "shadrove",
     "file": "assets/concept-art/shadrove/3907.png",
@@ -9888,13 +9860,6 @@
     "species": "quimsy",
     "file": "assets/concept-art/quimsy/4028.png",
     "caption": "[ds-back2] sprite #772",
-    "editor": "Arvind"
-  },
-  {
-    "id": 4033,
-    "species": "riftbloom",
-    "file": "assets/concept-art/riftbloom/4033.png",
-    "caption": "[ds-front2] sprite #812",
     "editor": "Arvind"
   },
   {
@@ -10112,13 +10077,6 @@
     "species": "shadeem",
     "file": "assets/concept-art/shadeem/4227.png",
     "caption": "[ds-back2] sprite #807",
-    "editor": "Arvind"
-  },
-  {
-    "id": 4233,
-    "species": "shadrove",
-    "file": "assets/concept-art/shadrove/4233.png",
-    "caption": "[ds-back2] sprite #808",
     "editor": "Arvind"
   },
   {
@@ -12647,5 +12605,47 @@
     "file": "assets/concept-art/mcskiirtle/6275.png",
     "caption": "[ds-back2] sprite #1159",
     "editor": "Arvind"
+  },
+  {
+    "id": 6288,
+    "species": "cloudjester",
+    "file": "assets/concept-art/cloudjester/6288.png",
+    "caption": "[ds-front2] sprite #1161",
+    "editor": null
+  },
+  {
+    "id": 6300,
+    "species": "fleuroom",
+    "file": "assets/concept-art/fleuroom/6300.png",
+    "caption": "[ds-front2] sprite #1164",
+    "editor": null
+  },
+  {
+    "id": 6313,
+    "species": "furamire",
+    "file": "assets/concept-art/furamire/6313.png",
+    "caption": "[ds-back2] sprite #1166",
+    "editor": null
+  },
+  {
+    "id": 6330,
+    "species": "shadeem",
+    "file": "assets/concept-art/shadeem/6330.png",
+    "caption": "[ds-front2] sprite #1168",
+    "editor": null
+  },
+  {
+    "id": 6337,
+    "species": "shadrove",
+    "file": "assets/concept-art/shadrove/6337.png",
+    "caption": "[ds-back2] sprite #1169",
+    "editor": null
+  },
+  {
+    "id": 6348,
+    "species": "riftbloom",
+    "file": "assets/concept-art/riftbloom/6348.png",
+    "caption": "[ds-front2] sprite #1173",
+    "editor": null
   }
 ]
