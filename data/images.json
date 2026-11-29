@@ -7735,13 +7735,6 @@
     "editor": "Michael"
   },
   {
-    "id": 2585,
-    "species": "whyrmshade",
-    "file": "assets/concept-art/whyrmshade/2585.png",
-    "caption": "[ds-back] sprite #505",
-    "editor": "Michael"
-  },
-  {
     "id": 2586,
     "species": "whyrmshade",
     "file": "assets/concept-art/whyrmshade/2586.png",
@@ -10178,13 +10171,6 @@
     "editor": "Arvind"
   },
   {
-    "id": 4330,
-    "species": "crysteel",
-    "file": "assets/concept-art/crysteel/4330.png",
-    "caption": "[ds-back2] sprite #830",
-    "editor": "Arvind"
-  },
-  {
     "id": 4346,
     "species": "vendepiede",
     "file": "assets/concept-art/vendepiede/4346.png",
@@ -10217,13 +10203,6 @@
     "species": "abysspero",
     "file": "assets/concept-art/abysspero/4368.png",
     "caption": "[ds-back2] sprite #832",
-    "editor": "Arvind"
-  },
-  {
-    "id": 4373,
-    "species": "aqualoom",
-    "file": "assets/concept-art/aqualoom/4373.png",
-    "caption": "[ds-front2] sprite #834",
     "editor": "Arvind"
   },
   {
@@ -12646,6 +12625,27 @@
     "species": "riftbloom",
     "file": "assets/concept-art/riftbloom/6348.png",
     "caption": "[ds-front2] sprite #1173",
+    "editor": null
+  },
+  {
+    "id": 6397,
+    "species": "crysteel",
+    "file": "assets/concept-art/crysteel/6397.png",
+    "caption": "[ds-back2] sprite #1179",
+    "editor": null
+  },
+  {
+    "id": 6411,
+    "species": "whyrmshade",
+    "file": "assets/concept-art/whyrmshade/6411.png",
+    "caption": "[ds-back] sprite #1184",
+    "editor": null
+  },
+  {
+    "id": 6444,
+    "species": "aqualoom",
+    "file": "assets/concept-art/aqualoom/6444.png",
+    "caption": "[ds-front2] sprite #1190",
     "editor": null
   }
 ]
