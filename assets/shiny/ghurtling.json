@@ -1,0 +1,126 @@
+{
+ "map": {
+  "#221c35": "#385050",
+  "#29252d": "#29252d",
+  "#2a322f": "#2a322f",
+  "#2f1428": "#2f1428",
+  "#31273b": "#31273b",
+  "#4c3558": "#487078",
+  "#53225a": "#286880",
+  "#633982": "#208090",
+  "#6e297b": "#008098",
+  "#7b469b": "#2090a0",
+  "#822b99": "#0088a8",
+  "#824ba0": "#2898a8",
+  "#9394a2": "#7098b8",
+  "#9e3bbd": "#00a0c0",
+  "#a57d2e": "#e8e8e8",
+  "#b54dcd": "#00b0d0",
+  "#e3ad4b": "#d8d8d8",
+  "#e5a8e1": "#a0d8f0",
+  "#e7a73e": "#e0e0e0",
+  "#e974ee": "#40d0f8",
+  "#eaa53d": "#f0f0f0",
+  "#eab442": "#d0d0d0",
+  "#fad47d": "#c8c8c8",
+  "#fcfcfd": "#fcfcfd",
+  "#feca72": "#f8f8f8",
+  "#fefeff": "#fefeff"
+ },
+ "follower": {
+  "#11000a": "#11000a",
+  "#20120d": "#20120d",
+  "#261732": "#305058",
+  "#472f6b": "#287078",
+  "#575843": "#887078",
+  "#5e3c88": "#208088",
+  "#605f79": "#708888",
+  "#6a4ba0": "#209098",
+  "#9396c5": "#70a0d0",
+  "#98832b": "#e8e8e8",
+  "#acaace": "#a8c8c8",
+  "#bf9d33": "#e8e8e8",
+  "#d7b547": "#f0f0f0",
+  "#e8e4f2": "#e8e4f2",
+  "#f2cb6c": "#f8f8f8"
+ },
+ "sliders": [
+  {
+   "adj": {
+    "hue": 10,
+    "sat": -1,
+    "light": 0.8
+   },
+   "keep": false,
+   "colours": [
+    "#a57d2e",
+    "#eaa53d",
+    "#e7a73e",
+    "#e3ad4b",
+    "#eab442",
+    "#feca72",
+    "#fad47d"
+   ]
+  },
+  {
+   "adj": {
+    "hue": -99,
+    "sat": -0.3,
+    "light": 0.22
+   },
+   "keep": false,
+   "colours": [
+    "#221c35",
+    "#53225a",
+    "#4c3558",
+    "#6e297b",
+    "#633982",
+    "#822b99",
+    "#7b469b",
+    "#824ba0",
+    "#9e3bbd",
+    "#b54dcd",
+    "#e974ee",
+    "#e5a8e1"
+   ]
+  },
+  {
+   "adj": null,
+   "keep": false,
+   "colours": [
+    "#31273b",
+    "#2a322f"
+   ]
+  },
+  {
+   "adj": {
+    "hue": 226,
+    "sat": 0.35,
+    "tint": true,
+    "light": 0
+   },
+   "keep": false,
+   "colours": [
+    "#9394a2"
+   ]
+  },
+  {
+   "adj": null,
+   "keep": true,
+   "colours": [
+    "#fcfcfd",
+    "#fefeff"
+   ]
+  }
+ ],
+ "v": 2,
+ "over": {},
+ "outline": [
+  "#29252d",
+  "#2f1428"
+ ],
+ "why": "The orange turns pink. Softer, lighter colours",
+ "front": "https://hlkabnevaljtrbldgeqm.supabase.co/storage/v1/object/public/art/tries/ghurtling/drawn-10770-038b9069.png",
+ "by": "Ludvig",
+ "at": "2026-11-28T23:38:59.242Z"
+}

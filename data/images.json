@@ -12600,13 +12600,6 @@
     "editor": "Emil Venge-Kvamme"
   },
   {
-    "id": 6248,
-    "species": "ghurtling",
-    "file": "assets/concept-art/ghurtling/6248.png",
-    "caption": "[ds-icon] sprite #1155",
-    "editor": "Emil Venge-Kvamme"
-  },
-  {
     "id": 6249,
     "species": "ghurtling",
     "file": "assets/concept-art/ghurtling/6249.png",
@@ -12647,5 +12640,12 @@
     "file": "assets/concept-art/eiscue/6256.png",
     "caption": "[ds-front2] sprite #1156",
     "editor": "Arvind"
+  },
+  {
+    "id": 6266,
+    "species": "ghurtling",
+    "file": "assets/concept-art/ghurtling/6266.png",
+    "caption": "[ds-icon] sprite #1158",
+    "editor": "Ludvig"
   }
 ]
