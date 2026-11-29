@@ -179,7 +179,6 @@ static const u16 sLeafaxerTeachableLearnset[] = {
     MOVE_ZEN_HEADBUTT,
     MOVE_PSYCHO_CUT,
     MOVE_SACRED_SWORD,
-    MOVE_SPIKY_SHIELD,
     MOVE_UNAVAILABLE,
 };
 
@@ -500,7 +499,6 @@ static const u16 sMonarkhanTeachableLearnset[] = {
     MOVE_SCORCHING_SANDS,
     MOVE_CUT,
     MOVE_FLY,
-    MOVE_ROCK_SMASH,
     MOVE_AIR_SLASH,
     MOVE_BLAST_BURN,
     MOVE_BODY_SLAM,
@@ -513,6 +511,7 @@ static const u16 sMonarkhanTeachableLearnset[] = {
     MOVE_SKY_ATTACK,
     MOVE_DEFOG,
     MOVE_DRAGON_CHEER,
+    MOVE_OUTRAGE,
     MOVE_UNAVAILABLE,
 };
 

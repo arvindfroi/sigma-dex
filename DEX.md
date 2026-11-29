@@ -3,7 +3,7 @@
 
 # Council of the Sigmas Pokedex
 
-**222 / 254** slots have a Pokemon - **0** are fully complete - average completeness **63%**.
+**223 / 254** slots have a Pokemon - **0** are fully complete - average completeness **63%**.
 
 What is still missing for each one: [TODO.md](TODO.md)
 
@@ -206,7 +206,7 @@ What is still missing for each one: [TODO.md](TODO.md)
 | 195 | [Turtling](data/species/ghurtling.yaml) | Normal / Poison | Egg Armor, Run Away (H) | 230 | Ghurtle (Lv 30), Ghortoise (Lv 30) | 31% |
 | 196 | [Ghurtle](data/species/ghurtle.yaml) | Ghost / Poison | Anger Shell, Dry Skin (H) | 480 |  | 21% |
 | 197 | [Ghortoise](data/species/ghortoise.yaml) | Ghost / Poison | Anger Shell, Sand Rush (H) | 480 |  | 21% |
-| 198 | *open slot* | | | | | |
+| 198 | [Clut](data/species/clut.yaml) | Ground / Poison | Roll, Lick, Herald of the Apocalypse (H) | 209 |  | 72% |
 | 199 | *open slot* | | | | | |
 | 200 | *open slot* | | | | | |
 | 201 | *open slot* | | | | | |

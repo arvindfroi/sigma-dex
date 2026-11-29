@@ -59,7 +59,9 @@ forms:
     changes: battle
     abilities: {primary: No Guard}
     base_stats: {hp: 76, attack: 90, defense: 82, sp_attack: 133, sp_defense: 82, speed: 167}
+    look: "It is a slender, bat-like dragon with crimson-magenta skin. A crown of pale icy-blue fire floats above its head and a fluffy ruff of icy-blue fire covers its chest. Its two big wings have crimson arms and pale icy-blue membranes. Its long thin tail ends in a trail of icy-blue fire. Every flame is pale blue with a glowing light-blue edge. It has icy-blue fangs and two clawed legs."
     sid: blazterra-form-mega-monarkhan
+    anim_from: Moltres
 
 # --- Moves ---
 learnset:
@@ -71,6 +73,7 @@ learnset:
     - {level: 1, move: Growl}
     - {level: 1, move: Quick Attack}
     - {level: 1, move: Scratch}
+    - {level: 1, move: Air Slash}
     - {level: 10, move: Supersonic}
     - {level: 12, move: Dragon Breath}
     - {level: 12, move: Fury Swipes}
@@ -88,7 +91,6 @@ learnset:
     - {level: 40, move: Work Up}
     - {level: 43, move: Acrobatics}
     - {level: 46, move: Fire Spin}
-    - {level: 48, move: Tailwind}
     - {level: 50, move: Roost}
     - {level: 54, move: Inferno}
     - {level: 58, move: Fire Blast}
@@ -101,10 +103,10 @@ learnset:
           Steel Wing, Overheat, Roost, Focus Blast, Fling, Endure, Dragon Pulse,
           Will-O-Wisp, Shadow Claw, Giga Impact, Captivate, Rock Slide, Sleep Talk,
           Natural Gift, Swagger, U-turn, Substitute, Flame Charge, Mystical Fire,
-          Dual Wingbeat, Scorching Sands, Cut, Fly, Rock Smash]
+          Dual Wingbeat, Scorching Sands, Cut, Fly]
   # moves a move tutor can teach it
   tutor: [Air Slash, Blast Burn, Body Slam, Brave Bird, Fire Fang, Fire Punch, Flare Blitz,
-          Heat Wave, Hurricane, Sky Attack, Defog, Dragon Cheer]
+          Heat Wave, Hurricane, Sky Attack, Defog, Dragon Cheer, Outrage]
   egg: []                # only needed for the first stage of an evolution line
 
 # --- Where it is found ---
