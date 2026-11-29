@@ -3252,11 +3252,12 @@ function suggestShiny(groups, ctx, seed) {
 }
 // A saved shiny, as a picture (the dex page's SHINY view and the teams). Colours the sprite got after the shiny was
 // saved follow the closest saved colour.
-const SHINY_PICS = new Map();
+const SHINY_PICS = new Map(), SHINY_READY = new Map();        // READY: the finished ones, so a redraw shows them at once
+const shinyKey = (sid, view) => { const src = (DEX.ds_sprites[sid] || {})[view], saved = DEX.shinies[sid]; return sid + "/" + view + "/" + src + "/" + ((saved && saved.at) || ""); };
 function shinyPicture(sid, view) {
   const ds = DEX.ds_sprites[sid] || {}, saved = DEX.shinies[sid], src = ds[view];
   if (!saved || !src) return Promise.resolve(null);
-  const key = sid + "/" + view + "/" + src + "/" + (saved.at || "");
+  const key = shinyKey(sid, view);
   if (!SHINY_PICS.has(key)) SHINY_PICS.set(key, picturePixels(src).then(p => {
     const known = view === "follower" ? (saved.follower || {}) : (saved.map || {}), map = {};
     const pairs = Object.entries(Object.assign({}, saved.map || {}, known));
@@ -3266,9 +3267,29 @@ function shinyPicture(sid, view) {
       for (const [from, to] of pairs) { const d = rgbGap(c.hex, from); if (d < gap) { gap = d; best = [from, to]; } }
       map[c.hex] = best && gap < 60 ? shiftColour(c.hex, sliderFrom(best[0], best[1])) : c.hex;
     }
-    return paintCanvas(p, map, document.createElement("canvas")).toDataURL();
+    const url = paintCanvas(p, map, document.createElement("canvas")).toDataURL();
+    SHINY_READY.set(key, url);
+    return url;
   }).catch(() => null));
   return SHINY_PICS.get(key);
+}
+// A team member's picture (TEAMS, its slots, the team lists, the damage calc, a trainer's teams): the saved shiny when the
+// member is ticked Shiny (2026-11-29, Arvind: ticking Shiny in the team builder or a story team changed nothing on the sprite).
+// Only our DS sprites have one, made under the Pokemon's SHINY tab; without a saved shiny it keeps the normal picture.
+function monImg(s, m, attrs) {
+  const pic = s && portrait(s);
+  if (!pic) return null;
+  const a = Object.assign({alt: ""}, attrs || {});
+  const img = h("img", Object.assign(a, {class: [a.class, pic.pixel ? "px" : null].filter(Boolean).join(" ") || null, src: pic.src}));
+  return pic.pixel ? shinyOnto(img, s, m) : img;
+}
+function shinyOnto(img, s, m) {                     // an <img> of the front sprite turns shiny when m is ticked Shiny
+  const src = s && (DEX.ds_sprites[s.id] || {}).front;
+  if (m && m.shiny && src && DEX.shinies[s.id] && !hiddenPic(src) && !blurPic(src)) {   // never past the spoiler switch
+    const ready = SHINY_READY.get(shinyKey(s.id, "front"));
+    if (ready) img.src = ready; else shinyPicture(s.id, "front").then(url => { if (url) img.src = url; });
+  }
+  return img;
 }
 function familyOf(s) {                                   // the whole evolution line, with how far each one is from the start
   let root = s;
@@ -5262,7 +5283,7 @@ function spoilerTeam(t) {
   const mons = (t.team && Array.isArray(t.team.mons) ? t.team.mons : importTeam(t.text || "").mons).slice(0, 6);
   return h("details", {class: "spoiler"}, h("summary", {}, "Show the team (spoiler): " + t.name),
     h("span", {class: "libmons"}, mons.map(m => { const s = speciesByName(m.species), ds = s && DEX.ds_sprites[s.id], pic = s && (portrait(s));
-      return pic ? h("img", {class: pic.pixel ? "px" : null, src: pic.src, alt: s.data.name, title: s.data.name}) : h("span", {class: "letter", title: m.species}, (m.species || "?")[0]); })),
+      return pic ? monImg(s, m, {alt: s.data.name, title: s.data.name}) : h("span", {class: "letter", title: m.species}, (m.species || "?")[0]); })),
     h("pre", {class: "libtext"}, t.text || ""));
 }
 // Which role and battle a shared team is used for (so the group's team list can put it behind a spoiler too).
@@ -7977,7 +7998,7 @@ function renderTeams() {
     return h("button", {type: "button", role: "tab", class: "tslot", "aria-selected": String(tb.slot === i), onclick: () => {
         if (!m) { team.mons.push(blankMon()); }
         tb.slot = i; redraw(); }},
-      m ? [pic ? h("img", {class: pic.pixel ? "px" : null, src: pic.src, alt: ""}) : h("span", {class: "letter"}, (m.species || "?")[0] || "?"),
+      m ? [pic ? monImg(s, m) : h("span", {class: "letter"}, (m.species || "?")[0] || "?"),
            h("span", {class: "nm"}, m.nickname || (s ? s.data.name : m.species) || "(empty)"), h("span", {class: "types"}, monTypes(m).map(typeChip))]
         : h("span", {class: "nm"}, "+ Add"));
   }));
@@ -8034,7 +8055,7 @@ function teamLibrary(team) {
     const open = lib.open === t.id;
     const icons = h("span", {class: "libmons"}, mons.map(m => {
       const s = speciesByName(m.species), ds = s && DEX.ds_sprites[s.id], pic = s && (portrait(s));
-      return pic ? h("img", {class: pic.pixel ? "px" : null, src: pic.src, alt: s.data.name, title: s.data.name}) : h("span", {class: "letter", title: m.species}, (m.species || "?")[0]);
+      return pic ? monImg(s, m, {alt: s.data.name, title: s.data.name}) : h("span", {class: "letter", title: m.species}, (m.species || "?")[0]);
     }));
     const note = h("div", {class: "hint", role: "status", style: "margin:0"});
     const take = h("button", {type: "button", onclick: () => {
@@ -8165,11 +8186,13 @@ function monEditor(m, team, redraw) {
   const ds = s && DEX.ds_sprites[s.id], pic = s && (ds && ds.front ? {src: ds.front, pixel: true} : portrait(s));
   return h("div", {class: "tedit"},
     h("div", {class: "tleft"},
-      pic ? h("img", {class: "tpic" + (pic.pixel ? " px" : ""), src: pic.src, alt: ""}) : h("div", {class: "tpic noart"}, "?"),
+      pic ? monImg(s, m, {class: "tpic"}) : h("div", {class: "tpic noart"}, "?"),
       s ? h("div", {class: "types"}, (d.types || []).map(typeChip)) : m.species ? h("div", {class: "badge need"}, "Not in our dex") : null,
       field("Pokemon", speciesBox), field("Nickname", nickBox),
       h("div", {class: "trow"}, field("Level", levelBox), field("Gender", h("select", {onchange: change(v => { m.gender = v; })}, [["", "—"], ["M", "Male"], ["F", "Female"]].map(([v, t]) => h("option", {value: v, selected: v === m.gender ? "" : null}, t))))),
-      h("label", {class: "sub", style: "display:flex;gap:6px;align-items:center"}, h("input", {type: "checkbox", checked: m.shiny ? "" : null, onchange: ev => { m.shiny = ev.target.checked; saveTeams(); }}), "Shiny"),
+      h("label", {class: "sub", style: "display:flex;gap:6px;align-items:center"}, h("input", {type: "checkbox", checked: m.shiny ? "" : null, onchange: ev => { m.shiny = ev.target.checked; saveTeams(); redraw(); }}), "Shiny"),
+      m.shiny && s && !DEX.shinies[s.id] ? h("div", {class: "sub"}, d.name + " has no shiny yet, so it shows its normal colours. ",
+        DEX.web.url ? h("button", {type: "button", class: "linkish", onclick: () => openDetail(s, "shiny")}, "Make one under SHINY") : null) : null,
       s ? h("button", {type: "button", class: "small", onclick: () => openDetail(s)}, "Open " + d.name + "'s page") : null, remove),
     h("div", {class: "tmid"}, field("Item", itemBox), m.item && (SD.items || {})[m.item] ? h("div", {class: "sub"}, SD.items[m.item]) : null,
       field("Ability", abilitySel), m.ability ? h("div", {class: "sub"}, abilityDesc(m.ability)) : null,
@@ -8423,7 +8446,7 @@ function calcCompute(C, gen) {
 
 // ----- drawing
 // game sprites only (concept art in a white frame looks messy in the chart); a letter when there is none yet
-const calcPic = (s, cls) => { const ds = s && DEX.ds_sprites[s.id], p = ds && ds.front ? {src: ds.front, pixel: true} : null; return p ? h("img", {class: (cls || "") + (p.pixel ? " px" : ""), src: p.src, alt: "", loading: "lazy"}) : h("span", {class: (cls || "") + " cdot"}, s ? (s.data.name || "?")[0] : "?"); };
+const calcPic = (s, cls, m) => { const ds = s && DEX.ds_sprites[s.id], p = ds && ds.front ? {src: ds.front, pixel: true} : null; return p ? shinyOnto(h("img", {class: (cls || "") + (p.pixel ? " px" : ""), src: p.src, alt: "", loading: "lazy"}), s, m) : h("span", {class: (cls || "") + " cdot"}, s ? (s.data.name || "?")[0] : "?"); };
 // x position in the chart (0..1): 0-100% takes 84% of the width, the KO zone above 100% the rest
 const dmgX = pct => pct <= 100 ? pct / 100 * 0.84 : 0.84 + Math.min(1, (pct - 100) / 100) * 0.16;
 function calcChart(res, width) {
@@ -8556,12 +8579,12 @@ function drawCalc(box) {
     const moveBox = attachPicker(textInput(cs.move, {class: "cname cmovebox", "aria-label": "Move", size: Math.max(6, cs.move.length)}), "move", () => calcMoveRows(me));
     moveBox.addEventListener("change", () => { cs.move = moveBox.value.trim(); redraw(); });
     const mi = moveInfo(cs.move);
-    sentence = [calcPic(byId.get(me.species), "chpic"), nameBox, h("span", {class: "cfill"}, "uses"), mi.type ? typeChip(mi.type) : null, moveBox, h("span", {class: "cfill"}, "on"), poolWord,
+    sentence = [calcPic(byId.get(me.species), "chpic", me), nameBox, h("span", {class: "cfill"}, "uses"), mi.type ? typeChip(mi.type) : null, moveBox, h("span", {class: "cfill"}, "on"), poolWord,
       h("button", {type: "button", class: "small", onclick: () => { cs.mode = "defense"; cs.pick = ""; redraw(); }}, "⇄ Who KOs it?")];
   } else if (cs.mode === "defense") {
-    sentence = [poolWord, h("span", {class: "cfill"}, "use their best move on"), calcPic(byId.get(me.species), "chpic"), nameBox,
+    sentence = [poolWord, h("span", {class: "cfill"}, "use their best move on"), calcPic(byId.get(me.species), "chpic", me), nameBox,
       h("button", {type: "button", class: "small", onclick: () => { cs.mode = "attack"; cs.pick = ""; redraw(); }}, "⇄ What does it KO?")];
-  } else sentence = [calcPic(byId.get(me.species), "chpic"), nameBox, h("span", {class: "cfill"}, "at"), h("b", {class: "cword", id: "cmyspeed"}, "…"), h("span", {class: "cfill"}, "against"), poolWord];
+  } else sentence = [calcPic(byId.get(me.species), "chpic", me), nameBox, h("span", {class: "cfill"}, "at"), h("b", {class: "cword", id: "cmyspeed"}, "…"), h("span", {class: "cfill"}, "against"), poolWord];
 
   // the set, in one line: item, ability, nature, the EVs that count, a boost, and where to change it
   const bstat = cs.mode === "speed" ? "speed" : cs.mode === "defense" ? null : (moveInfo(cs.move).category === "Physical" ? "attack" : "sp_attack");
