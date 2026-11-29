@@ -6253,7 +6253,7 @@
         "back_sprite": null,
         "icon": null,
         "footprint": "hgss:58",
-        "shiny_palette": null,
+        "shiny_palette": "assets/shiny/lapper.json",
         "cry": "assets/cries/lapper.json"
       },
       "engine": {
@@ -20266,10 +20266,10 @@
       "base_stats": {
         "hp": 85,
         "attack": 125,
-        "defense": 75,
+        "defense": 80,
         "sp_attack": 80,
         "sp_defense": 100,
-        "speed": 55
+        "speed": 50
       },
       "ev_yield": {
         "attack": 2
@@ -41224,14 +41224,16 @@
         "hidden": null
       },
       "base_stats": {
-        "hp": null,
-        "attack": null,
-        "defense": null,
-        "sp_attack": null,
-        "sp_defense": null,
-        "speed": null
+        "hp": 90,
+        "attack": 80,
+        "defense": 100,
+        "sp_attack": 50,
+        "sp_defense": 70,
+        "speed": 30
       },
-      "ev_yield": null,
+      "ev_yield": {
+        "defense": 2
+      },
       "catch_rate": null,
       "base_exp": null,
       "growth_rate": null,
@@ -41302,18 +41304,20 @@
       "body_color": null,
       "abilities": {
         "primary": "Curious Medicine",
-        "secondary": null,
+        "secondary": "Effect Spore",
         "hidden": null
       },
       "base_stats": {
-        "hp": null,
-        "attack": null,
-        "defense": null,
-        "sp_attack": null,
-        "sp_defense": null,
-        "speed": null
+        "hp": 90,
+        "attack": 50,
+        "defense": 70,
+        "sp_attack": 80,
+        "sp_defense": 100,
+        "speed": 30
       },
-      "ev_yield": null,
+      "ev_yield": {
+        "sp_defense": 2
+      },
       "catch_rate": null,
       "base_exp": null,
       "growth_rate": null,
@@ -45176,10 +45180,10 @@
       "base_stats": {
         "hp": 80,
         "attack": 136,
-        "defense": 85,
-        "sp_attack": 59,
-        "sp_defense": 85,
-        "speed": 125
+        "defense": 84,
+        "sp_attack": 58,
+        "sp_defense": 84,
+        "speed": 128
       },
       "ev_yield": {
         "attack": 3
@@ -47245,9 +47249,9 @@
       },
       "base_stats": {
         "hp": 85,
-        "attack": 120,
+        "attack": 130,
         "defense": 80,
-        "sp_attack": 100,
+        "sp_attack": 90,
         "sp_defense": 90,
         "speed": 125
       },

@@ -16,9 +16,9 @@ A Pokemon is complete when every item below is filled in. What each field means:
 | Dex page | height | 183 / 223 |
 | Dex page | weight | 183 / 223 |
 | Dex page | body color | 180 / 223 |
-| Stats | base stats | 204 / 223 |
+| Stats | base stats | 206 / 223 |
 | Stats | ability | 206 / 223 |
-| Stats | EV yield | 197 / 223 |
+| Stats | EV yield | 199 / 223 |
 | Stats | catch rate | 179 / 223 |
 | Stats | base exp | 178 / 223 |
 | Stats | growth rate | 179 / 223 |
@@ -36,7 +36,7 @@ A Pokemon is complete when every item below is filled in. What each field means:
 | Art | back sprite | 4 / 223 |
 | Art | icon | 4 / 223 |
 | Art | footprint | 145 / 223 |
-| Art | shiny palette | 134 / 223 |
+| Art | shiny palette | 135 / 223 |
 | Art | cry | 182 / 223 |
 
 DS sprites for Origin HeartGold (approved in the sprite studio, not counted in the percentages):
@@ -196,12 +196,12 @@ DS sprites for Origin HeartGold (approved in the sprite studio, not counted in t
 - **Design:** concept
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #23 [Lapper](data/species/lapper.yaml) - 72%
+### #23 [Lapper](data/species/lapper.yaml) - 76%
 
 - **Dex page:** description
 - **Location:** encounters
 - **Design:** concept
-- **Art:** front sprite, front animation frame, back sprite, icon, shiny palette
+- **Art:** front sprite, front animation frame, back sprite, icon
 
 ### #24 [Brawleo](data/species/brawleo.yaml) - 79%
 
@@ -1138,19 +1138,19 @@ DS sprites for Origin HeartGold (approved in the sprite studio, not counted in t
 - **Design:** concept
 - **Art:** front sprite, front animation frame, back sprite, icon, footprint, shiny palette, cry
 
-### #163 [Steinar](data/species/steinar.yaml) - 14%
+### #163 [Steinar](data/species/steinar.yaml) - 21%
 
 - **Dex page:** category, description, height, weight, body color
-- **Stats:** base stats, ability, EV yield, catch rate, base exp, growth rate, base friendship
+- **Stats:** ability, catch rate, base exp, growth rate, base friendship
 - **Breeding:** gender, egg groups, egg cycles
 - **Moves:** level-up moves, TM/HM moves
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon, footprint, shiny palette, cry
 
-### #164 [Fleinar](data/species/fleinar.yaml) - 14%
+### #164 [Fleinar](data/species/fleinar.yaml) - 21%
 
 - **Dex page:** category, description, height, weight, body color
-- **Stats:** base stats, EV yield, catch rate, base exp, growth rate, base friendship
+- **Stats:** catch rate, base exp, growth rate, base friendship
 - **Breeding:** gender, egg groups, egg cycles
 - **Moves:** level-up moves, TM/HM moves
 - **Location:** encounters

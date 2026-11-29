@@ -3122,8 +3122,8 @@
     {
         .baseHP = 85,
         .baseAttack = 125,
-        .baseDefense = 75,
-        .baseSpeed = 55,
+        .baseDefense = 80,
+        .baseSpeed = 50,
         .baseSpAttack = 80,
         .baseSpDefense = 100,
         .types = MON_TYPES(TYPE_ICE, TYPE_POISON),
@@ -6718,10 +6718,10 @@
     [SPECIES_ENTRIGON] =
     {
         .baseHP = 85,
-        .baseAttack = 120,
+        .baseAttack = 130,
         .baseDefense = 80,
         .baseSpeed = 125,
-        .baseSpAttack = 100,
+        .baseSpAttack = 90,
         .baseSpDefense = 90,
         .types = MON_TYPES(TYPE_FIRE, TYPE_ELECTRIC),
         .catchRate = 3,

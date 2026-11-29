@@ -43,8 +43,8 @@ A Pokemon is exported once it has base stats, a valid type, an ability and a lev
 - **Crystax** needs: an ability that exists in the game
 - **Dinoactyl** needs: base stats, a level-up move that exists in the game
 - **Wondertusk** needs: base stats, an ability that exists in the game, a level-up move that exists in the game
-- **Steinar** needs: base stats, an ability that exists in the game, a level-up move that exists in the game
-- **Fleinar** needs: base stats, a level-up move that exists in the game
+- **Steinar** needs: an ability that exists in the game, a level-up move that exists in the game
+- **Fleinar** needs: a level-up move that exists in the game
 - **Daytard** needs: base stats, an ability that exists in the game, a level-up move that exists in the game
 - **plumbuzzz** needs: base stats, an ability that exists in the game, a level-up move that exists in the game
 - **Demetiscet** needs: base stats, an ability that exists in the game, a level-up move that exists in the game
