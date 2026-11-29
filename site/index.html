@@ -954,10 +954,30 @@ span.mergethumb { display: inline-flex; align-items: center; justify-content: ce
 .tryctl .from .basecell { display: inline-block; }
 .spritebig { width: 160px; height: 160px; image-rendering: pixelated; background: repeating-conic-gradient(#eef1f6 0% 25%, #dde2ea 0% 50%) 50% / 16px 16px; }
 .storyline { display: flex; align-items: center; gap: 6px; padding: 3px 0; border-bottom: 1px solid var(--line); }
-.storyteam { display: grid; gap: 4px; }
-.storymon { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 6px; }
-.storymon img { width: 64px; height: 64px; object-fit: contain; } .storymon img.px { image-rendering: pixelated; }
-.storymon .sub:last-child { flex-basis: 100%; }
+/* every battle on a trainer page: one box per battle, its team as Showdown-like set cards (2026-11-29) */
+.battles { display: grid; gap: 10px; }
+.battle { border: 2px solid var(--edge2); background: var(--soft); min-width: 0; }
+.battlehead { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 10px; padding: 5px 8px; background: var(--panel); border-bottom: 2px solid var(--edge2); }
+.battlehead .bnum { font-family: var(--display); font-size: 15px; color: var(--pri); white-space: nowrap; }
+.battlehead .bfacts { flex: 1 1 240px; font-size: 13px; color: var(--muted); }
+.battlehead .bpick { display: flex; flex-wrap: wrap; gap: 6px; margin-left: auto; min-width: 0; max-width: 100%; }
+.battlehead .bpick select { min-width: 0; max-width: 100%; }
+.battle > .bline { margin: 6px 8px; }
+.battle > details.bteam > summary { margin: 6px 8px; }
+.bsets { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 6px; padding: 6px; }
+.bset { display: grid; grid-template-columns: 52px minmax(0, 1fr); grid-template-areas: "pic head" "pic info" "moves moves"; gap: 2px 6px; align-items: center;
+  background: var(--panel); border: 2px solid var(--line); padding: 4px 6px 6px; min-width: 0; }
+.bsetpic { grid-area: pic; width: 52px; height: 52px; display: grid; place-items: center; }
+.bsetpic img { width: 52px; height: 52px; object-fit: contain; } .bsetpic img.px { image-rendering: pixelated; }
+.bsetpic .letter { font-family: var(--display); font-size: 20px; color: var(--muted); }
+.bsethead { grid-area: head; display: flex; align-items: baseline; justify-content: space-between; gap: 6px; min-width: 0; }
+.bsethead b { overflow-wrap: anywhere; }
+.bsetlv { font-family: var(--display); font-size: 12px; color: var(--muted); white-space: nowrap; }
+.bsetinfo { grid-area: info; font-size: 12px; line-height: 1.3; color: var(--muted); overflow-wrap: anywhere; }
+.bsetmoves { grid-area: moves; display: grid; grid-template-columns: 1fr 1fr; gap: 3px; margin-top: 3px; }
+.bmove { font-size: 12px; line-height: 1.3; padding: 1px 4px; border-left: 4px solid var(--edge2); background: var(--field); overflow-wrap: anywhere; }   /* a long move wraps, never cut */
+.bmove.own { font-weight: 700; }
+.bmove.none { color: var(--muted); }
 .rlist { display: grid; gap: 6px; }
 .rblock { display: grid; grid-template-columns: 26px 1fr auto; gap: 6px; align-items: center; border: 2px solid var(--line); padding: 2px 6px; background: var(--panel); }
 .rmon .types .type { font-size: 10px; padding: 0 4px; }
@@ -5610,13 +5630,10 @@ async function copyLook(from, to, withName) {
   await putClaim(target, data);
 }
 // A team shown behind a spoiler button: the in-game teams are not secret, but nobody sees them by accident.
+const sharedMons = t => (t.team && Array.isArray(t.team.mons) ? t.team.mons : importTeam(t.text || "").mons).slice(0, 6);
 function spoilerTeam(t) {
   if (!t) return h("span", {class: "sub"}, "no team chosen yet");
-  const mons = (t.team && Array.isArray(t.team.mons) ? t.team.mons : importTeam(t.text || "").mons).slice(0, 6);
-  return h("details", {class: "spoiler"}, h("summary", {}, "Show the team (spoiler): " + t.name),
-    h("span", {class: "libmons"}, mons.map(m => { const s = speciesByName(m.species), ds = s && DEX.ds_sprites[s.id], pic = s && (portrait(s));
-      return pic ? monImg(s, m, {alt: s.data.name, title: s.data.name}) : h("span", {class: "letter", title: m.species}, (m.species || "?")[0]); })),
-    h("pre", {class: "libtext"}, t.text || ""));
+  return h("details", {class: "spoiler bteam"}, h("summary", {}, "Show the team (spoiler): " + t.name), battleSets(sharedMons(t)));
 }
 // Which role and battle a shared team is used for (so the group's team list can put it behind a spoiler too).
 function teamUse(teamId) {
@@ -5733,16 +5750,27 @@ function storyTeamText(team) {
     (m.nature ? m.nature + " Nature\n" : "") +
     "IVs: " + STATS.map(([k]) => storyIvs(m.iv, m.level)[k] + " " + SHORT_STAT[k]).join(" / ") + "\n" + m.moves.map(x => "- " + x).join("\n")).join("\n\n");
 }
-function storyTeamView(team) {
-  return h("div", {class: "storyteam"}, team.map(m => {
-    const s = byId.get(m.species), ds = s && DEX.ds_sprites[m.species], pic = s && (portrait(s));
-    return h("div", {class: "storymon"}, pic ? h("img", {class: pic.pixel ? "px" : null, src: pic.src, alt: ""}) : null,
-      h("b", {}, nameOf(m.species)), h("span", {class: "sub"}, " lv " + m.level + " · IV " + m.iv + " (HP " + storyHpIv(m.level) + ")" + (m.ability ? " · " + m.ability : "") +
-        (m.item ? " · @ " + m.item : "") + (m.nature ? " · " + m.nature : "")),
-      h("div", {class: "sub"}, m.moves.length ? m.moves.map((mv, i) => [i ? ", " : "", (m.own || []).some(o => norm(o) === norm(mv)) ? h("b", {title: "Chosen in the story team"}, mv) : mv])
-        : "no moves yet (comes when its moves are filled in)"));
-  }));
+// One Pokemon of a battle's team as a small set card, laid out like a set in Showdown's teambuilder (2026-11-29, Arvind on the
+// battle list: "sykt dårlig og utydelig ... ikke space efficient ... bare gjør det som showdown"): picture, name and level on
+// top, item, ability and nature under the name, the four moves in a 2x2 block edged with their type's colour (bold = chosen in
+// the story team). m = {species: an id or a name, level, ability, item, nature, evs, moves, own}.
+function battleSet(m) {
+  const s = byId.get(m.species) || speciesByName(m.species || ""), name = s ? s.data.name : m.species || "?";
+  const own = m.own || [], evs = m.evs ? STATS.filter(([k]) => m.evs[k]) : [];
+  return h("div", {class: "bset"},
+    h("div", {class: "bsetpic"}, monImg(s, m) || h("span", {class: "letter"}, (name || "?")[0])),
+    h("div", {class: "bsethead"}, h("b", {}, name), h("span", {class: "bsetlv"}, "Lv " + m.level)),
+    h("div", {class: "bsetinfo"}, [m.item ? "@ " + m.item : "", m.ability || "", m.nature || ""].filter(Boolean).join(" · ") || "\u2014",
+      evs.length ? h("div", {}, "EVs " + evs.map(([k]) => m.evs[k] + " " + SHORT_STAT[k]).join(" / ")) : null),
+    h("div", {class: "bsetmoves"}, [0, 1, 2, 3].map(j => {
+      const mv = (m.moves || [])[j];
+      if (!mv) return h("span", {class: "bmove none", title: "No move yet (comes when its moves are filled in)"}, "\u2014");
+      const info = moveInfo(mv), mine = own.some(o => norm(o) === norm(mv));
+      return h("span", {class: "bmove" + (mine ? " own" : ""), style: TYPE_COLORS[info.type] ? "border-left-color:" + TYPE_COLORS[info.type] : null,
+        title: [mv, info.type, info.category, info.power ? info.power + " power" : "", mine ? "chosen in the story team" : ""].filter(Boolean).join(" · ")}, mv);
+    })));
 }
+const battleSets = team => h("div", {class: "bsets"}, team.map(battleSet));
 // Every evolution line for the story team picker, worked out once: the last evolution, every stage's name and abilities, the
 // moves the line can learn (learnable walks back through the earlier stages), egg groups, the last stage's stats.
 let storyRowsCache = null;
@@ -6403,7 +6431,11 @@ function renderCharacterPage(c) {
         STORY_WHEN[w].options.map(([o, label]) => h("button", {type: "button", class: "small" + (o === storyView[w] ? " primary" : ""), "aria-pressed": String(o === storyView[w]),
           onclick: () => { storyView[w] = o; openCharacter(c, "team"); }}, label))))) : null;
     dragSlots(slots, story.lines.length, (from, to) => { storyEdit = null; saveStory(moveInList(story.lines, from, to)); });
-    const battles = h("div", {class: "scroll"}, h("table", {class: "balance"}, plan.map((b, i) => {
+    // Every battle is its own box (2026-11-29, Arvind: "det er ikke lett å se hvor hvilken kamp sitt lag starter og slutter ...
+    // bare gjør det som showdown"): a bar with the battle's number, level, size, side and IVs and, on the right, the team menu and
+    // Copy to TEAMS; under it the team as set cards side by side, as Showdown shows a team.
+    const sideWords = {with: "fights next to you", both: "against you, and next to you in another battle"};
+    const battles = h("div", {class: "battles"}, plan.map((b, i) => {
       const tid = (cl.slots || {})[i], t = (lib.teams || []).find(x => x.id === tid), gen = storyTeam(c, story, i);
       const pick = h("select", {"aria-label": "Team for battle " + (i + 1), onchange: ev => { const slots = Object.assign({}, cl.slots || {}); if (ev.target.value) slots[i] = ev.target.value; else delete slots[i]; saveClaim(cl.by, slots, cl.story); }},
         h("option", {value: ""}, "Auto: made from your story team"), myTeams.map(x => h("option", {value: x.id, selected: x.id === tid ? "" : null}, x.name)));
@@ -6425,14 +6457,19 @@ function renderCharacterPage(c) {
           view = "teams"; charOpen = ""; history.replaceState(null, "", location.pathname + location.search); render(); window.scrollTo(0, 0);
         } catch (err) { status.textContent = err.message; btn.disabled = false; }
       }}, "Copy to TEAMS") : null;
-      return h("tr", {}, h("td", {class: "num"}, "Battle " + (i + 1)),
-        h("td", {class: "sub"}, "up to lv " + b.lv + " · " + b.size + " Pokemon" + " · " + (b.side === "with" ? "fights next to you" : b.side === "both" ? "against you, and next to you in another battle" : "against you"),
-          b.note ? h("div", {class: "sub"}, h("b", {}, "Note: "), b.note) : null,
-          Number.isInteger(b.iv) ? h("div", {class: "sub"}, "IVs in the game: " + b.iv + " (HP from each Pokemon's level: 10 up to Lv. 40, 20 up to 79, then 31), whatever team you pick") : null),
-        h("td", {}, t ? spoilerTeam(t) : gen.length ? storyTeamView(gen) : h("span", {class: "sub"}, "add lines to your story team"),
-          h("details", {class: "spoiler"}, h("summary", {}, "The original team in Origin (spoiler)"), h("div", {class: "sub"}, b.original))),
-        h("td", {}, pick, copy));
-    })));
+      const levels = (t ? sharedMons(t) : gen).map(m => Number(m.level)).filter(Number.isInteger);
+      const hps = [...new Set((levels.length ? levels : [b.lv]).map(storyHpIv))].sort((x, y) => x - y);
+      return h("section", {class: "battle", "aria-label": "Battle " + (i + 1)},
+        h("div", {class: "battlehead"},
+          h("span", {class: "bnum"}, "BATTLE " + (i + 1)),
+          h("span", {class: "bfacts"}, "up to Lv " + b.lv + " · " + b.size + " Pokemon · " + (sideWords[b.side] || "against you") +
+            (Number.isInteger(b.iv) ? " · IVs " + b.iv + " (HP " + hps.join("/") + ")" : "")),
+          h("span", {class: "bpick"}, pick, copy)),
+        b.note ? h("div", {class: "bline sub"}, h("b", {}, "Note: "), b.note) : null,
+        t ? spoilerTeam(t) : gen.length ? battleSets(gen) : h("div", {class: "bline sub"}, "Add lines to your story team above."),
+        !t && gen.length && gen.length < b.size ? h("div", {class: "bline sub"}, "This battle has room for " + (b.size - gen.length) + " more: add lines to your story team.") : null,
+        h("details", {class: "spoiler bline"}, h("summary", {}, "The original team in Origin (spoiler)"), h("div", {class: "sub"}, b.original)));
+    }));
     main = h("div", {class: "charmain"},
       h("h3", {id: "char-team", style: "margin-top:0"}, npcHere ? (npcHere2 ? (npcHere.name || "NPC") + " and " + (npcHere2.name || "NPC") : npcHere.name || "The NPC") + "'s story team" : "Your story team"),
       h("div", {class: "sub"}, "Tap an empty slot to add an evolution line (by its last evolution), and tap a Pokemon to build its set as in TEAMS: how far it evolves, moves, ability, item, nature and EVs (or swap or remove it). Rank them by dragging, or with the arrows. No. 1 is your star: it is there from the first battle and is always the highest level. The team grows by itself: each battle gets as many Pokemon as the original, the top-ranked lines first, at the right stage for the level, with your set where it can have it and sensible moves for the rest. Levels and IVs are set by themselves, exactly as in the original game: low early, high late."),
@@ -6440,7 +6477,7 @@ function renderCharacterPage(c) {
         " (merged): it grows over the battles of " + (storyMates.length > 1 ? "all of them" : "both") + ", and a change here changes it there too.") : null,
       slots, viewBar, pickBox, setBox,
       h("h3", {}, "Every battle"),
-      h("div", {class: "sub"}, "Auto: the website makes each battle's team from your story team (how many Pokemon, levels, stages and moves). To change a battle's team, press Copy to TEAMS: the team opens in TEAMS and is used for that battle, and what you change there is saved here by itself. You can also pick one of your shared teams in the menu. The others only see your teams behind spoiler buttons."),
+      h("div", {class: "sub"}, "Auto: the website makes each battle's team from your story team (how many Pokemon, levels, stages and moves). To change a battle's team, press Copy to TEAMS: the team opens in TEAMS and is used for that battle, and what you change there is saved here by itself. You can also pick one of your shared teams in the menu. The others only see your teams behind spoiler buttons. IVs belong to the battle, as in the game, whatever team you pick: the battle's IV level for five stats, and HP from each Pokemon's level (10 up to Lv. 40, 20 up to 79, then 31)."),
       battles);
     // the open set stays open when the page is drawn again (after SAVE, or after picking another Pokemon for it)
     if (storyEdit && storyEdit.c === c.id && charTab === "team") { openSet.quiet = true; openSet(storyEdit.k, storyEdit.opt); openSet.quiet = false; }
