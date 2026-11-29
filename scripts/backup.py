@@ -108,15 +108,18 @@ def backup_git(target):
 
 
 def prune_raws(base, target):
-    """Raws of unpicked studio tries leave the website storage once they are here (2026-11-13: the free plan holds
-    1.1 GB and raws were 1.9 GB of 2.2). Sends every raw this backup holds with its size to the sprite-worker
-    function, which removes only those it allows (unpicked, older than a day) and finds here at the same size. Needs
-    the worker key (SIGMA_WORKER_KEY_FILE, as the sprite worker); without it nothing is removed."""
+    """Raws leave the website storage once they are here (2026-11-13 the unpicked ones: the free plan holds 1.1 GB
+    and raws were 1.9 GB of 2.2; since 2026-11-30 every raw, picked or not, Arvind: "trengs ikke på nettsiden
+    lenger"). Sends every raw this backup holds with its size to the sprite-worker function, which removes only
+    those raw_prune_candidates allows (older than a day, never a picture something shows) and finds here at the
+    same size. Needs the worker key (SIGMA_WORKER_KEY_FILE, as the sprite worker); without it nothing is removed."""
     key_file = Path(os.environ.get("SIGMA_WORKER_KEY_FILE", r"D:\LocalAI\sigma-worker\worker.key"))
     if not key_file.exists():
         return "raws not pruned (no worker key at %s)" % key_file
     files = target / "files"
-    have = {"/".join(p.relative_to(files).parts): p.stat().st_size for p in (files / "tries").rglob("*-raw.png")}
+    have = {"/".join(p.relative_to(files).parts): p.stat().st_size
+            for folder, pattern in (("tries", "*-raw.png"), ("candidates", "*-raw_*.png")) if (files / folder).exists()
+            for p in (files / folder).rglob(pattern)}        # a try's raw; an old sprite set's raw_front / raw_back
     removed = size = allowed = held = 0
     for _ in range(20):          # the website lists at most 1000 per call (2026-11-30: 1375 waited after two failed nights)
         body = urllib.parse.urlencode({"action": "prune_raws", "key": key_file.read_text(encoding="utf-8").strip(),

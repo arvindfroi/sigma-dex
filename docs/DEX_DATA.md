@@ -1010,14 +1010,18 @@ Everything is kept in three places:
    - `db\<date>\<table>.json.gz`: every table of the database, one folder per day on which something changed
      (`state.json` remembers what the last run saw).
    - `files\...`: every picture the database points to (uploads, Lost and found, studio tries), downloaded once.
-   - **Raw pictures of unpicked studio tries live only here** (since 2026-11-13). After downloading, the backup sends
-     the raws it holds with their sizes to the `sprite-worker` function (`prune_raws`, worker key from
-     `SIGMA_WORKER_KEY_FILE`, default `D:\LocalAI\sigma-worker\worker.key`), which removes from the website storage
-     every raw whose tries are all unpicked, have no follow-up try, were used by no job and finished more than a day
-     ago (`RAW_DAYS`, rule in `raw_prune_candidates`), and only if the backup holds it at the same size. The path
-     stays in `sprite_tries.raw`. Why: Supabase's free plan holds 1.1 GB, the bucket had reached 2.19 GB, 1.9 GB of
-     it raws (a front's raw ~1.4 MB, its sprite 2 KB), and the website never shows a raw. Picked raws stay on the
-     website.
+   - **Raw pictures live only here** (unpicked ones since 2026-11-13, every raw since 2026-11-30). A raw is the
+     image generator's own big picture a sprite was made from (a front's is 1280x1280, ~1.4 MB; its sprite 2 KB);
+     the website never shows one. After downloading, the backup sends the raws it holds with their sizes
+     (`tries/**/*-raw.png` and old sprite sets' `candidates/**/*-raw_front|raw_back.png`) to the `sprite-worker`
+     function (`prune_raws`, worker key from `SIGMA_WORKER_KEY_FILE`, default `D:\LocalAI\sigma-worker\worker.key`),
+     which removes from the website storage every raw that finished more than a day ago (`RAW_DAYS`, rule in
+     `raw_prune_candidates`; never a file that is also a picture something shows), and only if the backup holds it
+     at the same size. The website lists at most 1000 per call, so the backup calls until nothing more goes. The
+     paths stay in the tables. Why: Supabase's free plan holds 1.1 GB. 2026-11-13 the bucket was at 2.19 GB, 1.9 GB
+     of it raws; 2026-11-30 at 1.43 GB after two failed nights (the old rule ran into the statement timeout), 0.95
+     GB of it raws, and Arvind said the raws are not needed on the website at all ("vi kan ha de på legion ...
+     bare greit å ha"); what people see and edit are the finished sprites.
    - **Old unchosen tries of Pokemon with a saved set live only here** (since 2026-11-23; Arvind: "ta den du" when
      the bucket was at 1.34 GB). After the raws, the backup sends every studio file it holds (`prune_unchosen`), and
      the function removes every file of a try of a Pokemon with an approved set that finished more than 7 days ago
