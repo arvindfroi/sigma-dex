@@ -106,9 +106,18 @@ forms:
     types: [Grass, Steel]      # only if different
     abilities: {primary: Sharpness}                          # only if different
     base_stats: {defense: 85, speed: 30}                     # only the stats that differ
-    look: Its leaf is grey and shines like metal.            # what it looks like in this form
+    look: It is a small sprout with a grey steel leaf that shines like metal.   # what it looks like in this form
+    body_color: gray           # only if different (the icon palette follows it)
+    body_shape:                # only if different, e.g. a quadruped body
+    movement:                  # only if different, e.g. It floats in the air.
     notes:                     # anything else
 ```
+
+The sprite studio draws a form's back, icon and walking sprite from its own front and its `look`, `body_shape` and
+`movement` (empty = the normal form's). So `look` is the WHOLE description in this form, colours included, not only
+what changed: with an empty look the PC is told the form looks like the normal one (2026-11-30: Mega Monarkhan's backs and
+icons came out in Monarkhan's orange). On the website the form's EDIT shows the look starting as the normal form's
+text; what is left the same is saved empty and keeps following the normal form.
 
 Pictures of a form go on the Pokemon's own page (PICTURES), with the form's name in the caption. How a form works in
 the game (its own species slot, a form table, or code that switches it) is worked out from `how` when it is exported:

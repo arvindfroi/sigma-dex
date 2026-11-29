@@ -2274,7 +2274,8 @@ function formSpecies(base, i) {                          // a form dressed as a 
   const fm = base.data.forms[i], bd = base.data, design = Object.assign({}, bd.design || {});
   for (const key of ["look", "body_shape", "movement"]) if (filled(fm[key])) design[key] = fm[key];   // not "move": the game reads that as a battle move
   const s = {id: fm.sid, form: {base, index: i, fm}, pending: null,
-    data: Object.assign({}, bd, {name: bd.name + " " + fm.name, types: (fm.types || []).length ? fm.types : bd.types, design, forms: [], evolutions: []})};
+    data: Object.assign({}, bd, {name: bd.name + " " + fm.name, types: (fm.types || []).length ? fm.types : bd.types, design, forms: [], evolutions: []},
+      filled(fm.body_color) ? {body_color: fm.body_color} : {})};
   if (fm.base_stats && Object.keys(fm.base_stats).length) s.data.base_stats = Object.assign({}, bd.base_stats || {}, fm.base_stats);
   s.data.engine = Object.assign({}, bd.engine || {});
   if (filled(fm.anim_from)) s.data.engine.anim_from = fm.anim_from;   // its own battle animation pick, else its base's
@@ -2289,15 +2290,51 @@ function formSpecies(base, i) {                          // a form dressed as a 
   }
   return derive(s);
 }
+// A form's words about its body (30 Nov 2026, Arvind: "når man lager andre forms så kan man bytte beskrivelsen og fargen"): the
+// PC draws a form's back, icon and walking sprite from them, and an empty look used to send the BASE's look unseen (Mega
+// Monarkhan's backs came out in Monarkhan's orange). What is the same as the base's is saved empty, so it keeps following the base.
+function formWords(base, words) {
+  const bb = bodyOf(base), norm = v => String(v || "").replace(/\s+/g, " ").trim();
+  const keep = (v, b) => norm(v) && norm(v) !== norm(b) ? norm(v) : "";
+  return {look: keep(words.look, bb.look), body_shape: keep(words.body_shape, bb.shape), movement: keep(words.movement, bb.move)};
+}
+// The newest saved copy of a Pokemon, laid over the page's (30 Nov 2026). A form change saves the base's WHOLE forms list,
+// so a page opened earlier wiped newer form changes: Arvind's battle-animation pick on Mega Monarkhan, from a page loaded
+// before, undid the look saved 50 s earlier. Form saves now start from the newest saved list and change only their own form.
+async function freshBase(base) {
+  if (!DEX.web.url) return;
+  const rows = await dbRead("species_edits?select=id,data&kind=eq.species&species_id=eq." + encodeURIComponent(base.id) + "&id=gt." + DEX.web.cursor + "&order=id.desc&limit=1");
+  const row = rows && rows[0];
+  if (!row || !row.data || typeof row.data !== "object" || row.data.deleted) return;
+  const data = Object.assign({}, row.data, {dex: base.data.dex, assets: base.data.assets, engine: base.data.engine});   // as loadRecentEdits lays it over
+  delete data._base;
+  base.data = data; derive(base);
+}
 async function saveForms(base, forms) {                  // saves the base with a new forms list
   const data = clean(Object.assign(JSON.parse(JSON.stringify(base.data)), {forms}));
   if (DEX.web.url) await saveEdit("species", base.id, Object.assign({}, data, {_base: base.data}));
   if (!data.forms) data.forms = [];
   base.data = data; base.pending = {editor: me()}; derive(base);
 }
-async function saveFormFields(base, i, patch) {          // changes one form; what is empty is the same as the base
+async function saveFormFields(base, i, patch) {          // changes one form; what is empty is the same as the base. Returns its place.
+  const old = (base.data.forms || [])[i];
+  await freshBase(base);
   const forms = JSON.parse(JSON.stringify(base.data.forms || []));
-  forms[i] = clean(Object.assign({}, forms[i] || {}, patch));
+  let k = i;
+  if (old && old.sid) {                                  // found by its sprite id in the newest list
+    k = forms.findIndex(f => f && f.sid === old.sid);
+    if (k < 0) throw new Error("Someone else removed or renamed this form just now. Reload the page.");
+  } else if (!old) k = forms.length;                     // a new form goes last
+  forms[k] = clean(Object.assign({}, forms[k] || {}, patch));
+  await saveForms(base, forms);
+  return k;
+}
+async function removeForm(base, i) {
+  const sid = ((base.data.forms || [])[i] || {}).sid;
+  await freshBase(base);
+  const forms = JSON.parse(JSON.stringify(base.data.forms || []));
+  const k = sid ? forms.findIndex(f => f && f.sid === sid) : i;
+  if (k >= 0) forms.splice(k, 1);
   await saveForms(base, forms);
 }
 async function openForm(base, i, tab) {
@@ -2317,7 +2354,17 @@ function formDialog(base, i) {                           // add a form (i undefi
   const t1 = selectInput((fm.types || [])[0], DEX.types, "same as " + (bd.name || "the base")), t2 = selectInput((fm.types || [])[1], DEX.types, "none");
   const a1 = abilityInput((fm.abilities || {}).primary), a2 = abilityInput((fm.abilities || {}).secondary), ah = abilityInput((fm.abilities || {}).hidden);
   const st = Object.fromEntries(STATS.map(([k]) => [k, numberInput((fm.base_stats || {})[k], 1, 255)]));
-  const look = h("textarea", {rows: 3, maxlength: 420, placeholder: "What it looks like in this form, in a few plain sentences. Empty = like " + (bd.name || "the base") + "."}, fm.look || "");
+  const bb = bodyOf(base), same = "same as " + (bd.name || "the base");
+  const look = h("textarea", {rows: 4, maxlength: 420, placeholder: "What it looks like in this form, in a few plain sentences: It is a ..."}, filled(fm.look) ? fm.look : bb.look || "");
+  const color = selectInput(fm.body_color, DEX.lists.body_colors, same + (bd.body_color ? " (" + bd.body_color + ")" : ""));
+  const shape = selectInput(fm.body_shape, BODY_SHAPES, same + (bb.shape ? " (" + bb.shape + ")" : ""));
+  const move = textInput(fm.movement, {list: "list-moves-form", maxlength: 120, placeholder: bb.move ? same + ": " + bb.move : "e.g. It flies, flapping its wings."});
+  const looks = h("div", {},
+    h("h3", {style: "margin:12px 0 4px"}, "How it looks in this form"),
+    h("div", {class: "hint"}, "The PC draws this form's back, icon and walking sprite from its own front and these words. The look starts as " + (bd.name || "the base") +
+      "'s: change everything that is different in this form, colours too, or the sprites come out in " + (bd.name || "the base") + "'s colours."),
+    h("div", {class: "fields"}, field("What it looks like in this form", look, "wide"), field("Body colour", color), field("Body shape", shape), field("How it moves", move)),
+    h("datalist", {id: "list-moves-form"}, BODY_MOVES.map(m => h("option", {value: m}))));
   const battle = h("div", {},
     h("div", {class: "fields"}, field("Type", t1), field("Second type", t2), field("Ability", a1), field("Second ability", a2), field("Hidden ability", ah)),
     h("div", {class: "fields narrow"}, STATS.map(([k, label]) => field(label, st[k]))));
@@ -2329,27 +2376,26 @@ function formDialog(base, i) {                           // add a form (i undefi
     if (!n) { note.textContent = "Give the form a name first."; return; }
     if ((bd.forms || []).some((f, k) => k !== i && f && String(f.name || "").trim().toLowerCase() === n.toLowerCase())) { note.textContent = bd.name + " already has a form called " + n + "."; return; }
     const battleToo = changes.value === "battle", types = [t1.value, t2.value].filter((t, k, all) => t && all.indexOf(t) === k);
-    const patch = {name: n, changes: changes.value, how: readText(how), look: readText(look),
+    const patch = Object.assign({name: n, changes: changes.value, how: readText(how), body_color: color.value},
+      formWords(base, {look: look.value, body_shape: shape.value, movement: move.value}), {
       types: battleToo ? types : [], abilities: battleToo ? {primary: readText(a1), secondary: readText(a2), hidden: readText(ah)} : {},
-      base_stats: battleToo ? Object.fromEntries(STATS.map(([k]) => [k, readNumber(st[k])])) : {}};
+      base_stats: battleToo ? Object.fromEntries(STATS.map(([k]) => [k, readNumber(st[k])])) : {}});
     save.disabled = true; note.textContent = "Saving...";
     try {
-      const k = i === undefined ? (bd.forms || []).length : i;
       if (i === undefined) patch.sid = formSid(base, n);
-      await saveFormFields(base, k, patch);
+      const k = await saveFormFields(base, i === undefined ? (bd.forms || []).length : i, patch);
       closeDialog(); refreshLists(); render(); openForm(base, k, i === undefined ? "pictures" : "info");
     } catch (err) { note.textContent = err.message; save.disabled = false; }
   }}, i === undefined ? "ADD THE FORM" : "SAVE");
   const remove = i === undefined ? null : h("button", {type: "button", class: "small", onclick: ev => sure(ev.currentTarget, "Remove the form " + fm.name + "? Its sprites stay stored but are no longer used.", async () => {
-    const forms = JSON.parse(JSON.stringify(bd.forms || [])); forms.splice(i, 1);
-    try { await saveForms(base, forms); closeDialog(); render(); openDetail(base); } catch (err) { note.textContent = err.message; }
+    try { await removeForm(base, i); closeDialog(); render(); openDetail(base); } catch (err) { note.textContent = err.message; }
   })}, "Remove this form");
   showDialog(h("div", {class: "box", style: "max-width:640px"},
     h("h2", {}, i === undefined ? "A new form of " + bd.name : bd.name + " " + fm.name),
     h("div", {class: "hint"}, "A form has no dex number of its own: it lives on " + bd.name + "'s page and gets its own sprites. Leave empty what is the same as " + bd.name + "."),
     h("div", {class: "fields"}, field("Name of the form", name), field("What changes", changes), field("How and when it changes form", how, "wide")),
     battle,
-    h("div", {class: "fields"}, field("What it looks like in this form", look, "wide")),
+    looks,
     h("div", {class: "row", style: "margin-top:8px"}, save, h("button", {type: "button", onclick: () => { closeDialog(); i === undefined ? openDetail(base) : openForm(base, i, "info"); }}, "CANCEL"), remove),
     note));
 }
@@ -2365,7 +2411,8 @@ function formInfoPage(s, top) {                          // the INFO tab of a fo
     filled(fm.how) ? h("p", {}, h("b", {}, "How it changes: "), fm.how) : null,
     [ab.primary, ab.secondary, ab.hidden].some(filled) ? h("p", {}, h("b", {}, "Abilities: "), [ab.primary, ab.secondary, ab.hidden && ab.hidden + " (hidden)"].filter(filled).join(", ")) : null,
     stats ? [h("h2", {}, "Base stats"), statBars(s.data.base_stats || {}, s.bst), h("div", {class: "hint"}, "Its abilities and the damage it takes are under SKILLS.")] : null,
-    filled(fm.look) ? h("p", {}, h("b", {}, "Looks: "), fm.look) : null,
+    filled(fm.look) ? h("p", {}, h("b", {}, "Looks: "), fm.look) : h("p", {class: "troom"}, "No look of its own yet: its sprites are told it looks like " + base.data.name + ". Change it with EDIT at the top."),
+    [["Body colour", fm.body_color], ["Body shape", fm.body_shape], ["How it moves", fm.movement]].filter(([, v]) => filled(v)).map(([k, v]) => h("p", {}, h("b", {}, k + ": "), v)),
     h("p", {class: "sub"}, "Make its sprites under SPRITES, its shiny under SHINY and its cry under CRY. Its pictures go under ART; the sprite studio can also draw from " + base.data.name + "'s pictures."));
 }
 function formChips(base, current) {                      // the base and its forms as buttons, to switch between them
@@ -4043,9 +4090,11 @@ function spriteStudio(s, startStep) {
   function bodyBox(open) {
     const b = bodyOf(s), box = h("div", {class: "bodybox"});
     function line() {
-      const parts = [b.shape || null, b.move || null, b.look ? "look written" : null].filter(Boolean);
+      const borrowed = s.form && !filled(s.form.fm.look) && b.look ? s.form.base.data.name : "";
+      const parts = [b.shape || null, b.move || null, b.look ? (borrowed ? borrowed + "'s look" : "look written") : null].filter(Boolean);
       box.replaceChildren(h("span", {class: "pixfont"}, "ABOUT ITS BODY: "), parts.length ? parts.join(" · ") : h("span", {class: "empty"}, "not written yet"),
-        " ", h("button", {type: "button", class: "link", onclick: form}, parts.length ? "change" : "write it"));
+        " ", h("button", {type: "button", class: "link", onclick: form}, parts.length ? "change" : "write it"),
+        ...(borrowed ? [h("div", {class: "troom"}, "This form has no look of its own, so the PC is told it looks like " + borrowed + ". Write this form's look if its colours or parts differ.")] : []));
     }
     function form() {
       const shape = selectInput(b.shape, BODY_SHAPES, "not chosen"), move = textInput(b.move, {list: "list-moves-body", maxlength: 120, placeholder: "e.g. It walks on four legs."});
@@ -4056,7 +4105,11 @@ function spriteStudio(s, startStep) {
         const data = clean(Object.assign(JSON.parse(JSON.stringify(s.data)), {design}));
         save.disabled = true; note.textContent = "Saving...";
         try {
-          if (s.form) await saveFormFields(s.form.base, s.form.index, {body_shape: readText(shape), movement: readText(move), look: readText(look)});   // a form keeps its own words
+          if (s.form) {                                    // a form keeps its own words (only what differs from its base)
+            const own = formWords(s.form.base, {look: look.value, body_shape: shape.value, movement: move.value});
+            s.form.index = await saveFormFields(s.form.base, s.form.index, own);
+            s.form.fm = s.form.base.data.forms[s.form.index];
+          }
           else if (DEX.web.url) await saveEdit("species", s.id, Object.assign({}, data, {_base: s.data}));
           s.data = data; s.pending = {editor: me()}; Object.assign(b, bodyOf(s)); line();
         } catch (err) { note.textContent = err.message; save.disabled = false; }
@@ -4862,7 +4915,8 @@ function animChooser(s, opts) {
     sel.disabled = true; note.textContent = "Saving...";
     try {
       if (form) {
-        await saveFormFields(form.base, form.index, {anim_from: sel.value});   // empty = the same as its base again
+        form.index = await saveFormFields(form.base, form.index, {anim_from: sel.value});   // empty = the same as its base again
+        form.fm = form.base.data.forms[form.index];
         s.data.engine = Object.assign({}, form.base.data.engine || {});
         if (sel.value) s.data.engine.anim_from = sel.value;
         s.pending = {editor: me()}; note.textContent = "Saved.";

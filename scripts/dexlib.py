@@ -184,7 +184,7 @@ def render_species(data):
     forms = [f for f in listing(data.get("forms")) if isinstance(f, dict)]
     if forms:
         put(0, "forms")
-        order = ("name", "changes", "how", "types", "abilities", "base_stats", "look", "notes")
+        order = ("name", "changes", "how", "types", "abilities", "base_stats", "look", "body_color", "body_shape", "movement", "notes")
         for form in forms:
             keys = [k for k in order if form.get(k) not in (None, "", [], {})] + [k for k in form if k not in order and form[k] not in (None, "", [], {})]
             for i, key in enumerate(keys):

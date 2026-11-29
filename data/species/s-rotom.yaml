@@ -61,24 +61,24 @@ forms:
     types: [Electric, Poison]
     base_stats: {hp: 50, attack: 65, defense: 107, sp_attack: 105, sp_defense: 107, speed: 86}
     look: a floating black head surronded by energy
+    body_shape: only a head
+    movement: It floats in the air.
     sid: rotom-vape
     credits: {designer: BUST}
     ev_yield: {defense: 1, sp_attack: 1, sp_defense: 1}
-    movement: It floats in the air.
     anim_from: Rotom
-    body_shape: only a head
   - name: Rot.Fight
     changes: battle
     how: "Rotom enters this appliance in Rotom's Room (Silph Co.)."
     types: [Electric, Fighting]
     base_stats: {hp: 50, attack: 65, defense: 107, sp_attack: 105, sp_defense: 107, speed: 86}
     look: "a floating black head surronded by \nenergy"
+    body_shape: only a head
+    movement: It floats in the air.
     sid: rot-fight
     ev_yield: {defense: 1, sp_attack: 1, sp_defense: 1}
     learnset: {tm_hm: [Explosion]}
-    movement: It floats in the air.
     anim_from: Rotom
-    body_shape: only a head
   - name: Rot.Fairy
     changes: battle
     how: "Rotom enters this appliance in Rotom's Room (Silph Co.)."
@@ -93,10 +93,10 @@ forms:
     types: [Electric, Normal]
     base_stats: {hp: 50, attack: 65, defense: 107, sp_attack: 105, sp_defense: 107, speed: 86}
     look: a floating black head surronded by energy
+    body_shape: only a head
+    movement: It floats in the air.
     sid: rot-normal
     ev_yield: {defense: 1, sp_attack: 1, sp_defense: 1}
-    movement: It floats in the air.
-    body_shape: only a head
 
 # --- Moves ---
 learnset:

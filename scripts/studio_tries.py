@@ -126,7 +126,8 @@ BACK_BOX = {"h": [0.6691373462851647, -0.1684466714078896, 34.8848780435225], "w
 # ---------- the Pokemon's words (as the LoRAs were trained: type, stage, height)
 def species_data(species_id):
     """A Pokemon's data by its sprite id. A form (2026-11-25) has no entry of its own: it lives in its base's forms list with
-    its sprite id in fm["sid"], so it gets the base's data with what the form changes (types, stats, look, body_shape, movement)."""
+    its sprite id in fm["sid"], so it gets the base's data with what the form changes (types, stats, body colour, look,
+    body_shape, movement)."""
     species = {sid: d for sid, _, d in dexlib.load_species()[0]}
     if species_id in species:
         return species[species_id], species
@@ -138,6 +139,8 @@ def species_data(species_id):
                     out["types"] = fm["types"]
                 if fm.get("base_stats"):
                     out["base_stats"] = dict(d.get("base_stats") or {}, **fm["base_stats"])
+                if fm.get("body_color"):                         # its own body colour (2026-11-30): the icon palette follows it
+                    out["body_color"] = fm["body_color"]
                 design = dict(d.get("design") or {})
                 for key in ("look", "body_shape", "movement"):      # not "move": the game build reads that as a battle move
                     if fm.get(key):
