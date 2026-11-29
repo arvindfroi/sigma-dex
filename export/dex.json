@@ -2305,9 +2305,11 @@
             "sp_defense": 82,
             "speed": 167
           },
-          "look": "It is a slender, bat-like dragon with crimson-magenta skin. A crown of pale icy-blue fire floats above its head and a fluffy ruff of icy-blue fire covers its chest. Its two big wings have crimson arms and pale icy-blue membranes. Its long thin tail ends in a trail of icy-blue fire. Every flame is pale blue with a glowing light-blue edge. It has icy-blue fangs and two clawed legs.",
+          "look": "It is a slender, bat-like dragon with crimson-magenta skin. A crown of pale icy-blue fire floats above its head and a fluffy ruff of icy-blue fire covers its chest. Its two big wings have crimson arms and pale icy-blue membranes. Its long thin tail ends in a trail of icy-blue fire. Every flame is pale blue with a glowing light-blue edge. It has icy-blue fangs and two clawed legs. its eyes are covered by fire",
+          "body_shape": "a body with one pair of wings",
+          "movement": "It flies, flapping its wings.",
           "sid": "blazterra-form-mega-monarkhan",
-          "anim_from": "Moltres"
+          "anim_from": "Aerodactyl"
         }
       ],
       "learnset": {
