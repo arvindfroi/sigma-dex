@@ -640,6 +640,15 @@ scene that never starts. Fixed. Other things a claimer should know:
   (trainer 266, file 883); after the story he battles you at home (single or double, trainer 228) or together with
   Steven. 65 text boxes, 1190 words. Ruby (20 lines) and Sapphire (8) are children with no Pokemon and no battles;
   Birch (20 lines, also on Route 12 in Kanto where he gives Torchic) never battles either, so none of them is on the page.
+- **Steven's Lv 96 battle is two teams (2026-11-29, Arvind: "dele kamp 1 opp fra kamp 2 og 3 siden de henger sammen").**
+  In Origin one record (trainer 490) is both his partner team on the Indigo Plateau (file 815 @2885, you + Steven
+  against Will + Karen) and his team against you at Norman's house after the story (file 888: alone @2149 single and
+  @2209 double, with Norman @2343 and @2524). On the page, Trainer Y's battle 8 is now the partner battle and battle 9
+  the after-story one, so he counts 9 battles. For the game: the partner battle gets a new trainer record (all 1024 are
+  taken, but 13 are named by no script or map figure: 86, 260, 440, 488, 609, 706-711, 760, 947; check the one we pick
+  in the game) and file 815's multi_battle points at it; the Goldenrod battles keep 490. File 816 (the League gate,
+  map 300) also calls 490, but that is HGSS's old rival scene (starter choice picks 489, 490 or 491, all now other
+  people) and every path that would start it ends, and Origin's walkthrough doesn't have it, so it is not a Steven battle.
 - **Scan for missed characters (2026-11-28, after Norman).** Every named trainer record not on the page, joined to the
   story speakers. Not on the page yet, all with battles: the Kimono sisters (Satsuki has the most lines but never battles;
   Sakura #801 and Tamao #551/#750 do; their dance summons Lugia, our Gravriel), Molly (Ruins of Alph; you and Crystal

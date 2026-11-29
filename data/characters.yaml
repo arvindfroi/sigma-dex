@@ -42,6 +42,11 @@
 # Counted: the 2-on-2 Goldenrod Gym battle next to the gym leader (trainer 266) and his own team after the story
 # (trainer 228: single, double, or the double next to Trainer Y). His Indigo Conference matches are cutscenes.
 # Norman shows as Mixed (Arvind 2026-11-28: types only where the game needs one; his team is all Normal, but no rule asks for it).
+# Trainer Y's Lv 96 battle split in two on 2026-11-29 (Arvind: "dele kamp 1 opp fra kamp 2 og 3"). Trainer 490 was used
+# as the partner on the Indigo Plateau (file 815, multi_battle 490 867 1021) and against you at Norman's house (file 888:
+# alone 2149/2209, with Norman 2343/2524). Team 8 = the partner battle and needs a new trainer record at export (13
+# records look unused, e.g. 86, 440, 947); team 9 = the after-story battles, which keep 490. File 816's League-gate
+# battle with 490 is HGSS's old rival scene (starter picks 489/490/491); every path that starts it now ends, so not counted.
 # Story characters (group 'Story character', ids story-1..story-8) added 2026-11-28 (Arvind: "du kan legge de til på men marker
 # 0 battles litt tydelig da"): big roles in the story that never battle. battles: 0, no levels, no teams, no type; the page shows
 # a red 0 BATTLES badge and no TEAMS tab. The real names are in docs/STORY.md (code names).
@@ -383,8 +388,8 @@
   type: Mixed
   place: you meet them again and again
   code: Trainer Y
-  battles: 8
-  levels: [12, 15, 20, 35, 42, 65, 83, 96]
+  battles: 9
+  levels: [12, 15, 20, 35, 42, 65, 83, 96, 96]
   dialogue: {story: 229, battle: 14, words: 2911}
   teams:
   - {lv: 12, size: 3, side: against, original: 'Beldum 12, Baltoy 11, Aron 12', iv: 6}
@@ -394,7 +399,8 @@
   - {lv: 42, size: 6, side: with, original: 'Metang 42, Aggron 42, Claydol 40, Armaldo 40, Cradily 40, Skarmory 40', iv: 18}
   - {lv: 65, size: 6, side: against, note: 'Easy to miss in Origin: they wait in Fuchsia City after the Soul Badge and leave for good when Team Rocket takes over Saffron (a known bug), so the battle only happens if the player goes there before Pokémon Tower.', original: 'Metagross 55, Aggron 54, Claydol 53, Armaldo 65, Cradily 54, Skarmory 53', iv: 24}
   - {lv: 83, size: 6, side: against, original: 'Skarmory 82, Aggron 83, Claydol 82, Armaldo 82, Cradily 83, Metagross 83', iv: 24}
-  - {lv: 96, size: 6, side: both, note: 'Next to you near the end of the story, against you after it.', original: 'Metagross 96, Skarmory 95, Aggron 96, Claydol 95, Cradily 96, Armaldo 95', iv: 30}
+  - {lv: 96, size: 6, side: with, note: 'Next to you near the end of the story: the two of you against two villains in a double battle.', original: 'Metagross 96, Skarmory 95, Aggron 96, Claydol 95, Cradily 96, Armaldo 95', iv: 30}
+  - {lv: 96, size: 6, side: against, note: 'After the story, in Goldenrod: alone (the player picks a single or a double battle), or in a double battle together with another important trainer.', original: 'Metagross 96, Skarmory 95, Aggron 96, Claydol 95, Cradily 96, Armaldo 95', iv: 30}
 - id: trainer-z
   group: Important trainer
   type: Mixed
