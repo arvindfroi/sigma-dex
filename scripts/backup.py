@@ -117,17 +117,24 @@ def prune_raws(base, target):
         return "raws not pruned (no worker key at %s)" % key_file
     files = target / "files"
     have = {"/".join(p.relative_to(files).parts): p.stat().st_size for p in (files / "tries").rglob("*-raw.png")}
-    body = urllib.parse.urlencode({"action": "prune_raws", "key": key_file.read_text(encoding="utf-8").strip(),
-                                   "have": json.dumps(have)}).encode()
-    request = urllib.request.Request(base + "/functions/v1/sprite-worker", body,
-                                     {"Content-Type": "application/x-www-form-urlencoded", "User-Agent": "sigma-dex-backup"})
-    try:
-        with urllib.request.urlopen(request, timeout=300) as response:
-            result = json.loads(response.read())
-    except urllib.error.HTTPError as error:
-        raise RuntimeError("the website said %s: %s" % (error.code, error.read()[:200].decode("utf-8", "replace")))
-    return "raws moved off the website storage: %d (%.0f MB; %d allowed, %d held here)" % (
-        result.get("removed", 0), result.get("bytes", 0) / 1024 ** 2, result.get("allowed", 0), result.get("backed_up", 0))
+    removed = size = allowed = held = 0
+    for _ in range(20):          # the website lists at most 1000 per call (2026-11-30: 1375 waited after two failed nights)
+        body = urllib.parse.urlencode({"action": "prune_raws", "key": key_file.read_text(encoding="utf-8").strip(),
+                                       "have": json.dumps(have)}).encode()
+        request = urllib.request.Request(base + "/functions/v1/sprite-worker", body,
+                                         {"Content-Type": "application/x-www-form-urlencoded", "User-Agent": "sigma-dex-backup"})
+        try:
+            with urllib.request.urlopen(request, timeout=300) as response:
+                result = json.loads(response.read())
+        except urllib.error.HTTPError as error:
+            raise RuntimeError("the website said %s: %s" % (error.code, error.read()[:200].decode("utf-8", "replace")))
+        removed += result.get("removed", 0)
+        size += result.get("bytes", 0)
+        allowed += result.get("allowed", 0) if not allowed else 0      # the first call's count is the night's total
+        held += result.get("backed_up", 0)
+        if not result.get("removed"):
+            break
+    return "raws moved off the website storage: %d (%.0f MB; %d allowed, %d held here)" % (removed, size / 1024 ** 2, allowed, held)
 
 
 def prune_unchosen(base, target):
