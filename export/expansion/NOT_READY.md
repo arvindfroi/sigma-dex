@@ -71,8 +71,8 @@ A Pokemon is exported once it has base stats, a valid type, an ability and a lev
 - **Leo** needs: an ability that exists in the game, a level-up move that exists in the game
 - **Leorime** needs: an ability that exists in the game
 - **Leothrax** needs: an ability that exists in the game
-- **Big musi** needs: base stats, an ability that exists in the game, a level-up move that exists in the game
-- **Turtling** needs: an ability that exists in the game, a level-up move that exists in the game
+- **Big musi** needs: a level-up move that exists in the game
+- **Turtling** needs: an ability that exists in the game
 - **Ghurtle** needs: an ability that exists in the game
 - **Ghortoise** needs: an ability that exists in the game
 - **Wild Claws** needs: a level-up move that exists in the game

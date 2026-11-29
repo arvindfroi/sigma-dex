@@ -20,16 +20,6 @@ abilities:
   effect: This ability activates 3 turn after the pokemon has been on the field continuously. When conditions
     are met they get +2 priority on all moves
   designer: Arvind
-- id: bringer-of-light
-  name: Bringer of light
-  description: Brings forth harsh sunlight, disallows further weatherchange
-  effect: 'At the start of battle, pops immediately before any moves can be made.
-
-    Works in doubles, and powers up its own moves with celestial energy (plus 20 dmg).
-
-
-    Disallows any further change in weather condition for the rest of the battle.'
-  similar_to: Drought
 - id: catch-master
   name: Catch Master
   description: Weakens wild Pokémon's resistance to Poké Balls

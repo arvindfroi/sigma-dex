@@ -16,9 +16,9 @@ A Pokemon is complete when every item below is filled in. What each field means:
 | Dex page | height | 182 / 222 |
 | Dex page | weight | 182 / 222 |
 | Dex page | body color | 179 / 222 |
-| Stats | base stats | 202 / 222 |
-| Stats | ability | 204 / 222 |
-| Stats | EV yield | 195 / 222 |
+| Stats | base stats | 203 / 222 |
+| Stats | ability | 205 / 222 |
+| Stats | EV yield | 196 / 222 |
 | Stats | catch rate | 178 / 222 |
 | Stats | base exp | 177 / 222 |
 | Stats | growth rate | 178 / 222 |
@@ -26,8 +26,8 @@ A Pokemon is complete when every item below is filled in. What each field means:
 | Breeding | gender | 178 / 222 |
 | Breeding | egg groups | 178 / 222 |
 | Breeding | egg cycles | 177 / 222 |
-| Moves | level-up moves | 189 / 222 |
-| Moves | TM/HM moves | 183 / 222 |
+| Moves | level-up moves | 190 / 222 |
+| Moves | TM/HM moves | 184 / 222 |
 | Location | encounters | 2 / 222 |
 | Design | concept | 46 / 222 |
 | Art | concept art | 217 / 222 |
@@ -1437,22 +1437,21 @@ DS sprites for Origin HeartGold (approved in the sprite studio, not counted in t
 - **Design:** concept
 - **Art:** front sprite, front animation frame, back sprite, icon, footprint, shiny palette
 
-### #194 [Big musi](data/species/big-musi.yaml) - 10%
+### #194 [Big musi](data/species/big-musi.yaml) - 21%
 
 - **Dex page:** category, description, height, weight, body color
-- **Stats:** base stats, ability, EV yield, catch rate, base exp, growth rate, base friendship
+- **Stats:** catch rate, base exp, growth rate, base friendship
 - **Breeding:** gender, egg groups, egg cycles
 - **Moves:** level-up moves, TM/HM moves
 - **Location:** encounters
 - **Design:** concept
 - **Art:** front sprite, front animation frame, back sprite, icon, footprint, shiny palette, cry
 
-### #195 [Turtling](data/species/ghurtling.yaml) - 24%
+### #195 [Turtling](data/species/ghurtling.yaml) - 31%
 
 - **Dex page:** category, description, height, weight, body color
 - **Stats:** catch rate, base exp, growth rate, base friendship
 - **Breeding:** gender, egg groups, egg cycles
-- **Moves:** level-up moves, TM/HM moves
 - **Location:** encounters
 - **Design:** concept
 - **Art:** front sprite, front animation frame, back sprite, icon, footprint, cry

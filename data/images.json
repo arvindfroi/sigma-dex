@@ -7455,13 +7455,6 @@
     "editor": "Arvind"
   },
   {
-    "id": 2523,
-    "species": "mcskiirtle",
-    "file": "assets/concept-art/mcskiirtle/2523.png",
-    "caption": "[ds-back] sprite #491",
-    "editor": "Arvind"
-  },
-  {
     "id": 2524,
     "species": "mcskiirtle",
     "file": "assets/concept-art/mcskiirtle/2524.png",
@@ -9482,13 +9475,6 @@
     "species": "parahaunt",
     "file": "assets/concept-art/parahaunt/3651.png",
     "caption": "[ds-front2] sprite #739",
-    "editor": "Arvind"
-  },
-  {
-    "id": 3662,
-    "species": "mcskiirtle",
-    "file": "assets/concept-art/mcskiirtle/3662.png",
-    "caption": "[ds-back2] sprite #706",
     "editor": "Arvind"
   },
   {
@@ -12647,5 +12633,19 @@
     "file": "assets/concept-art/ghurtling/6266.png",
     "caption": "[ds-icon] sprite #1158",
     "editor": "Ludvig"
+  },
+  {
+    "id": 6271,
+    "species": "mcskiirtle",
+    "file": "assets/concept-art/mcskiirtle/6271.png",
+    "caption": "[ds-back] sprite #1159",
+    "editor": "Arvind"
+  },
+  {
+    "id": 6275,
+    "species": "mcskiirtle",
+    "file": "assets/concept-art/mcskiirtle/6275.png",
+    "caption": "[ds-back2] sprite #1159",
+    "editor": "Arvind"
   }
 ]
