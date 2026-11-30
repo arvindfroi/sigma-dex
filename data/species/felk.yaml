@@ -121,15 +121,15 @@ design:
     weight: 65
     body color: 90
     catch rate: 90
-    base exp: 85
+    base exp: 55
     growth rate: 90
-    base friendship: 54
+    base friendship: 50
     gender: 75
     egg groups: 90
     egg cycles: 90
-    level-up moves: 64
-    "TM/HM moves": 69
-    tutor moves: 59
+    level-up moves: 61
+    "TM/HM moves": 66
+    tutor moves: 56
   body_shape: a quadruped body # for the sprite studio, e.g. a quadruped body (docs/ART.md#the-sprite-studio)
   movement: It walks on four legs. # e.g. It walks on four legs. / It floats in the air.
   look: "It is a deer-like creature with a cream face and legs, a shaggy brown and cream mane, one blue eye and black hooves with brown leaf-like tufts above them. It has large pale antlers topped with green leaf shapes with golden rings floating around them, and a big wing of green, cream and brown leaf-feathers on its back."

@@ -107,16 +107,16 @@ design:
     body shape: 80
     look: 80
     movement: 80
-    level-up moves: 65
-    "TM/HM moves": 70
-    tutor moves: 60
-    egg moves: 60
+    level-up moves: 62
+    "TM/HM moves": 67
+    tutor moves: 57
+    egg moves: 57
     body color: 80
     catch rate: 60
     base exp: 85
-    growth rate: 61
+    growth rate: 60
     base friendship: 90
-    gender: 54
+    gender: 53
     egg groups: 72
     egg cycles: 65
   body_shape: an upright body on two legs without a tail

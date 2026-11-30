@@ -136,9 +136,9 @@ design:
     body color: 80
     catch rate: 60
     base exp: 85
-    growth rate: 61
+    growth rate: 60
     base friendship: 90
-    gender: 54
+    gender: 53
     egg groups: 72
     egg cycles: 65
   body_shape: a quadruped body # for the sprite studio, e.g. a quadruped body (docs/ART.md#the-sprite-studio)

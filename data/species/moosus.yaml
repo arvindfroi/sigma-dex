@@ -117,11 +117,11 @@ design:
     body shape: 80
     look: 80
     movement: 80
-    level-up moves: 63
-    "TM/HM moves": 68
-    tutor moves: 58
+    level-up moves: 59
+    "TM/HM moves": 64
+    tutor moves: 54
     body color: 80
-    EV yield: 55
+    EV yield: 85
     catch rate: 90
     base exp: 55
     growth rate: 90

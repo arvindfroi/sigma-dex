@@ -114,18 +114,18 @@ design:
     body shape: 80
     look: 80
     movement: 80
-    level-up moves: 61
-    "TM/HM moves": 66
-    tutor moves: 56
-    egg moves: 56
+    level-up moves: 60
+    "TM/HM moves": 65
+    tutor moves: 55
+    egg moves: 55
     body color: 80
     EV yield: 85
     catch rate: 60
     base exp: 85
-    growth rate: 59
+    growth rate: 55
     base friendship: 90
-    gender: 56
-    egg groups: 51
+    gender: 55
+    egg groups: 55
     egg cycles: 65
     height: 65
     weight: 65

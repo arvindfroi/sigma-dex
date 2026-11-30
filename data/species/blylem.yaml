@@ -129,8 +129,8 @@ design:
     base exp: 85
     growth rate: 60
     base friendship: 90
-    gender: 66
-    egg groups: 50
+    gender: 65
+    egg groups: 49
     egg cycles: 65
   body_shape: an upright body on two legs without a tail
   movement: It walks upright on two legs.

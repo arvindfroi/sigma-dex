@@ -122,10 +122,10 @@ design:
     egg moves: 49
     body color: 80
     catch rate: 60
-    base exp: 55
-    growth rate: 54
+    base exp: 85
+    growth rate: 56
     base friendship: 90
-    gender: 58
+    gender: 59
     egg groups: 46
     egg cycles: 65
   body_shape: an upright body on two legs without a tail

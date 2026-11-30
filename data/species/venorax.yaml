@@ -129,14 +129,14 @@ design:
                      base friendship, gender, egg groups, egg cycles]
   claude_sure:             # how sure Claude is about each field it filled in, 0-100 (docs/DEX_DATA.md#letting-claude-fill-in-a-pokemon)
     height: 55
-    weight: 45
+    weight: 55
     body color: 90
     catch rate: 60
     base exp: 85
-    growth rate: 57
+    growth rate: 62
     base friendship: 90
-    gender: 56
-    egg groups: 44
+    gender: 55
+    egg groups: 55
     egg cycles: 65
   body_shape:            # for the sprite studio, e.g. a quadruped body (docs/ART.md#the-sprite-studio)
   movement:              # e.g. It walks on four legs. / It floats in the air.

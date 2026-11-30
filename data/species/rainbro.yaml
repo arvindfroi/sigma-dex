@@ -6,7 +6,7 @@ credits:
   designer: Arvind       # who came up with it (Discord name)
   artist: Arvind         # who drew the concept art
 
-types: []                # 1 or 2 types, e.g. [Grass, Steel]
+types: [Normal]          # 1 or 2 types, e.g. [Grass, Steel]
 
 # --- Pokedex page ---
 category:                # e.g. Seed  (shown in game as "Seed Pokemon"), max 12 characters
@@ -111,20 +111,20 @@ design:
     body shape: 80
     look: 80
     movement: 80
-    level-up moves: 51
-    "TM/HM moves": 56
-    tutor moves: 46
+    level-up moves: 56
+    "TM/HM moves": 61
+    tutor moves: 51
     body color: 90
     EV yield: 85
-    catch rate: 60
+    catch rate: 55
     base exp: 85
-    growth rate: 57
+    growth rate: 47
     base friendship: 90
-    gender: 66
-    egg groups: 56
+    gender: 69
+    egg groups: 68
     egg cycles: 65
     height: 45
-    weight: 35
+    weight: 55
   body_shape: an upright body on two legs without a tail
   movement: It walks upright on two legs.
   look: "It is a small creature with a pointed leaf-shaped head and a body that fades from green and blue through yellow and orange to pink and purple like a rainbow. It has black dot eyes, white cheeks, a smile, white fluffy arms crossed in front and white feet."

@@ -126,13 +126,13 @@ design:
     body shape: 80
     look: 80
     movement: 80
-    level-up moves: 57
-    "TM/HM moves": 62
-    tutor moves: 52
+    level-up moves: 58
+    "TM/HM moves": 63
+    tutor moves: 53
     body color: 80
     catch rate: 60
     base exp: 55
-    growth rate: 60
+    growth rate: 61
     base friendship: 90
     gender: 77
     egg groups: 41
