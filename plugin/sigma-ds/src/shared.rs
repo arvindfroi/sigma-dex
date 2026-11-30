@@ -18,8 +18,10 @@ pub struct Handle {
     pub log: Mutex<Vec<(f64, u8)>>,
     pub log_count: AtomicU64,
     pub voices: AtomicUsize,
-    /// which track of the confirmed song this is: (song index, track index, offset in ticks), or none
-    pub assigned: Mutex<Option<(usize, usize, i64)>>,
+    /// which track of the confirmed song this is (or the whole song), or none
+    pub assigned: Mutex<Option<Assign>>,
+    /// how many of the song's tracks this instance plays (1, or more for a whole song on one DAW track)
+    pub tracks_played: AtomicUsize,
     /// what the instance keeps in the DAW project (written here, saved with the project)
     pub saved: Arc<parking_lot::RwLock<Saved>>,
     /// a sound picked by hand: bank << 16 | program, u32::MAX = none
@@ -34,6 +36,178 @@ impl Handle {
         let v = self.manual.load(Ordering::Relaxed);
         (v != u32::MAX).then(|| ((v >> 16) as u16, (v & 0xFFFF) as u16))
     }
+}
+
+/// What an instance plays of the confirmed song: one track, or every track (a whole song's MIDI on one DAW track,
+/// each note then played with the sound of the track it belongs to).
+#[derive(Clone)]
+pub struct Assign {
+    pub song: usize,
+    pub track: Option<usize>,
+    pub offset: i64,
+    /// for a whole song: where each (tick, key) of the song is
+    pub map: Option<Arc<SongMap>>,
+    /// for a whole song: the producer's changed notes (song tick, key) -> the track of the game note they replace
+    pub edits: Option<Arc<HashMap<(i64, u8), u8>>>,
+}
+
+impl Assign {
+    /// the same assignment as far as the audio thread cares (same maps too)
+    pub fn same(&self, o: &Assign) -> bool {
+        self.song == o.song
+            && self.track == o.track
+            && self.offset == o.offset
+            && match (&self.edits, &o.edits) {
+                (Some(a), Some(b)) => Arc::ptr_eq(a, b),
+                (None, None) => true,
+                _ => false,
+            }
+    }
+}
+
+/// The producer's changed notes in a whole song: each note heard that the game song doesn't have is paired with a
+/// game note near it that was NOT heard (the note it replaced: moved up/down or in time), cheapest pairs first; it
+/// then plays with that note's track. (After one play-through every changed note knows its track.)
+pub fn edit_map(d: &Data, song: usize, map: &SongMap, heard: &[(i64, u8)]) -> HashMap<(i64, u8), u8> {
+    let heard_set: HashSet<(i64, u8)> = heard.iter().copied().collect();
+    let in_song = |t: i64, k: u8| (-3..=3).any(|dt| t + dt >= 0 && map.at.contains_key(&((t + dt) as u32, k)));
+    let was_heard = |t: i64, k: u8| (-3..=3).any(|dt| heard_set.contains(&(t + dt, k)));
+    let sg = &d.songs[song];
+    let mut pairs: Vec<(u32, (i64, u8), (usize, usize))> = Vec::new();
+    for &(t, k) in heard {
+        if in_song(t, k) {
+            continue;
+        }
+        for (ti, tr) in sg.tracks.iter().enumerate() {
+            let lo = tr.notes.partition_point(|n| (n.tick as i64) < t - 96);
+            for (ni, n) in tr.notes[lo..].iter().enumerate().take_while(|(_, n)| (n.tick as i64) <= t + 96) {
+                if was_heard(n.tick as i64, n.key) {
+                    continue;
+                }
+                // a semitone costs like a 32nd note: changed notes are mostly moved in pitch, not in time
+                let cost = (n.key as i64 - k as i64).unsigned_abs() as u32 * 6 + (n.tick as i64 - t).unsigned_abs() as u32;
+                pairs.push((cost, (t, k), (ti, lo + ni)));
+            }
+        }
+    }
+    pairs.sort();
+    let mut out = HashMap::new();
+    let mut used = HashSet::new();
+    for (_, heard_note, original) in pairs {
+        if out.contains_key(&heard_note) || used.contains(&original) {
+            continue;
+        }
+        used.insert(original);
+        out.insert(heard_note, original.0 as u8);
+    }
+    out
+}
+
+/// Every note of a song by (tick, key): the tracks that play it.
+pub struct SongMap {
+    pub at: HashMap<(u32, u8), Vec<u8>>,
+}
+
+static MAPS: Mutex<Vec<(usize, Arc<SongMap>)>> = parking_lot::const_mutex(Vec::new());
+
+/// The song's note map, built once and kept (so the audio thread never frees one).
+pub fn song_map(d: &Data, song: usize) -> Arc<SongMap> {
+    let mut maps = MAPS.lock();
+    if let Some((_, m)) = maps.iter().find(|(s, _)| *s == song) {
+        return m.clone();
+    }
+    let mut at: HashMap<(u32, u8), Vec<u8>> = HashMap::new();
+    for (ti, tr) in d.songs[song].tracks.iter().enumerate() {
+        for n in &tr.notes {
+            at.entry((n.tick, n.key)).or_default().push(ti as u8);
+        }
+    }
+    let m = Arc::new(SongMap { at });
+    maps.push((song, m.clone()));
+    m
+}
+
+/// Notes just given a track, so a note doubled in two tracks (same tick and key) goes to both, one each.
+#[derive(Clone, Copy)]
+pub struct Recent {
+    items: [(i64, u8, u8); 32],
+    next: usize,
+}
+
+impl Default for Recent {
+    fn default() -> Self {
+        Recent { items: [(i64::MIN, 0, 0); 32], next: 0 }
+    }
+}
+
+impl Recent {
+    fn used(&self, tick: i64, key: u8, track: u8) -> bool {
+        self.items.iter().any(|&(t, k, tr)| k == key && tr == track && (t - tick).abs() <= 3)
+    }
+    fn push(&mut self, tick: i64, key: u8, track: u8) {
+        self.items[self.next] = (tick, key, track);
+        self.next = (self.next + 1) % self.items.len();
+    }
+}
+
+/// Which track of the song a note heard at song tick `tick` belongs to: the track that has this note (near this tick),
+/// else the track with the nearest note (an edited or new note: within two beats, a semitone weighs like a 16th),
+/// else `fallback`. Allocation-free: called from the audio thread.
+#[allow(clippy::too_many_arguments)]
+pub fn route_note(
+    d: &Data,
+    song: usize,
+    map: &SongMap,
+    edits: Option<&HashMap<(i64, u8), u8>>,
+    tick: i64,
+    key: u8,
+    recent: &mut Recent,
+    fallback: usize,
+) -> (usize, i64) {
+    let sg = &d.songs[song];
+    for dt in [0i64, -1, 1, -2, 2, -3, 3] {
+        let t = tick + dt;
+        if t < 0 || t > u32::MAX as i64 {
+            continue;
+        }
+        if let Some(list) = map.at.get(&(t as u32, key)) {
+            let pick = list.iter().copied().find(|&tr| !recent.used(t, key, tr)).unwrap_or(list[0]);
+            recent.push(t, key, pick);
+            return (pick as usize, note_end(sg, pick as usize, t, key, tick));
+        }
+    }
+    if let Some(e) = edits {
+        for dt in [0i64, -1, 1, -2, 2, -3, 3] {
+            if let Some(&t) = e.get(&(tick + dt, key)) {
+                if (t as usize) < sg.tracks.len() {
+                    return (t as usize, -1);
+                }
+            }
+        }
+    }
+    let mut best = (f64::MAX, fallback);
+    for (ti, tr) in sg.tracks.iter().enumerate() {
+        let lo = tr.notes.partition_point(|n| (n.tick as i64) < tick - 96);
+        for n in tr.notes[lo..].iter().take_while(|n| (n.tick as i64) <= tick + 96) {
+            let cost = (n.tick as i64 - tick).abs() as f64 / 12.0 + (n.key as i64 - key as i64).abs() as f64;
+            if cost < best.0 {
+                best = (cost, ti);
+            }
+        }
+    }
+    (best.1, -1)
+}
+
+/// where the game's note (track `t`, at song tick `at`, key) ends, moved to where it was heard (`heard`)
+fn note_end(sg: &data::Song, t: usize, at: i64, key: u8, heard: i64) -> i64 {
+    let tr = &sg.tracks[t];
+    let i = tr.notes.partition_point(|n| (n.tick as i64) < at);
+    tr.notes[i..]
+        .iter()
+        .take_while(|n| n.tick as i64 == at)
+        .find(|n| n.key == key)
+        .map(|n| heard + n.dur as i64)
+        .unwrap_or(-1)
 }
 
 #[derive(Clone, Copy, PartialEq)]
@@ -94,6 +268,9 @@ pub struct Saved {
     pub offset: i64,
     pub track_number: Option<u8>,
     pub manual: Option<(u16, u16)>,
+    /// this DAW track plays the whole song (every track's notes)
+    #[serde(default)]
+    pub whole: bool,
 }
 
 pub fn register(saved: Arc<parking_lot::RwLock<Saved>>) -> Arc<Handle> {
@@ -104,6 +281,7 @@ pub fn register(saved: Arc<parking_lot::RwLock<Saved>>) -> Arc<Handle> {
         log_count: AtomicU64::new(0),
         voices: AtomicUsize::new(0),
         assigned: Mutex::new(None),
+        tracks_played: AtomicUsize::new(1),
         manual: AtomicU32::new(u32::MAX),
         sounding: AtomicU32::new(u32::MAX),
         last_active: Mutex::new(Instant::now()),
@@ -175,6 +353,7 @@ pub fn forget_song() {
         let mut sv = h.saved.write();
         sv.song_seq = None;
         sv.track_number = None;
+        sv.whole = false;
     }
     GENERATION.fetch_add(1, Ordering::Relaxed);
 }
@@ -246,18 +425,74 @@ pub fn recognise(ix: &Index, heard: &[(i64, u8)], skip: &HashSet<usize>, only: O
     Some(Candidate { song: s as usize, offset: off, votes: n as usize, heard: heard.len() })
 }
 
-/// which track of `song` a set of notes is: the track with the most notes at (tick + offset, key)
-pub fn which_track(d: &Data, song: usize, offset: i64, notes: &[(i64, u8)], sets: &[HashSet<(i64, u8)>]) -> Option<usize> {
-    let _ = d;
-    let _ = song;
-    let mut best = (0usize, None);
-    for (t, set) in sets.iter().enumerate() {
-        let hits = notes.iter().filter(|&&(tick, key)| set.contains(&(tick + offset, key))).count();
-        if hits > best.0 {
-            best = (hits, Some(t));
+/// What a set of notes is of `song`: one track, or the whole song (`Some(None)`: a DAW put a whole song's MIDI on one
+/// track), or not known yet (`None`). Also returns how many tracks the notes touch.
+/// One track = the track with the most fitting notes, unless the notes left over are another track's notes heard almost
+/// in full over the same stretch (a track that is really there, not a few new notes that happen to hit it).
+pub fn which_track(song: &data::Song, notes: &[(i64, u8)], offset: i64, sets: &[HashSet<(i64, u8)>]) -> (Option<Option<usize>>, usize) {
+    let mut seen = HashSet::new();
+    let mut fits: Vec<(i64, Vec<usize>)> = Vec::new();
+    let mut hits = vec![0usize; sets.len()];
+    let (mut lo, mut hi) = (i64::MAX, i64::MIN);
+    for &(tick, key) in notes {
+        if !seen.insert((tick, key)) {
+            continue;
+        }
+        lo = lo.min(tick + offset);
+        hi = hi.max(tick + offset);
+        let ts: Vec<usize> = (0..sets.len()).filter(|&t| sets[t].contains(&(tick + offset, key))).collect();
+        for &t in &ts {
+            hits[t] += 1;
+        }
+        if !ts.is_empty() {
+            fits.push((tick + offset, ts));
         }
     }
-    if best.0 >= 2 { best.1 } else { None }
+    let touched = hits.iter().filter(|&&h| h > 0).count();
+    let matched = fits.len();
+    if matched < 2 {
+        return (None, touched);
+    }
+    // the track's notes over the stretch heard
+    let in_window = |t: usize| {
+        let tr = &song.tracks[t];
+        let a = tr.notes.partition_point(|n| (n.tick as i64) < lo);
+        let b = tr.notes.partition_point(|n| (n.tick as i64) <= hi);
+        tr.notes[a..b].iter().map(|n| (n.tick, n.key)).collect::<HashSet<(u32, u8)>>().len()
+    };
+    // most notes; a tie (a small track doubled inside a bigger one) goes to the track heard most fully
+    let top = *hits.iter().max().unwrap();
+    let best = (0..sets.len())
+        .filter(|&t| hits[t] == top)
+        .max_by(|&a, &b| {
+            let (ca, cb) = (hits[a] as f64 / in_window(a).max(1) as f64, hits[b] as f64 / in_window(b).max(1) as f64);
+            ca.partial_cmp(&cb).unwrap().then(b.cmp(&a))
+        })
+        .unwrap();
+    // the notes the best track doesn't have, by the tracks that do
+    let mut rest = vec![0usize; sets.len()];
+    let mut left = 0usize;
+    for (_, ts) in &fits {
+        if !ts.contains(&best) {
+            left += 1;
+            for &t in ts {
+                rest[t] += 1;
+            }
+        }
+    }
+    let need = 3usize.max(matched / 20);
+    let really_there = (0..sets.len()).any(|t| {
+        if t == best || rest[t] < need {
+            return false;
+        }
+        let w = in_window(t);
+        w > 0 && hits[t] * 2 >= w
+    });
+    if left * 20 <= matched || !really_there {
+        if hits[best] >= 2 { (Some(Some(best)), 1) } else { (None, touched) }
+    } else {
+        (Some(None), touched)
+    }
 }
 
 fn brain() {
@@ -271,6 +506,7 @@ fn brain() {
     let ix = build_index(&d);
     let mut seen: HashMap<u64, u64> = HashMap::new();
     let mut track_sets: Option<(usize, Vec<HashSet<(i64, u8)>>)> = None;
+    let mut graveyard: Vec<Arc<HashMap<(i64, u8), u8>>> = Vec::new();
     let mut last_full = Instant::now() - Duration::from_secs(10);
     loop {
         for _ in 0..10 {
@@ -323,6 +559,13 @@ fn brain() {
                 s.heard_notes = heard_notes;
                 if s.confirmed.is_none() {
                     s.candidate = c;
+                    // (the test host can't press Ja)
+                    if let Some(c) = c {
+                        if std::env::var_os("SIGMA_DS_TEST_YES").is_some() {
+                            s.confirmed = Some((c.song, c.offset));
+                            GENERATION.fetch_add(1, Ordering::Relaxed);
+                        }
+                    }
                 }
             }
             Some((song, offset)) => {
@@ -344,13 +587,35 @@ fn brain() {
                     if h.manual().is_some() {
                         continue;
                     }
-                    let t = which_track(&d, song, offset, l, sets);
-                    if let Some(t) = t {
-                        *h.assigned.lock() = Some((song, t, offset));
+                    let (what, touched) = which_track(&d.songs[song], l, offset, sets);
+                    if let Some(t) = what {
+                        let map = t.is_none().then(|| song_map(&d, song));
+                        let mut edits = None;
+                        if let Some(m) = &map {
+                            let heard: Vec<(i64, u8)> = l.iter().map(|&(tick, k)| (tick + offset, k)).collect();
+                            let e = edit_map(&d, song, m, &heard);
+                            let prev = h.assigned.lock().as_ref().and_then(|a| a.edits.clone());
+                            edits = match prev {
+                                Some(p) if *p == e => Some(p),
+                                _ => {
+                                    let a = Arc::new(e);
+                                    // the audio thread may still hold the old one: keep a few alive here so it never
+                                    // frees one itself
+                                    graveyard.push(a.clone());
+                                    if graveyard.len() > 64 {
+                                        graveyard.remove(0);
+                                    }
+                                    Some(a)
+                                }
+                            };
+                        }
+                        *h.assigned.lock() = Some(Assign { song, track: t, offset, map, edits });
+                        h.tracks_played.store(if t.is_none() { touched.max(1) } else { 1 }, Ordering::Relaxed);
                         let mut sv = h.saved.write();
                         sv.song_seq = Some(d.songs[song].seq);
                         sv.offset = offset;
-                        sv.track_number = Some(d.songs[song].tracks[t].number);
+                        sv.track_number = t.map(|t| d.songs[song].tracks[t].number);
+                        sv.whole = t.is_none();
                     }
                 }
                 let mut s = shared().lock();
@@ -392,9 +657,10 @@ pub fn checklist(d: &Data) -> Vec<Check> {
             format!("{} av {} spor mangler lyd", without, active.len())
         },
     });
+    let tracks: usize = active.iter().map(|h| h.tracks_played.load(Ordering::Relaxed).max(1)).sum();
     out.push(Check {
-        ok: Some(active.len() <= 16),
-        text: format!("Spor: {} av høyst 16", active.len()),
+        ok: Some(tracks <= 16),
+        text: format!("Spor: {} av høyst 16", tracks),
     });
     let peak = s.peak_voices;
     out.push(Check {

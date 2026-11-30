@@ -12,6 +12,20 @@ gives every track its sound and keeps a DS checklist. One instance per DAW track
 - `shared.rs` = instance registry, a background thread that votes (song, offset) from the notes heard, assigns each
   instance its track, and the checklist.
 - `lib.rs` = the plugin and its egui window.
+- `sigma-web/` = the same engine and matching for the website (wasm, no nih-plug): plays a producer's uploaded MIDI
+  with the game's sounds on the MUSIC page. Build: `cargo build --release -p sigma_web --target wasm32-unknown-unknown`;
+  `scripts/music/make_music_site.py` puts it and the data file into `music_site.zip` (`engine/`).
+
+What one instance plays (v0.2, Arvind 1 Dec: "alt kommer på samme track ... lydene blir feil", "pass på at lydene ikke
+kan gå feil nesten"): FL's MIDI import without "Create one channel per track" puts a whole song on one piano roll.
+- One track: the song track with the most fitting notes, if it has (nearly) all of them and no other track is heard
+  almost in full over the same stretch; a tie (a small track doubled inside a bigger one) goes to the one heard most fully.
+- Whole song: each note is looked up at (song tick, key) and gets its own track's sound and part (volume, pan, bend);
+  a note doubled in two tracks goes to both, one each; a changed note is paired with the game note near it that was not
+  heard (after one play-through), a new one with the nearest note. Note-offs end the note whose game note ends then.
+- More than one MIDI channel heard: the channels name the tracks (the website's MIDI files: data file v2 stores them).
+- The song's own volume/pan/expression/modulation/bend per track (data file v2) wherever the DAW sends none (FL imports
+  notes only); a CC the DAW sends wins for that part.
 
 Build (Mac):
 
@@ -25,8 +39,10 @@ Checks without a DAW (`SIGMA_DS_DATA=../musikk_kit/sigma_ds.dat`):
 
     cargo run --release --example check -- recognise            # every song, clip moved, 15 % notes changed
     cargo run --release --example check -- falsealarm           # 500 made-up songs must not be offered a game song
+    cargo run --release --example check -- merged               # whole songs on one track, tracks rewritten by half
     cargo run --release --example check -- render SONG.mid SEQ_NAME SECONDS OUT.wav
-    cargo run --release --offline --example host -- "target/bundled/Sigma DS.clap/Contents/MacOS/Sigma DS" SONG.mid 20
+    cargo run --release --offline --example host -- "target/bundled/Sigma DS.clap/Contents/MacOS/Sigma DS" SONG.mid 20 [tracks|merged|channels] [OUT.wav]
+    # (SIGMA_DS_TEST_YES=1 answers Ja by itself; the host plays twice and records the second pass)
 
 Windows: `build_windows.ps1` on the Legion (Rust + llvm-mingw on D:, target x86_64-pc-windows-gnullvm, static
 unwind; the VST3 needs only Windows' own DLLs). The same test host passed there (9/9 instances, state, clean close).
@@ -39,3 +55,9 @@ Results 2026-11-30: 171/213 songs right + 36 onto an identical-note copy, 3 onto
 answer; 1584/1603 tracks assigned right; engine vs the DS player: notes 0.99, spectrum 0.85-0.92, level 0.99-1.03.
 The data file holds Nintendo's sounds and songs: never in git. Arvind chose (30 Nov) to share the plugin zips and the
 song previews/MIDI openly, as files of the `music-v1` release on arvindfroi/sigma-dex.
+
+Results 2026-12-01 (v0.2): whole songs on one track: 210/210 taken as the whole song, 99.98 % of the notes with their own
+track's sound (99.63 % when 5 % of the notes are changed; the changed ones 88 %); single tracks 2059/2070 their own sound
+(the rest: tiny jingle tracks doubled inside another), tracks rewritten by half still one track 2006/2026; recognition
+unchanged (171 + 36 copies, 0/500 false alarms). Champion battle through the built plugin, notes only (as FL imports):
+one merged instance vs the full MIDI through the engine: spectrum 0.96, loudness 0.997; Windows build = Mac build (1.000).

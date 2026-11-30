@@ -50,7 +50,17 @@ pub struct Track {
     /// (tick, program) in order
     pub programs: Vec<(u32, u16)>,
     pub notes: Vec<Note>,
+    /// the MIDI channel this track has in the website's MIDI file (0..15)
+    pub channel: u8,
+    /// the song's own controls over time, one list per kind (see CONTROL_KINDS): (tick, value) in order
+    pub controls: [Vec<(u32, u8)>; 6],
+    /// the program that plays most of the track's notes (its name names the track)
+    pub main_program: u16,
 }
+
+/// volume, pan, expression, modulation depth, pitch bend (signed byte), bend range: the data file's control kinds
+pub const CONTROL_KINDS: [u8; 6] = [7, 10, 11, 1, 0xE0, 0x65];
+pub const CONTROL_DEFAULTS: [u8; 6] = [127, 64, 127, 0, 0, 2];
 
 pub struct Song {
     pub seq: u16,
@@ -78,6 +88,22 @@ impl Track {
             }
         }
         p
+    }
+
+    /// The song's value of control `kind` (an index into CONTROL_KINDS) at `tick`: its last change at or before it,
+    /// else the driver's default.
+    pub fn control_at(&self, kind: usize, tick: i64) -> u8 {
+        let list = &self.controls[kind];
+        let tick = tick.clamp(0, u32::MAX as i64) as u32;
+        let i = list.partition_point(|&(t, _)| t <= tick);
+        if i == 0 { CONTROL_DEFAULTS[kind] } else { list[i - 1].1 }
+    }
+}
+
+impl Song {
+    /// the track a MIDI channel of the website's MIDI file belongs to
+    pub fn track_of_channel(&self, ch: u8) -> Option<usize> {
+        self.tracks.iter().position(|t| t.channel == ch)
     }
 }
 
@@ -140,7 +166,11 @@ impl<'a> Reader<'a> {
 
 pub fn parse(bytes: &[u8], path: PathBuf) -> Option<Data> {
     let mut r = Reader { b: bytes, at: 0 };
-    if r.take(4)? != b"SGDS" || r.u32()? != 1 {
+    if r.take(4)? != b"SGDS" {
+        return None;
+    }
+    let version = r.u32()?;
+    if version != 1 && version != 2 {
         return None;
     }
     let n = r.u32()? as usize;
@@ -213,7 +243,29 @@ pub fn parse(bytes: &[u8], path: PathBuf) -> Option<Data> {
             for _ in 0..nn {
                 notes.push(Note { tick: r.u32()?, key: r.u8()?, vel: r.u8()?, dur: r.u32()? });
             }
-            tracks.push(Track { number, programs, notes });
+            let mut channel = (tracks.len() as u8).min(15);
+            let mut controls: [Vec<(u32, u8)>; 6] = Default::default();
+            if version >= 2 {
+                channel = r.u8()?.min(15);
+                let nc = r.u32()? as usize;
+                for _ in 0..nc {
+                    let (t, kind, v) = (r.u32()?, r.u8()?, r.u8()?);
+                    if let Some(k) = CONTROL_KINDS.iter().position(|&x| x == kind) {
+                        controls[k].push((t, v));
+                    }
+                }
+            }
+            let mut track = Track { number, programs, notes, channel, controls, main_program: 0 };
+            let mut count: Vec<(u16, usize)> = Vec::new();
+            for n in &track.notes {
+                let p = track.program_at(n.tick as i64);
+                match count.iter_mut().find(|c| c.0 == p) {
+                    Some(c) => c.1 += 1,
+                    None => count.push((p, 1)),
+                }
+            }
+            track.main_program = count.iter().max_by_key(|c| c.1).map(|c| c.0).unwrap_or(0);
+            tracks.push(track);
         }
         songs.push(Song { seq, name, title, bank, bytes, heap, volume, tempos, loop_tick, end_tick, tracks });
     }
@@ -252,6 +304,11 @@ fn own_path() -> Option<PathBuf> {
         let c = std::ffi::CStr::from_ptr(info.dli_fname);
         Some(PathBuf::from(c.to_string_lossy().into_owned()))
     }
+}
+
+#[cfg(not(any(unix, windows)))]
+fn own_path() -> Option<PathBuf> {
+    None
 }
 
 #[cfg(windows)]

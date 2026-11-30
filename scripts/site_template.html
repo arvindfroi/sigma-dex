@@ -246,8 +246,19 @@ img[src$="ds-icon.png"] { aspect-ratio: 1 / 1; object-fit: cover !important; obj
 .dexlist.songs tr.on .pl { background: var(--pri); color: #ffffff; border-color: var(--pri-edge); }
 .dexlist.songs tr.on td { background: var(--soft); }
 .dexlist.songs .nm small { display: block; font-family: var(--body); font-size: 12px; color: var(--muted); }
-.dexlist.songs td.dl { text-align: right; width: 70px; }
+.dexlist.songs td.dl { text-align: right; width: 112px; white-space: nowrap; }
 .dexlist.songs td.dl a { font-family: var(--display); font-size: 13px; text-decoration: none; white-space: nowrap; }
+.dexlist.songs td.dl .up { margin-left: 6px; padding: 2px 7px; font-size: 13px; opacity: .35; }
+.dexlist.songs tr.mon:hover .up, .dexlist.songs tr.mon:focus-within .up, .dexlist.songs tr.on .up { opacity: 1; }
+@media (hover: none) { .dexlist.songs td.dl .up { opacity: 1; } }
+@media (max-width: 520px) { .dexlist.songs td.dl { width: 62px; } .dexlist.songs td.dl .w { display: none; } .dexlist.songs td.dl .up { margin-left: 4px; padding: 2px 5px; }
+  .dexlist.songs th:nth-child(2), .dexlist.songs tr.mon td:nth-child(2), .dexlist.songs tr.ver td:nth-child(2) { display: none; } }
+.dexlist.songs tr.ver td { background: var(--soft); border-top: 0; }
+.dexlist.songs tr.ver td.nm { padding-left: 18px; font-size: 14px; }
+.dexlist.songs tr.ver td.nm::before { content: "\21b3  "; color: var(--muted); }
+.dexlist.songs tr.ver .pl { width: 30px; height: 26px; font-size: 12px; }
+.dexlist.songs tr.ver .rm { margin-left: 6px; padding: 0 6px; font-size: 12px; }
+.dexlist.songs tr.more td { background: var(--soft); text-align: center; font-size: 13px; }
 .stage .noart.songnote { font-size: 72px; line-height: 1; margin-bottom: 52px; }
 .stage .noart.songnote.on { animation: songbob .5s steps(2) infinite; }
 @keyframes songbob { 50% { transform: translateY(-6px); } }
@@ -10320,7 +10331,120 @@ musicAudio.addEventListener("timeupdate", () => {
   if (bar && musicAudio.duration) bar.style.width = (100 * musicAudio.currentTime / musicAudio.duration) + "%";
   if (t) t.textContent = mmss(musicAudio.currentTime);
 });
+// Producers' own versions of a song (Arvind, 1 Dec: "laste opp min versjon oppå Champions sin versjon"): MIDI files in the
+// "music" bucket, played here with the game's sounds by Sigma DS's own engine (wasm, music/engine/), the way the
+// plugin plays them in a DAW: each track finds its track in the game song and gets that sound.
+let musicVersions = null, versionsOpen = new Set(), verSrc = null, verTimer = null, verCache = null;
+const versionUrl = v => DEX.web.url + "/storage/v1/object/public/music/" + v.path;
+const isVersion = x => x && x.song !== undefined && x.path !== undefined;
+async function loadVersions() {
+  if (!DEX.web.url) { musicVersions = {}; return; }
+  const all = [];
+  for (let off = 0; ; off += 1000) {
+    const rows = await dbRead("music_versions?removed=eq.false&order=id.desc&select=id,song,path,title,note,editor,created_at&limit=1000&offset=" + off);
+    all.push(...rows);
+    if (rows.length < 1000) break;
+  }
+  musicVersions = {};
+  for (const v of all) (musicVersions[v.song] ||= []).push(v);
+}
+let sdEngine = null;
+function loadEngine() {
+  return sdEngine ||= (async () => {
+    const [w, d] = await Promise.all([fetch("music/engine/sigma_web.wasm"), fetch("music/engine/sigma_ds.dat")]);
+    if (!w.ok || !d.ok) throw new Error("Could not load the game's sounds.");
+    const {instance} = await WebAssembly.instantiate(await w.arrayBuffer(), {});
+    const x = instance.exports, bytes = new Uint8Array(await d.arrayBuffer());
+    const p = x.sd_alloc(bytes.length);
+    new Uint8Array(x.memory.buffer, p, bytes.length).set(bytes);
+    if (!x.sd_load(p, bytes.length)) throw new Error("The game's sounds could not be read.");
+    return x;
+  })().catch(err => { sdEngine = null; throw err; });
+}
+async function renderVersion(v, s) {
+  const x = await loadEngine();
+  const r = await fetch(versionUrl(v));
+  if (!r.ok) throw new Error("Could not load that MIDI file.");
+  const midi = new Uint8Array(await r.arrayBuffer());
+  const p = x.sd_alloc(midi.length);
+  new Uint8Array(x.memory.buffer, p, midi.length).set(midi);
+  const rate = 32768;                       // about the DS's own output rate
+  const frames = x.sd_render(p, midi.length, s.seq, 300, rate);
+  x.sd_free(p, midi.length);
+  if (frames <= 0) throw new Error(frames === -2 ? "That MIDI file could not be read." : "The game's sounds are not loaded.");
+  const pcm = new Float32Array(x.memory.buffer, x.sd_out(), frames * 2);
+  const buf = cryAudio().createBuffer(2, frames, rate), L = buf.getChannelData(0), R = buf.getChannelData(1);
+  for (let i = 0; i < frames; i++) { L[i] = pcm[2 * i]; R[i] = pcm[2 * i + 1]; }
+  const info = JSON.parse(new TextDecoder().decode(new Uint8Array(x.memory.buffer, x.sd_info(), x.sd_info_len())));
+  return {buf, info};
+}
+function stopVersion() {
+  if (verSrc) { verSrc.onended = null; try { verSrc.stop(); } catch (e) { /* already ended */ } verSrc = null; }
+  clearInterval(verTimer);
+}
+async function playVersion(v, s) {
+  if (musicPlaying === v) { stopVersion(); musicPlaying = null; drawTop(); drawSongRows(); return; }
+  const ctx = cryAudio();                   // made inside the click, so the browser lets it play
+  musicAudio.pause(); stopVersion();
+  musicPlaying = v; musicShown = s; v.error = null;
+  if (!verCache || verCache.id !== v.id) {
+    v.loading = true; drawTop(); drawSongRows();
+    try { verCache = {id: v.id, audio: await renderVersion(v, s)}; }
+    catch (err) { v.error = err.message; if (musicPlaying === v) musicPlaying = null; }
+    v.loading = false;
+    if (musicPlaying !== v) { drawTop(); drawSongRows(); return; }
+  }
+  v.audio = verCache.audio;
+  if (ctx.state === "suspended") await ctx.resume();
+  verSrc = ctx.createBufferSource();
+  verSrc.buffer = v.audio.buf;
+  verSrc.connect(ctx.destination);
+  verSrc.onended = () => { if (musicPlaying === v) { musicPlaying = null; clearInterval(verTimer); if (view === "music") { drawTop(); drawSongRows(); } } };
+  const start = ctx.currentTime, len = v.audio.buf.duration;
+  verSrc.start();
+  verTimer = setInterval(() => {
+    const bar = document.getElementById("songpos"), t = document.getElementById("songtime"), el = ctx.currentTime - start;
+    if (bar) bar.style.width = Math.min(100, 100 * el / len) + "%";
+    if (t) t.textContent = mmss(el);
+  }, 250);
+  drawTop(); drawSongRows();
+}
+function versionInfo(v) {
+  if (v.loading) return "Loading the game's sounds\u2026";
+  if (v.error) return v.error;
+  if (!v.audio) return v.note || "";
+  const tr = v.audio.info.tracks, game = tr.filter(t => !/^Ny:/.test(t.plays)).length;
+  return tr.length + " track" + (tr.length === 1 ? "" : "s") + ": " + (game === tr.length ? "all with the song's sounds" : game + " with the song's sounds, " + (tr.length - game) + " new");
+}
+function uploadVersion(s) {
+  const file = h("input", {type: "file", accept: ".mid,.midi,audio/midi"});
+  const title = h("input", {type: "text", maxlength: 80, placeholder: "e.g. Champion (rock remix)"});
+  const note = h("input", {type: "text", maxlength: 300, placeholder: "optional"});
+  const error = h("div", {class: "error", role: "alert"});
+  const save = h("button", {type: "submit", class: "primary"}, "Upload");
+  async function submit(ev) {
+    ev.preventDefault();
+    const f = file.files[0];
+    if (!f) { error.textContent = "Pick your MIDI file (.mid)."; return; }
+    if (f.size > 1024 * 1024) { error.textContent = "The MIDI file is larger than 1 MB."; return; }
+    save.disabled = true; error.textContent = "Uploading\u2026";
+    try {
+      const row = await postForm("music-version", {key: remember.get("key"), song: s.name, title: title.value.trim(), note: note.value.trim(), editor: me(),
+        file: new File([f], f.name.replace(/\.midi$/i, ".mid"), {type: "audio/midi"})});
+      ((musicVersions ||= {})[s.name] ||= []).unshift(row);
+      closeDialog(); drawSongRows(); playVersion(row, s);
+    } catch (err) { error.textContent = err.message; save.disabled = false; }
+  }
+  showDialog(h("form", {novalidate: true, onsubmit: submit},
+    h("div", {class: "top"}, h("div", {}, h("div", {class: "sub"}, "Your version of"), h("h3", {}, s.title)),
+      h("div", {class: "actions"}, h("button", {type: "button", onclick: closeDialog}, "Cancel"))),
+    h("div", {class: "hint"}, "Export your song from FL or Ableton as MIDI. It plays here with the game's sounds, under the original."),
+    h("div", {class: "fields"}, field("MIDI file", file, "wide"), field("Title", title, "wide"), field("Note", note, "wide")),
+    h("div", {class: "savebar"}, error, save)));
+}
 function playSong(s) {
+  stopVersion();
+  if (isVersion(musicPlaying)) musicPlaying = null;
   if (musicPlaying === s) { musicAudio.pause(); musicPlaying = null; }
   else { musicAudio.src = s.preview; musicAudio.play().catch(() => { musicPlaying = null; drawTop(); drawSongRows(); }); musicPlaying = s; }
   musicShown = s; drawTop(); drawSongRows();
@@ -10336,15 +10460,18 @@ function drawMusicTop(screen) {
 }
 function drawSongTop(screen, s) {
   const more = s.instruments.length > 5 ? " +" + (s.instruments.length - 5) : "";
-  const playing = musicPlaying === s;
+  const v = isVersion(musicPlaying) && musicPlaying.song === s.name ? musicPlaying : null;     // someone's version of it plays
+  const playing = musicPlaying === s || (v && !v.loading);
   screen.replaceChildren(...[
-    h("div", {class: "namebar"}, h("div", {class: "frame no"}, "No." + songNo(s)), h("div", {class: "frame"}, h("h3", {style: "font-size:20px"}, s.title.toUpperCase()))),
-    h("div", {class: "preview-types songfacts"}, h("span", {}, s.group), h("span", {}, mmss(s.seconds)), h("span", {}, s.bpm + " BPM"), h("span", {}, s.tracks + " tracks")),
+    h("div", {class: "namebar"}, h("div", {class: "frame no"}, "No." + songNo(s)), h("div", {class: "frame"}, h("h3", {style: "font-size:20px"}, (v ? v.title || "Version" : s.title).toUpperCase()))),
+    v ? h("div", {class: "preview-types songfacts"}, h("span", {}, "Version"), h("span", {}, v.editor || "Someone"), h("span", {}, ago(v.created_at)))
+      : h("div", {class: "preview-types songfacts"}, h("span", {}, s.group), h("span", {}, mmss(s.seconds)), h("span", {}, s.bpm + " BPM"), h("span", {}, s.tracks + " tracks")),
     h("div", {class: "stage"}, h("div", {class: "noart songnote" + (playing ? " on" : "")}, "♪")),
-    playing ? h("div", {class: "exp"}, h("span", {id: "songtime"}, mmss(musicAudio.currentTime || 0)),
-      h("div", {class: "track"}, h("i", {id: "songpos", style: "width:0%"})), h("span", {}, mmss(s.preview_seconds || 40))) : null,
-    h("div", {class: "dlg"}, (s.instruments.length ? s.instruments.slice(0, 5).join(", ") + more : "—") + "\n" + (s.loop_from !== null ? "Loops at " + mmss(s.loop_from) + "." : "Plays once.")),
-    h("button", {type: "button", class: "primary open-mon", onclick: () => playSong(s)}, playing ? "❚❚ STOP" : "▶ LISTEN")].filter(Boolean));
+    playing ? h("div", {class: "exp"}, h("span", {id: "songtime"}, mmss(v ? 0 : musicAudio.currentTime || 0)),
+      h("div", {class: "track"}, h("i", {id: "songpos", style: "width:0%"})), h("span", {}, mmss(v ? v.audio.buf.duration : s.preview_seconds || 40))) : null,
+    h("div", {class: "dlg"}, v ? "Of " + s.title + "\n" + versionInfo(v)
+      : (s.instruments.length ? s.instruments.slice(0, 5).join(", ") + more : "—") + "\n" + (s.loop_from !== null ? "Loops at " + mmss(s.loop_from) + "." : "Plays once.")),
+    h("button", {type: "button", class: "primary open-mon", onclick: () => v ? playVersion(v, s) : playSong(s)}, playing ? "❚❚ STOP" : v ? "\u2026" : "▶ LISTEN")].filter(Boolean));
 }
 function songList() {
   const q = musicQuery.trim().toLowerCase();
@@ -10355,7 +10482,7 @@ function drawSongRows() {
   const body = document.getElementById("songrows");
   if (!body) return;
   const list = songList();
-  body.replaceChildren(...list.map(s => h("tr", {class: "mon" + (musicPlaying === s ? " on" : ""), tabindex: "0",
+  body.replaceChildren(...list.flatMap(s => [h("tr", {class: "mon" + (musicPlaying === s ? " on" : ""), tabindex: "0",
       onmouseenter: () => { if (!musicPlaying && musicShown !== s) { musicShown = s; drawTop(); } }, onfocus: () => { if (!musicPlaying) { musicShown = s; drawTop(); } },
       onclick: ev => { if (!ev.target.closest("a")) playSong(s); }, onkeydown: ev => ev.key === "Enter" && playSong(s)},
     h("td", {}, h("button", {type: "button", class: "small pl", "aria-label": (musicPlaying === s ? "Stop " : "Listen to ") + s.title,
@@ -10363,9 +10490,30 @@ function drawSongRows() {
     h("td", {class: "sub"}, songNo(s)),
     h("td", {class: "nm"}, s.title, h("small", {}, s.group)),
     h("td", {class: "num"}, mmss(s.seconds)),
-    h("td", {class: "dl"}, h("a", {href: s.midi, title: "Download the MIDI", download: s.title.replace(/[\\/:*?"<>|]/g, "") + ".mid"}, "\u2b07 MIDI")))));
+    h("td", {class: "dl"}, h("a", {href: s.midi, title: "Download the MIDI", download: s.title.replace(/[\\/:*?"<>|]/g, "") + ".mid"}, "\u2b07", h("span", {class: "w"}, " MIDI")),
+      DEX.web.url ? h("button", {type: "button", class: "small up", title: "Upload your version of " + s.title, "aria-label": "Upload your version of " + s.title,
+        onclick: ev => { ev.stopPropagation(); uploadVersion(s); }}, "\u2b06") : null)), ...versionRows(s)]));
   const n = document.getElementById("songcount");
   if (n) n.textContent = list.length + (list.length === DEX.music.songs.length ? " songs" : " / " + DEX.music.songs.length);
+}
+function versionRows(s) {
+  const all = (musicVersions || {})[s.name] || [], open = versionsOpen.has(s.name), shown = open ? all : all.slice(0, 2);
+  const rows = shown.map(v => h("tr", {class: "ver" + (musicPlaying === v ? " on" : "")},
+    h("td", {}, h("button", {type: "button", class: "small pl", "aria-label": (musicPlaying === v ? "Stop " : "Listen to ") + (v.title || "this version"),
+      onclick: () => playVersion(v, s)}, musicPlaying === v ? (v.loading ? "\u2026" : "\u275a\u275a") : "\u25b6")),
+    h("td", {}, ""),
+    h("td", {class: "nm"}, v.title || "Version", h("small", {}, (v.editor || "Someone") + " \u00b7 " + ago(v.created_at) + (v.error ? " \u00b7 " + v.error : ""))),
+    h("td", {class: "num"}, v.audio ? mmss(v.audio.buf.duration) : ""),
+    h("td", {class: "dl"}, h("a", {href: versionUrl(v), title: "Download this version's MIDI", download: ((v.title || s.title) + (v.editor ? " - " + v.editor : "")).replace(/[\\/:*?"<>|]/g, "") + ".mid"}, "\u2b07"),
+      h("button", {type: "button", class: "small rm", title: "Remove this version", "aria-label": "Remove this version",
+        onclick: ev => sure(ev.currentTarget, "Remove?", async () => {
+          try { await postForm("music-version", {action: "remove", id: v.id, key: remember.get("key"), editor: me()}); }
+          catch (err) { v.error = err.message; drawSongRows(); return; }
+          if (musicPlaying === v) { stopVersion(); musicPlaying = null; drawTop(); }
+          musicVersions[s.name] = all.filter(x => x !== v); drawSongRows(); })}, "\u2715"))));
+  if (all.length > 2) rows.push(h("tr", {class: "more"}, h("td", {colspan: 5}, h("button", {type: "button", class: "small",
+    onclick: () => { open ? versionsOpen.delete(s.name) : versionsOpen.add(s.name); drawSongRows(); }}, open ? "Fewer versions" : "All " + all.length + " versions"))));
+  return rows;
 }
 function renderMusic() {
   const M = DEX.music || {songs: [], plugin: {}};
@@ -10379,17 +10527,19 @@ function renderMusic() {
           h("div", {class: "logo"}, "SIGMA DS"),
           h("div", {class: "mtag"}, "The game's own instruments in FL Studio and Ableton. It knows every song in the game."),
           h("div", {class: "dl"}, dl("WINDOWS", M.plugin.windows), dl("MAC", M.plugin.mac)),
-          h("div", {class: "for"}, "VST3 \u00b7 free \u00b7 v0.1")),
+          h("div", {class: "for"}, "VST3 \u00b7 free \u00b7 v0.2")),
         h("div", {class: "steps"},
           h("div", {}, h("b", {}, "Install"), h("span", {}, "into your VST3 folder")),
-          h("div", {}, h("b", {}, "Import"), h("span", {}, "a song's MIDI from below")),
-          h("div", {}, h("b", {}, "Add"), h("span", {}, "Sigma DS on every track")),
-          h("div", {}, h("b", {}, "Play"), h("span", {}, "\u201cIs this \u2026?\u201d \u2192 Yes")))),
+          h("div", {}, h("b", {}, "Import"), h("span", {}, "a song's MIDI + Sigma DS")),
+          h("div", {}, h("b", {}, "Play"), h("span", {}, "\u201cIs this \u2026?\u201d \u2192 Yes")),
+          h("div", {}, h("b", {}, "Upload"), h("span", {}, "your version \u2b06 under the song")))),
       h("details", {class: "mhelp"}, h("summary", {}, "Install help"),
         h("div", {},
           h("b", {}, "Windows: "), "copy ", code("Sigma DS.vst3"), " to ", code("C:\\Program Files\\Common Files\\VST3"), h("br"),
           h("b", {}, "Mac: "), "copy it to ", code("~/Library/Audio/Plug-Ins/VST3"), ", then run ", code("xattr -dr com.apple.quarantine ~/Library/Audio/Plug-Ins/VST3/\"Sigma DS.vst3\""), " in Terminal", h("br"),
           h("b", {}, "Then: "), "FL: Options \u2192 Manage plugins \u2192 Find installed plugins \u00b7 Ableton: restart Live", h("br"),
+          h("b", {}, "Import: "), "FL: File \u2192 Import \u2192 MIDI file, tick ", code("Create one channel per track"), " \u00b7 Ableton: drag the file into Arrangement", h("br"),
+          h("b", {}, "Play: "), "press play \u2192 \u201cIs this \u2026?\u201d \u2192 Yes. Every note gets its track's sound, even if the whole song sits on one track", h("br"),
           h("b", {}, "Own song? "), "skip the MIDI and pick a sound per track in the plugin"))),
     h("div", {class: "mtools"},
       h("input", {type: "search", placeholder: "Search songs", "aria-label": "Search songs", value: musicQuery,
@@ -10402,6 +10552,7 @@ function renderMusic() {
       h("thead", {}, h("tr", {}, h("th", {}, ""), h("th", {}, "No."), h("th", {}, "Song"), h("th", {class: "num"}, "Time"), h("th", {}, ""))),
       h("tbody", {id: "songrows"}))) : h("div", {class: "empty"}, "No songs yet.")));
   drawSongRows();
+  if (musicVersions === null) loadVersions().then(() => { if (view === "music") drawSongRows(); }).catch(() => { musicVersions = {}; });
 }
 
 // ---------- the sprite tray: the drawing line, always in view (Arvind, 15 Oct: "it would be cool to see a queue and minimize

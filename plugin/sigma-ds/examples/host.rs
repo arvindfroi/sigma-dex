@@ -73,6 +73,10 @@ unsafe fn open_entry(lib: &str) -> *const clap_plugin_entry {
 fn main() {
     let args: Vec<String> = std::env::args().collect();
     let (lib, midi, secs) = (&args[1], &args[2], args[3].parse::<f64>().unwrap());
+    // tracks: one instance per MIDI track (default); merged: ONE instance gets every note on channel 1 (FL's import
+    // without "one channel per track"); channels: one instance, the MIDI file's channels kept
+    let mode = args.get(4).map(String::as_str).unwrap_or("tracks").to_string();
+    let wav_out = args.get(5).cloned();
     unsafe {
         let path = CString::new(lib.as_str()).unwrap();
         eprintln!("[1] loading {lib}");
@@ -109,7 +113,8 @@ fn main() {
         let rate = 44100.0f64;
         let block = 512usize;
         let mut plugs: Vec<*const clap_plugin> = Vec::new();
-        for _ in &tracks {
+        let n_inst = if mode == "tracks" { tracks.len() } else { 1 };
+        for _ in 0..n_inst {
             eprintln!("[6] create");
             let p = ((*factory).create_plugin.unwrap())(factory, host, id);
             assert!(!p.is_null(), "create_plugin failed");
@@ -120,14 +125,22 @@ fn main() {
             assert!(((*p).start_processing.unwrap())(p), "start_processing failed");
             plugs.push(p);
         }
-        println!("{} instances (one per track with notes)", plugs.len());
+        println!("{} instance(s), mode {mode}, {} tracks with notes", plugs.len(), tracks.len());
         let total = (secs * rate) as usize;
         let mut energy = vec![0f64; plugs.len()];
-        let mut ev_i = 0usize;
         let ev_sec: Vec<f64> = evs.iter().map(|e| seconds_at(e.tick, &tempos, ppq)).collect();
-        let mut pos = 0usize;
         let mut l = vec![0f32; block];
         let mut r = vec![0f32; block];
+        let mut mix: Vec<f32> = Vec::new();
+        // two passes, as a producer presses play twice: the first lets the plugin hear the song (and, with
+        // SIGMA_DS_TEST_YES, answer Ja), the second is recorded
+        for pass in 0..2 {
+        if pass == 1 {
+            std::thread::sleep(std::time::Duration::from_millis(2500));
+            energy.iter_mut().for_each(|e| *e = 0.0);
+        }
+        let mut ev_i = 0usize;
+        let mut pos = 0usize;
         while pos < total {
             let t0 = pos as f64 / rate;
             let t1 = (pos + block) as f64 / rate;
@@ -170,7 +183,8 @@ fn main() {
             let mut lists: Vec<Events> = plugs.iter().map(|_| Events(Vec::new())).collect();
             while ev_i < evs.len() && ev_sec[ev_i] < t1 {
                 let e = &evs[ev_i];
-                if let Some(pi) = tracks.iter().position(|&t| t == e.track) {
+                let target = if mode == "tracks" { tracks.iter().position(|&t| t == e.track) } else { tracks.contains(&e.track).then_some(0) };
+                if let Some(pi) = target {
                     let st = e.bytes[0] & 0xF0;
                     if st == 0x90 || st == 0x80 {
                         let on = st == 0x90 && e.bytes[2] > 0;
@@ -179,7 +193,7 @@ fn main() {
                             header: clap_event_header { size: std::mem::size_of::<clap_event_note>() as u32, time, space_id: CLAP_CORE_EVENT_SPACE_ID, type_: if on { CLAP_EVENT_NOTE_ON } else { CLAP_EVENT_NOTE_OFF }, flags: 0 },
                             note_id: -1,
                             port_index: 0,
-                            channel: (e.bytes[0] & 15) as i16,
+                            channel: if mode == "merged" { 0 } else { (e.bytes[0] & 15) as i16 },
                             key: e.bytes[1] as i16,
                             velocity: e.bytes[2] as f64 / 127.0,
                         });
@@ -187,6 +201,7 @@ fn main() {
                 }
                 ev_i += 1;
             }
+            let mut bl = vec![0f32; block * 2];
             for (pi, &p) in plugs.iter().enumerate() {
                 l.fill(0.0);
                 r.fill(0.0);
@@ -207,8 +222,37 @@ fn main() {
                 };
                 ((*p).process.unwrap())(p, &pr);
                 energy[pi] += l.iter().chain(r.iter()).map(|x| (*x as f64) * (*x as f64)).sum::<f64>();
+                for i in 0..block {
+                    bl[2 * i] += l[i];
+                    bl[2 * i + 1] += r[i];
+                }
+            }
+            if pass == 1 {
+                mix.extend_from_slice(&bl);
             }
             pos += block;
+        }
+        }
+        if let Some(w) = &wav_out {
+            let n = mix.len() / 2;
+            let mut b = Vec::with_capacity(44 + n * 4);
+            b.extend_from_slice(b"RIFF");
+            b.extend_from_slice(&(36 + n as u32 * 4).to_le_bytes());
+            b.extend_from_slice(b"WAVEfmt ");
+            b.extend_from_slice(&16u32.to_le_bytes());
+            b.extend_from_slice(&1u16.to_le_bytes());
+            b.extend_from_slice(&2u16.to_le_bytes());
+            b.extend_from_slice(&44100u32.to_le_bytes());
+            b.extend_from_slice(&(44100u32 * 4).to_le_bytes());
+            b.extend_from_slice(&4u16.to_le_bytes());
+            b.extend_from_slice(&16u16.to_le_bytes());
+            b.extend_from_slice(b"data");
+            b.extend_from_slice(&(n as u32 * 4).to_le_bytes());
+            for v in &mix {
+                b.extend_from_slice(&((v.clamp(-1.0, 1.0) * 32767.0).round() as i16).to_le_bytes());
+            }
+            std::fs::write(w, b).unwrap();
+            println!("recorded the second pass: {w}");
         }
         let sounding = energy.iter().filter(|e| **e > 1e-3).count();
         println!("{} s played; instances that made sound: {} of {}", secs, sounding, plugs.len());

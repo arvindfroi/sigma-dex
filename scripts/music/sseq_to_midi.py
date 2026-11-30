@@ -181,15 +181,78 @@ def meta(kind, text):
     return bytes([0xFF, kind]) + vlq(len(b)) + b
 
 
-def build_midi(tracks, tempo, drum_tracks, labels, title, loop_note):
-    # channel per track: drum kits take channel 10 (index 9); the others fill the remaining channels in order
+def note_tracks(tracks):
+    """the SSEQ track numbers that play notes, in order (the MIDI file and the plugin's data list only these)"""
+    return [tn for tn in sorted(tracks) if any(x[1] == 'note' for x in tracks[tn]['items'])]
+
+
+def drum_tracks_of(tracks, bank):
+    """tracks whose every program is a key-per-sample kit (basic bank program 39 and the like), not a multisample"""
+    out = set()
+    for tn, tr in tracks.items():
+        progs = {b for t, k, a, b, c in tr['items'] if k == 'prog'}
+        if progs and all(len(instr_info(bank, pg)[1]) > 10 for pg in progs): out.add(tn)
+    return out
+
+
+def midi_channels(tracks, drum_tracks):
+    """MIDI channel per note track: the first drum kit takes channel 10 (index 9); the others fill the rest in order.
+    The plugin's data file stores the same channels (make_plugin_data.py calls this), so a DAW that keeps channels
+    lets one Sigma DS play every track with its own sound."""
     chan = {}
+    tns = note_tracks(tracks)
     free = [c for c in range(16) if c != 9] + [9]
-    for tn in sorted(tracks):
+    for tn in tns:
         if tn in drum_tracks and 9 not in chan.values(): chan[tn] = 9
-    for tn in sorted(tracks):
+    for tn in tns:
         if tn not in chan:
-            c = next(c for c in free if c not in chan.values()); chan[tn] = c
+            c = next((c for c in free if c not in chan.values()), 15); chan[tn] = c
+    return chan
+
+
+_NAMES = None
+def program_name(bank, bank_id, prog):
+    """the sound's name as the plugin's sound list shows it"""
+    global _NAMES
+    if _NAMES is None:
+        from make_soundfont import load_names, DATA
+        _NAMES = load_names(os.path.join(DATA, 'hg_sound_names_sf2.tsv'))
+    kind, regs = instr_info(bank, prog)
+    types = {int(r[5]) for r in regs}
+    if not regs: return 'Sound %d' % prog
+    if types == {2}: return 'Square ' + '/'.join(sorted({'%d' % (r[3] % 8 + 1) for r in regs})) + '/8'
+    if types == {3}: return 'Noise'
+    if len(regs) > 10: return 'Drum kit'
+    return tidy(_NAMES(bank_id, prog) or (_NAMES(700, prog) if prog < 60 else '')) or 'Sound %d' % prog
+
+
+def tidy(name):
+    """'clean electric guitar?' -> 'Clean electric guitar' (the by-ear names keep their doubt in the TSV, not in a DAW)"""
+    name = (name or '').strip().rstrip('?').strip()
+    return name[:1].upper() + name[1:]
+
+
+def main_program(tr):
+    """the program that plays the most notes of a track (its first if none)"""
+    count, cur = {}, None
+    for t, k, a, b, c in sorted(tr['items'], key=lambda x: (x[0], x[1] != 'prog')):
+        if k == 'prog': cur = b; count.setdefault(cur, 0)
+        elif k == 'note' and cur is not None: count[cur] += 1
+    return max(count, key=count.get) if count else None
+
+
+def track_names(tracks, bank, bank_id):
+    """'1 Strings', '2 Drum kit', ...: the number is the track's place among the note tracks (as in Sigma DS)"""
+    out = {}
+    for i, tn in enumerate(note_tracks(tracks)):
+        pg = main_program(tracks[tn])
+        out[tn] = '%d %s' % (i + 1, program_name(bank, bank_id, pg) if pg is not None else 'Sound 0')
+    return out
+
+
+def build_midi(tracks, tempo, drum_tracks, labels, title, loop_note, names=None):
+    chan = midi_channels(tracks, drum_tracks)
+    names = names or {}
     chunks = []
     # conductor track: tempo + title + loop
     cond = [(0, 0, meta(0x01, title))]
@@ -200,7 +263,7 @@ def build_midi(tracks, tempo, drum_tracks, labels, title, loop_note):
     if loop_note:
         for tick, text in loop_note: cond.append((tick, 2, meta(0x06, text)))
     chunks.append(midi_track(cond, 'conductor'))
-    for tn in sorted(tracks):
+    for tn in note_tracks(tracks):
         tr = tracks[tn]; ch = chan[tn]; ev = []
         ev.append((0, 0, meta(0x01, labels.get(tn, ''))))
         # bend range RPN 0 = the SSEQ's bend range, set once at the start
@@ -219,7 +282,7 @@ def build_midi(tracks, tempo, drum_tracks, labels, title, loop_note):
                 val = a if a < 128 else a - 256                  # signed byte
                 pb = max(0, min(16383, 8192 + int(round(val * 64))))
                 ev.append((tick, 2, bytes([0xE0 | ch, pb & 0x7F, pb >> 7])))
-        chunks.append(midi_track(ev, labels.get(tn, 'track %d' % tn).split(' | ')[0]))
+        chunks.append(midi_track(ev, names.get(tn) or labels.get(tn, 'track %d' % tn).split(' | ')[0]))
     header = b'MThd' + struct.pack('>IHHH', 6, 1, len(chunks), PPQ)
     return header + b''.join(chunks), chan
 
@@ -314,16 +377,17 @@ def main():
                 uniq = list(dict.fromkeys(files))
                 short = (uniq[0].replace('waves/', '') + ('..%s' % uniq[-1].split('_')[-1] if len(uniq) > 1 and not is_drum else '')) if uniq else ''
                 descs.append('prog %d%s = %s' % (pg, ' "%s"' % nm if nm else '', 'drum kit, %d waves (see tsv)' % len(uniq) if is_drum else short))
-            if drums_here and all(drums_here): drum_tracks.add(tn)
             labels[tn] = 'track %d | %s | notes %s-%s' % (tn, '; '.join(descs) or 'no instrument', NOTE_NAMES[lo % 12] + str(lo // 12 - 1) if lo is not None else '-', NOTE_NAMES[hi % 12] + str(hi // 12 - 1) if hi is not None else '-')
         loops = [(tr['loop'], 'loop start (SSEQ jumps back here)') for tr in tracks.values() if tr.get('loop') is not None]
         loops = sorted(set(loops))[:3]
-        mid, chan = build_midi(tracks, tempo, drum_tracks, labels, '%s (%s) from %s' % (name, bankname, os.path.basename(rom_path)), loops)
+        drum_tracks = drum_tracks_of(tracks, bank)
+        mid, chan = build_midi(tracks, tempo, drum_tracks, labels, '%s (%s) from %s' % (name, bankname, os.path.basename(rom_path)), loops,
+                               track_names(tracks, bank, q.bankID))
         open('%s/%s.mid' % (out, name), 'wb').write(mid)
         with open('%s/%s.tracks.tsv' % (out, name), 'w') as f:
             f.write('sseq_track\tmidi_channel\tbank\tprogram\tsound_name\tinstrument_type\tkey_from\tkey_to\twave_archive\twave_no\tbase_key\twave_file\tlowest_note\thighest_note\tnote_count\n')
             for r in rows:
-                f.write('\t'.join(str(x) for x in (r[0], chan[r[0]] + 1) + r[1:]) + '\n')
+                f.write('\t'.join(str(x) for x in (r[0], chan.get(r[0], -1) + 1) + r[1:]) + '\n')
         total = max(tr['end'] for tr in tracks.values())
         # seconds from the tempo map
         tm = sorted(tempo.items()); sec = 0.0; prev_t, prev_b = 0, 120
@@ -332,7 +396,7 @@ def main():
             if bpm: prev_b = bpm
         uns = sorted(set().union(*[tr['unsupported'] for tr in tracks.values()]))
         txt = ['%s: bank %s, %d tracks, %d notes, %d ticks = %.1f s at the written tempo' % (name, bankname, len(tracks), sum(1 for tr in tracks.values() for x in tr['items'] if x[1] == 'note'), total, sec)]
-        txt += [labels[tn] + '   -> MIDI channel %d' % (chan[tn] + 1) for tn in sorted(tracks)]
+        txt += [labels[tn] + '   -> MIDI channel %d' % (chan.get(tn, -1) + 1) for tn in sorted(tracks)]
         si = sum(t_.get('silent', 0) for t_ in tracks.values())
         txt.append('left out: %d velocity-0 notes (no sound on the DS)' % si)
         txt.append('loop points: %s' % (loops or 'none (plays once)'))

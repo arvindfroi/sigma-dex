@@ -4,14 +4,16 @@ and every song's notes (to recognise a song and give each track its sound), stra
     python3 make_plugin_data.py ROM.nds OUT.dat
 
 Binary, little-endian (read by plugin/sigma-ds/src/data.rs):
-  b'SGDS' u32 version(1)
+  b'SGDS' u32 version (2; the plugin also reads 1)
   u32 n_samples; each: u32 len, u8 loop, u32 loop_start, u16 timer, i16[len]
   u32 n_banks; each: u16 bank, u16 n_programs; each program: str name, u8 n_regions; each region:
       u8 lo, u8 hi, u8 kind (0 sample, 1 PSG square, 2 PSG noise), u16 sample index or duty, u8 base key,
       u8 attack, u8 decay, u8 sustain, u8 release, u8 pan
   u32 n_songs; each: u16 seq id, str name, str title, u16 bank, u32 sseq bytes, u32 player heap, u8 volume,
       u16 n_tempos [(u32 tick, u16 bpm)], i32 loop tick (-1 = plays once), u32 end tick,
-      u8 n_tracks; each: u8 track no, u16 n_programs [(u32 tick, u16 program)], u32 n_notes [(u32 tick, u8 key, u8 vel, u32 dur)]
+      u8 n_tracks; each: u8 track no, u16 n_programs [(u32 tick, u16 program)], u32 n_notes [(u32 tick, u8 key, u8 vel, u32 dur)],
+          (version 2:) u8 MIDI channel (as the website's MIDI file has it), u32 n_controls [(u32 tick, u8 kind, u8 value)]
+          kinds: 7 volume, 10 pan, 11 expression, 1 modulation depth, 0xE0 pitch bend (signed byte), 0x65 bend range
   str = u8 length + UTF-8
 Ticks are the SSEQ's: 48 per quarter note. The sounds are Nintendo's: this file is for our group only, never public.
 """
@@ -23,7 +25,7 @@ sys.path.insert(0, HERE); sys.path.insert(0, os.path.join(HERE, '../origin_intro
 import ndspy.rom, ndspy.soundArchive as sa
 import sdat_cry as S
 from make_soundfont import regions, swar_timers, load_names, DATA
-from sseq_to_midi import interpret
+from sseq_to_midi import interpret, midi_channels, drum_tracks_of, tidy
 
 # Song titles: the Japanese sequence names in plain words (best effort; place names as in the English games).
 WORDS = {
@@ -132,7 +134,7 @@ def main():
             elif kinds == {1}: nm = 'Square ' + '/'.join(sorted({'%d' % (r[3] + 1) for r in regs})) + '/8'
             elif kinds == {2}: nm = 'Noise'
             elif len(regs) > 10: nm = 'Drum kit'
-            else: nm = name_of(bid, p) or (name_of(700, p) if p < 60 else '') or 'Sound %d' % p
+            else: nm = tidy(name_of(bid, p) or (name_of(700, p) if p < 60 else '')) or 'Sound %d' % p
             progs.append((nm, regs))
         banks.append((bid, progs))
 
@@ -142,11 +144,18 @@ def main():
         if q is None or not want(name) or not (700 <= q.bankID <= 738): continue
         q.parse()
         tracks, tempo = interpret(q)
+        chan = midi_channels(tracks, drum_tracks_of(tracks, sd.banks[q.bankID][1]))
         trs = []
         for tn, tr in sorted(tracks.items()):
             notes = [(t, a, b, c) for t, k, a, b, c in tr['items'] if k == 'note' and 0 <= a < 128]
             progs = [(t, b) for t, k, a, b, c in tr['items'] if k == 'prog']
-            if notes: trs.append((tn, progs, notes))
+            ctrls, rng = [], None
+            for t, k, a, b, c in tr['items']:
+                if k == 'cc' and a in (1, 7, 10, 11): ctrls.append((t, a, max(0, min(127, b))))
+                elif k == 'bend':
+                    if b != rng: ctrls.append((t, 0x65, max(0, min(127, b)))); rng = b
+                    ctrls.append((t, 0xE0, a & 0xFF))
+            if notes: trs.append((tn, progs, notes, chan.get(tn, 0), ctrls))
         if not trs: continue
         loops = [tr.get('loop') for tr in tracks.values() if tr.get('loop') is not None]
         end = max(tr['end'] for tr in tracks.values())
@@ -155,7 +164,7 @@ def main():
                       sorted(tempo.items()), min(loops) if loops else -1, end, trs))
 
     def s8(x): b = x.encode('utf-8')[:255]; return struct.pack('<B', len(b)) + b
-    parts = [b'SGDS', struct.pack('<I', 1), struct.pack('<I', len(samples))]
+    parts = [b'SGDS', struct.pack('<I', 2), struct.pack('<I', len(samples))]
     for pcm, loop, ls, tm in samples:
         parts += [struct.pack('<IBIH', len(pcm), loop, ls, tm), pcm.tobytes()]
     parts.append(struct.pack('<I', len(banks)))
@@ -170,9 +179,10 @@ def main():
         parts += [struct.pack('<H', sid), s8(name), s8(title), struct.pack('<HIIB', bank, size, heap, vol),
                   struct.pack('<H', len(tempos))] + [struct.pack('<IH', t, b) for t, b in tempos]
         parts += [struct.pack('<iIB', loop, end, len(trs))]
-        for tn, progs, notes in trs:
+        for tn, progs, notes, ch, ctrls in trs:
             parts.append(struct.pack('<BH', tn, len(progs)) + b''.join(struct.pack('<IH', t, p) for t, p in progs))
             parts.append(struct.pack('<I', len(notes)) + b''.join(struct.pack('<IBBI', t, k, v, d) for t, k, v, d in notes))
+            parts.append(struct.pack('<BI', ch, len(ctrls)) + b''.join(struct.pack('<IBB', t, k, v) for t, k, v in ctrls))
             total_notes += len(notes)
     data = b''.join(parts)
     open(out, 'wb').write(data)

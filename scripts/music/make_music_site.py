@@ -3,8 +3,8 @@ plays it (Creature Maker's DS player, the one that matches the game note for not
 
     python3 make_music_site.py ROM.nds OUT_DIR [--only SEQ_NAME ...] [--seconds 40]
 
-OUT_DIR gets midi/<SEQ>.mid, preview/<SEQ>.mp3 and music_site.zip (both folders, for the GitHub release the website
-build downloads). The list goes to data/music/songs.json (titles and facts only, no game data: that one is in git).
+OUT_DIR gets midi/<SEQ>.mid, preview/<SEQ>.mp3 and music_site.zip (both folders + engine/: the wasm player and the
+plugin's data file, for the GitHub release the website build downloads). The list goes to data/music/songs.json (titles and facts only, no game data: that one is in git).
 The MIDI and previews are Nintendo's music: published only as release files, never committed.
 """
 import argparse, json, os, re, shutil, subprocess, sys, zipfile
@@ -51,6 +51,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('rom'); ap.add_argument('out')
     ap.add_argument('--only', nargs='*'); ap.add_argument('--seconds', type=float, default=40.0)
+    ap.add_argument('--dat', default=os.path.join(ROOT, 'musikk_kit/sigma_ds.dat'), help="the plugin's data file (make_plugin_data.py)")
     a = ap.parse_args()
     rom_path = os.path.abspath(a.rom); out = os.path.abspath(a.out)
     rom = ndspy.rom.NintendoDSRom.fromFile(rom_path)
@@ -112,10 +113,18 @@ def main():
     if not a.only:
         with open(os.path.join(ROOT, 'data/music/songs.json'), 'w') as f:
             json.dump(songs, f, ensure_ascii=False, indent=1)
+        # the website's player for uploaded versions: Sigma DS's engine (plugin/sigma-web, built with
+        # `cargo build --release -p sigma_web --target wasm32-unknown-unknown`) and the plugin's data file
+        engine = [(os.path.join(ROOT, 'plugin/target/wasm32-unknown-unknown/release/sigma_web.wasm'), 'engine/sigma_web.wasm'),
+                  (a.dat, 'engine/sigma_ds.dat')]
+        for src, _ in engine:
+            if not os.path.exists(src): sys.exit('missing %s (build it first)' % src)
         with zipfile.ZipFile(out + '/music_site.zip', 'w', zipfile.ZIP_STORED) as z:
             for s in songs:
                 z.write('%s/midi/%s.mid' % (out, s['name']), 'midi/%s.mid' % s['name'])
                 z.write('%s/preview/%s.mp3' % (out, s['name']), 'preview/%s.mp3' % s['name'])
+            for src, name in engine:
+                z.write(src, name)
         print('wrote data/music/songs.json (%d songs) and %s/music_site.zip (%.1f MB)' % (len(songs), out, os.path.getsize(out + '/music_site.zip') / 1e6))
 
 
