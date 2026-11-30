@@ -3,6 +3,9 @@
 // 30 Nov 2026 for the balance simulations (scripts/sim). Left out (they do nothing here): Catch Master (catching),
 // Ol' No Reliable and Second Amendment (form changes), Fog Of War and Leftover Vortex (unclear). Simplified: Channeling,
 // Heavenly Pact (described in part), Hiv og Hoi's swap, Cold-hearted/Leaf Mane (+1 on entering and when the weather starts).
+// Added 1 Dec 2026 (they were missing): Frost Absorb (its description: Ice heals 1/4 and does nothing; the effect text says
+// Water, which looks like a copy of Water Absorb), Climate change (rain <-> sun on entering, a random one of the two when there
+// is none or snow/sand; the strong primal weathers are left alone in the simulation).
 
 function absorb(type, boost, heal) {          // like Water Absorb / Motor Drive for another type
   return {
@@ -22,6 +25,14 @@ const SPIN = new Set(["icespinner", "rapidspin", "spinout", "gyroball", "drillru
   "firespin", "sandtomb", "tripleaxel", "flipturn"]);
 
 const A = {
+  frostabsorb: absorb("Ice", null, 4),
+  climatechange: {
+    onStart() {
+      const w = this.field.effectiveWeather();
+      if (["primordialsea", "desolateland", "deltastream"].includes(w)) return;
+      this.field.setWeather(w === "raindance" ? "sunnyday" : w === "sunnyday" ? "raindance" : this.random(2) ? "sunnyday" : "raindance");
+    },
+  },
   arcticswimmer: {
     onBasePower(bp, attacker, defender, move) {
       if (move.type === "Ice" && this.field.isWeather(["raindance", "primordialsea"])) return this.chainModify(1.5);

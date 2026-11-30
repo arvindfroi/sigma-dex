@@ -284,6 +284,33 @@ and how often every OTHER Pokemon that can learn it uses it. Same test (5 folds 
 `set_model2.py train` writes `data/engine/set_model2.pkl`; `set_predictor.py predict` takes the moves' use from it
 (our own new moves keep the old score); items, roles and the set rules are unchanged.
 
+**Ability, item, nature (1 Dec 2026)**, `scripts/set_parts2.py` (Arvind: "testet du med ulike ability og slik? ... kan
+du gjøre det bedre?"). Until then only the moves had a test on unseen Pokemon. `set_parts2.py test` does the same for
+the rest of a set, with the moves the move model guesses (not the real ones), the old way refitted on the same folds:
+
+| Right on unseen Pokemon | singles old | singles new | doubles old | doubles new |
+|---|---|---|---|---|
+| ability (Pokemon with a choice) | 66.1 % | **76.3 %** | 69.4 % | **74.1 %** |
+| item (top 1) | 27.9 % | 20.3 % | 30.3 % | 29.5 % |
+| nature | 58.1 % | 52.3 % | 50.5 % | 54.8 % |
+| EV role | 59.2 % | 59.9 % | 59.1 % | 64.1 % |
+
+Only the ability trees are clearly better (Showdown's ability rating, slot, how often others pick it, its kind of effect,
+the strong attacks it powers, the stats), so only they are used (`train` -> `data/engine/set_parts2.pkl`). For items
+nothing beat the old softmax (popularity, a classifier over items, blends: 15-34 %); natures and roles were a draw.
+Showdown's ability ratings and handler kinds are in `data/engine/showdown_ratings.json` (from pokemon-showdown 0.11.11, MIT).
+
+**Battle test of abilities, items and natures** (`scripts/sim_variants.py` + `scripts/sim/variant_test.js`, on the
+Legion): for each of our fully evolved Pokemon, its first suggested set plays the same battles (same teammates, foes and
+battle seed; 3 against 3 in singles, 4 against 4 in doubles so one Pokemon counts more) once per variant: as suggested,
+then with only its ability, only its item (the suggester's top 4) or only its nature (the two or three that fit its role)
+swapped. Paired differences give the error; "sure" = more than 2.7 standard errors (strict, ~850 choices are tested at
+once). `analyse` writes `site/set_tests.json`; the team builder shows it folded under the suggested sets ("Battle test"),
+and `set_predictor.py predict` takes a choice that won surely more (the ability for all sets, item and nature for the
+tested set). Abilities the simulation lacks are shown as "not tested"; Frost Absorb and Climate change were added to the
+mod on 1 Dec (after the first run). The bot (scripts/sim/ai_v1.js) uses Showdown's real damage numbers, so abilities that
+change damage count, but it plays tricky abilities worse than a good player would.
+
 Our trainers' to-do list sits next to **Welcome back** (with a name in NAME): for each trainer you
 claimed, NPC you made and Pokemon you designed, the steps still open (name, battle sprite, map figure,
 VS picture, back + throw, story team; type, stats, ability, moves, the four DS sprites). A tap opens it.

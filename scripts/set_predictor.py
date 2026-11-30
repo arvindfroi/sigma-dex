@@ -589,6 +589,22 @@ def model2():
     return _M2 or None
 
 
+_P2 = None
+
+
+def parts2():
+    """the ability trees (data/engine/set_parts2.pkl), or None"""
+    global _P2
+    if _P2 is None:
+        import pickle
+        path = ROOT / "data" / "engine" / "set_parts2.pkl"
+        try:
+            _P2 = pickle.loads(path.read_bytes()) if path.exists() else False
+        except Exception:
+            _P2 = False
+    return _P2 or None
+
+
 def predict_one(sid, d, kind, K, model, mvref, learn, items, nfe):
     mon = mon_feats(d.get("base_stats") or {}, d.get("types") or [])
     cover = stab_cover(mon["types"])
@@ -626,6 +642,17 @@ def predict_one(sid, d, kind, K, model, mvref, learn, items, nfe):
         a = ab.get(slot) if isinstance(ab, dict) else None
         if a:
             arate.append((a, 0.9 if nid(a) not in KNOWN_ABILITIES() else K["ability_rate"].get(nid(a), 0.3)))
+    # 1 Dec 2026: official abilities from the ability trees (scripts/set_parts2.py: Showdown's rating, slot, kind of effect,
+    # the moves it powers, the stats; right on unseen Pokemon 76 % singles / 74 % doubles against 66 % / 69 % for the rates above)
+    pm = parts2()
+    if pm and kind in pm and arate:
+        import set_parts2 as sp2
+        offered = [(a, {"primary": "0", "secondary": "1", "hidden": "H"}[s]) for s in ("primary", "secondary", "hidden")
+                   for a in [ab.get(s) if isinstance(ab, dict) else None] if a]
+        offered = list(dict((a, (a, k)) for a, k in offered).values())
+        info = {"learn": {m for m in learn if m in mvref}, "nfe": nfe}
+        new = dict(zip([a for a, _ in offered], sp2.ability_scores(pm, kind, {"moves": mvref}, offered, info, mon)))
+        arate = [(a, r if new.get(a) is None else new[a]) for a, r in arate]
     tot = sum(r for _, r in arate) or 1
     abilities = sorted(((a, r / tot) for a, r in arate), key=lambda x: -x[1])
     ability = abilities[0][0] if abilities else ""
@@ -782,6 +809,50 @@ ITEM_SAY = {"Leftovers": "Leftovers heals it a little every turn.", "Life Orb": 
             "Shell Bell": "Shell Bell heals it a little when it hits.", "Mental Herb": "Mental Herb stops Taunt and Encore once."}
 
 
+_TESTS = None
+
+
+def apply_battle_test(sid, kind, r, d):
+    """1 Dec 2026: the battle test (scripts/sim_variants.py -> site/set_tests.json) played the first set with each of its
+    abilities, its likely items and natures in the same battles. Where another choice won clearly more (beyond its 95 %
+    range), the sets take it: the ability for every set, the item and the nature for the tested set (same role)."""
+    global _TESTS
+    if _TESTS is None:
+        p = ROOT / "site" / "set_tests.json"
+        try:
+            _TESTS = json.loads(p.read_text(encoding="utf-8")).get("kinds", {}) if p.exists() else {}
+        except Exception:
+            _TESTS = {}
+    t = (_TESTS.get(kind) or {}).get(sid)
+    if not t or not r["sets"]:
+        return
+    ab = d.get("abilities") or {}
+    own = {ab.get(k) for k in ("primary", "secondary", "hidden")} if isinstance(ab, dict) else set()
+    for what in ("ability", "item", "nature"):
+        if what == "ability" and t["base"].get("in_sim") is False:
+            continue
+        wins = [v for v in t["variants"] if v["what"] == what and v.get("in_sim", True) and v.get("sure") and v["diff"] > 0]
+        if not wins:
+            continue
+        best = max(wins, key=lambda v: v["diff"])
+        note = " In the battle test it won %s more of 100 battles with %s than with %s." % (best["diff"], best["value"], t["base"][what])
+        if what == "ability":
+            if best["value"] not in own:
+                continue
+            for s in r["sets"]:
+                if s["ability"] == t["base"]["ability"]:
+                    s["ability"] = best["value"]
+                    s["say"] += note
+        else:
+            s = r["sets"][0]
+            if s["role"] == t["base"].get("role") and s[what] == t["base"][what]:
+                if what == "item":
+                    old = s["item"]
+                    s["say"] = s["say"].replace(ITEM_SAY.get(old, "Holds %s." % old), ITEM_SAY.get(best["value"], "Holds %s." % best["value"]))
+                s[what] = best["value"]
+                s["say"] += note
+
+
 def cmd_predict(args):
     model = json.loads(MODEL.read_text(encoding="utf-8"))
     ref = md.load()
@@ -809,6 +880,8 @@ def cmd_predict(args):
             continue
         out["species"][sid] = {kind: predict_one(sid, d, kind, model["kinds"][kind], model, mvref, learn, items, sid in has_evo)
                                for kind in ("singles", "doubles")}
+        for kind, r in out["species"][sid].items():
+            apply_battle_test(sid, kind, r, d)
     if only:
         return out
     OUT.write_text(json.dumps(out, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8")
