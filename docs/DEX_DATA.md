@@ -312,6 +312,14 @@ happens, smarter setup) got 51 % singles / 49 % doubles - not adopted. `ai_look.
 choice (`Battle.fromJSON`, 0.6 ms) and plays the turn out in the engine against the foe's likely move: 54 % vs v1
 (singles only), ~12 battles/s.
 
+Smogon-style tiers (1 Dec, `node scripts/sim/tiers.js POOLS_ALL singles OUT 32 12 16 0.045` with env `SIGMA_AI`, then
+`python scripts/sim_meta.py OUT --tiers pools_official.json --site site/battle_balance.json`): the team-building bot
+builds the best teams from everyone; whoever is in at least 4.5 % of them is the top tier; those are banned and it
+builds again for the next tier. Result: the Ubers stage was good (20 of the 31 official Pokemon it picked really are
+Ubers) but the lower stages were close to chance (UU: 3 of 39), tier order rho 0.29 against 0.47 for random battles, so
+the page opens with the random-battle tiers and offers "Strong teams" as a switch. More searches per stage (64 teams
+is coarse for a 4.5 % line) would be the next thing to try; ~10 minutes per stage with 16 workers.
+
 ### Removing a Pokemon
 
 Open the Pokemon, press **Edit**, and open **Remove this Pokemon from the dex** at the bottom. Type
