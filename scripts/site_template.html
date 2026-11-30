@@ -8011,13 +8011,18 @@ function withUse(sid, rows) {
 }
 // A role sets nature and EVs (the sliders stay for those who want them).
 const ROLE_PRESETS = [["fast_physical", "Fast physical attacker"], ["fast_special", "Fast special attacker"], ["bulky_physical", "Bulky physical attacker"],
-  ["bulky_special", "Bulky special attacker"], ["physical_wall", "Physical wall"], ["special_wall", "Special wall"], ["fast_support", "Fast support"]];
+  ["bulky_special", "Bulky special attacker"], ["physical_wall", "Physical wall"], ["special_wall", "Special wall"], ["fast_support", "Fast support"],
+  ["trick_room_physical", "Trick Room physical attacker (slow on purpose)"], ["trick_room_special", "Trick Room special attacker (slow on purpose)"]];
 function rolePreset(role, base) {
   const R = {fast_physical: ["attack", "speed"], fast_special: ["sp_attack", "speed"], bulky_physical: ["hp", "attack"], bulky_special: ["hp", "sp_attack"],
-    physical_wall: ["hp", "defense"], special_wall: ["hp", "sp_defense"], fast_support: ["hp", "speed"]}[role];
+    physical_wall: ["hp", "defense"], special_wall: ["hp", "sp_defense"], fast_support: ["hp", "speed"],
+    trick_room_physical: ["hp", "attack"], trick_room_special: ["hp", "sp_attack"]}[role];
   const evs = allStats(0);
   evs[R[0]] = evs[R[1]] = 252;
   evs[["hp", "sp_defense", "defense", "speed"].find(k => !R.includes(k))] = 4;
+  // Trick Room: as slow as possible (a nature that lowers Speed, Speed IV 0)
+  if (role === "trick_room_physical") return {nature: "Brave", evs, ivs: {speed: 0}};
+  if (role === "trick_room_special") return {nature: "Quiet", evs, ivs: {speed: 0}};
   const fast = (base.speed || 0) >= 85, phys = (base.attack || 0) >= (base.sp_attack || 0);
   const up = {fast_physical: fast ? "speed" : "attack", fast_special: fast ? "speed" : "sp_attack", bulky_physical: "attack", bulky_special: "sp_attack",
     physical_wall: "defense", special_wall: "sp_defense", fast_support: "speed"}[role];
@@ -8430,6 +8435,7 @@ function monEditor(m, team, redraw) {
     if (set.ability && [ab.primary, ab.secondary, ab.hidden].includes(set.ability)) m.ability = set.ability;
     if (set.nature) m.nature = set.nature;
     m.evs = Object.assign(allStats(0), set.evs || {});
+    if (battleIv(team) === null) m.ivs = Object.assign(allStats(31), set.ivs || {});     // Trick Room sets: Speed IV 0
     saveTeams(); renderTeams();
   };
   const moveBoxes = m.moves.map((mv, i) => {
@@ -8497,7 +8503,7 @@ function monEditor(m, team, redraw) {
       field("Ability", abilitySel), m.ability ? h("div", {class: "sub"}, abilityDesc(m.ability)) : null,
       h("div", {class: "flabel"}, "Moves"), moveBoxes,
       s && !canLearn.length ? h("div", {class: "sub"}, d.name + " has no moves in its learnset yet.") : null),
-    h("div", {class: "tright"}, s ? field("Role", roleSelect(d.base_stats, r => { m.nature = r.nature; m.evs = r.evs; saveTeams(); renderTeams(); })) : null,
+    h("div", {class: "tright"}, s ? field("Role", roleSelect(d.base_stats, r => { m.nature = r.nature; m.evs = r.evs; if (battleIv(team) === null) m.ivs = Object.assign({}, m.ivs, {speed: (r.ivs || {}).speed ?? 31}); saveTeams(); renderTeams(); })) : null,
       field("Nature", natureSel), statsTable, evLeft,
       lockIv !== null ? h("div", {class: "sub"}, "IVs are set by the game: this team is used for a battle in the story, so it gets that battle's IVs (" + lockIv + ", HP from the level), as in the original game.") : null));
 }

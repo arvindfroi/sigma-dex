@@ -97,6 +97,7 @@ def build(ref, species, moves, egg, names):
 
 def fit(D, n_moves, n_egg, steps=700, lr=0.05, lam=1e-4):
     X, y = D["X"].astype(np.float32), D["y"]
+    sw = D.get("w", np.ones(len(y)))
     nf = X.shape[1]
     P = {"b": np.zeros(nf), "move": np.zeros(n_moves), "tt": np.zeros((18, 18)), "mt": np.zeros((n_moves, 18)),
          "me": np.zeros((n_moves, n_egg + 1)), "ef": np.zeros((n_egg + 1, len(FLAGS)))}
@@ -109,7 +110,7 @@ def fit(D, n_moves, n_egg, steps=700, lr=0.05, lam=1e-4):
         z = X @ P["b"] + P["move"][mv] + P["tt"][t1, mty] + same2 * P["tt"][t2, mty] + P["mt"][mv, t1] + same2 * P["mt"][mv, t2] \
             + P["me"][mv, e1] + e2w * P["me"][mv, e2] + (fl * P["ef"][e1]).sum(1)
         p = 1 / (1 + np.exp(-z))
-        r = (p - y) / n
+        r = (p - y) * sw / sw.sum()
         G = {"b": X.T @ r, "move": np.bincount(mv, r, n_moves), "tt": np.zeros((18, 18)), "mt": np.zeros((n_moves, 18)),
              "me": np.zeros((n_moves, n_egg + 1)), "ef": np.zeros((n_egg + 1, len(FLAGS)))}
         np.add.at(G["tt"], (t1, mty), r)
@@ -136,6 +137,77 @@ def score(P, D):
     e2w = (e1 != e2).astype(float)
     return D["X"] @ P["b"] + P["move"][mv] + P["tt"][t1, mty] + same2 * P["tt"][t2, mty] + P["mt"][mv, t1] + same2 * P["mt"][mv, t2] \
         + P["me"][mv, e1] + e2w * P["me"][mv, e2] + (fl * P["ef"][e1]).sum(1)
+
+
+EGG_NAMES = {"human_like": "Human-Like", "water_1": "Water 1", "water_2": "Water 2", "water_3": "Water 3", "amorphous": "Amorphous",
+             "undiscovered": "Undiscovered", "field": "Field", "monster": "Monster", "bug": "Bug", "flying": "Flying", "fairy": "Fairy",
+             "grass": "Grass", "mineral": "Mineral", "dragon": "Dragon", "ditto": "Ditto"}
+
+
+def ours(ref):
+    """our species as the model sees official ones; `group` = the learnsets the group made or changed (data/claude_moves.json)"""
+    import yaml
+    import dexlib
+    cm = json.loads((dexlib.ROOT / "data" / "claude_moves.json").read_text(encoding="utf-8"))
+    leg = yaml.safe_load((dexlib.ROOT / "data" / "legendaries.yaml").read_text(encoding="utf-8")) or {}
+    legs = set(leg.get("legendary") or []) | set(leg.get("mythical") or [])
+    data = {sid: yaml.safe_load((dexlib.SPECIES_DIR / (sid + ".yaml")).read_text(encoding="utf-8")) for sid in
+            (p.stem for p in dexlib.SPECIES_DIR.glob("*.yaml"))}
+    prevo = {}
+    for sid, d in data.items():
+        for e in d.get("evolutions") or []:
+            if isinstance(e, dict) and e.get("into") in data:
+                prevo[e["into"]] = sid
+    out = {}
+    for sid, d in data.items():
+        st = d.get("base_stats") or {}
+        if not d.get("types") or dexlib.bst(d) is None:
+            continue
+        ls = d.get("learnset") or {}
+        stage, x = 0, sid
+        while x in prevo:
+            stage, x = stage + 1, prevo[x]
+        root = x
+        rec = cm.get(sid)
+        group = rec is None or dexlib.group_edited(sid, d, cm) or bool((rec or {}).get("_group"))
+        out["our:" + sid] = {"stats": st, "types": d["types"], "egg_groups": [EGG_NAMES.get(e, str(e).title()) for e in d.get("egg_groups") or []],
+                             "bst": dexlib.bst(d), "stage": stage, "legendary": sid in legs, "root": "our:" + root,
+                             "level_up": [[e.get("level"), e.get("move")] for e in ls.get("level_up") or [] if isinstance(e, dict)],
+                             "tm_hm": ls.get("tm_hm") or [], "tutor": ls.get("tutor") or [], "egg": ls.get("egg") or [],
+                             "group": group, "n": sum(len(ls.get(k) or []) for k in ("level_up", "tm_hm", "tutor", "egg"))}
+    return out
+
+
+def cmd_test_ours(args):
+    """How well it guesses the learnsets the group made, trained on official only vs official + the group's other lines."""
+    ref, species, moves, egg = data()
+    mine = {k: v for k, v in ours(ref).items() if v["group"] and v["n"] >= 15}
+    species.update(mine)
+    lines = sorted({v["root"] for v in mine.values()})
+    rng = np.random.default_rng(1)
+    fold_of = dict(zip(lines, rng.integers(0, 5, len(lines))))
+    off = sorted(n for n in species if not n.startswith("our:"))
+    M = len(moves)
+    res = defaultdict(list)
+    for k in range(5):
+        te = [n for n, v in mine.items() if fold_of[v["root"]] == k]
+        tr_ours = [n for n, v in mine.items() if fold_of[v["root"]] != k]
+        Dte = build(ref, species, moves, egg, te)
+        Y = Dte["y"].reshape(len(te), M)
+        for label, names in (("official only", off), ("official + the group's lines (x3 weight)", off + tr_ours)):
+            D = build(ref, species, moves, egg, names)
+            D["w"] = np.concatenate([np.full(M, 3.0 if n.startswith("our:") else 1.0) for n in names])
+            P = fit(D, M, len(egg))
+            sc = score(P, Dte).reshape(len(te), M)
+            for i in range(len(te)):
+                want = Y[i] > 0
+                K = int(want.sum())
+                if K >= 5:
+                    res[label].append(want[np.argsort(-sc[i])[:K]].mean())
+        print("fold %d done (%d of our Pokemon)" % (k + 1, len(te)), file=sys.stderr)
+    print("Share of the group's own learnsets found in the top-K guesses, lines never seen:")
+    for label, v in res.items():
+        print("  %-44s %.1f %%  (%d Pokemon)" % (label, 100 * np.mean(v), len(v)))
 
 
 def cmd_test(args):
@@ -218,11 +290,12 @@ def main():
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     sub = p.add_subparsers(dest="cmd", required=True)
     sub.add_parser("test")
+    sub.add_parser("test-ours")
     sub.add_parser("train")
     sp = sub.add_parser("show")
     sp.add_argument("species", nargs="+")
     args = p.parse_args()
-    {"test": cmd_test, "train": cmd_train, "show": cmd_show}[args.cmd](args)
+    {"test": cmd_test, "test-ours": cmd_test_ours, "train": cmd_train, "show": cmd_show}[args.cmd](args)
 
 
 if __name__ == "__main__":

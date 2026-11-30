@@ -75,7 +75,14 @@ ROLES = {
     "physical_wall": {"evs": ("hp", "def"), "label": "Physical wall", "say": "stands up to physical attackers and wears the foe down"},
     "special_wall": {"evs": ("hp", "spd"), "label": "Special wall", "say": "stands up to special attackers and wears the foe down"},
     "fast_support": {"evs": ("hp", "spe"), "label": "Fast support", "say": "moves first to set things up for the team"},
+    # Trick Room (30 Nov 2026, Arvind on Gravriel: "er han ikke en trick room sweeper da?"): slow and strong, no Speed at all,
+    # a nature that lowers Speed and Speed IV 0, so it moves first while Trick Room is up
+    "trick_room_physical": {"evs": ("hp", "atk"), "label": "Trick Room physical attacker",
+                            "say": "is slow on purpose: under Trick Room it moves first and hits hard with physical moves"},
+    "trick_room_special": {"evs": ("hp", "spa"), "label": "Trick Room special attacker",
+                           "say": "is slow on purpose: under Trick Room it moves first and hits hard with special moves"},
 }
+TRICK_ROOM = ("trick_room_physical", "trick_room_special")
 HAZARDS = {"stealthrock", "spikes", "toxicspikes", "stickyweb"}
 SCREENS = {"reflect", "lightscreen", "auroraveil"}
 TYPES = md.TYPES
@@ -245,6 +252,8 @@ def spread_role(spread):
     """Smogon's 'Nature:hp/atk/def/spa/spd/spe' (Champions stat points, 0-32) -> one of ROLES (or None)"""
     nature, pts = spread.split(":")
     pts = dict(zip(SPREAD_KEYS, (int(x) for x in pts.split("/"))))
+    if pts["spe"] == 0 and nature in ("Brave", "Relaxed", "Quiet", "Sassy"):     # minus Speed, no Speed points: Trick Room
+        return "trick_room_special" if nature == "Quiet" or pts["spa"] > pts["atk"] else "trick_room_physical"
     top = sorted(SPREAD_KEYS, key=lambda k: (-pts[k], SPREAD_KEYS.index(k)))[:2]
     pair = set(top)
     for name, r in ROLES.items():
@@ -553,6 +562,8 @@ def ev_spread(role, mon):
     rest = next(k for k in ("hp", "spd", "def", "spe") if k not in (a, b))
     evs[rest] = 4
     fast = mon["spe"] >= 85
+    if role in TRICK_ROOM:
+        return ("Brave" if role == "trick_room_physical" else "Quiet"), {TO_STAT[k]: v for k, v in evs.items() if v}
     up = {"fast_physical": "spe" if fast else "atk", "fast_special": "spe" if fast else "spa", "bulky_physical": "atk", "bulky_special": "spa",
           "physical_wall": "def", "special_wall": "spd", "fast_support": "spe"}[role]
     # lower the attacking stat the set does not use
@@ -598,7 +609,8 @@ def predict_one(sid, d, kind, K, model, mvref, learn, items, nfe):
         return (info.get("power") or 0) * (1.5 if info.get("type") in mon["types"] else 1)
 
     def pick_moves(role):
-        cat = "Physical" if role in ("fast_physical", "bulky_physical") else "Special" if role in ("fast_special", "bulky_special") else None
+        cat = "Physical" if role in ("fast_physical", "bulky_physical", "trick_room_physical") else \
+            "Special" if role in ("fast_special", "bulky_special", "trick_room_special") else None
         adj = {}
         own = "Physical" if mon["phys"] >= 0.5 else "Special"     # a wall attacks with its better attacking stat
         for mv, p in scores.items():
@@ -628,7 +640,9 @@ def predict_one(sid, d, kind, K, model, mvref, learn, items, nfe):
             strong = [m for m in stab if (info_of(m).get("power") or 0) >= 70]
             if strong or stab:
                 chosen.append(max((strong or stab)[:3], key=strength))
-        max_status = 1 if role in ATTACKERS else 3
+        max_status = 1 if role in ATTACKERS or role in TRICK_ROOM else 3
+        if role in TRICK_ROOM and "Trick Room" in adj:      # sets its own Trick Room
+            chosen.append("Trick Room")
         for mv in ranked:
             if len(chosen) == 4:
                 break
@@ -706,7 +720,7 @@ def predict_one(sid, d, kind, K, model, mvref, learn, items, nfe):
         if item:
             say += " " + ITEM_SAY.get(item, "Holds %s." % item)
         sets.append({"name": ROLES[role]["label"], "role": role, "chance": round(float(p), 2), "moves": moves, "item": item, "ability": ability,
-                     "nature": nature, "evs": evs, "say": say})
+                     "nature": nature, "evs": evs, "say": say, **({"ivs": {"speed": 0}} if role in TRICK_ROOM else {})})
     top_items = pick_item([m for s in sets[:1] for m in s["moves"]], sets[0]["role"] if sets else "fast_physical")[:12]
     # percentages as whole numbers ("used on 27 % of sets" for a move, "27 % pick it" for an item or ability)
     return {"moves": [[m, int(round(100 * p))] for m, p in sorted(scores.items(), key=lambda x: -x[1])[:60] if p >= 0.005],

@@ -38,7 +38,7 @@ if (isMainThread) {
     while (idx.size < 6) idx.add(Math.floor(rng() * pools.length));
     return [...idx].map(i => { const p = pools[i], k = pickSet(p.sets), set = p.sets[k];
       return {key: p.sid + "#" + k, set: {name: p.species, species: p.species, item: set.item || "", ability: set.ability, moves: set.moves, nature: set.nature,
-        evs: Object.assign({hp: 0, atk: 0, def: 0, spa: 0, spd: 0, spe: 0}, set.evs), ivs: {hp: 31, atk: 31, def: 31, spa: 31, spd: 31, spe: 31}, gender: ""}}; });
+        evs: Object.assign({hp: 0, atk: 0, def: 0, spa: 0, spd: 0, spe: 0}, set.evs), ivs: Object.assign({hp: 31, atk: 31, def: 31, spa: 31, spd: 31, spe: 31}, set.ivs || {}), gender: ""}}; });
   };
   for (let b = 0; b < workerData.n; b++) {
     try {

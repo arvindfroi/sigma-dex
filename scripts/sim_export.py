@@ -92,7 +92,8 @@ def main():
                 continue
             pools[kind].append({"sid": sid, "species": names[sid], "sets": [
                 {"moves": s["moves"], "item": s["item"], "ability": s["ability"] or "No Ability", "nature": s["nature"], "role": s["role"],
-                 "evs": {STAT_KEYS[k]: v for k, v in s["evs"].items()}, "chance": s["chance"]} for s in ss]})
+                 "evs": {STAT_KEYS[k]: v for k, v in s["evs"].items()}, "ivs": {STAT_KEYS[k]: v for k, v in (s.get("ivs") or {}).items()},
+                 "chance": s["chance"]} for s in ss]})
     (out / "pools.json").write_text(json.dumps(pools, ensure_ascii=False, indent=1), encoding="utf-8")
     print("%d species, %d custom moves, %d move changes, %d custom abilities (%d without a description: %s); pools: %d singles, %d doubles -> %s" % (
         len(pokedex), len(custom_moves), len(changes), len(abilities), len(undescribed), ", ".join(undescribed), len(pools["singles"]), len(pools["doubles"]), out))
