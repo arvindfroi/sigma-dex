@@ -46,3 +46,7 @@ sabertann_3d_film_*
 
 # music pipeline test renders
 music_tests/
+
+# MUSIC tab files: unpacked from the music-v1 release by the website build, never committed
+site/music/
+musikk_kit/

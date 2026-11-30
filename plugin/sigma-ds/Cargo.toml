@@ -1,0 +1,20 @@
+[package]
+name = "sigma_ds"
+version = "0.1.0"
+edition = "2021"
+description = "Plays the game's own DS music instruments, recognises our game songs and gives every track its sound"
+publish = false
+
+[lib]
+crate-type = ["cdylib", "lib"]
+
+[dependencies]
+nih_plug = { git = "https://github.com/robbert-vdh/nih-plug.git", rev = "de421011f41a6d10fc8c7a6084e4f4dee0143683", default-features = false, features = ["vst3"] }
+nih_plug_egui = { git = "https://github.com/robbert-vdh/nih-plug.git", rev = "de421011f41a6d10fc8c7a6084e4f4dee0143683" }
+serde = { version = "1.0", features = ["derive"] }
+parking_lot = "0.12"
+libc = "0.2"
+
+[dev-dependencies]
+# (already in the build through nih-plug: the test host in examples/host.rs uses its CLAP definitions)
+clap-sys = { git = "https://github.com/micahrj/clap-sys.git", rev = "25d7f53fdb6363ad63fbd80049cb7a42a97ac156" }

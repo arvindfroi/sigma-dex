@@ -78,6 +78,16 @@ jobs:
             exit 0
           fi
           exit 1
+      - name: Add the MUSIC tab's previews and MIDI files (from the music-v1 release, never committed)
+        if: github.event_name != 'pull_request' && steps.save.outputs.superseded != 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if gh release download music-v1 --repo "$GITHUB_REPOSITORY" --pattern music_site.zip --dir "$RUNNER_TEMP"; then
+            mkdir -p site/music && unzip -q -o "$RUNNER_TEMP/music_site.zip" -d site/music
+          else
+            echo "No music release yet: the MUSIC tab lists the songs without previews."
+          fi
       - name: Package the website
         if: github.event_name != 'pull_request' && steps.save.outputs.superseded != 'true'
         uses: actions/upload-pages-artifact@v3

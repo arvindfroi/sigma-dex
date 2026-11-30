@@ -12,3 +12,11 @@ starters: [leafing, torchbat, waffy]
 web_edits:
   url: https://hlkabnevaljtrbldgeqm.supabase.co
   key: sb_publishable_wCNbjGSHaUnR-Iur5Z86SA_RlJetVYW
+
+# The MUSIC tab: the Sigma DS plugin downloads and every game song (preview + MIDI). The files are Nintendo's music
+# and sounds, so they live in this GitHub release, not in git; the website build unpacks music_site.zip into site/music.
+music:
+  release: https://github.com/arvindfroi/sigma-dex/releases/download/music-v1
+  tag: music-v1
+  windows: Sigma_DS_Windows.zip
+  mac: Sigma_DS_Mac.zip

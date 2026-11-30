@@ -218,6 +218,41 @@ img[src$="ds-icon.png"] { aspect-ratio: 1 / 1; object-fit: cover !important; obj
 .page { flex: 1 1 auto; border-style: solid; border-width: 15px; border-image: var(--box) 5 fill / 15px stretch; padding: 0 6px 6px; min-height: 0; overflow: auto; }
 .page > h2:first-child, .page > div > h2:first-child { margin-top: 4px; }
 
+/* MUSIC: the Sigma DS plugin up top (download + four steps), then the game's songs like the dex list */
+.mhero { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr); gap: 18px; align-items: center; }
+@media (max-width: 760px) { .mhero { grid-template-columns: minmax(0, 1fr); gap: 12px; } }
+.mhero .logo { font-family: var(--display); font-size: 32px; line-height: 1; color: var(--pri); letter-spacing: 1px; }
+.mhero .mtag { color: var(--muted); font-size: 14px; margin: 6px 0 12px; }
+.mhero .dl { display: flex; gap: 8px; flex-wrap: wrap; }
+.mhero .dl a { text-decoration: none; }
+.mhero .for { font-size: 12px; color: var(--muted); margin-top: 8px; font-family: var(--display); }
+.steps { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; counter-reset: st; }
+@media (max-width: 520px) { .steps { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.steps div { background: var(--soft); padding: 10px 6px 8px; text-align: center; box-shadow: inset 0 0 0 2px var(--line); }
+.steps div::before { counter-increment: st; content: counter(st); display: block; font-family: var(--display); font-size: 22px; line-height: 1; color: var(--pri); }
+.steps b { display: block; font-family: var(--display); font-weight: 400; font-size: 15px; margin-top: 4px; }
+.steps span { display: block; color: var(--muted); font-size: 12px; line-height: 1.3; margin-top: 2px; }
+.mhelp { margin-top: 10px; font-size: 13px; }
+.mhelp summary { cursor: pointer; color: var(--pri); font-family: var(--display); }
+.mhelp div { margin-top: 6px; line-height: 1.6; }
+.mhelp code { background: var(--soft); padding: 1px 4px; font-size: 12px; word-break: break-all; }
+.mtools { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; margin: 18px 0 8px; }
+.mtools input { flex: 1 1 220px; }
+.mtools select { flex: 0 1 230px; }
+.mtools .n { font-family: var(--display); font-size: 13px; color: var(--muted); }
+.dexlist.songs tr.mon td:first-child { padding-left: 6px; width: 44px; }
+.dexlist.songs tr.mon td:first-child::before { content: none; }
+.dexlist.songs .pl { width: 34px; height: 30px; padding: 0; font-size: 13px; }
+.dexlist.songs tr.on .pl { background: var(--pri); color: #ffffff; border-color: var(--pri-edge); }
+.dexlist.songs tr.on td { background: var(--soft); }
+.dexlist.songs .nm small { display: block; font-family: var(--body); font-size: 12px; color: var(--muted); }
+.dexlist.songs td.dl { text-align: right; width: 70px; }
+.dexlist.songs td.dl a { font-family: var(--display); font-size: 13px; text-decoration: none; white-space: nowrap; }
+.stage .noart.songnote { font-size: 72px; line-height: 1; margin-bottom: 52px; }
+.stage .noart.songnote.on { animation: songbob .5s steps(2) infinite; }
+@keyframes songbob { 50% { transform: translateY(-6px); } }
+.songfacts { flex-wrap: wrap; }
+.songfacts span { font-family: var(--display); font-size: 13px; padding: 2px 8px; background: var(--soft); box-shadow: inset 0 0 0 2px var(--line); }
 /* inside the pages */
 .entry { border-left: 6px solid var(--pink); background: var(--soft); padding: 8px 12px; margin-top: 10px; white-space: pre-line; }
 .status { margin-top: 10px; }
@@ -9175,7 +9210,7 @@ function renderList(list) {
 let view = "species";
 // CHARACTERS is a main tab next to TEAMS and REQUESTS (2026-11-27, Arvind: "istedfor at character er inne på more -> characters så
 // burde det være vedsiden teams request og den main menu baren")
-const MAIN_TABS = [["species", "POKEDEX", "purple"], ["teams", "TEAMS", "pink"], ["board", "REQUESTS", "pink"], ["chars", "CHARACTERS", "purple"], ["sprites", "SPRITES", "blue"], ["progress", "PROGRESS", "sky"]];
+const MAIN_TABS = [["species", "POKEDEX", "purple"], ["teams", "TEAMS", "pink"], ["board", "REQUESTS", "pink"], ["chars", "CHARACTERS", "purple"], ["sprites", "SPRITES", "blue"], ["progress", "PROGRESS", "sky"], ["music", "MUSIC", "blue"]];
 const MORE = [["swipe", "Frame 2 swipe"], ["lost", "Lost and found"], ["evo", "Evolution lines"], ["move", "New moves"], ["ability", "New abilities"], ["balance", "Balance"], ["reorder", "Change dex numbers"]];
 const WIDE_VIEWS = ["board", "progress", "teams", "chars", "reorder"];
 // What the top screen's dialog box says on each page.
@@ -9193,8 +9228,9 @@ const PAGE_HELP = {
   ability: "NEW ABILITIES\nAbilities our Pokemon use that are not in the game yet. Describe what they do, so they can be programmed.",
   balance: "BALANCE\nOur dex next to the official games: evolution lines, single types, base stat totals and types.",
   reorder: "DEX NUMBERS\nMove Pokemon to other numbers or make room between two. Nothing changes until you press Save.",
+  music: "MUSIC\nEvery song in the game. Listen, download it as MIDI and make your own version in FL Studio or Ableton with the Sigma DS plugin.",
 };
-const VIEW_COLOUR = {chars: "purple", swipe: "blue", evo: "blue", teams: "pink", species: "purple", board: "pink", sprites: "blue", progress: "sky", lost: "sky", move: "blue", ability: "pink", balance: "sky", reorder: "purple"};
+const VIEW_COLOUR = {chars: "purple", swipe: "blue", evo: "blue", teams: "pink", species: "purple", board: "pink", sprites: "blue", progress: "sky", lost: "sky", move: "blue", ability: "pink", balance: "sky", reorder: "purple", music: "blue"};
 
 function counts() {
   const playable = DEX.species.filter(s => !s.gameNeeds.length).length;
@@ -9225,6 +9261,7 @@ function drawTop() {
       h("button", {type: "button", class: "primary open-mon", onclick: () => openDetail(s)}, "▶ OPEN " + String(d.name).toUpperCase()));
     return;
   }
+  if (view === "music") { musicShown ? drawSongTop(screen, musicShown) : drawMusicTop(screen); return; }
   const c = counts();
   screen.replaceChildren(...[
     h("div", {}, h("div", {class: "screen-title"}, h("div", {class: "frame"}, view === "species" ? "SIGMA DEX" : (MAIN_TABS.find(t => t[0] === view) || MORE.find(t => t[0] === view) || [0, ""])[1].toUpperCase())),
@@ -9366,6 +9403,7 @@ function render() {
   if (view === "swipe") return renderSwipe();
   if (view === "lost") return renderLost();
   if (view === "progress") return renderProgress();
+  if (view === "music") return renderMusic();
   if (view === "board") return renderBoard();
   if (view === "move" || view === "ability") return renderCustom(view);
   const query = document.getElementById("search").value.trim().toLowerCase();
@@ -9444,6 +9482,102 @@ function renderProgress() {
       const slot = Array.from({length: size}, (_, i) => i + 1).find(n => !bySlot.has(n)); openEditor({data: {dex: slot}}); }}, "+ Add a Pokemon") : null)));
 }
 
+
+// ---------- MUSIC: every song in the game (a preview as the game plays it, the MIDI to download) and the Sigma DS plugin
+// (Arvind, 30 Nov: "litt som pokedex-siden ... previewe de OG laste de ned"; then "mye bedre ut ... ikke så mye tekst").
+// The previews and MIDI files come from the music-v1 release, never from git.
+let musicQuery = "", musicGroup = "", musicShown = null, musicPlaying = null;
+const musicAudio = new Audio();
+musicAudio.preload = "none";
+musicAudio.addEventListener("ended", () => { musicPlaying = null; if (view === "music") { drawTop(); drawSongRows(); } });
+musicAudio.addEventListener("timeupdate", () => {
+  const bar = document.getElementById("songpos"), t = document.getElementById("songtime");
+  if (bar && musicAudio.duration) bar.style.width = (100 * musicAudio.currentTime / musicAudio.duration) + "%";
+  if (t) t.textContent = mmss(musicAudio.currentTime);
+});
+function playSong(s) {
+  if (musicPlaying === s) { musicAudio.pause(); musicPlaying = null; }
+  else { musicAudio.src = s.preview; musicAudio.play().catch(() => { musicPlaying = null; drawTop(); drawSongRows(); }); musicPlaying = s; }
+  musicShown = s; drawTop(); drawSongRows();
+}
+const songNo = s => pad(DEX.music.songs.indexOf(s) + 1);
+function drawMusicTop(screen) {
+  const songs = DEX.music.songs;
+  screen.replaceChildren(
+    h("div", {}, h("div", {class: "screen-title"}, h("div", {class: "frame"}, "MUSIC")),
+      h("div", {class: "ctr"}, [["SONGS", songs.length], ["KINDS", new Set(songs.map(s => s.group)).size], ["MIDI", songs.length]].map(([label, n]) =>
+        h("div", {class: "frame"}, h("b", {}, String(n)), h("span", {}, label))))),
+    h("div", {class: "dlg"}, "Point at a song to see it here.\n\u25b6 listens, \u2b07 takes the MIDI."));
+}
+function drawSongTop(screen, s) {
+  const more = s.instruments.length > 5 ? " +" + (s.instruments.length - 5) : "";
+  const playing = musicPlaying === s;
+  screen.replaceChildren(...[
+    h("div", {class: "namebar"}, h("div", {class: "frame no"}, "No." + songNo(s)), h("div", {class: "frame"}, h("h3", {style: "font-size:20px"}, s.title.toUpperCase()))),
+    h("div", {class: "preview-types songfacts"}, h("span", {}, s.group), h("span", {}, mmss(s.seconds)), h("span", {}, s.bpm + " BPM"), h("span", {}, s.tracks + " tracks")),
+    h("div", {class: "stage"}, h("div", {class: "noart songnote" + (playing ? " on" : "")}, "♪")),
+    playing ? h("div", {class: "exp"}, h("span", {id: "songtime"}, mmss(musicAudio.currentTime || 0)),
+      h("div", {class: "track"}, h("i", {id: "songpos", style: "width:0%"})), h("span", {}, mmss(s.preview_seconds || 40))) : null,
+    h("div", {class: "dlg"}, (s.instruments.length ? s.instruments.slice(0, 5).join(", ") + more : "—") + "\n" + (s.loop_from !== null ? "Loops at " + mmss(s.loop_from) + "." : "Plays once.")),
+    h("button", {type: "button", class: "primary open-mon", onclick: () => playSong(s)}, playing ? "❚❚ STOP" : "▶ LISTEN")].filter(Boolean));
+}
+function songList() {
+  const q = musicQuery.trim().toLowerCase();
+  return DEX.music.songs.filter(s => (!musicGroup || s.group === musicGroup)
+    && (!q || (s.title + " " + s.name + " " + s.group + " " + s.instruments.join(" ")).toLowerCase().includes(q)));
+}
+function drawSongRows() {
+  const body = document.getElementById("songrows");
+  if (!body) return;
+  const list = songList();
+  body.replaceChildren(...list.map(s => h("tr", {class: "mon" + (musicPlaying === s ? " on" : ""), tabindex: "0",
+      onmouseenter: () => { if (!musicPlaying && musicShown !== s) { musicShown = s; drawTop(); } }, onfocus: () => { if (!musicPlaying) { musicShown = s; drawTop(); } },
+      onclick: ev => { if (!ev.target.closest("a")) playSong(s); }, onkeydown: ev => ev.key === "Enter" && playSong(s)},
+    h("td", {}, h("button", {type: "button", class: "small pl", "aria-label": (musicPlaying === s ? "Stop " : "Listen to ") + s.title,
+      onclick: ev => { ev.stopPropagation(); playSong(s); }}, musicPlaying === s ? "\u275a\u275a" : "\u25b6")),
+    h("td", {class: "sub"}, songNo(s)),
+    h("td", {class: "nm"}, s.title, h("small", {}, s.group)),
+    h("td", {class: "num"}, mmss(s.seconds)),
+    h("td", {class: "dl"}, h("a", {href: s.midi, title: "Download the MIDI", download: s.title.replace(/[\\/:*?"<>|]/g, "") + ".mid"}, "\u2b07 MIDI")))));
+  const n = document.getElementById("songcount");
+  if (n) n.textContent = list.length + (list.length === DEX.music.songs.length ? " songs" : " / " + DEX.music.songs.length);
+}
+function renderMusic() {
+  const M = DEX.music || {songs: [], plugin: {}};
+  const groups = [...new Set(M.songs.map(s => s.group))].sort();
+  const dl = (label, href) => href ? h("a", {href}, h("button", {type: "button", class: "primary"}, "\u2b07 " + label)) : null;
+  const code = text => h("code", {}, text);
+  document.getElementById("grid").replaceChildren(h("div", {style: "grid-column:1/-1"},
+    h("div", {class: "frame"},
+      h("div", {class: "mhero"},
+        h("div", {},
+          h("div", {class: "logo"}, "SIGMA DS"),
+          h("div", {class: "mtag"}, "The game's own instruments in FL Studio and Ableton. It knows every song in the game."),
+          h("div", {class: "dl"}, dl("WINDOWS", M.plugin.windows), dl("MAC", M.plugin.mac)),
+          h("div", {class: "for"}, "VST3 \u00b7 free \u00b7 v0.1")),
+        h("div", {class: "steps"},
+          h("div", {}, h("b", {}, "Install"), h("span", {}, "into your VST3 folder")),
+          h("div", {}, h("b", {}, "Import"), h("span", {}, "a song's MIDI from below")),
+          h("div", {}, h("b", {}, "Add"), h("span", {}, "Sigma DS on every track")),
+          h("div", {}, h("b", {}, "Play"), h("span", {}, "\u201cIs this \u2026?\u201d \u2192 Yes")))),
+      h("details", {class: "mhelp"}, h("summary", {}, "Install help"),
+        h("div", {},
+          h("b", {}, "Windows: "), "copy ", code("Sigma DS.vst3"), " to ", code("C:\\Program Files\\Common Files\\VST3"), h("br"),
+          h("b", {}, "Mac: "), "copy it to ", code("~/Library/Audio/Plug-Ins/VST3"), ", then run ", code("xattr -dr com.apple.quarantine ~/Library/Audio/Plug-Ins/VST3/\"Sigma DS.vst3\""), " in Terminal", h("br"),
+          h("b", {}, "Then: "), "FL: Options \u2192 Manage plugins \u2192 Find installed plugins \u00b7 Ableton: restart Live", h("br"),
+          h("b", {}, "Own song? "), "skip the MIDI and pick a sound per track in the plugin"))),
+    h("div", {class: "mtools"},
+      h("input", {type: "search", placeholder: "Search songs", "aria-label": "Search songs", value: musicQuery,
+        oninput: ev => { musicQuery = ev.target.value; drawSongRows(); }}),
+      h("select", {"aria-label": "Kind of song", onchange: ev => { musicGroup = ev.target.value; drawSongRows(); }},
+        h("option", {value: ""}, "All kinds"),
+        groups.map(g => { const o = h("option", {value: g}, g + " (" + M.songs.filter(s => s.group === g).length + ")"); if (g === musicGroup) o.selected = true; return o; })),
+      h("span", {class: "n", id: "songcount"})),
+    M.songs.length ? h("div", {class: "scroll"}, h("table", {class: "dexlist songs"},
+      h("thead", {}, h("tr", {}, h("th", {}, ""), h("th", {}, "No."), h("th", {}, "Song"), h("th", {class: "num"}, "Time"), h("th", {}, ""))),
+      h("tbody", {id: "songrows"}))) : h("div", {class: "empty"}, "No songs yet.")));
+  drawSongRows();
+}
 
 // ---------- the sprite tray: the drawing line, always in view (Arvind, 15 Oct: "it would be cool to see a queue and minimize
 // windows while sprites are being built; it feels a bit scary to leave it while it works"). Bottom right of every page:

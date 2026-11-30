@@ -110,11 +110,19 @@ def main():
     official_path = ROOT / "data" / "engine" / "official_species.json"
     legendaries_path = ROOT / "data" / "legendaries.yaml"
 
+    # The MUSIC tab: the song list (titles and facts, in git) and the plugin downloads (files in the music release)
+    songs_path = ROOT / "data" / "music" / "songs.json"
+    music_cfg = config.get("music") or {}
+    release = music_cfg.get("release", "").rstrip("/")
+    music = {"songs": json.loads(songs_path.read_text(encoding="utf-8")) if songs_path.exists() else [],
+             "plugin": {os_: "%s/%s" % (release, music_cfg[os_]) for os_ in ("windows", "mac") if release and music_cfg.get(os_)}}
+
     cursor_path = ROOT / "data" / "web_edits_cursor.txt"
     payload = {
         "project": config.get("project", "Pokedex"), "dex_size": config.get("dex_size", 151),
         "species": entries, "types": dexlib.TYPES, "checks": dexlib.CHECK_LIST,
         "custom": {"move": engine["custom"]["moves"], "ability": engine["custom"]["abilities"]},
+        "music": music,
         "images": images, "sprites": sprite_info, "ds_sprites": ds_sprites, "showdown": showdown, "studio": studio,
         # the held items you can get in Origin HeartGold (scripts/set_predictor.py items): the team builder offers only these
         "game_items": json.loads((ROOT / "data" / "engine" / "game_items.json").read_text(encoding="utf-8"))["battle"]
