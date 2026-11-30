@@ -320,6 +320,24 @@ Ubers) but the lower stages were close to chance (UU: 3 of 39), tier order rho 0
 the page opens with the random-battle tiers and offers "Strong teams" as a switch. More searches per stage (64 teams
 is coarse for a 4.5 % line) would be the next thing to try; ~10 minutes per stage with 16 workers.
 
+#### Team synergy (1 Dec 2026)
+
+Arvind: "be sure to analyse team synergi ... slow mons and trick room setters for example". Two ways, both on the page:
+
+- `python scripts/sim_synergy.py singles.jsonl doubles.jsonl --pools pools_all.json --site site/battle_balance.json
+  [--controlled syn_results.jsonl]`: the battle regression with team columns next to every Pokemon's own strength. Only
+  what a team has TOGETHER can be told apart from its members (a count like "slow Pokemon" is just the sum of member
+  columns, so it is left out): Trick Room setter x slow Pokemon, weather setter x users, screens x setup, Tailwind x
+  fast (doubles), any hazards, any removal, speed control, redirection, the worst shared weakness and the number of types
+  hit super-effectively. Round 6 (300k singles, 200k doubles), win-chance points: coverage +0.6 per type and shared
+  weakness -0.6/-0.8 per extra weak Pokemon in both formats; singles: rain users +1.2, sun +0.9, Trick Room x slow -0.8;
+  doubles: rain users +2.5, sand +2.2, speed control +2.0, sun +1.4, Trick Room x slow +0.5, hazards -2.0, Tailwind x
+  fast -0.7. Strong Pokemon matter more: the strongest add ~20 points each.
+- `node scripts/sim/synergy_test.js POOLS_ALL kind trickroom|rain|sun|tailwind TRIALS 8 AI`: head to head. Each trial
+  takes one setter, 3 teammates it should help or 3 it should not, the same 2 fillers and opponent, and plays 4 games
+  with one seed (right/wrong teammates x with/without the effect, the effect swapped for Splash or No Ability); synergy =
+  the difference of the differences, so the filler's own cost cancels. Results go into the page with `--controlled`.
+
 ### Removing a Pokemon
 
 Open the Pokemon, press **Edit**, and open **Remove this Pokemon from the dex** at the bottom. Type

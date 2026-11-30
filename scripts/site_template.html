@@ -1262,6 +1262,14 @@ span.mergethumb { display: inline-flex; align-items: center; justify-content: ce
 .fsbar { position: relative; height: 10px; background: var(--line); }
 .fsbar i { position: absolute; top: 0; bottom: 0; }
 .fsbar::after { content: ""; position: absolute; left: 50%; top: -3px; bottom: -3px; width: 2px; background: var(--ink); }
+.synlist { display: grid; gap: 2px; }
+.synrow { display: grid; grid-template-columns: minmax(0, 1fr) 160px 48px 52px; gap: 8px; align-items: center; font-size: 14px; }
+.synrow.unsure { opacity: .6; }
+.synbar { position: relative; height: 12px; background: var(--line); }
+.synbar::after { content: ""; position: absolute; left: 50%; top: -3px; bottom: -3px; width: 2px; background: var(--ink); }
+.synbar .range { position: absolute; top: 3px; bottom: 3px; background: var(--edge2); }
+.synbar .dot { position: absolute; top: -2px; width: 10px; height: 16px; margin-left: -5px; }
+@media (max-width: 760px) { .synrow { grid-template-columns: minmax(0, 1fr) 90px 40px; } .synrow > :last-child { display: none; } }
 .botpicks { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 4px 14px; }
 .botpick { display: grid; grid-template-columns: minmax(0, 1fr) 70px 40px; gap: 6px; align-items: center; }
 .bbar { height: 10px; background: var(--line); } .bbar i { display: block; height: 100%; background: var(--pri); }
@@ -8026,6 +8034,31 @@ const TIER_SAY = {Ubers: "plays like the strongest official Pokémon (Smogon's U
   UU: "plays like Smogon's UU", RU: "plays like Smogon's RU", NU: "plays like Smogon's NU", "Below NU": "weaker than most NU Pokémon",
   Top: "stronger than three in four official doubles picks", Strong: "stronger than half the official doubles picks", Fair: "in the lower half of the official doubles picks",
   Weak: "weaker than three in four official doubles picks"};
+// Team synergy (1 Dec 2026, Arvind: "analyse team synergi og synergy between pokemon ... slow mons and trick room setters"):
+// what a team's COMBINATION adds beyond its members' own strength (scripts/sim_synergy.py), and the head-to-head checks of
+// scripts/sim/synergy_test.js (the same setter with the right or the wrong teammates, with and without its effect).
+function synergyBox(K) {
+  const rows = K.synergy.slice().sort((a, b) => Math.abs(b.z) - Math.abs(a.z));
+  const span = list => Math.max(1, ...list.map(r => Math.max(Math.abs(r.ci95[0]), Math.abs(r.ci95[1]))));
+  const fmt = v => (v > 0 ? "+" : v < 0 ? "−" : "") + Math.abs(v).toFixed(1);
+  const line = (r, top) => {
+    const pct = v => Math.max(0, Math.min(100, 50 + 50 * v / top));
+    const sure = r.ci95[0] > 0 || r.ci95[1] < 0;
+    return h("div", {class: "synrow" + (sure ? "" : " unsure"), title: "Win chance " + fmt(r.points) + " points (95 % range " + fmt(r.ci95[0]) + " to " + fmt(r.ci95[1]) + "); " + Math.round(100 * r.teams_share) + " % of the random teams had it"},
+      h("span", {class: "synsay"}, r.say),
+      h("div", {class: "synbar"}, h("i", {class: "range", style: "left:" + pct(Math.min(r.ci95[0], r.ci95[1])) + "%;width:" + (pct(Math.max(r.ci95[0], r.ci95[1])) - pct(Math.min(r.ci95[0], r.ci95[1]))) + "%"}),
+        h("i", {class: "dot", style: "left:" + pct(r.points) + "%;background:" + (r.points >= 0 ? "var(--good)" : "var(--bad)")})),
+      h("b", {class: "num"}, fmt(r.points)), sure ? h("span", {class: "badge", title: "The whole 95 % range is on one side of zero"}, "sure") : h("span", {class: "sub"}, "unsure"));
+  };
+  const C = K.controlled || [];
+  const NAME = {trickroom: "Trick Room with slow teammates", rain: "Rain with rain users", sun: "Sun with sun users", tailwind: "Tailwind with mid-speed teammates"};
+  return h("div", {}, h("h3", {}, "Team synergy"),
+    h("p", {class: "sub"}, "How much a combination adds to the win chance beyond its members being strong on their own (in win-chance points per unit; the dot is the estimate, the bar how sure). Picking strong Pokémon matters much more: the strongest add about " +
+      Math.round(100 * Math.max(...K.mons.map(m => m.s)) / 4) + " points each."),
+    h("div", {class: "synlist"}, rows.map(r => line(r, span(rows)))),
+    C.length ? [h("p", {class: "sub", style: "margin-top:8px"}, "Checked head to head: the same setter with the teammates it should help or with others, each with and without its effect, against the same opponents (" + C[0].trials.toLocaleString() + " games each). The number is how much MORE it helps the right teammates:"),
+      h("div", {class: "synlist"}, C.map(c => line({say: (NAME[c.arche] || c.arche) + (c.ai && c.ai !== "ai_v1.js" ? " (smarter AI)" : ""), points: c.synergy_points, ci95: c.ci95, z: 0, teams_share: 0}, span(C))))] : null);
+}
 function battleBox() {
   if (!BATTLE) {
     fetch("battle_balance.json", {cache: "no-cache"}).then(r => r.ok ? r.json() : {kinds: {}}).catch(() => ({kinds: {}}))
@@ -8102,6 +8135,7 @@ function battleBox() {
     h("div", {class: "fscols"},
       h("div", {}, h("h3", {}, "Strong for its stats"), h("p", {class: "sub"}, "Wins more than its base stat total says: its moves, ability or typing carry it. Check these first if something feels too good."), strong.map(statRow)),
       h("div", {}, h("h3", {}, "Weak for its stats"), h("p", {class: "sub"}, "Wins less than its stats say. Often a thin movepool: its edit form has \"Play better: moves that make it stronger\"."), weak.map(statRow))),
+    K.synergy && K.synergy.length ? synergyBox(K) : null,
     bot.length ? h("div", {}, h("h3", {}, "What the team-building bot picks"),
       h("p", {class: "sub"}, "A search for the teams that win the most (a genetic search over thousands of battles). How often each Pokémon is in its best teams:"),
       h("div", {class: "botpicks"}, bot.slice(0, 12).map(p => {
@@ -9473,7 +9507,9 @@ function fitRows(team) {
   return lastStages(teamIds).filter(x => (!rules.type || x.data.types.includes(rules.type)) && !(rules.noLegend && legs.has(x.id))).map(x => {
     const types = x.data.types, ab = x.data.abilities || {}, abs = [ab.primary, ab.secondary, ab.hidden].filter(filled), xab = abs[0] || "";
     const st = battleStrength(x.id);
-    let score = st !== null ? 4 * st : (Math.min(x.bst, 600) - 450) / 60;   // the battle test's strength (about -0.8 .. +0.8), else BST
+    // the battle test's strength (about -0.8 .. +0.8), else BST. Weighted up on 1 Dec: in the synergy analysis a strong
+    // Pokemon adds ~20 win points, a combination only a few
+    let score = st !== null ? 6 * st : (Math.min(x.bst, 600) - 450) / 60;
     const why = [];
     const res = hot.filter(t => defMult(t, types, xab) < 1), weak = hot.filter(t => defMult(t, types, xab) > 1);
     score += 2 * res.length - 1.5 * weak.length;
@@ -9488,9 +9524,10 @@ function fitRows(team) {
     const answers = threats.filter(r => r.x.id !== x.id && hitsHard(r.x.data.types, (r.x.data.abilities || {}).primary || "") || r.x.data.types.every(t => defMult(t, types, xab) < 1));
     score += 0.5 * Math.min(answers.length, 10);
     if (answers.length) why.push("answers " + answers.slice(0, 3).map(r => r.x.data.name).join(", ") + (answers.length > 3 ? " +" + (answers.length - 3) : ""));
-    if (wantTR && learnable(x.id).some(v => norm(v.name) === "trickroom")) { score += 2; why.push("sets Trick Room"); }
+    // Trick Room only counts in doubles: head to head it helped slow teammates there (about +2 win points) but not in singles
+    if (wantTR && setFormat === "doubles" && learnable(x.id).some(v => norm(v.name) === "trickroom")) { score += 1.5; why.push("sets Trick Room"); }
     const brings = abs.map(a => WEATHER_SET[norm(a)]).find(w => w && needs.has(w) && !gives.has(w));
-    if (brings) { score += 2.5; why.push("brings " + brings); }
+    if (brings) { score += 2.5; why.push("brings " + brings); }        // measured: +4 to +5.5 win points for weather users
     const uses = abs.map(a => WEATHER_USE[norm(a)]).find(w => w && gives.has(w));
     if (uses) { score += 1.5; why.push("uses your " + uses); }
     if (st !== null && st > 0.25) why.push("strong in the battle test");
