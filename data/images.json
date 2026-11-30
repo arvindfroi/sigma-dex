@@ -2023,13 +2023,6 @@
     "editor": null
   },
   {
-    "id": 636,
-    "species": "sigmanian-sudowoodo",
-    "file": "assets/concept-art/sigmanian-sudowoodo/636.png",
-    "caption": "[ds-icon] sprite #55",
-    "editor": null
-  },
-  {
     "id": 645,
     "species": "wump",
     "file": "assets/concept-art/wump/645.png",
@@ -2044,13 +2037,6 @@
     "editor": null
   },
   {
-    "id": 658,
-    "species": "wump",
-    "file": "assets/concept-art/wump/658.png",
-    "caption": "[ds-icon] sprite #62",
-    "editor": null
-  },
-  {
     "id": 660,
     "species": "twemp",
     "file": "assets/concept-art/twemp/660.png",
@@ -2062,13 +2048,6 @@
     "species": "twemp",
     "file": "assets/concept-art/twemp/665.png",
     "caption": "[ds-back] sprite #64",
-    "editor": null
-  },
-  {
-    "id": 666,
-    "species": "twemp",
-    "file": "assets/concept-art/twemp/666.png",
-    "caption": "[ds-icon] sprite #64",
     "editor": null
   },
   {
@@ -2261,13 +2240,6 @@
     "editor": null
   },
   {
-    "id": 734,
-    "species": "motinky",
-    "file": "assets/concept-art/motinky/734.png",
-    "caption": "[ds-icon] sprite #77",
-    "editor": null
-  },
-  {
     "id": 735,
     "species": "motinky",
     "file": "assets/concept-art/motinky/735.png",
@@ -2279,13 +2251,6 @@
     "species": "balleisk",
     "file": "assets/concept-art/balleisk/740.png",
     "caption": "[ds-front] sprite #79",
-    "editor": null
-  },
-  {
-    "id": 742,
-    "species": "balleisk",
-    "file": "assets/concept-art/balleisk/742.png",
-    "caption": "[ds-icon] sprite #79",
     "editor": null
   },
   {
@@ -2471,13 +2436,6 @@
     "editor": null
   },
   {
-    "id": 790,
-    "species": "rainbro",
-    "file": "assets/concept-art/rainbro/790.png",
-    "caption": "[ds-icon] sprite #83",
-    "editor": null
-  },
-  {
     "id": 791,
     "species": "rainbro",
     "file": "assets/concept-art/rainbro/791.png",
@@ -2527,13 +2485,6 @@
     "editor": null
   },
   {
-    "id": 812,
-    "species": "ambuger",
-    "file": "assets/concept-art/ambuger/812.png",
-    "caption": "[ds-icon] sprite #88",
-    "editor": null
-  },
-  {
     "id": 814,
     "species": "ambcoptr",
     "file": "assets/concept-art/ambcoptr/814.png",
@@ -2576,13 +2527,6 @@
     "editor": null
   },
   {
-    "id": 828,
-    "species": "cowfin",
-    "file": "assets/concept-art/cowfin/828.png",
-    "caption": "[ds-icon] sprite #92",
-    "editor": null
-  },
-  {
     "id": 830,
     "species": "mooceon",
     "file": "assets/concept-art/mooceon/830.png",
@@ -2594,13 +2538,6 @@
     "species": "coati",
     "file": "assets/concept-art/coati/839.png",
     "caption": "[ds-front] sprite #98",
-    "editor": null
-  },
-  {
-    "id": 841,
-    "species": "coati",
-    "file": "assets/concept-art/coati/841.png",
-    "caption": "[ds-icon] sprite #98",
     "editor": null
   },
   {
@@ -2667,25 +2604,11 @@
     "editor": null
   },
   {
-    "id": 873,
-    "species": "snownin",
-    "file": "assets/concept-art/snownin/873.png",
-    "caption": "[ds-icon] sprite #103",
-    "editor": null
-  },
-  {
     "id": 874,
     "species": "snownin",
     "file": "assets/concept-art/snownin/874.png",
     "caption": "[ds-follower] sprite #103",
     "editor": null
-  },
-  {
-    "id": 881,
-    "species": "ambcoptr",
-    "file": "assets/concept-art/ambcoptr/881.png",
-    "caption": "[ds-icon] sprite #106",
-    "editor": "Arvind"
   },
   {
     "id": 884,
@@ -2716,24 +2639,10 @@
     "editor": "Arvind"
   },
   {
-    "id": 893,
-    "species": "bolthook",
-    "file": "assets/concept-art/bolthook/893.png",
-    "caption": "[ds-icon] sprite #109",
-    "editor": "Arvind"
-  },
-  {
     "id": 894,
     "species": "bolthook",
     "file": "assets/concept-art/bolthook/894.png",
     "caption": "[ds-follower] sprite #109",
-    "editor": "Arvind"
-  },
-  {
-    "id": 897,
-    "species": "coatail",
-    "file": "assets/concept-art/coatail/897.png",
-    "caption": "[ds-icon] sprite #110",
     "editor": "Arvind"
   },
   {
@@ -2751,13 +2660,6 @@
     "editor": "Arvind"
   },
   {
-    "id": 905,
-    "species": "dahrugula",
-    "file": "assets/concept-art/dahrugula/905.png",
-    "caption": "[ds-icon] sprite #112",
-    "editor": "Arvind"
-  },
-  {
     "id": 906,
     "species": "dahrugula",
     "file": "assets/concept-art/dahrugula/906.png",
@@ -2765,24 +2667,10 @@
     "editor": "Arvind"
   },
   {
-    "id": 909,
-    "species": "florantula",
-    "file": "assets/concept-art/florantula/909.png",
-    "caption": "[ds-icon] sprite #113",
-    "editor": "Arvind"
-  },
-  {
     "id": 912,
     "species": "leadling",
     "file": "assets/concept-art/leadling/912.png",
     "caption": "[ds-back] sprite #114",
-    "editor": "Arvind"
-  },
-  {
-    "id": 913,
-    "species": "leadling",
-    "file": "assets/concept-art/leadling/913.png",
-    "caption": "[ds-icon] sprite #114",
     "editor": "Arvind"
   },
   {
@@ -2804,13 +2692,6 @@
     "species": "leafsteel",
     "file": "assets/concept-art/leafsteel/918.png",
     "caption": "[ds-follower] sprite #115",
-    "editor": "Arvind"
-  },
-  {
-    "id": 921,
-    "species": "limulk",
-    "file": "assets/concept-art/limulk/921.png",
-    "caption": "[ds-icon] sprite #116",
     "editor": "Arvind"
   },
   {
@@ -2842,13 +2723,6 @@
     "editor": "Arvind"
   },
   {
-    "id": 937,
-    "species": "sigmanian-komala",
-    "file": "assets/concept-art/sigmanian-komala/937.png",
-    "caption": "[ds-icon] sprite #120",
-    "editor": "Arvind"
-  },
-  {
     "id": 940,
     "species": "sigmanian-sudowoodo",
     "file": "assets/concept-art/sigmanian-sudowoodo/940.png",
@@ -2877,13 +2751,6 @@
     "editor": "Arvind"
   },
   {
-    "id": 949,
-    "species": "stonma",
-    "file": "assets/concept-art/stonma/949.png",
-    "caption": "[ds-icon] sprite #123",
-    "editor": "Arvind"
-  },
-  {
     "id": 950,
     "species": "stonma",
     "file": "assets/concept-art/stonma/950.png",
@@ -2898,24 +2765,10 @@
     "editor": "Arvind"
   },
   {
-    "id": 953,
-    "species": "viridub",
-    "file": "assets/concept-art/viridub/953.png",
-    "caption": "[ds-icon] sprite #124",
-    "editor": "Arvind"
-  },
-  {
     "id": 954,
     "species": "viridub",
     "file": "assets/concept-art/viridub/954.png",
     "caption": "[ds-follower] sprite #124",
-    "editor": "Arvind"
-  },
-  {
-    "id": 957,
-    "species": "waffy",
-    "file": "assets/concept-art/waffy/957.png",
-    "caption": "[ds-icon] sprite #125",
     "editor": "Arvind"
   },
   {
@@ -2965,13 +2818,6 @@
     "species": "tinky",
     "file": "assets/concept-art/tinky/964.png",
     "caption": "[ds-back] sprite #127",
-    "editor": null
-  },
-  {
-    "id": 965,
-    "species": "tinky",
-    "file": "assets/concept-art/tinky/965.png",
-    "caption": "[ds-icon] sprite #127",
     "editor": null
   },
   {
@@ -3031,13 +2877,6 @@
     "editor": null
   },
   {
-    "id": 975,
-    "species": "vires",
-    "file": "assets/concept-art/vires/975.png",
-    "caption": "[ds-icon] sprite #128",
-    "editor": null
-  },
-  {
     "id": 976,
     "species": "vires",
     "file": "assets/concept-art/vires/976.png",
@@ -3080,13 +2919,6 @@
     "editor": null
   },
   {
-    "id": 986,
-    "species": "beatld",
-    "file": "assets/concept-art/beatld/986.png",
-    "caption": "[ds-icon] sprite #129",
-    "editor": null
-  },
-  {
     "id": 987,
     "species": "beatld",
     "file": "assets/concept-art/beatld/987.png",
@@ -3105,13 +2937,6 @@
     "species": "hippore",
     "file": "assets/concept-art/hippore/989.png",
     "caption": "[ds-back] sprite #131",
-    "editor": null
-  },
-  {
-    "id": 990,
-    "species": "hippore",
-    "file": "assets/concept-art/hippore/990.png",
-    "caption": "[ds-icon] sprite #131",
     "editor": null
   },
   {
@@ -3136,13 +2961,6 @@
     "editor": null
   },
   {
-    "id": 998,
-    "species": "docuphant",
-    "file": "assets/concept-art/docuphant/998.png",
-    "caption": "[ds-icon] sprite #133",
-    "editor": null
-  },
-  {
     "id": 999,
     "species": "docuphant",
     "file": "assets/concept-art/docuphant/999.png",
@@ -3161,13 +2979,6 @@
     "species": "razox",
     "file": "assets/concept-art/razox/1005.png",
     "caption": "[ds-back] sprite #134",
-    "editor": null
-  },
-  {
-    "id": 1006,
-    "species": "razox",
-    "file": "assets/concept-art/razox/1006.png",
-    "caption": "[ds-icon] sprite #134",
     "editor": null
   },
   {
@@ -3220,24 +3031,10 @@
     "editor": null
   },
   {
-    "id": 1014,
-    "species": "abyssys",
-    "file": "assets/concept-art/abyssys/1014.png",
-    "caption": "[ds-icon] sprite #136",
-    "editor": null
-  },
-  {
     "id": 1015,
     "species": "abyssys",
     "file": "assets/concept-art/abyssys/1015.png",
     "caption": "[ds-follower] sprite #136",
-    "editor": null
-  },
-  {
-    "id": 1018,
-    "species": "octopearl",
-    "file": "assets/concept-art/octopearl/1018.png",
-    "caption": "[ds-icon] sprite #138",
     "editor": null
   },
   {
@@ -3259,13 +3056,6 @@
     "species": "flurina",
     "file": "assets/concept-art/flurina/1025.png",
     "caption": "[ds-back] sprite #139",
-    "editor": null
-  },
-  {
-    "id": 1026,
-    "species": "flurina",
-    "file": "assets/concept-art/flurina/1026.png",
-    "caption": "[ds-icon] sprite #139",
     "editor": null
   },
   {
@@ -3297,13 +3087,6 @@
     "editor": null
   },
   {
-    "id": 1031,
-    "species": "skiirtle",
-    "file": "assets/concept-art/skiirtle/1031.png",
-    "caption": "[ds-icon] sprite #140",
-    "editor": null
-  },
-  {
     "id": 1032,
     "species": "skiirtle",
     "file": "assets/concept-art/skiirtle/1032.png",
@@ -3322,13 +3105,6 @@
     "species": "tortoplasm",
     "file": "assets/concept-art/tortoplasm/1034.png",
     "caption": "[ds-back] sprite #141",
-    "editor": null
-  },
-  {
-    "id": 1035,
-    "species": "tortoplasm",
-    "file": "assets/concept-art/tortoplasm/1035.png",
-    "caption": "[ds-icon] sprite #141",
     "editor": null
   },
   {
@@ -3367,13 +3143,6 @@
     "editor": null
   },
   {
-    "id": 1042,
-    "species": "wispole",
-    "file": "assets/concept-art/wispole/1042.png",
-    "caption": "[ds-icon] sprite #144",
-    "editor": null
-  },
-  {
     "id": 1043,
     "species": "wispole",
     "file": "assets/concept-art/wispole/1043.png",
@@ -3395,13 +3164,6 @@
     "editor": null
   },
   {
-    "id": 1055,
-    "species": "obsidog",
-    "file": "assets/concept-art/obsidog/1055.png",
-    "caption": "[ds-icon] sprite #147",
-    "editor": null
-  },
-  {
     "id": 1056,
     "species": "obsidog",
     "file": "assets/concept-art/obsidog/1056.png",
@@ -3420,13 +3182,6 @@
     "species": "pipwi",
     "file": "assets/concept-art/pipwi/1066.png",
     "caption": "[ds-back] sprite #148",
-    "editor": null
-  },
-  {
-    "id": 1067,
-    "species": "pipwi",
-    "file": "assets/concept-art/pipwi/1067.png",
-    "caption": "[ds-icon] sprite #148",
     "editor": null
   },
   {
@@ -3472,13 +3227,6 @@
     "editor": null
   },
   {
-    "id": 1074,
-    "species": "freezrick",
-    "file": "assets/concept-art/freezrick/1074.png",
-    "caption": "[ds-icon] sprite #151",
-    "editor": null
-  },
-  {
     "id": 1075,
     "species": "freezrick",
     "file": "assets/concept-art/freezrick/1075.png",
@@ -3497,13 +3245,6 @@
     "species": "icy-freeze",
     "file": "assets/concept-art/icy-freeze/1085.png",
     "caption": "[ds-back] sprite #152",
-    "editor": null
-  },
-  {
-    "id": 1086,
-    "species": "icy-freeze",
-    "file": "assets/concept-art/icy-freeze/1086.png",
-    "caption": "[ds-icon] sprite #152",
     "editor": null
   },
   {
@@ -3528,13 +3269,6 @@
     "editor": null
   },
   {
-    "id": 1090,
-    "species": "gortiki",
-    "file": "assets/concept-art/gortiki/1090.png",
-    "caption": "[ds-icon] sprite #153",
-    "editor": null
-  },
-  {
     "id": 1091,
     "species": "gortiki",
     "file": "assets/concept-art/gortiki/1091.png",
@@ -3553,13 +3287,6 @@
     "species": "slothbaby",
     "file": "assets/concept-art/slothbaby/1093.png",
     "caption": "[ds-back] sprite #154",
-    "editor": null
-  },
-  {
-    "id": 1094,
-    "species": "slothbaby",
-    "file": "assets/concept-art/slothbaby/1094.png",
-    "caption": "[ds-icon] sprite #154",
     "editor": null
   },
   {
@@ -3759,13 +3486,6 @@
     "editor": null
   },
   {
-    "id": 1136,
-    "species": "julius",
-    "file": "assets/concept-art/julius/1136.png",
-    "caption": "[ds-icon] sprite #166",
-    "editor": null
-  },
-  {
     "id": 1166,
     "species": "julius",
     "file": "assets/concept-art/julius/1166.png",
@@ -3801,20 +3521,6 @@
     "editor": null
   },
   {
-    "id": 1186,
-    "species": "oraclaw",
-    "file": "assets/concept-art/oraclaw/1186.png",
-    "caption": "[ds-icon] sprite #171",
-    "editor": null
-  },
-  {
-    "id": 1190,
-    "species": "oraclet",
-    "file": "assets/concept-art/oraclet/1190.png",
-    "caption": "[ds-icon] sprite #172",
-    "editor": null
-  },
-  {
     "id": 1191,
     "species": "oraclet",
     "file": "assets/concept-art/oraclet/1191.png",
@@ -3836,13 +3542,6 @@
     "editor": null
   },
   {
-    "id": 1195,
-    "species": "anjane",
-    "file": "assets/concept-art/anjane/1195.png",
-    "caption": "[ds-icon] sprite #173",
-    "editor": null
-  },
-  {
     "id": 1201,
     "species": "surfer",
     "file": "assets/concept-art/surfer/1201.png",
@@ -3854,13 +3553,6 @@
     "species": "surfer",
     "file": "assets/concept-art/surfer/1202.png",
     "caption": "[ds-back] sprite #175",
-    "editor": null
-  },
-  {
-    "id": 1203,
-    "species": "surfer",
-    "file": "assets/concept-art/surfer/1203.png",
-    "caption": "[ds-icon] sprite #175",
     "editor": null
   },
   {
@@ -3892,13 +3584,6 @@
     "editor": null
   },
   {
-    "id": 1211,
-    "species": "phantomb",
-    "file": "assets/concept-art/phantomb/1211.png",
-    "caption": "[ds-icon] sprite #177",
-    "editor": null
-  },
-  {
     "id": 1212,
     "species": "phantomb",
     "file": "assets/concept-art/phantomb/1212.png",
@@ -3920,13 +3605,6 @@
     "editor": null
   },
   {
-    "id": 1215,
-    "species": "ciggiti",
-    "file": "assets/concept-art/ciggiti/1215.png",
-    "caption": "[ds-icon] sprite #178",
-    "editor": null
-  },
-  {
     "id": 1216,
     "species": "ciggiti",
     "file": "assets/concept-art/ciggiti/1216.png",
@@ -3945,13 +3623,6 @@
     "species": "zapitera-mindre-utv",
     "file": "assets/concept-art/zapitera-mindre-utv/1218.png",
     "caption": "[ds-back] sprite #179",
-    "editor": null
-  },
-  {
-    "id": 1219,
-    "species": "zapitera-mindre-utv",
-    "file": "assets/concept-art/zapitera-mindre-utv/1219.png",
-    "caption": "[ds-icon] sprite #179",
     "editor": null
   },
   {
@@ -3990,13 +3661,6 @@
     "editor": null
   },
   {
-    "id": 1227,
-    "species": "zapana",
-    "file": "assets/concept-art/zapana/1227.png",
-    "caption": "[ds-icon] sprite #187",
-    "editor": null
-  },
-  {
     "id": 1228,
     "species": "zapana",
     "file": "assets/concept-art/zapana/1228.png",
@@ -4025,13 +3689,6 @@
     "editor": null
   },
   {
-    "id": 1232,
-    "species": "strawboo",
-    "file": "assets/concept-art/strawboo/1232.png",
-    "caption": "[ds-icon] sprite #182",
-    "editor": null
-  },
-  {
     "id": 1233,
     "species": "strawboo",
     "file": "assets/concept-art/strawboo/1233.png",
@@ -4050,13 +3707,6 @@
     "species": "quimsy",
     "file": "assets/concept-art/quimsy/1235.png",
     "caption": "[ds-back] sprite #183",
-    "editor": null
-  },
-  {
-    "id": 1236,
-    "species": "quimsy",
-    "file": "assets/concept-art/quimsy/1236.png",
-    "caption": "[ds-icon] sprite #183",
     "editor": null
   },
   {
@@ -4081,13 +3731,6 @@
     "editor": null
   },
   {
-    "id": 1244,
-    "species": "nucloid",
-    "file": "assets/concept-art/nucloid/1244.png",
-    "caption": "[ds-icon] sprite #186",
-    "editor": null
-  },
-  {
     "id": 1245,
     "species": "nucloid",
     "file": "assets/concept-art/nucloid/1245.png",
@@ -4095,24 +3738,10 @@
     "editor": null
   },
   {
-    "id": 1256,
-    "species": "furamire",
-    "file": "assets/concept-art/furamire/1256.png",
-    "caption": "[ds-icon] sprite #188",
-    "editor": null
-  },
-  {
     "id": 1257,
     "species": "furamire",
     "file": "assets/concept-art/furamire/1257.png",
     "caption": "[ds-follower] sprite #188",
-    "editor": null
-  },
-  {
-    "id": 1260,
-    "species": "fleuroom",
-    "file": "assets/concept-art/fleuroom/1260.png",
-    "caption": "[ds-icon] sprite #197",
     "editor": null
   },
   {
@@ -4134,13 +3763,6 @@
     "species": "shadeem",
     "file": "assets/concept-art/shadeem/1284.png",
     "caption": "[ds-back] sprite #195",
-    "editor": null
-  },
-  {
-    "id": 1285,
-    "species": "shadeem",
-    "file": "assets/concept-art/shadeem/1285.png",
-    "caption": "[ds-icon] sprite #195",
     "editor": null
   },
   {
@@ -4186,24 +3808,10 @@
     "editor": null
   },
   {
-    "id": 1319,
-    "species": "grincho",
-    "file": "assets/concept-art/grincho/1319.png",
-    "caption": "[ds-icon] sprite #208",
-    "editor": null
-  },
-  {
     "id": 1321,
     "species": "nuclobyl",
     "file": "assets/concept-art/nuclobyl/1321.png",
     "caption": "[ds-front] sprite #224",
-    "editor": null
-  },
-  {
-    "id": 1323,
-    "species": "nuclobyl",
-    "file": "assets/concept-art/nuclobyl/1323.png",
-    "caption": "[ds-icon] sprite #224",
     "editor": null
   },
   {
@@ -4221,13 +3829,6 @@
     "editor": null
   },
   {
-    "id": 1331,
-    "species": "detecup",
-    "file": "assets/concept-art/detecup/1331.png",
-    "caption": "[ds-icon] sprite #207",
-    "editor": null
-  },
-  {
     "id": 1332,
     "species": "detecup",
     "file": "assets/concept-art/detecup/1332.png",
@@ -4235,24 +3836,10 @@
     "editor": null
   },
   {
-    "id": 1343,
-    "species": "ampeel",
-    "file": "assets/concept-art/ampeel/1343.png",
-    "caption": "[ds-icon] sprite #210",
-    "editor": null
-  },
-  {
     "id": 1358,
     "species": "zapitera",
     "file": "assets/concept-art/zapitera/1358.png",
     "caption": "[ds-back] sprite #231",
-    "editor": null
-  },
-  {
-    "id": 1359,
-    "species": "zapitera",
-    "file": "assets/concept-art/zapitera/1359.png",
-    "caption": "[ds-icon] sprite #231",
     "editor": null
   },
   {
@@ -4277,13 +3864,6 @@
     "editor": null
   },
   {
-    "id": 1363,
-    "species": "parahaunt",
-    "file": "assets/concept-art/parahaunt/1363.png",
-    "caption": "[ds-icon] sprite #215",
-    "editor": null
-  },
-  {
     "id": 1364,
     "species": "parahaunt",
     "file": "assets/concept-art/parahaunt/1364.png",
@@ -4302,13 +3882,6 @@
     "species": "riftbloom",
     "file": "assets/concept-art/riftbloom/1382.png",
     "caption": "[ds-back] sprite #220",
-    "editor": null
-  },
-  {
-    "id": 1383,
-    "species": "riftbloom",
-    "file": "assets/concept-art/riftbloom/1383.png",
-    "caption": "[ds-icon] sprite #220",
     "editor": null
   },
   {
@@ -4333,13 +3906,6 @@
     "editor": null
   },
   {
-    "id": 1391,
-    "species": "diedo",
-    "file": "assets/concept-art/diedo/1391.png",
-    "caption": "[ds-icon] sprite #222",
-    "editor": null
-  },
-  {
     "id": 1392,
     "species": "diedo",
     "file": "assets/concept-art/diedo/1392.png",
@@ -4358,13 +3924,6 @@
     "species": "sjef",
     "file": "assets/concept-art/sjef/1406.png",
     "caption": "[ds-back] sprite #225",
-    "editor": null
-  },
-  {
-    "id": 1407,
-    "species": "sjef",
-    "file": "assets/concept-art/sjef/1407.png",
-    "caption": "[ds-icon] sprite #225",
     "editor": null
   },
   {
@@ -4417,13 +3976,6 @@
     "editor": null
   },
   {
-    "id": 1444,
-    "species": "fleuroom-utvikling",
-    "file": "assets/concept-art/fleuroom-utvikling/1444.png",
-    "caption": "[ds-icon] sprite #234",
-    "editor": null
-  },
-  {
     "id": 1450,
     "species": "voraxia",
     "file": "assets/concept-art/voraxia/1450.webp",
@@ -4442,13 +3994,6 @@
     "species": "verrith",
     "file": "assets/concept-art/verrith/1452.png",
     "caption": "[ds-back] sprite #238",
-    "editor": null
-  },
-  {
-    "id": 1453,
-    "species": "verrith",
-    "file": "assets/concept-art/verrith/1453.png",
-    "caption": "[ds-icon] sprite #238",
     "editor": null
   },
   {
@@ -4515,13 +4060,6 @@
     "editor": "Arvind"
   },
   {
-    "id": 1498,
-    "species": "mooceon",
-    "file": "assets/concept-art/mooceon/1498.png",
-    "caption": "[ds-icon] sprite #247",
-    "editor": "Arvind"
-  },
-  {
     "id": 1500,
     "species": "maagamad",
     "file": "assets/concept-art/maagamad/1500.png",
@@ -4540,13 +4078,6 @@
     "species": "erobi",
     "file": "assets/concept-art/erobi/1513.png",
     "caption": "[ds-back] sprite #252",
-    "editor": null
-  },
-  {
-    "id": 1514,
-    "species": "erobi",
-    "file": "assets/concept-art/erobi/1514.png",
-    "caption": "[ds-icon] sprite #252",
     "editor": null
   },
   {
@@ -4578,13 +4109,6 @@
     "editor": "Arvind"
   },
   {
-    "id": 1526,
-    "species": "chuchar",
-    "file": "assets/concept-art/chuchar/1526.png",
-    "caption": "[ds-icon] sprite #254",
-    "editor": "Arvind"
-  },
-  {
     "id": 1527,
     "species": "chuchar",
     "file": "assets/concept-art/chuchar/1527.png",
@@ -4606,13 +4130,6 @@
     "editor": "Arvind"
   },
   {
-    "id": 1530,
-    "species": "harpie",
-    "file": "assets/concept-art/harpie/1530.png",
-    "caption": "[ds-icon] sprite #255",
-    "editor": "Arvind"
-  },
-  {
     "id": 1531,
     "species": "harpie",
     "file": "assets/concept-art/harpie/1531.png",
@@ -4631,13 +4148,6 @@
     "species": "shadrove",
     "file": "assets/concept-art/shadrove/1533.png",
     "caption": "[ds-back] sprite #256",
-    "editor": "Arvind"
-  },
-  {
-    "id": 1534,
-    "species": "shadrove",
-    "file": "assets/concept-art/shadrove/1534.png",
-    "caption": "[ds-icon] sprite #256",
     "editor": "Arvind"
   },
   {
@@ -4732,13 +4242,6 @@
     "editor": "Casper"
   },
   {
-    "id": 1550,
-    "species": "santrock",
-    "file": "assets/concept-art/santrock/1550.png",
-    "caption": "[ds-icon] sprite #258",
-    "editor": "Casper"
-  },
-  {
     "id": 1551,
     "species": "santrock",
     "file": "assets/concept-art/santrock/1551.png",
@@ -4750,13 +4253,6 @@
     "species": "cindreon",
     "file": "assets/concept-art/cindreon/1557.png",
     "caption": "[ds-back] sprite #259",
-    "editor": "Casper"
-  },
-  {
-    "id": 1558,
-    "species": "cindreon",
-    "file": "assets/concept-art/cindreon/1558.png",
-    "caption": "[ds-icon] sprite #259",
     "editor": "Casper"
   },
   {
@@ -4785,13 +4281,6 @@
     "species": "tomaterdander",
     "file": "assets/concept-art/tomaterdander/1565.png",
     "caption": "[ds-back] sprite #261",
-    "editor": "Casper"
-  },
-  {
-    "id": 1566,
-    "species": "tomaterdander",
-    "file": "assets/concept-art/tomaterdander/1566.png",
-    "caption": "[ds-icon] sprite #261",
     "editor": "Casper"
   },
   {
@@ -4872,13 +4361,6 @@
     "editor": "Emil"
   },
   {
-    "id": 1583,
-    "species": "custodix",
-    "file": "assets/concept-art/custodix/1583.png",
-    "caption": "[ds-icon] sprite #263",
-    "editor": "Emil"
-  },
-  {
     "id": 1585,
     "species": "phantomb",
     "file": "assets/concept-art/phantomb/1585.png",
@@ -4911,13 +4393,6 @@
     "species": "whaldrill3",
     "file": "assets/concept-art/whaldrill3/1615.png",
     "caption": "[ds-back] sprite #272",
-    "editor": "Emil"
-  },
-  {
-    "id": 1616,
-    "species": "whaldrill3",
-    "file": "assets/concept-art/whaldrill3/1616.png",
-    "caption": "[ds-icon] sprite #272",
     "editor": "Emil"
   },
   {
@@ -4977,13 +4452,6 @@
     "editor": null
   },
   {
-    "id": 1636,
-    "species": "panzerien",
-    "file": "assets/concept-art/panzerien/1636.png",
-    "caption": "[ds-icon] sprite #276",
-    "editor": null
-  },
-  {
     "id": 1637,
     "species": "panzerien",
     "file": "assets/concept-art/panzerien/1637.png",
@@ -5033,24 +4501,10 @@
     "editor": null
   },
   {
-    "id": 1657,
-    "species": "warrallier",
-    "file": "assets/concept-art/warrallier/1657.png",
-    "caption": "[ds-icon] sprite #295",
-    "editor": null
-  },
-  {
     "id": 1676,
     "species": "slothbaby-utviklet",
     "file": "assets/concept-art/slothbaby-utviklet/1676.png",
     "caption": "[ds-back] sprite #285",
-    "editor": "Emil"
-  },
-  {
-    "id": 1677,
-    "species": "slothbaby-utviklet",
-    "file": "assets/concept-art/slothbaby-utviklet/1677.png",
-    "caption": "[ds-icon] sprite #285",
     "editor": "Emil"
   },
   {
@@ -5075,13 +4529,6 @@
     "editor": "Arvind"
   },
   {
-    "id": 1691,
-    "species": "galfrogtom",
-    "file": "assets/concept-art/galfrogtom/1691.png",
-    "caption": "[ds-icon] sprite #288",
-    "editor": "Arvind"
-  },
-  {
     "id": 1692,
     "species": "galfrogtom",
     "file": "assets/concept-art/galfrogtom/1692.png",
@@ -5100,13 +4547,6 @@
     "species": "blazterra",
     "file": "assets/concept-art/blazterra/1698.png",
     "caption": "[ds-back] sprite #290",
-    "editor": "Arvind"
-  },
-  {
-    "id": 1699,
-    "species": "blazterra",
-    "file": "assets/concept-art/blazterra/1699.png",
-    "caption": "[ds-icon] sprite #290",
     "editor": "Arvind"
   },
   {
@@ -5143,20 +4583,6 @@
     "file": "assets/concept-art/gaiafinn/1714.png",
     "caption": null,
     "editor": null
-  },
-  {
-    "id": 1725,
-    "species": "devampry",
-    "file": "assets/concept-art/devampry/1725.png",
-    "caption": "[ds-icon] sprite #308",
-    "editor": "Emil"
-  },
-  {
-    "id": 1741,
-    "species": "gaiafinn",
-    "file": "assets/concept-art/gaiafinn/1741.png",
-    "caption": "[ds-icon] sprite #316",
-    "editor": "Emil"
   },
   {
     "id": 1742,
@@ -5215,13 +4641,6 @@
     "editor": "Emil"
   },
   {
-    "id": 1804,
-    "species": "lapper",
-    "file": "assets/concept-art/lapper/1804.png",
-    "caption": "[ds-icon] sprite #326",
-    "editor": "Emil"
-  },
-  {
     "id": 1813,
     "species": "lapper",
     "file": "assets/concept-art/lapper/1813.png",
@@ -5240,13 +4659,6 @@
     "species": "bulbtle",
     "file": "assets/concept-art/bulbtle/1815.png",
     "caption": "[ds-back] sprite #322",
-    "editor": "Emil"
-  },
-  {
-    "id": 1816,
-    "species": "bulbtle",
-    "file": "assets/concept-art/bulbtle/1816.png",
-    "caption": "[ds-icon] sprite #322",
     "editor": "Emil"
   },
   {
@@ -5282,13 +4694,6 @@
     "species": "slamquake",
     "file": "assets/concept-art/slamquake/1831.png",
     "caption": "[ds-back] sprite #325",
-    "editor": "Emil"
-  },
-  {
-    "id": 1832,
-    "species": "slamquake",
-    "file": "assets/concept-art/slamquake/1832.png",
-    "caption": "[ds-icon] sprite #325",
     "editor": "Emil"
   },
   {
@@ -5362,13 +4767,6 @@
     "editor": "Emil"
   },
   {
-    "id": 1853,
-    "species": "pipwi-utv",
-    "file": "assets/concept-art/pipwi-utv/1853.png",
-    "caption": "[ds-icon] sprite #328",
-    "editor": "Emil"
-  },
-  {
     "id": 1854,
     "species": "pipwi-utv",
     "file": "assets/concept-art/pipwi-utv/1854.png",
@@ -5402,13 +4800,6 @@
     "file": "assets/concept-art/leafing/1870.png",
     "caption": "pasted",
     "editor": "Arvind"
-  },
-  {
-    "id": 1873,
-    "species": "leafing",
-    "file": "assets/concept-art/leafing/1873.png",
-    "caption": "[ds-icon] sprite #331",
-    "editor": null
   },
   {
     "id": 1876,
@@ -5481,24 +4872,10 @@
     "editor": null
   },
   {
-    "id": 1897,
-    "species": "cloudgnome",
-    "file": "assets/concept-art/cloudgnome/1897.png",
-    "caption": "[ds-icon] sprite #341",
-    "editor": null
-  },
-  {
     "id": 1898,
     "species": "cloudgnome",
     "file": "assets/concept-art/cloudgnome/1898.png",
     "caption": "[ds-follower] sprite #341",
-    "editor": null
-  },
-  {
-    "id": 1901,
-    "species": "cloudjester",
-    "file": "assets/concept-art/cloudjester/1901.png",
-    "caption": "[ds-icon] sprite #342",
     "editor": null
   },
   {
@@ -5530,13 +4907,6 @@
     "editor": "Emil"
   },
   {
-    "id": 1925,
-    "species": "jawbreaker",
-    "file": "assets/concept-art/jawbreaker/1925.png",
-    "caption": "[ds-icon] sprite #351",
-    "editor": "Emil"
-  },
-  {
     "id": 1926,
     "species": "jawbreaker",
     "file": "assets/concept-art/jawbreaker/1926.png",
@@ -5548,13 +4918,6 @@
     "species": "everdark",
     "file": "assets/concept-art/everdark/1928.png",
     "caption": "[ds-back] sprite #344",
-    "editor": "Ivar"
-  },
-  {
-    "id": 1929,
-    "species": "everdark",
-    "file": "assets/concept-art/everdark/1929.png",
-    "caption": "[ds-icon] sprite #344",
     "editor": "Ivar"
   },
   {
@@ -5579,13 +4942,6 @@
     "editor": "Emil"
   },
   {
-    "id": 1937,
-    "species": "giga-circuit",
-    "file": "assets/concept-art/giga-circuit/1937.png",
-    "caption": "[ds-icon] sprite #347",
-    "editor": "Emil"
-  },
-  {
     "id": 1938,
     "species": "giga-circuit",
     "file": "assets/concept-art/giga-circuit/1938.png",
@@ -5597,13 +4953,6 @@
     "species": "zyzzfu",
     "file": "assets/concept-art/zyzzfu/1944.png",
     "caption": "[ds-back] sprite #348",
-    "editor": "Ivar"
-  },
-  {
-    "id": 1945,
-    "species": "zyzzfu",
-    "file": "assets/concept-art/zyzzfu/1945.png",
-    "caption": "[ds-icon] sprite #348",
     "editor": "Ivar"
   },
   {
@@ -5621,13 +4970,6 @@
     "editor": "Ivar"
   },
   {
-    "id": 1949,
-    "species": "dreadfang",
-    "file": "assets/concept-art/dreadfang/1949.png",
-    "caption": "[ds-icon] sprite #356",
-    "editor": "Ivar"
-  },
-  {
     "id": 1950,
     "species": "dreadfang",
     "file": "assets/concept-art/dreadfang/1950.png",
@@ -5639,13 +4981,6 @@
     "species": "jawie",
     "file": "assets/concept-art/jawie/1952.png",
     "caption": "[ds-back] sprite #352",
-    "editor": "Ivar"
-  },
-  {
-    "id": 1953,
-    "species": "jawie",
-    "file": "assets/concept-art/jawie/1953.png",
-    "caption": "[ds-icon] sprite #352",
     "editor": "Ivar"
   },
   {
@@ -5691,13 +5026,6 @@
     "editor": null
   },
   {
-    "id": 1984,
-    "species": "crappy-meal",
-    "file": "assets/concept-art/crappy-meal/1984.png",
-    "caption": "[ds-icon] sprite #358",
-    "editor": null
-  },
-  {
     "id": 1985,
     "species": "crappy-meal",
     "file": "assets/concept-art/crappy-meal/1985.png",
@@ -5726,13 +5054,6 @@
     "editor": "Ivar"
   },
   {
-    "id": 1992,
-    "species": "subwaysurfer",
-    "file": "assets/concept-art/subwaysurfer/1992.png",
-    "caption": "[ds-icon] sprite #360",
-    "editor": "Ivar"
-  },
-  {
     "id": 1996,
     "species": "dreadipede",
     "file": "assets/concept-art/dreadipede/1996.png",
@@ -5744,13 +5065,6 @@
     "species": "dreadipede",
     "file": "assets/concept-art/dreadipede/1997.png",
     "caption": "[ds-back] sprite #361",
-    "editor": "Ivar"
-  },
-  {
-    "id": 1998,
-    "species": "dreadipede",
-    "file": "assets/concept-art/dreadipede/1998.png",
-    "caption": "[ds-icon] sprite #361",
     "editor": "Ivar"
   },
   {
@@ -5838,13 +5152,6 @@
     "editor": null
   },
   {
-    "id": 2017,
-    "species": "whaldrill",
-    "file": "assets/concept-art/whaldrill/2017.png",
-    "caption": "[ds-icon] sprite #364",
-    "editor": null
-  },
-  {
     "id": 2018,
     "species": "whaldrill",
     "file": "assets/concept-art/whaldrill/2018.png",
@@ -5908,13 +5215,6 @@
     "editor": "Ivar"
   },
   {
-    "id": 2033,
-    "species": "rosie",
-    "file": "assets/concept-art/rosie/2033.png",
-    "caption": "[ds-icon] sprite #371",
-    "editor": "Ivar"
-  },
-  {
     "id": 2039,
     "species": "catbat",
     "file": "assets/concept-art/catbat/2039.png",
@@ -5955,13 +5255,6 @@
     "file": "assets/concept-art/seraphinnen/2053.webp",
     "caption": null,
     "editor": "Arvind"
-  },
-  {
-    "id": 2056,
-    "species": "catbat",
-    "file": "assets/concept-art/catbat/2056.png",
-    "caption": "[ds-icon] sprite #375",
-    "editor": "Ivar"
   },
   {
     "id": 2062,
@@ -6027,13 +5320,6 @@
     "editor": null
   },
   {
-    "id": 2076,
-    "species": "hairyen",
-    "file": "assets/concept-art/hairyen/2076.png",
-    "caption": "[ds-icon] sprite #379",
-    "editor": null
-  },
-  {
     "id": 2077,
     "species": "hairyen",
     "file": "assets/concept-art/hairyen/2077.png",
@@ -6052,13 +5338,6 @@
     "species": "apeshit",
     "file": "assets/concept-art/apeshit/2080.png",
     "caption": "[ds-back] sprite #380",
-    "editor": null
-  },
-  {
-    "id": 2081,
-    "species": "apeshit",
-    "file": "assets/concept-art/apeshit/2081.png",
-    "caption": "[ds-icon] sprite #380",
     "editor": null
   },
   {
@@ -6083,25 +5362,11 @@
     "editor": null
   },
   {
-    "id": 2089,
-    "species": "mortbulk",
-    "file": "assets/concept-art/mortbulk/2089.png",
-    "caption": "[ds-icon] sprite #383",
-    "editor": null
-  },
-  {
     "id": 2090,
     "species": "mortbulk",
     "file": "assets/concept-art/mortbulk/2090.png",
     "caption": "[ds-follower] sprite #383",
     "editor": null
-  },
-  {
-    "id": 2097,
-    "species": "rosievoir",
-    "file": "assets/concept-art/rosievoir/2097.png",
-    "caption": "[ds-icon] sprite #384",
-    "editor": "Ivar"
   },
   {
     "id": 2098,
@@ -6146,24 +5411,10 @@
     "editor": "michael"
   },
   {
-    "id": 2117,
-    "species": "entrigon",
-    "file": "assets/concept-art/entrigon/2117.png",
-    "caption": "[ds-icon] sprite #390",
-    "editor": "Ivar"
-  },
-  {
     "id": 2118,
     "species": "entrigon",
     "file": "assets/concept-art/entrigon/2118.png",
     "caption": "[ds-follower] sprite #390",
-    "editor": "Ivar"
-  },
-  {
-    "id": 2121,
-    "species": "tsunamo",
-    "file": "assets/concept-art/tsunamo/2121.png",
-    "caption": "[ds-icon] sprite #399",
     "editor": "Ivar"
   },
   {
@@ -6209,13 +5460,6 @@
     "editor": "michael"
   },
   {
-    "id": 2131,
-    "species": "alminimonk",
-    "file": "assets/concept-art/alminimonk/2131.png",
-    "caption": "[ds-icon] sprite #393",
-    "editor": "michael"
-  },
-  {
     "id": 2132,
     "species": "alminimonk",
     "file": "assets/concept-art/alminimonk/2132.png",
@@ -6234,13 +5478,6 @@
     "species": "felk",
     "file": "assets/concept-art/felk/2151.png",
     "caption": "[ds-back] sprite #397",
-    "editor": "michael"
-  },
-  {
-    "id": 2152,
-    "species": "felk",
-    "file": "assets/concept-art/felk/2152.png",
-    "caption": "[ds-icon] sprite #397",
     "editor": "michael"
   },
   {
@@ -6314,13 +5551,6 @@
     "editor": "michael"
   },
   {
-    "id": 2169,
-    "species": "riftlees",
-    "file": "assets/concept-art/riftlees/2169.png",
-    "caption": "[ds-icon] sprite #401",
-    "editor": "michael"
-  },
-  {
     "id": 2170,
     "species": "riftlees",
     "file": "assets/concept-art/riftlees/2170.png",
@@ -6356,13 +5586,6 @@
     "editor": "Ivar"
   },
   {
-    "id": 2186,
-    "species": "horaxander",
-    "file": "assets/concept-art/horaxander/2186.png",
-    "caption": "[ds-icon] sprite #409",
-    "editor": "Ivar"
-  },
-  {
     "id": 2187,
     "species": "crappy-meal",
     "file": "assets/concept-art/crappy-meal/2187.png",
@@ -6375,20 +5598,6 @@
     "file": "assets/concept-art/apeshit/2191.png",
     "caption": "[ds-front] sprite #408",
     "editor": "Emil"
-  },
-  {
-    "id": 2201,
-    "species": "horaxigon",
-    "file": "assets/concept-art/horaxigon/2201.png",
-    "caption": "[ds-icon] sprite #410",
-    "editor": "Ivar"
-  },
-  {
-    "id": 2204,
-    "species": "seraphinnen",
-    "file": "assets/concept-art/seraphinnen/2204.png",
-    "caption": "[ds-icon] sprite #415",
-    "editor": "Arvind"
   },
   {
     "id": 2205,
@@ -6426,13 +5635,6 @@
     "editor": "Arvind"
   },
   {
-    "id": 2225,
-    "species": "wealther",
-    "file": "assets/concept-art/wealther/2225.png",
-    "caption": "[ds-icon] sprite #417",
-    "editor": "Arvind"
-  },
-  {
     "id": 2226,
     "species": "wealther",
     "file": "assets/concept-art/wealther/2226.png",
@@ -6451,13 +5653,6 @@
     "species": "iron-wire",
     "file": "assets/concept-art/iron-wire/2233.png",
     "caption": "[ds-back] sprite #418",
-    "editor": "Arvind"
-  },
-  {
-    "id": 2234,
-    "species": "iron-wire",
-    "file": "assets/concept-art/iron-wire/2234.png",
-    "caption": "[ds-icon] sprite #418",
     "editor": "Arvind"
   },
   {
@@ -6482,13 +5677,6 @@
     "editor": "michael"
   },
   {
-    "id": 2238,
-    "species": "vendepiede",
-    "file": "assets/concept-art/vendepiede/2238.png",
-    "caption": "[ds-icon] sprite #427",
-    "editor": "michael"
-  },
-  {
     "id": 2239,
     "species": "vendepiede",
     "file": "assets/concept-art/vendepiede/2239.png",
@@ -6500,13 +5688,6 @@
     "species": "venofrib",
     "file": "assets/concept-art/venofrib/2241.png",
     "caption": "[ds-back] sprite #425",
-    "editor": "michael"
-  },
-  {
-    "id": 2242,
-    "species": "venofrib",
-    "file": "assets/concept-art/venofrib/2242.png",
-    "caption": "[ds-icon] sprite #425",
     "editor": "michael"
   },
   {
@@ -6552,13 +5733,6 @@
     "editor": "michael"
   },
   {
-    "id": 2282,
-    "species": "aqualoom",
-    "file": "assets/concept-art/aqualoom/2282.png",
-    "caption": "[ds-icon] sprite #430",
-    "editor": "michael"
-  },
-  {
     "id": 2283,
     "species": "crysteel",
     "file": "assets/concept-art/crysteel/2283.png",
@@ -6573,13 +5747,6 @@
     "editor": "michael"
   },
   {
-    "id": 2285,
-    "species": "crysteel",
-    "file": "assets/concept-art/crysteel/2285.png",
-    "caption": "[ds-icon] sprite #438",
-    "editor": "michael"
-  },
-  {
     "id": 2286,
     "species": "crysteel",
     "file": "assets/concept-art/crysteel/2286.png",
@@ -6591,13 +5758,6 @@
     "species": "venorax",
     "file": "assets/concept-art/venorax/2292.png",
     "caption": "[ds-back] sprite #437",
-    "editor": "michael"
-  },
-  {
-    "id": 2293,
-    "species": "venorax",
-    "file": "assets/concept-art/venorax/2293.png",
-    "caption": "[ds-icon] sprite #437",
     "editor": "michael"
   },
   {
@@ -6657,13 +5817,6 @@
     "editor": "Arvind"
   },
   {
-    "id": 2320,
-    "species": "torchbat",
-    "file": "assets/concept-art/torchbat/2320.png",
-    "caption": "[ds-icon] sprite #440",
-    "editor": "Arvind"
-  },
-  {
     "id": 2321,
     "species": "torchbat",
     "file": "assets/concept-art/torchbat/2321.png",
@@ -6678,24 +5831,10 @@
     "editor": "Arvind"
   },
   {
-    "id": 2324,
-    "species": "ultragon",
-    "file": "assets/concept-art/ultragon/2324.png",
-    "caption": "[ds-icon] sprite #441",
-    "editor": "Arvind"
-  },
-  {
     "id": 2325,
     "species": "ultragon",
     "file": "assets/concept-art/ultragon/2325.png",
     "caption": "[ds-follower] sprite #441",
-    "editor": "Arvind"
-  },
-  {
-    "id": 2328,
-    "species": "heatbat",
-    "file": "assets/concept-art/heatbat/2328.png",
-    "caption": "[ds-icon] sprite #476",
     "editor": "Arvind"
   },
   {
@@ -6738,13 +5877,6 @@
     "species": "smeatherace",
     "file": "assets/concept-art/smeatherace/2343.png",
     "caption": "[ds-back] sprite #447",
-    "editor": "Arvind"
-  },
-  {
-    "id": 2344,
-    "species": "smeatherace",
-    "file": "assets/concept-art/smeatherace/2344.png",
-    "caption": "[ds-icon] sprite #447",
     "editor": "Arvind"
   },
   {
@@ -6825,13 +5957,6 @@
     "editor": "Arvind"
   },
   {
-    "id": 2376,
-    "species": "bulbtoise",
-    "file": "assets/concept-art/bulbtoise/2376.png",
-    "caption": "[ds-icon] sprite #458",
-    "editor": "Arvind"
-  },
-  {
     "id": 2381,
     "species": "bulbtoise",
     "file": "assets/concept-art/bulbtoise/2381.png",
@@ -6885,13 +6010,6 @@
     "species": "yanklet",
     "file": "assets/concept-art/yanklet/2399.png",
     "caption": "[ds-back] sprite #461",
-    "editor": "Arvind"
-  },
-  {
-    "id": 2400,
-    "species": "yanklet",
-    "file": "assets/concept-art/yanklet/2400.png",
-    "caption": "[ds-icon] sprite #461",
     "editor": "Arvind"
   },
   {
@@ -6951,13 +6069,6 @@
     "editor": "Arvind"
   },
   {
-    "id": 2412,
-    "species": "roostasaur",
-    "file": "assets/concept-art/roostasaur/2412.png",
-    "caption": "[ds-icon] sprite #463",
-    "editor": "Arvind"
-  },
-  {
     "id": 2413,
     "species": "roostasaur",
     "file": "assets/concept-art/roostasaur/2413.png",
@@ -6976,13 +6087,6 @@
     "species": "bulgarian-unown",
     "file": "assets/concept-art/bulgarian-unown/2415.png",
     "caption": "[ds-back] sprite #464",
-    "editor": "Arvind"
-  },
-  {
-    "id": 2416,
-    "species": "bulgarian-unown",
-    "file": "assets/concept-art/bulgarian-unown/2416.png",
-    "caption": "[ds-icon] sprite #464",
     "editor": "Arvind"
   },
   {
@@ -7007,13 +6111,6 @@
     "editor": "Arvind"
   },
   {
-    "id": 2420,
-    "species": "janenon",
-    "file": "assets/concept-art/janenon/2420.png",
-    "caption": "[ds-icon] sprite #465",
-    "editor": "Arvind"
-  },
-  {
     "id": 2421,
     "species": "janenon",
     "file": "assets/concept-art/janenon/2421.png",
@@ -7032,13 +6129,6 @@
     "species": "united",
     "file": "assets/concept-art/united/2423.png",
     "caption": "[ds-back] sprite #466",
-    "editor": "Arvind"
-  },
-  {
-    "id": 2424,
-    "species": "united",
-    "file": "assets/concept-art/united/2424.png",
-    "caption": "[ds-icon] sprite #466",
     "editor": "Arvind"
   },
   {
@@ -7074,13 +6164,6 @@
     "species": "sigmauler",
     "file": "assets/concept-art/sigmauler/2435.png",
     "caption": "[ds-back] sprite #469",
-    "editor": "Arvind"
-  },
-  {
-    "id": 2436,
-    "species": "sigmauler",
-    "file": "assets/concept-art/sigmauler/2436.png",
-    "caption": "[ds-icon] sprite #469",
     "editor": "Arvind"
   },
   {
@@ -7140,13 +6223,6 @@
     "editor": null
   },
   {
-    "id": 2455,
-    "species": "abysspero",
-    "file": "assets/concept-art/abysspero/2455.png",
-    "caption": "[ds-icon] sprite #474",
-    "editor": null
-  },
-  {
     "id": 2456,
     "species": "abysspero",
     "file": "assets/concept-art/abysspero/2456.png",
@@ -7172,13 +6248,6 @@
     "species": "toxiren",
     "file": "assets/concept-art/toxiren/2470.png",
     "caption": "[ds-back] sprite #478",
-    "editor": "Arvind"
-  },
-  {
-    "id": 2471,
-    "species": "toxiren",
-    "file": "assets/concept-art/toxiren/2471.png",
-    "caption": "[ds-icon] sprite #478",
     "editor": "Arvind"
   },
   {
@@ -7214,13 +6283,6 @@
     "species": "leadling-utvikling",
     "file": "assets/concept-art/leadling-utvikling/2485.png",
     "caption": "pasted",
-    "editor": "Arvind"
-  },
-  {
-    "id": 2488,
-    "species": "solidedge",
-    "file": "assets/concept-art/solidedge/2488.png",
-    "caption": "[ds-icon] sprite #482",
     "editor": "Arvind"
   },
   {
@@ -7266,13 +6328,6 @@
     "editor": "Arvind"
   },
   {
-    "id": 2504,
-    "species": "leadling-utvikling",
-    "file": "assets/concept-art/leadling-utvikling/2504.png",
-    "caption": "[ds-icon] sprite #486",
-    "editor": "Arvind"
-  },
-  {
     "id": 2505,
     "species": "leadling-utvikling",
     "file": "assets/concept-art/leadling-utvikling/2505.png",
@@ -7315,13 +6370,6 @@
     "editor": "Arvind"
   },
   {
-    "id": 2524,
-    "species": "mcskiirtle",
-    "file": "assets/concept-art/mcskiirtle/2524.png",
-    "caption": "[ds-icon] sprite #491",
-    "editor": "Arvind"
-  },
-  {
     "id": 2525,
     "species": "mcskiirtle",
     "file": "assets/concept-art/mcskiirtle/2525.png",
@@ -7357,13 +6405,6 @@
     "editor": "Arvind"
   },
   {
-    "id": 2536,
-    "species": "iglomodo",
-    "file": "assets/concept-art/iglomodo/2536.png",
-    "caption": "[ds-icon] sprite #494",
-    "editor": "Arvind"
-  },
-  {
     "id": 2537,
     "species": "iglomodo",
     "file": "assets/concept-art/iglomodo/2537.png",
@@ -7375,13 +6416,6 @@
     "species": "blylem",
     "file": "assets/concept-art/blylem/2538.png",
     "caption": "[ds-front] sprite #495",
-    "editor": "Arvind"
-  },
-  {
-    "id": 2540,
-    "species": "blylem",
-    "file": "assets/concept-art/blylem/2540.png",
-    "caption": "[ds-icon] sprite #495",
     "editor": "Arvind"
   },
   {
@@ -7441,13 +6475,6 @@
     "editor": "Arvind"
   },
   {
-    "id": 2555,
-    "species": "roku",
-    "file": "assets/concept-art/roku/2555.png",
-    "caption": "[ds-icon] sprite #498",
-    "editor": "Arvind"
-  },
-  {
     "id": 2556,
     "species": "roku",
     "file": "assets/concept-art/roku/2556.png",
@@ -7466,13 +6493,6 @@
     "species": "autuman",
     "file": "assets/concept-art/autuman/2562.png",
     "caption": "[ds-back] sprite #499",
-    "editor": "Arvind"
-  },
-  {
-    "id": 2563,
-    "species": "autuman",
-    "file": "assets/concept-art/autuman/2563.png",
-    "caption": "[ds-icon] sprite #499",
     "editor": "Arvind"
   },
   {
@@ -7525,13 +6545,6 @@
     "editor": "Arvind"
   },
   {
-    "id": 2574,
-    "species": "bugmight",
-    "file": "assets/concept-art/bugmight/2574.png",
-    "caption": "[ds-icon] sprite #501",
-    "editor": "Arvind"
-  },
-  {
     "id": 2575,
     "species": "bugmight",
     "file": "assets/concept-art/bugmight/2575.png",
@@ -7553,13 +6566,6 @@
     "editor": "Arvind"
   },
   {
-    "id": 2578,
-    "species": "greation",
-    "file": "assets/concept-art/greation/2578.png",
-    "caption": "[ds-icon] sprite #502",
-    "editor": "Arvind"
-  },
-  {
     "id": 2579,
     "species": "greation",
     "file": "assets/concept-art/greation/2579.png",
@@ -7574,13 +6580,6 @@
     "editor": "Arvind"
   },
   {
-    "id": 2582,
-    "species": "glac-p-e",
-    "file": "assets/concept-art/glac-p-e/2582.png",
-    "caption": "[ds-icon] sprite #503",
-    "editor": "Arvind"
-  },
-  {
     "id": 2583,
     "species": "glac-p-e",
     "file": "assets/concept-art/glac-p-e/2583.png",
@@ -7592,13 +6591,6 @@
     "species": "whyrmshade",
     "file": "assets/concept-art/whyrmshade/2584.png",
     "caption": "[ds-front] sprite #505",
-    "editor": "Michael"
-  },
-  {
-    "id": 2586,
-    "species": "whyrmshade",
-    "file": "assets/concept-art/whyrmshade/2586.png",
-    "caption": "[ds-icon] sprite #505",
     "editor": "Michael"
   },
   {
@@ -7651,13 +6643,6 @@
     "editor": "Arvind"
   },
   {
-    "id": 2611,
-    "species": "wreckingboo",
-    "file": "assets/concept-art/wreckingboo/2611.png",
-    "caption": "[ds-icon] sprite #510",
-    "editor": "Arvind"
-  },
-  {
     "id": 2612,
     "species": "wreckingboo",
     "file": "assets/concept-art/wreckingboo/2612.png",
@@ -7676,13 +6661,6 @@
     "species": "wreckingdrake",
     "file": "assets/concept-art/wreckingdrake/2614.png",
     "caption": "[ds-back] sprite #511",
-    "editor": "Arvind"
-  },
-  {
-    "id": 2615,
-    "species": "wreckingdrake",
-    "file": "assets/concept-art/wreckingdrake/2615.png",
-    "caption": "[ds-icon] sprite #511",
     "editor": "Arvind"
   },
   {
@@ -7728,13 +6706,6 @@
     "editor": null
   },
   {
-    "id": 2628,
-    "species": "whaldrill0",
-    "file": "assets/concept-art/whaldrill0/2628.png",
-    "caption": "[ds-icon] sprite #514",
-    "editor": null
-  },
-  {
     "id": 2629,
     "species": "whaldrill0",
     "file": "assets/concept-art/whaldrill0/2629.png",
@@ -7767,13 +6738,6 @@
     "species": "leafaxer",
     "file": "assets/concept-art/leafaxer/2647.png",
     "caption": "[ds-back] sprite #519",
-    "editor": "Emil"
-  },
-  {
-    "id": 2648,
-    "species": "leafaxer",
-    "file": "assets/concept-art/leafaxer/2648.png",
-    "caption": "[ds-icon] sprite #519",
     "editor": "Emil"
   },
   {
@@ -7840,13 +6804,6 @@
     "editor": "Arvind"
   },
   {
-    "id": 2681,
-    "species": "tusksir",
-    "file": "assets/concept-art/tusksir/2681.png",
-    "caption": "[ds-icon] sprite #525",
-    "editor": "Arvind"
-  },
-  {
     "id": 2682,
     "species": "tusksir",
     "file": "assets/concept-art/tusksir/2682.png",
@@ -7896,13 +6853,6 @@
     "editor": "Arvind"
   },
   {
-    "id": 2690,
-    "species": "steinar",
-    "file": "assets/concept-art/steinar/2690.png",
-    "caption": "[ds-icon] sprite #526",
-    "editor": "Arvind"
-  },
-  {
     "id": 2691,
     "species": "steinar",
     "file": "assets/concept-art/steinar/2691.png",
@@ -7924,13 +6874,6 @@
     "editor": "Arvind"
   },
   {
-    "id": 2694,
-    "species": "dinoactyl",
-    "file": "assets/concept-art/dinoactyl/2694.png",
-    "caption": "[ds-icon] sprite #527",
-    "editor": "Arvind"
-  },
-  {
     "id": 2695,
     "species": "dinoactyl",
     "file": "assets/concept-art/dinoactyl/2695.png",
@@ -7942,13 +6885,6 @@
     "species": "fleinar",
     "file": "assets/concept-art/fleinar/2697.png",
     "caption": "[ds-back] sprite #532",
-    "editor": "Arvind"
-  },
-  {
-    "id": 2698,
-    "species": "fleinar",
-    "file": "assets/concept-art/fleinar/2698.png",
-    "caption": "[ds-icon] sprite #532",
     "editor": "Arvind"
   },
   {
@@ -8211,13 +7147,6 @@
     "editor": null
   },
   {
-    "id": 2789,
-    "species": "ibur",
-    "file": "assets/concept-art/ibur/2789.png",
-    "caption": "[ds-icon] sprite #545",
-    "editor": null
-  },
-  {
     "id": 2790,
     "species": "ibur",
     "file": "assets/concept-art/ibur/2790.png",
@@ -8239,13 +7168,6 @@
     "editor": null
   },
   {
-    "id": 2797,
-    "species": "tbur",
-    "file": "assets/concept-art/tbur/2797.png",
-    "caption": "[ds-icon] sprite #546",
-    "editor": null
-  },
-  {
     "id": 2798,
     "species": "tbur",
     "file": "assets/concept-art/tbur/2798.png",
@@ -8257,13 +7179,6 @@
     "species": "nebur",
     "file": "assets/concept-art/nebur/2800.png",
     "caption": "[ds-back] sprite #547",
-    "editor": null
-  },
-  {
-    "id": 2801,
-    "species": "nebur",
-    "file": "assets/concept-art/nebur/2801.png",
-    "caption": "[ds-icon] sprite #547",
     "editor": null
   },
   {
@@ -8285,13 +7200,6 @@
     "species": "rhamp",
     "file": "assets/concept-art/rhamp/2804.png",
     "caption": "[ds-back] sprite #548",
-    "editor": null
-  },
-  {
-    "id": 2805,
-    "species": "rhamp",
-    "file": "assets/concept-art/rhamp/2805.png",
-    "caption": "[ds-icon] sprite #548",
     "editor": null
   },
   {
@@ -11060,13 +9968,6 @@
     "editor": "Arvind"
   },
   {
-    "id": 5106,
-    "species": "ratpid",
-    "file": "assets/concept-art/ratpid/5106.png",
-    "caption": "[ds-icon] sprite #963",
-    "editor": "Arvind"
-  },
-  {
     "id": 5107,
     "species": "ratpid",
     "file": "assets/concept-art/ratpid/5107.png",
@@ -11991,13 +10892,6 @@
     "editor": "Emil"
   },
   {
-    "id": 6030,
-    "species": "leo",
-    "file": "assets/concept-art/leo/6030.png",
-    "caption": "[ds-icon] sprite #1121",
-    "editor": "Emil"
-  },
-  {
     "id": 6031,
     "species": "leothrax",
     "file": "assets/concept-art/leothrax/6031.webp",
@@ -12236,13 +11130,6 @@
     "editor": "BUST"
   },
   {
-    "id": 6206,
-    "species": "leothrax",
-    "file": "assets/concept-art/leothrax/6206.png",
-    "caption": "[ds-icon] sprite #1149",
-    "editor": "Emil"
-  },
-  {
     "id": 6218,
     "species": "leorime",
     "file": "assets/concept-art/leorime/6218.png",
@@ -12367,13 +11254,6 @@
     "file": "assets/concept-art/eiscue/6256.png",
     "caption": "[ds-front2] sprite #1156",
     "editor": "Arvind"
-  },
-  {
-    "id": 6266,
-    "species": "ghurtling",
-    "file": "assets/concept-art/ghurtling/6266.png",
-    "caption": "[ds-icon] sprite #1158",
-    "editor": "Ludvig"
   },
   {
     "id": 6271,
@@ -12513,6 +11393,1126 @@
     "species": "alminimonk-utvikling",
     "file": "assets/concept-art/alminimonk-utvikling/6491.png",
     "caption": "[ds-follower] sprite #1195",
+    "editor": "Arvind"
+  },
+  {
+    "id": 6496,
+    "species": "leafing",
+    "file": "assets/concept-art/leafing/6496.png",
+    "caption": "[ds-icon] sprite #1196",
+    "editor": "Arvind"
+  },
+  {
+    "id": 6502,
+    "species": "leafaxer",
+    "file": "assets/concept-art/leafaxer/6502.png",
+    "caption": "[ds-icon] sprite #1197",
+    "editor": "Arvind"
+  },
+  {
+    "id": 6508,
+    "species": "waffy",
+    "file": "assets/concept-art/waffy/6508.png",
+    "caption": "[ds-icon] sprite #1198",
+    "editor": "Arvind"
+  },
+  {
+    "id": 6514,
+    "species": "wealther",
+    "file": "assets/concept-art/wealther/6514.png",
+    "caption": "[ds-icon] sprite #1199",
+    "editor": "Arvind"
+  },
+  {
+    "id": 6520,
+    "species": "warrallier",
+    "file": "assets/concept-art/warrallier/6520.png",
+    "caption": "[ds-icon] sprite #1200",
+    "editor": "Arvind"
+  },
+  {
+    "id": 6526,
+    "species": "torchbat",
+    "file": "assets/concept-art/torchbat/6526.png",
+    "caption": "[ds-icon] sprite #1201",
+    "editor": "Arvind"
+  },
+  {
+    "id": 6532,
+    "species": "heatbat",
+    "file": "assets/concept-art/heatbat/6532.png",
+    "caption": "[ds-icon] sprite #1202",
+    "editor": "Arvind"
+  },
+  {
+    "id": 6538,
+    "species": "blazterra",
+    "file": "assets/concept-art/blazterra/6538.png",
+    "caption": "[ds-icon] sprite #1203",
+    "editor": "Arvind"
+  },
+  {
+    "id": 6544,
+    "species": "erobi",
+    "file": "assets/concept-art/erobi/6544.png",
+    "caption": "[ds-icon] sprite #1204",
+    "editor": "Arvind"
+  },
+  {
+    "id": 6550,
+    "species": "harpie",
+    "file": "assets/concept-art/harpie/6550.png",
+    "caption": "[ds-icon] sprite #1205",
+    "editor": "Arvind"
+  },
+  {
+    "id": 6556,
+    "species": "smeatherace",
+    "file": "assets/concept-art/smeatherace/6556.png",
+    "caption": "[ds-icon] sprite #1206",
+    "editor": "Arvind"
+  },
+  {
+    "id": 6562,
+    "species": "bolthook",
+    "file": "assets/concept-art/bolthook/6562.png",
+    "caption": "[ds-icon] sprite #1207",
+    "editor": "Arvind"
+  },
+  {
+    "id": 6568,
+    "species": "wump",
+    "file": "assets/concept-art/wump/6568.png",
+    "caption": "[ds-icon] sprite #1208",
+    "editor": "Arvind"
+  },
+  {
+    "id": 6574,
+    "species": "twemp",
+    "file": "assets/concept-art/twemp/6574.png",
+    "caption": "[ds-icon] sprite #1209",
+    "editor": "Arvind"
+  },
+  {
+    "id": 6580,
+    "species": "florantula",
+    "file": "assets/concept-art/florantula/6580.png",
+    "caption": "[ds-icon] sprite #1210",
+    "editor": "Arvind"
+  },
+  {
+    "id": 6586,
+    "species": "pipwi",
+    "file": "assets/concept-art/pipwi/6586.png",
+    "caption": "[ds-icon] sprite #1211",
+    "editor": "Arvind"
+  },
+  {
+    "id": 6592,
+    "species": "pipwi-utv",
+    "file": "assets/concept-art/pipwi-utv/6592.png",
+    "caption": "[ds-icon] sprite #1212",
+    "editor": "Arvind"
+  },
+  {
+    "id": 6598,
+    "species": "coati",
+    "file": "assets/concept-art/coati/6598.png",
+    "caption": "[ds-icon] sprite #1213",
+    "editor": "Arvind"
+  },
+  {
+    "id": 6604,
+    "species": "coatail",
+    "file": "assets/concept-art/coatail/6604.png",
+    "caption": "[ds-icon] sprite #1214",
+    "editor": "Arvind"
+  },
+  {
+    "id": 6610,
+    "species": "cowfin",
+    "file": "assets/concept-art/cowfin/6610.png",
+    "caption": "[ds-icon] sprite #1215",
+    "editor": "Arvind"
+  },
+  {
+    "id": 6616,
+    "species": "mooceon",
+    "file": "assets/concept-art/mooceon/6616.png",
+    "caption": "[ds-icon] sprite #1216",
+    "editor": "Arvind"
+  },
+  {
+    "id": 6622,
+    "species": "lapper",
+    "file": "assets/concept-art/lapper/6622.png",
+    "caption": "[ds-icon] sprite #1217",
+    "editor": "Arvind"
+  },
+  {
+    "id": 6628,
+    "species": "sigmanian-sudowoodo",
+    "file": "assets/concept-art/sigmanian-sudowoodo/6628.png",
+    "caption": "[ds-icon] sprite #1218",
+    "editor": "Arvind"
+  },
+  {
+    "id": 6634,
+    "species": "icy-freeze",
+    "file": "assets/concept-art/icy-freeze/6634.png",
+    "caption": "[ds-icon] sprite #1219",
+    "editor": "Arvind"
+  },
+  {
+    "id": 6640,
+    "species": "freezrick",
+    "file": "assets/concept-art/freezrick/6640.png",
+    "caption": "[ds-icon] sprite #1220",
+    "editor": "Arvind"
+  },
+  {
+    "id": 6646,
+    "species": "bulbtle",
+    "file": "assets/concept-art/bulbtle/6646.png",
+    "caption": "[ds-icon] sprite #1221",
+    "editor": "Arvind"
+  },
+  {
+    "id": 6652,
+    "species": "bulbtoise",
+    "file": "assets/concept-art/bulbtoise/6652.png",
+    "caption": "[ds-icon] sprite #1222",
+    "editor": "Arvind"
+  },
+  {
+    "id": 6658,
+    "species": "wispole",
+    "file": "assets/concept-art/wispole/6658.png",
+    "caption": "[ds-icon] sprite #1223",
+    "editor": "Arvind"
+  },
+  {
+    "id": 6664,
+    "species": "galfrogtom",
+    "file": "assets/concept-art/galfrogtom/6664.png",
+    "caption": "[ds-icon] sprite #1224",
+    "editor": "Arvind"
+  },
+  {
+    "id": 6670,
+    "species": "cloudgnome",
+    "file": "assets/concept-art/cloudgnome/6670.png",
+    "caption": "[ds-icon] sprite #1225",
+    "editor": "Arvind"
+  },
+  {
+    "id": 6676,
+    "species": "cloudjester",
+    "file": "assets/concept-art/cloudjester/6676.png",
+    "caption": "[ds-icon] sprite #1226",
+    "editor": "Arvind"
+  },
+  {
+    "id": 6682,
+    "species": "rainbro",
+    "file": "assets/concept-art/rainbro/6682.png",
+    "caption": "[ds-icon] sprite #1227",
+    "editor": "Arvind"
+  },
+  {
+    "id": 6688,
+    "species": "toxiren",
+    "file": "assets/concept-art/toxiren/6688.png",
+    "caption": "[ds-icon] sprite #1228",
+    "editor": "Arvind"
+  },
+  {
+    "id": 6694,
+    "species": "stonma",
+    "file": "assets/concept-art/stonma/6694.png",
+    "caption": "[ds-icon] sprite #1229",
+    "editor": "Arvind"
+  },
+  {
+    "id": 6700,
+    "species": "sigmauler",
+    "file": "assets/concept-art/sigmauler/6700.png",
+    "caption": "[ds-icon] sprite #1230",
+    "editor": "Arvind"
+  },
+  {
+    "id": 6705,
+    "species": "tinky",
+    "file": "assets/concept-art/tinky/6705.png",
+    "caption": "[ds-icon] sprite #1231",
+    "editor": "Arvind"
+  },
+  {
+    "id": 6711,
+    "species": "motinky",
+    "file": "assets/concept-art/motinky/6711.png",
+    "caption": "[ds-icon] sprite #1232",
+    "editor": "Arvind"
+  },
+  {
+    "id": 6717,
+    "species": "gortiki",
+    "file": "assets/concept-art/gortiki/6717.png",
+    "caption": "[ds-icon] sprite #1233",
+    "editor": "Arvind"
+  },
+  {
+    "id": 6723,
+    "species": "devampry",
+    "file": "assets/concept-art/devampry/6723.png",
+    "caption": "[ds-icon] sprite #1234",
+    "editor": "Arvind"
+  },
+  {
+    "id": 6729,
+    "species": "zapana",
+    "file": "assets/concept-art/zapana/6729.png",
+    "caption": "[ds-icon] sprite #1235",
+    "editor": "Arvind"
+  },
+  {
+    "id": 6735,
+    "species": "ampeel",
+    "file": "assets/concept-art/ampeel/6735.png",
+    "caption": "[ds-icon] sprite #1236",
+    "editor": "Arvind"
+  },
+  {
+    "id": 6741,
+    "species": "tomaterdander",
+    "file": "assets/concept-art/tomaterdander/6741.png",
+    "caption": "[ds-icon] sprite #1237",
+    "editor": "Arvind"
+  },
+  {
+    "id": 6747,
+    "species": "crappy-meal",
+    "file": "assets/concept-art/crappy-meal/6747.png",
+    "caption": "[ds-icon] sprite #1238",
+    "editor": "Arvind"
+  },
+  {
+    "id": 6753,
+    "species": "beatld",
+    "file": "assets/concept-art/beatld/6753.png",
+    "caption": "[ds-icon] sprite #1239",
+    "editor": "Arvind"
+  },
+  {
+    "id": 6759,
+    "species": "fleuroom",
+    "file": "assets/concept-art/fleuroom/6759.png",
+    "caption": "[ds-icon] sprite #1240",
+    "editor": "Arvind"
+  },
+  {
+    "id": 6765,
+    "species": "fleuroom-utvikling",
+    "file": "assets/concept-art/fleuroom-utvikling/6765.png",
+    "caption": "[ds-icon] sprite #1241",
+    "editor": "Arvind"
+  },
+  {
+    "id": 6771,
+    "species": "hippore",
+    "file": "assets/concept-art/hippore/6771.png",
+    "caption": "[ds-icon] sprite #1242",
+    "editor": "Arvind"
+  },
+  {
+    "id": 6777,
+    "species": "docuphant",
+    "file": "assets/concept-art/docuphant/6777.png",
+    "caption": "[ds-icon] sprite #1243",
+    "editor": "Arvind"
+  },
+  {
+    "id": 6783,
+    "species": "razox",
+    "file": "assets/concept-art/razox/6783.png",
+    "caption": "[ds-icon] sprite #1244",
+    "editor": "Arvind"
+  },
+  {
+    "id": 6789,
+    "species": "bulgarian-unown",
+    "file": "assets/concept-art/bulgarian-unown/6789.png",
+    "caption": "[ds-icon] sprite #1245",
+    "editor": "Arvind"
+  },
+  {
+    "id": 6795,
+    "species": "united",
+    "file": "assets/concept-art/united/6795.png",
+    "caption": "[ds-icon] sprite #1246",
+    "editor": "Arvind"
+  },
+  {
+    "id": 6801,
+    "species": "hairyen",
+    "file": "assets/concept-art/hairyen/6801.png",
+    "caption": "[ds-icon] sprite #1247",
+    "editor": "Arvind"
+  },
+  {
+    "id": 6807,
+    "species": "panzerien",
+    "file": "assets/concept-art/panzerien/6807.png",
+    "caption": "[ds-icon] sprite #1248",
+    "editor": "Arvind"
+  },
+  {
+    "id": 6813,
+    "species": "nucloid",
+    "file": "assets/concept-art/nucloid/6813.png",
+    "caption": "[ds-icon] sprite #1249",
+    "editor": "Arvind"
+  },
+  {
+    "id": 6819,
+    "species": "nuclobyl",
+    "file": "assets/concept-art/nuclobyl/6819.png",
+    "caption": "[ds-icon] sprite #1250",
+    "editor": "Arvind"
+  },
+  {
+    "id": 6825,
+    "species": "apeshit",
+    "file": "assets/concept-art/apeshit/6825.png",
+    "caption": "[ds-icon] sprite #1251",
+    "editor": "Arvind"
+  },
+  {
+    "id": 6831,
+    "species": "julius",
+    "file": "assets/concept-art/julius/6831.png",
+    "caption": "[ds-icon] sprite #1252",
+    "editor": "Arvind"
+  },
+  {
+    "id": 6837,
+    "species": "yanklet",
+    "file": "assets/concept-art/yanklet/6837.png",
+    "caption": "[ds-icon] sprite #1253",
+    "editor": "Arvind"
+  },
+  {
+    "id": 6843,
+    "species": "anjane",
+    "file": "assets/concept-art/anjane/6843.png",
+    "caption": "[ds-icon] sprite #1254",
+    "editor": "Arvind"
+  },
+  {
+    "id": 6849,
+    "species": "janenon",
+    "file": "assets/concept-art/janenon/6849.png",
+    "caption": "[ds-icon] sprite #1255",
+    "editor": "Arvind"
+  },
+  {
+    "id": 6855,
+    "species": "abyssys",
+    "file": "assets/concept-art/abyssys/6855.png",
+    "caption": "[ds-icon] sprite #1256",
+    "editor": "Arvind"
+  },
+  {
+    "id": 6861,
+    "species": "octopearl",
+    "file": "assets/concept-art/octopearl/6861.png",
+    "caption": "[ds-icon] sprite #1257",
+    "editor": "Arvind"
+  },
+  {
+    "id": 6879,
+    "species": "roostasaur",
+    "file": "assets/concept-art/roostasaur/6879.png",
+    "caption": "[ds-icon] sprite #1259",
+    "editor": "Arvind"
+  },
+  {
+    "id": 6885,
+    "species": "leadling",
+    "file": "assets/concept-art/leadling/6885.png",
+    "caption": "[ds-icon] sprite #1260",
+    "editor": "Arvind"
+  },
+  {
+    "id": 6891,
+    "species": "leadling-utvikling",
+    "file": "assets/concept-art/leadling-utvikling/6891.png",
+    "caption": "[ds-icon] sprite #1261",
+    "editor": "Arvind"
+  },
+  {
+    "id": 6897,
+    "species": "blylem",
+    "file": "assets/concept-art/blylem/6897.png",
+    "caption": "[ds-icon] sprite #1262",
+    "editor": "Arvind"
+  },
+  {
+    "id": 6903,
+    "species": "iglomodo",
+    "file": "assets/concept-art/iglomodo/6903.png",
+    "caption": "[ds-icon] sprite #1263",
+    "editor": "Arvind"
+  },
+  {
+    "id": 6909,
+    "species": "furamire",
+    "file": "assets/concept-art/furamire/6909.png",
+    "caption": "[ds-icon] sprite #1264",
+    "editor": "Arvind"
+  },
+  {
+    "id": 6915,
+    "species": "ciggiti",
+    "file": "assets/concept-art/ciggiti/6915.png",
+    "caption": "[ds-icon] sprite #1265",
+    "editor": "Arvind"
+  },
+  {
+    "id": 6921,
+    "species": "chuchar",
+    "file": "assets/concept-art/chuchar/6921.png",
+    "caption": "[ds-icon] sprite #1266",
+    "editor": "Arvind"
+  },
+  {
+    "id": 6927,
+    "species": "parahaunt",
+    "file": "assets/concept-art/parahaunt/6927.png",
+    "caption": "[ds-icon] sprite #1267",
+    "editor": "Arvind"
+  },
+  {
+    "id": 6933,
+    "species": "detecup",
+    "file": "assets/concept-art/detecup/6933.png",
+    "caption": "[ds-icon] sprite #1268",
+    "editor": "Arvind"
+  },
+  {
+    "id": 6939,
+    "species": "snownin",
+    "file": "assets/concept-art/snownin/6939.png",
+    "caption": "[ds-icon] sprite #1269",
+    "editor": "Arvind"
+  },
+  {
+    "id": 6945,
+    "species": "verrith",
+    "file": "assets/concept-art/verrith/6945.png",
+    "caption": "[ds-icon] sprite #1270",
+    "editor": "Arvind"
+  },
+  {
+    "id": 6951,
+    "species": "sigmanian-komala",
+    "file": "assets/concept-art/sigmanian-komala/6951.png",
+    "caption": "[ds-icon] sprite #1271",
+    "editor": "Arvind"
+  },
+  {
+    "id": 6957,
+    "species": "dahrugula",
+    "file": "assets/concept-art/dahrugula/6957.png",
+    "caption": "[ds-icon] sprite #1272",
+    "editor": "Arvind"
+  },
+  {
+    "id": 6963,
+    "species": "vires",
+    "file": "assets/concept-art/vires/6963.png",
+    "caption": "[ds-icon] sprite #1273",
+    "editor": "Arvind"
+  },
+  {
+    "id": 6969,
+    "species": "flurina",
+    "file": "assets/concept-art/flurina/6969.png",
+    "caption": "[ds-icon] sprite #1274",
+    "editor": "Arvind"
+  },
+  {
+    "id": 6975,
+    "species": "quimsy",
+    "file": "assets/concept-art/quimsy/6975.png",
+    "caption": "[ds-icon] sprite #1275",
+    "editor": "Arvind"
+  },
+  {
+    "id": 6981,
+    "species": "roku",
+    "file": "assets/concept-art/roku/6981.png",
+    "caption": "[ds-icon] sprite #1276",
+    "editor": "Arvind"
+  },
+  {
+    "id": 6987,
+    "species": "skiirtle",
+    "file": "assets/concept-art/skiirtle/6987.png",
+    "caption": "[ds-icon] sprite #1277",
+    "editor": "Arvind"
+  },
+  {
+    "id": 6993,
+    "species": "mcskiirtle",
+    "file": "assets/concept-art/mcskiirtle/6993.png",
+    "caption": "[ds-icon] sprite #1278",
+    "editor": "Arvind"
+  },
+  {
+    "id": 6999,
+    "species": "ambuger",
+    "file": "assets/concept-art/ambuger/6999.png",
+    "caption": "[ds-icon] sprite #1279",
+    "editor": "Arvind"
+  },
+  {
+    "id": 7005,
+    "species": "ambcoptr",
+    "file": "assets/concept-art/ambcoptr/7005.png",
+    "caption": "[ds-icon] sprite #1280",
+    "editor": "Arvind"
+  },
+  {
+    "id": 7011,
+    "species": "tortoplasm",
+    "file": "assets/concept-art/tortoplasm/7011.png",
+    "caption": "[ds-icon] sprite #1281",
+    "editor": "Arvind"
+  },
+  {
+    "id": 7017,
+    "species": "slothbaby",
+    "file": "assets/concept-art/slothbaby/7017.png",
+    "caption": "[ds-icon] sprite #1282",
+    "editor": "Arvind"
+  },
+  {
+    "id": 7023,
+    "species": "slothbaby-utviklet",
+    "file": "assets/concept-art/slothbaby-utviklet/7023.png",
+    "caption": "[ds-icon] sprite #1283",
+    "editor": "Arvind"
+  },
+  {
+    "id": 7029,
+    "species": "gaiafinn",
+    "file": "assets/concept-art/gaiafinn/7029.png",
+    "caption": "[ds-icon] sprite #1284",
+    "editor": "Arvind"
+  },
+  {
+    "id": 7035,
+    "species": "obsidog",
+    "file": "assets/concept-art/obsidog/7035.png",
+    "caption": "[ds-icon] sprite #1285",
+    "editor": "Arvind"
+  },
+  {
+    "id": 7041,
+    "species": "slamquake",
+    "file": "assets/concept-art/slamquake/7041.png",
+    "caption": "[ds-icon] sprite #1286",
+    "editor": "Arvind"
+  },
+  {
+    "id": 7047,
+    "species": "limulk",
+    "file": "assets/concept-art/limulk/7047.png",
+    "caption": "[ds-icon] sprite #1287",
+    "editor": "Arvind"
+  },
+  {
+    "id": 7053,
+    "species": "mortbulk",
+    "file": "assets/concept-art/mortbulk/7053.png",
+    "caption": "[ds-icon] sprite #1288",
+    "editor": "Arvind"
+  },
+  {
+    "id": 7059,
+    "species": "phantomb",
+    "file": "assets/concept-art/phantomb/7059.png",
+    "caption": "[ds-icon] sprite #1289",
+    "editor": "Arvind"
+  },
+  {
+    "id": 7065,
+    "species": "sjef",
+    "file": "assets/concept-art/sjef/7065.png",
+    "caption": "[ds-icon] sprite #1290",
+    "editor": "Arvind"
+  },
+  {
+    "id": 7071,
+    "species": "oraclet",
+    "file": "assets/concept-art/oraclet/7071.png",
+    "caption": "[ds-icon] sprite #1291",
+    "editor": "Arvind"
+  },
+  {
+    "id": 7077,
+    "species": "oraclaw",
+    "file": "assets/concept-art/oraclaw/7077.png",
+    "caption": "[ds-icon] sprite #1292",
+    "editor": "Arvind"
+  },
+  {
+    "id": 7083,
+    "species": "alminimonk",
+    "file": "assets/concept-art/alminimonk/7083.png",
+    "caption": "[ds-icon] sprite #1293",
+    "editor": "Arvind"
+  },
+  {
+    "id": 7089,
+    "species": "zapitera-mindre-utv",
+    "file": "assets/concept-art/zapitera-mindre-utv/7089.png",
+    "caption": "[ds-icon] sprite #1294",
+    "editor": "Arvind"
+  },
+  {
+    "id": 7095,
+    "species": "zapitera",
+    "file": "assets/concept-art/zapitera/7095.png",
+    "caption": "[ds-icon] sprite #1295",
+    "editor": "Arvind"
+  },
+  {
+    "id": 7101,
+    "species": "viridub",
+    "file": "assets/concept-art/viridub/7101.png",
+    "caption": "[ds-icon] sprite #1296",
+    "editor": "Arvind"
+  },
+  {
+    "id": 7107,
+    "species": "shadeem",
+    "file": "assets/concept-art/shadeem/7107.png",
+    "caption": "[ds-icon] sprite #1297",
+    "editor": "Arvind"
+  },
+  {
+    "id": 7113,
+    "species": "shadrove",
+    "file": "assets/concept-art/shadrove/7113.png",
+    "caption": "[ds-icon] sprite #1298",
+    "editor": "Arvind"
+  },
+  {
+    "id": 7119,
+    "species": "autuman",
+    "file": "assets/concept-art/autuman/7119.png",
+    "caption": "[ds-icon] sprite #1299",
+    "editor": "Arvind"
+  },
+  {
+    "id": 7125,
+    "species": "bugmight",
+    "file": "assets/concept-art/bugmight/7125.png",
+    "caption": "[ds-icon] sprite #1300",
+    "editor": "Arvind"
+  },
+  {
+    "id": 7131,
+    "species": "jawie",
+    "file": "assets/concept-art/jawie/7131.png",
+    "caption": "[ds-icon] sprite #1301",
+    "editor": "Arvind"
+  },
+  {
+    "id": 7137,
+    "species": "jawbreaker",
+    "file": "assets/concept-art/jawbreaker/7137.png",
+    "caption": "[ds-icon] sprite #1302",
+    "editor": "Arvind"
+  },
+  {
+    "id": 7143,
+    "species": "dreadipede",
+    "file": "assets/concept-art/dreadipede/7143.png",
+    "caption": "[ds-icon] sprite #1303",
+    "editor": "Arvind"
+  },
+  {
+    "id": 7149,
+    "species": "dreadfang",
+    "file": "assets/concept-art/dreadfang/7149.png",
+    "caption": "[ds-icon] sprite #1304",
+    "editor": "Arvind"
+  },
+  {
+    "id": 7155,
+    "species": "surfer",
+    "file": "assets/concept-art/surfer/7155.png",
+    "caption": "[ds-icon] sprite #1305",
+    "editor": "Arvind"
+  },
+  {
+    "id": 7161,
+    "species": "subwaysurfer",
+    "file": "assets/concept-art/subwaysurfer/7161.png",
+    "caption": "[ds-icon] sprite #1306",
+    "editor": "Arvind"
+  },
+  {
+    "id": 7167,
+    "species": "zyzzfu",
+    "file": "assets/concept-art/zyzzfu/7167.png",
+    "caption": "[ds-icon] sprite #1307",
+    "editor": "Arvind"
+  },
+  {
+    "id": 7173,
+    "species": "grincho",
+    "file": "assets/concept-art/grincho/7173.png",
+    "caption": "[ds-icon] sprite #1308",
+    "editor": "Arvind"
+  },
+  {
+    "id": 7179,
+    "species": "glac-p-e",
+    "file": "assets/concept-art/glac-p-e/7179.png",
+    "caption": "[ds-icon] sprite #1309",
+    "editor": "Arvind"
+  },
+  {
+    "id": 7185,
+    "species": "everdark",
+    "file": "assets/concept-art/everdark/7185.png",
+    "caption": "[ds-icon] sprite #1310",
+    "editor": "Arvind"
+  },
+  {
+    "id": 7191,
+    "species": "diedo",
+    "file": "assets/concept-art/diedo/7191.png",
+    "caption": "[ds-icon] sprite #1311",
+    "editor": "Arvind"
+  },
+  {
+    "id": 7197,
+    "species": "seraphinnen",
+    "file": "assets/concept-art/seraphinnen/7197.png",
+    "caption": "[ds-icon] sprite #1312",
+    "editor": "Arvind"
+  },
+  {
+    "id": 7203,
+    "species": "riftbloom",
+    "file": "assets/concept-art/riftbloom/7203.png",
+    "caption": "[ds-icon] sprite #1313",
+    "editor": "Arvind"
+  },
+  {
+    "id": 7209,
+    "species": "riftlees",
+    "file": "assets/concept-art/riftlees/7209.png",
+    "caption": "[ds-icon] sprite #1314",
+    "editor": "Arvind"
+  },
+  {
+    "id": 7215,
+    "species": "giga-circuit",
+    "file": "assets/concept-art/giga-circuit/7215.png",
+    "caption": "[ds-icon] sprite #1315",
+    "editor": "Arvind"
+  },
+  {
+    "id": 7221,
+    "species": "strawboo",
+    "file": "assets/concept-art/strawboo/7221.png",
+    "caption": "[ds-icon] sprite #1316",
+    "editor": "Arvind"
+  },
+  {
+    "id": 7227,
+    "species": "wreckingboo",
+    "file": "assets/concept-art/wreckingboo/7227.png",
+    "caption": "[ds-icon] sprite #1317",
+    "editor": "Arvind"
+  },
+  {
+    "id": 7233,
+    "species": "wreckingdrake",
+    "file": "assets/concept-art/wreckingdrake/7233.png",
+    "caption": "[ds-icon] sprite #1318",
+    "editor": "Arvind"
+  },
+  {
+    "id": 7239,
+    "species": "solidedge",
+    "file": "assets/concept-art/solidedge/7239.png",
+    "caption": "[ds-icon] sprite #1319",
+    "editor": "Arvind"
+  },
+  {
+    "id": 7245,
+    "species": "rosie",
+    "file": "assets/concept-art/rosie/7245.png",
+    "caption": "[ds-icon] sprite #1320",
+    "editor": "Arvind"
+  },
+  {
+    "id": 7251,
+    "species": "rosievoir",
+    "file": "assets/concept-art/rosievoir/7251.png",
+    "caption": "[ds-icon] sprite #1321",
+    "editor": "Arvind"
+  },
+  {
+    "id": 7257,
+    "species": "whaldrill0",
+    "file": "assets/concept-art/whaldrill0/7257.png",
+    "caption": "[ds-icon] sprite #1322",
+    "editor": "Arvind"
+  },
+  {
+    "id": 7263,
+    "species": "whaldrill",
+    "file": "assets/concept-art/whaldrill/7263.png",
+    "caption": "[ds-icon] sprite #1323",
+    "editor": "Arvind"
+  },
+  {
+    "id": 7269,
+    "species": "whaldrill3",
+    "file": "assets/concept-art/whaldrill3/7269.png",
+    "caption": "[ds-icon] sprite #1324",
+    "editor": "Arvind"
+  },
+  {
+    "id": 7275,
+    "species": "venofrib",
+    "file": "assets/concept-art/venofrib/7275.png",
+    "caption": "[ds-icon] sprite #1325",
+    "editor": "Arvind"
+  },
+  {
+    "id": 7281,
+    "species": "vendepiede",
+    "file": "assets/concept-art/vendepiede/7281.png",
+    "caption": "[ds-icon] sprite #1326",
+    "editor": "Arvind"
+  },
+  {
+    "id": 7287,
+    "species": "venorax",
+    "file": "assets/concept-art/venorax/7287.png",
+    "caption": "[ds-icon] sprite #1327",
+    "editor": "Arvind"
+  },
+  {
+    "id": 7293,
+    "species": "crysteel",
+    "file": "assets/concept-art/crysteel/7293.png",
+    "caption": "[ds-icon] sprite #1328",
+    "editor": "Arvind"
+  },
+  {
+    "id": 7299,
+    "species": "whyrmshade",
+    "file": "assets/concept-art/whyrmshade/7299.png",
+    "caption": "[ds-icon] sprite #1329",
+    "editor": "Arvind"
+  },
+  {
+    "id": 7305,
+    "species": "abysspero",
+    "file": "assets/concept-art/abysspero/7305.png",
+    "caption": "[ds-icon] sprite #1330",
+    "editor": "Arvind"
+  },
+  {
+    "id": 7311,
+    "species": "aqualoom",
+    "file": "assets/concept-art/aqualoom/7311.png",
+    "caption": "[ds-icon] sprite #1331",
+    "editor": "Arvind"
+  },
+  {
+    "id": 7317,
+    "species": "catbat",
+    "file": "assets/concept-art/catbat/7317.png",
+    "caption": "[ds-icon] sprite #1332",
+    "editor": "Arvind"
+  },
+  {
+    "id": 7323,
+    "species": "horaxigon",
+    "file": "assets/concept-art/horaxigon/7323.png",
+    "caption": "[ds-icon] sprite #1333",
+    "editor": "Arvind"
+  },
+  {
+    "id": 7329,
+    "species": "horaxander",
+    "file": "assets/concept-art/horaxander/7329.png",
+    "caption": "[ds-icon] sprite #1334",
+    "editor": "Arvind"
+  },
+  {
+    "id": 7335,
+    "species": "dinoactyl",
+    "file": "assets/concept-art/dinoactyl/7335.png",
+    "caption": "[ds-icon] sprite #1335",
+    "editor": "Arvind"
+  },
+  {
+    "id": 7341,
+    "species": "tusksir",
+    "file": "assets/concept-art/tusksir/7341.png",
+    "caption": "[ds-icon] sprite #1336",
+    "editor": "Arvind"
+  },
+  {
+    "id": 7347,
+    "species": "steinar",
+    "file": "assets/concept-art/steinar/7347.png",
+    "caption": "[ds-icon] sprite #1337",
+    "editor": "Arvind"
+  },
+  {
+    "id": 7353,
+    "species": "fleinar",
+    "file": "assets/concept-art/fleinar/7353.png",
+    "caption": "[ds-icon] sprite #1338",
+    "editor": "Arvind"
+  },
+  {
+    "id": 7359,
+    "species": "ratpid",
+    "file": "assets/concept-art/ratpid/7359.png",
+    "caption": "[ds-icon] sprite #1339",
+    "editor": "Arvind"
+  },
+  {
+    "id": 7365,
+    "species": "ibur",
+    "file": "assets/concept-art/ibur/7365.png",
+    "caption": "[ds-icon] sprite #1340",
+    "editor": "Arvind"
+  },
+  {
+    "id": 7371,
+    "species": "tbur",
+    "file": "assets/concept-art/tbur/7371.png",
+    "caption": "[ds-icon] sprite #1341",
+    "editor": "Arvind"
+  },
+  {
+    "id": 7377,
+    "species": "nebur",
+    "file": "assets/concept-art/nebur/7377.png",
+    "caption": "[ds-icon] sprite #1342",
+    "editor": "Arvind"
+  },
+  {
+    "id": 7383,
+    "species": "rhamp",
+    "file": "assets/concept-art/rhamp/7383.png",
+    "caption": "[ds-icon] sprite #1343",
+    "editor": "Arvind"
+  },
+  {
+    "id": 7389,
+    "species": "leo",
+    "file": "assets/concept-art/leo/7389.png",
+    "caption": "[ds-icon] sprite #1344",
+    "editor": "Arvind"
+  },
+  {
+    "id": 7395,
+    "species": "leothrax",
+    "file": "assets/concept-art/leothrax/7395.png",
+    "caption": "[ds-icon] sprite #1345",
+    "editor": "Arvind"
+  },
+  {
+    "id": 7401,
+    "species": "ghurtling",
+    "file": "assets/concept-art/ghurtling/7401.png",
+    "caption": "[ds-icon] sprite #1346",
+    "editor": "Arvind"
+  },
+  {
+    "id": 7407,
+    "species": "iron-wire",
+    "file": "assets/concept-art/iron-wire/7407.png",
+    "caption": "[ds-icon] sprite #1347",
+    "editor": "Arvind"
+  },
+  {
+    "id": 7413,
+    "species": "balleisk",
+    "file": "assets/concept-art/balleisk/7413.png",
+    "caption": "[ds-icon] sprite #1348",
+    "editor": "Arvind"
+  },
+  {
+    "id": 7419,
+    "species": "greation",
+    "file": "assets/concept-art/greation/7419.png",
+    "caption": "[ds-icon] sprite #1349",
+    "editor": "Arvind"
+  },
+  {
+    "id": 7425,
+    "species": "ultragon",
+    "file": "assets/concept-art/ultragon/7425.png",
+    "caption": "[ds-icon] sprite #1350",
+    "editor": "Arvind"
+  },
+  {
+    "id": 7431,
+    "species": "santrock",
+    "file": "assets/concept-art/santrock/7431.png",
+    "caption": "[ds-icon] sprite #1351",
+    "editor": "Arvind"
+  },
+  {
+    "id": 7437,
+    "species": "cindreon",
+    "file": "assets/concept-art/cindreon/7437.png",
+    "caption": "[ds-icon] sprite #1352",
+    "editor": "Arvind"
+  },
+  {
+    "id": 7443,
+    "species": "custodix",
+    "file": "assets/concept-art/custodix/7443.png",
+    "caption": "[ds-icon] sprite #1353",
+    "editor": "Arvind"
+  },
+  {
+    "id": 7449,
+    "species": "entrigon",
+    "file": "assets/concept-art/entrigon/7449.png",
+    "caption": "[ds-icon] sprite #1354",
+    "editor": "Arvind"
+  },
+  {
+    "id": 7455,
+    "species": "tsunamo",
+    "file": "assets/concept-art/tsunamo/7455.png",
+    "caption": "[ds-icon] sprite #1355",
+    "editor": "Arvind"
+  },
+  {
+    "id": 7461,
+    "species": "felk",
+    "file": "assets/concept-art/felk/7461.png",
+    "caption": "[ds-icon] sprite #1356",
     "editor": "Arvind"
   }
 ]
