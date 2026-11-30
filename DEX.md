@@ -228,7 +228,7 @@ What is still missing for each one: [TODO.md](TODO.md)
 | 217 | *open slot* | | | | | |
 | 218 | [Iron Bulb](data/species/iron-wire.yaml) | Electric | Quark Drive | 570 |  | 72% |
 | 219 | [Wild Claws](data/species/wild-claws.yaml) | Fire / Fairy | Protosynthesis | 570 |  | 17% |
-| 220 | [Malenio](data/species/malenio.yaml) | Bug / Fire | Scarlet Bloom, Scarlet Rot | 600 |  | 69% |
+| 220 | [Malenio](data/species/malenio.yaml) | Bug / Fire | Scarlet Rot | 600 |  | 69% |
 | 221 | *open slot* | | | | | |
 | 222 | *open slot* | | | | | |
 | 223 | *open slot* | | | | | |
@@ -248,8 +248,8 @@ What is still missing for each one: [TODO.md](TODO.md)
 | 237 | [Santrock](data/species/santrock.yaml) | Fire / Rock | Fire Mane, Flame Body, Solar Power (H) | 300 | Cindreon (Lv 30) | 76% |
 | 238 | [Cindreon](data/species/cindreon.yaml) | Fire / Rock | Fire Mane, Flame Body, Solar Power (H) | 420 | Custodix (Lv 55) | 76% |
 | 239 | [Custodix](data/species/custodix.yaml) | Fire / Rock | Fire Mane, Drought, Solar Power (H) | 600 |  | 76% |
-| 240 | [Entrigon](data/species/entrigon.yaml) | Fire / Electric | Motor Drive | 600 |  | 69% |
-| 241 | [Tsunamo](data/species/tsunamo.yaml) | Ice / Water | Water Absorb | 600 |  | 72% |
+| 240 | [Entrigon](data/species/entrigon.yaml) | Electric / Fire | Galvanize, Motor Drive (H) | 600 |  | 69% |
+| 241 | [Tsunamo](data/species/tsunamo.yaml) | Ice / Water | Refrigerate, Frost Absorb (H) | 600 |  | 72% |
 | 242 | [Felk](data/species/felk.yaml) | Grass / Flying | Wind Master | 600 |  | 69% |
 | 243 | [Moosus](data/species/moosus.yaml) | Ice / Fairy | Aurora Dancer | 600 |  | 76% |
 | 244 | [Rockedeer](data/species/rockedeer.yaml) | Fire / Psychic | Rocket Science | 600 |  | 69% |

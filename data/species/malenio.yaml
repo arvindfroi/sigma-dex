@@ -17,8 +17,8 @@ body_color: red          # red blue yellow green black brown purple gray white p
 
 # --- Battle data ---
 abilities:
-  primary: Scarlet Bloom
-  secondary: Scarlet Rot # optional
+  primary: Scarlet Rot
+  secondary:             # optional
   hidden:                # optional
 
 base_stats:              # each 1-255
@@ -81,21 +81,23 @@ learnset:
     - {level: 36, move: Iron Defense}
     - {level: 40, move: First Impression}
     - {level: 41, move: Flamethrower}
-    - {level: 42, move: Crunch}
+    - {level: 42, move: Quiver Dance}
     - {level: 49, move: Silver Wind}
+    - {level: 54, move: Fiery Dance}
     - {level: 63, move: Fire Blast}
     - {level: 66, move: Inferno}
     - {level: 72, move: Hyper Beam}
     - {level: 84, move: Overheat}
   # e.g. [Cut, Solar Beam] - only the game's TMs and HMs
-  tm_hm: [Toxic, Hidden Power, Sunny Day, Hyper Beam, Light Screen, Protect, Rain Dance,
-          Frustration, Solar Beam, Earthquake, Return, Dig, Double Team, Flamethrower,
-          Fire Blast, Facade, Secret Power, Rest, Overheat, Endure, Will-O-Wisp,
-          Giga Impact, Stone Edge, Rock Slide, Sleep Talk, Natural Gift, Swagger, U-turn,
-          Substitute, Flame Charge, Struggle Bug, Bulldoze, Scorching Sands]
+  tm_hm: [Toxic, Hidden Power, Sunny Day, Taunt, Hyper Beam, Light Screen, Protect,
+          Rain Dance, Frustration, Solar Beam, Earthquake, Return, Dig, Double Team,
+          Flamethrower, Fire Blast, Facade, Secret Power, Rest, Overheat, Endure,
+          Will-O-Wisp, Giga Impact, Stone Edge, Rock Slide, Sleep Talk, Natural Gift,
+          Swagger, U-turn, Substitute, Flame Charge, Struggle Bug, Bulldoze,
+          Scorching Sands]
   # moves a move tutor can teach it
   tutor: [Body Slam, Bug Bite, Fire Fang, Fire Punch, Flare Blitz, Heat Wave, Iron Head,
-          Zen Headbutt]
+          Zen Headbutt, Leech Life, Close Combat]
   egg: []                # only needed for the first stage of an evolution line
 
 # --- Where it is found ---

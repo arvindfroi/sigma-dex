@@ -73,6 +73,7 @@ learnset:
     - {level: 1, move: Metal Claw}
     - {level: 6, move: Ember}
     - {level: 8, move: Autotomize}
+    - {level: 11, move: Smack Down}
     - {level: 12, move: Headbutt}
     - {level: 15, move: Roar}
     - {level: 16, move: Bulldoze}
@@ -84,26 +85,29 @@ learnset:
     - {level: 27, move: Stealth Rock}
     - {level: 28, move: Sand Tomb}
     - {level: 30, move: Iron Defense}
+    - {level: 32, move: Take Down}
     - {level: 33, move: Heavy Slam}
     - {level: 36, move: Iron Head}
     - {level: 40, move: Earth Power}
     - {level: 43, move: Heat Crash}
     - {level: 45, move: Shell Smash}
     - {level: 48, move: Earthquake}
+    - {level: 50, move: Double-Edge}
     - {level: 54, move: Flare Blitz}
     - {level: 58, move: Gyro Ball}
   # e.g. [Cut, Solar Beam] - only the game's TMs and HMs
-  tm_hm: [Toxic, Bulk Up, Hidden Power, Sunny Day, Hyper Beam, Protect, Rain Dance,
-          Frustration, Iron Tail, Earthquake, Return, Dig, Double Team, Sandstorm,
-          Rock Tomb, Facade, Secret Power, Rest, Attract, False Swipe, Fling, Endure,
-          Will-O-Wisp, Giga Impact, Rock Polish, Stone Edge, Gyro Ball, Swords Dance,
-          Stealth Rock, Captivate, Rock Slide, Sleep Talk, Natural Gift, Swagger,
-          Substitute, Flash Cannon, Heavy Slam, Flame Charge, Bulldoze, High Horsepower,
-          Smart Strike, Brutal Swing, Body Press, Scorching Sands, Cut, Strength,
-          Rock Smash, Rock Climb]
+  tm_hm: [Toxic, Bulk Up, Hidden Power, Sunny Day, Taunt, Hyper Beam, Protect, Rain Dance,
+          Frustration, Iron Tail, Earthquake, Return, Dig, Brick Break, Double Team,
+          Sandstorm, Rock Tomb, Facade, Secret Power, Rest, Attract, False Swipe, Fling,
+          Endure, Will-O-Wisp, Giga Impact, Rock Polish, Stone Edge, Gyro Ball,
+          Swords Dance, Stealth Rock, Captivate, Rock Slide, Sleep Talk, Natural Gift,
+          Swagger, Substitute, Flash Cannon, Heavy Slam, Flame Charge, Bulldoze,
+          High Horsepower, Smart Strike, Brutal Swing, Body Press, Scorching Sands, Cut,
+          Strength, Rock Smash, Rock Climb]
   # moves a move tutor can teach it
   tutor: [Body Slam, Curse, Earth Power, Iron Head, Metal Claw, Sacred Sword, Night Slash,
-          Fury Cutter, Psycho Cut]
+          Fury Cutter, Psycho Cut, Steel Roller, Superpower, Spikes, Self-Destruct,
+          Explosion]
   egg: [Metal Burst, Skull Bash] # only needed for the first stage of an evolution line
 
 # --- Where it is found ---

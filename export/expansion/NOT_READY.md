@@ -114,6 +114,7 @@ A Pokemon is exported once it has base stats, a valid type, an ability and a lev
 - Toxiren: ability 'Toxic Voice' is not in the game yet, left out
 - Toxiren: move 'Poison Hug' is not in the game yet, left out
 - Toxiren: move 'Toxic Love' is not in the game yet, left out
+- Tsunamo: ability 'Frost Absorb' is not in the game yet, left out
 - Warrallier: move 'Hidden Spur' is not in the game yet, left out
 - Wreckdrake: ability 'Enticing Lure' is not in the game yet, left out
 - Wreckingbo: ability 'Enticing Lure' is not in the game yet, left out

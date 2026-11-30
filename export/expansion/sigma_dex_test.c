@@ -4074,9 +4074,9 @@ TEST("Sigma dex: Entrigon has the data from its species file")
     EXPECT_EQ(info->baseSpeed, 125);
     EXPECT_EQ(info->baseSpAttack, 90);
     EXPECT_EQ(info->baseSpDefense, 90);
-    EXPECT_EQ(info->types[0], TYPE_FIRE);
-    EXPECT_EQ(info->types[1], TYPE_ELECTRIC);
-    EXPECT_EQ(info->abilities[0], ABILITY_MOTOR_DRIVE);
+    EXPECT_EQ(info->types[0], TYPE_ELECTRIC);
+    EXPECT_EQ(info->types[1], TYPE_FIRE);
+    EXPECT_EQ(info->abilities[0], ABILITY_GALVANIZE);
     EXPECT_EQ(info->levelUpLearnset[0].move, MOVE_LEER);
     EXPECT_EQ(GetSpeciesName(SPECIES_ENTRIGON)[0], CHAR_E);
 }
@@ -4099,12 +4099,12 @@ TEST("Sigma dex: Tsunamo has the data from its species file")
     EXPECT_EQ(info->baseHP, 90);
     EXPECT_EQ(info->baseAttack, 80);
     EXPECT_EQ(info->baseDefense, 85);
-    EXPECT_EQ(info->baseSpeed, 100);
-    EXPECT_EQ(info->baseSpAttack, 120);
-    EXPECT_EQ(info->baseSpDefense, 125);
+    EXPECT_EQ(info->baseSpeed, 90);
+    EXPECT_EQ(info->baseSpAttack, 125);
+    EXPECT_EQ(info->baseSpDefense, 130);
     EXPECT_EQ(info->types[0], TYPE_ICE);
     EXPECT_EQ(info->types[1], TYPE_WATER);
-    EXPECT_EQ(info->abilities[0], ABILITY_WATER_ABSORB);
+    EXPECT_EQ(info->abilities[0], ABILITY_REFRIGERATE);
     EXPECT_EQ(info->levelUpLearnset[0].move, MOVE_LEER);
     EXPECT_EQ(GetSpeciesName(SPECIES_TSUNAMO)[0], CHAR_T);
 }

@@ -6,7 +6,7 @@ credits:
   designer: Ivar         # who came up with it (Discord name)
   artist:                # who drew the concept art
 
-types: [Fire, Electric]  # 1 or 2 types, e.g. [Grass, Steel]
+types: [Electric, Fire]  # 1 or 2 types, e.g. [Grass, Steel]
 
 # --- Pokedex page ---
 category:                # e.g. Seed  (shown in game as "Seed Pokemon"), max 12 characters
@@ -17,9 +17,9 @@ body_color: black        # red blue yellow green black brown purple gray white p
 
 # --- Battle data ---
 abilities:
-  primary: Motor Drive
+  primary: Galvanize
   secondary:             # optional
-  hidden:                # optional
+  hidden: Motor Drive    # optional
 
 base_stats:              # each 1-255
   hp: 85
@@ -29,7 +29,7 @@ base_stats:              # each 1-255
   sp_defense: 90
   speed: 125
 
-ev_yield: {attack: 1, speed: 2} # EVs given when defeated, 1-3 points total, e.g. {speed: 1}
+ev_yield: {attack: 2, speed: 1} # EVs given when defeated, 1-3 points total, e.g. {speed: 1}
 catch_rate: 3            # 3 (legendary) to 255 (very easy)
 base_exp: 270            # exp yield when defeated, e.g. 64
 growth_rate: slow        # erratic fast medium_fast medium_slow slow fluctuating
@@ -70,29 +70,40 @@ learnset:
     - {level: 1, move: Quick Attack}
     - {level: 1, move: Spark}
     - {level: 1, move: Thunder Shock}
+    - {level: 7, move: Ember}
     - {level: 8, move: Fury Swipes}
     - {level: 10, move: Flame Charge}
+    - {level: 14, move: Fire Spin}
     - {level: 16, move: Quick Guard}
+    - {level: 20, move: Electro Ball}
     - {level: 24, move: Slash}
     - {level: 25, move: Fire Fang}
+    - {level: 27, move: Incinerate}
     - {level: 30, move: Charge}
     - {level: 32, move: Thunder Punch}
     - {level: 40, move: Agility}
     - {level: 40, move: Crunch}
+    - {level: 45, move: Discharge}
+    - {level: 48, move: Magnet Rise}
     - {level: 54, move: Thrash}
     - {level: 54, move: Wild Charge}
-    - {level: 56, move: Hone Claws}
+    - {level: 56, move: Double-Edge}
+    - {level: 60, move: Bolt Strike}
+    - {level: 67, move: Volt Tackle}
+    - {level: 72, move: Sacred Fire}
+    - {level: 76, move: Bolt Strike}
     - {level: 88, move: Thunder Fang}
     - {level: 96, move: Close Combat}
   # e.g. [Cut, Solar Beam] - only the game's TMs and HMs
   tm_hm: [Toxic, Hidden Power, Sunny Day, Taunt, Hyper Beam, Light Screen, Protect,
-          Rain Dance, Frustration, Thunderbolt, Thunder, Return, Double Team, Flamethrower,
-          Fire Blast, Facade, Secret Power, Rest, Overheat, Fling, Charge Beam, Endure,
-          Will-O-Wisp, Giga Impact, Thunder Wave, Sleep Talk, Swagger, Substitute,
-          Flame Charge, Electroweb, Eerie Impulse, Electric Terrain]
+          Rain Dance, Frustration, Iron Tail, Thunderbolt, Thunder, Return, Double Team,
+          Shock Wave, Flamethrower, Fire Blast, Facade, Secret Power, Rest, Attract,
+          Overheat, Fling, Charge Beam, Endure, Will-O-Wisp, Giga Impact, Flash,
+          Thunder Wave, Sleep Talk, Natural Gift, Swagger, U-turn, Substitute, Flame Charge,
+          Electroweb, Eerie Impulse, Electric Terrain, Nuzzle]
   # moves a move tutor can teach it
   tutor: [Body Slam, Fire Punch, Flare Blitz, Heat Wave, Thunder Punch, Volt Switch,
-          Zen Headbutt]
+          Zen Headbutt, Supercell Slam]
   egg: []                # only needed for the first stage of an evolution line
 
 # --- Where it is found ---
@@ -106,14 +117,13 @@ design:
   wishes:                # for Claude: how it should play, move ideas
   claude_fill: false     # true = Claude may fill in what is missing
   # fields Claude filled in (people can change them)
-  filled_by_claude: [height, weight, body color, EV yield, catch rate, base exp,
-                     growth rate, base friendship, gender, egg groups, egg cycles,
-                     level-up moves, "TM/HM moves", tutor moves]
+  filled_by_claude: [height, weight, body color, catch rate, base exp, growth rate,
+                     base friendship, gender, egg groups, egg cycles, level-up moves,
+                     "TM/HM moves", tutor moves]
   claude_sure:             # how sure Claude is about each field it filled in, 0-100 (docs/DEX_DATA.md#letting-claude-fill-in-a-pokemon)
     height: 55
     weight: 55
     body color: 90
-    EV yield: 55
     catch rate: 90
     base exp: 85
     growth rate: 90

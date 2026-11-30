@@ -20754,6 +20754,10 @@
             "move": "Pound"
           },
           {
+            "level": 4,
+            "move": "Tackle"
+          },
+          {
             "level": 6,
             "move": "Helping Hand"
           },
@@ -20840,8 +20844,10 @@
           "Fling",
           "Endure",
           "Giga Impact",
+          "Flash",
           "Thunder Wave",
           "Psych Up",
+          "Captivate",
           "Sleep Talk",
           "Natural Gift",
           "Grass Knot",
@@ -20853,6 +20859,7 @@
           "Low Sweep",
           "Foul Play",
           "Draining Kiss",
+          "Misty Terrain",
           "Play Rough",
           "Mystical Fire",
           "Baby-Doll Eyes"
@@ -20866,7 +20873,8 @@
           "Hyper Voice",
           "Magical Leaf",
           "Follow Me",
-          "Baton Pass"
+          "Baton Pass",
+          "Encore"
         ],
         "egg": [
           "Lucky Chant",
@@ -27458,6 +27466,10 @@
             "move": "Autotomize"
           },
           {
+            "level": 11,
+            "move": "Smack Down"
+          },
+          {
             "level": 12,
             "move": "Headbutt"
           },
@@ -27502,6 +27514,10 @@
             "move": "Iron Defense"
           },
           {
+            "level": 32,
+            "move": "Take Down"
+          },
+          {
             "level": 33,
             "move": "Heavy Slam"
           },
@@ -27526,6 +27542,10 @@
             "move": "Earthquake"
           },
           {
+            "level": 50,
+            "move": "Double-Edge"
+          },
+          {
             "level": 54,
             "move": "Flare Blitz"
           },
@@ -27539,6 +27559,7 @@
           "Bulk Up",
           "Hidden Power",
           "Sunny Day",
+          "Taunt",
           "Hyper Beam",
           "Protect",
           "Rain Dance",
@@ -27547,6 +27568,7 @@
           "Earthquake",
           "Return",
           "Dig",
+          "Brick Break",
           "Double Team",
           "Sandstorm",
           "Rock Tomb",
@@ -27593,7 +27615,12 @@
           "Sacred Sword",
           "Night Slash",
           "Fury Cutter",
-          "Psycho Cut"
+          "Psycho Cut",
+          "Steel Roller",
+          "Superpower",
+          "Spikes",
+          "Self-Destruct",
+          "Explosion"
         ],
         "egg": [
           "Metal Burst",
@@ -41326,6 +41353,10 @@
             "move": "Hone Claws"
           },
           {
+            "level": 12,
+            "move": "Metal Claw"
+          },
+          {
             "level": 16,
             "move": "Protect"
           },
@@ -41395,29 +41426,35 @@
           "Reflect",
           "Flamethrower",
           "Sandstorm",
+          "Rock Tomb",
           "Facade",
+          "Secret Power",
           "Rest",
           "Attract",
           "Focus Blast",
           "Endure",
           "Dragon Pulse",
           "Giga Impact",
+          "Stone Edge",
           "Thunder Wave",
           "Gyro Ball",
           "Stealth Rock",
+          "Rock Slide",
           "Sleep Talk",
           "Swagger",
           "Substitute",
           "Flash Cannon",
           "Heavy Slam",
-          "Secret Power"
+          "Bulldoze",
+          "Rock Smash"
         ],
         "tutor": [
           "Body Slam",
           "Draco Meteor",
           "Earth Power",
           "Iron Head",
-          "Outrage"
+          "Outrage",
+          "Dragon Dance"
         ],
         "egg": []
       },
@@ -48615,8 +48652,8 @@
       "weight_kg": 109.9,
       "body_color": "red",
       "abilities": {
-        "primary": "Scarlet Bloom",
-        "secondary": "Scarlet Rot",
+        "primary": "Scarlet Rot",
+        "secondary": null,
         "hidden": null
       },
       "base_stats": {
@@ -48726,11 +48763,15 @@
           },
           {
             "level": 42,
-            "move": "Crunch"
+            "move": "Quiver Dance"
           },
           {
             "level": 49,
             "move": "Silver Wind"
+          },
+          {
+            "level": 54,
+            "move": "Fiery Dance"
           },
           {
             "level": 63,
@@ -48753,6 +48794,7 @@
           "Toxic",
           "Hidden Power",
           "Sunny Day",
+          "Taunt",
           "Hyper Beam",
           "Light Screen",
           "Protect",
@@ -48792,7 +48834,9 @@
           "Flare Blitz",
           "Heat Wave",
           "Iron Head",
-          "Zen Headbutt"
+          "Zen Headbutt",
+          "Leech Life",
+          "Close Combat"
         ],
         "egg": []
       },
@@ -50782,8 +50826,8 @@
         "artist": null
       },
       "types": [
-        "Fire",
-        "Electric"
+        "Electric",
+        "Fire"
       ],
       "category": null,
       "description": null,
@@ -50791,9 +50835,9 @@
       "weight_kg": 50.5,
       "body_color": "black",
       "abilities": {
-        "primary": "Motor Drive",
+        "primary": "Galvanize",
         "secondary": null,
-        "hidden": null
+        "hidden": "Motor Drive"
       },
       "base_stats": {
         "hp": 85,
@@ -50804,8 +50848,8 @@
         "speed": 125
       },
       "ev_yield": {
-        "attack": 1,
-        "speed": 2
+        "attack": 2,
+        "speed": 1
       },
       "catch_rate": 3,
       "base_exp": 270,
@@ -50841,6 +50885,10 @@
             "move": "Thunder Shock"
           },
           {
+            "level": 7,
+            "move": "Ember"
+          },
+          {
             "level": 8,
             "move": "Fury Swipes"
           },
@@ -50849,8 +50897,16 @@
             "move": "Flame Charge"
           },
           {
+            "level": 14,
+            "move": "Fire Spin"
+          },
+          {
             "level": 16,
             "move": "Quick Guard"
+          },
+          {
+            "level": 20,
+            "move": "Electro Ball"
           },
           {
             "level": 24,
@@ -50859,6 +50915,10 @@
           {
             "level": 25,
             "move": "Fire Fang"
+          },
+          {
+            "level": 27,
+            "move": "Incinerate"
           },
           {
             "level": 30,
@@ -50877,6 +50937,14 @@
             "move": "Crunch"
           },
           {
+            "level": 45,
+            "move": "Discharge"
+          },
+          {
+            "level": 48,
+            "move": "Magnet Rise"
+          },
+          {
             "level": 54,
             "move": "Thrash"
           },
@@ -50886,7 +50954,23 @@
           },
           {
             "level": 56,
-            "move": "Hone Claws"
+            "move": "Double-Edge"
+          },
+          {
+            "level": 60,
+            "move": "Bolt Strike"
+          },
+          {
+            "level": 67,
+            "move": "Volt Tackle"
+          },
+          {
+            "level": 72,
+            "move": "Sacred Fire"
+          },
+          {
+            "level": 76,
+            "move": "Bolt Strike"
           },
           {
             "level": 88,
@@ -50907,29 +50991,36 @@
           "Protect",
           "Rain Dance",
           "Frustration",
+          "Iron Tail",
           "Thunderbolt",
           "Thunder",
           "Return",
           "Double Team",
+          "Shock Wave",
           "Flamethrower",
           "Fire Blast",
           "Facade",
           "Secret Power",
           "Rest",
+          "Attract",
           "Overheat",
           "Fling",
           "Charge Beam",
           "Endure",
           "Will-O-Wisp",
           "Giga Impact",
+          "Flash",
           "Thunder Wave",
           "Sleep Talk",
+          "Natural Gift",
           "Swagger",
+          "U-turn",
           "Substitute",
           "Flame Charge",
           "Electroweb",
           "Eerie Impulse",
-          "Electric Terrain"
+          "Electric Terrain",
+          "Nuzzle"
         ],
         "tutor": [
           "Body Slam",
@@ -50938,7 +51029,8 @@
           "Heat Wave",
           "Thunder Punch",
           "Volt Switch",
-          "Zen Headbutt"
+          "Zen Headbutt",
+          "Supercell Slam"
         ],
         "egg": []
       },
@@ -50953,7 +51045,6 @@
           "height",
           "weight",
           "body color",
-          "EV yield",
           "catch rate",
           "base exp",
           "growth rate",
@@ -50969,7 +51060,6 @@
           "height": 55,
           "weight": 55,
           "body color": 90,
-          "EV yield": 55,
           "catch rate": 90,
           "base exp": 85,
           "growth rate": 90,
@@ -51023,17 +51113,17 @@
       "weight_kg": 66.1,
       "body_color": "blue",
       "abilities": {
-        "primary": "Water Absorb",
+        "primary": "Refrigerate",
         "secondary": null,
-        "hidden": null
+        "hidden": "Frost Absorb"
       },
       "base_stats": {
         "hp": 90,
         "attack": 80,
         "defense": 85,
-        "sp_attack": 120,
-        "sp_defense": 125,
-        "speed": 100
+        "sp_attack": 125,
+        "sp_defense": 130,
+        "speed": 90
       },
       "ev_yield": {
         "sp_defense": 3
@@ -51072,6 +51162,10 @@
             "move": "Water Pulse"
           },
           {
+            "level": 6,
+            "move": "Powder Snow"
+          },
+          {
             "level": 8,
             "move": "Icy Wind"
           },
@@ -51100,6 +51194,18 @@
             "move": "Ice Beam"
           },
           {
+            "level": 40,
+            "move": "Bouncy Bubble"
+          },
+          {
+            "level": 46,
+            "move": "Hyper Voice"
+          },
+          {
+            "level": 50,
+            "move": "Snowscape"
+          },
+          {
             "level": 54,
             "move": "Aqua Ring"
           },
@@ -51108,19 +51214,35 @@
             "move": "Surf"
           },
           {
+            "level": 58,
+            "move": "Origin Pulse"
+          },
+          {
             "level": 60,
             "move": "Haze"
+          },
+          {
+            "level": 62,
+            "move": "Hyper Beam"
           },
           {
             "level": 65,
             "move": "Blizzard"
           },
           {
+            "level": 67,
+            "move": "Perish Song"
+          },
+          {
+            "level": 70,
+            "move": "Freezy Frost"
+          },
+          {
             "level": 72,
             "move": "Hydro Pump"
           },
           {
-            "level": 72,
+            "level": 76,
             "move": "Hyper Beam"
           }
         ],
@@ -51129,6 +51251,7 @@
           "Toxic",
           "Hail",
           "Hidden Power",
+          "Taunt",
           "Ice Beam",
           "Blizzard",
           "Hyper Beam",
@@ -51139,28 +51262,30 @@
           "Thunderbolt",
           "Thunder",
           "Return",
+          "Psychic",
+          "Shadow Ball",
           "Double Team",
           "Facade",
           "Secret Power",
           "Rest",
+          "Attract",
+          "Focus Blast",
           "Brine",
           "Endure",
           "Giga Impact",
           "Avalanche",
           "Psych Up",
+          "Captivate",
           "Sleep Talk",
           "Natural Gift",
           "Swagger",
           "Substitute",
           "Scald",
           "Liquidation",
+          "Flip Turn",
           "Surf",
           "Whirlpool",
-          "Waterfall",
-          "Focus Blast",
-          "Psychic",
-          "Shadow Ball",
-          "Flip Turn"
+          "Waterfall"
         ],
         "tutor": [
           "Body Slam",

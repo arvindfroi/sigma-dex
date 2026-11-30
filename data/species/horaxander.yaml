@@ -73,6 +73,7 @@ learnset:
     - {level: 1, move: Tackle}
     - {level: 1, move: Yawn}
     - {level: 12, move: Hone Claws}
+    - {level: 12, move: Metal Claw}
     - {level: 16, move: Protect}
     - {level: 18, move: Metal Sound}
     - {level: 24, move: Dragon Breath}
@@ -89,11 +90,12 @@ learnset:
   # e.g. [Cut, Solar Beam] - only the game's TMs and HMs
   tm_hm: [Dragon Claw, Roar, Toxic, Hidden Power, Sunny Day, Hyper Beam, Protect,
           Rain Dance, Frustration, Thunderbolt, Earthquake, Return, Double Team, Reflect,
-          Flamethrower, Sandstorm, Facade, Rest, Attract, Focus Blast, Endure, Dragon Pulse,
-          Giga Impact, Thunder Wave, Gyro Ball, Stealth Rock, Sleep Talk, Swagger,
-          Substitute, Flash Cannon, Heavy Slam, Secret Power]
+          Flamethrower, Sandstorm, Rock Tomb, Facade, Secret Power, Rest, Attract,
+          Focus Blast, Endure, Dragon Pulse, Giga Impact, Stone Edge, Thunder Wave,
+          Gyro Ball, Stealth Rock, Rock Slide, Sleep Talk, Swagger, Substitute,
+          Flash Cannon, Heavy Slam, Bulldoze, Rock Smash]
   # moves a move tutor can teach it
-  tutor: [Body Slam, Draco Meteor, Earth Power, Iron Head, Outrage]
+  tutor: [Body Slam, Draco Meteor, Earth Power, Iron Head, Outrage, Dragon Dance]
   egg: []                # only needed for the first stage of an evolution line
 
 # --- Where it is found ---
