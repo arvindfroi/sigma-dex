@@ -12647,5 +12647,47 @@
     "file": "assets/concept-art/aqualoom/6444.png",
     "caption": "[ds-front2] sprite #1190",
     "editor": null
+  },
+  {
+    "id": 6476,
+    "species": "big-musi",
+    "file": "assets/concept-art/big-musi/6476.png",
+    "caption": "[ds-front] sprite #1193",
+    "editor": "Arvind"
+  },
+  {
+    "id": 6477,
+    "species": "big-musi",
+    "file": "assets/concept-art/big-musi/6477.png",
+    "caption": "[ds-back] sprite #1193",
+    "editor": "Arvind"
+  },
+  {
+    "id": 6478,
+    "species": "big-musi",
+    "file": "assets/concept-art/big-musi/6478.png",
+    "caption": "[ds-icon] sprite #1193",
+    "editor": "Arvind"
+  },
+  {
+    "id": 6479,
+    "species": "big-musi",
+    "file": "assets/concept-art/big-musi/6479.png",
+    "caption": "[ds-follower] sprite #1193",
+    "editor": "Arvind"
+  },
+  {
+    "id": 6480,
+    "species": "big-musi",
+    "file": "assets/concept-art/big-musi/6480.png",
+    "caption": "[ds-front2] sprite #1193",
+    "editor": "Arvind"
+  },
+  {
+    "id": 6481,
+    "species": "big-musi",
+    "file": "assets/concept-art/big-musi/6481.png",
+    "caption": "[ds-back2] sprite #1193",
+    "editor": "Arvind"
   }
 ]

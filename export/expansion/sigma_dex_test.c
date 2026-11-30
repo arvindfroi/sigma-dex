@@ -3620,11 +3620,11 @@ SINGLE_BATTLE_TEST("Sigma dex: Goatjo can use its first move in battle")
 TEST("Sigma dex: Viltector has the data from its species file")
 {
     const struct SpeciesInfo *info = &gSpeciesInfo[SPECIES_VILTECTOR];
-    EXPECT_EQ(info->baseHP, 80);
-    EXPECT_EQ(info->baseAttack, 142);
+    EXPECT_EQ(info->baseHP, 110);
+    EXPECT_EQ(info->baseAttack, 157);
     EXPECT_EQ(info->baseDefense, 135);
-    EXPECT_EQ(info->baseSpeed, 43);
-    EXPECT_EQ(info->baseSpAttack, 65);
+    EXPECT_EQ(info->baseSpeed, 68);
+    EXPECT_EQ(info->baseSpAttack, 75);
     EXPECT_EQ(info->baseSpDefense, 135);
     EXPECT_EQ(info->types[0], TYPE_STEEL);
     EXPECT_EQ(info->types[1], TYPE_STEEL);

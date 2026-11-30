@@ -16,9 +16,9 @@ A Pokemon is complete when every item below is filled in. What each field means:
 | Dex page | height | 183 / 223 |
 | Dex page | weight | 183 / 223 |
 | Dex page | body color | 180 / 223 |
-| Stats | base stats | 206 / 223 |
-| Stats | ability | 206 / 223 |
-| Stats | EV yield | 199 / 223 |
+| Stats | base stats | 208 / 223 |
+| Stats | ability | 210 / 223 |
+| Stats | EV yield | 200 / 223 |
 | Stats | catch rate | 179 / 223 |
 | Stats | base exp | 178 / 223 |
 | Stats | growth rate | 179 / 223 |
@@ -43,9 +43,9 @@ DS sprites for Origin HeartGold (approved in the sprite studio, not counted in t
 
 | Item | Approved |
 |------|---------:|
-| DS front sprite 80x80 | 211 / 223 |
-| DS back sprite 80x80 | 211 / 223 |
-| DS icon 32x32 | 208 / 223 |
+| DS front sprite 80x80 | 212 / 223 |
+| DS back sprite 80x80 | 212 / 223 |
+| DS icon 32x32 | 209 / 223 |
 
 ## Open dex slots (31)
 
@@ -983,20 +983,20 @@ DS sprites for Origin HeartGold (approved in the sprite studio, not counted in t
 - **Design:** concept
 - **Art:** front sprite, front animation frame, back sprite, icon, footprint
 
-### #142 [Rosie](data/species/rosie.yaml) - 17%
+### #142 [Rosie](data/species/rosie.yaml) - 21%
 
 - **Dex page:** category, description, height, weight, body color
-- **Stats:** ability, EV yield, catch rate, base exp, growth rate, base friendship
+- **Stats:** EV yield, catch rate, base exp, growth rate, base friendship
 - **Breeding:** gender, egg groups, egg cycles
 - **Moves:** level-up moves, TM/HM moves
 - **Location:** encounters
 - **Design:** concept
 - **Art:** front sprite, front animation frame, back sprite, icon, footprint, cry
 
-### #143 [Rosievoir](data/species/rosievoir.yaml) - 21%
+### #143 [Rosievoir](data/species/rosievoir.yaml) - 24%
 
 - **Dex page:** category, description, height, weight, body color
-- **Stats:** ability, EV yield, catch rate, base exp, growth rate, base friendship
+- **Stats:** EV yield, catch rate, base exp, growth rate, base friendship
 - **Breeding:** gender, egg groups, egg cycles
 - **Moves:** level-up moves, TM/HM moves
 - **Location:** encounters
@@ -1259,10 +1259,10 @@ DS sprites for Origin HeartGold (approved in the sprite studio, not counted in t
 - **Design:** concept
 - **Art:** front sprite, front animation frame, back sprite, icon, footprint, shiny palette, cry
 
-### #176 [Endermon](data/species/endermon.yaml) - 17%
+### #176 [Endermon](data/species/endermon.yaml) - 21%
 
 - **Dex page:** category, description, height, weight, body color
-- **Stats:** EV yield, catch rate, base exp, growth rate, base friendship
+- **Stats:** catch rate, base exp, growth rate, base friendship
 - **Breeding:** gender, egg groups, egg cycles
 - **Moves:** level-up moves, TM/HM moves
 - **Location:** encounters
@@ -1378,20 +1378,20 @@ DS sprites for Origin HeartGold (approved in the sprite studio, not counted in t
 - **Design:** concept
 - **Art:** front sprite, front animation frame, back sprite, icon, footprint, cry
 
-### #188 [gb vance](data/species/gb-vance.yaml) - 10%
+### #188 [gb vance](data/species/gb-vance.yaml) - 17%
 
 - **Dex page:** category, description, height, weight, body color
-- **Stats:** base stats, ability, EV yield, catch rate, base exp, growth rate, base friendship
+- **Stats:** EV yield, catch rate, base exp, growth rate, base friendship
 - **Breeding:** gender, egg groups, egg cycles
 - **Moves:** level-up moves, TM/HM moves
 - **Location:** encounters
 - **Design:** concept
 - **Art:** front sprite, front animation frame, back sprite, icon, footprint, shiny palette, cry
 
-### #189 [de es lite](data/species/de-es-lite.yaml) - 10%
+### #189 [de es lite](data/species/de-es-lite.yaml) - 17%
 
 - **Dex page:** category, description, height, weight, body color
-- **Stats:** base stats, ability, EV yield, catch rate, base exp, growth rate, base friendship
+- **Stats:** EV yield, catch rate, base exp, growth rate, base friendship
 - **Breeding:** gender, egg groups, egg cycles
 - **Moves:** level-up moves, TM/HM moves
 - **Location:** encounters

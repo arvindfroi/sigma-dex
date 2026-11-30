@@ -150,8 +150,8 @@ What is still missing for each one: [TODO.md](TODO.md)
 | 139 | [Wreckingbo](data/species/wreckingboo.yaml) | Water | Lightning Rod, Enticing Lure, Marvel Scale (H) | 340 | Wreckdrake (Lv 48) | 69% |
 | 140 | [Wreckdrake](data/species/wreckingdrake.yaml) | Water / Dragon | Lightning Rod, Enticing Lure, Marvel Scale (H) | 540 |  | 66% |
 | 141 | [Solidedge](data/species/solidedge.yaml) | Bug / Psychic | Beast Boost | 600 |  | 69% |
-| 142 | [Rosie](data/species/rosie.yaml) | Grass / Fairy |  | 410 | Rosievoir (Lv 40) | 17% |
-| 143 | [Rosievoir](data/species/rosievoir.yaml) | Grass / Fairy |  | 505 |  | 21% |
+| 142 | [Rosie](data/species/rosie.yaml) | Grass / Fairy | Shadow Tag | 410 | Rosievoir (Lv 40) | 21% |
+| 143 | [Rosievoir](data/species/rosievoir.yaml) | Grass / Fairy | Shadow Tag | 505 |  | 24% |
 | 144 | [Sealma](data/species/whaldrill0.yaml) | Ice / Ground | Slush Rush, Sand Rush, Thick Fat (H) | 280 | Narburr (Lv 25) | 69% |
 | 145 | [Narburr](data/species/whaldrill.yaml) | Ice / Ground | Comatose, Oblivious, Thick Fat (H) | 450 | Whaldrill (Lv 42) | 69% |
 | 146 | [Whaldrill](data/species/whaldrill3.yaml) | Ice / Ground | Slush Rush, Sand Rush, Thick Fat (H) | 530 |  | 69% |
@@ -184,10 +184,10 @@ What is still missing for each one: [TODO.md](TODO.md)
 | 173 | [Goatjo](data/species/goatjo.yaml) | Psychic / Dragon | Wonder Guard | 435 |  | 66% |
 | 174 | [Sukunomon](data/species/sukunomon.yaml) | Fire / Dark |  | 600 |  | 21% |
 | 175 | [Thooji](data/species/thooji.yaml) | Fighting | Heavenly Pact |  |  | 17% |
-| 176 | [Endermon](data/species/endermon.yaml) | Dark | Anger Point | 600 |  | 17% |
-| 177 | [Crepawmon](data/species/crepawmon.yaml) | Normal / Grass | Lightning Rod | 600 |  | 21% |
-| 178 | [Viltector](data/species/viltector.yaml) | Steel | Sap Sipper | 600 |  | 28% |
-| 179 | [Withstar](data/species/withstar.yaml) | Ground / Ghost | Channeling | 677 |  | 31% |
+| 176 | [Endermon](data/species/endermon.yaml) | Dark | Anger Point | 680 |  | 21% |
+| 177 | [Crepawmon](data/species/crepawmon.yaml) | Normal / Grass | Lightning Rod | 680 |  | 21% |
+| 178 | [Viltector](data/species/viltector.yaml) | Steel | Sap Sipper | 680 |  | 28% |
+| 179 | [Withstar](data/species/withstar.yaml) | Ground / Ghost | Channeling | 720 |  | 31% |
 | 180 | [Subwooca](data/species/subwocada.yaml) | Bug / Electric | Swarm, Subwoofer, Compound Eyes (H) | 320 | Cicadj (Lv 28) | 21% |
 | 181 | [Cicadj](data/species/cicadj.yaml) | Bug / Electric | Swarm, Subwoofer, Compound Eyes (H) | 475 |  | 14% |
 | 182 | [Ibur](data/species/ibur.yaml) | Ice | Snow Cloak |  |  | 14% |
@@ -196,8 +196,8 @@ What is still missing for each one: [TODO.md](TODO.md)
 | 185 | [Rhamp](data/species/rhamp.yaml) | Psychic / Rock |  | 515 |  | 17% |
 | 186 | [Ledrake](data/species/ledrake.yaml) | Dragon | Spinner |  |  | 24% |
 | 187 | [Gingalaxy](data/species/pegalaxy.yaml) | Flying | Spinner |  |  | 17% |
-| 188 | [gb vance](data/species/gb-vance.yaml) | Electric |  |  |  | 10% |
-| 189 | [de es lite](data/species/de-es-lite.yaml) | Electric |  |  |  | 10% |
+| 188 | [gb vance](data/species/gb-vance.yaml) | Electric | Download, Analytic | 480 |  | 17% |
+| 189 | [de es lite](data/species/de-es-lite.yaml) | Electric | Download, Analytic | 600 |  | 17% |
 | 190 | [Minant](data/species/minant.yaml) | Bug / Ground |  |  |  | 7% |
 | 191 | [Leo](data/species/leo.yaml) | Ice / Water | Arctic Swimmer, Oblivious, Thick Fat (H) | 280 | Leorime (Lv 25) | 21% |
 | 192 | [Leorime](data/species/leorime.yaml) | Ice / Water | Arctic Swimmer, Oblivious, Thick Fat (H) | 450 | Leothrax (Lv 42) | 24% |

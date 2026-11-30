@@ -24,10 +24,10 @@ abilities:
 base_stats:              # each 1-255
   hp: 150
   attack: 150
-  defense: 50
+  defense: 80
   sp_attack: 150
-  sp_defense: 50
-  speed: 50
+  sp_defense: 80
+  speed: 70
 
 ev_yield: {hp: 1, attack: 1, sp_attack: 1}
 catch_rate:              # 3 (legendary) to 255 (very easy)

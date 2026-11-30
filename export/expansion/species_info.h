@@ -126,7 +126,7 @@
         .natDexNum = NATIONAL_DEX_LEAFAXER,
         .categoryName = _("Unknown"),
         .height = 21,
-        .weight = 1900,
+        .weight = 3000,
         .description = COMPOUND_STRING(
             "This Pokemon has no Pokedex entry yet."),
         .pokemonScale = 256,
@@ -6417,11 +6417,11 @@
 
     [SPECIES_VILTECTOR] =
     {
-        .baseHP = 80,
-        .baseAttack = 142,
+        .baseHP = 110,
+        .baseAttack = 157,
         .baseDefense = 135,
-        .baseSpeed = 43,
-        .baseSpAttack = 65,
+        .baseSpeed = 68,
+        .baseSpAttack = 75,
         .baseSpDefense = 135,
         .types = MON_TYPES(TYPE_STEEL),
         .catchRate = 45,

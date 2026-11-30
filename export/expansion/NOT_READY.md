@@ -38,8 +38,8 @@ A Pokemon is exported once it has base stats, a valid type, an ability and a lev
 - **Viridub** needs: an ability that exists in the game
 - **Viridub Utvikling** needs: an ability that exists in the game, a name of at most 10 letters
 - **Seraphinnen** needs: a name of at most 10 letters
-- **Rosie** needs: an ability that exists in the game, a level-up move that exists in the game
-- **Rosievoir** needs: an ability that exists in the game, a level-up move that exists in the game
+- **Rosie** needs: a level-up move that exists in the game
+- **Rosievoir** needs: a level-up move that exists in the game
 - **Crystax** needs: an ability that exists in the game
 - **Dinoactyl** needs: base stats, a level-up move that exists in the game
 - **Wondertusk** needs: base stats, an ability that exists in the game, a level-up move that exists in the game
@@ -65,8 +65,8 @@ A Pokemon is exported once it has base stats, a valid type, an ability and a lev
 - **Rhamp** needs: an ability that exists in the game, a level-up move that exists in the game
 - **Ledrake** needs: base stats, an ability that exists in the game, a level-up move that exists in the game
 - **Gingalaxy** needs: base stats, an ability that exists in the game, a level-up move that exists in the game
-- **gb vance** needs: base stats, an ability that exists in the game, a level-up move that exists in the game
-- **de es lite** needs: base stats, an ability that exists in the game, a level-up move that exists in the game
+- **gb vance** needs: a level-up move that exists in the game
+- **de es lite** needs: a level-up move that exists in the game
 - **Minant** needs: base stats, an ability that exists in the game, a level-up move that exists in the game
 - **Leo** needs: an ability that exists in the game, a level-up move that exists in the game
 - **Leorime** needs: an ability that exists in the game
