@@ -31,6 +31,26 @@ def species_facts():
 
 
 BST, NAMES = species_facts()
+TIERS = {}                       # sid -> Smogon tier for official Pokemon (from pools_official.json, --tiers)
+TIERS_BY_KIND = {}               # singles/doubles -> {sid: tier}
+
+
+def official_facts(path):
+    """official Pokemon in the battles (sid 'off:...'): their name, tier and base stat total"""
+    import moveset_data as md
+    ref = md.load()
+    pdx = {}
+    try:
+        pdx = json.loads((__import__("dexlib").ROOT / ".cache" / "sets" / "pokedex.json").read_text(encoding="utf-8"))
+    except OSError:
+        pass
+    for kname, kind in json.load(open(path)).items():
+        for e in kind:
+            NAMES[e["sid"]] = e["species"]
+            TIERS_BY_KIND.setdefault(kname, {})[e["sid"]] = e["tier"]
+            ent = pdx.get(e["sid"][4:])
+            if ent:
+                BST[e["sid"]] = sum(ent["baseStats"].values())
 
 
 def load(paths):
@@ -70,7 +90,9 @@ def fit(rows, key=lambda k: k.split("#")[0], lam=1.0):
     return names, w[:-1], se[:-1], w[-1]
 
 
-def table(rows):
+def table(rows, kind=None):
+    TIERS.clear()
+    TIERS.update(TIERS_BY_KIND.get(kind, {}))
     names, beta, se, bias = fit(rows)
     app, win, alive = Counter(), Counter(), Counter()
     for r in rows:
@@ -101,8 +123,18 @@ def table(rows):
         out.append({"sid": n, "name": NAMES.get(n, n), "bst": None if np.isnan(bst[i]) else int(bst[i]), "strength": round(float(beta[i]), 3),
                     "se": round(float(se[i]), 3), "for_stats": None if np.isnan(resid[i]) else round(float(resid[i]), 3), "battles": app[n],
                     "team_won": round(win[n] / app[n], 3) if app[n] else None, "flag": flag, "stats_flag": rflag})
+    # tiers: the official Pokemon's average strength per Smogon tier; each of ours goes to the tier whose average is nearest
+    tiers = {}
+    for x in out:
+        if x["sid"] in TIERS:
+            tiers.setdefault(TIERS[x["sid"]], []).append(x["strength"])
+    tier_mean = {t: float(np.mean(v)) for t, v in tiers.items() if len(v) >= 5}
+    for x in out:
+        x["tier"] = TIERS.get(x["sid"])
+        if not x["tier"] and tier_mean:
+            x["tier_like"] = min(tier_mean, key=lambda t: abs(tier_mean[t] - x["strength"]))
     return sorted(out, key=lambda x: -x["strength"]), {"battles": len(rows), "mean": float(mu), "sd": float(sd), "side_a_bias": float(bias),
-                                                       "per_100_bst": float(a * 100), "resid_sd": float(rsd)}
+                                                       "per_100_bst": float(a * 100), "resid_sd": float(rsd), "tier_mean": tier_mean}
 
 
 def main():
@@ -110,19 +142,29 @@ def main():
     ap.add_argument("files", nargs="+")
     ap.add_argument("--json")
     ap.add_argument("--html")
+    ap.add_argument("--tiers", help="pools_official.json (scripts/sim_official.py): official Pokemon's names and tiers")
     args = ap.parse_args()
+    if args.tiers:
+        official_facts(args.tiers)
     rows = load(args.files)
     kinds = defaultdict(list)
     for r in rows:
         kinds[r["kind"]].append(r)
     result = {}
     for kind, rs in kinds.items():
-        t, info = table(rs)
+        t, info = table(rs, kind)
         result[kind] = {"info": info, "table": t}
         print("== %s: %d battles (ties left out), strength sd %.3f" % (kind, info["battles"], info["sd"]))
         print("   strongest:", ", ".join("%s %+.2f%s" % (x["sid"], x["strength"], " (" + x["flag"] + ")" if x["flag"] else "") for x in t[:15]))
         print("   weakest:  ", ", ".join("%s %+.2f%s" % (x["sid"], x["strength"], " (" + x["flag"] + ")" if x["flag"] else "") for x in t[-10:]))
-        r = sorted([x for x in t if x["for_stats"] is not None], key=lambda x: -x["for_stats"])
+        if info.get("tier_mean"):
+            print("   official tiers (mean strength):", ", ".join("%s %+.2f" % kv for kv in sorted(info["tier_mean"].items(), key=lambda kv: -kv[1])))
+            from collections import Counter
+            ours_t = [x for x in t if not x["sid"].startswith("off:")]
+            print("   ours by tier:", dict(Counter(x.get("tier_like") for x in ours_t)))
+            for tier in sorted(info["tier_mean"], key=lambda k: -info["tier_mean"][k])[:2]:
+                print("   ours at %s level: %s" % (tier, ", ".join(x["name"] for x in ours_t if x.get("tier_like") == tier)))
+        r = sorted([x for x in t if x["for_stats"] is not None and not x["sid"].startswith("off:")], key=lambda x: -x["for_stats"])
         print("   +100 BST = %+.2f strength; strongest for their stats:" % info["per_100_bst"],
               ", ".join("%s (BST %d) %+.2f%s" % (x["name"], x["bst"], x["for_stats"], " *" if x["stats_flag"] else "") for x in r[:12]))
         print("   weakest for their stats:", ", ".join("%s (BST %d) %+.2f%s" % (x["name"], x["bst"], x["for_stats"], " *" if x["stats_flag"] else "") for x in r[-8:]))
@@ -148,25 +190,27 @@ def html(result, path):
     parts = []
     for kind, r in result.items():
         info = r["info"]
-        rows = "".join("<tr class='%s'><td>%s</td><td>%s</td><td class=n>%s</td><td class=n>%+.2f %s</td><td class=n>%s</td><td>%s</td><td class=n>%d</td></tr>" % (
-            "hot" if x["flag"] == "too strong?" or x["stats_flag"] == "strong for its stats" else "cold" if x["flag"] or x["stats_flag"] else "",
-            icon(x["sid"]), x["name"], x["bst"] or "", x["strength"], bar(x["strength"]),
+        rows = "".join("<tr class='%s'><td>%s</td><td>%s</td><td>%s</td><td class=n>%s</td><td class=n>%+.2f %s</td><td class=n>%s</td><td>%s</td><td class=n>%d</td></tr>" % (
+            "off" if x["sid"].startswith("off:") else "hot" if x["flag"] == "too strong?" or x["stats_flag"] == "strong for its stats" else "cold" if x["flag"] or x["stats_flag"] else "",
+            icon(x["sid"]), x["name"] if x["sid"].startswith("off:") else "<b>%s</b>" % x["name"],
+            x.get("tier") or ("≈ " + x["tier_like"] if x.get("tier_like") else ""), x["bst"] or "", x["strength"], bar(x["strength"]),
             "" if x["for_stats"] is None else "%+.2f" % x["for_stats"],
             {"too strong?": "for sterk?", "too weak?": "for svak?"}.get(x["flag"], "") + (" · " if x["flag"] and x["stats_flag"] else "")
             + {"strong for its stats": "sterk for statsene", "weak for its stats": "svak for statsene"}.get(x["stats_flag"], ""),
             x["battles"]) for x in r["table"])
-        parts.append("<h2>%s: %d kamper</h2><p>+100 BST gir %+.2f i styrke. Standardavvik %.2f.</p><table><tr><th></th><th>Pokémon</th><th>BST</th>"
+        parts.append("<h2>%s: %d kamper</h2><p>+100 BST gir %+.2f i styrke. Standardavvik %.2f.</p><table><tr><th></th><th>Pokémon</th><th>Tier</th><th>BST</th>"
                      "<th>Styrke</th><th>For statsene</th><th>Merknad</th><th>Kamper</th></tr>%s</table>" % (
                          "Singles (level 100)" if kind == "singles" else "Doubles (level 50)", info["battles"], info["per_100_bst"], info["sd"], rows))
     page = """<!doctype html><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>Balanse</title>
 <style>body{font-family:system-ui,sans-serif;margin:16px;background:#fff;color:#222}table{border-collapse:collapse;width:100%%;font-size:14px}
-td,th{padding:3px 6px;border-bottom:1px solid #ddd;text-align:left}td.n{text-align:right;white-space:nowrap}tr.hot{background:#fdecea}tr.cold{background:#eaf2fb}
+td,th{padding:3px 6px;border-bottom:1px solid #ddd;text-align:left}td.n{text-align:right;white-space:nowrap}tr.hot{background:#fdecea}tr.cold{background:#eaf2fb}tr.off{color:#888}
 img{width:32px;height:32px;object-fit:cover;object-position:top;image-rendering:pixelated}.bar{display:inline-block;width:60px;height:8px;background:#eee;vertical-align:middle}
 .bar i{display:block;height:8px}@media(prefers-color-scheme:dark){body{background:#151515;color:#ddd}tr.hot{background:#4a1f1b}tr.cold{background:#1b2f4a}td,th{border-color:#333}}</style>
 <h1>Balansetest: våre Pokémon i tilfeldige kamper</h1>
 <p>Tilfeldige lag på seks fra settene til moveset-predictoren, Origin-regler (Gen 9, ingen Tera), begge sider spilt av den samme heuristiske AI-en.
 <b>Styrke</b> = hvor mye Pokémonen øker lagets vinnersjanse (0 = gjennomsnitt, +0,4 ≈ 60 %% mot et ellers likt lag).
-<b>For statsene</b> = styrke sammenlignet med andre med samme BST. Rødt = for sterk eller sterk for statsene, blått = for svak.</p>%s""" % "".join(parts)
+<b>For statsene</b> = styrke sammenlignet med andre med samme BST. Rødt = for sterk eller sterk for statsene, blått = for svak.
+Grå = offisielle Pokémon med Smogons tier (Ubers, OU, UU, RU, NU); «≈ OU» = våre plassert ved den tieren de ligger nærmest.</p>%s""" % "".join(parts)
     open(path, "w", encoding="utf-8").write(page)
     print("->", path)
 

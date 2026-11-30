@@ -623,6 +623,8 @@ def predict_one(sid, d, kind, K, model, mvref, learn, items, nfe):
             if cat and is_setup(info):           # an attacker's boosting move must boost the stat it attacks with
                 if not (info.get("boosts") or {}).get("atk" if cat == "Physical" else "spa", 0) > 0 and not (info.get("boosts") or {}).get("spe", 0) > 0:
                     p = 0
+            if mv == "Trick Room" and role not in TRICK_ROOM and mon["spe"] > 60:
+                p = 0                              # Trick Room only for the slow: it makes a fast Pokemon move last
             if role in WALLS and c == "Status":
                 p *= 1.4
                 # a wall's boosting move must make it tougher (Iron Defense, Calm Mind, Bulk Up ...), not only stronger
