@@ -622,6 +622,24 @@ Nothing is saved until you press YES, and everything can still be changed by han
 every sync (`moveset_fill.py suggest` in `.github/workflows/dex.yml`, every 15 minutes), so after you save new
 stats, types, abilities or notes, a new suggestion is ready within 15 minutes.
 
+Next to it, **Play better: moves that make it stronger** (the movepool helper, 30 Nov 2026,
+`scripts/movepool_doctor.py --json site/movepool.json` on every sync) lists the gaps of its movepool (no strong
+attack of its own type on its better side, a bulky Pokemon with nothing to heal, a boosting move missing, types its
+attacks hit for little) and up to 8 moves that both fit it and would be used in battle: the learnset model
+(`scripts/learnset_predictor.py`, every official learnset plus the group's, stored in
+`data/engine/learnset_model_group.npz`; it refits by itself, about 2 minutes, when the move list changes) times the
+set predictor's "would players pick it". A move that fills a gap counts more; a weaker copy of an attack it already
+has, signature moves, Hidden Power and a second Protect are left out. Each says why (STAB, hits Steel, heals,
+boosts, priority, pivot, Trick Room) and goes in as TM when it is one of Origin's TMs, else as tutor. Unticked by
+default.
+
+TEAMS has the matching **Who fits this team?** box (teambuilder helper) while a team has 1-5 Pokemon: the 8 last
+stages of the dex that best fill its holes. Points for taking what the team is weak to (more weak than resisting),
+hitting the types it hits for little (with its first suggested set's moves), answering the Pokemon in **No answer
+to**, setting Trick Room for slow-on-purpose members, bringing the weather a member's ability needs or using the
+team's weather, and a little for BST (capped at 600 so legendaries do not take every place). **Add** puts it in
+the first empty slot with its first suggested set (Singles/Doubles as chosen in the set suggestions).
+
 ### Where the facts come from
 
 - **The official games' Pokemon** (types, stats, abilities, evolutions, egg groups, level-up / TM / tutor / egg

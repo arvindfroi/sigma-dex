@@ -291,6 +291,9 @@ button.chip[aria-pressed=true] { border-color: var(--gold); background: var(--so
 .suggest { border: 2px dashed var(--line, #9b8bc4); border-radius: 8px; padding: 8px 10px; margin-bottom: 10px; }
 .checks { display: grid; grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: 2px 10px; }
 .checks label { display: flex; gap: 6px; align-items: center; font-size: 14px; }
+.mplist { grid-template-columns: 1fr; margin: 4px 0 8px; }
+.mplist label { align-items: baseline; flex-wrap: wrap; }
+.mpgaps { margin: 4px 0 6px; padding-left: 20px; }
 .section { border-top: 3px dashed var(--line); margin: 6px 0; }
 .section > summary { cursor: pointer; padding: 10px 4px 10px 22px; display: flex; gap: 8px; align-items: center; list-style: none; position: relative; color: var(--pri); font-size: 16px; }
 .section > summary::-webkit-details-marker { display: none; }
@@ -514,6 +517,12 @@ canvas.pcbox { width: 360px; max-width: 100%; image-rendering: pixelated; border
 .threats { display: flex; flex-wrap: wrap; gap: 6px; }
 .threat { display: flex; align-items: center; gap: 6px; padding: 2px 8px 2px 2px; min-height: 0; background: var(--panel); border: 2px solid var(--line); color: var(--ink); }
 .threat img { width: 32px; height: 32px; object-fit: cover; object-position: top; }
+.fits { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 6px; }
+.fit { display: flex; align-items: center; gap: 8px; padding: 4px 8px 4px 4px; background: var(--panel); border: 2px solid var(--line); border-radius: 8px; }
+.fit img { width: 32px; height: 32px; object-fit: cover; object-position: top; flex: none; }
+.fitwho { flex: 1; min-width: 0; }
+.fitwho .linkish { font-size: 15px; font-weight: 700; color: var(--ink); }
+.fitwho .types { display: inline-flex; gap: 2px; vertical-align: middle; }
 .threat .types { gap: 2px; }
 .todo { flex: 1 1 280px; padding: 6px 8px; margin: 0; }
 .todorow { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 8px; width: 100%; text-align: left; min-height: 0; padding: 4px 2px; background: none; border: 0; border-top: 2px dashed var(--line); color: var(--ink); }
@@ -2193,10 +2202,50 @@ async function loadSuggestions() {
   if (!SUGGESTIONS) SUGGESTIONS = fetch("moveset_suggestions.json", {cache: "no-cache"}).then(r => r.ok ? r.json() : null).catch(() => null);
   return SUGGESTIONS;
 }
+// Movepool helper (30 Nov 2026, scripts/movepool_doctor.py -> movepool.json on every sync): moves that fit this Pokemon AND
+// that players would pick in battle, the gaps of its movepool, and a tick box to put a move in as TM or tutor.
+let MOVEPOOL = null;
+function loadMovepool() {
+  if (!MOVEPOOL) MOVEPOOL = fetch("movepool.json", {cache: "no-cache"}).then(r => r.ok ? r.json() : null).catch(() => null);
+  return MOVEPOOL;
+}
+function movepoolHelper(s, ed) {
+  const box = h("div", {});
+  const start = h("button", {type: "button", class: "small"}, "Play better: moves that make it stronger");
+  box.append(start);
+  start.onclick = async () => {
+    start.disabled = true; start.textContent = "Loading...";
+    const all = await loadMovepool();
+    start.remove();
+    const mp = s.id && all && all.species && all.species[s.id];
+    if (!mp) { box.append(h("div", {class: "hint"}, "No advice yet: it needs its types and base stats saved; the advice comes within 15 minutes after that.")); return; }
+    const tms = new Set(((DEX.lists || {}).tm_hm || []).map(norm));
+    const picks = [];
+    const rows = mp.add.map(r => {
+      const cb = h("input", {type: "checkbox"}), key = tms.has(norm(r.move)) ? "tm_hm" : "tutor";
+      picks.push({key, level: null, move: r.move, cb});
+      const what = [r.type, r.cat === "Status" ? "status" : r.cat.toLowerCase() + (r.power ? " " + r.power : "")].concat(r.why).join(" · ");
+      return h("label", {class: "mphelp", title: "Fits it: " + r.fits + " %. Players would put it in " + r.used + " % of its sets."},
+        cb, h("b", {}, r.move), h("span", {class: "sub"}, " " + what + " → " + (key === "tm_hm" ? "TM" : "tutor")));
+    });
+    const done = h("span", {class: "hint"});
+    const go = h("button", {type: "button", class: "small"}, "Add the ticked moves to the form");
+    go.onclick = () => {
+      let n = 0;
+      for (const p of picks) if (p.cb.checked) { n++; if (p.key === "tm_hm") ed.tmhm.set(p.move, true); else ed.tutor.add({move: p.move}); }
+      done.textContent = n + " moves added below. Check them, then press YES to save.";
+    };
+    box.append(h("div", {class: "hint"}, "Moves a Pokémon like this learns that players would also use in battle (two models: every official learnset plus your group's, and Smogon's Champions sets). Made " + (all.generated || "") + "."),
+      mp.gaps.length ? h("ul", {class: "mpgaps"}, mp.gaps.map(g => h("li", {}, g))) : h("div", {class: "hint"}, "No clear gaps in its movepool."),
+      rows.length ? h("div", {class: "checks mplist"}, rows) : h("div", {class: "hint"}, "Nothing strong left to add."),
+      rows.length ? h("div", {}, go, " ", done) : "");
+  };
+  return box;
+}
 function suggestionPanel(s, ed) {
   const box = h("div", {class: "suggest"});
   const start = h("button", {type: "button", class: "small"}, "Moveset suggestions");
-  box.append(h("div", {class: "hint"}, "Let the dex suggest moves from similar official Pokemon, its abilities, its look and its role. You choose what to keep; nothing is saved until you press YES."), start);
+  box.append(h("div", {class: "hint"}, "Let the dex suggest moves from similar official Pokemon, its abilities, its look and its role. You choose what to keep; nothing is saved until you press YES."), start, " ", movepoolHelper(s, ed));
   start.onclick = async () => {
     start.disabled = true; start.textContent = "Loading...";
     const all = await loadSuggestions();
@@ -8304,7 +8353,7 @@ function renderTeams() {
     h("span", {id: "teamsync", class: "sub"}, teamSync.note)) : null;
   // the damage calc takes the editor's place; the slots above still pick the Pokemon it follows
   const calc = tb.panel === "calc";
-  grid.replaceChildren(h("div", {class: "teams", style: "grid-column:1/-1"}, bar, panel, link, tabs, calc ? calcPanel() : editor, calc ? null : teamReport(team)));
+  grid.replaceChildren(h("div", {class: "teams", style: "grid-column:1/-1"}, bar, panel, link, tabs, calc ? calcPanel() : editor, calc ? null : teamHelper(team, redraw), calc ? null : teamReport(team)));
 }
 
 // ---------- the group's teams: shared in the database (species_edits rows of kind 'team' and 'teamnote') ----------
@@ -9002,6 +9051,95 @@ function moveMult(info, mv, attackerAbility, types, ability) {
   if (a === "tintedlens" && x > 0 && x < 1) x *= 2;
   return x;
 }
+// the attacking moves of a team's Pokemon
+function teamAttacks(mons) {
+  const attacks = [];
+  for (const m of mons) for (const mv of m.moves) { const i = mv && moveInfo(mv); if (i && i.type && i.category && i.category !== "Status") attacks.push({m, mv, i}); }
+  return attacks;
+}
+// the last stage of every line in the dex, not in the team
+const lastStages = teamIds => DEX.species.filter(x => x.bst && (x.data.types || []).length && !teamIds.has(x.id) && !(x.data.evolutions || []).some(e => e && byId.has(e.into)));
+// Pokemon of the dex the team has no answer to: nothing hits it super-effectively, and nobody resists its own-type attacks.
+// Only the last stage of each line, strongest first.
+function teamThreats(mons, attacks) {
+  if (!attacks.length) return [];
+  const teamIds = new Set(mons.map(m => (speciesByName(m.species) || {}).id));
+  return lastStages(teamIds).map(x => {
+    const types = x.data.types, xab = (x.data.abilities || {}).primary || "";
+    const hits = attacks.filter(a => moveMult(a.i, a.mv, a.m.ability, types, xab) > 1);
+    const walls = mons.filter(m => types.every(t => defMult(t, monTypes(m), m.ability) < 1));
+    return {x, hits, walls};
+  }).filter(r => !r.hits.length && !r.walls.length).sort((a, b) => b.x.bst - a.x.bst);
+}
+
+// Teambuilder helper (30 Nov 2026): who would fill this team's holes. Every last stage in the dex gets points for resisting
+// what the team is weak to, hitting the types it cannot hit hard, answering the Pokemon it has no answer to, and fitting a
+// member (a Trick Room setter for slow attackers, rain for Swift Swim, a weather user for the team's weather); a little for
+// its strength (BST, capped at 600 so legendaries do not take every place). "Add" puts it in with its first suggested set.
+const WEATHER_SET = {drizzle: "rain", primordialsea: "rain", drought: "sun", desolateland: "sun", orichalcumpulse: "sun", sandstream: "sand", snowwarning: "snow"};
+const WEATHER_USE = {swiftswim: "rain", raindish: "rain", hydration: "rain", dryskin: "rain", chlorophyll: "sun", solarpower: "sun", leafguard: "sun",
+  flowergift: "sun", protosynthesis: "sun", sandrush: "sand", sandforce: "sand", sandveil: "sand", slushrush: "snow", icebody: "snow", snowcloak: "snow"};
+const slowOnPurpose = m => Number((m.ivs || {}).speed) === 0 || ["Brave", "Quiet", "Relaxed", "Sassy"].includes(m.nature);
+function teamHelper(team, redraw) {
+  const mons = team.mons.filter(m => monTypes(m).length);
+  if (!mons.length || team.mons.filter(m => m.species).length >= 6) return null;
+  loadSets(redraw);                   // its suggested set goes in with it; the list works before the sets have loaded
+  const attacks = teamAttacks(mons), teamIds = new Set(mons.map(m => (speciesByName(m.species) || {}).id));
+  const hot = DEX.types.filter(t => { const xs = mons.map(m => defMult(t, monTypes(m), m.ability)); return xs.filter(x => x > 1).length > xs.filter(x => x < 1).length; });
+  const noSuper = attacks.length ? DEX.types.filter(t => !attacks.some(a => moveMult(a.i, a.mv, a.m.ability, [t], "") > 1)) : [];
+  const threats = teamThreats(mons, attacks);
+  const wantTR = mons.some(slowOnPurpose) && !mons.some(m => m.moves.some(mv => norm(mv) === "trickroom"));
+  const needs = new Set(mons.map(m => WEATHER_USE[norm(m.ability)]).filter(Boolean)), gives = new Set(mons.map(m => WEATHER_SET[norm(m.ability)]).filter(Boolean));
+  const rows = lastStages(teamIds).map(x => {
+    const types = x.data.types, ab = x.data.abilities || {}, abs = [ab.primary, ab.secondary, ab.hidden].filter(filled), xab = abs[0] || "";
+    let score = (Math.min(x.bst, 600) - 450) / 60;
+    const why = [];
+    const res = hot.filter(t => defMult(t, types, xab) < 1), weak = hot.filter(t => defMult(t, types, xab) > 1);
+    score += 2 * res.length - 1.5 * weak.length;
+    if (res.length) why.push("takes " + res.join(", "));
+    // its attacks: the moves of its first suggested set, else its own types
+    const p = predOf(x.id), set = p && p.sets && p.sets[0];
+    const atk = (set ? set.moves : []).map(mv => ({mv, i: moveInfo(mv)})).filter(a => a.i && a.i.type && a.i.category && a.i.category !== "Status");
+    const hitsHard = (tt, tab) => atk.length ? atk.some(a => moveMult(a.i, a.mv, xab, tt, tab) > 1) : types.some(a => defMult(a, tt, tab) > 1);
+    const fill = noSuper.filter(t => hitsHard([t], ""));
+    score += 1.2 * fill.length;
+    if (fill.length) why.push("hits " + fill.join(", "));
+    const answers = threats.filter(r => r.x.id !== x.id && hitsHard(r.x.data.types, (r.x.data.abilities || {}).primary || "") || r.x.data.types.every(t => defMult(t, types, xab) < 1));
+    score += 0.5 * Math.min(answers.length, 10);
+    if (answers.length) why.push("answers " + answers.slice(0, 3).map(r => r.x.data.name).join(", ") + (answers.length > 3 ? " +" + (answers.length - 3) : ""));
+    if (wantTR && learnable(x.id).some(v => norm(v.name) === "trickroom")) { score += 2; why.push("sets Trick Room"); }
+    const brings = abs.map(a => WEATHER_SET[norm(a)]).find(w => w && needs.has(w) && !gives.has(w));
+    if (brings) { score += 2.5; why.push("brings " + brings); }
+    const uses = abs.map(a => WEATHER_USE[norm(a)]).find(w => w && gives.has(w));
+    if (uses) { score += 1.5; why.push("uses your " + uses); }
+    return {x, score, why, abs, set};
+  }).filter(r => r.why.length && r.score > 0).sort((a, b) => b.score - a.score).slice(0, 8);
+  if (!rows.length) return null;
+  const add = r => {
+    let m = team.mons.find(y => !y.species);
+    if (!m) { m = blankMon(); team.mons.push(m); }
+    m.species = r.x.id; m.ability = r.abs[0] || ""; m.moves = ["", "", "", ""];
+    const set = (predOf(r.x.id) || {}).sets ? predOf(r.x.id).sets[0] : null;
+    if (set) {
+      m.moves = set.moves.concat(["", "", "", ""]).slice(0, 4);
+      m.item = set.item || "";
+      if (set.ability && r.abs.includes(set.ability)) m.ability = set.ability;
+      if (set.nature) m.nature = set.nature;
+      m.evs = Object.assign(allStats(0), set.evs || {});
+      if (battleIv(team) === null) m.ivs = Object.assign(allStats(31), set.ivs || {});
+    }
+    tb.slot = team.mons.indexOf(m);
+    redraw();
+  };
+  return h("div", {class: "treport"}, h("h2", {}, "Who fits this team?"),
+    h("p", {class: "sub"}, "Pokémon that fill this team's holes: they take what it is weak to, hit what it cannot hit hard, answer what it has no answer to, or work with a member. Add puts one in with its suggested set (" + (setFormat === "doubles" ? "doubles" : "singles") + ")."),
+    h("div", {class: "fits"}, rows.map(r => h("div", {class: "fit"},
+      (DEX.ds_sprites[r.x.id] || {}).icon ? h("img", {class: "px", src: DEX.ds_sprites[r.x.id].icon, alt: ""}) : null,
+      h("div", {class: "fitwho"}, h("button", {type: "button", class: "linkish", title: "Open " + r.x.data.name + "'s page", onclick: () => openDetail(r.x)}, r.x.data.name),
+        " ", h("span", {class: "types"}, r.x.data.types.map(typeChip)), h("div", {class: "sub"}, r.why.join(" · "))),
+      h("button", {type: "button", class: "small", onclick: () => add(r)}, "Add")))));
+}
+
 function teamReport(team) {
   const mons = team.mons.filter(m => monTypes(m).length);
   if (!mons.length) return null;
@@ -9016,25 +9154,14 @@ function teamReport(team) {
       h("td", {class: "num " + (weak > res ? "weak" : "")}, String(weak)), h("td", {class: "num"}, String(res)));
   });
   // attacking: for every type the best hit any move of the team does to it, and who does it
-  const attacks = [];
-  for (const m of mons) for (const mv of m.moves) { const i = mv && moveInfo(mv); if (i && i.type && i.category && i.category !== "Status") attacks.push({m, mv, i}); }
+  const attacks = teamAttacks(mons);
   const offRows = DEX.types.map(t => {
     let best = attacks.length ? 0 : 1, who = [];
     for (const a of attacks) { const x = moveMult(a.i, a.mv, a.m.ability, [t], ""); if (x > best) { best = x; who = [name(a.m) + " (" + a.mv + ")"]; } else if (x === best && best > 1) who.push(name(a.m) + " (" + a.mv + ")"); }
     return {t, best, who};
   });
   const noSuper = offRows.filter(r => r.best <= 1).map(r => r.t);
-  // Pokemon of the dex the team has no answer to: nothing hits it super-effectively, and nobody resists its own-type attacks.
-  // Only the last stage of each line, strongest first.
-  const teamIds = new Set(mons.map(m => (speciesByName(m.species) || {}).id));
-  const threats = attacks.length ? DEX.species.filter(x => x.bst && (x.data.types || []).length && !teamIds.has(x.id)
-      && !(x.data.evolutions || []).some(e => e && byId.has(e.into)))
-    .map(x => {
-      const types = x.data.types, xab = (x.data.abilities || {}).primary || "";
-      const hits = attacks.filter(a => moveMult(a.i, a.mv, a.m.ability, types, xab) > 1);
-      const walls = mons.filter(m => types.every(t => defMult(t, monTypes(m), m.ability) < 1));
-      return {x, hits, walls};
-    }).filter(r => !r.hits.length && !r.walls.length).sort((a, b) => b.x.bst - a.x.bst) : [];
+  const threats = teamThreats(mons, attacks);
   return h("div", {class: "treport"},
     h("h2", {}, "Weaknesses"),
     h("div", {class: "scroll"}, h("table", {class: "tdef"}, h("thead", {}, h("tr", {}, h("th", {}, "Attack"), mons.map(m => h("th", {}, name(m))), h("th", {}, "Weak"), h("th", {}, "Resist"))), h("tbody", {}, defRows))),
