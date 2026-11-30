@@ -2793,13 +2793,6 @@
     "editor": null
   },
   {
-    "id": 961,
-    "species": "sabertann",
-    "file": "assets/concept-art/sabertann/961.png",
-    "caption": "[ds-icon] sprite #126",
-    "editor": null
-  },
-  {
     "id": 962,
     "species": "sabertann",
     "file": "assets/concept-art/sabertann/962.png",
@@ -3423,13 +3416,6 @@
     "editor": null
   },
   {
-    "id": 1115,
-    "species": "moosus",
-    "file": "assets/concept-art/moosus/1115.png",
-    "caption": "[ds-icon] sprite #155",
-    "editor": null
-  },
-  {
     "id": 1117,
     "species": "blazterra",
     "file": "assets/concept-art/blazterra/1117.jpg",
@@ -3948,13 +3934,6 @@
     "editor": null
   },
   {
-    "id": 1411,
-    "species": "cryoblade",
-    "file": "assets/concept-art/cryoblade/1411.png",
-    "caption": "[ds-icon] sprite #226",
-    "editor": null
-  },
-  {
     "id": 1412,
     "species": "cryoblade",
     "file": "assets/concept-art/cryoblade/1412.png",
@@ -4036,13 +4015,6 @@
     "species": "maagamad",
     "file": "assets/concept-art/maagamad/1489.png",
     "caption": "[ds-back] sprite #245",
-    "editor": null
-  },
-  {
-    "id": 1490,
-    "species": "maagamad",
-    "file": "assets/concept-art/maagamad/1490.png",
-    "caption": "[ds-icon] sprite #245",
     "editor": null
   },
   {
@@ -4415,13 +4387,6 @@
     "file": "assets/concept-art/meowthwo/1623.jpg",
     "caption": null,
     "editor": "Emil"
-  },
-  {
-    "id": 1626,
-    "species": "meowthwo",
-    "file": "assets/concept-art/meowthwo/1626.png",
-    "caption": "[ds-icon] sprite #323",
-    "editor": null
   },
   {
     "id": 1627,
@@ -4851,13 +4816,6 @@
     "editor": null
   },
   {
-    "id": 1893,
-    "species": "voraxia",
-    "file": "assets/concept-art/voraxia/1893.png",
-    "caption": "[ds-icon] sprite #335",
-    "editor": null
-  },
-  {
     "id": 1894,
     "species": "voraxia",
     "file": "assets/concept-art/voraxia/1894.png",
@@ -5271,13 +5229,6 @@
     "editor": "Arvind"
   },
   {
-    "id": 2064,
-    "species": "gravriel",
-    "file": "assets/concept-art/gravriel/2064.png",
-    "caption": "[ds-icon] sprite #376",
-    "editor": "Arvind"
-  },
-  {
     "id": 2065,
     "species": "gravriel",
     "file": "assets/concept-art/gravriel/2065.png",
@@ -5296,13 +5247,6 @@
     "species": "bergflabbser",
     "file": "assets/concept-art/bergflabbser/2071.png",
     "caption": "[ds-back] sprite #381",
-    "editor": "Arvind"
-  },
-  {
-    "id": 2072,
-    "species": "bergflabbser",
-    "file": "assets/concept-art/bergflabbser/2072.png",
-    "caption": "[ds-icon] sprite #381",
     "editor": "Arvind"
   },
   {
@@ -5929,13 +5873,6 @@
     "editor": "Arvind"
   },
   {
-    "id": 2360,
-    "species": "sandrema",
-    "file": "assets/concept-art/sandrema/2360.png",
-    "caption": "[ds-icon] sprite #451",
-    "editor": "Arvind"
-  },
-  {
     "id": 2361,
     "species": "sandrema",
     "file": "assets/concept-art/sandrema/2361.png",
@@ -6283,13 +6220,6 @@
     "species": "leadling-utvikling",
     "file": "assets/concept-art/leadling-utvikling/2485.png",
     "caption": "pasted",
-    "editor": "Arvind"
-  },
-  {
-    "id": 2492,
-    "species": "rockedeer",
-    "file": "assets/concept-art/rockedeer/2492.png",
-    "caption": "[ds-icon] sprite #484",
     "editor": "Arvind"
   },
   {
@@ -12513,6 +12443,76 @@
     "species": "felk",
     "file": "assets/concept-art/felk/7461.png",
     "caption": "[ds-icon] sprite #1356",
+    "editor": "Arvind"
+  },
+  {
+    "id": 7467,
+    "species": "moosus",
+    "file": "assets/concept-art/moosus/7467.png",
+    "caption": "[ds-icon] sprite #1357",
+    "editor": "Arvind"
+  },
+  {
+    "id": 7473,
+    "species": "rockedeer",
+    "file": "assets/concept-art/rockedeer/7473.png",
+    "caption": "[ds-icon] sprite #1358",
+    "editor": "Arvind"
+  },
+  {
+    "id": 7479,
+    "species": "maagamad",
+    "file": "assets/concept-art/maagamad/7479.png",
+    "caption": "[ds-icon] sprite #1359",
+    "editor": "Arvind"
+  },
+  {
+    "id": 7485,
+    "species": "bergflabbser",
+    "file": "assets/concept-art/bergflabbser/7485.png",
+    "caption": "[ds-icon] sprite #1360",
+    "editor": "Arvind"
+  },
+  {
+    "id": 7491,
+    "species": "gravriel",
+    "file": "assets/concept-art/gravriel/7491.png",
+    "caption": "[ds-icon] sprite #1361",
+    "editor": "Arvind"
+  },
+  {
+    "id": 7497,
+    "species": "sabertann",
+    "file": "assets/concept-art/sabertann/7497.png",
+    "caption": "[ds-icon] sprite #1362",
+    "editor": "Arvind"
+  },
+  {
+    "id": 7503,
+    "species": "voraxia",
+    "file": "assets/concept-art/voraxia/7503.png",
+    "caption": "[ds-icon] sprite #1363",
+    "editor": "Arvind"
+  },
+  {
+    "id": 7509,
+    "species": "sandrema",
+    "file": "assets/concept-art/sandrema/7509.png",
+    "caption": "[ds-icon] sprite #1364",
+    "editor": "Arvind"
+  },
+  {
+    "id": 7515,
+    "species": "meowthwo",
+    "file": "assets/concept-art/meowthwo/7515.png",
+    "caption": "[ds-icon] sprite #1365",
+    "editor": "Arvind"
+  },
+  {
+    "id": 7521,
+    "species": "cryoblade",
+    "file": "assets/concept-art/cryoblade/7521.png",
+    "caption": "[ds-icon] sprite #1366",
     "editor": "Arvind"
   }
 ]

@@ -1,10 +1,10 @@
 {
   "sources": {
     "back.png": "[ds-back] sprite #155",
-    "icon.png": "[ds-icon] sprite #155",
     "front.png": "[ds-front] sprite #485",
     "follower.png": "[ds-follower] sprite #485",
     "back2.png": "[ds-back2] sprite #900",
-    "front2.png": "[ds-front2] sprite #900"
+    "front2.png": "[ds-front2] sprite #900",
+    "icon.png": "[ds-icon] sprite #1357"
   }
 }
