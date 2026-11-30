@@ -1027,6 +1027,12 @@ span.mergethumb { display: inline-flex; align-items: center; justify-content: ce
 .battlehead .bpick { display: flex; flex-wrap: wrap; gap: 6px; margin-left: auto; min-width: 0; max-width: 100%; }
 .battlehead .bpick select { min-width: 0; max-width: 100%; }
 .battle > .bline { margin: 6px 8px; }
+.manualteam .tslots { margin-bottom: 6px; }
+.manualteam .manualnote { margin: 4px 0 8px; }
+.manualteam { container-type: inline-size; }
+.manualteam .tedit { grid-template-columns: 1fr; }   /* the editor follows the battle box's width, not the window's */
+@container (min-width: 620px) { .manualteam .tedit { grid-template-columns: minmax(150px, 190px) minmax(0, 1fr); } .manualteam .tedit .tright { grid-column: 1 / -1; } }
+@container (min-width: 980px) { .manualteam .tedit { grid-template-columns: minmax(150px, 190px) minmax(200px, 1fr) minmax(0, 1.3fr); } .manualteam .tedit .tright { grid-column: auto; } }
 .battle > details.bteam > summary { margin: 6px 8px; }
 .bsets { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 6px; padding: 6px; }
 .bset { display: grid; grid-template-columns: 52px minmax(0, 1fr); grid-template-areas: "pic head" "pic info" "moves moves"; gap: 2px 6px; align-items: center;
@@ -5569,6 +5575,32 @@ const slotLine = (entry, cond) => !entry ? "" : typeof entry === "string" ? entr
 const slotSet = (entry, cond) => !entry || typeof entry === "string" ? null : entry.line ? entry.set || null
   : (entry.sets || {})[(cond || storyView)[entry.when]] || null;
 const slotIds = entry => !entry ? [] : typeof entry === "string" ? [entry] : entry.line ? [entry.line] : Object.values(entry.options || {}).filter(Boolean);
+// A manual battle team (2026-11-30, Arvind: "jeg vil bare gjør det inne på karakteren pagen. ikke gå helt til teams") is built
+// in the battle's box on the trainer's page with TEAMS' editor and saved to its shared team, as TEAMS saves one: after a 4 s
+// pause, at most once every 30 s per team (the database takes 300 edits an hour in all). manualWork keeps the working copy
+// per team id while the page redraws; manualEdit is the open slot {id, slot}.
+const manualWork = new Map(), manualNote = new Map(), manualTimers = new Map();
+let manualEdit = null;
+function setManualNote(id, text) { manualNote.set(id, text); for (const el of document.querySelectorAll("[data-manual-note]")) if (el.dataset.manualNote === id) el.textContent = text; }
+function queueManual(w) {
+  const id = w.shared.id;
+  clearTimeout(manualTimers.get(id));
+  setManualNote(id, "Saving in a moment...");
+  manualTimers.set(id, setTimeout(() => flushManual(w), Math.max(4000, (teamSync.last.get(id) || 0) + 30000 - Date.now())));
+}
+async function flushManual(w) {
+  const id = w.shared.id;
+  clearTimeout(manualTimers.get(id)); manualTimers.delete(id);
+  try {
+    await pushShared(w);
+    setManualNote(id, "Saved " + new Date().toTimeString().slice(0, 5) + ".");
+    // a copy of the same team in this browser's TEAMS list follows, so it never sends an older version later
+    let copied = false;
+    for (const x of tb.teams) if (x !== w && x.shared && x.shared.id === id) { x.mons = deepCopy(w.mons); copied = true; }
+    if (copied) remember.set("teams", JSON.stringify(tb.teams));
+  } catch (err) { setManualNote(id, "Not saved yet: " + err.message); }
+}
+document.addEventListener("visibilitychange", () => { if (document.visibilityState === "hidden") for (const id of [...manualTimers.keys()]) { const w = manualWork.get(id); if (w) flushManual(w); } });
 let storyEdit = null;                                 // the slot whose set is open: {c, k, opt}, kept while the page redraws
 // Can a Pokemon that has come this far (stages = base .. its stage now) have this move at this level? Level-up moves from
 // their level (a stage's "on evolving" moves once it is that stage); TM/HM, tutor and egg moves at any level, since a
@@ -6307,39 +6339,65 @@ function renderCharacterPage(c) {
     dragSlots(slots, story.lines.length, (from, to) => { storyEdit = null; saveStory(moveInList(story.lines, from, to)); });
     // Every battle is its own box (2026-11-29, Arvind: "det er ikke lett å se hvor hvilken kamp sitt lag starter og slutter ...
     // bare gjør det som showdown"): a bar with the battle's number, level, size, side and IVs and, on the right, the team menu and
-    // Copy to TEAMS; under it the team as set cards side by side, as Showdown shows a team.
+    // Manual (built in the box); under it the team as set cards side by side, as Showdown shows a team.
     const sideWords = {with: "fights next to you", both: "against you, and next to you in another battle"};
     const battles = h("div", {class: "battles"}, plan.map((b, i) => {
       const tid = (cl.slots || {})[i], t = (lib.teams || []).find(x => x.id === tid), gen = storyTeam(c, story, i);
-      // Copy to TEAMS shares the copy with the group and picks it for this battle at once, so what is changed in TEAMS
-      // is saved to this battle by itself (Arvind, 2026-11-17: before, the copy was loose and the changes never came back).
-      // With no auto team yet (an empty story team) it starts an empty team in TEAMS the same way.
-      const toTeams = async ctl => {
+      // Manual (2026-11-30): the team is made right here - a copy of the auto team, or an empty one - shared with the group as
+      // a team (as Copy to TEAMS did since 2026-11-17, so others and the game read it the same way), picked for this battle,
+      // and built in this box with TEAMS' editor (Arvind: "jeg vil bare gjør det inne på karakteren pagen. ikke gå helt til
+      // teams"). Before, the menu listed only teams already shared in TEAMS, and Copy to TEAMS left the page.
+      const makeManual = async ctl => {
         const name = (charName(c) + " battle " + (i + 1)).slice(0, 40);
         const team = {name, mons: gen.map(m => Object.assign(blankMon(), {species: m.species, level: m.level, ability: m.ability, ivs: storyIvs(m.iv, m.level), moves: m.moves.concat(["", "", "", ""]).slice(0, 4),
           item: m.item || "", nature: m.nature || "Hardy", evs: Object.assign(allStats(0), m.evs || {})})),
           shared: {id: newTeamId(name), by: person(me()), battle: name}};
-        ctl.disabled = true; status.textContent = gen.length ? "Copying..." : "Making the team...";
+        ctl.disabled = true; status.textContent = gen.length ? "Copying the auto team..." : "Making the team...";
         try {
           if (lib.teams === null) await loadLibrary();
           await pushShared(team);
-          tb.teams.push(team); tb.cur = tb.teams.length - 1; tb.slot = 0; tb.panel = ""; saveTeams();
+          if (!team.mons.length) team.mons.push(Object.assign(blankMon(), {level: b.lv}));
+          manualWork.set(team.shared.id, team); manualEdit = {id: team.shared.id, slot: 0};
           const slots = Object.assign({}, cl.slots || {}); slots[i] = team.shared.id;
           await saveClaim(cl.by, slots, cl.story);
-          setSyncNote((gen.length ? "Copied from " : "Made for ") + name + ".");
-          view = "teams"; charOpen = ""; history.replaceState(null, "", location.pathname + location.search); render(); window.scrollTo(0, 0);
-        } catch (err) { status.textContent = err.message; ctl.disabled = false; if (ctl.tagName === "SELECT") ctl.value = tid || ""; }
+        } catch (err) { status.textContent = err.message; ctl.disabled = false; ctl.value = tid || ""; }
       };
-      // The team menu: Auto, Manual (2026-11-30, Arvind: "hvorfor kan jeg ikke velge manual?" - the menu only listed teams
-      // already shared in TEAMS, and Copy to TEAMS needs an auto team, so an empty story team left no way to a manual one),
-      // and the teams you have shared in TEAMS.
       const pick = h("select", {"aria-label": "Team for battle " + (i + 1), onchange: ev => {
-          if (ev.target.value === "*manual") { toTeams(ev.target); return; }
+          if (ev.target.value === "*manual") { makeManual(ev.target); return; }
           const slots = Object.assign({}, cl.slots || {}); if (ev.target.value) slots[i] = ev.target.value; else delete slots[i]; saveClaim(cl.by, slots, cl.story); }},
         h("option", {value: ""}, "Auto: made from your story team"),
-        t ? null : h("option", {value: "*manual"}, gen.length ? "Manual: change this team in TEAMS" : "Manual: build it in TEAMS"),
-        myTeams.map(x => h("option", {value: x.id, selected: x.id === tid ? "" : null}, x.name)));
-      const copy = gen.length && !t ? h("button", {type: "button", title: "Put this team in TEAMS to change it; your changes are saved to this battle", onclick: ev => toTeams(ev.currentTarget)}, "Copy to TEAMS") : null;
+        t ? null : h("option", {value: "*manual"}, gen.length ? "Manual: change this team" : "Manual: build it yourself"),
+        myTeams.map(x => h("option", {value: x.id, selected: x.id === tid ? "" : null}, (x.id === tid ? "Manual: " : "") + x.name)));
+      // the chosen team, built in this box: six slots as in TEAMS, and the editor under the open one
+      const manualBox = () => {
+        let w = manualWork.get(t.id);
+        if (!w) { w = {name: t.name, mons: sharedMons(t).map(x => Object.assign(blankMon(), deepCopy(x))), shared: {id: t.id, by: t.by, battle: t.battle || (charName(c) + " battle " + (i + 1))}}; manualWork.set(t.id, w); }
+        const box = h("div", {class: "bline manualteam"});
+        const draw = () => {
+          const open = manualEdit && manualEdit.id === t.id && w.mons[manualEdit.slot] ? manualEdit.slot : -1;
+          const row = h("div", {class: "tslots"}, Array.from({length: 6}, (_, k) => {
+            const m = w.mons[k], s = m && speciesByName(m.species);
+            if (!m && k > w.mons.length) return h("div", {class: "tslot empty"});
+            return h("button", {type: "button", class: "tslot", "aria-selected": String(open === k), title: m ? "Build this Pokemon" : "Add a Pokemon", onclick: () => {
+                if (!m) w.mons.push(Object.assign(blankMon(), {level: b.lv}));
+                manualEdit = m && open === k ? null : {id: t.id, slot: k}; draw(); }},
+              m ? [s ? monImg(s, m) : h("span", {class: "letter"}, (m.species || "?")[0] || "?"),
+                   h("span", {class: "nm"}, m.nickname || (s ? s.data.name : m.species) || "(choose)"), h("span", {class: "types"}, monTypes(m).map(typeChip)),
+                   m.species ? h("span", {class: "sub"}, "Lv " + m.level) : null]
+                : h("span", {class: "nm"}, "+ Add"));
+          }));
+          dragSlots(row, w.mons.length, (from, to) => { w.mons = moveInList(w.mons, from, to); manualEdit = {id: t.id, slot: to}; queueManual(w); draw(); });
+          const m = open >= 0 ? w.mons[open] : null;
+          const filledN = w.mons.filter(x => x.species).length;
+          box.replaceChildren(row,
+            h("div", {class: "sub manualnote"}, filledN + " of the original's " + b.size + " Pokemon" + (filledN ? "" : " so far") + ". Tap a slot to build that Pokemon here; changes are saved by themselves. ",
+              h("span", {"data-manual-note": t.id}, manualNote.get(t.id) || ""), " ",
+              manualTimers.has(t.id) ? h("button", {type: "button", class: "small", onclick: () => flushManual(w)}, "Save now") : null),
+            m ? monEditor(m, w, () => { queueManual(w); draw(); }, {save: () => queueManual(w), full: draw, removed: () => { manualEdit = null; }}) : null);
+        };
+        draw();
+        return box;
+      };
       const levels = (t ? sharedMons(t) : gen).map(m => Number(m.level)).filter(Number.isInteger);
       const hps = [...new Set((levels.length ? levels : [b.lv]).map(storyHpIv))].sort((x, y) => x - y);
       return h("section", {class: "battle", "aria-label": "Battle " + (i + 1)},
@@ -6347,9 +6405,9 @@ function renderCharacterPage(c) {
           h("span", {class: "bnum"}, "BATTLE " + (i + 1)),
           h("span", {class: "bfacts"}, "up to Lv " + b.lv + " · " + b.size + " Pokemon · " + (sideWords[b.side] || "against you") +
             (Number.isInteger(b.iv) ? " · IVs " + b.iv + " (HP " + hps.join("/") + ")" : "")),
-          h("span", {class: "bpick"}, pick, copy)),
+          h("span", {class: "bpick"}, pick)),
         b.note ? h("div", {class: "bline sub"}, h("b", {}, "Note: "), b.note) : null,
-        t ? [spoilerTeam(t), sharedMons(t).length ? null : h("div", {class: "bline sub"}, "This team is empty so far: build \u201c" + t.name + "\u201d in TEAMS.")]
+        t ? manualBox()
           : gen.length ? battleSets(gen) : h("div", {class: "bline sub"}, "Add lines to your story team above, or choose Manual in the menu to build this team yourself."),
         !t && gen.length && gen.length < b.size ? h("div", {class: "bline sub"}, "This battle has room for " + (b.size - gen.length) + " more: add lines to your story team.") : null,
         h("details", {class: "spoiler bline"}, h("summary", {}, "The original team in Origin (spoiler)"), h("div", {class: "sub"}, b.original)));
@@ -6361,7 +6419,7 @@ function renderCharacterPage(c) {
         " (merged): it grows over the battles of " + (storyMates.length > 1 ? "all of them" : "both") + ", and a change here changes it there too.") : null,
       slots, viewBar, pickBox, setBox,
       h("h3", {}, "Every battle"),
-      h("div", {class: "sub"}, "Auto: the website makes each battle's team from your story team (how many Pokemon, levels, stages and moves). To change a battle's team, press Copy to TEAMS: the team opens in TEAMS and is used for that battle, and what you change there is saved here by itself. You can also pick one of your shared teams in the menu. The others only see your teams behind spoiler buttons. IVs belong to the battle, as in the game, whatever team you pick: the battle's IV level for five stats, and HP from each Pokemon's level (10 up to Lv. 40, 20 up to 79, then 31)."),
+      h("div", {class: "sub"}, "Auto: the website makes each battle's team from your story team (how many Pokemon, levels, stages and moves). To change a battle's team, choose Manual in its menu: you build the team right there in the battle's box (it starts as a copy of the auto team), and what you change is saved by itself. You can also pick one of your shared teams in the menu. The others only see your teams behind spoiler buttons. IVs belong to the battle, as in the game, whatever team you pick: the battle's IV level for five stats, and HP from each Pokemon's level (10 up to Lv. 40, 20 up to 79, then 31)."),
       battles);
     // the open set stays open when the page is drawn again (after SAVE, or after picking another Pokemon for it)
     if (storyEdit && storyEdit.c === c.id && charTab === "team") { openSet.quiet = true; openSet(storyEdit.k, storyEdit.opt); openSet.quiet = false; }
@@ -8452,9 +8510,11 @@ function teamLibrary(team) {
   return box;
 }
 
-function monEditor(m, team, redraw) {
+// hooks (a trainer's manual battle team, edited on the trainer's page): {save, full, removed} in place of TEAMS' own saving and redrawing
+function monEditor(m, team, redraw, hooks) {
+  const save = hooks ? hooks.save : saveTeams, full = hooks ? hooks.full : renderTeams;
   const s = speciesByName(m.species), d = s ? s.data : {}, ab = d.abilities || {};
-  const change = (fn, full) => ev => { fn(ev.target.value); saveTeams(); if (full) renderTeams(); else updateStats(); };
+  const change = (fn, whole) => ev => { fn(ev.target.value); save(); if (whole) full(); else updateStats(); };
   // search by name, or by type, ability, move, egg group or category, as in Showdown (worked out once per editor)
   let speciesRows = null;
   const speciesBox = attachPicker(textInput(s ? d.name : m.species, {placeholder: "Pokemon, type, ability or move", "aria-label": "Pokemon"}), "species",
@@ -8476,7 +8536,7 @@ function monEditor(m, team, redraw) {
   const abilitySel = h("select", {"aria-label": "Ability", onchange: change(v => { m.ability = v; }, true)},
     (abilities.length ? abilities : [m.ability || ""]).map(a => h("option", {value: a, selected: a === m.ability ? "" : null}, a + (a === ab.hidden ? " (hidden)" : ""))));
   const itemBox = attachPicker(textInput(m.item, {placeholder: "Item", "aria-label": "Item"}), "item", () => itemRows(s ? s.id : ""));
-  itemBox.addEventListener("change", () => { m.item = itemBox.value.trim(); saveTeams(); renderTeams(); });
+  itemBox.addEventListener("change", () => { m.item = itemBox.value.trim(); save(); full(); });
   const natureSel = h("select", {"aria-label": "Nature", onchange: change(v => { m.nature = v; }, true)},
     Object.keys(NATURES).map(n => h("option", {value: n, selected: n === m.nature ? "" : null}, natureLabel(n))));
   const levelBox = numberInput(m.level, 1, 100, 1, {"aria-label": "Level", style: "width:70px"});
@@ -8495,11 +8555,11 @@ function monEditor(m, team, redraw) {
     if (set.nature) m.nature = set.nature;
     m.evs = Object.assign(allStats(0), set.evs || {});
     if (battleIv(team) === null) m.ivs = Object.assign(allStats(31), set.ivs || {});     // Trick Room sets: Speed IV 0
-    saveTeams(); renderTeams();
+    save(); full();
   };
   const moveBoxes = m.moves.map((mv, i) => {
     const box = attachPicker(textInput(mv, {placeholder: "Move " + (i + 1), "aria-label": "Move " + (i + 1)}), "move", learnRows);
-    box.addEventListener("change", () => { m.moves[i] = box.value.trim(); saveTeams(); renderTeams(); });
+    box.addEventListener("change", () => { m.moves[i] = box.value.trim(); save(); full(); });
     const info = mv ? moveInfo(mv) : null;
     const illegal = mv && s && !canLearn.some(x => norm(x.name) === norm(mv));
     return h("div", {class: "tmove"}, box, info && !info.unknown ? h("span", {class: "mv"}, info.type ? typeChip(info.type) : null, catBadge(info.category), info.power ? " " + info.power : "") : null,
@@ -8511,7 +8571,7 @@ function monEditor(m, team, redraw) {
   const lockIv = battleIv(team);
   if (lockIv !== null) {
     const want = storyIvs(lockIv, m.level);
-    if (STATS.some(([k]) => m.ivs[k] !== want[k])) { m.ivs = want; saveTeams(); }
+    if (STATS.some(([k]) => m.ivs[k] !== want[k])) { m.ivs = want; save(); }
   }
   const evLeft = h("span", {class: "sub"});
   const statCells = {};
@@ -8524,11 +8584,11 @@ function monEditor(m, team, redraw) {
     const setEv = v => {
       const others = STATS.reduce((a, [o]) => a + (o === k ? 0 : Number(m.evs[o]) || 0), 0);
       m.evs[k] = Math.max(0, Math.min(252, 510 - others, Math.round((Number(v) || 0) / 4) * 4));
-      ev.value = evNum.value = m.evs[k]; saveTeams(); updateStats();
+      ev.value = evNum.value = m.evs[k]; save(); updateStats();
     };
     ev.addEventListener("input", () => setEv(ev.value));
     evNum.addEventListener("change", () => setEv(evNum.value));
-    iv.addEventListener("change", () => { m.ivs[k] = Math.max(0, Math.min(31, Number(iv.value) || 0)); iv.value = m.ivs[k]; saveTeams(); updateStats(); });
+    iv.addEventListener("change", () => { m.ivs[k] = Math.max(0, Math.min(31, Number(iv.value) || 0)); iv.value = m.ivs[k]; save(); updateStats(); });
     statCells[k] = h("td", {class: "num tot"});
     const n = (NATURES[m.nature] || []);
     return h("tr", {}, h("th", {class: n[0] === k ? "up" : n[1] === k ? "down" : null}, label), h("td", {class: "num"}, Number.isInteger(base) ? String(base) : "—"),
@@ -8544,7 +8604,7 @@ function monEditor(m, team, redraw) {
   updateStats();
 
   const remove = h("button", {type: "button"}, "Remove from team");
-  remove.addEventListener("click", () => sure(remove, "Really remove?", () => { team.mons.splice(team.mons.indexOf(m), 1); tb.slot = Math.max(0, tb.slot - 1); redraw(); }));
+  remove.addEventListener("click", () => sure(remove, "Really remove?", () => { team.mons.splice(team.mons.indexOf(m), 1); if (hooks) hooks.removed(); else tb.slot = Math.max(0, tb.slot - 1); redraw(); }));
   const ds = s && DEX.ds_sprites[s.id], pic = s && (ds && ds.front ? {src: ds.front, pixel: true} : portrait(s));
   return h("div", {class: "tedit"},
     h("div", {class: "tleft"},
@@ -8552,17 +8612,17 @@ function monEditor(m, team, redraw) {
       s ? h("div", {class: "types"}, (d.types || []).map(typeChip)) : m.species ? h("div", {class: "badge need"}, "Not in our dex") : null,
       field("Pokemon", speciesBox), field("Nickname", nickBox),
       h("div", {class: "trow"}, field("Level", levelBox), field("Gender", h("select", {onchange: change(v => { m.gender = v; })}, [["", "—"], ["M", "Male"], ["F", "Female"]].map(([v, t]) => h("option", {value: v, selected: v === m.gender ? "" : null}, t))))),
-      h("label", {class: "sub", style: "display:flex;gap:6px;align-items:center"}, h("input", {type: "checkbox", checked: m.shiny ? "" : null, onchange: ev => { m.shiny = ev.target.checked; saveTeams(); redraw(); }}), "Shiny"),
+      h("label", {class: "sub", style: "display:flex;gap:6px;align-items:center"}, h("input", {type: "checkbox", checked: m.shiny ? "" : null, onchange: ev => { m.shiny = ev.target.checked; save(); redraw(); }}), "Shiny"),
       m.shiny && s && !DEX.shinies[s.id] ? h("div", {class: "sub"}, d.name + " has no shiny yet, so it shows its normal colours. ",
         DEX.web.url ? h("button", {type: "button", class: "linkish", onclick: () => openDetail(s, "shiny")}, "Make one under SHINY") : null) : null,
       s ? h("button", {type: "button", class: "small", onclick: () => openDetail(s)}, "Open " + d.name + "'s page") : null, remove),
-    h("div", {class: "tmid"}, setSuggestions(s, applySet, renderTeams),
+    h("div", {class: "tmid"}, setSuggestions(s, applySet, full),
       field("Item", itemBox), m.item && (SD.items || {})[m.item] ? h("div", {class: "sub"}, SD.items[m.item]) : null,
       notInGame(m.item) ? h("div", {class: "badge need"}, "not in the game: you cannot get this item in Origin HeartGold") : null,
       field("Ability", abilitySel), m.ability ? h("div", {class: "sub"}, abilityDesc(m.ability)) : null,
       h("div", {class: "flabel"}, "Moves"), moveBoxes,
       s && !canLearn.length ? h("div", {class: "sub"}, d.name + " has no moves in its learnset yet.") : null),
-    h("div", {class: "tright"}, s ? field("Role", roleSelect(d.base_stats, r => { m.nature = r.nature; m.evs = r.evs; if (battleIv(team) === null) m.ivs = Object.assign({}, m.ivs, {speed: (r.ivs || {}).speed ?? 31}); saveTeams(); renderTeams(); })) : null,
+    h("div", {class: "tright"}, s ? field("Role", roleSelect(d.base_stats, r => { m.nature = r.nature; m.evs = r.evs; if (battleIv(team) === null) m.ivs = Object.assign({}, m.ivs, {speed: (r.ivs || {}).speed ?? 31}); save(); full(); })) : null,
       field("Nature", natureSel), statsTable, evLeft,
       lockIv !== null ? h("div", {class: "sub"}, "IVs are set by the game: this team is used for a battle in the story, so it gets that battle's IVs (" + lockIv + ", HP from the level), as in the original game.") : null));
 }
