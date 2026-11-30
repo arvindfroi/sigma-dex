@@ -467,6 +467,23 @@ canvas.pcbox { width: 360px; max-width: 100%; image-rendering: pixelated; border
 .picker .ds { color: var(--muted); }
 .picker.wide { position: absolute; z-index: 40; margin: 0; box-shadow: 0 6px 18px rgba(20, 10, 50, .3); }
 .picker .why { color: var(--pri); font-weight: normal; }
+.picker td.use { color: var(--pri); font-weight: bold; white-space: nowrap; }
+/* suggested sets, the threats list and the to-do list (2026-11-30) */
+.setsugg { margin-bottom: 10px; }
+.setsugg .setfmt { margin: 2px 0 6px; }
+.setbtns { display: grid; gap: 6px; }
+.setbtn { display: flex; flex-direction: column; align-items: flex-start; gap: 2px; text-align: left; padding: 6px 8px; min-height: 0; background: var(--panel); border: 2px solid var(--line); color: var(--ink); }
+.setbtn:hover { border-color: var(--pri); }
+.setbtn .mvs { font-size: 13px; }
+.setbtn .say { font-size: 12px; color: var(--muted); }
+.threats { display: flex; flex-wrap: wrap; gap: 6px; }
+.threat { display: flex; align-items: center; gap: 6px; padding: 2px 8px 2px 2px; min-height: 0; background: var(--panel); border: 2px solid var(--line); color: var(--ink); }
+.threat img { width: 32px; height: 32px; object-fit: cover; object-position: top; }
+.threat .types { gap: 2px; }
+.todo { flex: 1 1 280px; padding: 6px 8px; margin: 0; }
+.todorow { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 8px; width: 100%; text-align: left; min-height: 0; padding: 4px 2px; background: none; border: 0; border-top: 2px dashed var(--line); color: var(--ink); }
+.todorow:hover { background: var(--soft); }
+.todosteps { display: flex; flex-wrap: wrap; gap: 3px; }
 .picker .filters { display: flex; flex-wrap: wrap; gap: 3px; padding: 6px; border-bottom: 2px dashed var(--line); position: sticky; left: 0; }
 .picker .filters button { padding: 1px 7px; font-size: 12px; min-height: 0; border-width: 2px; }
 .movetable td { padding: 4px 6px; border-top: 2px dashed var(--line); vertical-align: top; }
@@ -1925,15 +1942,20 @@ function attachPicker(input, kind, rowsFn) {          // rowsFn: a list of its o
     shown.sort((a, b) => sort ? (((a[sort] ?? -1) > (b[sort] ?? -1) ? 1 : (a[sort] ?? -1) < (b[sort] ?? -1) ? -1 : 0) * dir)
       : (q ? rank(a) - rank(b) || (a.order ?? 0) - (b.order ?? 0) || a.name.localeCompare(b.name) : (a.order ?? 0) - (b.order ?? 0) || a.name.localeCompare(b.name)));
     hot = Math.min(hot, Math.max(0, shown.length - 1));
-    const head = h("tr", {}, cols.map(([k, label]) => h("th", {"aria-sort": sort === k ? (dir > 0 ? "ascending" : "descending") : null,
-      onpointerdown: ev => { ev.preventDefault(); if (sort === k) dir = -dir; else { sort = k; dir = ["power", "accuracy", "pp"].includes(k) ? -1 : 1; } draw(); }},
+    // a "Used" column when the rows carry how often players would pick them (team builder, 2026-11-30: set_predictor.py)
+    const useCol = shown.some(r => r.use != null);
+    const cs = useCol ? [cols[0], ["use", "Used"], ...cols.slice(1)] : cols;
+    const useCell = r => useCol ? h("td", {class: "num use"}, r.use != null ? r.use + "%" : "") : null;
+    const head = h("tr", {}, cs.map(([k, label]) => h("th", {"aria-sort": sort === k ? (dir > 0 ? "ascending" : "descending") : null,
+      onpointerdown: ev => { ev.preventDefault(); if (sort === k) dir = -dir; else { sort = k; dir = ["power", "accuracy", "pp", "use"].includes(k) ? -1 : 1; } draw(); }},
       label + (sort === k ? (dir > 0 ? " \u25b4" : " \u25be") : ""))));
     const body = shown.slice(0, 120).map((r, i) => h("tr", {class: "opt" + (i === hot ? " hot" : ""), onpointerdown: ev => { ev.preventDefault(); choose(r); }},
-      kind === "move" ? [h("td", {class: "nm"}, r.name, r.custom ? h("span", {class: "badge", style: "margin-left:4px"}, "new") : null), h("td", {}, r.type ? typeChip(r.type) : ""), h("td", {}, catBadge(r.category)),
+      kind === "move" ? [h("td", {class: "nm"}, r.name, r.custom ? h("span", {class: "badge", style: "margin-left:4px"}, "new") : null), useCell(r), h("td", {}, r.type ? typeChip(r.type) : ""), h("td", {}, catBadge(r.category)),
         h("td", {class: "num"}, dash(r.power)), h("td", {class: "num"}, dash(r.accuracy)), h("td", {class: "num"}, dash(r.pp)), h("td", {class: "ds"}, r.desc || "")]
-        : [h("td", {class: "nm"}, r.name, r.custom ? h("span", {class: "badge", style: "margin-left:4px"}, "new") : null),
+        : [h("td", {class: "nm"}, r.name, r.custom ? h("span", {class: "badge", style: "margin-left:4px"}, "new") : null, r.popular ? h("span", {class: "badge", style: "margin-left:4px"}, "popular") : null), useCell(r),
           h("td", {class: "ds"}, r.desc || "", r.why ? h("b", {class: "why"}, "  \u00b7 " + r.why[0] + ": " + r.why[1]) : null)]));
     panel.replaceChildren(...[
+      useCol && !q ? h("div", {class: "hint", style: "padding:4px 6px"}, "Used = how often players would pick it for this Pok\u00e9mon (a guess from how the official Pok\u00e9mon are built in Pok\u00e9mon Champions). Most used first.") : null,
       kind === "move" ? h("div", {class: "filters"}, h("button", {type: "button", "aria-pressed": String(!type), onpointerdown: ev => { ev.preventDefault(); type = ""; draw(); }}, "All types"),
         DEX.types.map(t => h("button", {type: "button", class: "type", style: "background:" + TYPE_COLORS[t] + ";border-color:" + TYPE_COLORS[t], "aria-pressed": String(type === t),
           onpointerdown: ev => { ev.preventDefault(); type = type === t ? "" : t; draw(); }}, t))) : null,
@@ -6065,13 +6087,24 @@ function renderCharacterPage(c) {
         const abilities = [["primary", ab.primary], ["secondary", ab.secondary], ["hidden", ab.hidden]].filter(([, v]) => filled(v));
         const abilitySel = h("select", {"aria-label": "Ability", onchange: ev => { draft.ability = ev.target.value; touch(true); }},
           abilities.map(([slot, v]) => h("option", {value: slot, selected: slot === draft.ability ? "" : null}, v + (slot === "hidden" ? " (hidden)" : ""))));
-        const itemBox = attachPicker(textInput(draft.item, {placeholder: "Item", "aria-label": "Item"}), "item", () => Object.entries(SD.items || {}).map(([name, desc]) => ({name, desc})));
+        const itemBox = attachPicker(textInput(draft.item, {placeholder: "Item", "aria-label": "Item"}), "item", () => itemRows(target));
         itemBox.addEventListener("change", () => { draft.item = itemBox.value.trim(); touch(true); });
+        // a suggested set (TEAMS has the same): its moves go in as chosen moves, so each battle still drops the ones it cannot
+        // have yet at its level and fills those places automatically
+        const applySet = set => {
+          draft.moves = set.moves.concat(["", "", "", ""]).slice(0, 4);
+          draft.item = set.item || "";
+          const slot = [["primary", ab.primary], ["secondary", ab.secondary], ["hidden", ab.hidden]].find(([, v]) => v && v === set.ability);
+          if (slot) draft.ability = slot[0];
+          if (set.nature) draft.nature = set.nature;
+          draft.evs = Object.assign(allStats(0), set.evs || {});
+          touch(true);
+        };
         const natureSel = h("select", {"aria-label": "Nature", onchange: ev => { draft.nature = ev.target.value; touch(true); }},
           h("option", {value: ""}, "— (the game picks one)"), Object.keys(NATURES).map(n => h("option", {value: n, selected: n === draft.nature ? "" : null}, natureLabel(n))));
         // moves: what the line can learn; each shows from which level it can be used
         const canLearn = s ? learnable(target) : [];
-        const learnRows = () => canLearn.map(x => Object.assign({}, moveInfo(x.name), {name: x.name, desc: x.how + " - " + (moveInfo(x.name).desc || "")}));
+        const learnRows = () => withUse(target, canLearn.map(x => Object.assign({}, moveInfo(x.name), {name: x.name, desc: x.how + " - " + (moveInfo(x.name).desc || "")})));
         const moveBoxes = draft.moves.map((mv, i) => {
           const box = attachPicker(textInput(mv, {placeholder: "Move " + (i + 1) + " (empty = automatic)", "aria-label": "Move " + (i + 1)}), "move", learnRows);
           box.addEventListener("change", () => { draft.moves[i] = box.value.trim(); touch(true); });
@@ -6136,11 +6169,14 @@ function renderCharacterPage(c) {
               h("button", {type: "button", class: "small", onclick: () => openPick(k, opt, true)}, "Another Pokemon..."),
               !opt ? h("button", {type: "button", class: "small", onclick: ev => sure(ev.currentTarget, "Really remove?", () => { storyEdit = null; setBox.hidden = true; saveStory(story.lines.filter((_, i) => i !== k)); })}, "Remove from team") : null,
               s ? h("button", {type: "button", class: "small", onclick: () => openDetail(s)}, "Open " + d.name + "'s page") : null),
-            h("div", {class: "tmid"}, field("Item", itemBox), draft.item && (SD.items || {})[draft.item] ? h("div", {class: "sub"}, SD.items[draft.item]) : null,
+            h("div", {class: "tmid"}, setSuggestions(s, applySet, draw),
+              field("Item", itemBox), draft.item && (SD.items || {})[draft.item] ? h("div", {class: "sub"}, SD.items[draft.item]) : null,
+              notInGame(draft.item) ? h("div", {class: "badge need"}, "not in the game: you cannot get this item in Origin HeartGold") : null,
               field("Ability", abilitySel), abilities.length ? h("div", {class: "sub"}, "Each stage gets its own ability in this place.") : null,
               h("div", {class: "flabel"}, "Moves"), moveBoxes,
               s && !canLearn.length ? h("div", {class: "sub"}, d.name + " has no moves in its learnset yet.") : null),
-            h("div", {class: "tright"}, field("Nature", natureSel), statsTable, evLeft)),
+            h("div", {class: "tright"}, s ? field("Role", roleSelect(d.base_stats, r => { draft.nature = r.nature; draft.evs = r.evs; touch(true); })) : null,
+              field("Nature", natureSel), statsTable, evLeft)),
           h("div", {class: "flabel"}, "What every battle gets"), planBox);
       };
       draw();
@@ -7907,6 +7943,69 @@ const blankMon = () => ({species: "", nickname: "", level: 50, item: "", ability
   evs: allStats(0), ivs: allStats(31), moves: ["", "", "", ""]});
 const speciesByName = name => DEX.species.find(s => norm(s.data.name) === norm(name) || s.id === name);
 
+// ---------- set suggestions (2026-11-30, Arvind: "fremhev mest brukte moves og items (som på showdown). Ev forslag og ofc. gjøre
+// team building bedre generelt og lettere for folk som ikke kjenner så mye til pokemon") ----------
+// sets.json (scripts/set_predictor.py, rebuilt on every sync) holds for each of our Pokemon how likely every move, item and
+// ability is, and 1-3 ready sets, for singles and for doubles. It is a guess learned from how players build the official
+// Pokemon in Pokemon Champions (Smogon's monthly usage numbers). Loaded the first time a set editor opens.
+let SETS = null, setsLoading = null;
+function loadSets(then) {
+  if (!SETS && !setsLoading) setsLoading = fetch("sets.json").then(r => r.ok ? r.json() : {species: {}}).catch(() => ({species: {}}))
+    .then(j => { SETS = j; setsLoading = null; if (then) then(); });
+  return SETS;
+}
+let setFormat = remember.get("set-format") === "doubles" ? "doubles" : "singles";
+const predOf = sid => (SETS && SETS.species && (SETS.species[sid] || {})[setFormat]) || null;
+// Only items you can get in the game (Origin HeartGold's own lists, data/engine/game_items.json).
+const POPULAR_ITEMS = ["Leftovers", "Life Orb", "Choice Scarf", "Choice Band", "Choice Specs", "Focus Sash", "Sitrus Berry", "Rocky Helmet", "Lum Berry",
+  "Eviolite", "Expert Belt", "Black Sludge", "Light Clay", "White Herb", "Air Balloon", "Mental Herb", "Shell Bell", "Wide Lens", "Scope Lens", "Quick Claw"];
+function itemRows(sid) {
+  const use = new Map(((predOf(sid) || {}).items || []).map(([n, q]) => [n, q]));
+  const names = (DEX.game_items || []).length ? DEX.game_items : Object.keys(SD.items || {});
+  return names.map(name => { const u = use.get(name), pop = POPULAR_ITEMS.indexOf(name);
+    return {name, desc: (SD.items || {})[name] || "", use: u ?? null, popular: pop >= 0, order: u != null ? -1000 - u : pop >= 0 ? pop : 100}; });
+}
+const notInGame = item => item && (DEX.game_items || []).length && !DEX.game_items.includes(item);
+// how often players would use each move of this Pokemon (the move picker shows it and puts the most used first)
+function withUse(sid, rows) {
+  const use = new Map(((predOf(sid) || {}).moves || []).map(([n, q]) => [norm(n), q]));
+  return rows.map(r => { const u = use.get(norm(r.name)); return Object.assign(r, {use: u ?? null, order: u != null ? -u : 1}); });
+}
+// A role sets nature and EVs (the sliders stay for those who want them).
+const ROLE_PRESETS = [["fast_physical", "Fast physical attacker"], ["fast_special", "Fast special attacker"], ["bulky_physical", "Bulky physical attacker"],
+  ["bulky_special", "Bulky special attacker"], ["physical_wall", "Physical wall"], ["special_wall", "Special wall"], ["fast_support", "Fast support"]];
+function rolePreset(role, base) {
+  const R = {fast_physical: ["attack", "speed"], fast_special: ["sp_attack", "speed"], bulky_physical: ["hp", "attack"], bulky_special: ["hp", "sp_attack"],
+    physical_wall: ["hp", "defense"], special_wall: ["hp", "sp_defense"], fast_support: ["hp", "speed"]}[role];
+  const evs = allStats(0);
+  evs[R[0]] = evs[R[1]] = 252;
+  evs[["hp", "sp_defense", "defense", "speed"].find(k => !R.includes(k))] = 4;
+  const fast = (base.speed || 0) >= 85, phys = (base.attack || 0) >= (base.sp_attack || 0);
+  const up = {fast_physical: fast ? "speed" : "attack", fast_special: fast ? "speed" : "sp_attack", bulky_physical: "attack", bulky_special: "sp_attack",
+    physical_wall: "defense", special_wall: "sp_defense", fast_support: "speed"}[role];
+  const down = /_physical$/.test(role) ? "sp_attack" : /_special$/.test(role) ? "attack" : phys ? "sp_attack" : "attack";   // the attack it does not use
+  return {nature: Object.keys(NATURES).find(n => NATURES[n][0] === up && NATURES[n][1] === down) || "Hardy", evs};
+}
+function roleSelect(base, apply) {
+  return h("select", {"aria-label": "Role", onchange: ev => { if (ev.target.value) apply(rolePreset(ev.target.value, base || {})); }},
+    h("option", {value: ""}, "— pick one: sets nature + EVs —"), ROLE_PRESETS.map(([k, label]) => h("option", {value: k}, label)));
+}
+// The suggested sets as buttons: a tap fills in moves, item, ability, nature and EVs. Singles/Doubles switch on top.
+function setSuggestions(s, apply, redraw) {
+  if (!s) return null;
+  if (!loadSets(redraw)) return h("div", {class: "setsugg"}, h("div", {class: "flabel"}, "Suggested sets"), h("div", {class: "sub"}, "Loading..."));
+  const p = predOf(s.id);
+  const fmt = h("div", {class: "filters setfmt"}, [["singles", "Singles"], ["doubles", "Doubles"]].map(([k, label]) =>
+    h("button", {type: "button", "aria-pressed": String(setFormat === k), onclick: () => { setFormat = k; remember.set("set-format", k); redraw(); }}, label)));
+  if (!p || !(p.sets || []).length) return h("div", {class: "setsugg"}, h("div", {class: "flabel"}, "Suggested sets"), fmt,
+    h("div", {class: "sub"}, s.data.name + " gets suggestions once it has base stats, a type and moves (the next sync after that)."));
+  return h("div", {class: "setsugg"}, h("div", {class: "flabel"}, "Suggested sets"), fmt,
+    h("div", {class: "setbtns"}, p.sets.map(set => h("button", {type: "button", class: "setbtn", onclick: () => apply(set)},
+      h("b", {}, set.name), h("span", {class: "mvs"}, set.moves.join(" · ")),
+      h("span", {class: "sub"}, [set.item, set.ability, set.nature].filter(Boolean).join(" · ")), h("span", {class: "say"}, set.say)))),
+    h("div", {class: "sub"}, "A tap fills in the whole set; change anything after. These are guesses from how players build the official Pokémon in Pokémon Champions (Smogon's usage numbers), worked out from this Pokémon's stats, types and moves."));
+}
+
 // The moves a Pokemon can have: its own learnset and every earlier stage's.
 function learnable(sid) {
   const out = new Map(), seen = new Set();
@@ -8274,8 +8373,8 @@ function monEditor(m, team, redraw) {
   if (s && !m.ability && abilities.length) m.ability = abilities[0];
   const abilitySel = h("select", {"aria-label": "Ability", onchange: change(v => { m.ability = v; }, true)},
     (abilities.length ? abilities : [m.ability || ""]).map(a => h("option", {value: a, selected: a === m.ability ? "" : null}, a + (a === ab.hidden ? " (hidden)" : ""))));
-  const itemBox = attachPicker(textInput(m.item, {placeholder: "Item", "aria-label": "Item"}), "item", () => Object.entries(SD.items || {}).map(([name, desc]) => ({name, desc})));
-  itemBox.addEventListener("change", () => { m.item = itemBox.value.trim(); saveTeams(); });
+  const itemBox = attachPicker(textInput(m.item, {placeholder: "Item", "aria-label": "Item"}), "item", () => itemRows(s ? s.id : ""));
+  itemBox.addEventListener("change", () => { m.item = itemBox.value.trim(); saveTeams(); renderTeams(); });
   const natureSel = h("select", {"aria-label": "Nature", onchange: change(v => { m.nature = v; }, true)},
     Object.keys(NATURES).map(n => h("option", {value: n, selected: n === m.nature ? "" : null}, natureLabel(n))));
   const levelBox = numberInput(m.level, 1, 100, 1, {"aria-label": "Level", style: "width:70px"});
@@ -8285,7 +8384,16 @@ function monEditor(m, team, redraw) {
 
   // moves: a sortable list of what it can learn, like Showdown's
   const canLearn = s ? learnable(s.id) : [];
-  const learnRows = () => canLearn.map(x => Object.assign({}, moveInfo(x.name), {name: x.name, desc: x.how + " - " + (moveInfo(x.name).desc || "")}));
+  const learnRows = () => withUse(s ? s.id : "", canLearn.map(x => Object.assign({}, moveInfo(x.name), {name: x.name, desc: x.how + " - " + (moveInfo(x.name).desc || "")})));
+  // a suggested set fills in everything at once (its ability only if this Pokemon has it)
+  const applySet = set => {
+    m.moves = set.moves.concat(["", "", "", ""]).slice(0, 4);
+    m.item = set.item || "";
+    if (set.ability && [ab.primary, ab.secondary, ab.hidden].includes(set.ability)) m.ability = set.ability;
+    if (set.nature) m.nature = set.nature;
+    m.evs = Object.assign(allStats(0), set.evs || {});
+    saveTeams(); renderTeams();
+  };
   const moveBoxes = m.moves.map((mv, i) => {
     const box = attachPicker(textInput(mv, {placeholder: "Move " + (i + 1), "aria-label": "Move " + (i + 1)}), "move", learnRows);
     box.addEventListener("change", () => { m.moves[i] = box.value.trim(); saveTeams(); renderTeams(); });
@@ -8345,11 +8453,14 @@ function monEditor(m, team, redraw) {
       m.shiny && s && !DEX.shinies[s.id] ? h("div", {class: "sub"}, d.name + " has no shiny yet, so it shows its normal colours. ",
         DEX.web.url ? h("button", {type: "button", class: "linkish", onclick: () => openDetail(s, "shiny")}, "Make one under SHINY") : null) : null,
       s ? h("button", {type: "button", class: "small", onclick: () => openDetail(s)}, "Open " + d.name + "'s page") : null, remove),
-    h("div", {class: "tmid"}, field("Item", itemBox), m.item && (SD.items || {})[m.item] ? h("div", {class: "sub"}, SD.items[m.item]) : null,
+    h("div", {class: "tmid"}, setSuggestions(s, applySet, renderTeams),
+      field("Item", itemBox), m.item && (SD.items || {})[m.item] ? h("div", {class: "sub"}, SD.items[m.item]) : null,
+      notInGame(m.item) ? h("div", {class: "badge need"}, "not in the game: you cannot get this item in Origin HeartGold") : null,
       field("Ability", abilitySel), m.ability ? h("div", {class: "sub"}, abilityDesc(m.ability)) : null,
       h("div", {class: "flabel"}, "Moves"), moveBoxes,
       s && !canLearn.length ? h("div", {class: "sub"}, d.name + " has no moves in its learnset yet.") : null),
-    h("div", {class: "tright"}, field("Nature", natureSel), statsTable, evLeft,
+    h("div", {class: "tright"}, s ? field("Role", roleSelect(d.base_stats, r => { m.nature = r.nature; m.evs = r.evs; saveTeams(); renderTeams(); })) : null,
+      field("Nature", natureSel), statsTable, evLeft,
       lockIv !== null ? h("div", {class: "sub"}, "IVs are set by the game: this team is used for a battle in the story, so it gets that battle's IVs (" + lockIv + ", HP from the level), as in the original game.") : null));
 }
 
@@ -8812,31 +8923,82 @@ function calcMiniEditor(C, gen, redraw) {
 }
 
 // The team as a whole: what hits it hard, and what its attacking moves hit hard.
+// Abilities that change what hits how hard (2026-11-30, Arvind: "en slik defensive og offensive chart som funker. den må også ta
+// abilities og slik i betraktning"). Defending: immunities and halvings; attacking: Scrappy, Tinted Lens and the -ate abilities.
+const ABILITY_DEF = {levitate: {Ground: 0}, flashfire: {Fire: 0}, waterabsorb: {Water: 0}, stormdrain: {Water: 0}, dryskin: {Water: 0, Fire: 1.25},
+  voltabsorb: {Electric: 0}, lightningrod: {Electric: 0}, motordrive: {Electric: 0}, sapsipper: {Grass: 0}, eartheater: {Ground: 0},
+  wellbakedbody: {Fire: 0}, thickfat: {Fire: .5, Ice: .5}, heatproof: {Fire: .5}, waterbubble: {Fire: .5}, purifyingsalt: {Ghost: .5}};
+const ABILITY_SOFT = new Set(["filter", "solidrock", "prismarmor"]);          // super-effective hits do 3/4
+const ATE = {pixilate: "Fairy", refrigerate: "Ice", aerilate: "Flying", galvanize: "Electric"};
+function defMult(atk, types, ability) {
+  const a = norm(ability || "");
+  let x = types.reduce((v, t) => v * (CHART[atk][t] ?? 1), 1);
+  if (a === "wonderguard" && x <= 1) return 0;
+  const d = ABILITY_DEF[a];
+  if (d && atk in d) x *= d[atk];
+  if (ABILITY_SOFT.has(a) && x > 1) x *= .75;
+  return x;
+}
+// How hard one attacking move hits a Pokemon (types + ability), with the attacker's ability.
+function moveMult(info, mv, attackerAbility, types, ability) {
+  const a = norm(attackerAbility || "");
+  let type = info.type;
+  if (type === "Normal" && ATE[a]) type = ATE[a];
+  let x = defMult(type, types, ability);
+  if (norm(mv) === "freezedry" && types.includes("Water")) x *= 4;            // super-effective on Water (x0.5 undone, x2)
+  if (a === "scrappy" && x === 0 && (type === "Normal" || type === "Fighting") && types.includes("Ghost"))
+    x = types.filter(t => t !== "Ghost").reduce((v, t) => v * (CHART[type][t] ?? 1), 1);
+  if (a === "tintedlens" && x > 0 && x < 1) x *= 2;
+  return x;
+}
 function teamReport(team) {
   const mons = team.mons.filter(m => monTypes(m).length);
   if (!mons.length) return null;
-  const mult = (atk, types) => types.reduce((a, t) => a * (CHART[atk][t] ?? 1), 1);
-  const cell = x => h("td", {class: "mx " + (x === 0 ? "imm" : x > 1 ? "weak" : x < 1 ? "res" : "")}, x === 1 ? "" : x === 0 ? "0" : x === .5 ? "½" : x === .25 ? "¼" : x + "×");
+  const cell = (x, title) => h("td", {class: "mx " + (x === 0 ? "imm" : x > 1 ? "weak" : x < 1 ? "res" : ""), title},
+    x === 1 ? "" : x === 0 ? "0" : x === .5 ? "½" : x === .25 ? "¼" : x === .375 ? "⅜" : x === 1.5 ? "1.5×" : x === 1.25 ? "1¼×" : x === 3 ? "3×" : x + "×");
   const name = m => m.nickname || nameOf(m.species);
+  const abilityNote = new Set();
   const defRows = DEX.types.map(t => {
-    const xs = mons.map(m => mult(t, monTypes(m))), weak = xs.filter(x => x > 1).length, res = xs.filter(x => x < 1).length;
-    return h("tr", {class: weak >= 3 && weak > res ? "hot" : null}, h("th", {}, typeChip(t)), xs.map(cell),
+    const xs = mons.map(m => { const plain = defMult(t, monTypes(m), ""), x = defMult(t, monTypes(m), m.ability); if (x !== plain) abilityNote.add(m.ability); return x; });
+    const weak = xs.filter(x => x > 1).length, res = xs.filter(x => x < 1).length;
+    return h("tr", {class: weak >= 3 && weak > res ? "hot" : null}, h("th", {}, typeChip(t)), xs.map((x, i) => cell(x, name(mons[i]) + " takes " + x + "× from " + t)),
       h("td", {class: "num " + (weak > res ? "weak" : "")}, String(weak)), h("td", {class: "num"}, String(res)));
   });
-  const attackTypes = new Set();
-  for (const m of mons) for (const mv of m.moves) { const i = mv && moveInfo(mv); if (i && i.type && i.category && i.category !== "Status") attackTypes.add(i.type); }
+  // attacking: for every type the best hit any move of the team does to it, and who does it
+  const attacks = [];
+  for (const m of mons) for (const mv of m.moves) { const i = mv && moveInfo(mv); if (i && i.type && i.category && i.category !== "Status") attacks.push({m, mv, i}); }
   const offRows = DEX.types.map(t => {
-    const best = [...attackTypes].reduce((b, a) => Math.max(b, CHART[a][t] ?? 1), attackTypes.size ? 0 : 1);
-    return {t, best};
+    let best = attacks.length ? 0 : 1, who = [];
+    for (const a of attacks) { const x = moveMult(a.i, a.mv, a.m.ability, [t], ""); if (x > best) { best = x; who = [name(a.m) + " (" + a.mv + ")"]; } else if (x === best && best > 1) who.push(name(a.m) + " (" + a.mv + ")"); }
+    return {t, best, who};
   });
   const noSuper = offRows.filter(r => r.best <= 1).map(r => r.t);
+  // Pokemon of the dex the team has no answer to: nothing hits it super-effectively, and nobody resists its own-type attacks.
+  // Only the last stage of each line, strongest first.
+  const teamIds = new Set(mons.map(m => (speciesByName(m.species) || {}).id));
+  const threats = attacks.length ? DEX.species.filter(x => x.bst && (x.data.types || []).length && !teamIds.has(x.id)
+      && !(x.data.evolutions || []).some(e => e && byId.has(e.into)))
+    .map(x => {
+      const types = x.data.types, xab = (x.data.abilities || {}).primary || "";
+      const hits = attacks.filter(a => moveMult(a.i, a.mv, a.m.ability, types, xab) > 1);
+      const walls = mons.filter(m => types.every(t => defMult(t, monTypes(m), m.ability) < 1));
+      return {x, hits, walls};
+    }).filter(r => !r.hits.length && !r.walls.length).sort((a, b) => b.x.bst - a.x.bst) : [];
   return h("div", {class: "treport"},
     h("h2", {}, "Weaknesses"),
     h("div", {class: "scroll"}, h("table", {class: "tdef"}, h("thead", {}, h("tr", {}, h("th", {}, "Attack"), mons.map(m => h("th", {}, name(m))), h("th", {}, "Weak"), h("th", {}, "Resist"))), h("tbody", {}, defRows))),
-    h("p", {class: "sub"}, "Abilities like Levitate are not counted. A row is marked when three or more are weak to it and fewer resist it."),
+    h("p", {class: "sub"}, "Abilities count (" + (abilityNote.size ? "here: " + [...abilityNote].join(", ") : "Levitate, Flash Fire, Thick Fat, Filter and the like") + "). A row is marked when three or more are weak to it and fewer resist it."),
     h("h2", {}, "Coverage"),
-    attackTypes.size ? [h("div", {class: "types", style: "flex-wrap:wrap"}, offRows.map(r => h("span", {class: "cov " + (r.best > 1 ? "good" : r.best < 1 ? "bad" : "")}, typeChip(r.t), " " + (r.best > 1 ? "2×" : r.best === 0 ? "0" : r.best < 1 ? "½" : "1×")))),
-      h("p", {class: "sub"}, noSuper.length ? "Nothing in the team hits " + noSuper.join(", ") + " super-effectively." : "Every type is hit super-effectively by at least one move.")]
+    attacks.length ? [h("div", {class: "types", style: "flex-wrap:wrap"}, offRows.map(r => h("span", {class: "cov " + (r.best > 1 ? "good" : r.best < 1 ? "bad" : ""), title: r.who.length ? "Best: " + r.who.join(", ") : ""},
+        typeChip(r.t), " " + (r.best >= 4 ? "4×" : r.best > 1 ? "2×" : r.best === 0 ? "0" : r.best < 1 ? "½" : "1×")))),
+      h("p", {class: "sub"}, noSuper.length ? "Nothing in the team hits " + noSuper.join(", ") + " super-effectively." : "Every type is hit super-effectively by at least one move."),
+      h("h2", {}, "No answer to"),
+      threats.length ? [h("p", {class: "sub"}, "Nothing on your team hits these super-effectively, and nobody resists their own-type attacks (with their first ability). Strongest first:"),
+        h("div", {class: "threats"}, threats.slice(0, 18).map(r => h("button", {type: "button", class: "threat", title: "Open " + r.x.data.name + "'s page", onclick: () => openDetail(r.x)},
+          (DEX.ds_sprites[r.x.id] || {}).icon ? h("img", {class: "px", src: DEX.ds_sprites[r.x.id].icon, alt: ""}) : null,
+          h("span", {}, r.x.data.name), h("span", {class: "types"}, r.x.data.types.map(typeChip))))),
+        threats.length > 18 ? h("p", {class: "sub"}, "and " + (threats.length - 18) + " more.") : null]
+        : h("p", {class: "sub"}, "Your team has an answer to every Pokémon in the dex: something hits it super-effectively or resists its attacks.")]
       : h("p", {class: "sub"}, "Give the team attacking moves to see what they hit hard."));
 }
 
@@ -9072,8 +9234,9 @@ function myTrainersBox() {
     if (!homeClaimsAsked) { homeClaimsAsked = true; loadClaims().catch(() => {}).then(drawWelcome); }
     return null;
   }
-  const mine = ownedRoles(who);
+  const mine = ownedRoles(who), todo = myTodo(who);
   return h("div", {class: "welcome"}, h("div", {class: "frame welcomehi"}, "WELCOME BACK, " + person(who).toUpperCase() + "!"),
+    todo.length ? todoBox(todo) : null,
     mine.length ? h("div", {class: "mytrainers"}, mine.map(c => { const look = lookOf(c.id);
       return h("button", {type: "button", class: "mytrainer", title: "Edit " + (look.name || charName(c)) + "'s story team", onclick: () => openCharacter(c, "team")},
         charPreview(look.sprite, charPic(c), TYPE_COLORS[String(c.type || "").split("/")[0].trim()]),
@@ -9081,10 +9244,40 @@ function myTrainersBox() {
       : h("div", {class: "sub", style: "text-align:center"}, "You have no trainer yet. ",
           h("button", {type: "button", class: "linkish", onclick: () => { view = "chars"; render(); window.scrollTo(0, 0); }}, "Claim one under CHARACTERS \u25b6")));
 }
+// Your to-do list (2026-11-30, Arvind: "gjøremålsliste per trener ... og på pokemon/npcs de har laget. det kan være ved siden av
+// welcome back"): each trainer you claimed, each NPC you made and each Pokemon you designed, with the steps still open; a tap
+// opens the place where you do them. Only what still has open steps is listed.
+function myTodo(who) {
+  const p = person(who), rows = [];
+  if (!p || claims === null) return rows;
+  const spriteSteps = sp => [["battle sprite", !!sp.image], ["map figure", !!sp.overworld], ["VS picture", !!sp.vs], ["back + throw", !!(sp.back && sp.back.image)]];
+  for (const c of ownedRoles(who)) {
+    const look = lookOf(c.id), steps = [["name", !!look.name], ...spriteSteps(look.sprite || {})];
+    if (!noBattles(c)) steps.push(["story team", storyOf(c.id).lines.length > 0]);
+    rows.push({kind: "Trainer", name: look.name || charName(c), steps, open: () => openCharacter(c, steps.find(([, ok]) => !ok)?.[0] === "story team" ? "team" : "sprites")});
+  }
+  for (const n of npcs.values()) if (n.by && person(n.by) === p) rows.push({kind: "NPC", name: n.name || n.id, steps: spriteSteps(n.sprite || {}), open: () => openNpc(n.id, "sprites")});
+  for (const s of DEX.species) {
+    if (!designerOf(s) || person(designerOf(s)) !== p) continue;
+    const d = s.data, ds = DEX.ds_sprites[s.id] || {}, ab = d.abilities || {};
+    rows.push({kind: "Pokémon", name: d.name, steps: [["type", (d.types || []).length > 0], ["base stats", s.bst !== null], ["ability", filled(ab.primary)],
+      ["moves", ((d.learnset || {}).level_up || []).length > 0], ["front", !!ds.front], ["back", !!ds.back], ["icon", !!ds.icon], ["follower", !!ds.follower]],
+      open: () => openDetail(s)});
+  }
+  return rows.filter(r => r.steps.some(([, ok]) => !ok));
+}
+function todoBox(rows) {
+  const row = r => h("button", {type: "button", class: "todorow", onclick: r.open, title: "Open " + r.name},
+    h("span", {class: "sub"}, r.kind), h("b", {}, r.name), h("span", {class: "todosteps"}, r.steps.filter(([, ok]) => !ok).map(([label]) => h("span", {class: "badge need"}, label))));
+  const head = rows.slice(0, 6), rest = rows.slice(6);
+  return h("div", {class: "todo box"}, h("div", {class: "flabel"}, "YOUR TO-DO (" + rows.length + ")"), head.map(row),
+    rest.length ? h("details", {}, h("summary", {class: "sub"}, rest.length + " more"), rest.map(row)) : null);
+}
 let welcomeSig = null;
-function drawWelcome() {                 // redrawn only when the name or your trainers change (render runs on every keystroke)
+function drawWelcome() {                 // redrawn only when the name, your trainers or your to-do list change (render runs on every keystroke)
   const bar = document.getElementById("welcomebar"), who = me();
-  const sig = JSON.stringify([who, claims === null ? null : ownedRoles(who).map(c => { const l = lookOf(c.id); return [c.id, l.name, l.sprite && (l.sprite.vs || l.sprite.image)]; })]);
+  const sig = JSON.stringify([who, claims === null ? null : ownedRoles(who).map(c => { const l = lookOf(c.id); return [c.id, l.name, l.sprite && (l.sprite.vs || l.sprite.image)]; }),
+    claims === null ? null : myTodo(who).map(r => [r.name, r.steps.filter(([, ok]) => !ok).length])]);
   if (sig === welcomeSig) return;
   welcomeSig = sig;
   const box = myTrainersBox();

@@ -246,6 +246,38 @@ The move and ability details come from Pokemon Showdown's data (MIT licence,
 https://github.com/smogon/pokemon-showdown), saved in `data/engine/showdown.json` by
 `scripts/fetch_showdown_data.py` (run it again when the game's move list changes).
 
+### Set suggestions in TEAMS and the story team builder (30 Nov 2026)
+
+Both set editors (TEAMS and a story team slot) now help people who do not know competitive Pokemon:
+
+- **Suggested sets**: 1-3 buttons per Pokemon (Singles / Doubles switch). A tap fills in moves, item,
+  ability, nature and EVs; one plain sentence says what the set does. In a story team the moves go in as
+  chosen moves, so a battle at a lower level still drops the ones it cannot have yet.
+- **Used %** in the move and item lists, most used first, like usage stats.
+- **Role**: picking "Fast physical attacker", "Physical wall" ... sets nature and EVs; the sliders stay.
+- **Items**: only the held items you can get in Origin HeartGold (`data/engine/game_items.json`, made by
+  `scripts/set_predictor.py items` from Origin's player docs; berries that only grow on trees are not in
+  those docs). An item that is not in the game gets a red note.
+- **Team report**: the weakness and coverage charts count abilities (Levitate, Flash Fire, Thick Fat,
+  Filter, Scrappy, Tinted Lens, -ate ...), and **No answer to** lists the last stages of our dex that
+  nothing on the team hits super-effectively and nobody resists.
+
+Where the numbers come from: `scripts/set_predictor.py` (the moveset predictor). Smogon counts every
+month, for each Pokemon on every rated Pokemon Showdown team, which moves, item, ability and nature/EVs it
+had, weighting each team by how likely its player really is above the rating cutoff (we read the 1500
+files). So "usage" is counted from real teams, not a hand-made list. (Showdown's own teambuilder does not
+sort by usage: it has a hand-made "Popular items" list, a rule that moves useless moves to the bottom,
+and Smogon's written sample sets.) The predictor learns from the Pokemon Champions ladders (singles:
+OU, UU, BSS; doubles: VGC) how a move's use depends on what it does and what the Pokemon is, then
+guesses it for ours. `train` fetches the newest month and writes `data/engine/set_model.json` with a
+test on Pokemon it did not train on (Oct 2026: it gets 33 % of the real top-4 moves in singles and 47 %
+in doubles, against 20 % for "pick the strongest moves"; 51 % / 66 % of its picks are moves players
+really use). `predict` runs on every sync and writes `site/sets.json`.
+
+Our trainers' to-do list sits next to **Welcome back** (with a name in NAME): for each trainer you
+claimed, NPC you made and Pokemon you designed, the steps still open (name, battle sprite, map figure,
+VS picture, back + throw, story team; type, stats, ability, moves, the four DS sprites). A tap opens it.
+
 ### Removing a Pokemon
 
 Open the Pokemon, press **Edit**, and open **Remove this Pokemon from the dex** at the bottom. Type

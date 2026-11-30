@@ -46,6 +46,10 @@ jobs:
         if: github.event_name != 'pull_request'
         continue-on-error: true    # it downloads Showdown's move list; when that site is down the old suggestion files are kept (2026-11-25)
         run: python scripts/moveset_fill.py suggest && python scripts/species_fill.py suggest
+      - name: Set suggestions for the team builder (scripts/set_predictor.py; site/sets.json)
+        if: github.event_name != 'pull_request'
+        continue-on-error: true    # uses Showdown's move list like the step above; the old site/sets.json is kept when it fails
+        run: python scripts/set_predictor.py predict
       - name: Check the species files
         run: python scripts/validate.py
       - name: Rebuild DEX.md, TODO.md, export/ and the website
