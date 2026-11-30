@@ -538,7 +538,8 @@ def sigmoid(z):
 
 # never suggested: banned in Smogon's and the official rules (evasion, one-hit KO moves)
 NEVER = {"Double Team", "Minimize", "Fissure", "Sheer Cold", "Horn Drill", "Guillotine",
-         "Steel Beam", "Mind Blown", "Chloroblast"}        # (these three cost half its HP: never in a suggested set)
+         "Steel Beam", "Mind Blown", "Chloroblast",        # (these three cost half its HP: never in a suggested set)
+         "Last Resort", "Belch", "Dream Eater", "Snore"}  # (and these only work in special situations)
 ATTACKERS = ("fast_physical", "fast_special", "bulky_physical", "bulky_special")
 WALLS = ("physical_wall", "special_wall", "fast_support")
 WEATHER_ROCK = {"Damp Rock": "RainDance", "Heat Rock": "sunnyday", "Smooth Rock": "Sandstorm", "Icy Rock": "hail"}
