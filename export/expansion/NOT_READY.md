@@ -55,8 +55,8 @@ A Pokemon is exported once it has base stats, a valid type, an ability and a lev
 - **Tbur** needs: base stats, a level-up move that exists in the game
 - **Nebur** needs: base stats, a level-up move that exists in the game
 - **Rhamp** needs: an ability that exists in the game
-- **Ledrake** needs: base stats, an ability that exists in the game, a level-up move that exists in the game
-- **Gingalaxy** needs: base stats, an ability that exists in the game, a level-up move that exists in the game
+- **Ledrake** needs: an ability that exists in the game, a level-up move that exists in the game
+- **Gingalaxy** needs: an ability that exists in the game, a level-up move that exists in the game
 - **Minant** needs: base stats, an ability that exists in the game, a level-up move that exists in the game
 - **Leo** needs: an ability that exists in the game
 - **Leorime** needs: an ability that exists in the game

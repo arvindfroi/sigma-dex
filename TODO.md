@@ -16,9 +16,9 @@ A Pokemon is complete when every item below is filled in. What each field means:
 | Dex page | height | 208 / 223 |
 | Dex page | weight | 208 / 223 |
 | Dex page | body color | 207 / 223 |
-| Stats | base stats | 208 / 223 |
+| Stats | base stats | 210 / 223 |
 | Stats | ability | 210 / 223 |
-| Stats | EV yield | 207 / 223 |
+| Stats | EV yield | 208 / 223 |
 | Stats | catch rate | 206 / 223 |
 | Stats | base exp | 205 / 223 |
 | Stats | growth rate | 206 / 223 |
@@ -45,7 +45,7 @@ DS sprites for Origin HeartGold (approved in the sprite studio, not counted in t
 |------|---------:|
 | DS front sprite 80x80 | 212 / 223 |
 | DS back sprite 80x80 | 212 / 223 |
-| DS icon 32x32 | 209 / 223 |
+| DS icon 32x32 | 210 / 223 |
 
 ## Open dex slots (31)
 
@@ -1316,19 +1316,19 @@ DS sprites for Origin HeartGold (approved in the sprite studio, not counted in t
 - **Design:** concept
 - **Art:** front sprite, front animation frame, back sprite, icon, footprint, shiny palette, cry
 
-### #186 [Ledrake](data/species/ledrake.yaml) - 24%
+### #186 [Ledrake](data/species/ledrake.yaml) - 28%
 
 - **Dex page:** category, description, height, weight
-- **Stats:** base stats, EV yield, catch rate, base exp, growth rate, base friendship
+- **Stats:** EV yield, catch rate, base exp, growth rate, base friendship
 - **Breeding:** gender, egg groups, egg cycles
 - **Moves:** level-up moves, TM/HM moves
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon, footprint, cry
 
-### #187 [Gingalaxy](data/species/pegalaxy.yaml) - 17%
+### #187 [Gingalaxy](data/species/pegalaxy.yaml) - 24%
 
 - **Dex page:** category, description, height, weight, body color
-- **Stats:** base stats, EV yield, catch rate, base exp, growth rate, base friendship
+- **Stats:** catch rate, base exp, growth rate, base friendship
 - **Breeding:** gender, egg groups, egg cycles
 - **Moves:** level-up moves, TM/HM moves
 - **Location:** encounters

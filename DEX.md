@@ -194,8 +194,8 @@ What is still missing for each one: [TODO.md](TODO.md)
 | 183 | [Tbur](data/species/tbur.yaml) | Ice | Snow Cloak |  |  | 14% |
 | 184 | [Nebur](data/species/nebur.yaml) | Ice / Electric | As One |  |  | 17% |
 | 185 | [Rhamp](data/species/rhamp.yaml) | Psychic / Rock |  | 515 |  | 59% |
-| 186 | [Ledrake](data/species/ledrake.yaml) | Dragon | Spinner |  |  | 24% |
-| 187 | [Gingalaxy](data/species/pegalaxy.yaml) | Flying | Spinner |  |  | 17% |
+| 186 | [Ledrake](data/species/ledrake.yaml) | Dragon | Spinner, Regenerator (H) | 580 |  | 28% |
+| 187 | [Gingalaxy](data/species/pegalaxy.yaml) | Flying | Spinner | 580 |  | 24% |
 | 188 | [gb vance](data/species/gb-vance.yaml) | Electric | Download, Analytic | 480 |  | 62% |
 | 189 | [de es lite](data/species/de-es-lite.yaml) | Electric | Download, Analytic | 600 |  | 62% |
 | 190 | [Minant](data/species/minant.yaml) | Bug / Ground |  |  |  | 7% |

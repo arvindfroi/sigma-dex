@@ -29654,7 +29654,7 @@
           "weight": 35
         },
         "body_shape": "an upright body on two legs without a tail",
-        "movement": "It walks upright on two legs.",
+        "movement": "It floats in the air.",
         "look": null
       },
       "assets": {
@@ -45587,15 +45587,15 @@
       "abilities": {
         "primary": "Spinner",
         "secondary": null,
-        "hidden": null
+        "hidden": "Regenerator"
       },
       "base_stats": {
-        "hp": null,
-        "attack": null,
-        "defense": null,
-        "sp_attack": null,
-        "sp_defense": null,
-        "speed": null
+        "hp": 80,
+        "attack": 110,
+        "defense": 60,
+        "sp_attack": 160,
+        "sp_defense": 60,
+        "speed": 110
       },
       "ev_yield": null,
       "catch_rate": null,
@@ -45671,14 +45671,18 @@
         "hidden": null
       },
       "base_stats": {
-        "hp": null,
-        "attack": null,
-        "defense": null,
-        "sp_attack": null,
-        "sp_defense": null,
-        "speed": null
+        "hp": 80,
+        "attack": 150,
+        "defense": 50,
+        "sp_attack": 110,
+        "sp_defense": 50,
+        "speed": 140
       },
-      "ev_yield": null,
+      "ev_yield": {
+        "attack": 1,
+        "sp_attack": 1,
+        "speed": 1
+      },
       "catch_rate": null,
       "base_exp": null,
       "growth_rate": null,

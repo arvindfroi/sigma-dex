@@ -12689,5 +12689,26 @@
     "file": "assets/concept-art/big-musi/6481.png",
     "caption": "[ds-back2] sprite #1193",
     "editor": "Arvind"
+  },
+  {
+    "id": 6484,
+    "species": "cobrabat",
+    "file": "assets/concept-art/cobrabat/6484.png",
+    "caption": "[ds-icon] sprite #1194",
+    "editor": "Arvind"
+  },
+  {
+    "id": 6485,
+    "species": "cobrabat",
+    "file": "assets/concept-art/cobrabat/6485.png",
+    "caption": "[ds-follower] sprite #1194",
+    "editor": "Arvind"
+  },
+  {
+    "id": 6491,
+    "species": "alminimonk-utvikling",
+    "file": "assets/concept-art/alminimonk-utvikling/6491.png",
+    "caption": "[ds-follower] sprite #1195",
+    "editor": "Arvind"
   }
 ]
