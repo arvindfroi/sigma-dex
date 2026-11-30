@@ -6643,26 +6643,35 @@ function renderCharacterPage(c) {
     const sideWords = {with: "fights next to you", both: "against you, and next to you in another battle"};
     const battles = h("div", {class: "battles"}, plan.map((b, i) => {
       const tid = (cl.slots || {})[i], t = (lib.teams || []).find(x => x.id === tid), gen = storyTeam(c, story, i);
-      const pick = h("select", {"aria-label": "Team for battle " + (i + 1), onchange: ev => { const slots = Object.assign({}, cl.slots || {}); if (ev.target.value) slots[i] = ev.target.value; else delete slots[i]; saveClaim(cl.by, slots, cl.story); }},
-        h("option", {value: ""}, "Auto: made from your story team"), myTeams.map(x => h("option", {value: x.id, selected: x.id === tid ? "" : null}, x.name)));
       // Copy to TEAMS shares the copy with the group and picks it for this battle at once, so what is changed in TEAMS
       // is saved to this battle by itself (Arvind, 2026-11-17: before, the copy was loose and the changes never came back).
-      const copy = gen.length && !t ? h("button", {type: "button", title: "Put this team in TEAMS to change it; your changes are saved to this battle", onclick: async ev => {
-        const btn = ev.currentTarget, name = (charName(c) + " battle " + (i + 1)).slice(0, 40);
+      // With no auto team yet (an empty story team) it starts an empty team in TEAMS the same way.
+      const toTeams = async ctl => {
+        const name = (charName(c) + " battle " + (i + 1)).slice(0, 40);
         const team = {name, mons: gen.map(m => Object.assign(blankMon(), {species: m.species, level: m.level, ability: m.ability, ivs: storyIvs(m.iv, m.level), moves: m.moves.concat(["", "", "", ""]).slice(0, 4),
           item: m.item || "", nature: m.nature || "Hardy", evs: Object.assign(allStats(0), m.evs || {})})),
           shared: {id: newTeamId(name), by: person(me()), battle: name}};
-        btn.disabled = true; status.textContent = "Copying...";
+        ctl.disabled = true; status.textContent = gen.length ? "Copying..." : "Making the team...";
         try {
           if (lib.teams === null) await loadLibrary();
           await pushShared(team);
           tb.teams.push(team); tb.cur = tb.teams.length - 1; tb.slot = 0; tb.panel = ""; saveTeams();
           const slots = Object.assign({}, cl.slots || {}); slots[i] = team.shared.id;
           await saveClaim(cl.by, slots, cl.story);
-          setSyncNote("Copied from " + name + ".");
+          setSyncNote((gen.length ? "Copied from " : "Made for ") + name + ".");
           view = "teams"; charOpen = ""; history.replaceState(null, "", location.pathname + location.search); render(); window.scrollTo(0, 0);
-        } catch (err) { status.textContent = err.message; btn.disabled = false; }
-      }}, "Copy to TEAMS") : null;
+        } catch (err) { status.textContent = err.message; ctl.disabled = false; if (ctl.tagName === "SELECT") ctl.value = tid || ""; }
+      };
+      // The team menu: Auto, Manual (2026-11-30, Arvind: "hvorfor kan jeg ikke velge manual?" - the menu only listed teams
+      // already shared in TEAMS, and Copy to TEAMS needs an auto team, so an empty story team left no way to a manual one),
+      // and the teams you have shared in TEAMS.
+      const pick = h("select", {"aria-label": "Team for battle " + (i + 1), onchange: ev => {
+          if (ev.target.value === "*manual") { toTeams(ev.target); return; }
+          const slots = Object.assign({}, cl.slots || {}); if (ev.target.value) slots[i] = ev.target.value; else delete slots[i]; saveClaim(cl.by, slots, cl.story); }},
+        h("option", {value: ""}, "Auto: made from your story team"),
+        t ? null : h("option", {value: "*manual"}, gen.length ? "Manual: change this team in TEAMS" : "Manual: build it in TEAMS"),
+        myTeams.map(x => h("option", {value: x.id, selected: x.id === tid ? "" : null}, x.name)));
+      const copy = gen.length && !t ? h("button", {type: "button", title: "Put this team in TEAMS to change it; your changes are saved to this battle", onclick: ev => toTeams(ev.currentTarget)}, "Copy to TEAMS") : null;
       const levels = (t ? sharedMons(t) : gen).map(m => Number(m.level)).filter(Number.isInteger);
       const hps = [...new Set((levels.length ? levels : [b.lv]).map(storyHpIv))].sort((x, y) => x - y);
       return h("section", {class: "battle", "aria-label": "Battle " + (i + 1)},
@@ -6672,7 +6681,8 @@ function renderCharacterPage(c) {
             (Number.isInteger(b.iv) ? " · IVs " + b.iv + " (HP " + hps.join("/") + ")" : "")),
           h("span", {class: "bpick"}, pick, copy)),
         b.note ? h("div", {class: "bline sub"}, h("b", {}, "Note: "), b.note) : null,
-        t ? spoilerTeam(t) : gen.length ? battleSets(gen) : h("div", {class: "bline sub"}, "Add lines to your story team above."),
+        t ? [spoilerTeam(t), sharedMons(t).length ? null : h("div", {class: "bline sub"}, "This team is empty so far: build \u201c" + t.name + "\u201d in TEAMS.")]
+          : gen.length ? battleSets(gen) : h("div", {class: "bline sub"}, "Add lines to your story team above, or choose Manual in the menu to build this team yourself."),
         !t && gen.length && gen.length < b.size ? h("div", {class: "bline sub"}, "This battle has room for " + (b.size - gen.length) + " more: add lines to your story team.") : null,
         h("details", {class: "spoiler bline"}, h("summary", {}, "The original team in Origin (spoiler)"), h("div", {class: "sub"}, b.original)));
     }));
