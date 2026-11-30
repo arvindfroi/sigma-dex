@@ -1,22 +1,22 @@
 "use strict";
 // Random battles between our Pokemon, for balance (30 Nov 2026, Arvind: "kjøre simulasjoner med alle våre playable battleble
 // mons i randoms singles og doubles. da kan vi finne ut om noen pokemon er for gode").
-//   node scripts/sim/run.js POOLS.json OUT.jsonl singles|doubles BATTLES [WORKERS]
+//   node scripts/sim/run.js POOLS.json OUT.jsonl singles|doubles BATTLES [WORKERS] [AI=./ai.js]
 // Each battle: two teams of six different Pokemon drawn at random from the pool, each with one of its predicted sets
 // (scripts/set_predictor.py; a set is drawn by how likely it is), the sigma formats from setup.js, both sides played by
 // ai.js. One JSON line per battle: the teams (species and set number), the winner, the turns and who fainted.
 const {Worker, isMainThread, parentPort, workerData} = require("worker_threads");
-const fs = require("fs"), os = require("os");
+const fs = require("fs"), os = require("os"), path = require("path");
 
 if (isMainThread) {
-  const [poolsFile, outFile, kind, nStr, wStr] = process.argv.slice(2);
+  const [poolsFile, outFile, kind, nStr, wStr, aiFile] = process.argv.slice(2);
   const n = Number(nStr), workers = Math.max(1, Number(wStr) || Math.max(1, os.cpus().length - 1));
   const out = fs.createWriteStream(outFile, {flags: "a"});
   let done = 0, errors = 0;
   const t0 = Date.now();
   for (let w = 0; w < workers; w++) {
     const per = Math.floor(n / workers) + (w < n % workers ? 1 : 0);
-    const worker = new Worker(__filename, {workerData: {poolsFile, kind, n: per, seed: Date.now() + w * 7919}});
+    const worker = new Worker(__filename, {workerData: {poolsFile, kind, n: per, seed: Date.now() + w * 7919, aiFile: path.resolve(aiFile || path.join(__dirname, "ai.js"))}});
     worker.on("message", m => {
       if (m.error) { errors++; if (errors < 5) console.error(m.error); return; }
       out.write(JSON.stringify(m) + "\n");
@@ -27,7 +27,7 @@ if (isMainThread) {
   process.on("exit", () => console.log("done: " + done + " battles, " + errors + " errors"));
 } else {
   const {Battle, Dex} = require("pokemon-showdown");
-  const {decide} = require("./ai.js");
+  const {decide} = require(workerData.aiFile);
   const pools = JSON.parse(fs.readFileSync(workerData.poolsFile, "utf8"))[workerData.kind];
   const format = workerData.kind === "doubles" ? "gen9sigmaorigindoubles" : "gen9sigmaoriginsingles";
   let s = workerData.seed >>> 0;

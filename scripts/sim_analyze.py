@@ -129,12 +129,30 @@ def table(rows, kind=None):
         if x["sid"] in TIERS:
             tiers.setdefault(TIERS[x["sid"]], []).append(x["strength"])
     tier_mean = {t: float(np.mean(v)) for t, v in tiers.items() if len(v) >= 5}
+    # how well the simulation knows real Pokemon: the official ones' strength against their Smogon tier, as a rank
+    # correlation (1 = the tiers come out in exactly Smogon's order; the yardstick for comparing battle AIs)
+    rank = {"Ubers": 5, "OU": 4, "UU": 3, "RU": 2, "NU": 1}
+    pairs = [(rank[TIERS[x["sid"]]], x["strength"]) for x in out if TIERS.get(x["sid"]) in rank]
+    tier_rho = None
+    if len(pairs) >= 20:
+        def ranks(v):
+            v = np.asarray(v, float)
+            order = v.argsort()
+            r = np.empty(len(v))
+            r[order] = np.arange(len(v))
+            for val in np.unique(v):                          # ties share their mean rank
+                m = v == val
+                r[m] = r[m].mean()
+            return r
+        a_, b_ = ranks([p[0] for p in pairs]), ranks([p[1] for p in pairs])
+        tier_rho = float(np.corrcoef(a_, b_)[0, 1])
     for x in out:
         x["tier"] = TIERS.get(x["sid"])
         if not x["tier"] and tier_mean:
             x["tier_like"] = min(tier_mean, key=lambda t: abs(tier_mean[t] - x["strength"]))
     return sorted(out, key=lambda x: -x["strength"]), {"battles": len(rows), "mean": float(mu), "sd": float(sd), "side_a_bias": float(bias),
-                                                       "per_100_bst": float(a * 100), "resid_sd": float(rsd), "tier_mean": tier_mean}
+                                                       "per_100_bst": float(a * 100), "resid_sd": float(rsd), "tier_mean": tier_mean,
+                                                       "tier_rho": tier_rho}
 
 
 def main():
@@ -143,6 +161,11 @@ def main():
     ap.add_argument("--json")
     ap.add_argument("--html")
     ap.add_argument("--tiers", help="pools_official.json (scripts/sim_official.py): official Pokemon's names and tiers")
+    ap.add_argument("--site", help="write the website's site/battle_balance.json")
+    ap.add_argument("--bot", nargs="*", help="team-building bot results (scripts/sim/teambuild.js) to show with --site")
+    ap.add_argument("--ai", help="which battle AI played (shown on the website)")
+    ap.add_argument("--check", nargs="*", help="battles played by another AI: each Pokemon's tier there goes into --site as a cross-check")
+    ap.add_argument("--check-ai", help="name of the AI of --check")
     args = ap.parse_args()
     if args.tiers:
         official_facts(args.tiers)
@@ -158,7 +181,8 @@ def main():
         print("   strongest:", ", ".join("%s %+.2f%s" % (x["sid"], x["strength"], " (" + x["flag"] + ")" if x["flag"] else "") for x in t[:15]))
         print("   weakest:  ", ", ".join("%s %+.2f%s" % (x["sid"], x["strength"], " (" + x["flag"] + ")" if x["flag"] else "") for x in t[-10:]))
         if info.get("tier_mean"):
-            print("   official tiers (mean strength):", ", ".join("%s %+.2f" % kv for kv in sorted(info["tier_mean"].items(), key=lambda kv: -kv[1])))
+            print("   official tiers (mean strength):", ", ".join("%s %+.2f" % kv for kv in sorted(info["tier_mean"].items(), key=lambda kv: -kv[1])),
+                  "| tier order rho %s" % ("%.3f" % info["tier_rho"] if info.get("tier_rho") is not None else "-"))
             from collections import Counter
             ours_t = [x for x in t if not x["sid"].startswith("off:")]
             print("   ours by tier:", dict(Counter(x.get("tier_like") for x in ours_t)))
@@ -173,6 +197,73 @@ def main():
             json.dump(result, f, indent=1)
     if args.html:
         html(result, args.html)
+    if args.site:
+        site_data(result, args)
+
+
+SINGLES_TIERS = ["Ubers", "OU", "UU", "RU", "NU"]
+DOUBLES_BANDS = [("Top", 75), ("Strong", 50), ("Fair", 25), ("Weak", 0)]
+
+
+def tier_lines(kind, t, info):
+    """the tiers, strongest first, each with the strength where it starts and official examples"""
+    off = [x for x in t if x["sid"].startswith("off:")]
+    tiers = []
+    if kind == "singles" and info.get("tier_mean"):
+        means = [(k, info["tier_mean"][k]) for k in SINGLES_TIERS if k in info["tier_mean"]]
+        cuts = [(means[i][0], (means[i][1] + means[i + 1][1]) / 2) for i in range(len(means) - 1)]
+        nu = sorted(x["strength"] for x in off if TIERS_BY_KIND.get(kind, {}).get(x["sid"]) == means[-1][0])
+        cuts.append((means[-1][0], float(np.percentile(nu, 25)) if nu else -9))
+        cuts.append(("Below NU", -99))
+        tiers = [{"tier": name, "from": round(lo, 3)} for name, lo in cuts]
+    else:
+        v = [x["strength"] for x in off]
+        tiers = [{"tier": name, "from": round(float(np.percentile(v, q)), 3) if q else -99} for name, q in DOUBLES_BANDS]
+    for i, tr in enumerate(tiers):                      # official examples, strongest first, for the row's note
+        hi = tiers[i - 1]["from"] if i else 99
+        ex = [x for x in off if tr["from"] <= x["strength"] < hi]
+        tr["official"] = [NAMES.get(x["sid"], x["sid"]) for x in ex[:6]]
+        tr["official_n"] = len(ex)
+    return tiers
+
+
+def site_data(result, args):
+    """site/battle_balance.json for the website's Balance page: a tier for each of ours, read off the official Pokemon in the
+    same battles. Singles: Smogon's tiers (the line between two tiers is halfway between their official averages; below the
+    NU Pokemon's lowest quarter = "Below NU"). Doubles has no tier ladder, so bands by the official doubles Pokemon's
+    quarters (Top = stronger than three in four of them)."""
+    import datetime
+    out = {"generated": datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d"), "ai": args.ai or "", "kinds": {}}
+    bots = {}
+    for path in args.bot or []:
+        b = json.load(open(path, encoding="utf-8"))
+        bots[b["kind"]] = b
+    check = {}
+    if args.check:
+        crows = defaultdict(list)
+        for r in load(args.check):
+            crows[r["kind"]].append(r)
+        for kind, rs in crows.items():
+            ct, cinfo = table(rs, kind)
+            ctiers = tier_lines(kind, ct, cinfo)
+            check[kind] = {x["sid"]: next(tr["tier"] for tr in ctiers if x["strength"] >= tr["from"]) for x in ct}
+    for kind, res in result.items():
+        t, info = res["table"], res["info"]
+        off = [x for x in t if x["sid"].startswith("off:")]
+        ours = [x for x in t if not x["sid"].startswith("off:")]
+        tiers = tier_lines(kind, t, info)
+
+        def tier_of(v):
+            return next(tr["tier"] for tr in tiers if v >= tr["from"])
+        mons = [{"sid": x["sid"], "s": x["strength"], "se": x["se"], "fs": x["for_stats"], "b": x["battles"], "w": x["team_won"],
+                 "t": tier_of(x["strength"]), "flag": x["stats_flag"], **({"t2": check[kind][x["sid"]]} if x["sid"] in check.get(kind, {}) else {})} for x in ours]
+        bot = bots.get(kind)
+        out["kinds"][kind] = {"check_ai": args.check_ai if kind in check else None, "battles": info["battles"], "per_100_bst": round(info["per_100_bst"], 3), "tier_rho": info.get("tier_rho"),
+                              "official_n": len(off), "tiers": tiers, "mons": mons,
+                              "bot": [{"sid": p["sid"], "share": p["share"]} for p in (bot or {}).get("picks", [])[:16]] if bot else []}
+    with open(args.site, "w", encoding="utf-8") as f:
+        json.dump(out, f, ensure_ascii=False, separators=(",", ":"))
+    print("site data ->", args.site)
 
 
 def html(result, path):

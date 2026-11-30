@@ -5,6 +5,10 @@
 // name. Each turn: the attack that takes the biggest share of the foe's HP (a knock-out counts extra; spread moves hit
 // both foes and an ally is not hit on purpose), status and setup moves when they make sense, and switching out of a
 // clearly lost match-up. Singles and doubles.
+// v2 (30 Nov 2026 night, Arvind: "vi må også gjøre dette mye bedre med balanse simuleringene"): speed is read through Trick
+// Room; an attack that would not happen because the foe moves first and knocks it out is worth little (priority still is);
+// a boosting move only when the boost makes it knock out sooner and it survives the turns it costs; Explosion, recharge and
+// charge moves are not picked as if they were free; powder moves skip Grass. v1 is kept in ai_v1.js for the A/B test.
 const {PRNG} = require("pokemon-showdown");
 
 const ABSORB = {waterabsorb: "Water", stormdrain: "Water", dryskin: "Water", voltabsorb: "Electric", lightningrod: "Electric", motordrive: "Electric",
@@ -44,6 +48,21 @@ function damageShare(battle, attacker, target, moveId) {
   return Math.min(1.5, dmg * hits / Math.max(1, target.hp)) * acc;
 }
 
+// does a act before b this turn (speed, read through Trick Room; a tie counts as no)
+function outspeeds(battle, a, b) {
+  const x = a.getStat("spe"), y = b.getStat("spe");
+  return battle.field.pseudoWeather.trickroom ? x < y : x > y;
+}
+// what a move costs beyond its damage: Explosion faints the user, Hyper Beam loses the next turn, Solar Beam waits a turn
+function movePenalty(battle, me, move, share) {
+  let k = 1;
+  if (move.selfdestruct) k *= share >= 1 || me.hp / me.maxhp < 0.3 ? 0.9 : 0.35;
+  if (move.self && move.self.volatileStatus === "mustrecharge") k *= share >= 1 ? 1 : 0.7;
+  if (move.flags && move.flags.charge && me.item !== "powerherb"
+      && !(["sunnyday", "desolateland"].includes(battle.field.weather) && ["solarbeam", "solarblade"].includes(move.id))) k *= 0.5;
+  return k;
+}
+
 function bestShare(battle, attacker, target) {
   let best = 0;
   for (const s of attacker.moveSlots) best = Math.max(best, damageShare(battle, attacker, target, s.id));
@@ -54,7 +73,7 @@ function bestShare(battle, attacker, target) {
 function matchup(battle, mine, foe) {
   if (!foe || foe.fainted) return 0;
   const give = bestShare(battle, mine, foe), take = bestShare(battle, foe, mine);
-  const faster = mine.getStat("spe") >= foe.getStat("spe");
+  const faster = !outspeeds(battle, foe, mine);
   return (faster ? 1.15 : 1) * give - (faster ? 1 : 1.15) * take;
 }
 
@@ -64,8 +83,21 @@ function statusScore(battle, me, move, foes, side, doubles) {
   const danger = Math.max(0, ...foes.map(f => bestShare(battle, f, me)));
   if (move.id === "protect" || move.id === "detect" || move.stallingMove) return doubles ? 0.18 : 0.04;
   if (move.boosts && move.target === "self" && Object.values(move.boosts).some(v => v > 0)) {
-    const already = Object.entries(move.boosts).some(([k, v]) => v > 0 && me.boosts[k] >= 2);
-    return !already && hpShare > 0.6 && danger < 0.45 ? 0.62 : 0.05;
+    // worth it when the boost makes it knock out sooner (or outspeed) and it lives through the turn it spends
+    const key = me.storedStats.atk >= me.storedStats.spa ? "atk" : "spa", up = move.boosts[key] || 0, spUp = move.boosts.spe || 0;
+    const cur = Math.max(0, me.boosts[key]);
+    if (cur >= 4 || danger >= 0.5 || hpShare < 0.5) return 0.04;
+    const now = Math.max(0, ...foes.map(f => bestShare(battle, me, f)));
+    if (now >= 1) return 0.08;                                       // it already knocks out: just attack
+    if (up > 0 || spUp > 0) {
+      const after = now * (2 + cur + up) / (2 + cur);
+      const tNow = Math.ceil(1 / Math.max(now, 0.02)), tAfter = 1 + Math.ceil(1 / Math.max(after, 0.02));
+      const getsFaster = spUp > 0 && foes.some(f => outspeeds(battle, f, me)) && !battle.field.pseudoWeather.trickroom;
+      if (tAfter < tNow || (getsFaster && danger < 0.34)) return 0.95;
+      return tAfter === tNow && danger < 0.3 ? 0.5 : 0.08;
+    }
+    const already = Object.entries(move.boosts).some(([k, v]) => v > 0 && me.boosts[k] >= 2);   // defence boosts
+    return !already && hpShare > 0.6 && danger < 0.4 ? 0.45 : 0.05;
   }
   if (move.heal || ["rest", "wish", "strengthsap", "painsplit", "roost", "recover", "slackoff", "softboiled", "synthesis", "moonlight", "morningsun", "shoreup"].includes(move.id))
     return hpShare < 0.5 ? 0.7 : hpShare < 0.7 ? 0.25 : 0.02;
@@ -79,6 +111,7 @@ function statusScore(battle, me, move, foes, side, doubles) {
     const slow = side.active.filter(p => p && !p.fainted).every(p => foes.every(f => p.getStat("spe") < f.getStat("spe")));
     return !battle.field.pseudoWeather.trickroom && slow ? 0.6 : 0.02;
   }
+  if (move.flags && move.flags.powder && target && (target.hasType("Grass") || target.getAbility().id === "overcoat")) return 0;
   if (move.status && target && !target.status) {
     if (!target.runStatusImmunity(move.status) || (move.status === "par" && target.hasType("Electric")) || (move.id === "willowisp" && target.hasType("Fire"))) return 0;
     if (move.status === "slp") return 0.6;
@@ -110,7 +143,10 @@ function bestMove(battle, side, slot, reqActive, doubles, rng, planned) {
     if (move.id === "fakeout" && me.activeMoveActions > 0) return;
     if (FAILS_UNLESS[move.id] && !FAILS_UNLESS[move.id](me, foes, side)) return;
     const prio = move.priority > 0;
-    const value = (f, share) => share >= 1 ? 1 + (prio && f.getStat("spe") > me.getStat("spe") ? 0.6 : 0.3) : share;
+    // a foe that moves first and knocks this Pokemon out stops the attack (unless it has priority)
+    const doomed = f => !prio && outspeeds(battle, f, me) && bestShare(battle, f, me) >= 1;
+    const value = (f, share) => (doomed(f) ? 0.25 : 1) * movePenalty(battle, me, move, share)
+      * (share >= 1 ? 1 + (prio && outspeeds(battle, f, me) ? 0.6 : 0.3) : share);
     if (!doubles) {
       const f = foes[0];
       let v = value(f, damageShare(battle, me, f, m.id));
@@ -123,7 +159,8 @@ function bestMove(battle, side, slot, reqActive, doubles, rng, planned) {
         if (!f || f.fainted) return;
         // what the partner already does to this foe this turn: no overkill, finishing it off counts as a knock-out
         const left = Math.max(0, 1 - (planned[j] || 0)), share = damageShare(battle, me, f, m.id);
-        let v = left <= 0 ? 0.05 * share : share >= left ? 1 + (prio && f.getStat("spe") > me.getStat("spe") ? 0.6 : 0.3) : share;
+        let v = left <= 0 ? 0.05 * share : share >= left ? 1 + (prio && outspeeds(battle, f, me) ? 0.6 : 0.3) : share;
+        v *= movePenalty(battle, me, move, share);
         if (move.id === "fakeout") v += 0.4;
         consider(v, j + 1, share);
       });

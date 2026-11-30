@@ -4,7 +4,7 @@
 // as run.js); the best teams are kept, changed a little (one Pokemon or set swapped, often for a partner that fits a member:
 // a Trick Room setter for a Trick Room attacker, a rain setter for Swift Swim ...) and mixed. Many searches run side by side
 // from different random starts, so the result is a set of strong, different teams - and how often each Pokemon ends up in them.
-//   node scripts/sim/teambuild.js POOLS.json singles|doubles OUT.json [SEARCHES] [GENERATIONS] [WORKERS]
+//   node scripts/sim/teambuild.js POOLS.json singles|doubles OUT.json [SEARCHES] [GENERATIONS] [WORKERS]   (env SIGMA_AI = AI file, default ./ai.js)
 const {Worker, isMainThread, parentPort, workerData} = require("worker_threads");
 const fs = require("fs"), os = require("os");
 
@@ -54,7 +54,7 @@ if (isMainThread) {
   }
 } else {
   const {Battle} = require("pokemon-showdown");
-  const {decide} = require("./ai.js");
+  const {decide} = require(process.env.SIGMA_AI ? require("path").resolve(process.env.SIGMA_AI) : "./ai.js");
   const pools = JSON.parse(fs.readFileSync(workerData.poolsFile, "utf8"))[workerData.kind];
   const format = workerData.kind === "doubles" ? "gen9sigmaorigindoubles" : "gen9sigmaoriginsingles";
   let s = workerData.seed >>> 0;

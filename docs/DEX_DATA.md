@@ -278,6 +278,40 @@ Our trainers' to-do list sits next to **Welcome back** (with a name in NAME): fo
 claimed, NPC you made and Pokemon you designed, the steps still open (name, battle sprite, map figure,
 VS picture, back + throw, story team; type, stats, ability, moves, the four DS sprites). A tap opens it.
 
+### Battle test (balance simulations, MORE > Balance)
+
+The top box of the Balance page (30 Nov 2026) shows where each of our Pokemon lands in battle, read off official
+Pokemon in the same battles. How it is made (all on the Legion, `D:\sigma-sim`, Pokemon Showdown 0.11.11 from npm):
+
+1. `python scripts/sim_export.py OUT` - our dex as a Showdown mod ("sigma": species, Origin's move changes, our moves
+   in `scripts/sim/mod/moves.js`, our abilities in `abilities.js`; 8 abilities without a description do nothing) and
+   `pools.json` (each of ours with its 1-3 predicted sets from `site/sets.json`). `python scripts/sim_official.py OUT`
+   adds 300 official Pokemon with Smogon's Gen 9 sets per tier (Ubers, OU, UU, RU, NU) and 98 doubles ones (Doubles
+   OU, VGC), made legal for Origin (`pools_all.json`). **Export again after dex changes**: removed Pokemon (Eclipsox,
+   Laxis, Praxis ...) otherwise stay in the battles.
+2. `node scripts/sim/setup.js OUT node_modules/pokemon-showdown` installs the mod and two formats (Gen 9 rules, no Tera,
+   no Team Preview; singles level 100, doubles level 50).
+3. `node scripts/sim/run.js OUT/pools_all.json out.jsonl singles|doubles N WORKERS [AI]` - random teams of six, both
+   sides played by the AI (`ai_v1.js` heuristic: best share of HP per move with Showdown's own damage code, status and
+   setup when sensible, switching out of lost match-ups; ~250 battles/s with 16 workers).
+4. `python scripts/sim_analyze.py singles.jsonl doubles.jsonl --tiers OUT/pools_official.json --site site/battle_balance.json
+   [--bot tb_singles.json tb_doubles.json] --ai "..."` - a logistic regression of who won from who was on each team
+   gives every Pokemon a strength; "for its stats" = strength minus what its base stat total predicts. Singles tiers: the
+   line between two tiers is halfway between the official tiers' averages; Below NU = under the NU Pokemon's lowest
+   quarter. Doubles has no tier ladder: bands by the official doubles Pokemon's quarters.
+5. `node scripts/sim/teambuild.js OUT/pools.json singles|doubles tb.json` (env `SIGMA_AI`): a genetic search for the
+   teams that win most; the page shows how often each Pokemon is in its best teams.
+
+How good is it: the official Pokemon's strength follows Smogon's tier order with a rank correlation ("tier order rho",
+printed by `sim_analyze.py` and shown on the page) of 0.47 with the v1 AI. Ubers stand out clearly; OU to NU lie close,
+so a tier below Ubers is a rough guide. More battles did not raise it (0.474 at 20k, 0.471 at 60k), so the limit is
+the AI and random teams, not luck. AI changes are tested with `node scripts/sim/abtest.js POOLS kind PAIRS WORKERS NEW
+OLD` (the same team pair played twice with sides swapped); rule written before testing: a new AI replaces the old one
+only with at least 55 % there and no worse tier order. `ai.js` v2 (Trick Room speed, no credit for an attack that never
+happens, smarter setup) got 51 % singles / 49 % doubles - not adopted. `ai_look.js` v3 copies the battle for every
+choice (`Battle.fromJSON`, 0.6 ms) and plays the turn out in the engine against the foe's likely move: 54 % vs v1
+(singles only), ~12 battles/s.
+
 ### Removing a Pokemon
 
 Open the Pokemon, press **Edit**, and open **Remove this Pokemon from the dex** at the bottom. Type
