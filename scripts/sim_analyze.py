@@ -109,6 +109,7 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("files", nargs="+")
     ap.add_argument("--json")
+    ap.add_argument("--html")
     args = ap.parse_args()
     rows = load(args.files)
     kinds = defaultdict(list)
@@ -128,6 +129,46 @@ def main():
     if args.json:
         with open(args.json, "w", encoding="utf-8") as f:
             json.dump(result, f, indent=1)
+    if args.html:
+        html(result, args.html)
+
+
+def html(result, path):
+    """one page with a table per format: icon, name, BST, strength, strength for its stats, flags (Norwegian headings)"""
+    import base64
+    import dexlib
+    def icon(sid):
+        p = dexlib.ROOT / "assets" / "sprites-ds" / sid / "icon.png"
+        if not p.exists():
+            return ""
+        return '<img src="data:image/png;base64,%s" alt="">' % base64.b64encode(p.read_bytes()).decode()
+    def bar(v, lo=-1.5, hi=1.5):
+        w = max(0, min(100, (v - lo) / (hi - lo) * 100))
+        return '<span class="bar"><i style="width:%.0f%%;background:%s"></i></span>' % (w, "#c0392b" if v > 0.5 else "#2e86c1" if v < -0.5 else "#888")
+    parts = []
+    for kind, r in result.items():
+        info = r["info"]
+        rows = "".join("<tr class='%s'><td>%s</td><td>%s</td><td class=n>%s</td><td class=n>%+.2f %s</td><td class=n>%s</td><td>%s</td><td class=n>%d</td></tr>" % (
+            "hot" if x["flag"] == "too strong?" or x["stats_flag"] == "strong for its stats" else "cold" if x["flag"] or x["stats_flag"] else "",
+            icon(x["sid"]), x["name"], x["bst"] or "", x["strength"], bar(x["strength"]),
+            "" if x["for_stats"] is None else "%+.2f" % x["for_stats"],
+            {"too strong?": "for sterk?", "too weak?": "for svak?"}.get(x["flag"], "") + (" · " if x["flag"] and x["stats_flag"] else "")
+            + {"strong for its stats": "sterk for statsene", "weak for its stats": "svak for statsene"}.get(x["stats_flag"], ""),
+            x["battles"]) for x in r["table"])
+        parts.append("<h2>%s: %d kamper</h2><p>+100 BST gir %+.2f i styrke. Standardavvik %.2f.</p><table><tr><th></th><th>Pokémon</th><th>BST</th>"
+                     "<th>Styrke</th><th>For statsene</th><th>Merknad</th><th>Kamper</th></tr>%s</table>" % (
+                         "Singles (level 100)" if kind == "singles" else "Doubles (level 50)", info["battles"], info["per_100_bst"], info["sd"], rows))
+    page = """<!doctype html><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>Balanse</title>
+<style>body{font-family:system-ui,sans-serif;margin:16px;background:#fff;color:#222}table{border-collapse:collapse;width:100%%;font-size:14px}
+td,th{padding:3px 6px;border-bottom:1px solid #ddd;text-align:left}td.n{text-align:right;white-space:nowrap}tr.hot{background:#fdecea}tr.cold{background:#eaf2fb}
+img{width:32px;height:32px;object-fit:cover;object-position:top;image-rendering:pixelated}.bar{display:inline-block;width:60px;height:8px;background:#eee;vertical-align:middle}
+.bar i{display:block;height:8px}@media(prefers-color-scheme:dark){body{background:#151515;color:#ddd}tr.hot{background:#4a1f1b}tr.cold{background:#1b2f4a}td,th{border-color:#333}}</style>
+<h1>Balansetest: våre Pokémon i tilfeldige kamper</h1>
+<p>Tilfeldige lag på seks fra settene til moveset-predictoren, Origin-regler (Gen 9, ingen Tera), begge sider spilt av den samme heuristiske AI-en.
+<b>Styrke</b> = hvor mye Pokémonen øker lagets vinnersjanse (0 = gjennomsnitt, +0,4 ≈ 60 %% mot et ellers likt lag).
+<b>For statsene</b> = styrke sammenlignet med andre med samme BST. Rødt = for sterk eller sterk for statsene, blått = for svak.</p>%s""" % "".join(parts)
+    open(path, "w", encoding="utf-8").write(page)
+    print("->", path)
 
 
 if __name__ == "__main__":

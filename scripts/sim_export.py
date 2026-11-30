@@ -69,8 +69,15 @@ def main():
         changes[toid(name)] = {{"power": "basePower"}.get(k, k): v for k, v in ch.items() if k in ("power", "accuracy", "type", "category")}
     abilities = {toid(a["name"]): a["name"] for a in ((yaml.safe_load((ROOT / "data" / "custom_abilities.yaml").read_text(encoding="utf-8")) or {}).get("abilities") or [])
                  if isinstance(a, dict) and a.get("name")}
+    # abilities of ours that are not described in data/custom_abilities.yaml (Weather Switch, Smoked Up ...): in the mod they
+    # exist but do nothing, so the server accepts the teams; listed in "undescribed"
+    official = {toid(a) for a in json.loads((ROOT / "data" / "engine" / "showdown.json").read_text(encoding="utf-8"))["abilities"]}
+    undescribed = sorted({a for e in pokedex.values() for a in e["abilities"].values()
+                          if toid(a) not in official and toid(a) not in abilities and a != "No Ability"})
+    for a in undescribed:
+        abilities[toid(a)] = a
     (mod / "generated.json").write_text(json.dumps({"pokedex": pokedex, "custom_moves": custom_moves, "move_changes": changes,
-                                                    "custom_abilities": abilities}, ensure_ascii=False, indent=1), encoding="utf-8")
+                                                    "custom_abilities": abilities, "undescribed": undescribed}, ensure_ascii=False, indent=1), encoding="utf-8")
     for f in (ROOT / "scripts" / "sim" / "mod").glob("*.js"):
         shutil.copy(f, mod / f.name)
     # the sets: Showdown ids for moves, items, abilities; EVs in Showdown's keys
@@ -84,11 +91,11 @@ def main():
             if not ss:
                 continue
             pools[kind].append({"sid": sid, "species": names[sid], "sets": [
-                {"moves": s["moves"], "item": s["item"], "ability": s["ability"], "nature": s["nature"], "role": s["role"],
+                {"moves": s["moves"], "item": s["item"], "ability": s["ability"] or "No Ability", "nature": s["nature"], "role": s["role"],
                  "evs": {STAT_KEYS[k]: v for k, v in s["evs"].items()}, "chance": s["chance"]} for s in ss]})
     (out / "pools.json").write_text(json.dumps(pools, ensure_ascii=False, indent=1), encoding="utf-8")
-    print("%d species, %d custom moves, %d move changes, %d custom abilities; pools: %d singles, %d doubles -> %s" % (
-        len(pokedex), len(custom_moves), len(changes), len(abilities), len(pools["singles"]), len(pools["doubles"]), out))
+    print("%d species, %d custom moves, %d move changes, %d custom abilities (%d without a description: %s); pools: %d singles, %d doubles -> %s" % (
+        len(pokedex), len(custom_moves), len(changes), len(abilities), len(undescribed), ", ".join(undescribed), len(pools["singles"]), len(pools["doubles"]), out))
 
 
 if __name__ == "__main__":
