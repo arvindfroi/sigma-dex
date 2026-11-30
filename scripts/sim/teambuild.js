@@ -49,7 +49,7 @@ if (isMainThread) {
     const count = {};
     for (const t of elite) for (const k of t.team) { const sid = k.split("#")[0]; count[sid] = (count[sid] || 0) + 1; }
     const picks = Object.entries(count).sort((a, b) => b[1] - a[1]).map(([sid, n]) => ({sid, teams: n, share: +(n / elite.length).toFixed(3)}));
-    fs.writeFileSync(outFile, JSON.stringify({kind, searches, generations: gens, teams: elite.slice(0, 60), picks}, null, 1));
+    fs.writeFileSync(outFile, JSON.stringify({kind, searches, generations: gens, elite_count: elite.length, teams: elite.slice(0, 60), picks}, null, 1));
     console.log("best teams -> " + outFile + "; most picked: " + picks.slice(0, 12).map(p => p.sid + " " + p.teams).join(", "));
   }
 } else {
@@ -125,5 +125,5 @@ if (isMainThread) {
     if (g % 5 === 0) parentPort.postMessage({progress: g, best: Math.max(...pop.map(p => p.f))});
   }
   pop.sort((a, b) => b.f - a.f);
-  parentPort.postMessage({id: workerData.id, elite: pop.slice(0, 5).map(p => ({fitness: p.f, team: p.t.map(([i, k]) => key(i, k)), species: p.t.map(([i]) => pools[i].species)}))});
+  parentPort.postMessage({id: workerData.id, elite: pop.slice(0, Number(process.env.ELITE_PER_SEARCH) || 5).map(p => ({fitness: p.f, team: p.t.map(([i, k]) => key(i, k)), species: p.t.map(([i]) => pools[i].species)}))});
 }
