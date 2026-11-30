@@ -152,6 +152,8 @@ main { max-width: 1400px; margin: 0 auto; padding: 6px 16px 70px; }
 .dexlist .nm { font-family: var(--display); font-size: 16px; white-space: normal; min-width: 96px; }   /* long names wrap, so Done / People / AI fit */
 .dexlist .ab { font-size: 13px; color: var(--muted); line-height: 1.25; }
 .dexlist .bst { font-family: var(--display); }
+.dexlist th.when, .dexlist td.when { white-space: nowrap; font-size: 13px; }
+.dexlist td.when .sub { display: block; font-size: 12px; }
 .dexlist .types { flex-direction: column; align-items: flex-start; gap: 3px; }   /* two types stacked: room for Done / People / AI */
 .stage img.silhouette { filter: brightness(0); opacity: .55; }
 .dexlist .stat-lo { color: var(--bad); } .dexlist .stat-hi { color: var(--good); }
@@ -1247,7 +1249,7 @@ input[type=range].shtrack::-moz-range-thumb { width: 8px; height: 20px; backgrou
         <select id="stage" aria-label="Evolution stage"><option value="">Any stage</option><option value="single">Does not evolve</option><option value="first">First stage</option><option value="middle">Middle stage</option><option value="final">Fully evolved</option></select>
         <select id="designer" aria-label="Designer"><option value="">Any designer</option></select>
         <select id="lacks" aria-label="Still missing"><option value="">Missing anything or nothing</option></select>
-        <select id="sort" aria-label="Sort by"><option value="dex">Sort: dex number</option><option value="name">Sort: name</option><option value="complete-1">Sort: most complete</option><option value="complete1">Sort: least complete</option><option value="people-1">Sort: most done by people</option><option value="claude-1">Sort: most done by AI</option><option value="bst-1">Sort: highest BST</option><option value="bst1">Sort: lowest BST</option><option value="types">Sort: type</option></select>
+        <select id="sort" aria-label="Sort by"><option value="dex">Sort: dex number</option><option value="name">Sort: name</option><option value="complete-1">Sort: most complete</option><option value="complete1">Sort: least complete</option><option value="people-1">Sort: most done by people</option><option value="claude-1">Sort: most done by AI</option><option value="bst-1">Sort: highest BST</option><option value="bst1">Sort: lowest BST</option><option value="types">Sort: type</option><option value="changed-1">Sort: last changed</option></select>
         <select id="show" aria-label="Show">
           <option value="filled">All Pokemon</option>
           <option value="todo">Needs work</option>
@@ -2446,6 +2448,7 @@ async function saveEdit(kind, id, data) {
     const body = await response.json().catch(() => ({}));
     throw new Error(body.message || "The save did not go through (" + response.status + ").");
   }
+  if (["species", "shiny", "cry"].includes(kind)) markChanged(id, kind === "species" ? "details" : kind);   // the "Changed" column
 }
 
 // A folding section of the edit form; its title shows how much of it is filled in.
@@ -9262,7 +9265,27 @@ function renderEvolutions() {
 let layout = remember.get("layout") || "list";
 let listSort = {key: "dex", dir: 1};
 const LIST_COLS = [["dex", "#"], ["name", "Name"], ["types", "Types"], ["abilities", "Abilities"], ["hidden", "Hidden"],
-  ...STATS.map(([k, label]) => [k, label.replace("Sp. Atk", "SpA").replace("Sp. Def", "SpD").replace("Attack", "Atk").replace("Defense", "Def").replace("Speed", "Spe")]), ["bst", "BST"], ["complete", "Done"]];
+  ...STATS.map(([k, label]) => [k, label.replace("Sp. Atk", "SpA").replace("Sp. Def", "SpD").replace("Attack", "Atk").replace("Defense", "Def").replace("Speed", "Spe")]), ["bst", "BST"], ["complete", "Done"], ["changed", "Changed"]];
+// When each Pokemon was last changed on the website (view species_last_changed: its page, shiny, cry, an uploaded picture, a
+// saved sprite set or a picked try), for the sortable "Changed" column (2026-11-30, Arvind: "ved siden av bst og done en kolonne
+// som man kan sortere etter sist endret på"). Loaded once with the page; a save on this page counts from then on.
+const lastChanged = new Map();      // species id -> {at (ms), editor, what}
+async function loadLastChanged() {
+  if (!DEX.web.url) return;
+  for (const r of await dbRead("species_last_changed?select=species_id,changed_at,editor,what")) {
+    const at = Date.parse(r.changed_at);
+    if (Number.isFinite(at)) lastChanged.set(r.species_id, {at, editor: r.editor, what: r.what});
+  }
+}
+function markChanged(id, what) { if (id) lastChanged.set(id, {at: Date.now(), editor: me() || null, what}); }
+const NEWEST_FIRST = ["bst", "complete", "changed"];   // these sort high to low on the first tap, like the stats
+function changedCell(s) {
+  const c = lastChanged.get(s.id);
+  if (!c) return h("td", {class: "when sub"}, "\u2014");
+  const when = new Date(c.at).toLocaleString(undefined, {day: "numeric", month: "short", year: "numeric", hour: "2-digit", minute: "2-digit"});
+  return h("td", {class: "when", title: when + (c.editor ? " by " + c.editor : "") + (c.what ? " (" + c.what + ")" : "")}, ago(c.at).replace(" ago", ""),
+    c.editor ? h("span", {class: "sub"}, c.editor) : null);
+}
 function listValue(s, key) {
   const d = s.data, st = d.base_stats || {}, ab = d.abilities || {};
   if (key === "dex") return d.dex;
@@ -9272,6 +9295,7 @@ function listValue(s, key) {
   if (key === "hidden") return String(ab.hidden || "~").toLowerCase();
   if (key === "bst") return s.bst ?? -1;
   if (key === "complete") return s.complete;
+  if (key === "changed") return (lastChanged.get(s.id) || {}).at ?? -1;
   if (key === "people") return s.byPeople;
   if (key === "claude") return s.byClaude;
   return Number.isInteger(st[key]) ? st[key] : -1;
@@ -9286,9 +9310,9 @@ function doneBar(s) {
 function renderList(list) {
   const {key, dir} = listSort;
   list = list.slice().sort((a, b) => { const x = listValue(a, key), y = listValue(b, key); return (x > y ? 1 : x < y ? -1 : a.data.dex - b.data.dex) * dir; });
-  const head = h("tr", {}, h("th", {}, ""), LIST_COLS.map(([k, label]) => h("th", {class: STATS.some(([sk]) => sk === k) || ["bst", "complete"].includes(k) ? "num" : null,
+  const head = h("tr", {}, h("th", {}, ""), LIST_COLS.map(([k, label]) => h("th", {class: STATS.some(([sk]) => sk === k) || ["bst", "complete"].includes(k) ? "num" : k === "changed" ? "when" : null,
     "aria-sort": key === k ? (dir > 0 ? "ascending" : "descending") : null, title: "Sort by " + label,
-    onclick: () => { listSort = key === k ? {key: k, dir: -dir} : {key: k, dir: STATS.some(([sk]) => sk === k) || ["bst", "complete"].includes(k) ? -1 : 1}; document.getElementById("sort").value = ""; render(); }},
+    onclick: () => { listSort = key === k ? {key: k, dir: -dir} : {key: k, dir: STATS.some(([sk]) => sk === k) || NEWEST_FIRST.includes(k) ? -1 : 1}; document.getElementById("sort").value = ""; render(); }},
     label + (key === k ? (dir > 0 ? " \u25b4" : " \u25be") : ""))));
   const stat = v => h("td", {class: "num" + (v >= 0 && v < 50 ? " stat-lo" : v >= 110 ? " stat-hi" : "")}, v >= 0 ? String(v) : "\u2014");
   const rows = list.map(s => {
@@ -9301,7 +9325,7 @@ function renderList(list) {
       h("td", {class: "ab"}, [ab.primary, ab.secondary].filter(filled).join(" / ") || "\u2014"),
       h("td", {class: "ab"}, ab.hidden || "\u2014"),
       STATS.map(([k]) => stat(listValue(s, k))), h("td", {class: "num bst"}, s.bst !== null ? String(s.bst) : "\u2014"),
-      h("td", {class: "num"}, doneBar(s)));
+      h("td", {class: "num"}, doneBar(s)), changedCell(s));
   });
   const grid = document.getElementById("grid");
   grid.append(h("div", {class: "scroll", style: "grid-column:1/-1"}, h("table", {class: "dexlist"}, h("thead", {}, head), h("tbody", {}, rows))));
@@ -9856,6 +9880,7 @@ render();
 if (location.hash && byId.has(location.hash.slice(1))) openDetail(byId.get(location.hash.slice(1)));
 else if (location.hash && formOf(location.hash.slice(1))) { const f = formOf(location.hash.slice(1)); openForm(f.base, f.index, "info"); }
 loadRecentEdits();
+loadLastChanged().then(() => { if (!document.getElementById("dialog").open) render(); }).catch(() => {});
 if (DEX.web.url) loadLost().then(renderNav).catch(() => {});
 trayLoad();
 loadApprovedSprites();
