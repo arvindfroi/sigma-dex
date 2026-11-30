@@ -2126,6 +2126,7 @@ static const struct LevelUpMove sPhantailLevelUpLearnset[] = {
 };
 
 static const struct LevelUpMove sOraclawLevelUpLearnset[] = {
+    LEVEL_UP_MOVE( 0, MOVE_AIR_SLASH),
     LEVEL_UP_MOVE( 1, MOVE_CHARM),
     LEVEL_UP_MOVE( 1, MOVE_CONFUSION),
     LEVEL_UP_MOVE( 1, MOVE_COPYCAT),
@@ -2146,6 +2147,7 @@ static const struct LevelUpMove sOraclawLevelUpLearnset[] = {
     LEVEL_UP_MOVE(33, MOVE_PSYSHOCK),
     LEVEL_UP_MOVE(35, MOVE_AIR_SLASH),
     LEVEL_UP_MOVE(36, MOVE_REFLECT),
+    LEVEL_UP_MOVE(38, MOVE_STORED_POWER),
     LEVEL_UP_MOVE(42, MOVE_WING_ATTACK),
     LEVEL_UP_MOVE(43, MOVE_CALM_MIND),
     LEVEL_UP_MOVE(44, MOVE_PSYCHIC),

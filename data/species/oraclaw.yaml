@@ -66,6 +66,7 @@ forms: []
 learnset:
   # e.g. [{level: 1, move: Tackle}, {level: 7, move: Vine Whip}]; level 0 = learned when evolving into this Pokemon
   level_up:
+    - {level: 0, move: Air Slash}
     - {level: 1, move: Charm}
     - {level: 1, move: Confusion}
     - {level: 1, move: Copycat}
@@ -86,6 +87,7 @@ learnset:
     - {level: 33, move: Psyshock}
     - {level: 35, move: Air Slash}
     - {level: 36, move: Reflect}
+    - {level: 38, move: Stored Power}
     - {level: 42, move: Wing Attack}
     - {level: 43, move: Calm Mind}
     - {level: 44, move: Psychic}
@@ -104,7 +106,7 @@ learnset:
           Psychic Terrain, Expanding Force, Dual Wingbeat, Fly]
   # moves a move tutor can teach it
   tutor: [Air Slash, Body Slam, Dazzling Gleam, Heat Wave, Hurricane, Icy Wind, Sky Attack,
-          Zen Headbutt, Charm, Defog, Psychic Noise]
+          Zen Headbutt, Charm, Defog, Psychic Noise, Teleport]
   egg: []                # only needed for the first stage of an evolution line
 
 # --- Where it is found ---

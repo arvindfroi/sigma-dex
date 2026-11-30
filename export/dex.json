@@ -28588,13 +28588,13 @@
       "base_stats": {
         "hp": 40,
         "attack": 35,
-        "defense": 50,
-        "sp_attack": 70,
-        "sp_defense": 65,
-        "speed": 40
+        "defense": 60,
+        "sp_attack": 65,
+        "sp_defense": 70,
+        "speed": 30
       },
       "ev_yield": {
-        "sp_attack": 1
+        "sp_defense": 1
       },
       "catch_rate": 190,
       "base_exp": 71,
@@ -28859,6 +28859,10 @@
       "learnset": {
         "level_up": [
           {
+            "level": 0,
+            "move": "Air Slash"
+          },
+          {
             "level": 1,
             "move": "Charm"
           },
@@ -28937,6 +28941,10 @@
           {
             "level": 36,
             "move": "Reflect"
+          },
+          {
+            "level": 38,
+            "move": "Stored Power"
           },
           {
             "level": 42,
@@ -29031,7 +29039,8 @@
           "Zen Headbutt",
           "Charm",
           "Defog",
-          "Psychic Noise"
+          "Psychic Noise",
+          "Teleport"
         ],
         "egg": []
       },

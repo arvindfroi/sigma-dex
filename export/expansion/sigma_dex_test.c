@@ -2341,19 +2341,19 @@ TEST("Sigma dex: Oraclaw has the data from its species file")
     EXPECT_EQ(info->types[0], TYPE_PSYCHIC);
     EXPECT_EQ(info->types[1], TYPE_FLYING);
     EXPECT_EQ(info->abilities[0], ABILITY_ANTICIPATION);
-    EXPECT_EQ(info->levelUpLearnset[0].move, MOVE_CHARM);
+    EXPECT_EQ(info->levelUpLearnset[0].move, MOVE_AIR_SLASH);
     EXPECT_EQ(GetSpeciesName(SPECIES_ORACLAW)[0], CHAR_O);
 }
 
 SINGLE_BATTLE_TEST("Sigma dex: Oraclaw can use its first move in battle")
 {
     GIVEN {
-        PLAYER(SPECIES_ORACLAW) { Moves(MOVE_CHARM); }
+        PLAYER(SPECIES_ORACLAW) { Moves(MOVE_AIR_SLASH); }
         OPPONENT(SPECIES_WOBBUFFET);
     } WHEN {
-        TURN { MOVE(player, MOVE_CHARM); }
+        TURN { MOVE(player, MOVE_AIR_SLASH); }
     } SCENE {
-        ANIMATION(ANIM_TYPE_MOVE, MOVE_CHARM, player);
+        ANIMATION(ANIM_TYPE_MOVE, MOVE_AIR_SLASH, player);
     }
 }
 

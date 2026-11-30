@@ -4145,6 +4145,7 @@ static const u16 sOraclawTeachableLearnset[] = {
     MOVE_CHARM,
     MOVE_DEFOG,
     MOVE_PSYCHIC_NOISE,
+    MOVE_TELEPORT,
     MOVE_UNAVAILABLE,
 };
 
