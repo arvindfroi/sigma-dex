@@ -672,7 +672,11 @@ stages of the dex that best fill its holes. Points for taking what the team is w
 hitting the types it hits for little (with its first suggested set's moves), answering the Pokemon in **No answer
 to**, setting Trick Room for slow-on-purpose members, bringing the weather a member's ability needs or using the
 team's weather, and a little for BST (capped at 600 so legendaries do not take every place). **Add** puts it in
-the first empty slot with its first suggested set (Singles/Doubles as chosen in the set suggestions).
+the first empty slot with its first suggested set (Singles/Doubles as chosen in the set suggestions). Since 1 Dec it also has rules
+(**only one type** = monotype, **no legendary or mythical**), ranks by the battle test's strength (site/battle_balance.json)
+instead of BST once that has loaded, and **FILL THE TEAM** / **BUILD ONE FOR ME**: adds the best fit, works the list out
+again with it in the team, until six; members without moves get their suggested set; a teammate's item makes way for
+the next most used one. Pokemon with no suggested set rank lower. Everything can be changed afterwards.
 
 ### Where the facts come from
 

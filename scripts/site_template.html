@@ -517,6 +517,7 @@ canvas.pcbox { width: 360px; max-width: 100%; image-rendering: pixelated; border
 .threats { display: flex; flex-wrap: wrap; gap: 6px; }
 .threat { display: flex; align-items: center; gap: 6px; padding: 2px 8px 2px 2px; min-height: 0; background: var(--panel); border: 2px solid var(--line); color: var(--ink); }
 .threat img { width: 32px; height: 32px; object-fit: cover; object-position: top; }
+.fitrules { display: flex; flex-wrap: wrap; gap: 8px 12px; align-items: center; margin: 0 0 8px; }
 .fits { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 6px; }
 .fit { display: flex; align-items: center; gap: 8px; padding: 4px 8px 4px 4px; background: var(--panel); border: 2px solid var(--line); border-radius: 8px; }
 .fit img { width: 32px; height: 32px; object-fit: cover; object-position: top; flex: none; }
@@ -8018,7 +8019,7 @@ function npcSection(test, withCreate) {
 // site/battle_balance.json (scripts/sim_analyze.py --site) from the balance simulations: random teams of our Pokemon and
 // official ones with Smogon's sets, in Origin's rules, played by the battle AI. Each of ours gets the tier where it lands
 // next to the official Pokemon; "for its stats" is how much stronger or weaker it plays than its base stat total says.
-let BATTLE = null, battleKind = remember.get("battle-kind") === "doubles" ? "doubles" : "singles", battleAll = remember.get("battle-all") === "1";
+let BATTLE = null, battleKind = remember.get("battle-kind") === "doubles" ? "doubles" : "singles", battleAll = remember.get("battle-all") === "1", battleMode = remember.get("battle-mode") || "";
 const TIER_LOOK = {Ubers: "#b0405a", OU: "#6f55c4", UU: "#3f6fcc", RU: "#2f8a7a", NU: "#5f8a2f", "Below NU": "#8a8076",
   Top: "#b0405a", Strong: "#6f55c4", Fair: "#3f6fcc", Weak: "#8a8076"};
 const TIER_SAY = {Ubers: "plays like the strongest official Pokémon (Smogon's Ubers)", OU: "plays like Smogon's OU, the main competitive tier",
@@ -8043,14 +8044,35 @@ function battleBox() {
     onchange: ev => { battleAll = ev.target.checked; remember.set("battle-all", battleAll ? "1" : ""); render(); }}), " earlier stages too");
   const chip = (m, extra) => {
     const s = byId.get(m.sid), ic = (DEX.ds_sprites[m.sid] || {}).icon;
-    return h("button", {type: "button", class: "bmon", title: s.data.name + " · strength " + sign(m.s) + " (±" + (1.96 * m.se).toFixed(2) + ") · its team won " + Math.round(100 * m.w) + " % of " + m.b.toLocaleString() + " battles" + (m.fs !== null ? " · for its stats " + sign(m.fs) : ""), onclick: () => openDetail(s)},
+    return h("button", {type: "button", class: "bmon", title: s.data.name + " · strength " + sign(m.s) + " (±" + (1.96 * m.se).toFixed(2) + ") · its team won " + Math.round(100 * m.w) + " % of " + m.b.toLocaleString() + " battles" + (m.fs !== null ? " · for its stats " + sign(m.fs) : "") + (m.use ? " · in " + Math.round(100 * m.use) + " % of the strong teams of its tier" : ""), onclick: () => openDetail(s)},
       ic ? h("img", {class: "px", src: ic, alt: ""}) : h("span", {class: "letter"}, s.data.name[0]), h("span", {class: "nm"}, s.data.name), extra || null);
   };
   // legendaries belong at the top; anyone else up there is the first thing to look at
   const legs = new Set([...(DEX.legendaries || {}).legendary || [], ...(DEX.legendaries || {}).mythical || []]);
-  const topTier = K.tiers[0] && K.tiers[0].tier;
-  const rows = K.tiers.map(tr => {
-    const mons = live.filter(m => m.t === tr.tier).sort((a, b) => b.s - a.s);
+  // two ways to tier (1 Dec 2026): random battles, or like Smogon (usage in the team-building bot's best teams, the tier
+  // above banned). The page starts with the one whose official Pokemon land closer to their real Smogon tier.
+  const M = K.meta && K.meta.stages && K.meta.stages.length ? K.meta : null;
+  const metaWins = M && M.rho !== null && K.tier_rho !== null && M.rho > K.tier_rho;
+  const useMeta = M && (battleMode === "meta" || (battleMode !== "random" && metaWins));
+  const modeSel = M ? h("div", {class: "filters setfmt", style: "display:inline-flex;margin-left:8px;vertical-align:middle"},
+    [["meta", "Strong teams"], ["random", "Random battles"]].map(([k, label]) => h("button", {type: "button", "aria-pressed": String(useMeta ? k === "meta" : k === "random"),
+      title: k === "meta" ? "Like Smogon: how often it is in the best teams, with the tier above banned" : "How much it adds to winning in random teams",
+      onclick: () => { battleMode = k; remember.set("battle-mode", k); render(); }}, label))) : null;
+  const byTier = {};
+  if (useMeta) {
+    const inMeta = new Map();
+    for (const st of M.stages) for (const x of st.members) inMeta.set(x.sid, {tier: st.tier, share: x.share});
+    const below = battleKind === "doubles" ? "Below" : "Below NU";
+    for (const m of live) { const t = inMeta.get(m.sid); byTier[t ? t.tier : below] = (byTier[t ? t.tier : below] || []).concat([Object.assign({}, m, {use: t ? t.share : 0})]); }
+    var tierRowsSrc = M.stages.map(st => ({tier: st.tier, official: st.members.filter(x => x.sid.startsWith("off:")).sort((a, b) => b.share - a.share).map(x => x.name || x.sid.slice(4)),
+      official_n: st.members.filter(x => x.sid.startsWith("off:")).length})).concat([{tier: below, official: [], official_n: 0}]);
+  } else {
+    for (const m of live) byTier[m.t] = (byTier[m.t] || []).concat([m]);
+    var tierRowsSrc = K.tiers;
+  }
+  const topTier = tierRowsSrc[0] && tierRowsSrc[0].tier;
+  const rows = tierRowsSrc.map(tr => {
+    const mons = (byTier[tr.tier] || []).sort((a, b) => (b.use || 0) - (a.use || 0) || b.s - a.s);
     const odd = tr.tier === topTier ? mons.filter(m => !legs.has(m.sid)).length : 0;
     return h("div", {class: "tierrow", style: "--tier:" + (TIER_LOOK[tr.tier] || "var(--pri)")},
       h("div", {class: "tiername", title: TIER_SAY[tr.tier] || ""}, h("b", {}, tr.tier), h("span", {}, mons.length + " of ours")),
@@ -8058,8 +8080,13 @@ function battleBox() {
           ? chip(m, legs.has(m.sid) ? h("span", {class: "legmark", title: "Legendary or mythical: it is meant to be up here"}, "★") : h("span", {class: "oddmark", title: "Not legendary, but plays at the level of the strongest official Pokémon"}, "!"))
           : chip(m)) : h("span", {class: "sub"}, "none of ours"),
         odd ? h("div", {class: "tierref", style: "color:var(--warn)"}, "! = not legendary but up here with the strongest (" + odd + "). ★ = legendary or mythical.") : null,
-        tr.official && tr.official.length ? h("div", {class: "tierref"}, "Official Pokémon at this level: " + tr.official.slice(0, 5).join(", ") + (tr.official_n > 5 ? " and " + (tr.official_n - 5) + " more" : "")) : null));
+        tr.official && tr.official.length ? h("div", {class: "tierref"}, (useMeta ? "Official Pokémon in this tier here: " : "Official Pokémon at this level: ") + tr.official.slice(0, 5).join(", ") + (tr.official_n > 5 ? " and " + (tr.official_n - 5) + " more" : "")) : null));
   });
+  const intro = useMeta
+    ? "Like Smogon makes its tiers: the team-building bot builds the teams that win most (" + M.searches + " searches, every battle played by the AI) from all of ours and " + K.official_n +
+      " official Pokémon. Whoever is in at least " + Math.round(1000 * M.share) / 10 + " % of the best teams is the top tier; then those are banned and the bot builds again for the next tier, and so on. Tap one to open it."
+    : K.battles.toLocaleString() + " simulated " + battleKind + " battles between random teams of our " + live.length + " Pokémon and " + K.official_n +
+      " official ones with Smogon's sets, in Origin's rules (" + (battleKind === "doubles" ? "level 50" : "level 100") + "). Each of ours lands in the tier of the official Pokémon that did as well. Tap one to open it; point at it for its numbers.";
   const withStats = live.filter(m => m.fs !== null);
   const strong = withStats.slice().sort((a, b) => b.fs - a.fs).slice(0, 8), weak = withStats.slice().sort((a, b) => a.fs - b.fs).slice(0, 8);
   const top = Math.max(0.01, ...withStats.map(m => Math.abs(m.fs)));
@@ -8069,9 +8096,8 @@ function battleBox() {
   const bot = (K.bot || []).filter(p => byId.has(p.sid) || p.sid.startsWith("off:"));
   const botMax = Math.max(0.01, ...bot.map(p => p.share));
   return h("section", {class: "balbox simbox"},
-    h("h2", {}, "Battle test", pick, allBox),
-    h("p", {class: "sub", style: "margin-top:0"}, K.battles.toLocaleString() + " simulated " + battleKind + " battles between random teams of our " + live.length + " Pokémon and " + K.official_n +
-      " official ones with Smogon's sets, in Origin's rules (" + (battleKind === "doubles" ? "level 50" : "level 100") + "). Each of ours lands in the tier of the official Pokémon that did as well. Tap one to open it; point at it for its numbers."),
+    h("h2", {}, "Battle test", pick, modeSel, allBox),
+    h("p", {class: "sub", style: "margin-top:0"}, intro),
     h("div", {class: "tierlist"}, rows),
     h("div", {class: "fscols"},
       h("div", {}, h("h3", {}, "Strong for its stats"), h("p", {class: "sub"}, "Wins more than its base stat total says: its moves, ability or typing carry it. Check these first if something feels too good."), strong.map(statRow)),
@@ -8088,6 +8114,8 @@ function battleBox() {
         Math.round(live.reduce((a, m) => a + m.b, 0) / Math.max(1, live.length)).toLocaleString() + " battles, so the numbers are steady to about ±" + (1.96 * (live.reduce((a, m) => a + m.se, 0) / Math.max(1, live.length))).toFixed(2) + "."),
       K.tier_rho !== null && K.tier_rho !== undefined ? h("p", {}, "Check against the real world: the official Pokémon's strength here follows Smogon's tier order with a rank correlation of " + K.tier_rho.toFixed(2) +
         " (1 = exactly Smogon's order). The battle AI is a program, not a strong player: it plays every Pokémon the same way, so Pokémon that need clever play (Trick Room, setup, pivoting) can look a bit weaker than they are.") : null,
+      M ? h("p", {}, "Strong-team tiers vs random battles: the official Pokémon land in their real Smogon tier with a rank correlation of " + (M.rho === null ? "?" : M.rho.toFixed(2)) +
+        " with strong teams and " + (K.tier_rho === null ? "?" : K.tier_rho.toFixed(2)) + " with random battles; the page opens with the closer one" + (metaWins ? " (strong teams)" : " (random battles)") + ".") : null,
       h("p", {}, "+100 base stat total = " + sign(K.per_100_bst) + " strength. Made " + (BATTLE.generated || "") + (BATTLE.ai ? " with " + BATTLE.ai : "") + "; scripts/sim_analyze.py.")));
 }
 
@@ -9423,19 +9451,29 @@ const WEATHER_SET = {drizzle: "rain", primordialsea: "rain", drought: "sun", des
 const WEATHER_USE = {swiftswim: "rain", raindish: "rain", hydration: "rain", dryskin: "rain", chlorophyll: "sun", solarpower: "sun", leafguard: "sun",
   flowergift: "sun", protosynthesis: "sun", sandrush: "sand", sandforce: "sand", sandveil: "sand", slushrush: "snow", icebody: "snow", snowcloak: "snow"};
 const slowOnPurpose = m => Number((m.ivs || {}).speed) === 0 || ["Brave", "Quiet", "Relaxed", "Sassy"].includes(m.nature);
-function teamHelper(team, redraw) {
+// the battle test's strength of each Pokemon (site/battle_balance.json), for the helper's ranking; BST until it has loaded
+function battleStrength(sid) {
+  if (!BATTLE) { if (!battleStrength.asked) { battleStrength.asked = true; fetch("battle_balance.json", {cache: "no-cache"}).then(r => r.ok ? r.json() : {kinds: {}}).catch(() => ({kinds: {}})).then(j => { BATTLE = j; if (view === "teams") renderTeams(); }); } return null; }
+  const K = (BATTLE.kinds || {})[setFormat === "doubles" ? "doubles" : "singles"];
+  if (!K) return null;
+  if (!K._by) K._by = new Map(K.mons.map(m => [m.sid, m.s]));
+  return K._by.has(sid) ? K._by.get(sid) : null;
+}
+// every last stage the team could take next, best first, within the team's rules (one type, no legendary or mythical)
+function fitRows(team) {
+  const rules = team.rules || {};
   const mons = team.mons.filter(m => monTypes(m).length);
-  if (!mons.length || team.mons.filter(m => m.species).length >= 6) return null;
-  loadSets(redraw);                   // its suggested set goes in with it; the list works before the sets have loaded
   const attacks = teamAttacks(mons), teamIds = new Set(mons.map(m => (speciesByName(m.species) || {}).id));
   const hot = DEX.types.filter(t => { const xs = mons.map(m => defMult(t, monTypes(m), m.ability)); return xs.filter(x => x > 1).length > xs.filter(x => x < 1).length; });
   const noSuper = attacks.length ? DEX.types.filter(t => !attacks.some(a => moveMult(a.i, a.mv, a.m.ability, [t], "") > 1)) : [];
   const threats = teamThreats(mons, attacks);
   const wantTR = mons.some(slowOnPurpose) && !mons.some(m => m.moves.some(mv => norm(mv) === "trickroom"));
   const needs = new Set(mons.map(m => WEATHER_USE[norm(m.ability)]).filter(Boolean)), gives = new Set(mons.map(m => WEATHER_SET[norm(m.ability)]).filter(Boolean));
-  const rows = lastStages(teamIds).map(x => {
+  const legs = new Set([...(DEX.legendaries || {}).legendary || [], ...(DEX.legendaries || {}).mythical || []]);
+  return lastStages(teamIds).filter(x => (!rules.type || x.data.types.includes(rules.type)) && !(rules.noLegend && legs.has(x.id))).map(x => {
     const types = x.data.types, ab = x.data.abilities || {}, abs = [ab.primary, ab.secondary, ab.hidden].filter(filled), xab = abs[0] || "";
-    let score = (Math.min(x.bst, 600) - 450) / 60;
+    const st = battleStrength(x.id);
+    let score = st !== null ? 4 * st : (Math.min(x.bst, 600) - 450) / 60;   // the battle test's strength (about -0.8 .. +0.8), else BST
     const why = [];
     const res = hot.filter(t => defMult(t, types, xab) < 1), weak = hot.filter(t => defMult(t, types, xab) > 1);
     score += 2 * res.length - 1.5 * weak.length;
@@ -9455,32 +9493,78 @@ function teamHelper(team, redraw) {
     if (brings) { score += 2.5; why.push("brings " + brings); }
     const uses = abs.map(a => WEATHER_USE[norm(a)]).find(w => w && gives.has(w));
     if (uses) { score += 1.5; why.push("uses your " + uses); }
+    if (st !== null && st > 0.25) why.push("strong in the battle test");
+    if (!set && SETS) score -= 1.5;                     // no suggested set yet (no moves to put in): only when it is really the best
     return {x, score, why, abs, set};
-  }).filter(r => r.why.length && r.score > 0).sort((a, b) => b.score - a.score).slice(0, 8);
-  if (!rows.length) return null;
+  }).sort((a, b) => b.score - a.score);
+}
+// a Pokemon's first suggested set, into a team slot (its ability only if it has it)
+function putSet(team, m, sid) {
+  const s = byId.get(sid), ab = s ? s.data.abilities || {} : {}, abs = [ab.primary, ab.secondary, ab.hidden].filter(filled);
+  const set = ((predOf(sid) || {}).sets || [])[0];
+  if (!m.ability) m.ability = abs[0] || "";
+  if (!set) return;
+  m.moves = set.moves.concat(["", "", "", ""]).slice(0, 4);
+  // one of each item where it can be: a teammate's item makes way for its next most used one
+  const used = new Set(team.mons.filter(o => o !== m && o.item).map(o => o.item));
+  m.item = set.item && used.has(set.item) ? ((((predOf(sid) || {}).items || []).find(([n]) => !used.has(n) && !notInGame(n)) || [set.item])[0]) : set.item || "";
+  if (set.ability && abs.includes(set.ability)) m.ability = set.ability;
+  if (set.nature) m.nature = set.nature;
+  m.evs = Object.assign(allStats(0), set.evs || {});
+  if (battleIv(team) === null) m.ivs = Object.assign(allStats(31), set.ivs || {});
+}
+
+// Teambuilder helper (30 Nov 2026) + autocomplete (1 Dec 2026, Arvind: "lage gode lag som også har begrensinger? slik som en
+// type eller ingen legendary/mythical mons ... folk kan endre på så mye de vil og hvis de ikke orker mer så kan du
+// autocomplete"). The list: who would fill this team's holes (resisting what it is weak to, hitting what it cannot hit
+// hard, answering the Pokemon it has no answer to, fitting a member: Trick Room, weather), plus the battle test's
+// strength. FILL THE TEAM adds the best one, works the list out again with it in the team, and so on until six; members
+// without moves get their suggested set too. Everything can be changed afterwards.
+function teamHelper(team, redraw) {
+  const filled = team.mons.filter(m => m.species).length;
+  loadSets(redraw);                   // its suggested set goes in with it; the list works before the sets have loaded
+  const rules = team.rules || (team.rules = {});
+  const rows = filled >= 6 ? [] : fitRows(team).slice(0, 8);
+  const bare = team.mons.filter(m => m.species && !m.moves.some(Boolean) && ((predOf((speciesByName(m.species) || {}).id) || {}).sets || []).length);
   const add = r => {
     let m = team.mons.find(y => !y.species);
     if (!m) { m = blankMon(); team.mons.push(m); }
-    m.species = r.x.id; m.ability = r.abs[0] || ""; m.moves = ["", "", "", ""];
-    const set = (predOf(r.x.id) || {}).sets ? predOf(r.x.id).sets[0] : null;
-    if (set) {
-      m.moves = set.moves.concat(["", "", "", ""]).slice(0, 4);
-      m.item = set.item || "";
-      if (set.ability && r.abs.includes(set.ability)) m.ability = set.ability;
-      if (set.nature) m.nature = set.nature;
-      m.evs = Object.assign(allStats(0), set.evs || {});
-      if (battleIv(team) === null) m.ivs = Object.assign(allStats(31), set.ivs || {});
-    }
+    m.species = r.x.id; m.ability = ""; m.moves = ["", "", "", ""];
+    putSet(team, m, r.x.id);
     tb.slot = team.mons.indexOf(m);
     redraw();
   };
-  return h("div", {class: "treport"}, h("h2", {}, "Who fits this team?"),
-    h("p", {class: "sub"}, "Pokémon that fill this team's holes: they take what it is weak to, hit what it cannot hit hard, answer what it has no answer to, or work with a member. Add puts one in with its suggested set (" + (setFormat === "doubles" ? "doubles" : "singles") + ")."),
-    h("div", {class: "fits"}, rows.map(r => h("div", {class: "fit"},
-      (DEX.ds_sprites[r.x.id] || {}).icon ? h("img", {class: "px", src: DEX.ds_sprites[r.x.id].icon, alt: ""}) : null,
-      h("div", {class: "fitwho"}, h("button", {type: "button", class: "linkish", title: "Open " + r.x.data.name + "'s page", onclick: () => openDetail(r.x)}, r.x.data.name),
-        " ", h("span", {class: "types"}, r.x.data.types.map(typeChip)), h("div", {class: "sub"}, r.why.join(" · "))),
-      h("button", {type: "button", class: "small", onclick: () => add(r)}, "Add")))));
+  const fillTeam = () => {
+    for (const m of team.mons) if (m.species && !m.moves.some(Boolean)) { const s = speciesByName(m.species); if (s) putSet(team, m, s.id); }
+    let guard = 0;
+    while (team.mons.filter(m => m.species).length < 6 && guard++ < 6) {
+      const r = fitRows(team)[0];
+      if (!r) break;
+      let m = team.mons.find(y => !y.species);
+      if (!m) { m = blankMon(); team.mons.push(m); }
+      m.species = r.x.id; m.ability = ""; m.moves = ["", "", "", ""];
+      putSet(team, m, r.x.id);
+    }
+    tb.slot = 0;
+    redraw();
+  };
+  const typeSel = h("select", {"aria-label": "Only one type", onchange: ev => { rules.type = ev.target.value; redraw(); }},
+    h("option", {value: ""}, "any types"), DEX.types.map(t => h("option", {value: t, selected: rules.type === t ? "" : null}, "only " + t + " (monotype)")));
+  const legBox = h("label", {class: "sub"}, h("input", {type: "checkbox", checked: rules.noLegend ? "" : null, onchange: ev => { rules.noLegend = ev.target.checked; redraw(); }}), " no legendary or mythical");
+  const off = rules.type ? team.mons.filter(m => m.species && !monTypes(m).includes(rules.type)) : [];
+  return h("div", {class: "treport"}, h("h2", {}, filled ? "Who fits this team?" : "Build a team"),
+    h("div", {class: "fitrules"}, typeSel, legBox,
+      filled < 6 || bare.length ? h("button", {type: "button", class: "hot", onclick: fillTeam, title: "Fill the empty places with the best fits, one at a time, each with its suggested set"},
+        filled < 6 ? (filled ? "FILL THE TEAM" : "BUILD ONE FOR ME") : "FILL IN THE MISSING SETS") : null),
+    off.length ? h("p", {class: "sub", style: "color:var(--warn)"}, "Not " + rules.type + ": " + off.map(m => nameOf(m.species)).join(", ") + ".") : null,
+    rows.length ? [h("p", {class: "sub"}, (filled ? "Pokémon that fill this team's holes: they take what it is weak to, hit what it cannot hit hard, answer what it has no answer to, or work with a member; stronger ones in the battle test rank higher. "
+        : "The strongest picks to start with. ") + "Add puts one in with its suggested set (" + (setFormat === "doubles" ? "doubles" : "singles") + "); FILL does the rest. Change anything afterwards."),
+      h("div", {class: "fits"}, rows.map(r => h("div", {class: "fit"},
+        (DEX.ds_sprites[r.x.id] || {}).icon ? h("img", {class: "px", src: DEX.ds_sprites[r.x.id].icon, alt: ""}) : null,
+        h("div", {class: "fitwho"}, h("button", {type: "button", class: "linkish", title: "Open " + r.x.data.name + "'s page", onclick: () => openDetail(r.x)}, r.x.data.name),
+          " ", h("span", {class: "types"}, r.x.data.types.map(typeChip)), h("div", {class: "sub"}, r.why.join(" · ") || "a strong pick")),
+        h("button", {type: "button", class: "small", onclick: () => add(r)}, "Add"))))]
+      : filled < 6 ? h("p", {class: "sub"}, "Nothing in the dex fits these rules.") : null);
 }
 
 function teamReport(team) {
