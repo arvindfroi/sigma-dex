@@ -85,17 +85,18 @@ learnset:
     - {level: 43, move: Sucker Punch}
     - {level: 46, move: Drill Peck}
     - {level: 50, move: Jaw Lock}
-    - {level: 54, move: Brave Bird}
+    - {level: 52, move: Power Trip}
+    - {level: 56, move: Brave Bird}
   # e.g. [Cut, Solar Beam] - only the game's TMs and HMs
   tm_hm: [Toxic, Bulk Up, Hidden Power, Sunny Day, Taunt, Hyper Beam, Protect, Rain Dance,
-          Frustration, Return, Double Team, Rock Tomb, Aerial Ace, Torment, Facade,
-          Secret Power, Rest, Attract, Thief, Steel Wing, Snatch, Roost, Fling, Endure,
-          Embargo, Payback, Giga Impact, Swords Dance, Dark Pulse, Sleep Talk, Natural Gift,
-          Swagger, Pluck, U-turn, Substitute, Foul Play, Play Rough, Brutal Swing,
-          Psychic Fangs, Dual Wingbeat, Fly, Strength, Rock Smash]
+          Frustration, Return, Brick Break, Double Team, Rock Tomb, Aerial Ace, Torment,
+          Facade, Secret Power, Rest, Attract, Thief, Steel Wing, Snatch, Roost, Fling,
+          Endure, Embargo, Payback, Giga Impact, Swords Dance, Dark Pulse, Rock Slide,
+          Sleep Talk, Natural Gift, Swagger, Pluck, U-turn, Substitute, Foul Play,
+          Play Rough, Brutal Swing, Psychic Fangs, Dual Wingbeat, Fly, Strength, Rock Smash]
   # moves a move tutor can teach it
   tutor: [Air Slash, Body Slam, Brave Bird, Endeavor, Heat Wave, Hurricane, Nasty Plot,
-          Sky Attack, Snarl, Zen Headbutt]
+          Sky Attack, Snarl, Zen Headbutt, Tailwind]
   # only needed for the first stage of an evolution line
   egg: [Sky Attack, Assurance, Power Trip, Feint Attack, Night Slash]
 

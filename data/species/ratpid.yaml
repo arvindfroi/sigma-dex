@@ -79,18 +79,20 @@ learnset:
     - {level: 28, move: Baton Pass}
     - {level: 29, move: Hone Claws}
     - {level: 34, move: Sucker Punch}
+    - {level: 37, move: Power Trip}
     - {level: 40, move: Nasty Plot}
     - {level: 41, move: Foul Play}
     - {level: 46, move: Night Slash}
     - {level: 52, move: Play Rough}
   # e.g. [Cut, Solar Beam] - only the game's TMs and HMs
   tm_hm: [Toxic, Hidden Power, Sunny Day, Taunt, Hyper Beam, Protect, Rain Dance,
-          Frustration, Iron Tail, Return, Shadow Ball, Brick Break, Double Team, Aerial Ace,
-          Torment, Facade, Secret Power, Rest, Attract, Thief, Fling, Endure, Embargo,
-          Shadow Claw, Payback, Giga Impact, Thunder Wave, Psych Up, Dark Pulse, Sleep Talk,
-          Grass Knot, Swagger, U-turn, Substitute, Foul Play, Play Rough, Cut, Rock Smash,
-          Dig]
-  tutor: [Nasty Plot, Snarl] # moves a move tutor can teach it
+          Frustration, Iron Tail, Return, Dig, Shadow Ball, Brick Break, Double Team,
+          Aerial Ace, Torment, Facade, Secret Power, Rest, Attract, Thief, Snatch,
+          False Swipe, Fling, Endure, Embargo, Shadow Claw, Payback, Giga Impact,
+          Thunder Wave, Swords Dance, Psych Up, Dark Pulse, Sleep Talk, Grass Knot, Swagger,
+          U-turn, Substitute, Foul Play, Play Rough, Psychic Fangs, Cut, Rock Climb]
+  # moves a move tutor can teach it
+  tutor: [Nasty Plot, Snarl, Knock Off, Parting Shot]
   egg: []                # only needed for the first stage of an evolution line
 
 # --- Where it is found ---

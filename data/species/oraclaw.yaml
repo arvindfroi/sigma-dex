@@ -93,17 +93,19 @@ learnset:
     - {level: 44, move: Psychic}
     - {level: 45, move: Tailwind}
     - {level: 46, move: Skill Swap}
+    - {level: 50, move: Esper Wing}
     - {level: 53, move: Future Sight}
     - {level: 55, move: Hurricane}
     - {level: 55, move: Wonder Room}
   # e.g. [Cut, Solar Beam] - only the game's TMs and HMs
   tm_hm: [Calm Mind, Toxic, Hidden Power, Sunny Day, Hyper Beam, Light Screen, Protect,
           Rain Dance, Safeguard, Frustration, Return, Psychic, Shadow Ball, Double Team,
-          Reflect, Aerial Ace, Facade, Secret Power, Rest, Attract, Thief, Skill Swap,
-          Roost, Focus Blast, Energy Ball, Charge Beam, Endure, Giga Impact, Flash,
-          Thunder Wave, Psych Up, Captivate, Dark Pulse, Sleep Talk, Natural Gift,
-          Dream Eater, Grass Knot, Swagger, Pluck, U-turn, Substitute, Trick Room, Psyshock,
-          Psychic Terrain, Expanding Force, Dual Wingbeat, Fly]
+          Reflect, Aerial Ace, Facade, Secret Power, Rest, Attract, Thief, Steel Wing,
+          Skill Swap, Roost, Focus Blast, Energy Ball, Charge Beam, Endure, Silver Wind,
+          Giga Impact, Flash, Thunder Wave, Psych Up, Captivate, Dark Pulse, Sleep Talk,
+          Natural Gift, Dream Eater, Grass Knot, Swagger, Pluck, U-turn, Substitute,
+          Trick Room, Psyshock, Mystical Fire, Psychic Terrain, Expanding Force,
+          Dual Wingbeat, Fly]
   # moves a move tutor can teach it
   tutor: [Air Slash, Body Slam, Dazzling Gleam, Heat Wave, Hurricane, Icy Wind, Sky Attack,
           Zen Headbutt, Charm, Defog, Psychic Noise, Teleport]

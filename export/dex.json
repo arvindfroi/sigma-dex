@@ -3484,7 +3484,11 @@
             "move": "Jaw Lock"
           },
           {
-            "level": 54,
+            "level": 52,
+            "move": "Power Trip"
+          },
+          {
+            "level": 56,
             "move": "Brave Bird"
           }
         ],
@@ -3499,6 +3503,7 @@
           "Rain Dance",
           "Frustration",
           "Return",
+          "Brick Break",
           "Double Team",
           "Rock Tomb",
           "Aerial Ace",
@@ -3518,6 +3523,7 @@
           "Giga Impact",
           "Swords Dance",
           "Dark Pulse",
+          "Rock Slide",
           "Sleep Talk",
           "Natural Gift",
           "Swagger",
@@ -3543,7 +3549,8 @@
           "Nasty Plot",
           "Sky Attack",
           "Snarl",
-          "Zen Headbutt"
+          "Zen Headbutt",
+          "Tailwind"
         ],
         "egg": [
           "Sky Attack",
@@ -28967,6 +28974,10 @@
             "move": "Skill Swap"
           },
           {
+            "level": 50,
+            "move": "Esper Wing"
+          },
+          {
             "level": 53,
             "move": "Future Sight"
           },
@@ -29001,12 +29012,14 @@
           "Rest",
           "Attract",
           "Thief",
+          "Steel Wing",
           "Skill Swap",
           "Roost",
           "Focus Blast",
           "Energy Ball",
           "Charge Beam",
           "Endure",
+          "Silver Wind",
           "Giga Impact",
           "Flash",
           "Thunder Wave",
@@ -29023,6 +29036,7 @@
           "Substitute",
           "Trick Room",
           "Psyshock",
+          "Mystical Fire",
           "Psychic Terrain",
           "Expanding Force",
           "Dual Wingbeat",
@@ -29536,7 +29550,7 @@
             "move": "High Jump Kick"
           },
           {
-            "level": 44,
+            "level": 45,
             "move": "Shell Smash"
           },
           {
@@ -41690,8 +41704,12 @@
             "move": "Nasty Plot"
           },
           {
-            "level": 35,
+            "level": 33,
             "move": "Toxic"
+          },
+          {
+            "level": 36,
+            "move": "Spore"
           },
           {
             "level": 40,
@@ -41719,6 +41737,7 @@
           "Light Screen",
           "Protect",
           "Rain Dance",
+          "Giga Drain",
           "Safeguard",
           "Frustration",
           "Return",
@@ -41757,7 +41776,10 @@
         ],
         "tutor": [
           "Body Slam",
-          "Zen Headbutt"
+          "Zen Headbutt",
+          "Sludge Wave",
+          "Toxic Spikes",
+          "Poison Gas"
         ],
         "egg": []
       },
@@ -42394,6 +42416,10 @@
             "move": "Sucker Punch"
           },
           {
+            "level": 37,
+            "move": "Power Trip"
+          },
+          {
             "level": 40,
             "move": "Nasty Plot"
           },
@@ -42421,6 +42447,7 @@
           "Frustration",
           "Iron Tail",
           "Return",
+          "Dig",
           "Shadow Ball",
           "Brick Break",
           "Double Team",
@@ -42431,6 +42458,8 @@
           "Rest",
           "Attract",
           "Thief",
+          "Snatch",
+          "False Swipe",
           "Fling",
           "Endure",
           "Embargo",
@@ -42438,6 +42467,7 @@
           "Payback",
           "Giga Impact",
           "Thunder Wave",
+          "Swords Dance",
           "Psych Up",
           "Dark Pulse",
           "Sleep Talk",
@@ -42447,13 +42477,15 @@
           "Substitute",
           "Foul Play",
           "Play Rough",
+          "Psychic Fangs",
           "Cut",
-          "Rock Smash",
-          "Dig"
+          "Rock Climb"
         ],
         "tutor": [
           "Nasty Plot",
-          "Snarl"
+          "Snarl",
+          "Knock Off",
+          "Parting Shot"
         ],
         "egg": []
       },
