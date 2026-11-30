@@ -6341,6 +6341,7 @@ function renderCharacterPage(c) {
     // bare gjør det som showdown"): a bar with the battle's number, level, size, side and IVs and, on the right, the team menu and
     // Manual (built in the box); under it the team as set cards side by side, as Showdown shows a team.
     const sideWords = {with: "fights next to you", both: "against you, and next to you in another battle"};
+    const fmtWords = {singles: "singles", doubles: "doubles", both: "singles or doubles (the player picks)"};
     const battles = h("div", {class: "battles"}, plan.map((b, i) => {
       const tid = (cl.slots || {})[i], t = (lib.teams || []).find(x => x.id === tid), gen = storyTeam(c, story, i);
       // Manual (2026-11-30): the team is made right here - a copy of the auto team, or an empty one - shared with the group as
@@ -6403,7 +6404,7 @@ function renderCharacterPage(c) {
       return h("section", {class: "battle", "aria-label": "Battle " + (i + 1)},
         h("div", {class: "battlehead"},
           h("span", {class: "bnum"}, "BATTLE " + (i + 1)),
-          h("span", {class: "bfacts"}, "up to Lv " + b.lv + " · " + b.size + " Pokemon · " + (sideWords[b.side] || "against you") +
+          h("span", {class: "bfacts"}, "up to Lv " + b.lv + " · " + b.size + " Pokemon · " + (sideWords[b.side] || "against you") + (fmtWords[b.fmt] ? " · " + fmtWords[b.fmt] : "") +
             (Number.isInteger(b.iv) ? " · IVs " + b.iv + " (HP " + hps.join("/") + ")" : "")),
           h("span", {class: "bpick"}, pick)),
         b.note ? h("div", {class: "bline sub"}, h("b", {}, "Note: "), b.note) : null,
@@ -8107,7 +8108,19 @@ function loadSets(then) {
   return SETS;
 }
 let setFormat = remember.get("set-format") === "doubles" ? "doubles" : "singles";
-const predOf = sid => (SETS && SETS.species && (SETS.species[sid] || {})[setFormat]) || null;
+const predOf = (sid, fmt) => (SETS && SETS.species && (SETS.species[sid] || {})[fmt || setFormat]) || null;
+// A team used for a story battle opens its suggested sets in that battle's format (2026-11-30, Arvind: "du må også automatisk
+// selecte om det er singles eller doubles fra før"): fmt in data/characters.yaml says how Origin starts the battle (singles,
+// doubles, or both when the player picks). A tap on Singles/Doubles changes it for that team until the page loads again;
+// "both" and teams with no battle follow the remembered choice.
+const teamFmt = new Map();          // team id -> "singles" | "doubles", chosen on this page
+function battleFormat(team) {
+  const id = team && team.shared && team.shared.id, u = id && claims ? teamUse(id) : null, b = u && (u.c.teams || [])[u.battle - 1];
+  if (!b) return null;
+  const fixed = b.fmt === "doubles" || b.fmt === "singles" ? b.fmt : null;
+  return {fmt: teamFmt.get(id) || fixed || setFormat, set: k => teamFmt.set(id, k),
+    why: fixed ? "This battle is " + fixed + " in the game." : b.fmt === "both" ? "The game has this battle both ways (the player picks)." : ""};
+}
 // Only items you can get in the game (Origin HeartGold's own lists, data/engine/game_items.json).
 const POPULAR_ITEMS = ["Leftovers", "Life Orb", "Choice Scarf", "Choice Band", "Choice Specs", "Focus Sash", "Sitrus Berry", "Rocky Helmet", "Lum Berry",
   "Eviolite", "Expert Belt", "Black Sludge", "Light Clay", "White Herb", "Air Balloon", "Mental Herb", "Shell Bell", "Wide Lens", "Scope Lens", "Quick Claw"];
@@ -8151,12 +8164,14 @@ function roleSelect(base, apply) {
     h("option", {value: ""}, "— pick one: sets nature + EVs —"), ROLE_PRESETS.map(([k, label]) => h("option", {value: k}, label)));
 }
 // The suggested sets as buttons: a tap fills in moves, item, ability, nature and EVs. Singles/Doubles switch on top.
-function setSuggestions(s, apply, redraw) {
+// fmtCtl (a team used for a story battle, see battleFormat): {fmt, set, why} in place of the remembered Singles/Doubles choice.
+function setSuggestions(s, apply, redraw, fmtCtl) {
   if (!s) return null;
   if (!loadSets(redraw)) return h("div", {class: "setsugg"}, h("div", {class: "flabel"}, "Suggested sets"), h("div", {class: "sub"}, "Loading..."));
-  const p = predOf(s.id);
+  const now = fmtCtl ? fmtCtl.fmt : setFormat, p = predOf(s.id, now);
   const fmt = h("div", {class: "filters setfmt"}, [["singles", "Singles"], ["doubles", "Doubles"]].map(([k, label]) =>
-    h("button", {type: "button", "aria-pressed": String(setFormat === k), onclick: () => { setFormat = k; remember.set("set-format", k); redraw(); }}, label)));
+    h("button", {type: "button", "aria-pressed": String(now === k), onclick: () => { if (fmtCtl) fmtCtl.set(k); else { setFormat = k; remember.set("set-format", k); } redraw(); }}, label)),
+    fmtCtl && fmtCtl.why ? h("span", {class: "sub"}, fmtCtl.why) : null);
   if (!p || !(p.sets || []).length) return h("div", {class: "setsugg"}, h("div", {class: "flabel"}, "Suggested sets"), fmt,
     h("div", {class: "sub"}, s.data.name + " gets suggestions once it has base stats, a type and moves (the next sync after that)."));
   return h("div", {class: "setsugg"}, h("div", {class: "flabel"}, "Suggested sets"), fmt,
@@ -8616,7 +8631,7 @@ function monEditor(m, team, redraw, hooks) {
       m.shiny && s && !DEX.shinies[s.id] ? h("div", {class: "sub"}, d.name + " has no shiny yet, so it shows its normal colours. ",
         DEX.web.url ? h("button", {type: "button", class: "linkish", onclick: () => openDetail(s, "shiny")}, "Make one under SHINY") : null) : null,
       s ? h("button", {type: "button", class: "small", onclick: () => openDetail(s)}, "Open " + d.name + "'s page") : null, remove),
-    h("div", {class: "tmid"}, setSuggestions(s, applySet, full),
+    h("div", {class: "tmid"}, setSuggestions(s, applySet, full, battleFormat(team)),
       field("Item", itemBox), m.item && (SD.items || {})[m.item] ? h("div", {class: "sub"}, SD.items[m.item]) : null,
       notInGame(m.item) ? h("div", {class: "badge need"}, "not in the game: you cannot get this item in Origin HeartGold") : null,
       field("Ability", abilitySel), m.ability ? h("div", {class: "sub"}, abilityDesc(m.ability)) : null,
