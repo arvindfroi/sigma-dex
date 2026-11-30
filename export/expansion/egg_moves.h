@@ -587,6 +587,13 @@ static const u16 sStrawbooEggMoveLearnset[] = {
     MOVE_UNAVAILABLE,
 };
 
+static const u16 sRosieEggMoveLearnset[] = {
+    MOVE_CURSE,
+    MOVE_GRASS_WHISTLE,
+    MOVE_TICKLE,
+    MOVE_UNAVAILABLE,
+};
+
 static const u16 sSealmaEggMoveLearnset[] = {
     MOVE_ICICLE_SPEAR,
     MOVE_MUD_SHOT,
@@ -656,11 +663,51 @@ static const u16 sHoraxigonEggMoveLearnset[] = {
     MOVE_UNAVAILABLE,
 };
 
+static const u16 sRacedentEggMoveLearnset[] = {
+    MOVE_FEINT_ATTACK,
+    MOVE_PURSUIT,
+    MOVE_COVET,
+    MOVE_YAWN,
+    MOVE_SLASH,
+    MOVE_PUNISHMENT,
+    MOVE_COPYCAT,
+    MOVE_FAKE_TEARS,
+    MOVE_KNOCK_OFF,
+    MOVE_ENCORE,
+    MOVE_UNAVAILABLE,
+};
+
+static const u16 sSRotomEggMoveLearnset[] = {
+    MOVE_TEARFUL_LOOK,
+    MOVE_FAKE_TEARS,
+    MOVE_CHARM,
+    MOVE_WISH,
+    MOVE_LUCKY_CHANT,
+    MOVE_SING,
+    MOVE_UNAVAILABLE,
+};
+
 static const u16 sGoatjoEggMoveLearnset[] = {
     MOVE_EXTRASENSORY,
     MOVE_STORED_POWER,
     MOVE_SYNCHRONOISE,
     MOVE_MIRROR_COAT,
+    MOVE_UNAVAILABLE,
+};
+
+static const u16 sSubwoocaEggMoveLearnset[] = {
+    MOVE_PIN_MISSILE,
+    MOVE_CAMOUFLAGE,
+    MOVE_DISABLE,
+    MOVE_PURSUIT,
+    MOVE_SIGNAL_BEAM,
+    MOVE_FEINT_ATTACK,
+    MOVE_UNAVAILABLE,
+};
+
+static const u16 sGbVanceEggMoveLearnset[] = {
+    MOVE_FAKE_TEARS,
+    MOVE_WISH,
     MOVE_UNAVAILABLE,
 };
 

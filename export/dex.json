@@ -4598,14 +4598,14 @@
           "body shape": 80,
           "look": 80,
           "movement": 80,
-          "level-up moves": 59,
-          "TM/HM moves": 64,
-          "tutor moves": 54,
-          "egg moves": 54,
+          "level-up moves": 60,
+          "TM/HM moves": 65,
+          "tutor moves": 55,
+          "egg moves": 55,
           "body color": 80,
           "catch rate": 60,
-          "base exp": 85,
-          "growth rate": 56,
+          "base exp": 55,
+          "growth rate": 55,
           "base friendship": 90,
           "gender": 62,
           "egg groups": 48,
@@ -4885,7 +4885,7 @@
           "body color": 80,
           "catch rate": 60,
           "base exp": 85,
-          "growth rate": 56,
+          "growth rate": 55,
           "base friendship": 90,
           "gender": 62,
           "egg groups": 48,
@@ -7290,9 +7290,9 @@
           "body shape": 80,
           "look": 80,
           "movement": 80,
-          "level-up moves": 69,
-          "TM/HM moves": 74,
-          "tutor moves": 64,
+          "level-up moves": 68,
+          "TM/HM moves": 73,
+          "tutor moves": 63,
           "body color": 80,
           "catch rate": 60,
           "base exp": 85,
@@ -7812,9 +7812,9 @@
           "body shape": 80,
           "look": 80,
           "movement": 80,
-          "level-up moves": 62,
-          "TM/HM moves": 67,
-          "tutor moves": 57,
+          "level-up moves": 61,
+          "TM/HM moves": 66,
+          "tutor moves": 56,
           "body color": 80,
           "catch rate": 60,
           "base exp": 85,
@@ -9352,7 +9352,9 @@
         "designer": "Arvind",
         "artist": "Arvind"
       },
-      "types": [],
+      "types": [
+        "Normal"
+      ],
       "category": null,
       "description": null,
       "height_m": 0.8,
@@ -9527,20 +9529,20 @@
           "body shape": 80,
           "look": 80,
           "movement": 80,
-          "level-up moves": 51,
-          "TM/HM moves": 56,
-          "tutor moves": 46,
+          "level-up moves": 56,
+          "TM/HM moves": 61,
+          "tutor moves": 51,
           "body color": 90,
           "EV yield": 85,
-          "catch rate": 60,
+          "catch rate": 55,
           "base exp": 85,
-          "growth rate": 57,
+          "growth rate": 47,
           "base friendship": 90,
-          "gender": 66,
-          "egg groups": 56,
+          "gender": 69,
+          "egg groups": 68,
           "egg cycles": 65,
           "height": 45,
-          "weight": 35
+          "weight": 55
         },
         "body_shape": "an upright body on two legs without a tail",
         "movement": "It walks upright on two legs.",
@@ -12187,10 +12189,10 @@
           "egg moves": 49,
           "body color": 80,
           "catch rate": 60,
-          "base exp": 55,
-          "growth rate": 54,
+          "base exp": 85,
+          "growth rate": 56,
           "base friendship": 90,
-          "gender": 58,
+          "gender": 59,
           "egg groups": 46,
           "egg cycles": 65
         },
@@ -13501,7 +13503,7 @@
           "body color": 80,
           "catch rate": 60,
           "base exp": 85,
-          "growth rate": 47,
+          "growth rate": 48,
           "base friendship": 90,
           "gender": 71,
           "egg groups": 50,
@@ -19482,8 +19484,8 @@
           "base exp": 85,
           "growth rate": 60,
           "base friendship": 90,
-          "gender": 66,
-          "egg groups": 50,
+          "gender": 65,
+          "egg groups": 49,
           "egg cycles": 65
         },
         "body_shape": "a head and legs",
@@ -19734,8 +19736,8 @@
           "base exp": 85,
           "growth rate": 60,
           "base friendship": 90,
-          "gender": 66,
-          "egg groups": 50,
+          "gender": 65,
+          "egg groups": 49,
           "egg cycles": 65,
           "height": 65,
           "weight": 65
@@ -20004,8 +20006,8 @@
           "base exp": 85,
           "growth rate": 60,
           "base friendship": 90,
-          "gender": 66,
-          "egg groups": 50,
+          "gender": 65,
+          "egg groups": 49,
           "egg cycles": 65
         },
         "body_shape": "an upright body on two legs without a tail",
@@ -20048,7 +20050,7 @@
       "description": null,
       "height_m": 1,
       "weight_kg": 50,
-      "body_color": null,
+      "body_color": "blue",
       "abilities": {
         "primary": "Ice Body",
         "secondary": "Merciless",
@@ -20065,13 +20067,15 @@
       "ev_yield": {
         "attack": 1
       },
-      "catch_rate": null,
-      "base_exp": null,
-      "growth_rate": null,
-      "base_friendship": null,
-      "gender": null,
-      "egg_groups": [],
-      "egg_cycles": null,
+      "catch_rate": 190,
+      "base_exp": 64,
+      "growth_rate": "medium_fast",
+      "base_friendship": 70,
+      "gender": 50,
+      "egg_groups": [
+        "mineral"
+      ],
+      "egg_cycles": 20,
       "held_items": {
         "common": null,
         "rare": null
@@ -20205,7 +20209,15 @@
           "level-up moves",
           "TM/HM moves",
           "tutor moves",
-          "egg moves"
+          "egg moves",
+          "body color",
+          "catch rate",
+          "base exp",
+          "growth rate",
+          "base friendship",
+          "gender",
+          "egg groups",
+          "egg cycles"
         ],
         "claude_sure": {
           "height": 65,
@@ -20213,7 +20225,15 @@
           "level-up moves": 55,
           "TM/HM moves": 60,
           "tutor moves": 50,
-          "egg moves": 50
+          "egg moves": 50,
+          "body color": 90,
+          "catch rate": 60,
+          "base exp": 85,
+          "growth rate": 61,
+          "base friendship": 90,
+          "gender": 77,
+          "egg groups": 41,
+          "egg cycles": 65
         },
         "body_shape": "a quadruped body",
         "movement": "It walks on four legs.",
@@ -20497,13 +20517,13 @@
           "body shape": 80,
           "look": 80,
           "movement": 80,
-          "level-up moves": 57,
-          "TM/HM moves": 62,
-          "tutor moves": 52,
+          "level-up moves": 58,
+          "TM/HM moves": 63,
+          "tutor moves": 53,
           "body color": 80,
           "catch rate": 60,
           "base exp": 55,
-          "growth rate": 60,
+          "growth rate": 61,
           "base friendship": 90,
           "gender": 77,
           "egg groups": 41,
@@ -26078,16 +26098,16 @@
           "body shape": 80,
           "look": 80,
           "movement": 80,
-          "level-up moves": 65,
-          "TM/HM moves": 70,
-          "tutor moves": 60,
-          "egg moves": 60,
+          "level-up moves": 62,
+          "TM/HM moves": 67,
+          "tutor moves": 57,
+          "egg moves": 57,
           "body color": 80,
           "catch rate": 60,
           "base exp": 85,
-          "growth rate": 61,
+          "growth rate": 60,
           "base friendship": 90,
-          "gender": 54,
+          "gender": 53,
           "egg groups": 72,
           "egg cycles": 65
         },
@@ -26397,9 +26417,9 @@
           "body color": 80,
           "catch rate": 60,
           "base exp": 85,
-          "growth rate": 61,
+          "growth rate": 60,
           "base friendship": 90,
-          "gender": 54,
+          "gender": 53,
           "egg groups": 72,
           "egg cycles": 65
         },
@@ -27730,18 +27750,18 @@
           "body shape": 80,
           "look": 80,
           "movement": 80,
-          "level-up moves": 61,
-          "TM/HM moves": 66,
-          "tutor moves": 56,
-          "egg moves": 56,
+          "level-up moves": 60,
+          "TM/HM moves": 65,
+          "tutor moves": 55,
+          "egg moves": 55,
           "body color": 80,
           "EV yield": 85,
           "catch rate": 60,
           "base exp": 85,
-          "growth rate": 59,
+          "growth rate": 55,
           "base friendship": 90,
-          "gender": 56,
-          "egg groups": 51,
+          "gender": 55,
+          "egg groups": 55,
           "egg cycles": 65,
           "height": 65,
           "weight": 65
@@ -28003,16 +28023,16 @@
           "body shape": 80,
           "look": 80,
           "movement": 80,
-          "level-up moves": 58,
-          "TM/HM moves": 63,
-          "tutor moves": 53,
+          "level-up moves": 61,
+          "TM/HM moves": 66,
+          "tutor moves": 56,
           "body color": 80,
-          "catch rate": 60,
+          "catch rate": 55,
           "base exp": 85,
-          "growth rate": 59,
+          "growth rate": 55,
           "base friendship": 90,
-          "gender": 56,
-          "egg groups": 51,
+          "gender": 55,
+          "egg groups": 55,
           "egg cycles": 65,
           "height": 65,
           "weight": 65
@@ -28747,16 +28767,16 @@
           "body shape": 80,
           "look": 80,
           "movement": 80,
-          "level-up moves": 66,
-          "TM/HM moves": 71,
-          "tutor moves": 61,
-          "egg moves": 61,
-          "catch rate": 60,
-          "base exp": 85,
-          "growth rate": 53,
+          "level-up moves": 61,
+          "TM/HM moves": 66,
+          "tutor moves": 56,
+          "egg moves": 56,
+          "catch rate": 55,
+          "base exp": 55,
+          "growth rate": 50,
           "base friendship": 90,
-          "gender": 68,
-          "egg groups": 46,
+          "gender": 66,
+          "egg groups": 48,
           "egg cycles": 65
         },
         "body_shape": "an upright body on two legs without a tail",
@@ -29036,16 +29056,16 @@
           "body shape": 80,
           "look": 80,
           "movement": 80,
-          "level-up moves": 61,
-          "TM/HM moves": 66,
-          "tutor moves": 56,
+          "level-up moves": 62,
+          "TM/HM moves": 67,
+          "tutor moves": 57,
           "body color": 90,
           "catch rate": 60,
           "base exp": 85,
-          "growth rate": 53,
+          "growth rate": 50,
           "base friendship": 90,
-          "gender": 68,
-          "egg groups": 46,
+          "gender": 66,
+          "egg groups": 48,
           "egg cycles": 65
         },
         "body_shape": "a body with one pair of wings",
@@ -29305,14 +29325,14 @@
           "body shape": 80,
           "look": 80,
           "movement": 80,
-          "level-up moves": 68,
-          "TM/HM moves": 73,
-          "tutor moves": 63,
-          "egg moves": 63,
+          "level-up moves": 69,
+          "TM/HM moves": 74,
+          "tutor moves": 64,
+          "egg moves": 64,
           "body color": 80,
           "catch rate": 60,
           "base exp": 85,
-          "growth rate": 62,
+          "growth rate": 63,
           "base friendship": 90,
           "gender": 62,
           "egg groups": 54,
@@ -29625,7 +29645,7 @@
           "body color": 35,
           "catch rate": 60,
           "base exp": 85,
-          "growth rate": 62,
+          "growth rate": 63,
           "base friendship": 90,
           "gender": 62,
           "egg groups": 54,
@@ -31860,7 +31880,7 @@
           "body color": 90,
           "catch rate": 60,
           "base exp": 85,
-          "growth rate": 51,
+          "growth rate": 50,
           "base friendship": 90,
           "gender": 65,
           "egg groups": 48,
@@ -32115,7 +32135,7 @@
           "tutor moves": 51,
           "body color": 80,
           "catch rate": 60,
-          "base exp": 85,
+          "base exp": 55,
           "growth rate": 55,
           "base friendship": 90,
           "gender": 65,
@@ -33403,18 +33423,18 @@
           "body shape": 80,
           "look": 80,
           "movement": 80,
-          "level-up moves": 56,
-          "TM/HM moves": 61,
-          "tutor moves": 51,
-          "egg moves": 51,
+          "level-up moves": 61,
+          "TM/HM moves": 66,
+          "tutor moves": 56,
+          "egg moves": 56,
           "body color": 80,
-          "catch rate": 60,
-          "base exp": 85,
-          "growth rate": 51,
-          "base friendship": 90,
-          "gender": 61,
-          "egg groups": 56,
-          "egg cycles": 65
+          "catch rate": 55,
+          "base exp": 55,
+          "growth rate": 55,
+          "base friendship": 55,
+          "gender": 55,
+          "egg groups": 55,
+          "egg cycles": 55
         },
         "body_shape": "an upright body on two legs with a tail",
         "movement": "It walks upright on two legs.",
@@ -33654,17 +33674,17 @@
           "body shape": 80,
           "look": 80,
           "movement": 80,
-          "level-up moves": 61,
-          "TM/HM moves": 66,
-          "tutor moves": 56,
-          "egg moves": 56,
+          "level-up moves": 60,
+          "TM/HM moves": 65,
+          "tutor moves": 55,
+          "egg moves": 55,
           "body color": 90,
           "catch rate": 60,
           "base exp": 85,
-          "growth rate": 51,
+          "growth rate": 53,
           "base friendship": 90,
           "gender": 77,
-          "egg groups": 51,
+          "egg groups": 50,
           "egg cycles": 65
         },
         "body_shape": "an upright body on two legs with a tail",
@@ -33706,7 +33726,7 @@
       "description": null,
       "height_m": 0.6,
       "weight_kg": 10.5,
-      "body_color": null,
+      "body_color": "white",
       "abilities": {
         "primary": "Snow Cloak",
         "secondary": "Weak Armor",
@@ -33723,13 +33743,15 @@
       "ev_yield": {
         "attack": 1
       },
-      "catch_rate": null,
-      "base_exp": null,
-      "growth_rate": null,
-      "base_friendship": null,
-      "gender": null,
-      "egg_groups": [],
-      "egg_cycles": null,
+      "catch_rate": 90,
+      "base_exp": 51,
+      "growth_rate": "slow",
+      "base_friendship": 50,
+      "gender": 50,
+      "egg_groups": [
+        "human_like"
+      ],
+      "egg_cycles": 35,
       "held_items": {
         "common": null,
         "rare": null
@@ -33879,16 +33901,32 @@
           "level-up moves",
           "TM/HM moves",
           "tutor moves",
-          "egg moves"
+          "egg moves",
+          "body color",
+          "catch rate",
+          "base exp",
+          "growth rate",
+          "base friendship",
+          "gender",
+          "egg groups",
+          "egg cycles"
         ],
         "claude_sure": {
           "height": 65,
           "weight": 65,
           "evolutions": 60,
-          "level-up moves": 74,
-          "TM/HM moves": 79,
-          "tutor moves": 69,
-          "egg moves": 69
+          "level-up moves": 76,
+          "TM/HM moves": 81,
+          "tutor moves": 71,
+          "egg moves": 71,
+          "body color": 90,
+          "catch rate": 60,
+          "base exp": 85,
+          "growth rate": 60,
+          "base friendship": 90,
+          "gender": 75,
+          "egg groups": 42,
+          "egg cycles": 65
         },
         "body_shape": "an upright body on two legs without a tail",
         "movement": null,
@@ -34136,7 +34174,7 @@
           "body color": 80,
           "catch rate": 60,
           "base exp": 85,
-          "growth rate": 57,
+          "growth rate": 60,
           "base friendship": 90,
           "gender": 75,
           "egg groups": 55,
@@ -34394,10 +34432,10 @@
           "body shape": 80,
           "look": 80,
           "movement": 80,
-          "level-up moves": 57,
-          "TM/HM moves": 62,
-          "tutor moves": 52,
-          "egg moves": 52,
+          "level-up moves": 61,
+          "TM/HM moves": 66,
+          "tutor moves": 56,
+          "egg moves": 56,
           "body color": 80,
           "catch rate": 55,
           "base exp": 55,
@@ -36787,9 +36825,9 @@
       ],
       "category": null,
       "description": null,
-      "height_m": null,
-      "weight_kg": null,
-      "body_color": null,
+      "height_m": 0.6,
+      "weight_kg": 10.1,
+      "body_color": "green",
       "abilities": {
         "primary": "Shadow Tag",
         "secondary": null,
@@ -36803,14 +36841,19 @@
         "sp_defense": 55,
         "speed": 70
       },
-      "ev_yield": null,
-      "catch_rate": null,
-      "base_exp": null,
-      "growth_rate": null,
-      "base_friendship": null,
-      "gender": null,
-      "egg_groups": [],
-      "egg_cycles": null,
+      "ev_yield": {
+        "hp": 1
+      },
+      "catch_rate": 190,
+      "base_exp": 82,
+      "growth_rate": "medium_fast",
+      "base_friendship": 70,
+      "gender": 50,
+      "egg_groups": [
+        "fairy",
+        "grass"
+      ],
+      "egg_cycles": 20,
       "held_items": {
         "common": null,
         "rare": null
@@ -36824,10 +36867,124 @@
       ],
       "forms": [],
       "learnset": {
-        "level_up": [],
-        "tm_hm": [],
-        "tutor": [],
-        "egg": []
+        "level_up": [
+          {
+            "level": 1,
+            "move": "Absorb"
+          },
+          {
+            "level": 1,
+            "move": "Defense Curl"
+          },
+          {
+            "level": 1,
+            "move": "Growl"
+          },
+          {
+            "level": 1,
+            "move": "Tackle"
+          },
+          {
+            "level": 6,
+            "move": "Growth"
+          },
+          {
+            "level": 12,
+            "move": "Mega Drain"
+          },
+          {
+            "level": 15,
+            "move": "Leech Seed"
+          },
+          {
+            "level": 16,
+            "move": "Razor Leaf"
+          },
+          {
+            "level": 24,
+            "move": "Seed Bomb"
+          },
+          {
+            "level": 25,
+            "move": "Synthesis"
+          },
+          {
+            "level": 37,
+            "move": "Giga Drain"
+          },
+          {
+            "level": 40,
+            "move": "Leaf Blade"
+          },
+          {
+            "level": 43,
+            "move": "Play Rough"
+          },
+          {
+            "level": 44,
+            "move": "Power Whip"
+          },
+          {
+            "level": 47,
+            "move": "Energy Ball"
+          },
+          {
+            "level": 48,
+            "move": "Solar Beam"
+          },
+          {
+            "level": 53,
+            "move": "Petal Dance"
+          }
+        ],
+        "tm_hm": [
+          "Toxic",
+          "Bullet Seed",
+          "Hidden Power",
+          "Sunny Day",
+          "Light Screen",
+          "Protect",
+          "Rain Dance",
+          "Giga Drain",
+          "Frustration",
+          "Solar Beam",
+          "Return",
+          "Psychic",
+          "Double Team",
+          "Facade",
+          "Secret Power",
+          "Rest",
+          "Attract",
+          "Thief",
+          "Energy Ball",
+          "Endure",
+          "Flash",
+          "Captivate",
+          "Sleep Talk",
+          "Natural Gift",
+          "Grass Knot",
+          "Swagger",
+          "Substitute",
+          "Draining Kiss",
+          "Grassy Terrain",
+          "Play Rough"
+        ],
+        "tutor": [
+          "Body Slam",
+          "Charm",
+          "Dazzling Gleam",
+          "Endeavor",
+          "Leaf Storm",
+          "Magical Leaf",
+          "Seed Bomb",
+          "Synthesis",
+          "Zen Headbutt"
+        ],
+        "egg": [
+          "Curse",
+          "Grass Whistle",
+          "Tickle"
+        ]
       },
       "encounters": [],
       "design": {
@@ -36836,7 +36993,40 @@
         "notes": null,
         "wishes": null,
         "claude_fill": false,
-        "filled_by_claude": [],
+        "filled_by_claude": [
+          "level-up moves",
+          "TM/HM moves",
+          "tutor moves",
+          "egg moves",
+          "height",
+          "weight",
+          "body color",
+          "EV yield",
+          "catch rate",
+          "base exp",
+          "growth rate",
+          "base friendship",
+          "gender",
+          "egg groups",
+          "egg cycles"
+        ],
+        "claude_sure": {
+          "level-up moves": 54,
+          "TM/HM moves": 59,
+          "tutor moves": 49,
+          "egg moves": 49,
+          "height": 35,
+          "weight": 35,
+          "body color": 90,
+          "EV yield": 85,
+          "catch rate": 60,
+          "base exp": 85,
+          "growth rate": 54,
+          "base friendship": 90,
+          "gender": 70,
+          "egg groups": 45,
+          "egg cycles": 65
+        },
         "body_shape": null,
         "movement": null,
         "look": null
@@ -36875,9 +37065,9 @@
       ],
       "category": null,
       "description": null,
-      "height_m": null,
-      "weight_kg": null,
-      "body_color": null,
+      "height_m": 1.3,
+      "weight_kg": 46,
+      "body_color": "white",
       "abilities": {
         "primary": "Shadow Tag",
         "secondary": null,
@@ -36891,14 +37081,19 @@
         "sp_defense": 65,
         "speed": 100
       },
-      "ev_yield": null,
-      "catch_rate": null,
-      "base_exp": null,
-      "growth_rate": null,
-      "base_friendship": null,
-      "gender": null,
-      "egg_groups": [],
-      "egg_cycles": null,
+      "ev_yield": {
+        "hp": 2
+      },
+      "catch_rate": 60,
+      "base_exp": 177,
+      "growth_rate": "medium_fast",
+      "base_friendship": 70,
+      "gender": 50,
+      "egg_groups": [
+        "fairy",
+        "grass"
+      ],
+      "egg_cycles": 20,
       "held_items": {
         "common": null,
         "rare": null
@@ -36906,9 +37101,159 @@
       "evolutions": [],
       "forms": [],
       "learnset": {
-        "level_up": [],
-        "tm_hm": [],
-        "tutor": [],
+        "level_up": [
+          {
+            "level": 1,
+            "move": "Absorb"
+          },
+          {
+            "level": 1,
+            "move": "Charm"
+          },
+          {
+            "level": 1,
+            "move": "Growth"
+          },
+          {
+            "level": 1,
+            "move": "Mega Drain"
+          },
+          {
+            "level": 1,
+            "move": "Razor Leaf"
+          },
+          {
+            "level": 1,
+            "move": "Tackle"
+          },
+          {
+            "level": 1,
+            "move": "Defense Curl"
+          },
+          {
+            "level": 1,
+            "move": "Growl"
+          },
+          {
+            "level": 15,
+            "move": "Leech Seed"
+          },
+          {
+            "level": 20,
+            "move": "Bullet Seed"
+          },
+          {
+            "level": 20,
+            "move": "Worry Seed"
+          },
+          {
+            "level": 24,
+            "move": "Seed Bomb"
+          },
+          {
+            "level": 25,
+            "move": "Synthesis"
+          },
+          {
+            "level": 33,
+            "move": "Agility"
+          },
+          {
+            "level": 35,
+            "move": "Slam"
+          },
+          {
+            "level": 37,
+            "move": "Magical Leaf"
+          },
+          {
+            "level": 44,
+            "move": "Leaf Blade"
+          },
+          {
+            "level": 45,
+            "move": "Giga Drain"
+          },
+          {
+            "level": 47,
+            "move": "Power Whip"
+          },
+          {
+            "level": 49,
+            "move": "Crunch"
+          },
+          {
+            "level": 50,
+            "move": "Energy Ball"
+          },
+          {
+            "level": 51,
+            "move": "Play Rough"
+          },
+          {
+            "level": 51,
+            "move": "Solar Beam"
+          },
+          {
+            "level": 60,
+            "move": "Leaf Storm"
+          },
+          {
+            "level": 63,
+            "move": "Petal Dance"
+          }
+        ],
+        "tm_hm": [
+          "Toxic",
+          "Bullet Seed",
+          "Hidden Power",
+          "Sunny Day",
+          "Hyper Beam",
+          "Light Screen",
+          "Protect",
+          "Rain Dance",
+          "Giga Drain",
+          "Frustration",
+          "Solar Beam",
+          "Return",
+          "Dig",
+          "Psychic",
+          "Brick Break",
+          "Double Team",
+          "Facade",
+          "Secret Power",
+          "Rest",
+          "Attract",
+          "Thief",
+          "Focus Blast",
+          "Energy Ball",
+          "Fling",
+          "Endure",
+          "Giga Impact",
+          "Flash",
+          "Psych Up",
+          "Sleep Talk",
+          "Grass Knot",
+          "Swagger",
+          "Substitute",
+          "Draining Kiss",
+          "Grassy Terrain",
+          "Play Rough",
+          "Captivate",
+          "Natural Gift",
+          "U-turn"
+        ],
+        "tutor": [
+          "Body Slam",
+          "Charm",
+          "Dazzling Gleam",
+          "Endeavor",
+          "Leaf Storm",
+          "Magical Leaf",
+          "Seed Bomb",
+          "Synthesis",
+          "Zen Headbutt"
+        ],
         "egg": []
       },
       "encounters": [],
@@ -36918,7 +37263,38 @@
         "notes": null,
         "wishes": null,
         "claude_fill": false,
-        "filled_by_claude": [],
+        "filled_by_claude": [
+          "level-up moves",
+          "TM/HM moves",
+          "tutor moves",
+          "height",
+          "weight",
+          "body color",
+          "EV yield",
+          "catch rate",
+          "base exp",
+          "growth rate",
+          "base friendship",
+          "gender",
+          "egg groups",
+          "egg cycles"
+        ],
+        "claude_sure": {
+          "level-up moves": 57,
+          "TM/HM moves": 62,
+          "tutor moves": 52,
+          "height": 45,
+          "weight": 35,
+          "body color": 90,
+          "EV yield": 85,
+          "catch rate": 60,
+          "base exp": 85,
+          "growth rate": 54,
+          "base friendship": 90,
+          "gender": 70,
+          "egg groups": 45,
+          "egg cycles": 65
+        },
         "body_shape": null,
         "movement": null,
         "look": null
@@ -37911,15 +38287,15 @@
           "egg cycles"
         ],
         "claude_sure": {
-          "height": 35,
-          "weight": 45,
+          "height": 45,
+          "weight": 55,
           "body color": 90,
-          "catch rate": 60,
+          "catch rate": 55,
           "base exp": 85,
-          "growth rate": 57,
+          "growth rate": 62,
           "base friendship": 90,
-          "gender": 56,
-          "egg groups": 44,
+          "gender": 55,
+          "egg groups": 55,
           "egg cycles": 65
         },
         "body_shape": null,
@@ -38201,14 +38577,14 @@
         ],
         "claude_sure": {
           "height": 45,
-          "weight": 35,
+          "weight": 55,
           "body color": 90,
           "catch rate": 60,
           "base exp": 85,
-          "growth rate": 57,
+          "growth rate": 62,
           "base friendship": 90,
-          "gender": 56,
-          "egg groups": 44,
+          "gender": 55,
+          "egg groups": 55,
           "egg cycles": 65
         },
         "body_shape": null,
@@ -38512,14 +38888,14 @@
         ],
         "claude_sure": {
           "height": 55,
-          "weight": 45,
+          "weight": 55,
           "body color": 90,
           "catch rate": 60,
           "base exp": 85,
-          "growth rate": 57,
+          "growth rate": 62,
           "base friendship": 90,
-          "gender": 56,
-          "egg groups": 44,
+          "gender": 55,
+          "egg groups": 55,
           "egg cycles": 65
         },
         "body_shape": null,
@@ -39833,7 +40209,7 @@
           "body color": 90,
           "catch rate": 60,
           "base exp": 85,
-          "growth rate": 48,
+          "growth rate": 49,
           "base friendship": 90,
           "gender": 61,
           "egg groups": 47,
@@ -41213,9 +41589,9 @@
       ],
       "category": null,
       "description": null,
-      "height_m": null,
-      "weight_kg": null,
-      "body_color": null,
+      "height_m": 1.3,
+      "weight_kg": 76.7,
+      "body_color": "gray",
       "abilities": {
         "primary": null,
         "secondary": null,
@@ -41232,13 +41608,15 @@
       "ev_yield": {
         "defense": 2
       },
-      "catch_rate": null,
-      "base_exp": null,
-      "growth_rate": null,
-      "base_friendship": null,
-      "gender": null,
-      "egg_groups": [],
-      "egg_cycles": null,
+      "catch_rate": 60,
+      "base_exp": 147,
+      "growth_rate": "medium_fast",
+      "base_friendship": 70,
+      "gender": 50,
+      "egg_groups": [
+        "mineral"
+      ],
+      "egg_cycles": 20,
       "held_items": {
         "common": null,
         "rare": null
@@ -41246,10 +41624,127 @@
       "evolutions": [],
       "forms": [],
       "learnset": {
-        "level_up": [],
-        "tm_hm": [],
-        "tutor": [],
-        "egg": []
+        "level_up": [
+          {
+            "level": 1,
+            "move": "Harden"
+          },
+          {
+            "level": 1,
+            "move": "Poison Sting"
+          },
+          {
+            "level": 1,
+            "move": "Rock Throw"
+          },
+          {
+            "level": 1,
+            "move": "Tackle"
+          },
+          {
+            "level": 8,
+            "move": "Poison Fang"
+          },
+          {
+            "level": 12,
+            "move": "Smack Down"
+          },
+          {
+            "level": 13,
+            "move": "Rock Polish"
+          },
+          {
+            "level": 16,
+            "move": "Headbutt"
+          },
+          {
+            "level": 20,
+            "move": "Ancient Power"
+          },
+          {
+            "level": 20,
+            "move": "Iron Defense"
+          },
+          {
+            "level": 24,
+            "move": "Poison Jab"
+          },
+          {
+            "level": 30,
+            "move": "Flail"
+          },
+          {
+            "level": 30,
+            "move": "Stealth Rock"
+          },
+          {
+            "level": 32,
+            "move": "Rock Blast"
+          },
+          {
+            "level": 32,
+            "move": "Rock Slide"
+          },
+          {
+            "level": 50,
+            "move": "Double-Edge"
+          },
+          {
+            "level": 54,
+            "move": "Stone Edge"
+          }
+        ],
+        "tm_hm": [
+          "Toxic",
+          "Hidden Power",
+          "Sunny Day",
+          "Hyper Beam",
+          "Protect",
+          "Rain Dance",
+          "Frustration",
+          "Earthquake",
+          "Return",
+          "Dig",
+          "Brick Break",
+          "Double Team",
+          "Sludge Bomb",
+          "Sandstorm",
+          "Rock Tomb",
+          "Facade",
+          "Secret Power",
+          "Rest",
+          "Attract",
+          "Thief",
+          "Endure",
+          "Giga Impact",
+          "Rock Polish",
+          "Stone Edge",
+          "Stealth Rock",
+          "Captivate",
+          "Rock Slide",
+          "Sleep Talk",
+          "Natural Gift",
+          "Poison Jab",
+          "Swagger",
+          "Substitute",
+          "Venoshock",
+          "Bulldoze",
+          "High Horsepower",
+          "Body Press",
+          "Strength",
+          "Rock Smash"
+        ],
+        "tutor": [
+          "Body Slam",
+          "Earth Power",
+          "Fire Punch",
+          "Iron Head",
+          "Power Gem"
+        ],
+        "egg": [
+          "Head Smash",
+          "Curse"
+        ]
       },
       "encounters": [],
       "design": {
@@ -41258,7 +41753,38 @@
         "notes": null,
         "wishes": null,
         "claude_fill": false,
-        "filled_by_claude": [],
+        "filled_by_claude": [
+          "level-up moves",
+          "TM/HM moves",
+          "tutor moves",
+          "egg moves",
+          "height",
+          "weight",
+          "body color",
+          "catch rate",
+          "base exp",
+          "growth rate",
+          "base friendship",
+          "gender",
+          "egg groups",
+          "egg cycles"
+        ],
+        "claude_sure": {
+          "level-up moves": 55,
+          "TM/HM moves": 60,
+          "tutor moves": 50,
+          "egg moves": 50,
+          "height": 45,
+          "weight": 35,
+          "body color": 90,
+          "catch rate": 60,
+          "base exp": 85,
+          "growth rate": 49,
+          "base friendship": 90,
+          "gender": 68,
+          "egg groups": 57,
+          "egg cycles": 65
+        },
         "body_shape": "an upright body on two legs without a tail",
         "movement": "It walks upright on two legs.",
         "look": null
@@ -41297,9 +41823,9 @@
       ],
       "category": null,
       "description": null,
-      "height_m": null,
-      "weight_kg": null,
-      "body_color": null,
+      "height_m": 1.2,
+      "weight_kg": 42,
+      "body_color": "red",
       "abilities": {
         "primary": "Curious Medicine",
         "secondary": "Effect Spore",
@@ -41316,13 +41842,15 @@
       "ev_yield": {
         "sp_defense": 2
       },
-      "catch_rate": null,
-      "base_exp": null,
-      "growth_rate": null,
-      "base_friendship": null,
-      "gender": null,
-      "egg_groups": [],
-      "egg_cycles": null,
+      "catch_rate": 60,
+      "base_exp": 147,
+      "growth_rate": "medium_fast",
+      "base_friendship": 70,
+      "gender": 50,
+      "egg_groups": [
+        "field"
+      ],
+      "egg_cycles": 20,
       "held_items": {
         "common": null,
         "rare": null
@@ -41330,9 +41858,129 @@
       "evolutions": [],
       "forms": [],
       "learnset": {
-        "level_up": [],
-        "tm_hm": [],
-        "tutor": [],
+        "level_up": [
+          {
+            "level": 1,
+            "move": "Acid"
+          },
+          {
+            "level": 1,
+            "move": "Confusion"
+          },
+          {
+            "level": 1,
+            "move": "Growl"
+          },
+          {
+            "level": 1,
+            "move": "Tackle"
+          },
+          {
+            "level": 5,
+            "move": "Hypnosis"
+          },
+          {
+            "level": 9,
+            "move": "Yawn"
+          },
+          {
+            "level": 10,
+            "move": "Calm Mind"
+          },
+          {
+            "level": 15,
+            "move": "Psybeam"
+          },
+          {
+            "level": 15,
+            "move": "Stored Power"
+          },
+          {
+            "level": 24,
+            "move": "Psyshock"
+          },
+          {
+            "level": 25,
+            "move": "Venoshock"
+          },
+          {
+            "level": 29,
+            "move": "Extrasensory"
+          },
+          {
+            "level": 30,
+            "move": "Nasty Plot"
+          },
+          {
+            "level": 35,
+            "move": "Toxic"
+          },
+          {
+            "level": 40,
+            "move": "Sludge Bomb"
+          },
+          {
+            "level": 41,
+            "move": "Psychic"
+          },
+          {
+            "level": 45,
+            "move": "Heal Pulse"
+          },
+          {
+            "level": 52,
+            "move": "Future Sight"
+          }
+        ],
+        "tm_hm": [
+          "Calm Mind",
+          "Toxic",
+          "Hidden Power",
+          "Sunny Day",
+          "Hyper Beam",
+          "Light Screen",
+          "Protect",
+          "Rain Dance",
+          "Safeguard",
+          "Frustration",
+          "Return",
+          "Psychic",
+          "Shadow Ball",
+          "Double Team",
+          "Reflect",
+          "Sludge Bomb",
+          "Facade",
+          "Secret Power",
+          "Rest",
+          "Attract",
+          "Skill Swap",
+          "Focus Blast",
+          "Energy Ball",
+          "Fling",
+          "Charge Beam",
+          "Endure",
+          "Giga Impact",
+          "Flash",
+          "Thunder Wave",
+          "Psych Up",
+          "Captivate",
+          "Sleep Talk",
+          "Natural Gift",
+          "Poison Jab",
+          "Grass Knot",
+          "Swagger",
+          "Substitute",
+          "Trick Room",
+          "Psyshock",
+          "Venoshock",
+          "Acid Spray",
+          "Psychic Terrain",
+          "Expanding Force"
+        ],
+        "tutor": [
+          "Body Slam",
+          "Zen Headbutt"
+        ],
         "egg": []
       },
       "encounters": [],
@@ -41342,7 +41990,36 @@
         "notes": null,
         "wishes": null,
         "claude_fill": false,
-        "filled_by_claude": [],
+        "filled_by_claude": [
+          "level-up moves",
+          "TM/HM moves",
+          "tutor moves",
+          "height",
+          "weight",
+          "body color",
+          "catch rate",
+          "base exp",
+          "growth rate",
+          "base friendship",
+          "gender",
+          "egg groups",
+          "egg cycles"
+        ],
+        "claude_sure": {
+          "level-up moves": 56,
+          "TM/HM moves": 61,
+          "tutor moves": 51,
+          "height": 45,
+          "weight": 45,
+          "body color": 90,
+          "catch rate": 60,
+          "base exp": 85,
+          "growth rate": 48,
+          "base friendship": 90,
+          "gender": 74,
+          "egg groups": 40,
+          "egg cycles": 65
+        },
         "body_shape": "an upright body on two legs without a tail",
         "movement": "It floats in the air.",
         "look": null
@@ -41626,9 +42303,9 @@
       ],
       "category": null,
       "description": null,
-      "height_m": null,
-      "weight_kg": null,
-      "body_color": null,
+      "height_m": 0.4,
+      "weight_kg": 10.1,
+      "body_color": "blue",
       "abilities": {
         "primary": "Speed Boost",
         "secondary": "Limber",
@@ -41645,13 +42322,15 @@
       "ev_yield": {
         "speed": 1
       },
-      "catch_rate": null,
-      "base_exp": null,
-      "growth_rate": null,
-      "base_friendship": null,
-      "gender": null,
-      "egg_groups": [],
-      "egg_cycles": null,
+      "catch_rate": 255,
+      "base_exp": 51,
+      "growth_rate": "medium_fast",
+      "base_friendship": 70,
+      "gender": 50,
+      "egg_groups": [
+        "field"
+      ],
+      "egg_cycles": 20,
       "held_items": {
         "common": null,
         "rare": null
@@ -41665,10 +42344,106 @@
       ],
       "forms": [],
       "learnset": {
-        "level_up": [],
-        "tm_hm": [],
-        "tutor": [],
-        "egg": []
+        "level_up": [
+          {
+            "level": 1,
+            "move": "Growl"
+          },
+          {
+            "level": 1,
+            "move": "Scratch"
+          },
+          {
+            "level": 4,
+            "move": "Sand Attack"
+          },
+          {
+            "level": 5,
+            "move": "Fake Out"
+          },
+          {
+            "level": 11,
+            "move": "Bite"
+          },
+          {
+            "level": 12,
+            "move": "Fury Swipes"
+          },
+          {
+            "level": 16,
+            "move": "Torment"
+          },
+          {
+            "level": 21,
+            "move": "Assurance"
+          },
+          {
+            "level": 28,
+            "move": "Sucker Punch"
+          },
+          {
+            "level": 36,
+            "move": "Night Slash"
+          },
+          {
+            "level": 40,
+            "move": "Play Rough"
+          },
+          {
+            "level": 41,
+            "move": "Foul Play"
+          }
+        ],
+        "tm_hm": [
+          "Toxic",
+          "Hidden Power",
+          "Sunny Day",
+          "Taunt",
+          "Protect",
+          "Rain Dance",
+          "Frustration",
+          "Iron Tail",
+          "Return",
+          "Dig",
+          "Shadow Ball",
+          "Double Team",
+          "Aerial Ace",
+          "Torment",
+          "Facade",
+          "Secret Power",
+          "Rest",
+          "Attract",
+          "Thief",
+          "Fling",
+          "Endure",
+          "Embargo",
+          "Shadow Claw",
+          "Payback",
+          "Psych Up",
+          "Dark Pulse",
+          "Sleep Talk",
+          "Swagger",
+          "U-turn",
+          "Substitute",
+          "Foul Play",
+          "Play Rough",
+          "Cut"
+        ],
+        "tutor": [
+          "Snarl"
+        ],
+        "egg": [
+          "Feint Attack",
+          "Pursuit",
+          "Covet",
+          "Yawn",
+          "Slash",
+          "Punishment",
+          "Copycat",
+          "Fake Tears",
+          "Knock Off",
+          "Encore"
+        ]
       },
       "encounters": [],
       "design": {
@@ -41677,7 +42452,38 @@
         "notes": null,
         "wishes": null,
         "claude_fill": false,
-        "filled_by_claude": [],
+        "filled_by_claude": [
+          "level-up moves",
+          "TM/HM moves",
+          "tutor moves",
+          "egg moves",
+          "height",
+          "weight",
+          "body color",
+          "catch rate",
+          "base exp",
+          "growth rate",
+          "base friendship",
+          "gender",
+          "egg groups",
+          "egg cycles"
+        ],
+        "claude_sure": {
+          "level-up moves": 75,
+          "TM/HM moves": 80,
+          "tutor moves": 70,
+          "egg moves": 70,
+          "height": 45,
+          "weight": 45,
+          "body color": 90,
+          "catch rate": 60,
+          "base exp": 85,
+          "growth rate": 68,
+          "base friendship": 90,
+          "gender": 79,
+          "egg groups": 80,
+          "egg cycles": 65
+        },
         "body_shape": "a quadruped body",
         "movement": "It walks on four legs.",
         "look": "A blue and orange rat with a race flag"
@@ -41715,9 +42521,9 @@
       ],
       "category": null,
       "description": null,
-      "height_m": null,
-      "weight_kg": null,
-      "body_color": null,
+      "height_m": 1.1,
+      "weight_kg": 37.5,
+      "body_color": "blue",
       "abilities": {
         "primary": "Speed Boost",
         "secondary": "Limber",
@@ -41734,13 +42540,15 @@
       "ev_yield": {
         "speed": 3
       },
-      "catch_rate": null,
-      "base_exp": null,
-      "growth_rate": null,
-      "base_friendship": null,
-      "gender": null,
-      "egg_groups": [],
-      "egg_cycles": null,
+      "catch_rate": 90,
+      "base_exp": 145,
+      "growth_rate": "medium_fast",
+      "base_friendship": 70,
+      "gender": 50,
+      "egg_groups": [
+        "field"
+      ],
+      "egg_cycles": 20,
       "held_items": {
         "common": null,
         "rare": null
@@ -41750,12 +42558,119 @@
       "learnset": {
         "level_up": [
           {
+            "level": 1,
+            "move": "Fake Out"
+          },
+          {
+            "level": 1,
+            "move": "Growl"
+          },
+          {
+            "level": 1,
+            "move": "Quick Attack"
+          },
+          {
+            "level": 1,
+            "move": "Sand Attack"
+          },
+          {
+            "level": 1,
+            "move": "Scratch"
+          },
+          {
+            "level": 11,
+            "move": "Bite"
+          },
+          {
+            "level": 12,
+            "move": "Fury Swipes"
+          },
+          {
+            "level": 13,
+            "move": "Snarl"
+          },
+          {
+            "level": 16,
+            "move": "Torment"
+          },
+          {
+            "level": 23,
+            "move": "Assurance"
+          },
+          {
             "level": 28,
             "move": "Baton Pass"
+          },
+          {
+            "level": 29,
+            "move": "Hone Claws"
+          },
+          {
+            "level": 34,
+            "move": "Sucker Punch"
+          },
+          {
+            "level": 40,
+            "move": "Nasty Plot"
+          },
+          {
+            "level": 41,
+            "move": "Foul Play"
+          },
+          {
+            "level": 46,
+            "move": "Night Slash"
+          },
+          {
+            "level": 52,
+            "move": "Play Rough"
           }
         ],
-        "tm_hm": [],
-        "tutor": [],
+        "tm_hm": [
+          "Toxic",
+          "Hidden Power",
+          "Sunny Day",
+          "Taunt",
+          "Hyper Beam",
+          "Protect",
+          "Rain Dance",
+          "Frustration",
+          "Iron Tail",
+          "Return",
+          "Shadow Ball",
+          "Brick Break",
+          "Double Team",
+          "Aerial Ace",
+          "Torment",
+          "Facade",
+          "Secret Power",
+          "Rest",
+          "Attract",
+          "Thief",
+          "Fling",
+          "Endure",
+          "Embargo",
+          "Shadow Claw",
+          "Payback",
+          "Giga Impact",
+          "Thunder Wave",
+          "Psych Up",
+          "Dark Pulse",
+          "Sleep Talk",
+          "Grass Knot",
+          "Swagger",
+          "U-turn",
+          "Substitute",
+          "Foul Play",
+          "Play Rough",
+          "Cut",
+          "Rock Smash",
+          "Dig"
+        ],
+        "tutor": [
+          "Nasty Plot",
+          "Snarl"
+        ],
         "egg": []
       },
       "encounters": [],
@@ -41765,7 +42680,36 @@
         "notes": null,
         "wishes": null,
         "claude_fill": false,
-        "filled_by_claude": [],
+        "filled_by_claude": [
+          "level-up moves",
+          "TM/HM moves",
+          "tutor moves",
+          "height",
+          "weight",
+          "body color",
+          "catch rate",
+          "base exp",
+          "growth rate",
+          "base friendship",
+          "gender",
+          "egg groups",
+          "egg cycles"
+        ],
+        "claude_sure": {
+          "level-up moves": 71,
+          "TM/HM moves": 76,
+          "tutor moves": 66,
+          "height": 55,
+          "weight": 55,
+          "body color": 90,
+          "catch rate": 60,
+          "base exp": 85,
+          "growth rate": 68,
+          "base friendship": 90,
+          "gender": 79,
+          "egg groups": 80,
+          "egg cycles": 65
+        },
         "body_shape": "a quadruped body",
         "movement": "It walks on four legs.",
         "look": "A rat with flag on tail"
@@ -41802,9 +42746,9 @@
       ],
       "category": null,
       "description": null,
-      "height_m": null,
-      "weight_kg": null,
-      "body_color": null,
+      "height_m": 0.3,
+      "weight_kg": 0.3,
+      "body_color": "red",
       "abilities": {
         "primary": "Levitate",
         "secondary": null,
@@ -41822,13 +42766,15 @@
         "sp_attack": 1,
         "speed": 1
       },
-      "catch_rate": null,
-      "base_exp": null,
-      "growth_rate": null,
-      "base_friendship": null,
-      "gender": null,
-      "egg_groups": [],
-      "egg_cycles": null,
+      "catch_rate": 45,
+      "base_exp": 154,
+      "growth_rate": "medium_fast",
+      "base_friendship": 70,
+      "gender": "genderless",
+      "egg_groups": [
+        "amorphous"
+      ],
+      "egg_cycles": 20,
       "held_items": {
         "common": null,
         "rare": null
@@ -41949,10 +42895,130 @@
         }
       ],
       "learnset": {
-        "level_up": [],
-        "tm_hm": [],
-        "tutor": [],
-        "egg": []
+        "level_up": [
+          {
+            "level": 1,
+            "move": "Growl"
+          },
+          {
+            "level": 1,
+            "move": "Tail Whip"
+          },
+          {
+            "level": 1,
+            "move": "Thunder Shock"
+          },
+          {
+            "level": 1,
+            "move": "Thunder Wave"
+          },
+          {
+            "level": 4,
+            "move": "Helping Hand"
+          },
+          {
+            "level": 9,
+            "move": "Shock Wave"
+          },
+          {
+            "level": 10,
+            "move": "Encore"
+          },
+          {
+            "level": 16,
+            "move": "Swift"
+          },
+          {
+            "level": 19,
+            "move": "Electro Ball"
+          },
+          {
+            "level": 22,
+            "move": "Copycat"
+          },
+          {
+            "level": 26,
+            "move": "Charge"
+          },
+          {
+            "level": 36,
+            "move": "Discharge"
+          },
+          {
+            "level": 37,
+            "move": "Agility"
+          },
+          {
+            "level": 40,
+            "move": "Thunderbolt"
+          },
+          {
+            "level": 43,
+            "move": "Thunder"
+          },
+          {
+            "level": 44,
+            "move": "Light Screen"
+          },
+          {
+            "level": 46,
+            "move": "Nasty Plot"
+          },
+          {
+            "level": 49,
+            "move": "Entrainment"
+          }
+        ],
+        "tm_hm": [
+          "Toxic",
+          "Hidden Power",
+          "Hyper Beam",
+          "Light Screen",
+          "Protect",
+          "Rain Dance",
+          "Frustration",
+          "Iron Tail",
+          "Thunderbolt",
+          "Thunder",
+          "Return",
+          "Double Team",
+          "Shock Wave",
+          "Facade",
+          "Secret Power",
+          "Rest",
+          "Attract",
+          "Fling",
+          "Charge Beam",
+          "Endure",
+          "Giga Impact",
+          "Flash",
+          "Thunder Wave",
+          "Sleep Talk",
+          "Natural Gift",
+          "Swagger",
+          "Substitute",
+          "Electroweb",
+          "Eerie Impulse",
+          "Electric Terrain",
+          "Focus Blast",
+          "Surf"
+        ],
+        "tutor": [
+          "Body Slam",
+          "Charm",
+          "Endeavor",
+          "Volt Switch",
+          "Dazzling Gleam",
+          "Air Slash"
+        ],
+        "egg": [
+          "Tearful Look",
+          "Fake Tears",
+          "Charm",
+          "Wish",
+          "Lucky Chant",
+          "Sing"
+        ]
       },
       "encounters": [],
       "design": {
@@ -41961,7 +43027,38 @@
         "notes": null,
         "wishes": null,
         "claude_fill": true,
-        "filled_by_claude": [],
+        "filled_by_claude": [
+          "level-up moves",
+          "TM/HM moves",
+          "tutor moves",
+          "egg moves",
+          "height",
+          "weight",
+          "body color",
+          "catch rate",
+          "base exp",
+          "growth rate",
+          "base friendship",
+          "gender",
+          "egg groups",
+          "egg cycles"
+        ],
+        "claude_sure": {
+          "level-up moves": 67,
+          "TM/HM moves": 72,
+          "tutor moves": 62,
+          "egg moves": 62,
+          "height": 45,
+          "weight": 45,
+          "body color": 90,
+          "catch rate": 60,
+          "base exp": 85,
+          "growth rate": 77,
+          "base friendship": 90,
+          "gender": 75,
+          "egg groups": 53,
+          "egg cycles": 65
+        },
         "body_shape": "only a head",
         "movement": "It floats in the air.",
         "look": "a floating black head surronded by red energy"
@@ -42450,9 +43547,9 @@
       ],
       "category": null,
       "description": null,
-      "height_m": null,
-      "weight_kg": null,
-      "body_color": null,
+      "height_m": 2,
+      "weight_kg": 179.6,
+      "body_color": "brown",
       "abilities": {
         "primary": null,
         "secondary": null,
@@ -42469,13 +43566,15 @@
       "ev_yield": {
         "attack": 3
       },
-      "catch_rate": null,
-      "base_exp": null,
-      "growth_rate": null,
-      "base_friendship": null,
-      "gender": null,
-      "egg_groups": [],
-      "egg_cycles": null,
+      "catch_rate": 3,
+      "base_exp": 300,
+      "growth_rate": "slow",
+      "base_friendship": 0,
+      "gender": "genderless",
+      "egg_groups": [
+        "undiscovered"
+      ],
+      "egg_cycles": 120,
       "held_items": {
         "common": null,
         "rare": null
@@ -42483,9 +43582,130 @@
       "evolutions": [],
       "forms": [],
       "learnset": {
-        "level_up": [],
-        "tm_hm": [],
-        "tutor": [],
+        "level_up": [
+          {
+            "level": 1,
+            "move": "Focus Energy"
+          },
+          {
+            "level": 1,
+            "move": "Leer"
+          },
+          {
+            "level": 1,
+            "move": "Stomp"
+          },
+          {
+            "level": 1,
+            "move": "Sunny Day"
+          },
+          {
+            "level": 7,
+            "move": "Fire Fang"
+          },
+          {
+            "level": 8,
+            "move": "Flame Charge"
+          },
+          {
+            "level": 12,
+            "move": "Bite"
+          },
+          {
+            "level": 14,
+            "move": "Headbutt"
+          },
+          {
+            "level": 18,
+            "move": "Growth"
+          },
+          {
+            "level": 28,
+            "move": "Flame Wheel"
+          },
+          {
+            "level": 30,
+            "move": "Scary Face"
+          },
+          {
+            "level": 42,
+            "move": "Crunch"
+          },
+          {
+            "level": 49,
+            "move": "Night Slash"
+          },
+          {
+            "level": 54,
+            "move": "Fire Punch"
+          },
+          {
+            "level": 63,
+            "move": "Foul Play"
+          },
+          {
+            "level": 70,
+            "move": "Thrash"
+          },
+          {
+            "level": 72,
+            "move": "Flare Blitz"
+          },
+          {
+            "level": 72,
+            "move": "Hammer Arm"
+          },
+          {
+            "level": 77,
+            "move": "Throat Chop"
+          }
+        ],
+        "tm_hm": [
+          "Roar",
+          "Toxic",
+          "Sunny Day",
+          "Taunt",
+          "Hyper Beam",
+          "Protect",
+          "Rain Dance",
+          "Frustration",
+          "Solar Beam",
+          "Return",
+          "Dig",
+          "Brick Break",
+          "Double Team",
+          "Flamethrower",
+          "Fire Blast",
+          "Aerial Ace",
+          "Facade",
+          "Rest",
+          "Thief",
+          "Overheat",
+          "Fling",
+          "Endure",
+          "Will-O-Wisp",
+          "Payback",
+          "Giga Impact",
+          "Stone Edge",
+          "Dark Pulse",
+          "Rock Slide",
+          "Sleep Talk",
+          "Swagger",
+          "Substitute",
+          "Flame Charge",
+          "Foul Play",
+          "Swords Dance",
+          "U-turn"
+        ],
+        "tutor": [
+          "Body Slam",
+          "Fire Fang",
+          "Flare Blitz",
+          "Heat Wave",
+          "Iron Head",
+          "Snarl",
+          "Zen Headbutt"
+        ],
         "egg": []
       },
       "encounters": [],
@@ -42495,7 +43715,36 @@
         "notes": null,
         "wishes": null,
         "claude_fill": false,
-        "filled_by_claude": [],
+        "filled_by_claude": [
+          "level-up moves",
+          "TM/HM moves",
+          "tutor moves",
+          "height",
+          "weight",
+          "body color",
+          "catch rate",
+          "base exp",
+          "growth rate",
+          "base friendship",
+          "gender",
+          "egg groups",
+          "egg cycles"
+        ],
+        "claude_sure": {
+          "level-up moves": 68,
+          "TM/HM moves": 73,
+          "tutor moves": 63,
+          "height": 55,
+          "weight": 35,
+          "body color": 90,
+          "catch rate": 90,
+          "base exp": 85,
+          "growth rate": 90,
+          "base friendship": 54,
+          "gender": 75,
+          "egg groups": 90,
+          "egg cycles": 90
+        },
         "body_shape": null,
         "movement": null,
         "look": null
@@ -42618,9 +43867,9 @@
       ],
       "category": null,
       "description": null,
-      "height_m": null,
-      "weight_kg": null,
-      "body_color": null,
+      "height_m": 2.7,
+      "weight_kg": 157.5,
+      "body_color": "black",
       "abilities": {
         "primary": "Anger Point",
         "secondary": null,
@@ -42637,13 +43886,15 @@
       "ev_yield": {
         "attack": 3
       },
-      "catch_rate": null,
-      "base_exp": null,
-      "growth_rate": null,
-      "base_friendship": null,
-      "gender": null,
-      "egg_groups": [],
-      "egg_cycles": null,
+      "catch_rate": 3,
+      "base_exp": 306,
+      "growth_rate": "slow",
+      "base_friendship": 0,
+      "gender": "genderless",
+      "egg_groups": [
+        "undiscovered"
+      ],
+      "egg_cycles": 120,
       "held_items": {
         "common": null,
         "rare": null
@@ -42651,9 +43902,121 @@
       "evolutions": [],
       "forms": [],
       "learnset": {
-        "level_up": [],
-        "tm_hm": [],
-        "tutor": [],
+        "level_up": [
+          {
+            "level": 1,
+            "move": "Leer"
+          },
+          {
+            "level": 1,
+            "move": "Power Trip"
+          },
+          {
+            "level": 1,
+            "move": "Spite"
+          },
+          {
+            "level": 5,
+            "move": "Taunt"
+          },
+          {
+            "level": 10,
+            "move": "Snarl"
+          },
+          {
+            "level": 15,
+            "move": "Disable"
+          },
+          {
+            "level": 20,
+            "move": "Assurance"
+          },
+          {
+            "level": 20,
+            "move": "Sucker Punch"
+          },
+          {
+            "level": 35,
+            "move": "Crunch"
+          },
+          {
+            "level": 40,
+            "move": "Throat Chop"
+          },
+          {
+            "level": 45,
+            "move": "Knock Off"
+          },
+          {
+            "level": 45,
+            "move": "Psychic"
+          },
+          {
+            "level": 50,
+            "move": "Night Slash"
+          },
+          {
+            "level": 55,
+            "move": "Phantom Force"
+          },
+          {
+            "level": 60,
+            "move": "Foul Play"
+          },
+          {
+            "level": 65,
+            "move": "Dragon Rush"
+          },
+          {
+            "level": 70,
+            "move": "Jaw Lock"
+          },
+          {
+            "level": 80,
+            "move": "Bite"
+          },
+          {
+            "level": 85,
+            "move": "Hyper Beam"
+          }
+        ],
+        "tm_hm": [
+          "Toxic",
+          "Hidden Power",
+          "Sunny Day",
+          "Taunt",
+          "Hyper Beam",
+          "Protect",
+          "Rain Dance",
+          "Frustration",
+          "Return",
+          "Brick Break",
+          "Double Team",
+          "Aerial Ace",
+          "Torment",
+          "Facade",
+          "Secret Power",
+          "Rest",
+          "Thief",
+          "Fling",
+          "Endure",
+          "Shadow Claw",
+          "Payback",
+          "Giga Impact",
+          "Dark Pulse",
+          "Rock Slide",
+          "Sleep Talk",
+          "Swagger",
+          "U-turn",
+          "Substitute",
+          "Foul Play",
+          "Cut"
+        ],
+        "tutor": [
+          "Body Slam",
+          "Snarl",
+          "Zen Headbutt"
+        ],
         "egg": []
       },
       "encounters": [],
@@ -42663,7 +44026,36 @@
         "notes": null,
         "wishes": null,
         "claude_fill": false,
-        "filled_by_claude": [],
+        "filled_by_claude": [
+          "level-up moves",
+          "TM/HM moves",
+          "tutor moves",
+          "height",
+          "weight",
+          "body color",
+          "catch rate",
+          "base exp",
+          "growth rate",
+          "base friendship",
+          "gender",
+          "egg groups",
+          "egg cycles"
+        ],
+        "claude_sure": {
+          "level-up moves": 74,
+          "TM/HM moves": 79,
+          "tutor moves": 69,
+          "height": 35,
+          "weight": 35,
+          "body color": 90,
+          "catch rate": 90,
+          "base exp": 85,
+          "growth rate": 90,
+          "base friendship": 80,
+          "gender": 75,
+          "egg groups": 90,
+          "egg cycles": 90
+        },
         "body_shape": "an upright body on two legs without a tail",
         "movement": "It walks upright on two legs.",
         "look": "Enderman from minecraft"
@@ -42702,9 +44094,9 @@
       ],
       "category": null,
       "description": null,
-      "height_m": null,
-      "weight_kg": null,
-      "body_color": null,
+      "height_m": 3,
+      "weight_kg": 215,
+      "body_color": "green",
       "abilities": {
         "primary": "Lightning Rod",
         "secondary": null,
@@ -42723,13 +44115,15 @@
         "attack": 1,
         "sp_attack": 1
       },
-      "catch_rate": null,
-      "base_exp": null,
-      "growth_rate": null,
-      "base_friendship": null,
-      "gender": null,
-      "egg_groups": [],
-      "egg_cycles": null,
+      "catch_rate": 3,
+      "base_exp": 306,
+      "growth_rate": "slow",
+      "base_friendship": 0,
+      "gender": "genderless",
+      "egg_groups": [
+        "undiscovered"
+      ],
+      "egg_cycles": 120,
       "held_items": {
         "common": null,
         "rare": null
@@ -42737,9 +44131,158 @@
       "evolutions": [],
       "forms": [],
       "learnset": {
-        "level_up": [],
-        "tm_hm": [],
-        "tutor": [],
+        "level_up": [
+          {
+            "level": 1,
+            "move": "Absorb"
+          },
+          {
+            "level": 1,
+            "move": "Ancient Power"
+          },
+          {
+            "level": 1,
+            "move": "Scary Face"
+          },
+          {
+            "level": 5,
+            "move": "Light Screen"
+          },
+          {
+            "level": 8,
+            "move": "Slash"
+          },
+          {
+            "level": 9,
+            "move": "Tackle"
+          },
+          {
+            "level": 10,
+            "move": "Echoed Voice"
+          },
+          {
+            "level": 11,
+            "move": "Razor Leaf"
+          },
+          {
+            "level": 12,
+            "move": "Mega Drain"
+          },
+          {
+            "level": 16,
+            "move": "Crunch"
+          },
+          {
+            "level": 20,
+            "move": "Night Slash"
+          },
+          {
+            "level": 24,
+            "move": "Tri Attack"
+          },
+          {
+            "level": 25,
+            "move": "Seed Bomb"
+          },
+          {
+            "level": 26,
+            "move": "Giga Drain"
+          },
+          {
+            "level": 36,
+            "move": "Energy Ball"
+          },
+          {
+            "level": 40,
+            "move": "Grassy Terrain"
+          },
+          {
+            "level": 41,
+            "move": "Body Slam"
+          },
+          {
+            "level": 42,
+            "move": "Leaf Blade"
+          },
+          {
+            "level": 45,
+            "move": "Ingrain"
+          },
+          {
+            "level": 56,
+            "move": "Hyper Voice"
+          },
+          {
+            "level": 70,
+            "move": "Double-Edge"
+          },
+          {
+            "level": 75,
+            "move": "Solar Beam"
+          },
+          {
+            "level": 80,
+            "move": "Power Whip"
+          },
+          {
+            "level": 85,
+            "move": "Giga Impact"
+          },
+          {
+            "level": 85,
+            "move": "Hyper Beam"
+          }
+        ],
+        "tm_hm": [
+          "Toxic",
+          "Bullet Seed",
+          "Hidden Power",
+          "Sunny Day",
+          "Hyper Beam",
+          "Protect",
+          "Rain Dance",
+          "Giga Drain",
+          "Safeguard",
+          "Frustration",
+          "Solar Beam",
+          "Thunderbolt",
+          "Thunder",
+          "Earthquake",
+          "Return",
+          "Brick Break",
+          "Double Team",
+          "Aerial Ace",
+          "Facade",
+          "Secret Power",
+          "Rest",
+          "Focus Blast",
+          "Energy Ball",
+          "Fling",
+          "Endure",
+          "Giga Impact",
+          "Thunder Wave",
+          "Psych Up",
+          "Rock Slide",
+          "Sleep Talk",
+          "Natural Gift",
+          "Grass Knot",
+          "Swagger",
+          "Substitute",
+          "Body Press",
+          "Cut",
+          "Strength"
+        ],
+        "tutor": [
+          "Body Slam",
+          "Earth Power",
+          "Endeavor",
+          "Hyper Voice",
+          "Leaf Storm",
+          "Magical Leaf",
+          "Seed Bomb",
+          "Weather Ball",
+          "Zen Headbutt"
+        ],
         "egg": []
       },
       "encounters": [],
@@ -42749,7 +44292,36 @@
         "notes": null,
         "wishes": null,
         "claude_fill": false,
-        "filled_by_claude": [],
+        "filled_by_claude": [
+          "level-up moves",
+          "TM/HM moves",
+          "tutor moves",
+          "height",
+          "weight",
+          "body color",
+          "catch rate",
+          "base exp",
+          "growth rate",
+          "base friendship",
+          "gender",
+          "egg groups",
+          "egg cycles"
+        ],
+        "claude_sure": {
+          "level-up moves": 58,
+          "TM/HM moves": 63,
+          "tutor moves": 53,
+          "height": 45,
+          "weight": 45,
+          "body color": 90,
+          "catch rate": 90,
+          "base exp": 85,
+          "growth rate": 90,
+          "base friendship": 72,
+          "gender": 75,
+          "egg groups": 90,
+          "egg cycles": 90
+        },
         "body_shape": "a quadruped body",
         "movement": "It walks on four legs.",
         "look": "creeper"
@@ -42787,9 +44359,9 @@
       ],
       "category": null,
       "description": null,
-      "height_m": null,
-      "weight_kg": null,
-      "body_color": null,
+      "height_m": 2.5,
+      "weight_kg": 567.9,
+      "body_color": "white",
       "abilities": {
         "primary": "Sap Sipper",
         "secondary": null,
@@ -42806,13 +44378,15 @@
       "ev_yield": {
         "attack": 3
       },
-      "catch_rate": null,
-      "base_exp": null,
-      "growth_rate": null,
-      "base_friendship": null,
-      "gender": null,
-      "egg_groups": [],
-      "egg_cycles": null,
+      "catch_rate": 3,
+      "base_exp": 306,
+      "growth_rate": "slow",
+      "base_friendship": 0,
+      "gender": "genderless",
+      "egg_groups": [
+        "undiscovered"
+      ],
+      "egg_cycles": 120,
       "held_items": {
         "common": null,
         "rare": null
@@ -42942,7 +44516,30 @@
         "notes": null,
         "wishes": null,
         "claude_fill": false,
-        "filled_by_claude": [],
+        "filled_by_claude": [
+          "height",
+          "weight",
+          "body color",
+          "catch rate",
+          "base exp",
+          "growth rate",
+          "base friendship",
+          "gender",
+          "egg groups",
+          "egg cycles"
+        ],
+        "claude_sure": {
+          "height": 45,
+          "weight": 35,
+          "body color": 90,
+          "catch rate": 90,
+          "base exp": 85,
+          "growth rate": 90,
+          "base friendship": 62,
+          "gender": 75,
+          "egg groups": 90,
+          "egg cycles": 90
+        },
         "body_shape": "an upright body on two legs without a tail",
         "movement": "It walks on four legs.",
         "look": "Iron golem"
@@ -42980,9 +44577,9 @@
       ],
       "category": null,
       "description": null,
-      "height_m": null,
-      "weight_kg": null,
-      "body_color": null,
+      "height_m": 2,
+      "weight_kg": 82.2,
+      "body_color": "black",
       "abilities": {
         "primary": "Channeling",
         "secondary": null,
@@ -42999,13 +44596,15 @@
       "ev_yield": {
         "sp_attack": 3
       },
-      "catch_rate": null,
-      "base_exp": null,
-      "growth_rate": null,
-      "base_friendship": null,
-      "gender": null,
-      "egg_groups": [],
-      "egg_cycles": null,
+      "catch_rate": 3,
+      "base_exp": 324,
+      "growth_rate": "slow",
+      "base_friendship": 0,
+      "gender": "genderless",
+      "egg_groups": [
+        "undiscovered"
+      ],
+      "egg_cycles": 120,
       "held_items": {
         "common": null,
         "rare": null
@@ -43015,12 +44614,113 @@
       "learnset": {
         "level_up": [
           {
+            "level": 1,
+            "move": "Leer"
+          },
+          {
+            "level": 1,
+            "move": "Mud-Slap"
+          },
+          {
+            "level": 1,
+            "move": "Sand Tomb"
+          },
+          {
+            "level": 1,
+            "move": "Scary Face"
+          },
+          {
+            "level": 12,
+            "move": "Ancient Power"
+          },
+          {
+            "level": 12,
+            "move": "Hex"
+          },
+          {
+            "level": 14,
+            "move": "Confuse Ray"
+          },
+          {
+            "level": 14,
+            "move": "Mud Shot"
+          },
+          {
+            "level": 35,
+            "move": "Agility"
+          },
+          {
+            "level": 42,
+            "move": "Shadow Ball"
+          },
+          {
+            "level": 48,
+            "move": "Aura Sphere"
+          },
+          {
+            "level": 49,
+            "move": "Metal Sound"
+          },
+          {
             "level": 50,
             "move": "Wither Shot"
+          },
+          {
+            "level": 54,
+            "move": "Earth Power"
+          },
+          {
+            "level": 68,
+            "move": "Nasty Plot"
+          },
+          {
+            "level": 70,
+            "move": "Mirror Coat"
+          },
+          {
+            "level": 91,
+            "move": "Hyper Beam"
           }
         ],
-        "tm_hm": [],
-        "tutor": [],
+        "tm_hm": [
+          "Calm Mind",
+          "Toxic",
+          "Hidden Power",
+          "Sunny Day",
+          "Hyper Beam",
+          "Protect",
+          "Rain Dance",
+          "Frustration",
+          "Thunderbolt",
+          "Earthquake",
+          "Return",
+          "Psychic",
+          "Shadow Ball",
+          "Double Team",
+          "Sandstorm",
+          "Rock Tomb",
+          "Facade",
+          "Secret Power",
+          "Rest",
+          "Endure",
+          "Will-O-Wisp",
+          "Giga Impact",
+          "Thunder Wave",
+          "Stealth Rock",
+          "Psych Up",
+          "Rock Slide",
+          "Sleep Talk",
+          "Swagger",
+          "Substitute",
+          "Bulldoze",
+          "Ice Beam"
+        ],
+        "tutor": [
+          "Body Slam",
+          "Earth Power",
+          "Poltergeist",
+          "Volt Switch"
+        ],
         "egg": []
       },
       "encounters": [],
@@ -43030,7 +44730,36 @@
         "notes": null,
         "wishes": null,
         "claude_fill": false,
-        "filled_by_claude": [],
+        "filled_by_claude": [
+          "level-up moves",
+          "TM/HM moves",
+          "tutor moves",
+          "height",
+          "weight",
+          "body color",
+          "catch rate",
+          "base exp",
+          "growth rate",
+          "base friendship",
+          "gender",
+          "egg groups",
+          "egg cycles"
+        ],
+        "claude_sure": {
+          "level-up moves": 54,
+          "TM/HM moves": 59,
+          "tutor moves": 49,
+          "height": 35,
+          "weight": 35,
+          "body color": 90,
+          "catch rate": 90,
+          "base exp": 85,
+          "growth rate": 90,
+          "base friendship": 58,
+          "gender": 75,
+          "egg groups": 90,
+          "egg cycles": 90
+        },
         "body_shape": "several bodies joined together",
         "movement": "It floats in the air.",
         "look": "wither"
@@ -43069,9 +44798,9 @@
       ],
       "category": null,
       "description": null,
-      "height_m": null,
-      "weight_kg": null,
-      "body_color": null,
+      "height_m": 0.1,
+      "weight_kg": 0.6,
+      "body_color": "brown",
       "abilities": {
         "primary": "Swarm",
         "secondary": "Subwoofer",
@@ -43088,13 +44817,15 @@
       "ev_yield": {
         "sp_defense": 1
       },
-      "catch_rate": null,
-      "base_exp": null,
-      "growth_rate": null,
-      "base_friendship": null,
-      "gender": null,
-      "egg_groups": [],
-      "egg_cycles": null,
+      "catch_rate": 190,
+      "base_exp": 64,
+      "growth_rate": "medium_fast",
+      "base_friendship": 70,
+      "gender": 50,
+      "egg_groups": [
+        "bug"
+      ],
+      "egg_cycles": 20,
       "held_items": {
         "common": null,
         "rare": null
@@ -43108,10 +44839,114 @@
       ],
       "forms": [],
       "learnset": {
-        "level_up": [],
-        "tm_hm": [],
-        "tutor": [],
-        "egg": []
+        "level_up": [
+          {
+            "level": 1,
+            "move": "Absorb"
+          },
+          {
+            "level": 1,
+            "move": "Fury Cutter"
+          },
+          {
+            "level": 6,
+            "move": "Struggle Bug"
+          },
+          {
+            "level": 8,
+            "move": "Thunder Shock"
+          },
+          {
+            "level": 9,
+            "move": "String Shot"
+          },
+          {
+            "level": 13,
+            "move": "Thunder Wave"
+          },
+          {
+            "level": 16,
+            "move": "Electro Ball"
+          },
+          {
+            "level": 19,
+            "move": "Agility"
+          },
+          {
+            "level": 22,
+            "move": "Sucker Punch"
+          },
+          {
+            "level": 25,
+            "move": "Slash"
+          },
+          {
+            "level": 27,
+            "move": "Light Screen"
+          },
+          {
+            "level": 29,
+            "move": "Discharge"
+          },
+          {
+            "level": 32,
+            "move": "Screech"
+          },
+          {
+            "level": 36,
+            "move": "Gastro Acid"
+          },
+          {
+            "level": 40,
+            "move": "Bug Buzz"
+          },
+          {
+            "level": 41,
+            "move": "Thunderbolt"
+          }
+        ],
+        "tm_hm": [
+          "Toxic",
+          "Hidden Power",
+          "Sunny Day",
+          "Light Screen",
+          "Protect",
+          "Rain Dance",
+          "Giga Drain",
+          "Frustration",
+          "Thunderbolt",
+          "Thunder",
+          "Return",
+          "Double Team",
+          "Facade",
+          "Secret Power",
+          "Rest",
+          "Attract",
+          "Thief",
+          "Charge Beam",
+          "Endure",
+          "Flash",
+          "Thunder Wave",
+          "X-Scissor",
+          "Sleep Talk",
+          "Swagger",
+          "Substitute",
+          "Struggle Bug",
+          "Electroweb",
+          "Lunge"
+        ],
+        "tutor": [
+          "Bug Bite",
+          "Volt Switch"
+        ],
+        "egg": [
+          "Pin Missile",
+          "Camouflage",
+          "Disable",
+          "Pursuit",
+          "Signal Beam",
+          "Feint Attack"
+        ]
       },
       "encounters": [],
       "design": {
@@ -43120,7 +44955,38 @@
         "notes": null,
         "wishes": null,
         "claude_fill": false,
-        "filled_by_claude": [],
+        "filled_by_claude": [
+          "level-up moves",
+          "TM/HM moves",
+          "tutor moves",
+          "egg moves",
+          "height",
+          "weight",
+          "body color",
+          "catch rate",
+          "base exp",
+          "growth rate",
+          "base friendship",
+          "gender",
+          "egg groups",
+          "egg cycles"
+        ],
+        "claude_sure": {
+          "level-up moves": 79,
+          "TM/HM moves": 84,
+          "tutor moves": 74,
+          "egg moves": 74,
+          "height": 35,
+          "weight": 35,
+          "body color": 90,
+          "catch rate": 60,
+          "base exp": 85,
+          "growth rate": 71,
+          "base friendship": 90,
+          "gender": 75,
+          "egg groups": 65,
+          "egg cycles": 65
+        },
         "body_shape": null,
         "movement": null,
         "look": null
@@ -43485,9 +45351,9 @@
       ],
       "category": null,
       "description": null,
-      "height_m": null,
-      "weight_kg": null,
-      "body_color": null,
+      "height_m": 1.3,
+      "weight_kg": 91.3,
+      "body_color": "yellow",
       "abilities": {
         "primary": null,
         "secondary": null,
@@ -43504,13 +45370,15 @@
       "ev_yield": {
         "sp_attack": 3
       },
-      "catch_rate": null,
-      "base_exp": null,
-      "growth_rate": null,
-      "base_friendship": null,
-      "gender": null,
-      "egg_groups": [],
-      "egg_cycles": null,
+      "catch_rate": 45,
+      "base_exp": 181,
+      "growth_rate": "medium_fast",
+      "base_friendship": 70,
+      "gender": 50,
+      "egg_groups": [
+        "mineral"
+      ],
+      "egg_cycles": 20,
       "held_items": {
         "common": null,
         "rare": null
@@ -43518,9 +45386,125 @@
       "evolutions": [],
       "forms": [],
       "learnset": {
-        "level_up": [],
-        "tm_hm": [],
-        "tutor": [],
+        "level_up": [
+          {
+            "level": 1,
+            "move": "Confusion"
+          },
+          {
+            "level": 1,
+            "move": "Growl"
+          },
+          {
+            "level": 1,
+            "move": "Harden"
+          },
+          {
+            "level": 1,
+            "move": "Protect"
+          },
+          {
+            "level": 10,
+            "move": "Hypnosis"
+          },
+          {
+            "level": 18,
+            "move": "Ancient Power"
+          },
+          {
+            "level": 18,
+            "move": "Psybeam"
+          },
+          {
+            "level": 20,
+            "move": "Psyshock"
+          },
+          {
+            "level": 20,
+            "move": "Safeguard"
+          },
+          {
+            "level": 25,
+            "move": "Extrasensory"
+          },
+          {
+            "level": 30,
+            "move": "Power Gem"
+          },
+          {
+            "level": 35,
+            "move": "Expanding Force"
+          },
+          {
+            "level": 37,
+            "move": "Calm Mind"
+          },
+          {
+            "level": 40,
+            "move": "Psychic"
+          },
+          {
+            "level": 45,
+            "move": "Recover"
+          },
+          {
+            "level": 50,
+            "move": "Future Sight"
+          }
+        ],
+        "tm_hm": [
+          "Calm Mind",
+          "Toxic",
+          "Hidden Power",
+          "Sunny Day",
+          "Hyper Beam",
+          "Light Screen",
+          "Protect",
+          "Rain Dance",
+          "Safeguard",
+          "Frustration",
+          "Earthquake",
+          "Return",
+          "Psychic",
+          "Shadow Ball",
+          "Double Team",
+          "Reflect",
+          "Sandstorm",
+          "Rock Tomb",
+          "Facade",
+          "Secret Power",
+          "Rest",
+          "Attract",
+          "Skill Swap",
+          "Focus Blast",
+          "Energy Ball",
+          "Endure",
+          "Giga Impact",
+          "Rock Polish",
+          "Flash",
+          "Stone Edge",
+          "Thunder Wave",
+          "Stealth Rock",
+          "Psych Up",
+          "Rock Slide",
+          "Sleep Talk",
+          "Natural Gift",
+          "Grass Knot",
+          "Swagger",
+          "Substitute",
+          "Trick Room",
+          "Psyshock",
+          "Bulldoze",
+          "Psychic Terrain",
+          "Expanding Force"
+        ],
+        "tutor": [
+          "Ancient Power",
+          "Body Slam",
+          "Earth Power",
+          "Power Gem",
+          "Zen Headbutt"
+        ],
         "egg": []
       },
       "encounters": [],
@@ -43530,7 +45514,36 @@
         "notes": null,
         "wishes": null,
         "claude_fill": false,
-        "filled_by_claude": [],
+        "filled_by_claude": [
+          "level-up moves",
+          "TM/HM moves",
+          "tutor moves",
+          "height",
+          "weight",
+          "body color",
+          "catch rate",
+          "base exp",
+          "growth rate",
+          "base friendship",
+          "gender",
+          "egg groups",
+          "egg cycles"
+        ],
+        "claude_sure": {
+          "level-up moves": 53,
+          "TM/HM moves": 58,
+          "tutor moves": 48,
+          "height": 55,
+          "weight": 35,
+          "body color": 90,
+          "catch rate": 60,
+          "base exp": 85,
+          "growth rate": 47,
+          "base friendship": 90,
+          "gender": 60,
+          "egg groups": 45,
+          "egg cycles": 65
+        },
         "body_shape": "a body with fins",
         "movement": "It floats in the air, swimming with its fins.",
         "look": "Its a rock pokemon using its psycic powers to make sparks with rocks, wich project an electric shark over itself."
@@ -43730,9 +45743,9 @@
       ],
       "category": null,
       "description": null,
-      "height_m": null,
-      "weight_kg": null,
-      "body_color": null,
+      "height_m": 1,
+      "weight_kg": 31.1,
+      "body_color": "purple",
       "abilities": {
         "primary": "Download",
         "secondary": "Analytic",
@@ -43746,14 +45759,19 @@
         "sp_defense": 80,
         "speed": 80
       },
-      "ev_yield": null,
-      "catch_rate": null,
-      "base_exp": null,
-      "growth_rate": null,
-      "base_friendship": null,
-      "gender": null,
-      "egg_groups": [],
-      "egg_cycles": null,
+      "ev_yield": {
+        "hp": 1,
+        "attack": 1
+      },
+      "catch_rate": 75,
+      "base_exp": 168,
+      "growth_rate": "medium_fast",
+      "base_friendship": 70,
+      "gender": 50,
+      "egg_groups": [
+        "field"
+      ],
+      "egg_cycles": 20,
       "held_items": {
         "common": null,
         "rare": null
@@ -43761,10 +45779,122 @@
       "evolutions": [],
       "forms": [],
       "learnset": {
-        "level_up": [],
-        "tm_hm": [],
-        "tutor": [],
-        "egg": []
+        "level_up": [
+          {
+            "level": 1,
+            "move": "Nuzzle"
+          },
+          {
+            "level": 1,
+            "move": "Tackle"
+          },
+          {
+            "level": 1,
+            "move": "Thunder Shock"
+          },
+          {
+            "level": 1,
+            "move": "Thunder Wave"
+          },
+          {
+            "level": 5,
+            "move": "Quick Attack"
+          },
+          {
+            "level": 10,
+            "move": "Charge"
+          },
+          {
+            "level": 16,
+            "move": "Swift"
+          },
+          {
+            "level": 19,
+            "move": "Electro Ball"
+          },
+          {
+            "level": 20,
+            "move": "Parabolic Charge"
+          },
+          {
+            "level": 24,
+            "move": "Spark"
+          },
+          {
+            "level": 30,
+            "move": "Volt Switch"
+          },
+          {
+            "level": 37,
+            "move": "Agility"
+          },
+          {
+            "level": 40,
+            "move": "Discharge"
+          },
+          {
+            "level": 40,
+            "move": "Electric Terrain"
+          },
+          {
+            "level": 41,
+            "move": "Thunderbolt"
+          },
+          {
+            "level": 45,
+            "move": "Light Screen"
+          },
+          {
+            "level": 48,
+            "move": "Wild Charge"
+          },
+          {
+            "level": 49,
+            "move": "Thunder"
+          }
+        ],
+        "tm_hm": [
+          "Toxic",
+          "Hidden Power",
+          "Hyper Beam",
+          "Light Screen",
+          "Protect",
+          "Rain Dance",
+          "Frustration",
+          "Iron Tail",
+          "Thunderbolt",
+          "Thunder",
+          "Return",
+          "Dig",
+          "Double Team",
+          "Shock Wave",
+          "Facade",
+          "Secret Power",
+          "Rest",
+          "Attract",
+          "Charge Beam",
+          "Endure",
+          "Giga Impact",
+          "Flash",
+          "Thunder Wave",
+          "Sleep Talk",
+          "Swagger",
+          "Substitute",
+          "Electroweb",
+          "Eerie Impulse",
+          "Electric Terrain",
+          "Play Rough"
+        ],
+        "tutor": [
+          "Body Slam",
+          "Thunder Fang",
+          "Thunder Punch",
+          "Volt Switch"
+        ],
+        "egg": [
+          "Fake Tears",
+          "Wish"
+        ]
       },
       "encounters": [],
       "design": {
@@ -43773,7 +45903,40 @@
         "notes": null,
         "wishes": null,
         "claude_fill": false,
-        "filled_by_claude": [],
+        "filled_by_claude": [
+          "level-up moves",
+          "TM/HM moves",
+          "tutor moves",
+          "egg moves",
+          "height",
+          "weight",
+          "body color",
+          "EV yield",
+          "catch rate",
+          "base exp",
+          "growth rate",
+          "base friendship",
+          "gender",
+          "egg groups",
+          "egg cycles"
+        ],
+        "claude_sure": {
+          "level-up moves": 54,
+          "TM/HM moves": 59,
+          "tutor moves": 49,
+          "egg moves": 49,
+          "height": 45,
+          "weight": 35,
+          "body color": 90,
+          "EV yield": 85,
+          "catch rate": 60,
+          "base exp": 85,
+          "growth rate": 66,
+          "base friendship": 90,
+          "gender": 74,
+          "egg groups": 50,
+          "egg cycles": 65
+        },
         "body_shape": "a head and legs",
         "movement": "It walks upright on two legs.",
         "look": null
@@ -43811,9 +45974,9 @@
       ],
       "category": null,
       "description": null,
-      "height_m": null,
-      "weight_kg": null,
-      "body_color": null,
+      "height_m": 1.8,
+      "weight_kg": 66.6,
+      "body_color": "white",
       "abilities": {
         "primary": "Download",
         "secondary": "Analytic",
@@ -43827,14 +45990,19 @@
         "sp_defense": 100,
         "speed": 100
       },
-      "ev_yield": null,
-      "catch_rate": null,
-      "base_exp": null,
-      "growth_rate": null,
-      "base_friendship": null,
-      "gender": null,
-      "egg_groups": [],
-      "egg_cycles": null,
+      "ev_yield": {
+        "hp": 2,
+        "attack": 1
+      },
+      "catch_rate": 3,
+      "base_exp": 270,
+      "growth_rate": "slow",
+      "base_friendship": 35,
+      "gender": "genderless",
+      "egg_groups": [
+        "undiscovered"
+      ],
+      "egg_cycles": 120,
       "held_items": {
         "common": null,
         "rare": null
@@ -43842,9 +46010,114 @@
       "evolutions": [],
       "forms": [],
       "learnset": {
-        "level_up": [],
-        "tm_hm": [],
-        "tutor": [],
+        "level_up": [
+          {
+            "level": 1,
+            "move": "Fake Out"
+          },
+          {
+            "level": 1,
+            "move": "Leer"
+          },
+          {
+            "level": 1,
+            "move": "Quick Attack"
+          },
+          {
+            "level": 1,
+            "move": "Thunder Shock"
+          },
+          {
+            "level": 6,
+            "move": "Spark"
+          },
+          {
+            "level": 10,
+            "move": "Thunder Wave"
+          },
+          {
+            "level": 18,
+            "move": "Shock Wave"
+          },
+          {
+            "level": 21,
+            "move": "Electric Terrain"
+          },
+          {
+            "level": 30,
+            "move": "Charge"
+          },
+          {
+            "level": 30,
+            "move": "Charge Beam"
+          },
+          {
+            "level": 35,
+            "move": "Agility"
+          },
+          {
+            "level": 40,
+            "move": "Wild Charge"
+          },
+          {
+            "level": 45,
+            "move": "Discharge"
+          },
+          {
+            "level": 48,
+            "move": "Magnet Rise"
+          },
+          {
+            "level": 56,
+            "move": "Thunderbolt"
+          },
+          {
+            "level": 66,
+            "move": "Rain Dance"
+          },
+          {
+            "level": 70,
+            "move": "Zap Cannon"
+          },
+          {
+            "level": 72,
+            "move": "Thunder"
+          }
+        ],
+        "tm_hm": [
+          "Toxic",
+          "Hidden Power",
+          "Sunny Day",
+          "Hyper Beam",
+          "Light Screen",
+          "Protect",
+          "Rain Dance",
+          "Frustration",
+          "Thunderbolt",
+          "Thunder",
+          "Return",
+          "Double Team",
+          "Facade",
+          "Rest",
+          "Charge Beam",
+          "Endure",
+          "Giga Impact",
+          "Thunder Wave",
+          "Sleep Talk",
+          "Swagger",
+          "Substitute",
+          "Electroweb",
+          "Eerie Impulse",
+          "Electric Terrain",
+          "Brick Break",
+          "Earthquake"
+        ],
+        "tutor": [
+          "Body Slam",
+          "Thunder Fang",
+          "Thunder Punch",
+          "Volt Switch"
+        ],
         "egg": []
       },
       "encounters": [],
@@ -43854,7 +46127,38 @@
         "notes": null,
         "wishes": null,
         "claude_fill": false,
-        "filled_by_claude": [],
+        "filled_by_claude": [
+          "level-up moves",
+          "TM/HM moves",
+          "tutor moves",
+          "height",
+          "weight",
+          "body color",
+          "EV yield",
+          "catch rate",
+          "base exp",
+          "growth rate",
+          "base friendship",
+          "gender",
+          "egg groups",
+          "egg cycles"
+        ],
+        "claude_sure": {
+          "level-up moves": 67,
+          "TM/HM moves": 72,
+          "tutor moves": 62,
+          "height": 45,
+          "weight": 35,
+          "body color": 90,
+          "EV yield": 85,
+          "catch rate": 90,
+          "base exp": 85,
+          "growth rate": 90,
+          "base friendship": 53,
+          "gender": 75,
+          "egg groups": 90,
+          "egg cycles": 90
+        },
         "body_shape": "an upright body on two legs without a tail",
         "movement": "It walks upright on two legs.",
         "look": null
@@ -43974,9 +46278,9 @@
       ],
       "category": null,
       "description": null,
-      "height_m": null,
-      "weight_kg": null,
-      "body_color": null,
+      "height_m": 0.5,
+      "weight_kg": 8.6,
+      "body_color": "white",
       "abilities": {
         "primary": "Arctic Swimmer",
         "secondary": "Oblivious",
@@ -43990,14 +46294,19 @@
         "sp_defense": 40,
         "speed": 70
       },
-      "ev_yield": null,
-      "catch_rate": null,
-      "base_exp": null,
-      "growth_rate": null,
-      "base_friendship": null,
-      "gender": null,
-      "egg_groups": [],
-      "egg_cycles": null,
+      "ev_yield": {
+        "speed": 1
+      },
+      "catch_rate": 200,
+      "base_exp": 56,
+      "growth_rate": "medium_slow",
+      "base_friendship": 70,
+      "gender": 50,
+      "egg_groups": [
+        "water_1",
+        "field"
+      ],
+      "egg_cycles": 20,
       "held_items": {
         "common": null,
         "rare": null
@@ -44011,10 +46320,109 @@
       ],
       "forms": [],
       "learnset": {
-        "level_up": [],
-        "tm_hm": [],
-        "tutor": [],
-        "egg": []
+        "level_up": [
+          {
+            "level": 1,
+            "move": "Growl"
+          },
+          {
+            "level": 1,
+            "move": "Water Gun"
+          },
+          {
+            "level": 8,
+            "move": "Supersonic"
+          },
+          {
+            "level": 12,
+            "move": "Mud Shot"
+          },
+          {
+            "level": 13,
+            "move": "Rest"
+          },
+          {
+            "level": 19,
+            "move": "Bubble Beam"
+          },
+          {
+            "level": 19,
+            "move": "Water Pulse"
+          },
+          {
+            "level": 24,
+            "move": "Flail"
+          },
+          {
+            "level": 28,
+            "move": "Mist"
+          },
+          {
+            "level": 30,
+            "move": "Body Slam"
+          },
+          {
+            "level": 32,
+            "move": "Aqua Ring"
+          },
+          {
+            "level": 40,
+            "move": "Surf"
+          },
+          {
+            "level": 44,
+            "move": "Hydro Pump"
+          },
+          {
+            "level": 44,
+            "move": "Rain Dance"
+          }
+        ],
+        "tm_hm": [
+          "Water Pulse",
+          "Toxic",
+          "Hail",
+          "Hidden Power",
+          "Ice Beam",
+          "Blizzard",
+          "Protect",
+          "Rain Dance",
+          "Frustration",
+          "Return",
+          "Double Team",
+          "Facade",
+          "Secret Power",
+          "Rest",
+          "Attract",
+          "Brine",
+          "Endure",
+          "Avalanche",
+          "Captivate",
+          "Sleep Talk",
+          "Natural Gift",
+          "Swagger",
+          "Substitute",
+          "Scald",
+          "Liquidation",
+          "Surf",
+          "Whirlpool",
+          "Waterfall"
+        ],
+        "tutor": [
+          "Aqua Tail",
+          "Body Slam",
+          "Ice Fang",
+          "Icicle Spear",
+          "Icy Wind"
+        ],
+        "egg": [
+          "Icicle Crash",
+          "Aqua Jet",
+          "Icicle Spear",
+          "Aqua Tail",
+          "Mud Sport",
+          "Ice Ball"
+        ]
       },
       "encounters": [],
       "design": {
@@ -44023,7 +46431,40 @@
         "notes": null,
         "wishes": null,
         "claude_fill": false,
-        "filled_by_claude": [],
+        "filled_by_claude": [
+          "level-up moves",
+          "TM/HM moves",
+          "tutor moves",
+          "egg moves",
+          "height",
+          "weight",
+          "body color",
+          "EV yield",
+          "catch rate",
+          "base exp",
+          "growth rate",
+          "base friendship",
+          "gender",
+          "egg groups",
+          "egg cycles"
+        ],
+        "claude_sure": {
+          "level-up moves": 58,
+          "TM/HM moves": 63,
+          "tutor moves": 53,
+          "egg moves": 53,
+          "height": 55,
+          "weight": 35,
+          "body color": 90,
+          "EV yield": 85,
+          "catch rate": 60,
+          "base exp": 85,
+          "growth rate": 54,
+          "base friendship": 90,
+          "gender": 65,
+          "egg groups": 44,
+          "egg cycles": 65
+        },
         "body_shape": null,
         "movement": null,
         "look": null
@@ -44062,9 +46503,9 @@
       ],
       "category": null,
       "description": null,
-      "height_m": null,
-      "weight_kg": null,
-      "body_color": null,
+      "height_m": 0.8,
+      "weight_kg": 19.4,
+      "body_color": "white",
       "abilities": {
         "primary": "Arctic Swimmer",
         "secondary": "Oblivious",
@@ -44078,14 +46519,19 @@
         "sp_defense": 75,
         "speed": 90
       },
-      "ev_yield": null,
-      "catch_rate": null,
-      "base_exp": null,
-      "growth_rate": null,
-      "base_friendship": null,
-      "gender": null,
-      "egg_groups": [],
-      "egg_cycles": null,
+      "ev_yield": {
+        "sp_attack": 2
+      },
+      "catch_rate": 75,
+      "base_exp": 158,
+      "growth_rate": "medium_slow",
+      "base_friendship": 70,
+      "gender": 50,
+      "egg_groups": [
+        "water_1",
+        "field"
+      ],
+      "egg_cycles": 20,
       "held_items": {
         "common": null,
         "rare": null
@@ -44103,10 +46549,139 @@
           {
             "level": 0,
             "move": "Chilling Water"
+          },
+          {
+            "level": 1,
+            "move": "Growl"
+          },
+          {
+            "level": 1,
+            "move": "Pound"
+          },
+          {
+            "level": 1,
+            "move": "Water Gun"
+          },
+          {
+            "level": 8,
+            "move": "Icy Wind"
+          },
+          {
+            "level": 8,
+            "move": "Supersonic"
+          },
+          {
+            "level": 12,
+            "move": "Focus Energy"
+          },
+          {
+            "level": 12,
+            "move": "Quick Attack"
+          },
+          {
+            "level": 12,
+            "move": "Mud Shot"
+          },
+          {
+            "level": 13,
+            "move": "Rest"
+          },
+          {
+            "level": 19,
+            "move": "Bubble Beam"
+          },
+          {
+            "level": 19,
+            "move": "Water Pulse"
+          },
+          {
+            "level": 24,
+            "move": "Flail"
+          },
+          {
+            "level": 28,
+            "move": "Smokescreen"
+          },
+          {
+            "level": 28,
+            "move": "Tearful Look"
+          },
+          {
+            "level": 29,
+            "move": "Freeze-Dry"
+          },
+          {
+            "level": 31,
+            "move": "Mist"
+          },
+          {
+            "level": 33,
+            "move": "Body Slam"
+          },
+          {
+            "level": 40,
+            "move": "Ice Beam"
+          },
+          {
+            "level": 41,
+            "move": "Surf"
+          },
+          {
+            "level": 43,
+            "move": "Muddy Water"
+          },
+          {
+            "level": 49,
+            "move": "Soak"
+          },
+          {
+            "level": 55,
+            "move": "Rain Dance"
+          },
+          {
+            "level": 59,
+            "move": "Hydro Pump"
           }
         ],
-        "tm_hm": [],
-        "tutor": [],
+        "tm_hm": [
+          "Water Pulse",
+          "Toxic",
+          "Hail",
+          "Hidden Power",
+          "Ice Beam",
+          "Blizzard",
+          "Protect",
+          "Rain Dance",
+          "Frustration",
+          "Return",
+          "Double Team",
+          "Facade",
+          "Secret Power",
+          "Rest",
+          "Attract",
+          "Brine",
+          "Fling",
+          "Endure",
+          "Avalanche",
+          "Captivate",
+          "Sleep Talk",
+          "Natural Gift",
+          "Swagger",
+          "Substitute",
+          "Scald",
+          "Liquidation",
+          "Surf",
+          "Whirlpool",
+          "Waterfall"
+        ],
+        "tutor": [
+          "Body Slam",
+          "Icicle Spear",
+          "Icy Wind",
+          "Weather Ball",
+          "Aqua Tail",
+          "Ice Fang"
+        ],
         "egg": []
       },
       "encounters": [],
@@ -44116,7 +46691,38 @@
         "notes": null,
         "wishes": null,
         "claude_fill": false,
-        "filled_by_claude": [],
+        "filled_by_claude": [
+          "level-up moves",
+          "TM/HM moves",
+          "tutor moves",
+          "height",
+          "weight",
+          "body color",
+          "EV yield",
+          "catch rate",
+          "base exp",
+          "growth rate",
+          "base friendship",
+          "gender",
+          "egg groups",
+          "egg cycles"
+        ],
+        "claude_sure": {
+          "level-up moves": 60,
+          "TM/HM moves": 65,
+          "tutor moves": 55,
+          "height": 45,
+          "weight": 35,
+          "body color": 90,
+          "EV yield": 85,
+          "catch rate": 60,
+          "base exp": 85,
+          "growth rate": 54,
+          "base friendship": 90,
+          "gender": 65,
+          "egg groups": 44,
+          "egg cycles": 65
+        },
         "body_shape": "a body with fins",
         "movement": null,
         "look": null
@@ -44155,9 +46761,9 @@
       ],
       "category": null,
       "description": null,
-      "height_m": null,
-      "weight_kg": null,
-      "body_color": null,
+      "height_m": 1.5,
+      "weight_kg": 65.8,
+      "body_color": "blue",
       "abilities": {
         "primary": "Arctic Swimmer",
         "secondary": "Marvel Scale",
@@ -44174,13 +46780,16 @@
       "ev_yield": {
         "sp_attack": 3
       },
-      "catch_rate": null,
-      "base_exp": null,
-      "growth_rate": null,
-      "base_friendship": null,
-      "gender": null,
-      "egg_groups": [],
-      "egg_cycles": null,
+      "catch_rate": 45,
+      "base_exp": 238,
+      "growth_rate": "medium_slow",
+      "base_friendship": 70,
+      "gender": 50,
+      "egg_groups": [
+        "water_1",
+        "field"
+      ],
+      "egg_cycles": 20,
       "held_items": {
         "common": null,
         "rare": null
@@ -44330,7 +46939,30 @@
         "notes": null,
         "wishes": null,
         "claude_fill": false,
-        "filled_by_claude": [],
+        "filled_by_claude": [
+          "height",
+          "weight",
+          "body color",
+          "catch rate",
+          "base exp",
+          "growth rate",
+          "base friendship",
+          "gender",
+          "egg groups",
+          "egg cycles"
+        ],
+        "claude_sure": {
+          "height": 45,
+          "weight": 35,
+          "body color": 90,
+          "catch rate": 60,
+          "base exp": 85,
+          "growth rate": 54,
+          "base friendship": 90,
+          "gender": 65,
+          "egg groups": 44,
+          "egg cycles": 65
+        },
         "body_shape": null,
         "movement": null,
         "look": null
@@ -44368,9 +47000,9 @@
       ],
       "category": null,
       "description": null,
-      "height_m": null,
-      "weight_kg": null,
-      "body_color": null,
+      "height_m": 1.9,
+      "weight_kg": 143.4,
+      "body_color": "green",
       "abilities": {
         "primary": "Anger Point",
         "secondary": "Heckler",
@@ -44389,13 +47021,15 @@
         "attack": 1,
         "sp_defense": 1
       },
-      "catch_rate": null,
-      "base_exp": null,
-      "growth_rate": null,
-      "base_friendship": null,
-      "gender": null,
-      "egg_groups": [],
-      "egg_cycles": null,
+      "catch_rate": 45,
+      "base_exp": 245,
+      "growth_rate": "medium_slow",
+      "base_friendship": 70,
+      "gender": 75,
+      "egg_groups": [
+        "human_like"
+      ],
+      "egg_cycles": 20,
       "held_items": {
         "common": null,
         "rare": null
@@ -44403,9 +47037,190 @@
       "evolutions": [],
       "forms": [],
       "learnset": {
-        "level_up": [],
-        "tm_hm": [],
-        "tutor": [],
+        "level_up": [
+          {
+            "level": 1,
+            "move": "Focus Energy"
+          },
+          {
+            "level": 1,
+            "move": "Leer"
+          },
+          {
+            "level": 1,
+            "move": "Low Kick"
+          },
+          {
+            "level": 1,
+            "move": "Rock Smash"
+          },
+          {
+            "level": 1,
+            "move": "Wide Guard"
+          },
+          {
+            "level": 1,
+            "move": "Tackle"
+          },
+          {
+            "level": 4,
+            "move": "Arm Thrust"
+          },
+          {
+            "level": 4,
+            "move": "Double Kick"
+          },
+          {
+            "level": 11,
+            "move": "Taunt"
+          },
+          {
+            "level": 12,
+            "move": "Circle Throw"
+          },
+          {
+            "level": 15,
+            "move": "Detect"
+          },
+          {
+            "level": 20,
+            "move": "Scary Face"
+          },
+          {
+            "level": 20,
+            "move": "Fake Out"
+          },
+          {
+            "level": 24,
+            "move": "Vital Throw"
+          },
+          {
+            "level": 25,
+            "move": "Bulk Up"
+          },
+          {
+            "level": 26,
+            "move": "Rage"
+          },
+          {
+            "level": 29,
+            "move": "Karate Chop"
+          },
+          {
+            "level": 30,
+            "move": "Brick Break"
+          },
+          {
+            "level": 39,
+            "move": "Rolling Kick"
+          },
+          {
+            "level": 42,
+            "move": "Endure"
+          },
+          {
+            "level": 44,
+            "move": "Focus Punch"
+          },
+          {
+            "level": 45,
+            "move": "Dynamic Punch"
+          },
+          {
+            "level": 48,
+            "move": "Seismic Toss"
+          },
+          {
+            "level": 48,
+            "move": "Mega Kick"
+          },
+          {
+            "level": 50,
+            "move": "Reversal"
+          },
+          {
+            "level": 50,
+            "move": "Parting Shot"
+          },
+          {
+            "level": 54,
+            "move": "Superpower"
+          },
+          {
+            "level": 55,
+            "move": "Close Combat"
+          },
+          {
+            "level": 59,
+            "move": "Hammer Arm"
+          },
+          {
+            "level": 66,
+            "move": "Double-Edge"
+          },
+          {
+            "level": 79,
+            "move": "Pain Split"
+          }
+        ],
+        "tm_hm": [
+          "Focus Punch",
+          "Toxic",
+          "Bulk Up",
+          "Hidden Power",
+          "Sunny Day",
+          "Taunt",
+          "Hyper Beam",
+          "Protect",
+          "Rain Dance",
+          "Frustration",
+          "Earthquake",
+          "Return",
+          "Dig",
+          "Brick Break",
+          "Double Team",
+          "Rock Tomb",
+          "Facade",
+          "Secret Power",
+          "Rest",
+          "Attract",
+          "Thief",
+          "Focus Blast",
+          "Fling",
+          "Endure",
+          "Drain Punch",
+          "Payback",
+          "Giga Impact",
+          "Stone Edge",
+          "Rock Slide",
+          "Sleep Talk",
+          "Poison Jab",
+          "Swagger",
+          "Substitute",
+          "Low Sweep",
+          "Bulldoze",
+          "High Horsepower",
+          "Coaching",
+          "Strength",
+          "Rock Smash",
+          "Shadow Claw",
+          "Captivate",
+          "Natural Gift"
+        ],
+        "tutor": [
+          "Body Slam",
+          "Close Combat",
+          "Counter",
+          "Endeavor",
+          "Fire Punch",
+          "Ice Punch",
+          "Iron Head",
+          "Power-Up Punch",
+          "Thunder Punch",
+          "Zen Headbutt",
+          "Curse",
+          "Flare Blitz"
+        ],
         "egg": []
       },
       "encounters": [],
@@ -44415,7 +47230,36 @@
         "notes": null,
         "wishes": null,
         "claude_fill": false,
-        "filled_by_claude": [],
+        "filled_by_claude": [
+          "level-up moves",
+          "TM/HM moves",
+          "tutor moves",
+          "height",
+          "weight",
+          "body color",
+          "catch rate",
+          "base exp",
+          "growth rate",
+          "base friendship",
+          "gender",
+          "egg groups",
+          "egg cycles"
+        ],
+        "claude_sure": {
+          "level-up moves": 64,
+          "TM/HM moves": 69,
+          "tutor moves": 59,
+          "height": 55,
+          "weight": 45,
+          "body color": 90,
+          "catch rate": 60,
+          "base exp": 85,
+          "growth rate": 54,
+          "base friendship": 90,
+          "gender": 50,
+          "egg groups": 52,
+          "egg cycles": 65
+        },
         "body_shape": "an upright body on two legs without a tail",
         "movement": "It walks upright on two legs.",
         "look": null
@@ -44453,9 +47297,9 @@
       ],
       "category": null,
       "description": null,
-      "height_m": null,
-      "weight_kg": null,
-      "body_color": null,
+      "height_m": 0.4,
+      "weight_kg": 4.7,
+      "body_color": "yellow",
       "abilities": {
         "primary": "Egg Armor",
         "secondary": null,
@@ -44473,13 +47317,15 @@
         "defense": 1,
         "sp_defense": 1
       },
-      "catch_rate": null,
-      "base_exp": null,
-      "growth_rate": null,
-      "base_friendship": null,
-      "gender": null,
-      "egg_groups": [],
-      "egg_cycles": null,
+      "catch_rate": 225,
+      "base_exp": 46,
+      "growth_rate": "medium_fast",
+      "base_friendship": 70,
+      "gender": 50,
+      "egg_groups": [
+        "monster"
+      ],
+      "egg_cycles": 20,
       "held_items": {
         "common": null,
         "rare": null
@@ -44636,7 +47482,30 @@
         "notes": null,
         "wishes": null,
         "claude_fill": false,
-        "filled_by_claude": [],
+        "filled_by_claude": [
+          "height",
+          "weight",
+          "body color",
+          "catch rate",
+          "base exp",
+          "growth rate",
+          "base friendship",
+          "gender",
+          "egg groups",
+          "egg cycles"
+        ],
+        "claude_sure": {
+          "height": 45,
+          "weight": 35,
+          "body color": 90,
+          "catch rate": 60,
+          "base exp": 85,
+          "growth rate": 62,
+          "base friendship": 90,
+          "gender": 74,
+          "egg groups": 43,
+          "egg cycles": 65
+        },
         "body_shape": null,
         "movement": null,
         "look": "Baby turtle inside of an hatched egg"
@@ -44674,9 +47543,9 @@
       ],
       "category": null,
       "description": null,
-      "height_m": null,
-      "weight_kg": null,
-      "body_color": null,
+      "height_m": 1.4,
+      "weight_kg": 51.9,
+      "body_color": "purple",
       "abilities": {
         "primary": null,
         "secondary": "Anger Shell",
@@ -44693,13 +47562,15 @@
       "ev_yield": {
         "sp_defense": 3
       },
-      "catch_rate": null,
-      "base_exp": null,
-      "growth_rate": null,
-      "base_friendship": null,
-      "gender": null,
-      "egg_groups": [],
-      "egg_cycles": null,
+      "catch_rate": 60,
+      "base_exp": 168,
+      "growth_rate": "medium_fast",
+      "base_friendship": 70,
+      "gender": 50,
+      "egg_groups": [
+        "monster"
+      ],
+      "egg_cycles": 20,
       "held_items": {
         "common": null,
         "rare": null
@@ -44709,12 +47580,178 @@
       "learnset": {
         "level_up": [
           {
+            "level": 1,
+            "move": "Aromatic Mist"
+          },
+          {
+            "level": 1,
+            "move": "Hex"
+          },
+          {
+            "level": 1,
+            "move": "Mega Drain"
+          },
+          {
+            "level": 1,
+            "move": "Night Shade"
+          },
+          {
+            "level": 1,
+            "move": "Strength Sap"
+          },
+          {
+            "level": 1,
+            "move": "Withdraw"
+          },
+          {
+            "level": 1,
+            "move": "Growl"
+          },
+          {
+            "level": 1,
+            "move": "Tackle"
+          },
+          {
+            "level": 6,
+            "move": "Acid Spray"
+          },
+          {
+            "level": 6,
+            "move": "Water Gun"
+          },
+          {
+            "level": 9,
+            "move": "Fury Swipes"
+          },
+          {
+            "level": 12,
+            "move": "Bite"
+          },
+          {
+            "level": 13,
+            "move": "Venoshock"
+          },
+          {
+            "level": 15,
+            "move": "Guard Split"
+          },
+          {
+            "level": 18,
+            "move": "Protect"
+          },
+          {
+            "level": 18,
+            "move": "Headbutt"
+          },
+          {
+            "level": 22,
+            "move": "Poison Fang"
+          },
+          {
+            "level": 25,
+            "move": "Clear Smog"
+          },
+          {
+            "level": 25,
+            "move": "Round"
+          },
+          {
+            "level": 28,
+            "move": "Toxic"
+          },
+          {
+            "level": 30,
+            "move": "Sweet Scent"
+          },
+          {
+            "level": 36,
+            "move": "Iron Defense"
+          },
+          {
+            "level": 37,
+            "move": "Hyper Voice"
+          },
+          {
             "level": 40,
             "move": "Shell Smash"
+          },
+          {
+            "level": 40,
+            "move": "Uproar"
+          },
+          {
+            "level": 41,
+            "move": "Sludge Bomb"
+          },
+          {
+            "level": 42,
+            "move": "Nasty Plot"
+          },
+          {
+            "level": 43,
+            "move": "Body Slam"
+          },
+          {
+            "level": 44,
+            "move": "Curse"
+          },
+          {
+            "level": 48,
+            "move": "Shadow Ball"
+          },
+          {
+            "level": 49,
+            "move": "Double-Edge"
+          },
+          {
+            "level": 53,
+            "move": "Tri Attack"
           }
         ],
-        "tm_hm": [],
-        "tutor": [],
+        "tm_hm": [
+          "Toxic",
+          "Hidden Power",
+          "Sunny Day",
+          "Hyper Beam",
+          "Protect",
+          "Rain Dance",
+          "Frustration",
+          "Return",
+          "Psychic",
+          "Shadow Ball",
+          "Double Team",
+          "Sludge Bomb",
+          "Facade",
+          "Secret Power",
+          "Rest",
+          "Attract",
+          "Endure",
+          "Will-O-Wisp",
+          "Giga Impact",
+          "Captivate",
+          "Dark Pulse",
+          "Sleep Talk",
+          "Natural Gift",
+          "Swagger",
+          "Substitute",
+          "Venoshock",
+          "Acid Spray",
+          "Giga Drain",
+          "Solar Beam",
+          "Iron Tail",
+          "Dig",
+          "Thief",
+          "Poison Jab",
+          "Trick Room"
+        ],
+        "tutor": [
+          "Body Slam",
+          "Curse",
+          "Poltergeist",
+          "Endeavor",
+          "Hyper Voice",
+          "Seed Bomb"
+        ],
         "egg": []
       },
       "encounters": [],
@@ -44724,7 +47761,36 @@
         "notes": null,
         "wishes": null,
         "claude_fill": false,
-        "filled_by_claude": [],
+        "filled_by_claude": [
+          "level-up moves",
+          "TM/HM moves",
+          "tutor moves",
+          "height",
+          "weight",
+          "body color",
+          "catch rate",
+          "base exp",
+          "growth rate",
+          "base friendship",
+          "gender",
+          "egg groups",
+          "egg cycles"
+        ],
+        "claude_sure": {
+          "level-up moves": 55,
+          "TM/HM moves": 60,
+          "tutor moves": 50,
+          "height": 55,
+          "weight": 45,
+          "body color": 90,
+          "catch rate": 60,
+          "base exp": 85,
+          "growth rate": 62,
+          "base friendship": 90,
+          "gender": 74,
+          "egg groups": 43,
+          "egg cycles": 65
+        },
         "body_shape": null,
         "movement": null,
         "look": "sea turtle, shell mostly normal but bottom half as a floating substance"
@@ -44762,9 +47828,9 @@
       ],
       "category": null,
       "description": null,
-      "height_m": null,
-      "weight_kg": null,
-      "body_color": null,
+      "height_m": 1.4,
+      "weight_kg": 51.9,
+      "body_color": "purple",
       "abilities": {
         "primary": null,
         "secondary": "Anger Shell",
@@ -44781,13 +47847,15 @@
       "ev_yield": {
         "defense": 3
       },
-      "catch_rate": null,
-      "base_exp": null,
-      "growth_rate": null,
-      "base_friendship": null,
-      "gender": null,
-      "egg_groups": [],
-      "egg_cycles": null,
+      "catch_rate": 60,
+      "base_exp": 168,
+      "growth_rate": "medium_fast",
+      "base_friendship": 70,
+      "gender": 50,
+      "egg_groups": [
+        "monster"
+      ],
+      "egg_cycles": 20,
       "held_items": {
         "common": null,
         "rare": null
@@ -44797,12 +47865,170 @@
       "learnset": {
         "level_up": [
           {
+            "level": 0,
+            "move": "Shadow Sneak"
+          },
+          {
+            "level": 1,
+            "move": "Astonish"
+          },
+          {
+            "level": 1,
+            "move": "Growl"
+          },
+          {
+            "level": 1,
+            "move": "Poison Sting"
+          },
+          {
+            "level": 1,
+            "move": "Tackle"
+          },
+          {
+            "level": 4,
+            "move": "Withdraw"
+          },
+          {
+            "level": 6,
+            "move": "Bite"
+          },
+          {
+            "level": 6,
+            "move": "Water Gun"
+          },
+          {
+            "level": 8,
+            "move": "Poison Fang"
+          },
+          {
+            "level": 9,
+            "move": "Fury Swipes"
+          },
+          {
+            "level": 15,
+            "move": "Guard Split"
+          },
+          {
+            "level": 18,
+            "move": "Headbutt"
+          },
+          {
+            "level": 24,
+            "move": "Protect"
+          },
+          {
+            "level": 25,
+            "move": "Round"
+          },
+          {
+            "level": 28,
+            "move": "Crunch"
+          },
+          {
+            "level": 28,
+            "move": "Shadow Claw"
+          },
+          {
+            "level": 29,
+            "move": "Toxic"
+          },
+          {
+            "level": 34,
+            "move": "Poison Jab"
+          },
+          {
+            "level": 35,
+            "move": "Iron Defense"
+          },
+          {
+            "level": 35,
+            "move": "Sludge Bomb"
+          },
+          {
+            "level": 36,
+            "move": "Curse"
+          },
+          {
+            "level": 37,
+            "move": "Hyper Voice"
+          },
+          {
             "level": 40,
             "move": "Shell Smash"
+          },
+          {
+            "level": 40,
+            "move": "Uproar"
+          },
+          {
+            "level": 43,
+            "move": "Body Slam"
+          },
+          {
+            "level": 46,
+            "move": "Phantom Force"
+          },
+          {
+            "level": 49,
+            "move": "Double-Edge"
+          },
+          {
+            "level": 52,
+            "move": "Amnesia"
+          },
+          {
+            "level": 53,
+            "move": "Tri Attack"
+          },
+          {
+            "level": 64,
+            "move": "Gunk Shot"
           }
         ],
-        "tm_hm": [],
-        "tutor": [],
+        "tm_hm": [
+          "Toxic",
+          "Hidden Power",
+          "Sunny Day",
+          "Hyper Beam",
+          "Protect",
+          "Rain Dance",
+          "Frustration",
+          "Return",
+          "Shadow Ball",
+          "Double Team",
+          "Sludge Bomb",
+          "Facade",
+          "Secret Power",
+          "Rest",
+          "Attract",
+          "Thief",
+          "Endure",
+          "Will-O-Wisp",
+          "Shadow Claw",
+          "Giga Impact",
+          "Sleep Talk",
+          "Poison Jab",
+          "Swagger",
+          "Substitute",
+          "Venoshock",
+          "Bulldoze",
+          "Giga Drain",
+          "Solar Beam",
+          "Iron Tail",
+          "Dig",
+          "Captivate",
+          "Natural Gift",
+          "Acid Spray",
+          "Sandstorm"
+        ],
+        "tutor": [
+          "Body Slam",
+          "Curse",
+          "Poltergeist",
+          "Endeavor",
+          "Hyper Voice",
+          "Seed Bomb"
+        ],
         "egg": []
       },
       "encounters": [],
@@ -44812,7 +48038,36 @@
         "notes": null,
         "wishes": null,
         "claude_fill": false,
-        "filled_by_claude": [],
+        "filled_by_claude": [
+          "level-up moves",
+          "TM/HM moves",
+          "tutor moves",
+          "height",
+          "weight",
+          "body color",
+          "catch rate",
+          "base exp",
+          "growth rate",
+          "base friendship",
+          "gender",
+          "egg groups",
+          "egg cycles"
+        ],
+        "claude_sure": {
+          "level-up moves": 57,
+          "TM/HM moves": 62,
+          "tutor moves": 52,
+          "height": 45,
+          "weight": 35,
+          "body color": 90,
+          "catch rate": 60,
+          "base exp": 85,
+          "growth rate": 62,
+          "base friendship": 90,
+          "gender": 74,
+          "egg groups": 43,
+          "egg cycles": 65
+        },
         "body_shape": null,
         "movement": null,
         "look": "tortoise, with tail, purple"
@@ -45252,9 +48507,9 @@
       ],
       "category": null,
       "description": null,
-      "height_m": null,
-      "weight_kg": null,
-      "body_color": null,
+      "height_m": 1.7,
+      "weight_kg": 109.9,
+      "body_color": "red",
       "abilities": {
         "primary": "Scarlet Bloom",
         "secondary": "Scarlet Rot",
@@ -45268,14 +48523,19 @@
         "sp_defense": 115,
         "speed": 100
       },
-      "ev_yield": null,
-      "catch_rate": null,
-      "base_exp": null,
-      "growth_rate": null,
-      "base_friendship": null,
-      "gender": null,
-      "egg_groups": [],
-      "egg_cycles": null,
+      "ev_yield": {
+        "defense": 2,
+        "sp_defense": 1
+      },
+      "catch_rate": 3,
+      "base_exp": 270,
+      "growth_rate": "slow",
+      "base_friendship": 35,
+      "gender": "genderless",
+      "egg_groups": [
+        "undiscovered"
+      ],
+      "egg_cycles": 120,
       "held_items": {
         "common": null,
         "rare": null
@@ -45299,9 +48559,137 @@
         }
       ],
       "learnset": {
-        "level_up": [],
-        "tm_hm": [],
-        "tutor": [],
+        "level_up": [
+          {
+            "level": 1,
+            "move": "Fire Spin"
+          },
+          {
+            "level": 1,
+            "move": "Infestation"
+          },
+          {
+            "level": 1,
+            "move": "Leer"
+          },
+          {
+            "level": 1,
+            "move": "Sunny Day"
+          },
+          {
+            "level": 6,
+            "move": "Mist"
+          },
+          {
+            "level": 8,
+            "move": "Bug Bite"
+          },
+          {
+            "level": 12,
+            "move": "Ancient Power"
+          },
+          {
+            "level": 18,
+            "move": "Incinerate"
+          },
+          {
+            "level": 18,
+            "move": "Stomp"
+          },
+          {
+            "level": 24,
+            "move": "Lava Plume"
+          },
+          {
+            "level": 30,
+            "move": "Lunge"
+          },
+          {
+            "level": 35,
+            "move": "Bug Buzz"
+          },
+          {
+            "level": 36,
+            "move": "Iron Defense"
+          },
+          {
+            "level": 40,
+            "move": "First Impression"
+          },
+          {
+            "level": 41,
+            "move": "Flamethrower"
+          },
+          {
+            "level": 42,
+            "move": "Crunch"
+          },
+          {
+            "level": 49,
+            "move": "Silver Wind"
+          },
+          {
+            "level": 63,
+            "move": "Fire Blast"
+          },
+          {
+            "level": 66,
+            "move": "Inferno"
+          },
+          {
+            "level": 72,
+            "move": "Hyper Beam"
+          },
+          {
+            "level": 84,
+            "move": "Overheat"
+          }
+        ],
+        "tm_hm": [
+          "Toxic",
+          "Hidden Power",
+          "Sunny Day",
+          "Hyper Beam",
+          "Light Screen",
+          "Protect",
+          "Rain Dance",
+          "Frustration",
+          "Solar Beam",
+          "Earthquake",
+          "Return",
+          "Dig",
+          "Double Team",
+          "Flamethrower",
+          "Fire Blast",
+          "Facade",
+          "Secret Power",
+          "Rest",
+          "Overheat",
+          "Endure",
+          "Will-O-Wisp",
+          "Giga Impact",
+          "Stone Edge",
+          "Rock Slide",
+          "Sleep Talk",
+          "Natural Gift",
+          "Swagger",
+          "U-turn",
+          "Substitute",
+          "Flame Charge",
+          "Struggle Bug",
+          "Bulldoze",
+          "Scorching Sands"
+        ],
+        "tutor": [
+          "Body Slam",
+          "Bug Bite",
+          "Fire Fang",
+          "Fire Punch",
+          "Flare Blitz",
+          "Heat Wave",
+          "Iron Head",
+          "Zen Headbutt"
+        ],
         "egg": []
       },
       "encounters": [],
@@ -45311,7 +48699,38 @@
         "notes": null,
         "wishes": null,
         "claude_fill": true,
-        "filled_by_claude": [],
+        "filled_by_claude": [
+          "level-up moves",
+          "TM/HM moves",
+          "tutor moves",
+          "height",
+          "weight",
+          "body color",
+          "EV yield",
+          "catch rate",
+          "base exp",
+          "growth rate",
+          "base friendship",
+          "gender",
+          "egg groups",
+          "egg cycles"
+        ],
+        "claude_sure": {
+          "level-up moves": 56,
+          "TM/HM moves": 61,
+          "tutor moves": 51,
+          "height": 35,
+          "weight": 35,
+          "body color": 90,
+          "EV yield": 85,
+          "catch rate": 90,
+          "base exp": 85,
+          "growth rate": 90,
+          "base friendship": 45,
+          "gender": 75,
+          "egg groups": 90,
+          "egg cycles": 90
+        },
         "body_shape": null,
         "movement": null,
         "look": null
@@ -45349,9 +48768,9 @@
       ],
       "category": null,
       "description": null,
-      "height_m": null,
-      "weight_kg": null,
-      "body_color": null,
+      "height_m": 1.5,
+      "weight_kg": 50.5,
+      "body_color": "black",
       "abilities": {
         "primary": "Grim Neigh",
         "secondary": null,
@@ -45369,13 +48788,15 @@
         "attack": 2,
         "speed": 1
       },
-      "catch_rate": null,
-      "base_exp": null,
-      "growth_rate": null,
-      "base_friendship": null,
-      "gender": null,
-      "egg_groups": [],
-      "egg_cycles": null,
+      "catch_rate": 3,
+      "base_exp": 270,
+      "growth_rate": "slow",
+      "base_friendship": 0,
+      "gender": "genderless",
+      "egg_groups": [
+        "undiscovered"
+      ],
+      "egg_cycles": 120,
       "held_items": {
         "common": null,
         "rare": null
@@ -45528,7 +48949,30 @@
         "notes": null,
         "wishes": null,
         "claude_fill": false,
-        "filled_by_claude": [],
+        "filled_by_claude": [
+          "height",
+          "weight",
+          "body color",
+          "catch rate",
+          "base exp",
+          "growth rate",
+          "base friendship",
+          "gender",
+          "egg groups",
+          "egg cycles"
+        ],
+        "claude_sure": {
+          "height": 35,
+          "weight": 35,
+          "body color": 90,
+          "catch rate": 90,
+          "base exp": 85,
+          "growth rate": 90,
+          "base friendship": 81,
+          "gender": 75,
+          "egg groups": 90,
+          "egg cycles": 90
+        },
         "body_shape": null,
         "movement": "It walks on four legs.",
         "look": null
@@ -47421,17 +50865,17 @@
           "height": 55,
           "weight": 55,
           "body color": 90,
-          "EV yield": 85,
+          "EV yield": 55,
           "catch rate": 90,
           "base exp": 85,
           "growth rate": 90,
-          "base friendship": 51,
+          "base friendship": 52,
           "gender": 75,
           "egg groups": 90,
           "egg cycles": 90,
-          "level-up moves": 63,
-          "TM/HM moves": 68,
-          "tutor moves": 58
+          "level-up moves": 62,
+          "TM/HM moves": 67,
+          "tutor moves": 57
         },
         "body_shape": null,
         "movement": null,
@@ -47901,15 +51345,15 @@
           "weight": 65,
           "body color": 90,
           "catch rate": 90,
-          "base exp": 85,
+          "base exp": 55,
           "growth rate": 90,
-          "base friendship": 54,
+          "base friendship": 50,
           "gender": 75,
           "egg groups": 90,
           "egg cycles": 90,
-          "level-up moves": 64,
-          "TM/HM moves": 69,
-          "tutor moves": 59
+          "level-up moves": 61,
+          "TM/HM moves": 66,
+          "tutor moves": 56
         },
         "body_shape": "a quadruped body",
         "movement": "It walks on four legs.",
@@ -48158,11 +51602,11 @@
           "body shape": 80,
           "look": 80,
           "movement": 80,
-          "level-up moves": 63,
-          "TM/HM moves": 68,
-          "tutor moves": 58,
+          "level-up moves": 59,
+          "TM/HM moves": 64,
+          "tutor moves": 54,
           "body color": 80,
-          "EV yield": 55,
+          "EV yield": 85,
           "catch rate": 90,
           "base exp": 55,
           "growth rate": 90,
@@ -48409,14 +51853,14 @@
           "body shape": 80,
           "look": 80,
           "movement": 80,
-          "level-up moves": 62,
-          "TM/HM moves": 67,
-          "tutor moves": 57,
+          "level-up moves": 63,
+          "TM/HM moves": 68,
+          "tutor moves": 58,
           "body color": 80,
           "catch rate": 90,
-          "base exp": 85,
+          "base exp": 55,
           "growth rate": 90,
-          "base friendship": 47,
+          "base friendship": 51,
           "gender": 75,
           "egg groups": 90,
           "egg cycles": 90
@@ -49090,15 +52534,15 @@
           "body shape": 80,
           "look": 80,
           "movement": 80,
-          "level-up moves": 64,
-          "TM/HM moves": 69,
-          "tutor moves": 59,
+          "level-up moves": 65,
+          "TM/HM moves": 70,
+          "tutor moves": 60,
           "body color": 80,
           "EV yield": 85,
           "catch rate": 90,
           "base exp": 85,
           "growth rate": 90,
-          "base friendship": 76,
+          "base friendship": 75,
           "gender": 75,
           "egg groups": 90,
           "egg cycles": 90
@@ -49602,7 +53046,7 @@
           "catch rate": 90,
           "base exp": 55,
           "growth rate": 90,
-          "base friendship": 67,
+          "base friendship": 66,
           "gender": 75,
           "egg groups": 90,
           "egg cycles": 90
@@ -49852,14 +53296,14 @@
           "body shape": 80,
           "look": 80,
           "movement": 80,
-          "level-up moves": 62,
-          "TM/HM moves": 67,
-          "tutor moves": 57,
+          "level-up moves": 59,
+          "TM/HM moves": 64,
+          "tutor moves": 54,
           "body color": 80,
           "catch rate": 90,
           "base exp": 55,
           "growth rate": 90,
-          "base friendship": 75,
+          "base friendship": 73,
           "gender": 75,
           "egg groups": 90,
           "egg cycles": 90,
