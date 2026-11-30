@@ -34,6 +34,17 @@ abilities:
     Gain levitate after the 5 turns are finished
   similar_to: Slow Start
   designer: Emil
+- id: weather-switch
+  name: Climate change
+  effect: 'Switches the weather based on the existing weather
+
+    If rain/primordial sea it becomes drought/desolate land
+
+    If delta stream it randombly spawns extremely harsh sunlight OR heavy rain to replace the current
+    weather
+
+    If snow, sand, or no weather it randomly spawns sunlight OR rain'
+  designer: arvind
 - id: cold-hearted
   name: Cold-hearted
   description: Raises the Attack of this Pokémon when Snowscape is active
@@ -142,16 +153,6 @@ abilities:
     is a normal stat stage, so Intimidate, Haze, and switching out remove it. It does not boost Special
     Attack.
   designer: Emil
-- id: leftover-vortex
-  name: Leftover Vortex
-  description: Spins with it's body, hurling hurt all around
-  effect: 'Spins with its spiky body and cutting fangs, creating a vortex of discarded lettuce, sauce
-    and vicious cuts. Will hit its partner if in a doublefight.
-
-
-    Does 70 dmg
-
-    80 accuracy'
 - id: lullaby
   name: Lullaby
   effect: any pokemon on the field that is asleep gets 1/8 of thier health restored every round
@@ -290,9 +291,3 @@ abilities:
   description: Draws in Flying type moves & raises its speed instead of hurting it
   effect: Draws in Flying-Type moves and raises user’s speed by 1 stages instead of hurting it
   designer: Emil
-- id: xl-and-deep-fried
-  name: XL and Deep fried
-  description: Protects from attacks, and hinderes meelee attacks on it.
-  effect: Takes 20 less dmg from any attack, and causes 20 dmg when opposing pokemon meelee attack hits
-    it.
-  similar_to: Toxic Debris

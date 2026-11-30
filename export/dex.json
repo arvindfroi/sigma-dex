@@ -51687,11 +51687,11 @@
       ],
       "category": "Weather Switch",
       "description": "It stores three swords made of gaseous matter within its body. The oily coating on its wings and tail lets it glide through any weather. It flips the weather at will, bringing balance to the skies above the sea.",
-      "height_m": 1.9,
-      "weight_kg": 82.4,
+      "height_m": 4,
+      "weight_kg": 200,
       "body_color": "white",
       "abilities": {
-        "primary": "Weather Switch",
+        "primary": "Climate change",
         "secondary": null,
         "hidden": null
       },

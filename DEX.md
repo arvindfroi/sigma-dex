@@ -255,7 +255,7 @@ What is still missing for each one: [TODO.md](TODO.md)
 | 244 | [Rockedeer](data/species/rockedeer.yaml) | Fire / Psychic | Rocket Science | 600 |  | 69% |
 | 245 | *open slot* | | | | | |
 | 246 | *open slot* | | | | | |
-| 247 | [Maagamad](data/species/maagamad.yaml) | Flying / Poison | Weather Switch | 680 |  | 79% |
+| 247 | [Maagamad](data/species/maagamad.yaml) | Flying / Poison | Climate change | 680 |  | 79% |
 | 248 | [Bergflabb](data/species/bergflabbser.yaml) | Water / Ground | Primordial Sea | 680 |  | 97% |
 | 249 | [Gravriel](data/species/gravriel.yaml) | Ghost / Grass | Sea Ghost Emperor | 700 |  | 79% |
 | 250 | [Sabertann](data/species/sabertann.yaml) | Dark / Water | Good as Gold, Supreme Overlord (H) | 700 |  | 76% |

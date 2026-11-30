@@ -11,13 +11,13 @@ types: [Flying, Poison]  # 1 or 2 types, e.g. [Grass, Steel]
 # --- Pokedex page ---
 category: Weather Switch # e.g. Seed  (shown in game as "Seed Pokemon"), max 12 characters
 description: "It stores three swords made of gaseous matter within its body. The oily coating on its wings and tail lets it glide through any weather. It flips the weather at will, bringing balance to the skies above the sea."
-height_m: 1.9            # e.g. 0.7
-weight_kg: 82.4          # e.g. 6.9
+height_m: 4              # e.g. 0.7
+weight_kg: 200           # e.g. 6.9
 body_color: white        # red blue yellow green black brown purple gray white pink
 
 # --- Battle data ---
 abilities:
-  primary: Weather Switch
+  primary: Climate change
   secondary:             # optional
   hidden:                # optional
 
