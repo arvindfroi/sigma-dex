@@ -455,12 +455,27 @@ impl Plugin for SigmaDs {
                             ui.label(format!("Spor {} av {}: {}", ti + 1, sg.tracks.len(), program_label(&d, sg.bank, sg.tracks[ti].main_program)));
                         }
                         Some((si, None)) => {
-                            ui.label(egui::RichText::new(format!("Hele sangen ({} spor)", handle.tracks_played.load(Ordering::Relaxed))).strong());
-                            ui.label("Hver tone får lyden til sporet den hører til i sangen.");
-                            ui.small(format!(
-                                "Vil du ha hvert instrument på sin egen kanal? Importer på nytt: File → Import → MIDI file, huk av «Create one channel per track» ({} kanaler).",
-                                d.songs[si].tracks.len()
-                            ));
+                            // the DAW put the whole song on this one track: say so, and how to get one track per instrument
+                            let n = handle.tracks_played.load(Ordering::Relaxed).max(2);
+                            egui::Frame::group(ui.style())
+                                .fill(egui::Color32::from_rgb(90, 30, 30))
+                                .stroke(egui::Stroke::new(2.0, egui::Color32::from_rgb(230, 90, 80)))
+                                .show(ui, |ui| {
+                                    ui.label(
+                                        egui::RichText::new(format!("⚠ Hele sangen ligger på ett spor ({} instrumenter)", n))
+                                            .strong()
+                                            .color(egui::Color32::WHITE),
+                                    );
+                                    ui.label("Få ett spor per instrument: slett sporet og importer MIDI-fila på nytt.");
+                                    ui.label(
+                                        egui::RichText::new("FL: File → Import → MIDI file → huk av «Create one channel per track»")
+                                            .strong()
+                                            .color(egui::Color32::WHITE),
+                                    );
+                                    ui.label("(ikke dra fila inn i Channel rack eller piano roll)");
+                                    ui.label(egui::RichText::new("Ableton: dra fila inn i Arrangement, ikke inn på et spor").strong().color(egui::Color32::WHITE));
+                                    ui.small(format!("Til da får hver tone lyden til sitt spor i «{}».", d.songs[si].title));
+                                });
                         }
                         None if conf.is_some() && handle.manual().is_none() => {
                             ui.label("Finner sporet når det spiller ...");
@@ -549,8 +564,8 @@ fn tutorial(ui: &mut egui::Ui, open: bool) {
         .show(ui, |ui| {
             for (n, text) in [
                 "Last ned sangens MIDI fra MUSIC på nettsiden.",
-                "FL: File → Import → MIDI file, huk av «Create one channel per track». Ableton: dra fila inn i Arrangement.",
-                "Sett Sigma DS på hvert spor (ligger alt på ett spor, holder én Sigma DS: den gir hver tone riktig lyd).",
+                "FL: File → Import → MIDI file, huk av «Create one channel per track». Ableton: dra fila inn i Arrangement. Da får hvert instrument sitt eget spor.",
+                "Sett Sigma DS på hvert spor.",
                 "Trykk play → «Er dette …?» → Ja. Huskelista haker av selv. Løkka = loop-området.",
             ]
             .iter()

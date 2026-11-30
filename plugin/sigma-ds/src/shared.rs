@@ -657,6 +657,14 @@ pub fn checklist(d: &Data) -> Vec<Check> {
             format!("{} av {} spor mangler lyd", without, active.len())
         },
     });
+    // one instrument per DAW track (a whole song on one track: FL's MIDI import without "Create one channel per track")
+    let merged = active.iter().filter(|h| h.manual().is_none() && h.assigned.lock().as_ref().is_some_and(|a| a.track.is_none())).count();
+    if merged > 0 {
+        out.push(Check {
+            ok: Some(false),
+            text: "Hele sangen ligger på ett spor: importer på nytt med ett spor per instrument (se over)".into(),
+        });
+    }
     let tracks: usize = active.iter().map(|h| h.tracks_played.load(Ordering::Relaxed).max(1)).sum();
     out.push(Check {
         ok: Some(tracks <= 16),
