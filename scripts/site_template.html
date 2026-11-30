@@ -6368,7 +6368,8 @@ function renderCharacterPage(c) {
           const slots = Object.assign({}, cl.slots || {}); if (ev.target.value) slots[i] = ev.target.value; else delete slots[i]; saveClaim(cl.by, slots, cl.story); }},
         h("option", {value: ""}, "Auto: made from your story team"),
         t ? null : h("option", {value: "*manual"}, gen.length ? "Manual: change this team" : "Manual: build it yourself"),
-        myTeams.map(x => h("option", {value: x.id, selected: x.id === tid ? "" : null}, (x.id === tid ? "Manual: " : "") + x.name)));
+        myTeams.map(x => { const n = (x.id === tid && manualWork.get(x.id) ? manualWork.get(x.id).mons : sharedMons(x)).filter(m => m && m.species).length;   // teams often share a name: the count tells them apart
+          return h("option", {value: x.id, selected: x.id === tid ? "" : null}, (x.id === tid ? "Manual: " : "") + x.name + " (" + n + " Pokemon)"); }));
       // the chosen team, built in this box: six slots as in TEAMS, and the editor under the open one
       const manualBox = () => {
         let w = manualWork.get(t.id);
