@@ -1011,6 +1011,18 @@ span.mergethumb { display: inline-flex; align-items: center; justify-content: ce
 .swipe .sbtns button { font-size: 18px; padding: 10px 6px; }
 .swipe .sbtns .no { border-color: var(--bad); color: var(--bad); }
 .swipe .sbtns .yes { border-color: var(--good); color: var(--good); }
+.iconcard .iconnow { display: flex; gap: 18px; justify-content: center; align-items: flex-end; margin: 8px 0; }
+.iconcard figure { margin: 0; text-align: center; font-size: 12px; color: var(--muted); }
+.iconcard figure canvas, .iconcard figure img { display: block; image-rendering: pixelated; background: repeating-conic-gradient(#eef1f6 0% 25%, #dde2ea 0% 50%) 50% / 16px 16px; margin-bottom: 2px; }
+.iconopts { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-top: 6px; }
+.iconopt { display: flex; flex-direction: column; align-items: center; gap: 4px; padding: 6px 4px; min-height: 0; background: var(--soft); border: 3px solid var(--line); color: var(--ink); font-family: var(--display); }
+.iconopt.best { border-color: var(--gold); }
+.iconopt:hover:not(:disabled) { border-color: var(--pri); }
+.iconopt .party { width: 100%; display: flex; justify-content: center; padding: 6px 0; background: linear-gradient(#78c8f0, #58a8e0); border: 2px solid #f8f8f8; border-radius: 10px; }
+.iconopt canvas { image-rendering: pixelated; max-width: 100%; height: auto !important; }
+.iconopt canvas.bob { animation: iconbob .5s steps(1) infinite; }
+@keyframes iconbob { 50% { transform: translateY(3px); } }
+@media (prefers-reduced-motion: reduce) { .iconopt canvas.bob { animation: none; } }
 .ttile .tilepic { flex-direction: row; gap: 8px; height: 140px; }
 .ttile .nomap { width: 64px; font-size: 11px; }
 .tiles:has(.ttile) { grid-template-columns: repeat(auto-fill, minmax(214px, 1fr)); }
@@ -1225,9 +1237,39 @@ span.mergethumb { display: inline-flex; align-items: center; justify-content: ce
 .evoform { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 6px 10px; align-items: end; padding: 10px; margin: 0 0 10px; background: var(--panel); border: 2px solid var(--pink); }
 .evoform > b, .evoform > .row { grid-column: 1 / -1; }
 .evoform label[hidden] { display: none; }
-.balance-page { display: grid; gap: 12px; }
+.balance-page { display: grid; gap: 12px; grid-template-columns: minmax(0, 1fr); }
 .balbox { background: var(--panel); border: 2px solid var(--line); padding: 10px 12px; }
 .balbox h2 { margin: 0 0 6px; }
+.simbox h3 { margin: 14px 0 4px; font-family: var(--display); font-weight: 400; }
+.tierlist { display: grid; gap: 4px; margin: 8px 0 4px; }
+.tierrow { display: grid; grid-template-columns: 92px minmax(0, 1fr); border: 2px solid var(--tier); background: color-mix(in srgb, var(--tier) 8%, var(--panel)); }
+.tiername { background: var(--tier); color: #fff; display: flex; flex-direction: column; justify-content: center; align-items: center; padding: 6px 4px; text-align: center; }
+.tiername b { font-family: var(--display); font-weight: 400; font-size: 20px; line-height: 1.1; }
+.tiername span { font-size: 11px; opacity: .9; }
+.tiermons { display: flex; flex-wrap: wrap; gap: 4px; padding: 6px; align-items: center; min-height: 48px; min-width: 0; }
+.tierref { flex-basis: 100%; font-size: 11px; color: var(--muted); padding: 2px 2px 0; }
+.bmon { display: inline-flex; align-items: center; gap: 4px; padding: 0 8px 0 0; min-height: 0; background: var(--panel); border: 2px solid var(--line); color: var(--ink); font-size: 13px; }
+.bmon:hover { border-color: var(--tier, var(--pri)); }
+.bmon img { width: 32px; height: 32px; object-fit: cover; object-position: top; image-rendering: pixelated; }
+.bmon .letter { width: 32px; text-align: center; font-family: var(--display); }
+.fscols { display: grid; grid-template-columns: 1fr 1fr; gap: 6px 18px; }
+.fsrow { display: grid; grid-template-columns: minmax(0, 1fr) auto 80px 46px 38px; gap: 6px; align-items: center; margin: 3px 0; }
+.fsrow > .sub { white-space: nowrap; }
+.legmark { color: var(--gold); font-size: 13px; }
+.oddmark { color: #fff; background: var(--warn); font-family: var(--display); padding: 0 5px; font-size: 12px; }
+.fsrow .bmon { justify-self: start; max-width: 100%; overflow: hidden; }
+.fsbar { position: relative; height: 10px; background: var(--line); }
+.fsbar i { position: absolute; top: 0; bottom: 0; }
+.fsbar::after { content: ""; position: absolute; left: 50%; top: -3px; bottom: -3px; width: 2px; background: var(--ink); }
+.botpicks { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 4px 14px; }
+.botpick { display: grid; grid-template-columns: minmax(0, 1fr) 70px 40px; gap: 6px; align-items: center; }
+.bbar { height: 10px; background: var(--line); } .bbar i { display: block; height: 100%; background: var(--pri); }
+@media (max-width: 760px) {
+  .fscols { grid-template-columns: 1fr; }
+  .tierrow { grid-template-columns: minmax(0, 1fr); } .tiername { flex-direction: row; justify-content: space-between; padding: 2px 8px; } .bmon { font-size: 12px; } .bmon img { width: 24px; height: 24px; }
+  .tiername b { font-size: 16px; }
+  .fsrow { grid-template-columns: minmax(0, 1fr) 70px 44px auto; } .fsrow > .sub { display: none; }
+}
 .traynote { color: var(--muted); font-size: 12px; padding: 6px 2px 0; border-top: 2px dashed var(--line); }
 @media (max-width: 760px) { .tray { right: 8px; bottom: 8px; } }
 .skipcut { display: flex; gap: 8px; align-items: flex-start; margin-top: 10px; font-size: 14px; }
@@ -5322,8 +5364,8 @@ function renderSprites() {
   const waiting = h("div", {class: "grid", style: "grid-column:1/-1"}, h("div", {class: "empty"}, "Loading..."));
   grid.replaceChildren(
     h("p", {class: "sub", style: "grid-column:1/-1;margin:0"}, "Sprites are made on each Pokemon's page, under SPRITES: one step at a time (front, back, icon, walking sprite), tap the best picture of each, then SAVE."),
-    DEX.web.url ? h("p", {style: "grid-column:1/-1;margin:6px 0 0"}, h("button", {type: "button", class: "hot", onclick: () => { view = "swipe"; render(); window.scrollTo(0, 0); }}, "FRAME 2 SWIPE"),
-      h("span", {class: "sub"}, " Yes or no to one frame 2 at a time, for every saved sprite.")) : null,
+    DEX.web.url ? h("p", {style: "grid-column:1/-1;margin:6px 0 0"}, h("button", {type: "button", class: "hot", onclick: () => { view = "icons"; render(); window.scrollTo(0, 0); }}, "ICON PICKER"),
+      h("span", {class: "sub"}, " Put every saved icon in one of the game's 3 icon palettes, one tap each.")) : null,
     h("h2", {style: "grid-column:1/-1;margin:10px 0 0"}, "The drawing line"), queueEl,
     h("h2", {style: "grid-column:1/-1;margin:10px 0 0"}, "Waiting for someone to approve"), waiting,
     h("h2", {style: "grid-column:1/-1;margin:10px 0 0"}, "Approved - " + have.length + " of " + DEX.species.length + " Pokemon"),
@@ -5418,7 +5460,144 @@ function animChooser(s, opts) {
     h("div", {class: "sub", style: "flex-basis:100%"}, "How it moves in battle and when frame 2 shows is borrowed from this Pokemon's animation in HeartGold. The pictures above play it as the game does."));
 }
 
+// ---------- icon picker (30 Nov 2026, Arvind: "bytte ut frame 2 swipe med icon selecter. siden det er mange pokemon som ikke
+// har color pallete. vi må gjøre den color pallette swap bra") ----------
+// The game draws every menu icon in one of only 3 shared palettes. Most saved icons are still in their own colours, so here
+// they come one at a time, recoloured into each of the 3 (contrastRecolour: keeps the colours AND the differences between
+// neighbouring colours; ★ = the one suggestIconPalette picks, right on 93.5 % of HeartGold's own icons). Tap the best one
+// (or keys 1-3, → = the ★ one): it becomes a new icon try (sprite-draw), the saved sprite is put together again with it
+// (assemble_sprite + review_sprite, the same as SAVE in the studio) and is in use at once. SKIP leaves it for later; FIX BY
+// HAND opens the studio. Z = undo (the sprite before is approved again).
+let iconKeys = null;
+function renderIconPick() {
+  const grid = document.getElementById("grid");
+  const box = h("div", {class: "swipe iconpick", style: "grid-column:1/-1"}, h("div", {class: "empty"}, "Loading..."));
+  grid.replaceChildren(box);
+  if (!DEX.web.url) { box.replaceChildren(h("div", {class: "empty"}, "The icon picker needs the website.")); return; }
+  const st = {sets: [], queue: [], done: 0, skipped: new Set(), checked: new Map(), busy: false, msg: "", last: null, cur: null};
+  const px = (im, w, hh) => { const k = Object.assign(document.createElement("canvas"), {width: w, height: hh}), x = k.getContext("2d", {willReadFrequently: true}); x.drawImage(im, 0, 0, w, hh); return x.getImageData(0, 0, w, hh); };
+  const inPalette = img => {                     // every colour of the picture is in one of the 3 game palettes
+    const cols = new Set();
+    for (let i = 0; i < img.data.length; i += 4) if (img.data[i + 3]) cols.add(img.data[i] << 16 | img.data[i + 1] << 8 | img.data[i + 2]);
+    return ICON_PALETTES.slice(0, 3).some(p => { const ps = new Set(p.map(c => c[0] << 16 | c[1] << 8 | c[2])); return [...cols].every(c => ps.has(c)); });
+  };
+  // one card's pictures: the icon now, the 3 recoloured ones and the suggestion (cached per sprite set)
+  async function prepare(c) {
+    if (st.checked.has(c.id)) return st.checked.get(c.id);
+    const job = (async () => {
+      const [im, fim] = await Promise.all([loadPicture(artUrl(c.icon)), loadPicture(artUrl(c.front)).catch(() => null)]);
+      const img = px(im, 32, 32), s = byId.get(c.species_id);
+      if (inPalette(img)) return {ok: true};
+      const front = fim ? px(fim, 80, 80) : null, body = s ? s.data.body_color || "" : "";
+      return {ok: false, img, best: suggestIconPalette(img, body, front), opts: [0, 1, 2].map(i => contrastRecolour(img, ICON_PALETTES[i]))};
+    })();
+    st.checked.set(c.id, job);
+    return job;
+  }
+  const canvasOf = (img, scale, cls) => { const k = h("canvas", {width: 32, height: 32, class: "px " + (cls || ""), style: "width:" + 32 * scale + "px;height:" + 32 * scale + "px"}); k.getContext("2d").putImageData(img, 0, 0); return k; };
+  async function load() {
+    try {
+      const rows = await dbRead("sprite_candidates?status=eq.approved&gen=eq.4&icon=not.is.null&select=id,species_id,front,back,icon,follower,front2,back2&order=id.desc");
+      const seen = new Set();
+      st.sets = rows.filter(r => !seen.has(r.species_id) && seen.add(r.species_id) && byId.has(r.species_id))
+        .sort((a, b) => (byId.get(a.species_id).data.dex || 999) - (byId.get(b.species_id).data.dex || 999));
+    } catch (err) { st.msg = err.message; }
+    await next();
+  }
+  async function next() {
+    st.cur = null; draw();
+    for (const c of st.sets) {
+      if (st.skipped.has(c.id)) continue;
+      const p = await prepare(c);
+      if (p.ok) continue;
+      st.cur = {c, p, pick: p.best};
+      const i = st.sets.indexOf(c);                               // the next ones get ready in the background
+      st.sets.slice(i + 1, i + 4).forEach(n => prepare(n).catch(() => null));
+      break;
+    }
+    st.loaded = true;
+    draw();
+  }
+  async function accept(k) {
+    const cur = st.cur;
+    if (!cur || st.busy) return;
+    st.busy = true; st.msg = "Saving..."; draw();
+    try {
+      const c = cur.c, files = ["front", "back", "icon", "follower", "front2", "back2"].filter(v => c[v]);
+      const tries = await dbRead("sprite_tries?species_id=eq." + encodeURIComponent(c.species_id) + "&image=in.(" + files.map(v => '"' + c[v] + '"').join(",") + ")&select=id,stage,image&order=id.desc");
+      const tryOf = v => { const t = c[v] && tries.find(x => x.image === c[v] && x.stage === v); return t ? t.id : null; };
+      if (!tryOf("front") || !tryOf("back") || !tryOf("icon")) throw new Error("This sprite's pictures could not be found; fix it by hand in the studio.");
+      const canv = Object.assign(document.createElement("canvas"), {width: 32, height: 32}); canv.getContext("2d").putImageData(cur.p.opts[k], 0, 0);
+      const file = await new Promise(ok => canv.toBlob(b => ok(new File([b], "icon.png", {type: "image/png"})), "image/png"));
+      const row = await postForm("sprite-draw", {try: tryOf("icon"), how: "recoloured", editor: me(), note: "in the game's icon palette " + (k + 1) + " (icon picker)", image: file});
+      await dbCall("pick_try", {p_try: row.id, p_picked: true, p_editor: me()}).catch(() => null);
+      const id = await dbCall("assemble_sprite", {p_front: tryOf("front"), p_back: tryOf("back"), p_icon: row.id, p_follower: tryOf("follower"), p_editor: me(),
+        p_front2: tryOf("front2"), p_back2: tryOf("back2")});
+      await dbCall("review_sprite", {p_key: remember.get("key"), p_candidate: id, p_status: "approved", p_editor: me()});
+      st.last = {c, prev: c.id, now: id};
+      if (DEX.ds_sprites[c.species_id] && row.image) DEX.ds_sprites[c.species_id].icon = artUrl(row.image);
+      st.checked.set(c.id, Promise.resolve({ok: true}));
+      st.done++; st.msg = "";
+    } catch (err) { st.msg = err.message; }
+    st.busy = false;
+    if (!st.msg) await next(); else draw();
+  }
+  async function undo() {
+    const l = st.last;
+    if (!l || st.busy) return;
+    st.busy = true; st.msg = "";
+    try {
+      await dbCall("review_sprite", {p_key: remember.get("key"), p_candidate: l.prev, p_status: "approved", p_editor: me()});
+      if (DEX.ds_sprites[l.c.species_id]) DEX.ds_sprites[l.c.species_id].icon = artUrl(l.c.icon);
+      st.checked.delete(l.c.id); st.skipped.delete(l.c.id); st.last = null; st.done = Math.max(0, st.done - 1);
+    } catch (err) { st.msg = err.message; }
+    st.busy = false;
+    await next();
+  }
+  function skip() { if (st.cur && !st.busy) { st.skipped.add(st.cur.c.id); next(); } }
+  function draw() {
+    if (!box.isConnected && st.loaded) return;
+    const ready = [...st.checked.values()].length;
+    const head = h("div", {class: "shead"}, h("b", {class: "pixfont"}, "ICON PICKER"),
+      h("span", {class: "sub"}, st.sets.length ? st.sets.length + " saved icons · " + st.done + " put in the game's colours now" + (st.skipped.size ? " · " + st.skipped.size + " skipped" : "") : ""));
+    const help = h("p", {class: "sub", style: "margin:4px 0 10px"}, "The game shows every menu icon in one of only 3 shared palettes. Pick the one where it looks most like itself: tap it, or press 1, 2 or 3 (→ takes the ★ one, the computer's guess). It is saved at once. SKIP leaves it for later; Z undoes the last one.");
+    const undoBtn = h("button", {type: "button", disabled: st.last && !st.busy ? null : true, title: "Take back the last pick", onclick: undo}, "UNDO");
+    let body;
+    if (!st.loaded) body = [h("div", {class: "empty"}, st.msg || "Looking for icons that are not in the game's colours yet...")];
+    else if (!st.cur) body = [h("div", {class: "empty"}, st.skipped.size ? "Nothing left but the ones you skipped. Open this page again to see them." : "All done: every saved icon is in one of the game's palettes."),
+      st.last ? h("div", {class: "sbtns"}, h("span"), undoBtn, h("span")) : null];
+    else {
+      const {c, p} = st.cur, s = byId.get(c.species_id), name = s ? s.data.name : c.species_id;
+      const opt = k => h("button", {type: "button", class: "iconopt" + (k === p.best ? " best" : ""), disabled: st.busy ? true : null, title: "Use HeartGold's icon palette " + (k + 1), onclick: () => accept(k)},
+        h("div", {class: "party"}, canvasOf(p.opts[k], 3, "bob")), h("span", {}, (k + 1) + (k === p.best ? " ★" : "")));
+      body = [h("div", {class: "swipecard iconcard"},
+        h("div", {class: "stitle"}, h("span", {}, "#" + pad(s ? s.data.dex : 0) + " " + name), s && s.data.body_color ? h("span", {class: "chip"}, s.data.body_color) : null),
+        h("div", {class: "iconnow"}, h("figure", {}, h("img", {class: "px", src: artUrl(c.front), alt: name, style: "width:120px;height:120px"}), "its sprite"),
+          h("figure", {}, canvasOf(p.img, 3), "its icon now")),
+        h("div", {class: "iconopts"}, [0, 1, 2].map(opt)),
+        h("div", {class: "snote" + (st.msg && st.msg !== "Saving..." ? " bad" : "")}, st.msg || "")),
+        h("div", {class: "sbtns"},
+          h("button", {type: "button", class: "no", disabled: st.busy ? true : null, onclick: skip}, "← SKIP"),
+          undoBtn,
+          h("button", {type: "button", class: "small", disabled: st.busy ? true : null, onclick: () => { if (s) { openDetail(s); } }}, "FIX BY HAND"))];
+    }
+    box.replaceChildren(...[head, help, ...body].filter(Boolean));
+  }
+  if (iconKeys) document.removeEventListener("keydown", iconKeys);
+  iconKeys = ev => {
+    if (!box.isConnected) { document.removeEventListener("keydown", iconKeys); iconKeys = null; return; }
+    if (document.getElementById("dialog").open || /^(INPUT|TEXTAREA|SELECT)$/.test((ev.target || {}).tagName || "")) return;
+    if (st.cur && ["1", "2", "3"].includes(ev.key)) { ev.preventDefault(); accept(Number(ev.key) - 1); }
+    else if (ev.key === "ArrowRight" && st.cur) { ev.preventDefault(); accept(st.cur.p.best); }
+    else if (ev.key === "ArrowLeft") { ev.preventDefault(); skip(); }
+    else if (ev.key === "z" || ev.key === "Z") undo();
+  };
+  document.addEventListener("keydown", iconKeys);
+  load();
+}
+
 // ---------- frame 2 swipe (23 Nov 2026; Arvind: "som tinder ... de som vi avvist går videre til mer rolig, også repeat") ----------
+// Since 30 Nov it is no longer in the menu (the icon picker took its place); #swipe still opens it.
 // Claude put in one FRONT 2 and one BACK 2 at the biggest size for every saved sprite (batch jobs, drawn after everyone's
 // own jobs). Here they come one card at a time. YES makes the picture the saved sprite's frame 2 at once. NO turns it down
 // and asks for a calmer one (big -> clear -> calm -> big again ...), drawn before the batch, so it comes back as a new card
@@ -8167,6 +8346,83 @@ function npcSection(test, withCreate) {
     withCreate === false ? null : createNpcBox());
 }
 
+// ---------- battle test (30 Nov 2026, Arvind: "det er det jeg er spent på ... jeg vil at det skal se bra ut") ----------
+// site/battle_balance.json (scripts/sim_analyze.py --site) from the balance simulations: random teams of our Pokemon and
+// official ones with Smogon's sets, in Origin's rules, played by the battle AI. Each of ours gets the tier where it lands
+// next to the official Pokemon; "for its stats" is how much stronger or weaker it plays than its base stat total says.
+let BATTLE = null, battleKind = remember.get("battle-kind") === "doubles" ? "doubles" : "singles", battleAll = remember.get("battle-all") === "1";
+const TIER_LOOK = {Ubers: "#b0405a", OU: "#6f55c4", UU: "#3f6fcc", RU: "#2f8a7a", NU: "#5f8a2f", "Below NU": "#8a8076",
+  Top: "#b0405a", Strong: "#6f55c4", Fair: "#3f6fcc", Weak: "#8a8076"};
+const TIER_SAY = {Ubers: "plays like the strongest official Pokémon (Smogon's Ubers)", OU: "plays like Smogon's OU, the main competitive tier",
+  UU: "plays like Smogon's UU", RU: "plays like Smogon's RU", NU: "plays like Smogon's NU", "Below NU": "weaker than most NU Pokémon",
+  Top: "stronger than three in four official doubles picks", Strong: "stronger than half the official doubles picks", Fair: "in the lower half of the official doubles picks",
+  Weak: "weaker than three in four official doubles picks"};
+function battleBox() {
+  if (!BATTLE) {
+    fetch("battle_balance.json", {cache: "no-cache"}).then(r => r.ok ? r.json() : {kinds: {}}).catch(() => ({kinds: {}}))
+      .then(j => { BATTLE = j; if (view === "balance") render(); });
+    return h("section", {class: "balbox"}, h("h2", {}, "Battle test"), h("div", {class: "sub"}, "Loading..."));
+  }
+  const K = (BATTLE.kinds || {})[battleKind];
+  const pick = h("div", {class: "filters setfmt", style: "display:inline-flex;margin-left:8px;vertical-align:middle"}, [["singles", "Singles"], ["doubles", "Doubles"]].map(([k, label]) =>
+    h("button", {type: "button", "aria-pressed": String(battleKind === k), onclick: () => { battleKind = k; remember.set("battle-kind", k); render(); }}, label)));
+  if (!K) return h("section", {class: "balbox"}, h("h2", {}, "Battle test", pick), h("div", {class: "sub"}, "No battle test for " + battleKind + " yet."));
+  const sign = v => (v > 0 ? "+" : v < 0 ? "−" : "") + Math.abs(v).toFixed(2);
+  // a Pokemon removed since the test is left out; earlier stages only when asked for (they fill "Below NU")
+  const final = sid => !((byId.get(sid) || {data: {}}).data.evolutions || []).some(e => e && byId.has(e.into));
+  const live = K.mons.filter(m => byId.has(m.sid) && (battleAll || final(m.sid)));
+  const allBox = h("label", {class: "sub", style: "margin-left:10px;font-size:13px"}, h("input", {type: "checkbox", checked: battleAll ? "" : null,
+    onchange: ev => { battleAll = ev.target.checked; remember.set("battle-all", battleAll ? "1" : ""); render(); }}), " earlier stages too");
+  const chip = (m, extra) => {
+    const s = byId.get(m.sid), ic = (DEX.ds_sprites[m.sid] || {}).icon;
+    return h("button", {type: "button", class: "bmon", title: s.data.name + " · strength " + sign(m.s) + " (±" + (1.96 * m.se).toFixed(2) + ") · its team won " + Math.round(100 * m.w) + " % of " + m.b.toLocaleString() + " battles" + (m.fs !== null ? " · for its stats " + sign(m.fs) : ""), onclick: () => openDetail(s)},
+      ic ? h("img", {class: "px", src: ic, alt: ""}) : h("span", {class: "letter"}, s.data.name[0]), h("span", {class: "nm"}, s.data.name), extra || null);
+  };
+  // legendaries belong at the top; anyone else up there is the first thing to look at
+  const legs = new Set([...(DEX.legendaries || {}).legendary || [], ...(DEX.legendaries || {}).mythical || []]);
+  const topTier = K.tiers[0] && K.tiers[0].tier;
+  const rows = K.tiers.map(tr => {
+    const mons = live.filter(m => m.t === tr.tier).sort((a, b) => b.s - a.s);
+    const odd = tr.tier === topTier ? mons.filter(m => !legs.has(m.sid)).length : 0;
+    return h("div", {class: "tierrow", style: "--tier:" + (TIER_LOOK[tr.tier] || "var(--pri)")},
+      h("div", {class: "tiername", title: TIER_SAY[tr.tier] || ""}, h("b", {}, tr.tier), h("span", {}, mons.length + " of ours")),
+      h("div", {class: "tiermons"}, mons.length ? mons.map(m => tr.tier === topTier
+          ? chip(m, legs.has(m.sid) ? h("span", {class: "legmark", title: "Legendary or mythical: it is meant to be up here"}, "★") : h("span", {class: "oddmark", title: "Not legendary, but plays at the level of the strongest official Pokémon"}, "!"))
+          : chip(m)) : h("span", {class: "sub"}, "none of ours"),
+        odd ? h("div", {class: "tierref", style: "color:var(--warn)"}, "! = not legendary but up here with the strongest (" + odd + "). ★ = legendary or mythical.") : null,
+        tr.official && tr.official.length ? h("div", {class: "tierref"}, "Official Pokémon at this level: " + tr.official.slice(0, 5).join(", ") + (tr.official_n > 5 ? " and " + (tr.official_n - 5) + " more" : "")) : null));
+  });
+  const withStats = live.filter(m => m.fs !== null);
+  const strong = withStats.slice().sort((a, b) => b.fs - a.fs).slice(0, 8), weak = withStats.slice().sort((a, b) => a.fs - b.fs).slice(0, 8);
+  const top = Math.max(0.01, ...withStats.map(m => Math.abs(m.fs)));
+  const statRow = m => h("div", {class: "fsrow"}, chip(m), h("span", {class: "sub"}, "BST " + ((byId.get(m.sid) || {}).bst || "?")),
+    h("div", {class: "fsbar"}, h("i", {style: (m.fs >= 0 ? "left:50%;width:" : "right:50%;width:") + (50 * Math.abs(m.fs) / top) + "%;background:" + (m.fs >= 0 ? "var(--bad)" : "var(--blue)")})),
+    h("b", {class: "num"}, sign(m.fs)), m.flag ? h("span", {class: "badge need", title: "Sure of it: the whole uncertainty range is past the line"}, "sure") : null);
+  const bot = (K.bot || []).filter(p => byId.has(p.sid) || p.sid.startsWith("off:"));
+  const botMax = Math.max(0.01, ...bot.map(p => p.share));
+  return h("section", {class: "balbox simbox"},
+    h("h2", {}, "Battle test", pick, allBox),
+    h("p", {class: "sub", style: "margin-top:0"}, K.battles.toLocaleString() + " simulated " + battleKind + " battles between random teams of our " + live.length + " Pokémon and " + K.official_n +
+      " official ones with Smogon's sets, in Origin's rules (" + (battleKind === "doubles" ? "level 50" : "level 100") + "). Each of ours lands in the tier of the official Pokémon that did as well. Tap one to open it; point at it for its numbers."),
+    h("div", {class: "tierlist"}, rows),
+    h("div", {class: "fscols"},
+      h("div", {}, h("h3", {}, "Strong for its stats"), h("p", {class: "sub"}, "Wins more than its base stat total says: its moves, ability or typing carry it. Check these first if something feels too good."), strong.map(statRow)),
+      h("div", {}, h("h3", {}, "Weak for its stats"), h("p", {class: "sub"}, "Wins less than its stats say. Often a thin movepool: its edit form has \"Play better: moves that make it stronger\"."), weak.map(statRow))),
+    bot.length ? h("div", {}, h("h3", {}, "What the team-building bot picks"),
+      h("p", {class: "sub"}, "A search for the teams that win the most (a genetic search over thousands of battles). How often each Pokémon is in its best teams:"),
+      h("div", {class: "botpicks"}, bot.slice(0, 12).map(p => {
+        const s = byId.get(p.sid);
+        return h("div", {class: "botpick"}, s ? chip({sid: p.sid, s: 0, se: 0, w: 0, b: 0, fs: null}) : h("span", {class: "nm"}, p.sid.replace(/^off:/, "")),
+          h("div", {class: "bbar"}, h("i", {style: "width:" + (100 * p.share / botMax) + "%"})), h("b", {class: "num"}, Math.round(100 * p.share) + " %"));
+      }))) : null,
+    h("details", {class: "sub"}, h("summary", {}, "How sure is this?"),
+      h("p", {}, "Strength is how much a Pokémon adds to its team's chance to win when everything else is the same (a logistic regression over all battles). Every Pokémon was in about " +
+        Math.round(live.reduce((a, m) => a + m.b, 0) / Math.max(1, live.length)).toLocaleString() + " battles, so the numbers are steady to about ±" + (1.96 * (live.reduce((a, m) => a + m.se, 0) / Math.max(1, live.length))).toFixed(2) + "."),
+      K.tier_rho !== null && K.tier_rho !== undefined ? h("p", {}, "Check against the real world: the official Pokémon's strength here follows Smogon's tier order with a rank correlation of " + K.tier_rho.toFixed(2) +
+        " (1 = exactly Smogon's order). The battle AI is a program, not a strong player: it plays every Pokémon the same way, so Pokémon that need clever play (Trick Room, setup, pivoting) can look a bit weaker than they are.") : null,
+      h("p", {}, "+100 base stat total = " + sign(K.per_100_bst) + " strength. Made " + (BATTLE.generated || "") + (BATTLE.ai ? " with " + BATTLE.ai : "") + "; scripts/sim_analyze.py.")));
+}
+
 function renderBalance() {
   const grid = document.getElementById("grid"), off = (DEX.official_balance || {gens: {}}).gens, o = off[balanceGen] || off.all;
   const ours = ourLines(), pct = (a, b) => b ? Math.round(100 * a / b) : 0;
@@ -8197,6 +8453,7 @@ function renderBalance() {
     [["ours", "the " + DEX.species.length + " we have"], ["full", "a full dex of " + DEX.dex_size]].map(([v, t]) => h("option", {value: v, selected: v === balanceGoal ? "" : null}, t)));
   const box = (title, ...kids) => h("section", {class: "balbox"}, h("h2", {}, title), ...kids);
   grid.replaceChildren(h("div", {class: "balance-page", style: "grid-column:1/-1"},
+    battleBox(),
     h("p", {class: "sub", style: "margin-top:0"}, "Our dex next to ", genSel, ". A line counts for the generation of its first Pokemon. Ours counts only the evolutions that are entered; a Pokemon that does not evolve, with catch rate 5 or less or a BST of 580 or more, counts as legendary."),
     box("Evolution lines", h("div", {class: "scroll"}, h("table", {class: "balance"}, h("tr", {}, h("th", {}, ""), h("th", {}, "Ours"), h("th", {}, "Official"), h("th", {}, ""), h("th", {}, "")), lineRows)),
       h("p", {class: "sub"}, "The line on each bar is the official share.")),
@@ -9764,7 +10021,7 @@ let view = "species";
 // Only POKEDEX, TRAINERS and MUSIC up front; the rest under MORE (2026-11-30, Arvind: "Nå skal det bare være pokedex,
 // trainers (characters), music, more").
 const MAIN_TABS = [["species", "POKEDEX", "purple"], ["chars", "TRAINERS", "pink"], ["music", "MUSIC", "blue"]];
-const MORE = [["teams", "Teams"], ["board", "Requests"], ["sprites", "Sprites"], ["progress", "Progress"], ["swipe", "Frame 2 swipe"], ["lost", "Lost and found"], ["evo", "Evolution lines"], ["move", "New moves"], ["ability", "New abilities"], ["balance", "Balance"], ["reorder", "Change dex numbers"]];
+const MORE = [["teams", "Teams"], ["board", "Requests"], ["sprites", "Sprites"], ["progress", "Progress"], ["icons", "Icon picker"], ["lost", "Lost and found"], ["evo", "Evolution lines"], ["move", "New moves"], ["ability", "New abilities"], ["balance", "Balance"], ["reorder", "Change dex numbers"]];
 const WIDE_VIEWS = ["board", "progress", "teams", "chars", "reorder"];
 // What the top screen's dialog box says on each page.
 const CHARS_HELP = CLAIMS_OPEN || /[?&]chars-preview\b/.test(location.search) ? "TRAINERS\nThe trainers in the game we can replace with ourselves. Who they really are stays a surprise: you only see the role, the type and how often you meet them." : "TRAINERS\nWork in progress. Come back later!";
@@ -9783,7 +10040,7 @@ const PAGE_HELP = {
   reorder: "DEX NUMBERS\nMove Pokemon to other numbers or make room between two. Nothing changes until you press Save.",
   music: "MUSIC\nEvery song in the game. Listen, download it as MIDI and make your own version in FL Studio or Ableton with the Sigma DS plugin.",
 };
-const VIEW_COLOUR = {chars: "purple", swipe: "blue", evo: "blue", teams: "pink", species: "purple", board: "pink", sprites: "blue", progress: "sky", lost: "sky", move: "blue", ability: "pink", balance: "sky", reorder: "purple", music: "blue"};
+const VIEW_COLOUR = {chars: "purple", swipe: "blue", icons: "blue", evo: "blue", teams: "pink", species: "purple", board: "pink", sprites: "blue", progress: "sky", lost: "sky", move: "blue", ability: "pink", balance: "sky", reorder: "purple", music: "blue"};
 
 function counts() {
   const playable = DEX.species.filter(s => !s.gameNeeds.length).length;
@@ -9954,6 +10211,7 @@ function render() {
   if (view === "evo") return renderEvolutions();
   if (view === "sprites") return renderSprites();
   if (view === "swipe") return renderSwipe();
+  if (view === "icons") return renderIconPick();
   if (view === "lost") return renderLost();
   if (view === "progress") return renderProgress();
   if (view === "music") return renderMusic();
