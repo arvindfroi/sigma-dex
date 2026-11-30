@@ -7962,10 +7962,13 @@ const POPULAR_ITEMS = ["Leftovers", "Life Orb", "Choice Scarf", "Choice Band", "
 function itemRows(sid) {
   const use = new Map(((predOf(sid) || {}).items || []).map(([n, q]) => [n, q]));
   const names = (DEX.game_items || []).length ? DEX.game_items : Object.keys(SD.items || {});
+  // our own items too, once the group adds some (Arvind: "ja og de vi legger inn ofc"); none exist yet
+  const ours = ((DEX.custom || {}).item || []).filter(c => c && c.name);
   return names.map(name => { const u = use.get(name), pop = POPULAR_ITEMS.indexOf(name);
-    return {name, desc: (SD.items || {})[name] || "", use: u ?? null, popular: pop >= 0, order: u != null ? -1000 - u : pop >= 0 ? pop : 100}; });
+    return {name, desc: (SD.items || {})[name] || "", use: u ?? null, popular: pop >= 0, order: u != null ? -1000 - u : pop >= 0 ? pop : 100}; })
+    .concat(ours.map(c => ({name: c.name, desc: c.effect || c.description || "", custom: true, use: null, order: 50})));
 }
-const notInGame = item => item && (DEX.game_items || []).length && !DEX.game_items.includes(item);
+const notInGame = item => item && (DEX.game_items || []).length && !DEX.game_items.includes(item) && !((DEX.custom || {}).item || []).some(c => c && c.name === item);
 // how often players would use each move of this Pokemon (the move picker shows it and puts the most used first)
 function withUse(sid, rows) {
   const use = new Map(((predOf(sid) || {}).moves || []).map(([n, q]) => [norm(n), q]));
@@ -8927,9 +8930,15 @@ function calcMiniEditor(C, gen, redraw) {
 // abilities og slik i betraktning"). Defending: immunities and halvings; attacking: Scrappy, Tinted Lens and the -ate abilities.
 const ABILITY_DEF = {levitate: {Ground: 0}, flashfire: {Fire: 0}, waterabsorb: {Water: 0}, stormdrain: {Water: 0}, dryskin: {Water: 0, Fire: 1.25},
   voltabsorb: {Electric: 0}, lightningrod: {Electric: 0}, motordrive: {Electric: 0}, sapsipper: {Grass: 0}, eartheater: {Ground: 0},
-  wellbakedbody: {Fire: 0}, thickfat: {Fire: .5, Ice: .5}, heatproof: {Fire: .5}, waterbubble: {Fire: .5}, purifyingsalt: {Ghost: .5}};
+  wellbakedbody: {Fire: 0}, thickfat: {Fire: .5, Ice: .5}, heatproof: {Fire: .5}, waterbubble: {Fire: .5}, purifyingsalt: {Ghost: .5},
+  // our own abilities (data/custom_abilities.yaml, read by hand 2026-11-30, Arvind: "ja og de vi har laget"); add new ones here
+  auroradancer: {Ice: 0, Ground: 0}, fossilarmor: {Ghost: .5, Dark: .5}, radiationeater: {Poison: 0}, rocketscience: {Fire: 0, Ground: 0},
+  seaghostemperor: {Water: 0}, stealthchopper: {Ground: 0}, windmaster: {Flying: 0}};
 const ABILITY_SOFT = new Set(["filter", "solidrock", "prismarmor"]);          // super-effective hits do 3/4
 const ATE = {pixilate: "Fairy", refrigerate: "Ice", aerilate: "Flying", galvanize: "Electric"};
+// Toxic Voice (ours): sound moves become Poison
+const SOUND_MOVES = new Set(["hypervoice", "boomburst", "bugbuzz", "echoedvoice", "round", "snarl", "disarmingvoice", "overdrive", "uproar", "chatter",
+  "clangingscales", "sparklingaria", "relicsong", "psychicnoise", "torchsong", "alluringvoice", "snore", "clangoroussoul"]);
 function defMult(atk, types, ability) {
   const a = norm(ability || "");
   let x = types.reduce((v, t) => v * (CHART[atk][t] ?? 1), 1);
@@ -8944,6 +8953,7 @@ function moveMult(info, mv, attackerAbility, types, ability) {
   const a = norm(attackerAbility || "");
   let type = info.type;
   if (type === "Normal" && ATE[a]) type = ATE[a];
+  if (a === "toxicvoice" && SOUND_MOVES.has(norm(mv))) type = "Poison";
   let x = defMult(type, types, ability);
   if (norm(mv) === "freezedry" && types.includes("Water")) x *= 4;            // super-effective on Water (x0.5 undone, x2)
   if (a === "scrappy" && x === 0 && (type === "Normal" || type === "Fighting") && types.includes("Ghost"))
