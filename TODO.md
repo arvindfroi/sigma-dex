@@ -9,47 +9,47 @@ A Pokemon is complete when every item below is filled in. What each field means:
 
 | Area | Item | Filled in |
 |------|------|----------:|
-| Identity | types | 223 / 223 |
-| Identity | designer credit | 220 / 223 |
-| Dex page | category | 48 / 223 |
-| Dex page | description | 48 / 223 |
-| Dex page | height | 208 / 223 |
-| Dex page | weight | 208 / 223 |
-| Dex page | body color | 207 / 223 |
-| Stats | base stats | 210 / 223 |
-| Stats | ability | 210 / 223 |
-| Stats | EV yield | 208 / 223 |
-| Stats | catch rate | 206 / 223 |
-| Stats | base exp | 205 / 223 |
-| Stats | growth rate | 206 / 223 |
-| Stats | base friendship | 205 / 223 |
-| Breeding | gender | 206 / 223 |
-| Breeding | egg groups | 206 / 223 |
-| Breeding | egg cycles | 205 / 223 |
-| Moves | level-up moves | 207 / 223 |
-| Moves | TM/HM moves | 206 / 223 |
-| Location | encounters | 3 / 223 |
-| Design | concept | 47 / 223 |
-| Art | concept art | 217 / 223 |
-| Art | front sprite | 4 / 223 |
-| Art | front animation frame | 4 / 223 |
-| Art | back sprite | 4 / 223 |
-| Art | icon | 4 / 223 |
-| Art | footprint | 145 / 223 |
-| Art | shiny palette | 135 / 223 |
-| Art | cry | 182 / 223 |
+| Identity | types | 219 / 219 |
+| Identity | designer credit | 216 / 219 |
+| Dex page | category | 48 / 219 |
+| Dex page | description | 48 / 219 |
+| Dex page | height | 204 / 219 |
+| Dex page | weight | 204 / 219 |
+| Dex page | body color | 203 / 219 |
+| Stats | base stats | 206 / 219 |
+| Stats | ability | 206 / 219 |
+| Stats | EV yield | 204 / 219 |
+| Stats | catch rate | 202 / 219 |
+| Stats | base exp | 201 / 219 |
+| Stats | growth rate | 202 / 219 |
+| Stats | base friendship | 201 / 219 |
+| Breeding | gender | 202 / 219 |
+| Breeding | egg groups | 202 / 219 |
+| Breeding | egg cycles | 201 / 219 |
+| Moves | level-up moves | 203 / 219 |
+| Moves | TM/HM moves | 202 / 219 |
+| Location | encounters | 3 / 219 |
+| Design | concept | 46 / 219 |
+| Art | concept art | 213 / 219 |
+| Art | front sprite | 4 / 219 |
+| Art | front animation frame | 4 / 219 |
+| Art | back sprite | 4 / 219 |
+| Art | icon | 4 / 219 |
+| Art | footprint | 145 / 219 |
+| Art | shiny palette | 131 / 219 |
+| Art | cry | 178 / 219 |
 
 DS sprites for Origin HeartGold (approved in the sprite studio, not counted in the percentages):
 
 | Item | Approved |
 |------|---------:|
-| DS front sprite 80x80 | 212 / 223 |
-| DS back sprite 80x80 | 212 / 223 |
-| DS icon 32x32 | 210 / 223 |
+| DS front sprite 80x80 | 208 / 219 |
+| DS back sprite 80x80 | 208 / 219 |
+| DS icon 32x32 | 208 / 219 |
 
-## Open dex slots (31)
+## Open dex slots (35)
 
-#199, #200, #201, #202, #203, #204, #205, #206, #207, #208, #209, #210, #211, #212, #213, #214, #215, #216, #217, #221, #222, #223, #224, #225, #226, #227, #228, #229, #230, #231, #232
+#160, #199, #200, #201, #202, #203, #204, #205, #206, #207, #208, #209, #210, #211, #212, #213, #214, #215, #216, #217, #221, #222, #223, #224, #225, #226, #227, #228, #229, #230, #231, #232, #245, #246, #251
 
 ## Missing per Pokemon
 
@@ -1101,13 +1101,6 @@ DS sprites for Origin HeartGold (approved in the sprite studio, not counted in t
 - **Design:** concept
 - **Art:** front sprite, front animation frame, back sprite, icon, footprint
 
-### #160 [Lansseax](data/species/natureo.yaml) - 69%
-
-- **Dex page:** category, description
-- **Location:** encounters
-- **Design:** concept
-- **Art:** front sprite, front animation frame, back sprite, icon, footprint
-
 ### #161 [Dinoactyl](data/species/dinoactyl.yaml) - 21%
 
 - **Dex page:** category, description, height, weight
@@ -1514,20 +1507,6 @@ DS sprites for Origin HeartGold (approved in the sprite studio, not counted in t
 - **Design:** concept
 - **Art:** front sprite, front animation frame, back sprite, icon, shiny palette
 
-### #245 [Praxis](data/species/praxis.yaml) - 69%
-
-- **Dex page:** category, description
-- **Location:** encounters
-- **Design:** concept
-- **Art:** front sprite, front animation frame, back sprite, icon, footprint
-
-### #246 [Laxis](data/species/laxis.yaml) - 69%
-
-- **Dex page:** category, description
-- **Location:** encounters
-- **Design:** concept
-- **Art:** front sprite, front animation frame, back sprite, icon, footprint
-
 ### #247 [Maagamad](data/species/maagamad.yaml) - 79%
 
 - **Location:** encounters
@@ -1549,12 +1528,6 @@ DS sprites for Origin HeartGold (approved in the sprite studio, not counted in t
 - **Dex page:** category, description
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
-
-### #251 [Eclipsox](data/species/eclipsox.yaml) - 72%
-
-- **Dex page:** category, description
-- **Location:** encounters
-- **Art:** front sprite, front animation frame, back sprite, icon, footprint
 
 ### #252 [Voraxia](data/species/voraxia.yaml) - 31%
 

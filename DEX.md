@@ -3,7 +3,7 @@
 
 # Council of the Sigmas Pokedex
 
-**223 / 254** slots have a Pokemon - **0** are fully complete - average completeness **68%**.
+**219 / 254** slots have a Pokemon - **0** are fully complete - average completeness **68%**.
 
 What is still missing for each one: [TODO.md](TODO.md)
 
@@ -168,18 +168,18 @@ What is still missing for each one: [TODO.md](TODO.md)
 | 157 | [Cobramp](data/species/cobrabat.yaml) | Dark / Flying | Unnerve, Frisk, Heckler (H) | 455 |  | 72% |
 | 158 | [Horaxigon](data/species/horaxigon.yaml) | Steel / Dragon | Mold Breaker, Download, Sheer Force (H) | 340 | Horaxander (Lv 45) | 69% |
 | 159 | [Horaxander](data/species/horaxander.yaml) | Steel / Dragon | Mold Breaker, Download, Sheer Force (H) | 540 |  | 69% |
-| 160 | [Lansseax](data/species/natureo.yaml) | Psychic / Grass | Slow Start, Natural Cure, Regenerator (H) | 640 |  | 69% |
+| 160 | *open slot* | | | | | |
 | 161 | [Dinoactyl](data/species/dinoactyl.yaml) | Dragon / Rock | Rough Skin, Compound Eyes |  |  | 21% |
 | 162 | [Wondertusk](data/species/tusksir.yaml) | Normal / Fire |  |  |  | 10% |
 | 163 | [Steinar](data/species/steinar.yaml) | Rock / Poison |  | 420 |  | 62% |
 | 164 | [Fleinar](data/species/fleinar.yaml) | Poison / Psychic | Curious Medicine, Effect Spore | 420 |  | 62% |
 | 165 | [Daytard](data/species/daytard.yaml) | Bug |  |  | plumbuzzz (Lv 12) | 14% |
-| 166 | [plumbuzzz](data/species/plumbuzzz.yaml) | Bug |  |  |  | 14% |
+| 166 | [plumbuzzz](data/species/plumbuzzz.yaml) | Bug |  |  | Demetiscet (Lv 21) | 14% |
 | 167 | [Demetiscet](data/species/demetiscet.yaml) | Bug |  |  |  | 14% |
 | 168 | [Racedent](data/species/racedent.yaml) | Dark | Speed Boost, Limber, Quick Feet (H) | 255 | Ratpid (Lv 20) | 62% |
 | 169 | [Ratpid](data/species/ratpid.yaml) | Dark | Speed Boost, Limber, Quick Feet (H) | 415 |  | 62% |
 | 170 | [S.Rotom](data/species/s-rotom.yaml) | Electric | Levitate | 440 |  | 62% |
-| 171 | [Eiv](data/species/eiv.yaml) | Normal |  |  |  | 17% |
+| 171 | [Eiv](data/species/eiv.yaml) | Normal |  |  | Eivind (Friendship) | 17% |
 | 172 | [Eivind](data/species/eivind.yaml) | Normal / Fighting | Drunken Rage |  |  | 45% |
 | 173 | [Goatjo](data/species/goatjo.yaml) | Psychic / Dragon | Wonder Guard | 435 |  | 66% |
 | 174 | [Sukunomon](data/species/sukunomon.yaml) | Fire / Dark |  | 600 |  | 62% |
@@ -253,13 +253,13 @@ What is still missing for each one: [TODO.md](TODO.md)
 | 242 | [Felk](data/species/felk.yaml) | Grass / Flying | Wind Master | 600 |  | 69% |
 | 243 | [Moosus](data/species/moosus.yaml) | Ice / Fairy | Aurora Dancer | 600 |  | 76% |
 | 244 | [Rockedeer](data/species/rockedeer.yaml) | Fire / Psychic | Rocket Science | 600 |  | 69% |
-| 245 | [Praxis](data/species/praxis.yaml) | Flying / Ghost | Levitate | 600 |  | 69% |
-| 246 | [Laxis](data/species/laxis.yaml) | Flying / Ice | Levitate | 600 |  | 69% |
+| 245 | *open slot* | | | | | |
+| 246 | *open slot* | | | | | |
 | 247 | [Maagamad](data/species/maagamad.yaml) | Flying / Poison | Weather Switch | 680 |  | 79% |
 | 248 | [Bergflabb](data/species/bergflabbser.yaml) | Water / Ground | Primordial Sea | 680 |  | 97% |
 | 249 | [Gravriel](data/species/gravriel.yaml) | Ghost / Grass | Sea Ghost Emperor | 700 |  | 79% |
 | 250 | [Sabertann](data/species/sabertann.yaml) | Dark / Water | Good as Gold, Supreme Overlord (H) | 700 |  | 76% |
-| 251 | [Eclipsox](data/species/eclipsox.yaml) | Normal / Dragon | Mold Breaker, Intimidate (H) | 720 |  | 72% |
+| 251 | *open slot* | | | | | |
 | 252 | [Voraxia](data/species/voraxia.yaml) | Dragon / Dark | Shadow Shield |  |  | 31% |
 | 253 | [Sandrema](data/species/sandrema.yaml) | Fairy / Ground | Lullaby | 600 |  | 72% |
 | 254 | [Meowthscot](data/species/meowthwo.yaml) | Normal | Second Amendment | 300 |  | 72% |

@@ -5796,20 +5796,6 @@
     "editor": "Emil"
   },
   {
-    "id": 2009,
-    "species": "eclipsox",
-    "file": "assets/concept-art/eclipsox/2009.webp",
-    "caption": null,
-    "editor": "Ivar"
-  },
-  {
-    "id": 2010,
-    "species": "eclipsox",
-    "file": "assets/concept-art/eclipsox/2010.png",
-    "caption": null,
-    "editor": "Ivar"
-  },
-  {
     "id": 2011,
     "species": "catbat",
     "file": "assets/concept-art/catbat/2011.webp",
@@ -5961,20 +5947,6 @@
     "species": "rosie",
     "file": "assets/concept-art/rosie/2046.png",
     "caption": "[ds-follower] sprite #371",
-    "editor": "Ivar"
-  },
-  {
-    "id": 2051,
-    "species": "natureo",
-    "file": "assets/concept-art/natureo/2051.webp",
-    "caption": null,
-    "editor": "Ivar"
-  },
-  {
-    "id": 2052,
-    "species": "natureo",
-    "file": "assets/concept-art/natureo/2052.png",
-    "caption": null,
     "editor": "Ivar"
   },
   {
@@ -6139,34 +6111,6 @@
     "editor": "Ivar"
   },
   {
-    "id": 2099,
-    "species": "eclipsox",
-    "file": "assets/concept-art/eclipsox/2099.png",
-    "caption": "[ds-front] sprite #385",
-    "editor": "Ivar"
-  },
-  {
-    "id": 2100,
-    "species": "eclipsox",
-    "file": "assets/concept-art/eclipsox/2100.png",
-    "caption": "[ds-back] sprite #385",
-    "editor": "Ivar"
-  },
-  {
-    "id": 2101,
-    "species": "eclipsox",
-    "file": "assets/concept-art/eclipsox/2101.png",
-    "caption": "[ds-icon] sprite #385",
-    "editor": "Ivar"
-  },
-  {
-    "id": 2102,
-    "species": "eclipsox",
-    "file": "assets/concept-art/eclipsox/2102.png",
-    "caption": "[ds-follower] sprite #385",
-    "editor": "Ivar"
-  },
-  {
     "id": 2103,
     "species": "entrigon",
     "file": "assets/concept-art/entrigon/2103.png",
@@ -6220,27 +6164,6 @@
     "species": "tsunamo",
     "file": "assets/concept-art/tsunamo/2121.png",
     "caption": "[ds-icon] sprite #399",
-    "editor": "Ivar"
-  },
-  {
-    "id": 2122,
-    "species": "natureo",
-    "file": "assets/concept-art/natureo/2122.png",
-    "caption": "[ds-front] sprite #396",
-    "editor": "Ivar"
-  },
-  {
-    "id": 2123,
-    "species": "natureo",
-    "file": "assets/concept-art/natureo/2123.png",
-    "caption": "[ds-back] sprite #396",
-    "editor": "Ivar"
-  },
-  {
-    "id": 2124,
-    "species": "natureo",
-    "file": "assets/concept-art/natureo/2124.png",
-    "caption": "[ds-icon] sprite #396",
     "editor": "Ivar"
   },
   {
@@ -6298,41 +6221,6 @@
     "file": "assets/concept-art/alminimonk/2132.png",
     "caption": "[ds-follower] sprite #393",
     "editor": "michael"
-  },
-  {
-    "id": 2133,
-    "species": "praxis",
-    "file": "assets/concept-art/praxis/2133.webp",
-    "caption": null,
-    "editor": "Ivar"
-  },
-  {
-    "id": 2134,
-    "species": "praxis",
-    "file": "assets/concept-art/praxis/2134.png",
-    "caption": null,
-    "editor": "Ivar"
-  },
-  {
-    "id": 2135,
-    "species": "laxis",
-    "file": "assets/concept-art/laxis/2135.webp",
-    "caption": null,
-    "editor": "Ivar"
-  },
-  {
-    "id": 2136,
-    "species": "laxis",
-    "file": "assets/concept-art/laxis/2136.png",
-    "caption": null,
-    "editor": "Ivar"
-  },
-  {
-    "id": 2144,
-    "species": "natureo",
-    "file": "assets/concept-art/natureo/2144.png",
-    "caption": "[ds-follower] sprite #396",
-    "editor": "Ivar"
   },
   {
     "id": 2149,
@@ -6465,34 +6353,6 @@
     "species": "horaxander",
     "file": "assets/concept-art/horaxander/2179.png",
     "caption": "[ds-back] sprite #409",
-    "editor": "Ivar"
-  },
-  {
-    "id": 2180,
-    "species": "praxis",
-    "file": "assets/concept-art/praxis/2180.png",
-    "caption": "[ds-front] sprite #404",
-    "editor": "Ivar"
-  },
-  {
-    "id": 2181,
-    "species": "praxis",
-    "file": "assets/concept-art/praxis/2181.png",
-    "caption": "[ds-back] sprite #404",
-    "editor": "Ivar"
-  },
-  {
-    "id": 2182,
-    "species": "laxis",
-    "file": "assets/concept-art/laxis/2182.png",
-    "caption": "[ds-front] sprite #405",
-    "editor": "Ivar"
-  },
-  {
-    "id": 2183,
-    "species": "laxis",
-    "file": "assets/concept-art/laxis/2183.png",
-    "caption": "[ds-back] sprite #405",
     "editor": "Ivar"
   },
   {
@@ -10269,20 +10129,6 @@
     "editor": "Arvind"
   },
   {
-    "id": 4442,
-    "species": "natureo",
-    "file": "assets/concept-art/natureo/4442.png",
-    "caption": "[ds-front2] sprite #847",
-    "editor": "Arvind"
-  },
-  {
-    "id": 4448,
-    "species": "natureo",
-    "file": "assets/concept-art/natureo/4448.png",
-    "caption": "[ds-back2] sprite #847",
-    "editor": "Arvind"
-  },
-  {
     "id": 4454,
     "species": "torchbat",
     "file": "assets/concept-art/torchbat/4454.png",
@@ -10612,34 +10458,6 @@
     "editor": "Arvind"
   },
   {
-    "id": 4719,
-    "species": "praxis",
-    "file": "assets/concept-art/praxis/4719.png",
-    "caption": "[ds-front2] sprite #897",
-    "editor": "Arvind"
-  },
-  {
-    "id": 4723,
-    "species": "praxis",
-    "file": "assets/concept-art/praxis/4723.png",
-    "caption": "[ds-back2] sprite #897",
-    "editor": "Arvind"
-  },
-  {
-    "id": 4726,
-    "species": "laxis",
-    "file": "assets/concept-art/laxis/4726.png",
-    "caption": "[ds-front2] sprite #899",
-    "editor": "Arvind"
-  },
-  {
-    "id": 4730,
-    "species": "laxis",
-    "file": "assets/concept-art/laxis/4730.png",
-    "caption": "[ds-back2] sprite #899",
-    "editor": "Arvind"
-  },
-  {
     "id": 4735,
     "species": "moosus",
     "file": "assets/concept-art/moosus/4735.png",
@@ -10696,13 +10514,6 @@
     "editor": "Arvind"
   },
   {
-    "id": 4786,
-    "species": "eclipsox",
-    "file": "assets/concept-art/eclipsox/4786.png",
-    "caption": "[ds-back2] sprite #914",
-    "editor": "Arvind"
-  },
-  {
     "id": 4791,
     "species": "voraxia",
     "file": "assets/concept-art/voraxia/4791.png",
@@ -10728,13 +10539,6 @@
     "species": "sandrema",
     "file": "assets/concept-art/sandrema/4808.png",
     "caption": "[ds-front2] sprite #916",
-    "editor": "Arvind"
-  },
-  {
-    "id": 4813,
-    "species": "eclipsox",
-    "file": "assets/concept-art/eclipsox/4813.png",
-    "caption": "[ds-front2] sprite #914",
     "editor": "Arvind"
   },
   {
