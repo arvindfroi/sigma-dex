@@ -28,6 +28,12 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install -r requirements.txt
+      # the learnset model's scores of our Pokemon (scripts/learnset_model2.py): only changed Pokemon are scored again
+      - uses: actions/cache@v4
+        with:
+          path: .cache/learnset_scores_v2.npz
+          key: learnset-scores-${{ github.run_id }}
+          restore-keys: learnset-scores-
       # The Google Sheet and the Google Doc are no longer read (11 Nov 2026): the website is the only place to edit.
       # scripts/import_sheet.py and import_doc.py still work by hand if they are ever needed again.
       - name: Import from the website
@@ -46,6 +52,10 @@ jobs:
         if: github.event_name != 'pull_request'
         continue-on-error: true    # it downloads Showdown's move list; when that site is down the old suggestion files are kept (2026-11-25)
         run: python scripts/moveset_fill.py suggest && python scripts/species_fill.py suggest
+      - name: Moveset suggestions from the learnset model v2 (scripts/learnset_model2.py; all official Pokemon, many variables)
+        if: github.event_name != 'pull_request'
+        continue-on-error: true    # the earlier suggestions file stays when it fails
+        run: python scripts/learnset_model2.py suggest
       - name: Set suggestions for the team builder (scripts/set_predictor.py; site/sets.json)
         if: github.event_name != 'pull_request'
         continue-on-error: true    # uses Showdown's move list like the step above; the old site/sets.json is kept when it fails

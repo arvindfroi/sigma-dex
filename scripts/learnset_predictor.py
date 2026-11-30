@@ -23,6 +23,7 @@ Result (30 Nov 2026, all 1025 official Pokemon, share of the real learnset found
     15 most similar weighted 62.3 %, model + 15 similar 63.3 %.
 So the learned model alone does not beat "copy similar Pokemon" (what moveset_fill.py does, with more clues), and the
 blend adds about 2.5 points. Not wired into moveset_fill.py.
+Superseded 1 Dec 2026 by scripts/learnset_model2.py (trees with many more variables: 67.0 % / 75.0 % on the group's).
 """
 import argparse
 import json

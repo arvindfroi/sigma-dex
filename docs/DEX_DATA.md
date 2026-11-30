@@ -698,13 +698,33 @@ Nothing is saved until you press YES, and everything can still be changed by han
 every sync (`moveset_fill.py suggest` in `.github/workflows/dex.yml`, every 15 minutes), so after you save new
 stats, types, abilities or notes, a new suggestion is ready within 15 minutes.
 
+**Since 1 Dec 2026 the suggestions come from the learnset model v2** (`scripts/learnset_model2.py`; Arvind: "jeg vil
+ikke at vi tar inspirasjon de 3 nærmeste pokemon, men på alle eksisterende pokemon. vi bør også ha med mye mer
+variabler"). Gradient boosted trees over every (Pokemon, move) pair of all 1025 official Pokemon plus the group's own
+learnsets, with many variables: the Pokemon (types, stats, egg groups, abilities and what they do to moves, height,
+weight, colour, catch rate, stage, legendary ...), the move (type, side, power, accuracy, priority, 16 flags, effects, TM
+and tutor in Origin), the two together (STAB, its better side, coverage of its weaknesses, an ability that powers the
+move) and what ALL other Pokemon do (how many of its types / egg groups / colour / abilities / stage learn it, and a
+similarity-weighted share over every Pokemon; never its own line). Tested on whole lines it never saw: it finds 67.0 %
+of a real learnset (the old ways: 63.3 % best, 60.8 % copying the 5 most similar), and 75.0 % of the group's own
+learnsets (65.6 % before). `learnset_model2.py suggest` (on every sync, after `moveset_fill.py suggest`) remakes "Fill
+gaps" and "New proposal" from its chances: a TM of Origin goes in as TM, else level-up at the level official Pokemon of
+its stage usually learn it, else tutor or egg; moves that are TMs only in later games are not handed out. Reasons about
+its own line or its design (from moveset_fill) stay; "same move as <official>" is gone. The model is
+`data/engine/learnset_model2.pkl` (sklearn 1.9.1, pinned in requirements.txt); scores of unchanged Pokemon are kept
+between syncs (`.cache/learnset_scores_v2.npz`, actions/cache).
+
+**Dex audit** (`scripts/dex_audit.py --md docs/DEX_AUDIT.md`): Claude's own entries against all official Pokemon of the
+same class. 1 Dec: the filled numbers were mostly fine (15 notes on 7 Pokemon, e.g. Panzerien's base exp 189 where
+official last stages with BST 667 have ~311); 214 moves Claude added on 99 Pokemon are ones a Pokemon like it almost
+never learns (< 3 %), many on purpose (Apeshii is a punching cub). The movepool helper lists them per Pokemon under
+"Moves Claude put in that hardly fit" with a tick to take them out of the form (nothing is saved until YES).
+
 Next to it, **Play better: moves that make it stronger** (the movepool helper, 30 Nov 2026,
 `scripts/movepool_doctor.py --json site/movepool.json` on every sync) lists the gaps of its movepool (no strong
 attack of its own type on its better side, a bulky Pokemon with nothing to heal, a boosting move missing, types its
-attacks hit for little) and up to 8 moves that both fit it and would be used in battle: the learnset model
-(`scripts/learnset_predictor.py`, every official learnset plus the group's, stored in
-`data/engine/learnset_model_group.npz`; it refits by itself, about 2 minutes, when the move list changes) times the
-set predictor's "would players pick it". A move that fills a gap counts more; a weaker copy of an attack it already
+attacks hit for little) and up to 8 moves that both fit it and would be used in battle: the learnset model v2 (above)
+times the set predictor's "would players pick it". A move that fills a gap counts more; a weaker copy of an attack it already
 has, signature moves, Hidden Power and a second Protect are left out. Each says why (STAB, hits Steel, heals,
 boosts, priority, pivot, Trick Room) and goes in as TM when it is one of Origin's TMs, else as tutor. Unticked by
 default.
