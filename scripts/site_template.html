@@ -1263,7 +1263,14 @@ span.mergethumb { display: inline-flex; align-items: center; justify-content: ce
 .fsbar i { position: absolute; top: 0; bottom: 0; }
 .fsbar::after { content: ""; position: absolute; left: 50%; top: -3px; bottom: -3px; width: 2px; background: var(--ink); }
 .synlist { display: grid; gap: 2px; }
-.synrow { display: grid; grid-template-columns: minmax(0, 1fr) 160px 48px 52px; gap: 8px; align-items: center; font-size: 14px; }
+.partners { display: grid; grid-template-columns: minmax(0, 1fr); gap: 12px; }
+.pairwrap { display: inline-block; overflow: auto; max-width: 100%; border: 2px solid var(--line); background: var(--soft); line-height: 0; }
+.synrow.prow { grid-template-columns: minmax(0, 1fr) 70px 40px 44px; }
+.pairmap { image-rendering: pixelated; cursor: crosshair; }
+.pairtip { min-height: 2.6em; max-width: 520px; }
+.partcols { display: grid; grid-template-columns: 1fr 1fr; gap: 4px 18px; }
+@media (max-width: 760px) { .partcols { grid-template-columns: minmax(0, 1fr); } }
+.synrow { display: grid; grid-template-columns: minmax(0, 1fr) minmax(60px, 160px) 48px 52px; gap: 8px; align-items: center; font-size: 14px; }
 .synrow.unsure { opacity: .6; }
 .synbar { position: relative; height: 12px; background: var(--line); }
 .synbar::after { content: ""; position: absolute; left: 50%; top: -3px; bottom: -3px; width: 2px; background: var(--ink); }
@@ -8037,6 +8044,84 @@ const TIER_SAY = {Ubers: "plays like the strongest official Pokémon (Smogon's U
 // Team synergy (1 Dec 2026, Arvind: "analyse team synergi og synergy between pokemon ... slow mons and trick room setters"):
 // what a team's COMBINATION adds beyond its members' own strength (scripts/sim_synergy.py), and the head-to-head checks of
 // scripts/sim/synergy_test.js (the same setter with the right or the wrong teammates, with and without its effect).
+// Partner matrix (1 Dec 2026, Arvind: "Jeg mente mer synergi mellom spesifikke pokemon. Det bør jo være en matrise
+// tilgjengelig vi kan bruke?"): scripts/sim_pairs.py, battles of random teams of our fully evolved Pokemon; for every pair
+// how many win-chance points more (or less) the two win together than their own strengths say.
+let partnerPick = remember.get("partner-pick") || "";
+function pairSyn(P, a, b) {                    // {v, se, n} for two ids, or null
+  if (!P._ix) P._ix = new Map(P.ids.map((id, i) => [id, i]));
+  let i = P._ix.get(a), j = P._ix.get(b);
+  if (i === undefined || j === undefined || i === j) return null;
+  if (i > j) [i, j] = [j, i];
+  const n = P.ids.length, k = i * n - i * (i + 1) / 2 + (j - i - 1);
+  return useFitMatrix(P) ? {v: P.fit[k], se: 0, n: P.pair_n[k], fit: true} : {v: P.pair[k], se: P.pair_se[k], n: P.pair_n[k]};
+}
+// which matrix: the measured pairs only when they predicted held-out battles better; else "fits together", built from
+// the team effects that were measured (coverage, shared weaknesses, weather, Trick Room)
+let partnerMode = remember.get("partner-mode") || "";
+const useFitMatrix = P => !!P.fit && (partnerMode === "fit" || (partnerMode !== "measured" && !P.pairs_help));
+function partnerBox(K) {
+  const P = K.pairs, ids = P.ids.filter(id => byId.has(id));
+  if (!ids.length) return null;
+  if (!ids.includes(partnerPick)) partnerPick = ids.slice().sort((a, b) => ((byId.get(b) || {}).bst || 0) - ((byId.get(a) || {}).bst || 0))[0];
+  const name = id => (byId.get(id) || {data: {name: id}}).data.name;
+  const fmt = v => (v > 0 ? "+" : v < 0 ? "−" : "") + Math.abs(v).toFixed(1);
+  const sel = h("select", {"aria-label": "Pokémon", onchange: ev => { partnerPick = ev.target.value; remember.set("partner-pick", partnerPick); render(); }},
+    ids.slice().sort((a, b) => name(a).localeCompare(name(b))).map(id => h("option", {value: id, selected: id === partnerPick ? "" : null}, name(id))));
+  const rows = ids.filter(id => id !== partnerPick).map(id => Object.assign({id}, pairSyn(P, partnerPick, id))).filter(r => r.v !== undefined);
+  const best = rows.slice().sort((a, b) => b.v - a.v).slice(0, 8), worst = rows.slice().sort((a, b) => a.v - b.v).slice(0, 5);
+  const top = Math.max(1, ...rows.map(r => Math.abs(r.v) + 1.96 * r.se));
+  const row = r => {
+    const s = byId.get(r.id), ic = (DEX.ds_sprites[r.id] || {}).icon, sure = !r.fit && Math.abs(r.v) > 1.96 * r.se, pct = v => Math.max(0, Math.min(100, 50 + 50 * v / top));
+    return h("div", {class: "synrow prow" + (sure || r.fit ? "" : " unsure"), title: name(partnerPick) + " + " + s.data.name + ": " + fmt(r.v) + " win points together (±" + (1.96 * r.se).toFixed(1) + "), " + r.n.toLocaleString() + " battles on one team"},
+      h("button", {type: "button", class: "bmon", onclick: () => openDetail(s)}, ic ? h("img", {class: "px", src: ic, alt: ""}) : null, h("span", {class: "nm"}, s.data.name)),
+      h("div", {class: "synbar"}, h("i", {class: "range", style: "left:" + pct(r.v - 1.96 * r.se) + "%;width:" + (pct(r.v + 1.96 * r.se) - pct(r.v - 1.96 * r.se)) + "%"}),
+        h("i", {class: "dot", style: "left:" + pct(r.v) + "%;background:" + (r.v >= 0 ? "var(--good)" : "var(--bad)")})),
+      h("b", {class: "num"}, fmt(r.v)), r.fit ? h("span") : sure ? h("span", {class: "badge"}, "sure") : h("span", {class: "sub"}, "unsure"));
+  };
+  // the whole matrix as a heat map: rows and columns sorted by strength; hover for the pair, click picks the row's Pokemon
+  const order = ids.slice().sort((a, b) => (P.strength[P._ix.get(b)] || 0) - (P.strength[P._ix.get(a)] || 0));
+  const cell = order.length > 120 ? 4 : 5, size = order.length * cell;
+  const cv = h("canvas", {width: size, height: size, class: "pairmap", style: "width:" + size + "px;height:" + size + "px", "aria-label": "Pair synergy heat map"});
+  const tip = h("div", {class: "sub pairtip"}, "Point at a square: the two Pokémon and how they do together. Green = better together, red = worse.");
+  setTimeout(() => {
+    const x = cv.getContext("2d"), lim = fitMode ? Math.max(0.3, ...(P.fit || [0]).map(Math.abs)) * 0.8 : 3;
+    for (let i = 0; i < order.length; i++) for (let j = 0; j < order.length; j++) {
+      if (i === j) { x.fillStyle = "#888"; x.fillRect(j * cell, i * cell, cell, cell); continue; }
+      const r = pairSyn(P, order[i], order[j]); if (!r) continue;
+      const t = Math.max(-1, Math.min(1, r.v / lim)), a = Math.abs(t);
+      x.fillStyle = t >= 0 ? "rgba(47,170,90," + (0.08 + 0.92 * a) + ")" : "rgba(214,60,52," + (0.08 + 0.92 * a) + ")";
+      x.fillRect(j * cell, i * cell, cell, cell);
+    }
+  }, 0);
+  const at = ev => { const b = cv.getBoundingClientRect(), i = Math.floor((ev.clientY - b.top) / cell), j = Math.floor((ev.clientX - b.left) / cell); return [order[i], order[j]]; };
+  cv.addEventListener("mousemove", ev => { const [a, b] = at(ev); const r = a && b && pairSyn(P, a, b);
+    tip.textContent = r ? name(a) + " + " + name(b) + ": " + fmt(r.v) + " win points together (±" + (1.96 * r.se).toFixed(1) + ", " + r.n.toLocaleString() + " battles)" : (a && a === b ? name(a) : ""); });
+  cv.addEventListener("click", ev => { const [a] = at(ev); if (a) { partnerPick = a; remember.set("partner-pick", a); render(); } });
+  const sure = P.pair.filter((v, k) => Math.abs(v) > 1.96 * P.pair_se[k]).length;
+  const fitMode = useFitMatrix(P);
+  const modeSw = P.fit ? h("div", {class: "filters setfmt", style: "display:inline-flex;margin-left:8px;vertical-align:middle"},
+    [["fit", "Fits together"], ["measured", "Measured pairs"]].map(([k, label]) => h("button", {type: "button", "aria-pressed": String(fitMode ? k === "fit" : k === "measured"),
+      onclick: () => { partnerMode = k; remember.set("partner-mode", k); render(); }}, label))) : null;
+  return h("div", {}, h("h3", {}, "Partners: which two work well together", modeSw),
+    fitMode ? h("p", {class: "sub"}, "Fits together = how much better (green) or worse (red) the two do as a pair than an average pair, in win-chance points, built from the team effects the battles DID measure: " +
+      (P.fit_from || []).map(f => ({types_hit_super_effectively: "hitting more types hard", worst_shared_weakness: "not sharing a weakness", trick_room_x_slow: "Trick Room with a slow partner",
+        rain_x_users: "rain with a rain user", sun_x_users: "sun with a sun user", sand_x_users: "sand with a sand user", screens_x_setup: "screens with a setup partner",
+        speed_control: "speed control", tailwind_x_fast: "Tailwind with a fast partner", hazards: "hazards"}[f] || f)).join(", ") + ". " +
+      "Measuring every pair directly did not work: in " + P.battles.toLocaleString() + " battles each pair was together about " + Math.round(P.pair_n.reduce((a, b) => a + b, 0) / P.pair_n.length).toLocaleString() +
+      " times, and still knowing the pairs did not predict new battles better than the Pokémon's own strengths (log-loss " + P.heldout_logloss_main.toFixed(4) + " vs " + Math.min(...Object.values(P.heldout_logloss_pairs)).toFixed(4) +
+      "). So two specific Pokémon do not win more together in these battles than their strengths and the effects above say. Switch to Measured pairs to see the raw numbers.") :
+    h("p", {class: "sub"}, P.battles.toLocaleString() + " battles of random teams of our " + ids.length + " fully evolved Pokémon, so every pair was on a team together about " +
+      Math.round(P.pair_n.reduce((a, b) => a + b, 0) / P.pair_n.length).toLocaleString() + " times. A pair's number is how many win-chance points more (or less) the two win together than their own strengths say. " +
+      "Checked on battles the model had not seen (log-loss, lower is better): " + P.heldout_logloss_main.toFixed(4) + " from the Pokémon's own strengths, " + Math.min(...Object.values(P.heldout_logloss_pairs)).toFixed(4) + " with the pairs too" +
+      (P.pairs_help ? ", so the pairs add something. " : ", so the pairs do not add anything yet: read them as hints. ") +
+      sure + " of " + P.pair.length.toLocaleString() + " pairs are sure (about " + Math.round(0.05 * P.pair.length) + " would look sure by chance)."),
+    h("div", {class: "partners"},
+      h("div", {}, h("div", {style: "margin:4px 0 8px"}, "Partners for ", sel),
+        h("div", {class: "partcols"}, h("div", {}, h("div", {class: "sub"}, "Best together"), h("div", {class: "synlist"}, best.map(row))),
+          h("div", {}, h("div", {class: "sub"}, "Worst together"), h("div", {class: "synlist"}, worst.map(row))))),
+      h("div", {}, h("div", {class: "pairwrap"}, cv), tip)));
+}
 function synergyBox(K) {
   const rows = K.synergy.slice().sort((a, b) => Math.abs(b.z) - Math.abs(a.z));
   const span = list => Math.max(1, ...list.map(r => Math.max(Math.abs(r.ci95[0]), Math.abs(r.ci95[1]))));
@@ -8135,6 +8220,7 @@ function battleBox() {
     h("div", {class: "fscols"},
       h("div", {}, h("h3", {}, "Strong for its stats"), h("p", {class: "sub"}, "Wins more than its base stat total says: its moves, ability or typing carry it. Check these first if something feels too good."), strong.map(statRow)),
       h("div", {}, h("h3", {}, "Weak for its stats"), h("p", {class: "sub"}, "Wins less than its stats say. Often a thin movepool: its edit form has \"Play better: moves that make it stronger\"."), weak.map(statRow))),
+    K.pairs && K.pairs.ids ? partnerBox(K) : null,
     K.synergy && K.synergy.length ? synergyBox(K) : null,
     bot.length ? h("div", {}, h("h3", {}, "What the team-building bot picks"),
       h("p", {class: "sub"}, "A search for the teams that win the most (a genetic search over thousands of battles). How often each Pokémon is in its best teams:"),
@@ -9530,6 +9616,15 @@ function fitRows(team) {
     if (brings) { score += 2.5; why.push("brings " + brings); }        // measured: +4 to +5.5 win points for weather users
     const uses = abs.map(a => WEATHER_USE[norm(a)]).find(w => w && gives.has(w));
     if (uses) { score += 1.5; why.push("uses your " + uses); }
+    // the partner matrix (sim_pairs.py): how this one does together with each member, in win points -> the strength scale
+    const PK = BATTLE && (BATTLE.kinds || {})[setFormat === "doubles" ? "doubles" : "singles"], P = PK && PK.pairs;
+    if (P && P.ids) {
+      let pv = 0, mate = null;
+      for (const m of mons) { const id = (speciesByName(m.species) || {}).id, r = id && pairSyn(P, x.id, id); if (r) { pv += r.v; if (!mate || r.v > mate.v) mate = {v: r.v, id}; } }
+      score += 6 * pv / 25;
+      if (mate && mate.v >= 1.5) why.push("works with " + nameOf(mate.id));
+      else if (pv <= -3) why.push("clashes with the team");
+    }
     if (st !== null && st > 0.25) why.push("strong in the battle test");
     if (!set && SETS) score -= 1.5;                     // no suggested set yet (no moves to put in): only when it is really the best
     return {x, score, why, abs, set};

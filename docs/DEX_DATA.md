@@ -338,6 +338,22 @@ Arvind: "be sure to analyse team synergi ... slow mons and trick room setters fo
   with one seed (right/wrong teammates x with/without the effect, the effect swapped for Splash or No Ability); synergy =
   the difference of the differences, so the filler's own cost cancels. Results go into the page with `--controlled`.
 
+#### Partners: pair synergy (1 Dec 2026)
+
+Arvind: "Jeg mente mer synergi mellom spesifikke pokemon. Det bør jo være en matrise tilgjengelig vi kan bruke?". Battles
+of random teams of our fully evolved Pokemon only (`pools_final.json`, 122; round 7: 300k singles, 200k doubles, 8
+workers), so each pair was on a team ~1,200 (singles) / ~800 (doubles) times. `python scripts/sim_pairs.py singles.jsonl
+doubles.jsonl --site site/battle_balance.json --pools pools_final.json` fits own strengths + one number per pair (ridge
+chosen on 20 % held-out battles) and a hidden-role model (synergy = u_i . u_j, k = 1-4). Result: neither predicts held-out
+battles better than the Pokemon's own strengths (singles log-loss 0.5996 own vs 0.6003 pairs, 0.59945 roles; doubles
+0.5984 vs 0.5993, 0.59834), and fewer pairs look "sure" than chance would give. So with random teams and this AI, two
+specific Pokemon do not win more together than their strengths and the measured team effects say. The page therefore
+shows "Fits together" by default: for each pair the measured team columns of {A, B} minus A alone and B alone (coverage
+overlap, a shared weakness, weather setter + user, Trick Room + slow partner, ...) times their measured effects, centred
+on the average pair; "Measured pairs" shows the raw per-pair numbers. The team helper adds the pair value with each
+member ("works with X"). A sharper pair matrix would need an AI that plays combinations on purpose, or teams built by
+people.
+
 ### Removing a Pokemon
 
 Open the Pokemon, press **Edit**, and open **Remove this Pokemon from the dex** at the bottom. Type
