@@ -98,7 +98,7 @@ learnset:
     - {level: 60, move: Supercell Slam}
     - {level: 64, move: Wave Crash}
   # e.g. [Cut, Solar Beam] - only the game's TMs and HMs
-  tm_hm: [Water Pulse, Toxic, Hail, Hidden Power, Ice Beam, Blizzard, Hyper Beam,
+  tm_hm: [Water Pulse, Toxic, Hail, Hidden Power, Taunt, Ice Beam, Blizzard, Hyper Beam,
           Light Screen, Protect, Rain Dance, Frustration, Thunderbolt, Thunder, Return,
           Double Team, Facade, Secret Power, Rest, Attract, Thief, Brine, Charge Beam,
           Endure, Giga Impact, Flash, Thunder Wave, Captivate, Sleep Talk, Natural Gift,

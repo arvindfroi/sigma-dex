@@ -90,13 +90,13 @@ learnset:
     - {level: 91, move: Hyper Beam}
   # e.g. [Cut, Solar Beam] - only the game's TMs and HMs
   tm_hm: [Toxic, Bullet Seed, Hidden Power, Sunny Day, Taunt, Hyper Beam, Light Screen,
-          Protect, Rain Dance, Giga Drain, Frustration, Solar Beam, Return, Double Team,
-          Aerial Ace, Facade, Secret Power, Rest, Roost, Focus Blast, Energy Ball, Endure,
-          Giga Impact, Sleep Talk, Grass Knot, Swagger, U-turn, Substitute, Dual Wingbeat,
-          Fly]
+          Protect, Rain Dance, Giga Drain, Safeguard, Frustration, Solar Beam, Return,
+          Double Team, Aerial Ace, Facade, Secret Power, Rest, Attract, Roost, Focus Blast,
+          Energy Ball, Endure, Giga Impact, Flash, Sleep Talk, Natural Gift, Grass Knot,
+          Swagger, U-turn, Substitute, Dual Wingbeat, Fly]
   # moves a move tutor can teach it
   tutor: [Air Slash, Body Slam, Brave Bird, Heat Wave, Hurricane, Leaf Storm, Magical Leaf,
-          Seed Bomb, Sky Attack, Moonblast, Dazzling Gleam]
+          Seed Bomb, Sky Attack, Moonblast, Dazzling Gleam, Weather Ball]
   egg: []                # only needed for the first stage of an evolution line
 
 # --- Where it is found ---

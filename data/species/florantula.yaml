@@ -101,7 +101,7 @@ learnset:
           Struggle Bug, Electroweb, Sticky Web, Grassy Terrain, Lunge, Body Press, Cut]
   # moves a move tutor can teach it
   tutor: [Body Slam, Bug Bite, Leaf Storm, Magical Leaf, Seed Bomb, Solar Blade, Synthesis,
-          Charm]
+          Charm, Rage Powder, Strength Sap]
   egg: []                # only needed for the first stage of an evolution line
 
 # --- Where it is found ---

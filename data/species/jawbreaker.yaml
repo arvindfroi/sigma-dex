@@ -72,12 +72,15 @@ learnset:
     - {level: 1, move: Growl}
     - {level: 1, move: Leer}
     - {level: 1, move: Tackle}
+    - {level: 8, move: Dragon Tail}
     - {level: 20, move: Fire Fang}
+    - {level: 21, move: Headbutt}
     - {level: 23, move: Flame Charge}
     - {level: 26, move: Scary Face}
     - {level: 30, move: Dragon Claw}
     - {level: 33, move: Take Down}
     - {level: 34, move: Crunch}
+    - {level: 40, move: Focus Energy}
     - {level: 46, move: Dragon Rush}
     - {level: 46, move: Horn Attack}
     - {level: 46, move: Slash}
@@ -88,14 +91,15 @@ learnset:
     - {level: 69, move: Flame Wheel}
   # e.g. [Cut, Solar Beam] - only the game's TMs and HMs
   tm_hm: [Dragon Claw, Roar, Toxic, Hidden Power, Sunny Day, Taunt, Hyper Beam, Protect,
-          Rain Dance, Frustration, Earthquake, Return, Dig, Brick Break, Double Team,
-          Flamethrower, Fire Blast, Rock Tomb, Aerial Ace, Facade, Secret Power, Rest,
-          Attract, Overheat, Fling, Endure, Dragon Pulse, Will-O-Wisp, Giga Impact,
-          Stone Edge, Swords Dance, Rock Slide, Sleep Talk, Swagger, Substitute,
-          Flame Charge, Bulldoze, Strength, Rock Smash]
+          Rain Dance, Frustration, Iron Tail, Earthquake, Return, Dig, Brick Break,
+          Double Team, Flamethrower, Fire Blast, Rock Tomb, Aerial Ace, Facade,
+          Secret Power, Rest, Attract, Overheat, Fling, Endure, Dragon Pulse, Will-O-Wisp,
+          Giga Impact, Stone Edge, Swords Dance, Captivate, Rock Slide, Sleep Talk,
+          Natural Gift, Swagger, Substitute, Flame Charge, Bulldoze, Strength, Rock Smash]
   # moves a move tutor can teach it
   tutor: [Body Slam, Draco Meteor, Dragon Dance, Endeavor, Fire Fang, Fire Punch,
-          Flare Blitz, Iron Head, Outrage, Thunder Fang, Zen Headbutt, Weather Ball]
+          Flare Blitz, Iron Head, Outrage, Thunder Fang, Zen Headbutt, Weather Ball,
+          Close Combat]
   egg: []                # only needed for the first stage of an evolution line
 
 # --- Where it is found ---

@@ -109,7 +109,7 @@ learnset:
           High Horsepower, Body Press, Coaching, Triple Axel, Strength, Rock Smash]
   # moves a move tutor can teach it
   tutor: [Body Slam, Close Combat, Endeavor, Fire Fang, Flare Blitz, Heat Wave, Iron Head,
-          Zen Headbutt, Fire Punch, Outrage]
+          Zen Headbutt, Fire Punch, Outrage, Mach Punch]
   egg: []                # only needed for the first stage of an evolution line
 
 # --- Where it is found ---

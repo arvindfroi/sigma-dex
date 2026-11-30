@@ -91,15 +91,16 @@ learnset:
     - {level: 56, move: Bug Buzz}
     - {level: 62, move: Stone Edge}
   # e.g. [Cut, Solar Beam] - only the game's TMs and HMs
-  tm_hm: [Toxic, Hidden Power, Sunny Day, Hyper Beam, Protect, Rain Dance, Frustration,
-          Iron Tail, Earthquake, Return, Dig, Brick Break, Double Team, Sandstorm,
-          Rock Tomb, Aerial Ace, Facade, Secret Power, Rest, Attract, Thief, Steel Wing,
-          Roost, Endure, Silver Wind, Giga Impact, Rock Polish, Stone Edge, Swords Dance,
-          Stealth Rock, Captivate, Rock Slide, X-Scissor, Sleep Talk, Natural Gift, Swagger,
-          U-turn, Substitute, Struggle Bug, Bulldoze, Electroweb, Sticky Web, Lunge,
-          Smart Strike, Body Press, Meteor Beam, Dual Wingbeat, Fly, Strength, Rock Smash]
+  tm_hm: [Toxic, Hidden Power, Sunny Day, Taunt, Hyper Beam, Protect, Rain Dance,
+          Frustration, Iron Tail, Earthquake, Return, Dig, Brick Break, Double Team,
+          Sandstorm, Rock Tomb, Aerial Ace, Facade, Secret Power, Rest, Attract, Thief,
+          Steel Wing, Roost, Endure, Silver Wind, Giga Impact, Rock Polish, Stone Edge,
+          Swords Dance, Stealth Rock, Captivate, Rock Slide, X-Scissor, Sleep Talk,
+          Natural Gift, Swagger, U-turn, Substitute, Struggle Bug, Bulldoze, Electroweb,
+          Sticky Web, Lunge, Smart Strike, Body Press, Meteor Beam, Dual Wingbeat, Fly,
+          Strength, Rock Smash]
   # moves a move tutor can teach it
-  tutor: [Ancient Power, Body Slam, Bug Bite, Earth Power]
+  tutor: [Ancient Power, Body Slam, Bug Bite, Earth Power, Head Smash]
   egg: []                # only needed for the first stage of an evolution line
 
 # --- Where it is found ---

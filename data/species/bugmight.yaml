@@ -77,11 +77,12 @@ learnset:
     - {level: 30, move: Arm Thrust}
     - {level: 35, move: Pin Missile}
     - {level: 40, move: Throat Chop}
-    - {level: 45, move: Thrash}
+    - {level: 44, move: Thrash}
+    - {level: 48, move: First Impression}
     - {level: 50, move: Reversal}
     - {level: 50, move: Swords Dance}
-    - {level: 55, move: Megahorn}
-    - {level: 60, move: Hammer Arm}
+    - {level: 55, move: Hammer Arm}
+    - {level: 60, move: Megahorn}
     - {level: 64, move: Close Combat}
   # e.g. [Cut, Solar Beam] - only the game's TMs and HMs
   tm_hm: [Focus Punch, Bulk Up, Hidden Power, Sunny Day, Taunt, Hyper Beam, Protect,
@@ -92,7 +93,7 @@ learnset:
           Heavy Slam, Low Sweep, Struggle Bug, Bulldoze, Lunge, Brutal Swing, Body Press,
           Coaching, Dual Wingbeat, Strength, Rock Smash]
   # moves a move tutor can teach it
-  tutor: [Bug Bite, Bulk Up, Knock Off, Leech Life]
+  tutor: [Bug Bite, Bulk Up, Knock Off, Leech Life, First Impression]
   # only needed for the first stage of an evolution line
   egg: [Flail, Seismic Toss, Feint, Revenge, Double-Edge]
 

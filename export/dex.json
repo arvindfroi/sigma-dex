@@ -783,7 +783,11 @@
           "Curse",
           "Zen Headbutt",
           "Psycho Cut",
-          "Sacred Sword"
+          "Sacred Sword",
+          "Steel Roller",
+          "Horn Leech",
+          "Steel Roller",
+          "Horn Leech"
         ],
         "egg": []
       },
@@ -1650,7 +1654,9 @@
           "Bulk Up",
           "Acrobatics",
           "Agility",
-          "Axe Kick"
+          "Axe Kick",
+          "Parting Shot",
+          "Parting Shot"
         ],
         "egg": []
       },
@@ -3248,6 +3254,7 @@
           "Toxic",
           "Hidden Power",
           "Sunny Day",
+          "Taunt",
           "Hyper Beam",
           "Protect",
           "Rain Dance",
@@ -3288,7 +3295,9 @@
           "Hyper Voice",
           "Seed Bomb",
           "Sky Attack",
-          "Charm"
+          "Charm",
+          "Baton Pass",
+          "Encore"
         ],
         "egg": []
       },
@@ -4342,7 +4351,9 @@
           "Seed Bomb",
           "Solar Blade",
           "Synthesis",
-          "Charm"
+          "Charm",
+          "Rage Powder",
+          "Strength Sap"
         ],
         "egg": []
       },
@@ -4815,6 +4826,7 @@
           "Bullet Seed",
           "Hidden Power",
           "Sunny Day",
+          "Taunt",
           "Hyper Beam",
           "Protect",
           "Rain Dance",
@@ -5845,6 +5857,10 @@
             "move": "Heavy Slam"
           },
           {
+            "level": 16,
+            "move": "Round"
+          },
+          {
             "level": 20,
             "move": "Whirlpool"
           },
@@ -5855,6 +5871,10 @@
           {
             "level": 26,
             "move": "Bubble Beam"
+          },
+          {
+            "level": 27,
+            "move": "Aqua Jet"
           },
           {
             "level": 28,
@@ -5894,8 +5914,8 @@
           }
         ],
         "tm_hm": [
-          "Roar",
           "Water Pulse",
+          "Roar",
           "Toxic",
           "Hail",
           "Hidden Power",
@@ -6521,7 +6541,9 @@
           "Fire Punch",
           "Ice Punch",
           "Thunder Punch",
-          "Last Resort"
+          "Last Resort",
+          "Baton Pass",
+          "Encore"
         ],
         "egg": []
       },
@@ -7249,17 +7271,22 @@
           "Rest",
           "Attract",
           "Endure",
+          "Drain Punch",
           "Giga Impact",
           "Stone Edge",
           "Avalanche",
           "Rock Slide",
           "Sleep Talk",
+          "Poison Jab",
           "Swagger",
+          "U-turn",
           "Substitute",
           "Heavy Slam",
           "Bulldoze",
+          "Play Rough",
           "Liquidation",
           "Body Press",
+          "Triple Axel",
           "Strength",
           "Rock Smash"
         ],
@@ -8948,6 +8975,10 @@
             "move": "Gust"
           },
           {
+            "level": 1,
+            "move": "Wish"
+          },
+          {
             "level": 6,
             "move": "Helping Hand"
           },
@@ -8956,12 +8987,28 @@
             "move": "Disarming Voice"
           },
           {
+            "level": 10,
+            "move": "Confuse Ray"
+          },
+          {
             "level": 12,
             "move": "Charm"
           },
           {
+            "level": 12,
+            "move": "Safeguard"
+          },
+          {
             "level": 15,
             "move": "Air Cutter"
+          },
+          {
+            "level": 16,
+            "move": "Wing Attack"
+          },
+          {
+            "level": 21,
+            "move": "Sweet Kiss"
           },
           {
             "level": 25,
@@ -9015,6 +9062,7 @@
           "Solar Beam",
           "Return",
           "Psychic",
+          "Shadow Ball",
           "Double Team",
           "Reflect",
           "Aerial Ace",
@@ -9025,13 +9073,17 @@
           "Thief",
           "Steel Wing",
           "Roost",
+          "Focus Blast",
           "Energy Ball",
           "Endure",
           "Giga Impact",
+          "Flash",
           "Thunder Wave",
           "Psych Up",
+          "Captivate",
           "Sleep Talk",
           "Natural Gift",
+          "Grass Knot",
           "Swagger",
           "U-turn",
           "Substitute",
@@ -9046,7 +9098,8 @@
           "Heat Wave",
           "Hurricane",
           "Sky Attack",
-          "Fake Out"
+          "Fake Out",
+          "Endeavor"
         ],
         "egg": [
           "Defog"
@@ -10004,6 +10057,7 @@
           "Toxic",
           "Hidden Power",
           "Sunny Day",
+          "Taunt",
           "Hyper Beam",
           "Light Screen",
           "Protect",
@@ -10020,6 +10074,7 @@
           "Attract",
           "Thief",
           "Focus Blast",
+          "Energy Ball",
           "Endure",
           "Giga Impact",
           "Flash",
@@ -10045,7 +10100,9 @@
           "Dazzling Gleam",
           "Heal Bell",
           "Hyper Voice",
-          "Endeavor"
+          "Endeavor",
+          "Toxic Spikes",
+          "Poison Gas"
         ],
         "egg": []
       },
@@ -11890,7 +11947,9 @@
           "Disarming Voice",
           "Echoed Voice",
           "Disarming Voice",
-          "Torch Song"
+          "Torch Song",
+          "Quick Attack",
+          "Encore"
         ],
         "egg": []
       },
@@ -12659,6 +12718,7 @@
           "Toxic",
           "Hail",
           "Hidden Power",
+          "Taunt",
           "Ice Beam",
           "Blizzard",
           "Hyper Beam",
@@ -13867,6 +13927,14 @@
             "move": "Tackle"
           },
           {
+            "level": 9,
+            "move": "Fairy Wind"
+          },
+          {
+            "level": 10,
+            "move": "Aromatherapy"
+          },
+          {
             "level": 12,
             "move": "Mega Drain"
           },
@@ -13899,6 +13967,10 @@
             "move": "Energy Ball"
           },
           {
+            "level": 48,
+            "move": "Solar Beam"
+          },
+          {
             "level": 50,
             "move": "Moonblast"
           },
@@ -13913,18 +13985,21 @@
           "Bullet Seed",
           "Hidden Power",
           "Sunny Day",
+          "Taunt",
           "Hyper Beam",
           "Light Screen",
           "Protect",
           "Rain Dance",
           "Giga Drain",
           "Safeguard",
+          "Frustration",
           "Solar Beam",
           "Thunderbolt",
           "Return",
           "Psychic",
           "Shadow Ball",
           "Double Team",
+          "Reflect",
           "Sludge Bomb",
           "Facade",
           "Secret Power",
@@ -13937,6 +14012,7 @@
           "Drain Punch",
           "Will-O-Wisp",
           "Giga Impact",
+          "Flash",
           "Thunder Wave",
           "Psych Up",
           "Dark Pulse",
@@ -13944,7 +14020,9 @@
           "Natural Gift",
           "Dream Eater",
           "Grass Knot",
+          "Swagger",
           "Substitute",
+          "Trick Room",
           "Psyshock",
           "Draining Kiss",
           "Grassy Terrain",
@@ -18935,6 +19013,7 @@
           "Toxic",
           "Hail",
           "Hidden Power",
+          "Taunt",
           "Ice Beam",
           "Hyper Beam",
           "Protect",
@@ -18961,8 +19040,10 @@
           "Substitute",
           "Heavy Slam",
           "Bulldoze",
+          "Play Rough",
           "Liquidation",
           "Body Press",
+          "Strength",
           "Rock Smash"
         ],
         "tutor": [
@@ -19173,11 +19254,13 @@
           "Protect",
           "Rain Dance",
           "Frustration",
+          "Earthquake",
           "Return",
           "Brick Break",
           "Double Team",
           "Flamethrower",
           "Fire Blast",
+          "Rock Tomb",
           "Aerial Ace",
           "Facade",
           "Secret Power",
@@ -19189,6 +19272,8 @@
           "Dragon Pulse",
           "Shadow Claw",
           "Giga Impact",
+          "Swords Dance",
+          "Rock Slide",
           "Sleep Talk",
           "Natural Gift",
           "Swagger",
@@ -19196,7 +19281,8 @@
           "Substitute",
           "Cut",
           "Fly",
-          "Strength"
+          "Strength",
+          "Rock Smash"
         ],
         "tutor": [
           "Body Slam",
@@ -19208,13 +19294,15 @@
           "Hyper Voice",
           "Iron Head",
           "Outrage",
-          "Zen Headbutt"
+          "Zen Headbutt",
+          "Fake Out"
         ],
         "egg": [
           "Endeavor",
           "Flail",
           "Fury Swipes",
-          "Crush Claw"
+          "Crush Claw",
+          "Feint"
         ]
       },
       "encounters": [],
@@ -19870,6 +19958,10 @@
             "move": "Smack Down"
           },
           {
+            "level": 10,
+            "move": "Poison Gas"
+          },
+          {
             "level": 11,
             "move": "Acid Spray"
           },
@@ -19906,6 +19998,10 @@
             "move": "Sandstorm"
           },
           {
+            "level": 33,
+            "move": "Acid Armor"
+          },
+          {
             "level": 34,
             "move": "Rock Blast"
           },
@@ -19918,8 +20014,16 @@
             "move": "Toxic"
           },
           {
+            "level": 42,
+            "move": "Corrosive Gas"
+          },
+          {
             "level": 44,
             "move": "Smokescreen"
+          },
+          {
+            "level": 46,
+            "move": "Sludge Bomb"
           },
           {
             "level": 54,
@@ -19932,6 +20036,10 @@
           {
             "level": 60,
             "move": "Meteor Beam"
+          },
+          {
+            "level": 61,
+            "move": "Belch"
           }
         ],
         "tm_hm": [
@@ -19941,6 +20049,7 @@
           "Hyper Beam",
           "Protect",
           "Rain Dance",
+          "Frustration",
           "Earthquake",
           "Return",
           "Dig",
@@ -19950,22 +20059,30 @@
           "Sandstorm",
           "Rock Tomb",
           "Facade",
+          "Secret Power",
           "Rest",
           "Attract",
+          "Thief",
           "Focus Blast",
+          "Fling",
           "Endure",
           "Giga Impact",
           "Rock Polish",
+          "Flash",
           "Stone Edge",
           "Stealth Rock",
+          "Captivate",
           "Rock Slide",
           "Sleep Talk",
+          "Natural Gift",
           "Poison Jab",
           "Swagger",
           "Substitute",
           "Venoshock",
           "Heavy Slam",
+          "Acid Spray",
           "Bulldoze",
+          "Body Press",
           "Meteor Beam",
           "Strength",
           "Rock Smash"
@@ -20499,7 +20616,8 @@
           "Breaking Swipe",
           "Gyro Ball",
           "Jaw Lock",
-          "Mortal Spin"
+          "Mortal Spin",
+          "Toxic Spikes"
         ],
         "egg": []
       },
@@ -20698,6 +20816,7 @@
           "Hidden Power",
           "Sunny Day",
           "Taunt",
+          "Ice Beam",
           "Hyper Beam",
           "Light Screen",
           "Protect",
@@ -20705,6 +20824,7 @@
           "Safeguard",
           "Frustration",
           "Solar Beam",
+          "Thunderbolt",
           "Return",
           "Psychic",
           "Shadow Ball",
@@ -20715,6 +20835,7 @@
           "Rest",
           "Attract",
           "Thief",
+          "Focus Blast",
           "Energy Ball",
           "Fling",
           "Endure",
@@ -20727,6 +20848,7 @@
           "Swagger",
           "U-turn",
           "Substitute",
+          "Trick Room",
           "Psyshock",
           "Low Sweep",
           "Foul Play",
@@ -20743,7 +20865,8 @@
           "Heal Bell",
           "Hyper Voice",
           "Magical Leaf",
-          "Follow Me"
+          "Follow Me",
+          "Baton Pass"
         ],
         "egg": [
           "Lucky Chant",
@@ -25314,6 +25437,7 @@
           "Toxic",
           "Hidden Power",
           "Sunny Day",
+          "Taunt",
           "Hyper Beam",
           "Protect",
           "Rain Dance",
@@ -25366,7 +25490,8 @@
           "Ancient Power",
           "Body Slam",
           "Bug Bite",
-          "Earth Power"
+          "Earth Power",
+          "Head Smash"
         ],
         "egg": []
       },
@@ -25812,6 +25937,7 @@
           }
         ],
         "tm_hm": [
+          "Calm Mind",
           "Toxic",
           "Hidden Power",
           "Sunny Day",
@@ -25845,6 +25971,7 @@
           "Substitute",
           "Heavy Slam",
           "Bulldoze",
+          "Body Press",
           "Meteor Beam",
           "Rock Smash"
         ],
@@ -25854,7 +25981,8 @@
           "Curse",
           "Earth Power",
           "Poltergeist",
-          "Power Gem"
+          "Power Gem",
+          "Shadow Sneak"
         ],
         "egg": []
       },
@@ -26393,7 +26521,8 @@
           "Iron Head",
           "Zen Headbutt",
           "Fire Punch",
-          "Outrage"
+          "Outrage",
+          "Mach Punch"
         ],
         "egg": []
       },
@@ -27980,6 +28109,7 @@
           "Giga Impact",
           "Stone Edge",
           "Swords Dance",
+          "Stealth Rock",
           "Rock Slide",
           "Sleep Talk",
           "Poison Jab",
@@ -27987,6 +28117,7 @@
           "Substitute",
           "Low Sweep",
           "Bulldoze",
+          "Play Rough",
           "Body Press",
           "Coaching",
           "Strength",
@@ -28003,7 +28134,8 @@
           "Power-Up Punch",
           "Thunder Punch",
           "Zen Headbutt",
-          "High Jump Kick"
+          "High Jump Kick",
+          "Mach Punch"
         ],
         "egg": []
       },
@@ -28430,6 +28562,10 @@
             "move": "Shadow Ball"
           },
           {
+            "level": 48,
+            "move": "Agility"
+          },
+          {
             "level": 49,
             "move": "Night Shade"
           },
@@ -28475,6 +28611,7 @@
           "Roost",
           "Endure",
           "Will-O-Wisp",
+          "Embargo",
           "Shadow Claw",
           "Payback",
           "Giga Impact",
@@ -30017,6 +30154,22 @@
             "move": "Peck"
           },
           {
+            "level": 1,
+            "move": "Growl"
+          },
+          {
+            "level": 1,
+            "move": "Tackle"
+          },
+          {
+            "level": 1,
+            "move": "Tail Whip"
+          },
+          {
+            "level": 10,
+            "move": "Quick Attack"
+          },
+          {
             "level": 14,
             "move": "Electro Ball"
           },
@@ -30025,8 +30178,16 @@
             "move": "Gyro Ball"
           },
           {
+            "level": 16,
+            "move": "Charge"
+          },
+          {
             "level": 20,
             "move": "Parabolic Charge"
+          },
+          {
+            "level": 21,
+            "move": "Volt Switch"
           },
           {
             "level": 24,
@@ -30059,6 +30220,10 @@
           {
             "level": 48,
             "move": "Thunderbolt"
+          },
+          {
+            "level": 48,
+            "move": "Metal Sound"
           },
           {
             "level": 52,
@@ -31104,7 +31269,8 @@
           "Hyper Voice",
           "Nasty Plot",
           "Snarl",
-          "Super Fang"
+          "Super Fang",
+          "Parting Shot"
         ],
         "egg": []
       },
@@ -31532,8 +31698,12 @@
             "move": "Throat Chop"
           },
           {
-            "level": 45,
+            "level": 44,
             "move": "Thrash"
+          },
+          {
+            "level": 48,
+            "move": "First Impression"
           },
           {
             "level": 50,
@@ -31545,11 +31715,11 @@
           },
           {
             "level": 55,
-            "move": "Megahorn"
+            "move": "Hammer Arm"
           },
           {
             "level": 60,
-            "move": "Hammer Arm"
+            "move": "Megahorn"
           },
           {
             "level": 64,
@@ -31609,7 +31779,8 @@
           "Bug Bite",
           "Bulk Up",
           "Knock Off",
-          "Leech Life"
+          "Leech Life",
+          "First Impression"
         ],
         "egg": [
           "Flail",
@@ -32017,8 +32188,16 @@
             "move": "Tackle"
           },
           {
+            "level": 8,
+            "move": "Dragon Tail"
+          },
+          {
             "level": 20,
             "move": "Fire Fang"
+          },
+          {
+            "level": 21,
+            "move": "Headbutt"
           },
           {
             "level": 23,
@@ -32039,6 +32218,10 @@
           {
             "level": 34,
             "move": "Crunch"
+          },
+          {
+            "level": 40,
+            "move": "Focus Energy"
           },
           {
             "level": 46,
@@ -32084,6 +32267,7 @@
           "Protect",
           "Rain Dance",
           "Frustration",
+          "Iron Tail",
           "Earthquake",
           "Return",
           "Dig",
@@ -32105,8 +32289,10 @@
           "Giga Impact",
           "Stone Edge",
           "Swords Dance",
+          "Captivate",
           "Rock Slide",
           "Sleep Talk",
+          "Natural Gift",
           "Swagger",
           "Substitute",
           "Flame Charge",
@@ -32126,7 +32312,8 @@
           "Outrage",
           "Thunder Fang",
           "Zen Headbutt",
-          "Weather Ball"
+          "Weather Ball",
+          "Close Combat"
         ],
         "egg": []
       },
@@ -33056,6 +33243,10 @@
             "move": "Muddy Water"
           },
           {
+            "level": 39,
+            "move": "Mud Bomb"
+          },
+          {
             "level": 40,
             "move": "Liquidation"
           },
@@ -33072,6 +33263,10 @@
             "move": "Earth Power"
           },
           {
+            "level": 47,
+            "move": "Rain Dance"
+          },
+          {
             "level": 50,
             "move": "Wave Crash"
           },
@@ -33085,6 +33280,7 @@
           "Toxic",
           "Hail",
           "Hidden Power",
+          "Taunt",
           "Ice Beam",
           "Blizzard",
           "Hyper Beam",
@@ -33127,7 +33323,8 @@
           "Aqua Tail",
           "Body Slam",
           "Earth Power",
-          "Icy Wind"
+          "Icy Wind",
+          "Work Up"
         ],
         "egg": []
       },
@@ -33634,6 +33831,7 @@
           "Shadow Ball",
           "Brick Break",
           "Double Team",
+          "Rock Tomb",
           "Facade",
           "Secret Power",
           "Rest",
@@ -33662,7 +33860,10 @@
           "Curse",
           "Endeavor",
           "Poltergeist",
-          "Zen Headbutt"
+          "Zen Headbutt",
+          "Ice Punch",
+          "Power-Up Punch",
+          "Thunder Punch"
         ],
         "egg": [
           "Fake Out",
@@ -33672,7 +33873,10 @@
           "Flail",
           "Endeavor",
           "Trump Card",
-          "Sing"
+          "Sing",
+          "Stomp",
+          "Recover",
+          "Quick Attack"
         ]
       },
       "encounters": [],
@@ -34059,8 +34263,32 @@
             "move": "Taunt"
           },
           {
+            "level": 1,
+            "move": "Growl"
+          },
+          {
+            "level": 3,
+            "move": "Endure"
+          },
+          {
+            "level": 7,
+            "move": "Mist"
+          },
+          {
             "level": 10,
             "move": "Focus Energy"
+          },
+          {
+            "level": 10,
+            "move": "Icy Wind"
+          },
+          {
+            "level": 10,
+            "move": "Quick Attack"
+          },
+          {
+            "level": 15,
+            "move": "Aurora Beam"
           },
           {
             "level": 19,
@@ -34071,8 +34299,16 @@
             "move": "Slash"
           },
           {
+            "level": 24,
+            "move": "Snowscape"
+          },
+          {
             "level": 25,
             "move": "Agility"
+          },
+          {
+            "level": 27,
+            "move": "Thrash"
           },
           {
             "level": 28,
@@ -34091,6 +34327,14 @@
             "move": "Icicle Crash"
           },
           {
+            "level": 38,
+            "move": "Blizzard"
+          },
+          {
+            "level": 38,
+            "move": "Ice Beam"
+          },
+          {
             "level": 40,
             "move": "Sacred Sword"
           },
@@ -34101,6 +34345,10 @@
           {
             "level": 49,
             "move": "Ice Spinner"
+          },
+          {
+            "level": 49,
+            "move": "Leaf Blade"
           },
           {
             "level": 52,
@@ -34153,6 +34401,8 @@
           "Lunge",
           "Brutal Swing",
           "Coaching",
+          "Triple Axel",
+          "Cut",
           "Rock Smash"
         ],
         "tutor": [
@@ -36412,6 +36662,7 @@
           "Hail",
           "Hidden Power",
           "Sunny Day",
+          "Taunt",
           "Ice Beam",
           "Blizzard",
           "Hyper Beam",
@@ -36431,6 +36682,7 @@
           "Dragon Pulse",
           "Giga Impact",
           "Flash",
+          "Swords Dance",
           "Captivate",
           "Rock Slide",
           "Sleep Talk",
@@ -36454,7 +36706,8 @@
           "Draco Meteor",
           "Icy Wind",
           "Iron Head",
-          "Outrage"
+          "Outrage",
+          "Dragon Dance"
         ],
         "egg": []
       },
@@ -38821,8 +39074,8 @@
             "move": "Sludge Bomb"
           },
           {
-            "level": 47,
-            "move": "Haze"
+            "level": 50,
+            "move": "Sludge Wave"
           },
           {
             "level": 54,
@@ -39410,7 +39663,7 @@
           },
           {
             "level": 31,
-            "move": "Scary Face"
+            "move": "Accelerock"
           },
           {
             "level": 32,
@@ -39441,8 +39694,16 @@
             "move": "Stealth Rock"
           },
           {
-            "level": 60,
+            "level": 50,
             "move": "Stone Edge"
+          },
+          {
+            "level": 54,
+            "move": "Close Combat"
+          },
+          {
+            "level": 58,
+            "move": "Head Smash"
           }
         ],
         "tm_hm": [
@@ -39475,10 +39736,12 @@
           "Rock Slide",
           "Sleep Talk",
           "Swagger",
+          "U-turn",
           "Substitute",
           "Flash Cannon",
           "Heavy Slam",
           "Bulldoze",
+          "Play Rough",
           "High Horsepower",
           "Body Press",
           "Strength",
@@ -39489,7 +39752,8 @@
           "Earth Power",
           "Iron Head",
           "Metal Claw",
-          "Endeavor"
+          "Endeavor",
+          "Bullet Punch"
         ],
         "egg": []
       },
@@ -40166,6 +40430,7 @@
           "Hail",
           "Hidden Power",
           "Sunny Day",
+          "Taunt",
           "Ice Beam",
           "Blizzard",
           "Hyper Beam",
@@ -40205,7 +40470,9 @@
           "Body Slam",
           "Icy Wind",
           "Iron Head",
-          "Earth Power"
+          "Earth Power",
+          "Wave Crash",
+          "Life Dew"
         ],
         "egg": [
           "Muddy Water",
@@ -40575,12 +40842,20 @@
             "move": "Sand Attack"
           },
           {
+            "level": 5,
+            "move": "Gust"
+          },
+          {
             "level": 6,
             "move": "Quick Attack"
           },
           {
             "level": 9,
             "move": "Payback"
+          },
+          {
+            "level": 10,
+            "move": "Focus Energy"
           },
           {
             "level": 12,
@@ -40649,6 +40924,7 @@
           "Rain Dance",
           "Frustration",
           "Return",
+          "Shadow Ball",
           "Double Team",
           "Aerial Ace",
           "Torment",
@@ -40663,6 +40939,7 @@
           "Endure",
           "Payback",
           "Giga Impact",
+          "Swords Dance",
           "Captivate",
           "Dark Pulse",
           "Sleep Talk",
@@ -40672,9 +40949,8 @@
           "U-turn",
           "Substitute",
           "Foul Play",
-          "Fly",
           "Dual Wingbeat",
-          "Swords Dance"
+          "Fly"
         ],
         "tutor": [
           "Air Slash",
@@ -40685,7 +40961,10 @@
           "Snarl",
           "Heat Wave",
           "Nasty Plot",
-          "Seed Bomb"
+          "Seed Bomb",
+          "Tailwind",
+          "Knock Off",
+          "Parting Shot"
         ],
         "egg": []
       },
@@ -51101,6 +51380,7 @@
           "Protect",
           "Rain Dance",
           "Giga Drain",
+          "Safeguard",
           "Frustration",
           "Solar Beam",
           "Return",
@@ -51109,12 +51389,15 @@
           "Facade",
           "Secret Power",
           "Rest",
+          "Attract",
           "Roost",
           "Focus Blast",
           "Energy Ball",
           "Endure",
           "Giga Impact",
+          "Flash",
           "Sleep Talk",
+          "Natural Gift",
           "Grass Knot",
           "Swagger",
           "U-turn",
@@ -51133,7 +51416,8 @@
           "Seed Bomb",
           "Sky Attack",
           "Moonblast",
-          "Dazzling Gleam"
+          "Dazzling Gleam",
+          "Weather Ball"
         ],
         "egg": []
       },

@@ -89,11 +89,11 @@ learnset:
     - {level: 55, move: Double-Edge}
     - {level: 58, move: Mountain Gale}
   # e.g. [Cut, Solar Beam] - only the game's TMs and HMs
-  tm_hm: [Toxic, Hail, Hidden Power, Ice Beam, Hyper Beam, Protect, Rain Dance, Frustration,
-          Earthquake, Return, Dig, Brick Break, Double Team, Rock Tomb, Facade,
+  tm_hm: [Toxic, Hail, Hidden Power, Taunt, Ice Beam, Hyper Beam, Protect, Rain Dance,
+          Frustration, Earthquake, Return, Dig, Brick Break, Double Team, Rock Tomb, Facade,
           Secret Power, Rest, Attract, Endure, Giga Impact, Stone Edge, Avalanche,
           Swords Dance, Rock Slide, Sleep Talk, Swagger, Substitute, Heavy Slam, Bulldoze,
-          Liquidation, Body Press, Rock Smash]
+          Play Rough, Liquidation, Body Press, Strength, Rock Smash]
   # moves a move tutor can teach it
   tutor: [Body Slam, Close Combat, Curse, Ice Fang, Ice Punch, Icicle Spear, Iron Head]
   egg: []                # only needed for the first stage of an evolution line

@@ -106,7 +106,8 @@ learnset:
           Body Press, Cut, Strength, Rock Smash, Rock Climb]
   # moves a move tutor can teach it
   tutor: [Body Slam, Frenzy Plant, Iron Head, Leaf Storm, Magical Leaf, Metal Claw,
-          Seed Bomb, Solar Blade, Synthesis, Curse, Zen Headbutt, Psycho Cut, Sacred Sword]
+          Seed Bomb, Solar Blade, Synthesis, Curse, Zen Headbutt, Psycho Cut, Sacred Sword,
+          Steel Roller, Horn Leech, Steel Roller, Horn Leech]
   egg: []                # only needed for the first stage of an evolution line
 
 # --- Where it is found ---

@@ -94,14 +94,14 @@ learnset:
     - {level: 49, move: Brave Bird}
     - {level: 54, move: Double-Edge}
   # e.g. [Cut, Solar Beam] - only the game's TMs and HMs
-  tm_hm: [Toxic, Hidden Power, Sunny Day, Hyper Beam, Protect, Rain Dance, Frustration,
-          Solar Beam, Return, Dig, Double Team, Aerial Ace, Facade, Secret Power, Rest,
-          Attract, Thief, Steel Wing, Roost, Endure, Giga Impact, Swords Dance, Captivate,
-          Sleep Talk, Natural Gift, Swagger, Pluck, U-turn, Substitute, Dual Wingbeat, Fly,
-          Strength]
+  tm_hm: [Toxic, Hidden Power, Sunny Day, Taunt, Hyper Beam, Protect, Rain Dance,
+          Frustration, Solar Beam, Return, Dig, Double Team, Aerial Ace, Facade,
+          Secret Power, Rest, Attract, Thief, Steel Wing, Roost, Endure, Giga Impact,
+          Swords Dance, Captivate, Sleep Talk, Natural Gift, Swagger, Pluck, U-turn,
+          Substitute, Dual Wingbeat, Fly, Strength]
   # moves a move tutor can teach it
   tutor: [Air Slash, Body Slam, Brave Bird, Endeavor, Heat Wave, Hurricane, Hyper Voice,
-          Seed Bomb, Sky Attack, Charm]
+          Seed Bomb, Sky Attack, Charm, Baton Pass, Encore]
   egg: []                # only needed for the first stage of an evolution line
 
 # --- Where it is found ---

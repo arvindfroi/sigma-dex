@@ -97,7 +97,7 @@ learnset:
           Sleep Talk, Natural Gift, Swagger, U-turn, Substitute, Foul Play, Play Rough, Cut,
           Strength, Rock Smash]
   # moves a move tutor can teach it
-  tutor: [Body Slam, Endeavor, Hyper Voice, Nasty Plot, Snarl, Super Fang]
+  tutor: [Body Slam, Endeavor, Hyper Voice, Nasty Plot, Snarl, Super Fang, Parting Shot]
   egg: []                # only needed for the first stage of an evolution line
 
 # --- Where it is found ---

@@ -109,7 +109,7 @@ learnset:
   # moves a move tutor can teach it
   tutor: [Body Slam, Close Combat, Endeavor, Hyper Voice, Super Fang, Zen Headbutt, Charm,
           After You, Knock Off, Body Press, Bullet Punch, Fire Punch, Ice Punch,
-          Thunder Punch, Last Resort]
+          Thunder Punch, Last Resort, Baton Pass, Encore]
   egg: []                # only needed for the first stage of an evolution line
 
 # --- Where it is found ---

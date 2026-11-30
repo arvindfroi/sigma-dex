@@ -99,14 +99,15 @@ learnset:
     - {level: 50, move: Sludge Wave}
     - {level: 55, move: Belch}
   # e.g. [Cut, Solar Beam] - only the game's TMs and HMs
-  tm_hm: [Calm Mind, Toxic, Hidden Power, Sunny Day, Hyper Beam, Light Screen, Protect,
-          Rain Dance, Safeguard, Return, Psychic, Shadow Ball, Double Team, Reflect,
-          Sludge Bomb, Facade, Rest, Attract, Thief, Focus Blast, Endure, Giga Impact,
-          Flash, Psych Up, Sleep Talk, Poison Jab, Swagger, Substitute, Trick Room,
-          Psyshock, Venoshock, Clear Smog, Scald, Draining Kiss, Play Rough, Mystical Fire,
-          Baby-Doll Eyes]
+  tm_hm: [Calm Mind, Toxic, Hidden Power, Sunny Day, Taunt, Hyper Beam, Light Screen,
+          Protect, Rain Dance, Safeguard, Return, Psychic, Shadow Ball, Double Team,
+          Reflect, Sludge Bomb, Facade, Rest, Attract, Thief, Focus Blast, Energy Ball,
+          Endure, Giga Impact, Flash, Psych Up, Sleep Talk, Poison Jab, Swagger, Substitute,
+          Trick Room, Psyshock, Venoshock, Clear Smog, Scald, Draining Kiss, Play Rough,
+          Mystical Fire, Baby-Doll Eyes]
   # moves a move tutor can teach it
-  tutor: [Body Slam, Charm, Curse, Dazzling Gleam, Heal Bell, Hyper Voice, Endeavor]
+  tutor: [Body Slam, Charm, Curse, Dazzling Gleam, Heal Bell, Hyper Voice, Endeavor,
+          Toxic Spikes, Poison Gas]
   egg: []                # only needed for the first stage of an evolution line
 
 # --- Where it is found ---

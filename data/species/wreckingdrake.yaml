@@ -84,14 +84,14 @@ learnset:
     - {level: 46, move: Aqua Tail}
     - {level: 63, move: Wave Crash}
   # e.g. [Cut, Solar Beam] - only the game's TMs and HMs
-  tm_hm: [Water Pulse, Roar, Toxic, Hail, Hidden Power, Sunny Day, Ice Beam, Blizzard,
-          Hyper Beam, Protect, Rain Dance, Frustration, Earthquake, Return, Double Team,
-          Rock Tomb, Facade, Secret Power, Rest, Attract, Fling, Endure, Dragon Pulse,
-          Giga Impact, Flash, Captivate, Rock Slide, Sleep Talk, Natural Gift, Swagger,
-          Substitute, Scald, Bulldoze, Liquidation, Body Press, Flip Turn, Surf, Strength,
-          Whirlpool, Rock Smash, Waterfall]
+  tm_hm: [Water Pulse, Roar, Toxic, Hail, Hidden Power, Sunny Day, Taunt, Ice Beam,
+          Blizzard, Hyper Beam, Protect, Rain Dance, Frustration, Earthquake, Return,
+          Double Team, Rock Tomb, Facade, Secret Power, Rest, Attract, Fling, Endure,
+          Dragon Pulse, Giga Impact, Flash, Swords Dance, Captivate, Rock Slide, Sleep Talk,
+          Natural Gift, Swagger, Substitute, Scald, Bulldoze, Liquidation, Body Press,
+          Flip Turn, Surf, Strength, Whirlpool, Rock Smash, Waterfall]
   # moves a move tutor can teach it
-  tutor: [Aqua Tail, Body Slam, Draco Meteor, Icy Wind, Iron Head, Outrage]
+  tutor: [Aqua Tail, Body Slam, Draco Meteor, Icy Wind, Iron Head, Outrage, Dragon Dance]
   egg: []                # only needed for the first stage of an evolution line
 
 # --- Where it is found ---

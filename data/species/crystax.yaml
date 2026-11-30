@@ -82,7 +82,7 @@ learnset:
     - {level: 24, move: Slash}
     - {level: 25, move: Screech}
     - {level: 31, move: Roar}
-    - {level: 31, move: Scary Face}
+    - {level: 31, move: Accelerock}
     - {level: 32, move: Agility}
     - {level: 32, move: Rock Slide}
     - {level: 35, move: Iron Head}
@@ -90,16 +90,18 @@ learnset:
     - {level: 40, move: Iron Tail}
     - {level: 44, move: Swords Dance}
     - {level: 47, move: Stealth Rock}
-    - {level: 60, move: Stone Edge}
+    - {level: 50, move: Stone Edge}
+    - {level: 54, move: Close Combat}
+    - {level: 58, move: Head Smash}
   # e.g. [Cut, Solar Beam] - only the game's TMs and HMs
   tm_hm: [Toxic, Hidden Power, Sunny Day, Hyper Beam, Protect, Rain Dance, Frustration,
           Iron Tail, Earthquake, Return, Dig, Brick Break, Double Team, Sandstorm,
           Rock Tomb, Aerial Ace, Facade, Secret Power, Rest, Attract, Endure, Giga Impact,
           Rock Polish, Stone Edge, Swords Dance, Stealth Rock, Rock Slide, Sleep Talk,
-          Swagger, Substitute, Flash Cannon, Heavy Slam, Bulldoze, High Horsepower,
-          Body Press, Strength, Rock Smash]
+          Swagger, U-turn, Substitute, Flash Cannon, Heavy Slam, Bulldoze, Play Rough,
+          High Horsepower, Body Press, Strength, Rock Smash]
   # moves a move tutor can teach it
-  tutor: [Body Slam, Earth Power, Iron Head, Metal Claw, Endeavor]
+  tutor: [Body Slam, Earth Power, Iron Head, Metal Claw, Endeavor, Bullet Punch]
   egg: []                # only needed for the first stage of an evolution line
 
 # --- Where it is found ---

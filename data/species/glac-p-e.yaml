@@ -73,17 +73,28 @@ learnset:
     - {level: 1, move: Rock Smash}
     - {level: 1, move: Tackle}
     - {level: 1, move: Taunt}
+    - {level: 1, move: Growl}
+    - {level: 3, move: Endure}
+    - {level: 7, move: Mist}
     - {level: 10, move: Focus Energy}
+    - {level: 10, move: Icy Wind}
+    - {level: 10, move: Quick Attack}
+    - {level: 15, move: Aurora Beam}
     - {level: 19, move: Feint}
     - {level: 21, move: Slash}
+    - {level: 24, move: Snowscape}
     - {level: 25, move: Agility}
+    - {level: 27, move: Thrash}
     - {level: 28, move: Reversal}
     - {level: 32, move: Ice Fang}
     - {level: 34, move: Brick Break}
     - {level: 37, move: Icicle Crash}
+    - {level: 38, move: Blizzard}
+    - {level: 38, move: Ice Beam}
     - {level: 40, move: Sacred Sword}
     - {level: 42, move: Iron Defense}
     - {level: 49, move: Ice Spinner}
+    - {level: 49, move: Leaf Blade}
     - {level: 52, move: Close Combat}
     - {level: 56, move: Mountain Gale}
   # e.g. [Cut, Solar Beam] - only the game's TMs and HMs
@@ -92,7 +103,7 @@ learnset:
           Double Team, Rock Tomb, Facade, Rest, Attract, Thief, Focus Blast, Fling, Endure,
           Drain Punch, Payback, Giga Impact, Stone Edge, Avalanche, Swords Dance,
           Rock Slide, X-Scissor, Sleep Talk, Poison Jab, Swagger, Substitute, Low Sweep,
-          Bulldoze, Lunge, Brutal Swing, Coaching, Rock Smash]
+          Bulldoze, Lunge, Brutal Swing, Coaching, Triple Axel, Cut, Rock Smash]
   # moves a move tutor can teach it
   tutor: [Body Slam, Close Combat, Endeavor, Ice Fang, Ice Punch, Icicle Spear, Icy Wind,
           Power-Up Punch, Thunder Punch, Zen Headbutt]

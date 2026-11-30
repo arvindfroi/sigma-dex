@@ -73,9 +73,15 @@ learnset:
     - {level: 1, move: Thunder Shock}
     - {level: 1, move: Thunder Wave}
     - {level: 1, move: Peck}
+    - {level: 1, move: Growl}
+    - {level: 1, move: Tackle}
+    - {level: 1, move: Tail Whip}
+    - {level: 10, move: Quick Attack}
     - {level: 14, move: Electro Ball}
     - {level: 16, move: Gyro Ball}
+    - {level: 16, move: Charge}
     - {level: 20, move: Parabolic Charge}
+    - {level: 21, move: Volt Switch}
     - {level: 24, move: Screech}
     - {level: 28, move: Magnet Rise}
     - {level: 30, move: Wing Attack}
@@ -84,6 +90,7 @@ learnset:
     - {level: 40, move: Discharge}
     - {level: 45, move: Agility}
     - {level: 48, move: Thunderbolt}
+    - {level: 48, move: Metal Sound}
     - {level: 52, move: Light Screen}
     - {level: 57, move: Thunder}
     - {level: 60, move: Brave Bird}

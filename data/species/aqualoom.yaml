@@ -83,14 +83,14 @@ learnset:
     - {level: 56, move: Surf}
     - {level: 60, move: Gyro Ball}
   # e.g. [Cut, Solar Beam] - only the game's TMs and HMs
-  tm_hm: [Water Pulse, Toxic, Hail, Hidden Power, Sunny Day, Ice Beam, Blizzard, Hyper Beam,
-          Protect, Rain Dance, Frustration, Return, Shadow Ball, Double Team, Sandstorm,
-          Rock Tomb, Facade, Secret Power, Rest, Attract, Brine, Endure, Giga Impact,
-          Gyro Ball, Stealth Rock, Captivate, Rock Slide, Sleep Talk, Natural Gift, Swagger,
-          Substitute, Flash Cannon, Heavy Slam, Scald, Liquidation, Surf, Whirlpool,
-          Waterfall]
+  tm_hm: [Water Pulse, Toxic, Hail, Hidden Power, Sunny Day, Taunt, Ice Beam, Blizzard,
+          Hyper Beam, Protect, Rain Dance, Frustration, Return, Shadow Ball, Double Team,
+          Sandstorm, Rock Tomb, Facade, Secret Power, Rest, Attract, Brine, Endure,
+          Giga Impact, Gyro Ball, Stealth Rock, Captivate, Rock Slide, Sleep Talk,
+          Natural Gift, Swagger, Substitute, Flash Cannon, Heavy Slam, Scald, Liquidation,
+          Surf, Whirlpool, Waterfall]
   # moves a move tutor can teach it
-  tutor: [Aqua Tail, Body Slam, Icy Wind, Iron Head, Earth Power]
+  tutor: [Aqua Tail, Body Slam, Icy Wind, Iron Head, Earth Power, Wave Crash, Life Dew]
   egg: [Muddy Water, Curse, Aqua Ring] # only needed for the first stage of an evolution line
 
 # --- Where it is found ---

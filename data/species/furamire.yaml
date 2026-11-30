@@ -86,15 +86,16 @@ learnset:
     - {level: 42, move: Sweet Scent}
     - {level: 45, move: Petal Dance}
   # e.g. [Cut, Solar Beam] - only the game's TMs and HMs
-  tm_hm: [Calm Mind, Toxic, Hidden Power, Sunny Day, Taunt, Hyper Beam, Light Screen,
-          Protect, Rain Dance, Safeguard, Frustration, Solar Beam, Return, Psychic,
-          Shadow Ball, Double Team, Reflect, Facade, Secret Power, Rest, Attract, Thief,
-          Energy Ball, Fling, Endure, Giga Impact, Thunder Wave, Psych Up, Sleep Talk,
-          Natural Gift, Grass Knot, Swagger, U-turn, Substitute, Psyshock, Low Sweep,
-          Foul Play, Draining Kiss, Play Rough, Mystical Fire, Baby-Doll Eyes]
+  tm_hm: [Calm Mind, Toxic, Hidden Power, Sunny Day, Taunt, Ice Beam, Hyper Beam,
+          Light Screen, Protect, Rain Dance, Safeguard, Frustration, Solar Beam,
+          Thunderbolt, Return, Psychic, Shadow Ball, Double Team, Reflect, Facade,
+          Secret Power, Rest, Attract, Thief, Focus Blast, Energy Ball, Fling, Endure,
+          Giga Impact, Thunder Wave, Psych Up, Sleep Talk, Natural Gift, Grass Knot,
+          Swagger, U-turn, Substitute, Trick Room, Psyshock, Low Sweep, Foul Play,
+          Draining Kiss, Play Rough, Mystical Fire, Baby-Doll Eyes]
   # moves a move tutor can teach it
   tutor: [Body Slam, Charm, Dazzling Gleam, Endeavor, Heal Bell, Hyper Voice, Magical Leaf,
-          Follow Me]
+          Follow Me, Baton Pass]
   # only needed for the first stage of an evolution line
   egg: [Lucky Chant, Fake Out, After You, Endeavor]
 

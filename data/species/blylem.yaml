@@ -76,6 +76,7 @@ learnset:
     - {level: 4, move: Acid}
     - {level: 10, move: Rollout}
     - {level: 10, move: Smack Down}
+    - {level: 10, move: Poison Gas}
     - {level: 11, move: Acid Spray}
     - {level: 14, move: Poison Powder}
     - {level: 17, move: Rock Polish}
@@ -85,19 +86,24 @@ learnset:
     - {level: 25, move: Rock Slide}
     - {level: 28, move: Smog}
     - {level: 30, move: Sandstorm}
+    - {level: 33, move: Acid Armor}
     - {level: 34, move: Rock Blast}
     - {level: 36, move: Power Gem}
     - {level: 40, move: Toxic}
+    - {level: 42, move: Corrosive Gas}
     - {level: 44, move: Smokescreen}
+    - {level: 46, move: Sludge Bomb}
     - {level: 54, move: Stone Edge}
     - {level: 55, move: Sludge Wave}
     - {level: 60, move: Meteor Beam}
+    - {level: 61, move: Belch}
   # e.g. [Cut, Solar Beam] - only the game's TMs and HMs
-  tm_hm: [Toxic, Hidden Power, Sunny Day, Hyper Beam, Protect, Rain Dance, Earthquake,
-          Return, Dig, Shadow Ball, Double Team, Sludge Bomb, Sandstorm, Rock Tomb, Facade,
-          Rest, Attract, Focus Blast, Endure, Giga Impact, Rock Polish, Stone Edge,
-          Stealth Rock, Rock Slide, Sleep Talk, Poison Jab, Swagger, Substitute, Venoshock,
-          Heavy Slam, Bulldoze, Meteor Beam, Strength, Rock Smash]
+  tm_hm: [Toxic, Hidden Power, Sunny Day, Hyper Beam, Protect, Rain Dance, Frustration,
+          Earthquake, Return, Dig, Shadow Ball, Double Team, Sludge Bomb, Sandstorm,
+          Rock Tomb, Facade, Secret Power, Rest, Attract, Thief, Focus Blast, Fling, Endure,
+          Giga Impact, Rock Polish, Flash, Stone Edge, Stealth Rock, Captivate, Rock Slide,
+          Sleep Talk, Natural Gift, Poison Jab, Swagger, Substitute, Venoshock, Heavy Slam,
+          Acid Spray, Bulldoze, Body Press, Meteor Beam, Strength, Rock Smash]
   # moves a move tutor can teach it
   tutor: [Ancient Power, Body Slam, Curse, Earth Power, Power Gem, Flash Cannon,
           Armor Cannon, Zap Cannon, Shadow Bone, Destiny Bond]

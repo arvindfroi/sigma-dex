@@ -270,6 +270,7 @@ static const u16 sRoostasaurEggMoveLearnset[] = {
     MOVE_FLAIL,
     MOVE_FURY_SWIPES,
     MOVE_CRUSH_CLAW,
+    MOVE_FEINT,
     MOVE_UNAVAILABLE,
 };
 
@@ -535,6 +536,9 @@ static const u16 sGrinchoEggMoveLearnset[] = {
     MOVE_ENDEAVOR,
     MOVE_TRUMP_CARD,
     MOVE_SING,
+    MOVE_STOMP,
+    MOVE_RECOVER,
+    MOVE_QUICK_ATTACK,
     MOVE_UNAVAILABLE,
 };
 

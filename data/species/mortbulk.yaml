@@ -90,12 +90,12 @@ learnset:
   tm_hm: [Focus Punch, Toxic, Bulk Up, Hidden Power, Sunny Day, Taunt, Protect, Rain Dance,
           Frustration, Earthquake, Return, Dig, Brick Break, Double Team, Rock Tomb, Facade,
           Secret Power, Rest, Attract, Thief, Focus Blast, Fling, Endure, Drain Punch,
-          Payback, Giga Impact, Stone Edge, Swords Dance, Rock Slide, Sleep Talk,
-          Poison Jab, Swagger, Substitute, Low Sweep, Bulldoze, Body Press, Coaching,
-          Strength, Rock Smash]
+          Payback, Giga Impact, Stone Edge, Swords Dance, Stealth Rock, Rock Slide,
+          Sleep Talk, Poison Jab, Swagger, Substitute, Low Sweep, Bulldoze, Play Rough,
+          Body Press, Coaching, Strength, Rock Smash]
   # moves a move tutor can teach it
   tutor: [Body Slam, Close Combat, Counter, Endeavor, Fire Punch, Ice Punch, Iron Head,
-          Power-Up Punch, Thunder Punch, Zen Headbutt, High Jump Kick]
+          Power-Up Punch, Thunder Punch, Zen Headbutt, High Jump Kick, Mach Punch]
   egg: []                # only needed for the first stage of an evolution line
 
 # --- Where it is found ---

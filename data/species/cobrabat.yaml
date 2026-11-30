@@ -72,8 +72,10 @@ learnset:
     - {level: 1, move: Peck}
     - {level: 1, move: Pluck}
     - {level: 1, move: Sand Attack}
+    - {level: 5, move: Gust}
     - {level: 6, move: Quick Attack}
     - {level: 9, move: Payback}
+    - {level: 10, move: Focus Energy}
     - {level: 12, move: Bite}
     - {level: 15, move: Wing Attack}
     - {level: 16, move: Aerial Ace}
@@ -90,13 +92,13 @@ learnset:
     - {level: 48, move: Night Slash}
   # e.g. [Cut, Solar Beam] - only the game's TMs and HMs
   tm_hm: [Toxic, Hidden Power, Sunny Day, Taunt, Hyper Beam, Protect, Rain Dance,
-          Frustration, Return, Double Team, Aerial Ace, Torment, Facade, Secret Power, Rest,
-          Attract, Thief, Steel Wing, Roost, Fling, Endure, Payback, Giga Impact, Captivate,
-          Dark Pulse, Sleep Talk, Natural Gift, Swagger, Pluck, U-turn, Substitute,
-          Foul Play, Fly, Dual Wingbeat, Swords Dance]
+          Frustration, Return, Shadow Ball, Double Team, Aerial Ace, Torment, Facade,
+          Secret Power, Rest, Attract, Thief, Steel Wing, Roost, Fling, Endure, Payback,
+          Giga Impact, Swords Dance, Captivate, Dark Pulse, Sleep Talk, Natural Gift,
+          Swagger, Pluck, U-turn, Substitute, Foul Play, Dual Wingbeat, Fly]
   # moves a move tutor can teach it
   tutor: [Air Slash, Body Slam, Brave Bird, Hurricane, Sky Attack, Snarl, Heat Wave,
-          Nasty Plot, Seed Bomb]
+          Nasty Plot, Seed Bomb, Tailwind, Knock Off, Parting Shot]
   egg: []                # only needed for the first stage of an evolution line
 
 # --- Where it is found ---

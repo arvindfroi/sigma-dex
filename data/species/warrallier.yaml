@@ -111,7 +111,7 @@ learnset:
   # moves a move tutor can teach it
   tutor: [Aqua Tail, Body Slam, Endeavor, Hydro Cannon, Power-Up Punch, Snarl, Close Combat,
           Aqua Cutter, Aqua Jet, Assurance, Ceaseless Edge, Bulk Up, Acrobatics, Agility,
-          Axe Kick]
+          Axe Kick, Parting Shot, Parting Shot]
   egg: []                # only needed for the first stage of an evolution line
 
 # --- Where it is found ---

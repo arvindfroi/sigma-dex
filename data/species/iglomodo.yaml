@@ -105,7 +105,7 @@ learnset:
           Strength, Rock Smash]
   # moves a move tutor can teach it
   tutor: [Body Slam, Curse, Ice Fang, Icicle Spear, Icy Wind, Iron Defense, Dragon Dance,
-          Outrage, Breaking Swipe, Gyro Ball, Jaw Lock, Mortal Spin]
+          Outrage, Breaking Swipe, Gyro Ball, Jaw Lock, Mortal Spin, Toxic Spikes]
   egg: []                # only needed for the first stage of an evolution line
 
 # --- Where it is found ---

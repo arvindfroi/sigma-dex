@@ -74,6 +74,8 @@ learnset:
     - {level: 1, move: Ingrain}
     - {level: 1, move: Sweet Scent}
     - {level: 1, move: Tackle}
+    - {level: 9, move: Fairy Wind}
+    - {level: 10, move: Aromatherapy}
     - {level: 12, move: Mega Drain}
     - {level: 15, move: Stun Spore}
     - {level: 16, move: Sleep Powder}
@@ -82,16 +84,18 @@ learnset:
     - {level: 32, move: Giga Drain}
     - {level: 38, move: Dazzling Gleam}
     - {level: 41, move: Energy Ball}
+    - {level: 48, move: Solar Beam}
     - {level: 50, move: Moonblast}
     - {level: 56, move: Spore}
   # e.g. [Cut, Solar Beam] - only the game's TMs and HMs
-  tm_hm: [Calm Mind, Toxic, Bullet Seed, Hidden Power, Sunny Day, Hyper Beam, Light Screen,
-          Protect, Rain Dance, Giga Drain, Safeguard, Solar Beam, Thunderbolt, Return,
-          Psychic, Shadow Ball, Double Team, Sludge Bomb, Facade, Secret Power, Rest,
-          Attract, Skill Swap, Focus Blast, Energy Ball, Endure, Drain Punch, Will-O-Wisp,
-          Giga Impact, Thunder Wave, Psych Up, Dark Pulse, Sleep Talk, Natural Gift,
-          Dream Eater, Grass Knot, Substitute, Psyshock, Draining Kiss, Grassy Terrain,
-          Misty Terrain, Play Rough, Mystical Fire, Psychic Terrain, Expanding Force]
+  tm_hm: [Calm Mind, Toxic, Bullet Seed, Hidden Power, Sunny Day, Taunt, Hyper Beam,
+          Light Screen, Protect, Rain Dance, Giga Drain, Safeguard, Frustration, Solar Beam,
+          Thunderbolt, Return, Psychic, Shadow Ball, Double Team, Reflect, Sludge Bomb,
+          Facade, Secret Power, Rest, Attract, Skill Swap, Focus Blast, Energy Ball, Endure,
+          Drain Punch, Will-O-Wisp, Giga Impact, Flash, Thunder Wave, Psych Up, Dark Pulse,
+          Sleep Talk, Natural Gift, Dream Eater, Grass Knot, Swagger, Substitute,
+          Trick Room, Psyshock, Draining Kiss, Grassy Terrain, Misty Terrain, Play Rough,
+          Mystical Fire, Psychic Terrain, Expanding Force]
   # moves a move tutor can teach it
   tutor: [Dazzling Gleam, Leaf Storm, Magical Leaf, Pollen Puff, Seed Bomb, Synthesis,
           Weather Ball, Charm, Nasty Plot]
