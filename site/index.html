@@ -9542,11 +9542,13 @@ function renderList(list) {
 let view = "species";
 // CHARACTERS is a main tab next to TEAMS and REQUESTS (2026-11-27, Arvind: "istedfor at character er inne på more -> characters så
 // burde det være vedsiden teams request og den main menu baren")
-const MAIN_TABS = [["species", "POKEDEX", "purple"], ["teams", "TEAMS", "pink"], ["board", "REQUESTS", "pink"], ["chars", "CHARACTERS", "purple"], ["sprites", "SPRITES", "blue"], ["progress", "PROGRESS", "sky"], ["music", "MUSIC", "blue"]];
-const MORE = [["swipe", "Frame 2 swipe"], ["lost", "Lost and found"], ["evo", "Evolution lines"], ["move", "New moves"], ["ability", "New abilities"], ["balance", "Balance"], ["reorder", "Change dex numbers"]];
+// Only POKEDEX, TRAINERS and MUSIC up front; the rest under MORE (2026-11-30, Arvind: "Nå skal det bare være pokedex,
+// trainers (characters), music, more").
+const MAIN_TABS = [["species", "POKEDEX", "purple"], ["chars", "TRAINERS", "pink"], ["music", "MUSIC", "blue"]];
+const MORE = [["teams", "Teams"], ["board", "Requests"], ["sprites", "Sprites"], ["progress", "Progress"], ["swipe", "Frame 2 swipe"], ["lost", "Lost and found"], ["evo", "Evolution lines"], ["move", "New moves"], ["ability", "New abilities"], ["balance", "Balance"], ["reorder", "Change dex numbers"]];
 const WIDE_VIEWS = ["board", "progress", "teams", "chars", "reorder"];
 // What the top screen's dialog box says on each page.
-const CHARS_HELP = CLAIMS_OPEN || /[?&]chars-preview\b/.test(location.search) ? "CHARACTERS\nThe trainers in the game we can replace with ourselves. Who they really are stays a surprise: you only see the role, the type and how often you meet them." : "CHARACTERS\nWork in progress. Come back later!";
+const CHARS_HELP = CLAIMS_OPEN || /[?&]chars-preview\b/.test(location.search) ? "TRAINERS\nThe trainers in the game we can replace with ourselves. Who they really are stays a surprise: you only see the role, the type and how often you meet them." : "TRAINERS\nWork in progress. Come back later!";
 const PAGE_HELP = {
   species: "Welcome to the " + DEX.project + "!\nPoint at a Pokemon to see it up here. Tap it to open its page, change it or draw its sprites.",
   board: "REQUESTS\nWhat the game still needs, and what people wish for. Add your own idea, or move a card along when work starts or is done.",
@@ -9621,7 +9623,7 @@ function myTrainersBox() {
         charPreview(look.sprite, charPic(c), TYPE_COLORS[String(c.type || "").split("/")[0].trim()]),
         h("span", {class: "txt"}, h("b", {}, look.name || charName(c)), look.name ? h("span", {class: "sub"}, charName(c)) : null, h("span", {class: "go"}, "EDIT THE TEAM \u25b6"))); }))
       : h("div", {class: "sub", style: "text-align:center"}, "You have no trainer yet. ",
-          h("button", {type: "button", class: "linkish", onclick: () => { view = "chars"; render(); window.scrollTo(0, 0); }}, "Claim one under CHARACTERS \u25b6")));
+          h("button", {type: "button", class: "linkish", onclick: () => { view = "chars"; render(); window.scrollTo(0, 0); }}, "Claim one under TRAINERS \u25b6")));
 }
 // Your to-do list (2026-11-30, Arvind: "gjøremålsliste per trener ... og på pokemon/npcs de har laget. det kan være ved siden av
 // welcome back"): each trainer you claimed, each NPC you made and each Pokemon you designed, with the steps still open; a tap
@@ -9702,7 +9704,7 @@ function renderNav() {
   const go = id => () => { view = id; charOpen = ""; npcOpen = ""; if (/^#(char|npc)=/.test(location.hash)) history.replaceState(null, "", location.pathname + location.search); if (id === "reorder") openReorder(); else plan = null; render(); window.scrollTo(0, 0); };
   const inMore = MORE.some(m => m[0] === view);
   const more = h("details", {}, h("summary", {"aria-pressed": String(inMore)}, inMore ? label(view).toUpperCase() + " ▾" : "MORE ▾"),
-    h("div", {class: "menu"}, MORE.filter(([id]) => (id !== "reorder" && id !== "lost") || DEX.web.url).map(([id]) => h("button", {type: "button", onclick: go(id)}, label(id)))));
+    h("div", {class: "menu"}, MORE.filter(([id]) => (id !== "reorder" && id !== "lost" && id !== "sprites") || DEX.web.url).map(([id]) => h("button", {type: "button", onclick: go(id)}, label(id)))));
   document.getElementById("nav").replaceChildren(
     ...MAIN_TABS.filter(([id]) => (id !== "sprites" && id !== "chars") || DEX.web.url).map(([id, text, c]) => h("button", {type: "button", "data-c": c, "aria-pressed": String(view === id), onclick: go(id)}, text)), more);
   document.getElementById("tools").style.display = ["species", "move", "ability", "lost"].includes(view) ? "" : "none";
