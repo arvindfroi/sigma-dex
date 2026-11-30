@@ -274,6 +274,16 @@ test on Pokemon it did not train on (Oct 2026: it gets 33 % of the real top-4 mo
 in doubles, against 20 % for "pick the strongest moves"; 51 % / 66 % of its picks are moves players
 really use). `predict` runs on every sync and writes `site/sets.json`.
 
+**Set model v2 (1 Dec 2026)**, `scripts/set_model2.py` (Arvind: "set suggester og movepool creator må bli bedre og
+bedre ... mye mer variabler"): the same Champions usage, learned by gradient boosted trees with many more variables:
+set_predictor's 46 features plus the Pokemon's six stats, types and abilities (and whether one powers the move), the
+move's type, power, accuracy, priority and flags, and the move next to the rest of its movepool (strongest of its type
+for it, its strongest attack overall, how many attacks of that type and side, how many setup / recovery / pivot moves)
+and how often every OTHER Pokemon that can learn it uses it. Same test (5 folds by Pokemon, top 4 against the real top
+4): singles 49.7 % (33 % before), doubles 58.5 % (47 %); its picks that players really use: 71 % / 80 % (51 % / 66 %).
+`set_model2.py train` writes `data/engine/set_model2.pkl`; `set_predictor.py predict` takes the moves' use from it
+(our own new moves keep the old score); items, roles and the set rules are unchanged.
+
 Our trainers' to-do list sits next to **Welcome back** (with a name in NAME): for each trainer you
 claimed, NPC you made and Pokemon you designed, the steps still open (name, battle sprite, map figure,
 VS picture, back + throw, story team; type, stats, ability, moves, the four DS sprites). A tap opens it.

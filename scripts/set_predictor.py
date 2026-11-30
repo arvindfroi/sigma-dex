@@ -573,6 +573,22 @@ def ev_spread(role, mon):
     return nature, {TO_STAT[k]: v for k, v in evs.items() if v}
 
 
+_M2 = None
+
+
+def model2():
+    """the set model v2 (data/engine/set_model2.pkl), or None"""
+    global _M2
+    if _M2 is None:
+        import pickle
+        path = ROOT / "data" / "engine" / "set_model2.pkl"
+        try:
+            _M2 = pickle.loads(path.read_bytes()) if path.exists() else False
+        except Exception:
+            _M2 = False
+    return _M2 or None
+
+
 def predict_one(sid, d, kind, K, model, mvref, learn, items, nfe):
     mon = mon_feats(d.get("base_stats") or {}, d.get("types") or [])
     cover = stab_cover(mon["types"])
@@ -585,6 +601,19 @@ def predict_one(sid, d, kind, K, model, mvref, learn, items, nfe):
             continue
         x = (np.array(move_vec(info, mv, mon, cover)) - mu) / sd
         scores[mv] = sigmoid(float(x @ b) + K["move_bias"].get(mv, 0.0))
+    # 1 Dec 2026: the moves' use from the set model v2 (scripts/set_model2.py: trees with many more variables; top-4 right on
+    # unseen Pokemon 49.7 % singles / 58.5 % doubles against this file's 33 % / 47 %); our new moves keep the score above
+    m2 = model2()
+    if m2 and kind in m2:
+        import set_model2 as sm2
+        pr = m2[kind]
+        known = [mv for mv in scores if mv in mvref]
+        prior = {mv: pr["prior_sum"].get(mv, 0.0) / pr["prior_count"][mv] for mv in known if pr["prior_count"].get(mv)}
+        abil = [a for a in ((d.get("abilities") or {}).values() if isinstance(d.get("abilities"), dict) else []) if a]
+        if known:
+            names, X = sm2.rows_for_mon({"moves": mvref}, set(known), mon, abil, prior)
+            for n, v in zip(names, pr["model"].predict(X)):
+                scores[n] = float(min(1.0, max(0.0, v)))
     # roles
     rz = np.array(role_vec(mon)) @ np.array(K["roles"])
     rp = np.exp(rz - rz.max())
