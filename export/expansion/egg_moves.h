@@ -550,15 +550,6 @@ static const u16 sCharcadetEggMoveLearnset[] = {
     MOVE_UNAVAILABLE,
 };
 
-static const u16 sEverdarkEggMoveLearnset[] = {
-    MOVE_SUCKER_PUNCH,
-    MOVE_FEINT_ATTACK,
-    MOVE_MIRROR_COAT,
-    MOVE_PURSUIT,
-    MOVE_FUTURE_SIGHT,
-    MOVE_UNAVAILABLE,
-};
-
 static const u16 sDiedoEggMoveLearnset[] = {
     MOVE_DEFOG,
     MOVE_FEINT_ATTACK,
@@ -691,6 +682,16 @@ static const u16 sSRotomEggMoveLearnset[] = {
     MOVE_UNAVAILABLE,
 };
 
+static const u16 sSubwoocaEggMoveLearnset[] = {
+    MOVE_PIN_MISSILE,
+    MOVE_CAMOUFLAGE,
+    MOVE_DISABLE,
+    MOVE_PURSUIT,
+    MOVE_SIGNAL_BEAM,
+    MOVE_FEINT_ATTACK,
+    MOVE_UNAVAILABLE,
+};
+
 static const u16 sGoatjoEggMoveLearnset[] = {
     MOVE_EXTRASENSORY,
     MOVE_STORED_POWER,
@@ -699,13 +700,12 @@ static const u16 sGoatjoEggMoveLearnset[] = {
     MOVE_UNAVAILABLE,
 };
 
-static const u16 sSubwoocaEggMoveLearnset[] = {
-    MOVE_PIN_MISSILE,
-    MOVE_CAMOUFLAGE,
-    MOVE_DISABLE,
-    MOVE_PURSUIT,
-    MOVE_SIGNAL_BEAM,
+static const u16 sEverdarkEggMoveLearnset[] = {
+    MOVE_SUCKER_PUNCH,
     MOVE_FEINT_ATTACK,
+    MOVE_MIRROR_COAT,
+    MOVE_PURSUIT,
+    MOVE_FUTURE_SIGHT,
     MOVE_UNAVAILABLE,
 };
 
