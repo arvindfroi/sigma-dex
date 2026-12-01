@@ -23,6 +23,16 @@ else by the song's notes, the name's number, a soundfont preset - the fan HGSS s
 game has, size against the song it replaces, and the loop (picked on the site in bars; suggested from loop marks in the
 file, CC111, or the game song's own loop). With a loop it plays to the loop's end and the loop once more (the seam).
 
+The hidden ID (v0.3, Arvind 1 Dec: "hver midi track har en identifier i starten ... så skal pluginen plukke opp på det"):
+every track of the website's MIDI files starts with four tiny notes (velocity 1, one tick, ticks 0-3, keys 0-15, which no
+game song plays): the track's place in the song, then the song's sequence number in three 4-bit pieces
+(`sseq_to_midi.py id_notes`, `shared::decode_id`). Playing from bar 1, each instance knows its song and track from them
+at once (a whole song on one track brings all IDs: the whole song); real notes that arrive in the few milliseconds before
+the ID is complete are held back and then start with their own sound. The plugin never plays ID notes, nor logs them for
+recognition; the website's player reads them too (all 2092 tracks of the 213 songs found by their ID). Without them
+(playing from the middle, or IDs deleted) the plugin falls back to listening. First play of Champion battle from bar 1,
+notes only: 0.97-0.98 like the full MIDI through the engine (tracks / one merged track), with no question.
+
 What one instance plays (v0.2, Arvind 1 Dec: "alt kommer på samme track ... lydene blir feil", "pass på at lydene ikke
 kan gå feil nesten"): FL's MIDI import without "Create one channel per track" puts a whole song on one piano roll.
 - One track: the song track with the most fitting notes, if it has (nearly) all of them and no other track is heard

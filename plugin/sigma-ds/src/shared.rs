@@ -22,6 +22,8 @@ pub struct Handle {
     pub assigned: Mutex<Option<Assign>>,
     /// how many of the song's tracks this instance plays (1, or more for a whole song on one DAW track)
     pub tracks_played: AtomicUsize,
+    /// the hidden ID read at the start of the MIDI (see decode_id), packed by pack_id; u64::MAX = none
+    pub id_assign: AtomicU64,
     /// what the instance keeps in the DAW project (written here, saved with the project)
     pub saved: Arc<parking_lot::RwLock<Saved>>,
     /// a sound picked by hand: bank << 16 | program, u32::MAX = none
@@ -127,6 +129,47 @@ pub fn song_map(d: &Data, song: usize) -> Arc<SongMap> {
     m
 }
 
+/// The keys of the hidden ID (sseq_to_midi.py id_notes): no game song plays keys 0-15.
+pub const ID_KEYS: u8 = 16;
+
+/// The hidden ID at the start of every track of the website's MIDI files: four tiny notes on four ticks in a row,
+/// keys 0-15: the track's place in the song, then the song's sequence number in three 4-bit pieces. A whole song on one
+/// DAW track brings every track's ID at once (many keys on the first tick). `notes` = (DAW tick, key), any order.
+/// Returns (song index, the tracks as a bit mask, the DAW tick where the song starts).
+pub fn decode_id(d: &Data, notes: &[(i64, u8)]) -> Option<(usize, u16, i64)> {
+    let start = notes.iter().map(|n| n.0).min()?;
+    let at = |dt: i64| notes.iter().filter(move |n| n.0 == start + dt).map(|n| n.1);
+    let mut mask = 0u16;
+    for k in at(0) {
+        mask |= 1 << (k & 15);
+    }
+    let mut parts = [0u16; 3];
+    for (i, p) in parts.iter_mut().enumerate() {
+        let mut it = at(i as i64 + 1);
+        let first = it.next()?;
+        if it.any(|k| k != first) {
+            return None;
+        }
+        *p = first as u16 & 15;
+    }
+    let seq = (parts[0] << 8) | (parts[1] << 4) | parts[2];
+    let song = d.songs.iter().position(|s| s.seq == seq)?;
+    let n = d.songs[song].tracks.len().min(16);
+    if mask == 0 || (mask as u32) >> n != 0 {
+        return None;
+    }
+    Some((song, mask, start))
+}
+
+/// (song index, track mask, offset song tick - DAW tick) in one atomic word
+pub fn pack_id(song: usize, mask: u16, offset: i64) -> u64 {
+    ((song as u64 & 0xFFFF) << 48) | ((mask as u64) << 32) | (offset as i32 as u32 as u64)
+}
+
+pub fn unpack_id(v: u64) -> Option<(usize, u16, i64)> {
+    (v != u64::MAX).then(|| ((v >> 48) as usize, (v >> 32) as u16, v as u32 as i32 as i64))
+}
+
 /// Notes just given a track, so a note doubled in two tracks (same tick and key) goes to both, one each.
 #[derive(Clone, Copy)]
 pub struct Recent {
@@ -157,7 +200,6 @@ impl Recent {
 pub fn route_note(
     d: &Data,
     song: usize,
-    map: &SongMap,
     edits: Option<&HashMap<(i64, u8), u8>>,
     tick: i64,
     key: u8,
@@ -170,8 +212,18 @@ pub fn route_note(
         if t < 0 || t > u32::MAX as i64 {
             continue;
         }
-        if let Some(list) = map.at.get(&(t as u32, key)) {
-            let pick = list.iter().copied().find(|&tr| !recent.used(t, key, tr)).unwrap_or(list[0]);
+        // the tracks that play this key at this tick, in track order (no allocation: a fixed list)
+        let mut list = [0u8; 16];
+        let mut n = 0usize;
+        for (ti, tr) in sg.tracks.iter().enumerate().take(16) {
+            let i = tr.notes.partition_point(|x| (x.tick as i64) < t);
+            if tr.notes[i..].iter().take_while(|x| x.tick as i64 == t).any(|x| x.key == key) {
+                list[n] = ti as u8;
+                n += 1;
+            }
+        }
+        if n > 0 {
+            let pick = list[..n].iter().copied().find(|&tr| !recent.used(t, key, tr)).unwrap_or(list[0]);
             recent.push(t, key, pick);
             return (pick as usize, note_end(sg, pick as usize, t, key, tick));
         }
@@ -282,6 +334,7 @@ pub fn register(saved: Arc<parking_lot::RwLock<Saved>>) -> Arc<Handle> {
         voices: AtomicUsize::new(0),
         assigned: Mutex::new(None),
         tracks_played: AtomicUsize::new(1),
+        id_assign: AtomicU64::new(u64::MAX),
         manual: AtomicU32::new(u32::MAX),
         sounding: AtomicU32::new(u32::MAX),
         last_active: Mutex::new(Instant::now()),
@@ -350,6 +403,7 @@ pub fn forget_song() {
     s.rejected.clear();
     for h in &s.handles {
         *h.assigned.lock() = None;
+        h.id_assign.store(u64::MAX, Ordering::Relaxed);
         let mut sv = h.saved.write();
         sv.song_seq = None;
         sv.track_number = None;
@@ -543,6 +597,39 @@ fn brain() {
         if pooled.len() > 200 {
             pooled = pooled[pooled.len() - 200..].to_vec();
         }
+        // tracks that brought their hidden ID: the song is known (no question), and so is the track
+        let mut by_id: HashSet<u64> = HashSet::new();
+        for h in &handles {
+            let Some((song, mask, offset)) = unpack_id(h.id_assign.load(Ordering::Relaxed)) else { continue };
+            if song >= d.songs.len() {
+                continue;
+            }
+            by_id.insert(h.id);
+            {
+                let mut s = shared().lock();
+                if s.confirmed.map(|c| c.0) != Some(song) {
+                    s.confirmed = Some((song, offset));
+                    s.candidate = None;
+                    GENERATION.fetch_add(1, Ordering::Relaxed);
+                }
+            }
+            if h.manual().is_some() {
+                continue;
+            }
+            let whole = mask.count_ones() > 1;
+            let track = (!whole).then(|| mask.trailing_zeros() as usize);
+            let keep = h.assigned.lock().as_ref().is_some_and(|a| a.song == song && a.track == track && a.offset == offset && (!whole || a.map.is_some()));
+            if !keep {
+                let map = whole.then(|| song_map(&d, song));
+                *h.assigned.lock() = Some(Assign { song, track, offset, map, edits: None });
+            }
+            h.tracks_played.store(mask.count_ones().max(1) as usize, Ordering::Relaxed);
+            let mut sv = h.saved.write();
+            sv.song_seq = Some(d.songs[song].seq);
+            sv.offset = offset;
+            sv.track_number = track.map(|t| d.songs[song].tracks[t].number);
+            sv.whole = whole;
+        }
         let (confirmed, rejected) = {
             let s = shared().lock();
             (s.confirmed, s.rejected.clone())
@@ -584,7 +671,7 @@ fn brain() {
                 }
                 let sets = &track_sets.as_ref().unwrap().1;
                 for (h, l) in &logs {
-                    if h.manual().is_some() {
+                    if h.manual().is_some() || by_id.contains(&h.id) {
                         continue;
                     }
                     let (what, touched) = which_track(&d.songs[song], l, offset, sets);

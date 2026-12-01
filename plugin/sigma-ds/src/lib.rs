@@ -29,9 +29,69 @@ pub struct SigmaDs {
     daw_controls: [u8; engine::PARTS],
     recent: shared::Recent,
     last_track: usize,
+    /// the hidden ID's notes heard since play started: (DAW tick, key)
+    id_buf: [(i64, u8); 64],
+    id_len: usize,
+    /// notes held back for a few milliseconds while a track's ID is read: (key, velocity, channel, already ended)
+    held: [(u8, u8, u8, bool); 32],
+    held_len: usize,
+    held_since: Option<f64>,
+    /// the song position at the end of the last block (a jump back = a loop or a restart)
+    last_pos: Option<f64>,
+}
+
+/// Starts a note with what this instance plays (the event loop and the notes held back while the ID is read).
+/// Returns the sound, for the window (none for a whole song).
+#[allow(clippy::too_many_arguments)]
+fn start_note(
+    engine: &mut engine::Engine,
+    d: &data::Data,
+    route: Route,
+    assigned: Option<&shared::Assign>,
+    by_channel: bool,
+    recent: &mut shared::Recent,
+    last_track: &mut usize,
+    midi_program: &[Option<u16>; 16],
+    beat: Option<f64>,
+    note: u8,
+    vel: u8,
+    channel: u8,
+) -> Option<(u16, u16)> {
+    let song_tick = |off: i64| beat.map(|b| (b * shared::TICKS_PER_BEAT).round() as i64 + off).unwrap_or(0);
+    let mut until = -1i64;
+    let (part, bank, prog) = match route {
+        Route::Manual(b, p) => (0, b, p),
+        // (a host without a song position: the track's first sound)
+        Route::Track(si, ti, off) => (0, d.songs[si].bank, d.songs[si].tracks[ti].program_at(song_tick(off))),
+        Route::Whole(si, off) => {
+            let tick = song_tick(off);
+            let by_ch = if by_channel { d.songs[si].track_of_channel(channel).filter(|&t| t < engine::PARTS) } else { None };
+            let (ti, end) = match by_ch {
+                Some(t) => (t, -1),
+                None => shared::route_note(d, si, assigned.and_then(|a| a.edits.as_deref()), tick, note, recent, *last_track),
+            };
+            let ti = ti.min(d.songs[si].tracks.len() - 1);
+            until = end;
+            *last_track = ti;
+            (ti, d.songs[si].bank, d.songs[si].tracks[ti].program_at(tick))
+        }
+        Route::Free => (channel as usize, 700, midi_program[channel as usize & 15].unwrap_or(0)),
+    };
+    engine.note_on_until(part, note, vel, bank, prog, until);
+    (!matches!(route, Route::Whole(..))).then_some((bank, prog))
+}
+
+/// Ends a note the way this instance plays it.
+fn release(engine: &mut engine::Engine, route: Route, note: u8, channel: u8, song_tick_now: i64) {
+    match route {
+        Route::Whole(_, off) => engine.note_off_any(note, song_tick_now + off),
+        Route::Free => engine.note_off(channel as usize, note),
+        _ => engine.note_off(0, note),
+    }
 }
 
 /// What this instance plays for a note.
+#[derive(Clone, Copy)]
 enum Route {
     /// a sound picked by hand
     Manual(u16, u16),
@@ -117,6 +177,12 @@ impl Default for SigmaDs {
             daw_controls: [0; engine::PARTS],
             recent: shared::Recent::default(),
             last_track: 0,
+            id_buf: [(0, 0); 64],
+            id_len: 0,
+            held: [(0, 0, 0, false); 32],
+            held_len: 0,
+            held_since: None,
+            last_pos: None,
         }
     }
 }
@@ -218,11 +284,11 @@ impl Plugin for SigmaDs {
             }
         }
         let manual = self.handle.manual();
-        let route = match (&manual, &self.last_assigned) {
+        let mut route = match (&manual, &self.last_assigned) {
             (Some((b, p)), _) => Route::Manual(*b, *p),
             (None, Some(a)) if a.song < d.songs.len() => match a.track {
                 Some(t) if t < d.songs[a.song].tracks.len() => Route::Track(a.song, t, a.offset),
-                None if a.map.is_some() => Route::Whole(a.song, a.offset),
+                None => Route::Whole(a.song, a.offset),
                 _ => Route::Free,
             },
             _ => Route::Free,
@@ -230,9 +296,22 @@ impl Plugin for SigmaDs {
         let rate = self.rate as f64;
         if playing && !self.was_playing {
             self.daw_controls = [0; engine::PARTS];
+            self.id_len = 0;
+            self.held_len = 0;
+            self.held_since = None;
         }
         if !playing && self.was_playing {
             engine.all_off();
+        }
+        // the song position jumped back while playing (the DAW's loop, or play from the start again): what still
+        // sounds is let go, as when the game's tracks jump back together
+        if let (true, Some(p), Some(last)) = (playing && self.was_playing, pos, self.last_pos) {
+            if p < last - 0.01 {
+                engine.all_off();
+                self.id_len = 0;
+                self.held_len = 0;
+                self.held_since = None;
+            }
         }
         // the song's own volume, pan and bends where the DAW sends none (FL imports a MIDI file's notes only)
         let tick_now = pos.map(|p| (p * shared::TICKS_PER_BEAT).round() as i64);
@@ -275,7 +354,60 @@ impl Plugin for SigmaDs {
                 self.channels |= 1 << (ch & 15);
             }
             match ev {
+                NoteEvent::NoteOn { note, velocity, .. } if note < shared::ID_KEYS && velocity <= 10.5 / 127.0 => {
+                    // the hidden ID at the start of a track (never played): which song and which track this is
+                    let Some(b) = pos.map(|p| p + (time as f64 / rate) * tempo / 60.0) else { continue };
+                    if self.id_len < self.id_buf.len() {
+                        self.id_buf[self.id_len] = ((b * shared::TICKS_PER_BEAT).round() as i64, note);
+                        self.id_len += 1;
+                    }
+                    if manual.is_some() {
+                        continue;
+                    }
+                    match shared::decode_id(d, &self.id_buf[..self.id_len]) {
+                        Some((si, mask, start)) => {
+                            let offset = -start;
+                            let packed = shared::pack_id(si, mask, offset);
+                            if self.handle.id_assign.load(Ordering::Relaxed) != packed || self.held_len > 0 || self.last_assigned.is_none() {
+                                self.handle.id_assign.store(packed, Ordering::Relaxed);
+                                let track = (mask.count_ones() == 1).then(|| mask.trailing_zeros() as usize);
+                                let a = shared::Assign { song: si, track, offset, map: None, edits: None };
+                                if let Some(mut g) = self.handle.assigned.try_lock() {
+                                    if g.as_ref().map(|x| (x.song, x.track, x.offset)) != Some((si, track, offset)) {
+                                        *g = Some(a.clone());
+                                    }
+                                }
+                                if self.last_assigned.as_ref().map(|x| (x.song, x.track, x.offset)) != Some((si, track, offset)) {
+                                    self.last_assigned = Some(a);
+                                }
+                                route = match track {
+                                    Some(t) => Route::Track(si, t, offset),
+                                    None => Route::Whole(si, offset),
+                                };
+                                engine.seq_volume = d.songs[si].volume;
+                                // the notes held back while the ID was read start now, with their own sound
+                                let by_channel = self.channels.count_ones() >= 2;
+                                for i in 0..self.held_len {
+                                    let (k, v, c, ended) = self.held[i];
+                                    if let Some((bk, pg)) = start_note(engine, d, route, self.last_assigned.as_ref(), by_channel, &mut self.recent,
+                                        &mut self.last_track, &self.midi_program, Some(b), k, v, c) {
+                                        self.handle.sounding.store(((bk as u32) << 16) | pg as u32, Ordering::Relaxed);
+                                    }
+                                    if ended {
+                                        release(engine, route, k, c, (b * shared::TICKS_PER_BEAT).round() as i64);
+                                    }
+                                }
+                                self.held_len = 0;
+                                self.held_since = None;
+                            }
+                        }
+                        None => {
+                            self.held_since.get_or_insert(b);
+                        }
+                    }
+                }
                 NoteEvent::NoteOn { note, velocity, channel, .. } if velocity <= 0.0 => match route {
+                    _ if note < shared::ID_KEYS => {}
                     Route::Whole(_, off) => engine.note_off_any(note, off_tick(time, off)),
                     Route::Free => engine.note_off(channel as usize, note),
                     _ => engine.note_off(0, note),
@@ -288,47 +420,35 @@ impl Plugin for SigmaDs {
                             shared::log_note(&self.handle, b, note);
                         }
                     }
-                    let song_tick = |off: i64| beat.map(|b| (b * shared::TICKS_PER_BEAT).round() as i64 + off).unwrap_or(0);
-                    let mut until = -1i64;
-                    let (part, bank, prog) = match route {
-                        Route::Manual(b, p) => (0, b, p),
-                        // (a host without a song position: the track's first sound)
-                        Route::Track(si, ti, off) => (0, d.songs[si].bank, d.songs[si].tracks[ti].program_at(song_tick(off))),
-                        Route::Whole(si, off) => {
-                            let tick = song_tick(off);
-                            let (ti, end) = match whole_part(channel, d, si) {
-                                Some(t) => (t, -1),
-                                None => match self.last_assigned.as_ref() {
-                                    Some(shared::Assign { map: Some(map), edits, .. }) => shared::route_note(
-                                        d,
-                                        si,
-                                        map,
-                                        edits.as_deref(),
-                                        tick,
-                                        note,
-                                        &mut self.recent,
-                                        self.last_track,
-                                    ),
-                                    _ => (self.last_track, -1),
-                                },
-                            };
-                            let ti = ti.min(d.songs[si].tracks.len() - 1);
-                            until = end;
-                            self.last_track = ti;
-                            (ti, d.songs[si].bank, d.songs[si].tracks[ti].program_at(tick))
+                    // a track's ID is being read: hold the note back a few milliseconds, then it gets its own sound
+                    if let (Some(since), Some(b)) = (self.held_since, beat) {
+                        if b - since < 0.25 && self.held_len < self.held.len() {
+                            self.held[self.held_len] = (note, vel, channel, false);
+                            self.held_len += 1;
+                            continue;
                         }
-                        Route::Free => (channel as usize, 700, self.midi_program[channel as usize & 15].unwrap_or(0)),
-                    };
-                    if !matches!(route, Route::Whole(..)) {
-                        self.handle.sounding.store(((bank as u32) << 16) | prog as u32, Ordering::Relaxed);
                     }
-                    engine.note_on_until(part, note, vel, bank, prog, until);
+                    let by_channel = self.channels.count_ones() >= 2;
+                    if let Some((bk, pg)) = start_note(engine, d, route, self.last_assigned.as_ref(), by_channel, &mut self.recent,
+                        &mut self.last_track, &self.midi_program, beat, note, vel, channel) {
+                        self.handle.sounding.store(((bk as u32) << 16) | pg as u32, Ordering::Relaxed);
+                    }
                 }
-                NoteEvent::NoteOff { note, channel, .. } | NoteEvent::Choke { note, channel, .. } => match route {
-                    Route::Whole(_, off) => engine.note_off_any(note, off_tick(time, off)),
-                    Route::Free => engine.note_off(channel as usize, note),
-                    _ => engine.note_off(0, note),
-                },
+                NoteEvent::NoteOff { note, channel, .. } | NoteEvent::Choke { note, channel, .. } => {
+                    if note < shared::ID_KEYS {
+                        continue;
+                    }
+                    // a note held back that already ended: it starts and ends when the hold is over
+                    if let Some(i) = self.held[..self.held_len].iter().position(|h| h.0 == note && !h.3) {
+                        self.held[i].3 = true;
+                        continue;
+                    }
+                    match route {
+                        Route::Whole(_, off) => engine.note_off_any(note, off_tick(time, off)),
+                        Route::Free => engine.note_off(channel as usize, note),
+                        _ => engine.note_off(0, note),
+                    }
+                }
                 NoteEvent::MidiCC { cc, value, channel, .. } => {
                     let v = (value * 127.0).round() as u8;
                     if cc == 120 || cc == 123 {
@@ -363,6 +483,23 @@ impl Plugin for SigmaDs {
                 _ => {}
             }
         }
+        if let Some(since) = self.held_since {
+            let now = pos.map(|p| p + (n as f64 / rate) * tempo / 60.0);
+            if !playing || now.is_none_or(|b| b - since >= 0.25 || b < since) {
+                // no full ID came: the held notes start with what is known
+                let by_channel = self.channels.count_ones() >= 2;
+                for i in 0..self.held_len {
+                    let (k, v, c, ended) = self.held[i];
+                    start_note(engine, d, route, self.last_assigned.as_ref(), by_channel, &mut self.recent, &mut self.last_track,
+                        &self.midi_program, now, k, v, c);
+                    if ended {
+                        release(engine, route, k, c, now.map(|b| (b * shared::TICKS_PER_BEAT).round() as i64).unwrap_or(-1));
+                    }
+                }
+                self.held_len = 0;
+                self.held_since = None;
+            }
+        }
         if at < n {
             engine.render(&mut left[at..n], &mut right[at..n]);
         }
@@ -388,6 +525,7 @@ impl Plugin for SigmaDs {
             }
         }
         self.was_playing = playing;
+        self.last_pos = pos.map(|p| p + (n as f64 / rate) * tempo / 60.0);
         ProcessStatus::Normal
     }
 
@@ -438,7 +576,7 @@ impl Plugin for SigmaDs {
                             });
                         }
                         (None, None) => {
-                            ui.label("Trykk play, så finner jeg ut hvilken sang det er.");
+                            ui.label("Trykk play fra takt 1: MIDI-fila fra nettsiden har en ID, og hvert spor får lyden sin med en gang.");
                             ui.label("Lager du en ny sang, velg lyd for sporet under.");
                         }
                     }
@@ -459,7 +597,7 @@ impl Plugin for SigmaDs {
                             let n = handle.tracks_played.load(Ordering::Relaxed).max(2);
                             egui::Frame::group(ui.style())
                                 .fill(egui::Color32::from_rgb(90, 30, 30))
-                                .stroke(egui::Stroke::new(2.0, egui::Color32::from_rgb(230, 90, 80)))
+                                .stroke(egui::Stroke::new(2.0_f32, egui::Color32::from_rgb(230, 90, 80)))
                                 .show(ui, |ui| {
                                     ui.label(
                                         egui::RichText::new(format!("⚠ Hele sangen ligger på ett spor ({} instrumenter)", n))
@@ -566,7 +704,7 @@ fn tutorial(ui: &mut egui::Ui, open: bool) {
                 "Last ned sangens MIDI fra MUSIC på nettsiden.",
                 "FL: File → Import → MIDI file, huk av «Create one channel per track». Ableton: dra fila inn i Arrangement. Da får hvert instrument sitt eget spor.",
                 "Sett Sigma DS på hvert spor.",
-                "Trykk play → «Er dette …?» → Ja. Huskelista haker av selv. Løkka = loop-området.",
+                "Trykk play fra takt 1: hvert spor får riktig lyd med en gang (ID-en er fire bittesmå toner helt nederst i starten av hvert spor: ikke slett dem). Huskelista haker av selv. Løkka = loop-området.",
             ]
             .iter()
             .enumerate()

@@ -86,6 +86,8 @@ struct Midi {
     marks: Vec<(u64, String)>,
     /// quarter notes per bar (from the first time signature, else 4)
     bar: f64,
+    /// the hidden ID notes per part (file tick, key): Sigma DS's track/song ID at the start of each track
+    ids: Vec<Vec<(u64, u8)>>,
 }
 
 fn vlq(d: &[u8], i: &mut usize) -> Option<u64> {
@@ -215,7 +217,22 @@ fn read_midi(b: &[u8]) -> Option<Midi> {
         }
     }
     evs.sort_by_key(|e| (e.tick, e.bytes[0] & 0xF0 == 0x90));
-    Some(Midi { ppq, tempos, evs, names, marks, bar: bar.unwrap_or(4.0) })
+    // the hidden ID (keys 0-15, velocity <= 10): kept apart, and out of the notes
+    let mut ids: Vec<Vec<(u64, u8)>> = vec![Vec::new(); names.len()];
+    evs.retain(|e| {
+        let st = e.bytes[0] & 0xF0;
+        if e.bytes[1] < shared::ID_KEYS && (st == 0x90 || st == 0x80) {
+            if st == 0x90 && e.bytes[2] > 0 && e.bytes[2] <= 10 {
+                ids[e.track].push((e.tick, e.bytes[1]));
+                return false;
+            }
+            if st == 0x80 || e.bytes[2] == 0 {
+                return false;
+            }
+        }
+        true
+    });
+    Some(Midi { ppq, tempos, evs, names, marks, bar: bar.unwrap_or(4.0), ids })
 }
 
 fn seconds_at(tick: u64, tempos: &[(u64, u32)], ppq: u64) -> f64 {
@@ -406,6 +423,15 @@ pub unsafe extern "C" fn sd_render(p: *const u8, n: usize, seq: i32, max_seconds
         if let Some(choice) = settings.parts.get(&ti) {
             plays = Some(choice.clone());
             why = "picked";
+        }
+        if plays.is_none() && !m.ids[ti].is_empty() {
+            // the hidden ID Sigma DS's MIDI files carry: this track's place in the game song
+            let idn: Vec<(i64, u8)> = m.ids[ti].iter().map(|&(t, k)| (to48(t), k)).collect();
+            if let Some((sid, mask, _)) = shared::decode_id(&d, &idn) {
+                if Some(sid) == song_idx {
+                    (plays, why) = if mask.count_ones() == 1 { (Some(Plays::Track(mask.trailing_zeros() as usize)), "id") } else { (Some(Plays::Whole), "id") };
+                }
+            }
         }
         if plays.is_none() {
             if let Some(si) = song_idx {
@@ -783,7 +809,6 @@ pub unsafe extern "C" fn sd_render(p: *const u8, n: usize, seq: i32, max_seconds
                             let (t, until) = shared::route_note(
                                 &d,
                                 si,
-                                map.as_ref().unwrap(),
                                 part.edits.as_ref(),
                                 stick,
                                 key,

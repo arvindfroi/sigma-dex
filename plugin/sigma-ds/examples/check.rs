@@ -276,7 +276,7 @@ fn merged() {
         let (mut ok_here, mut n_here) = (0usize, 0usize);
         for &(tick, key, ti, edited) in &notes {
             let st = tick + c.offset;
-            let (got, _) = shared::route_note(&d, si, &map, Some(&edits), st, key, &mut recent, last);
+            let (got, _) = shared::route_note(&d, si, Some(&edits), st, key, &mut recent, last);
             last = got;
             // the sound is right if the track it went to plays the same program then
             let right = got == ti || song.tracks[got].program_at(st) == song.tracks[ti].program_at(st);

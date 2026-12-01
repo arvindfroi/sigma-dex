@@ -250,7 +250,19 @@ def track_names(tracks, bank, bank_id):
     return out
 
 
-def build_midi(tracks, tempo, drum_tracks, labels, title, loop_note, names=None):
+ID_KEY_LIMIT = 16          # keys 0..15 (C-1..D#0): no game song plays them (key 8 once in the whole game), so the ID uses them
+
+
+def id_notes(track_index, song_id):
+    """Sigma DS's hidden ID at the start of a track: four tiny notes (velocity 1, one tick long) on ticks 0-3, keys
+    0-15: the track's place among the note tracks, then the song's sequence number in three 4-bit pieces. The plugin
+    reads them when play starts at bar 1 and gives every track its sound at once (Arvind 1 Dec: "hver midi track har en
+    identifier i starten av sangen ... så skal pluginen plukke opp på det"); it never plays them."""
+    keys = [track_index & 15, (song_id >> 8) & 15, (song_id >> 4) & 15, song_id & 15]
+    return [(t, k) for t, k in enumerate(keys)]
+
+
+def build_midi(tracks, tempo, drum_tracks, labels, title, loop_note, names=None, song_id=None):
     chan = midi_channels(tracks, drum_tracks)
     names = names or {}
     chunks = []
@@ -263,9 +275,13 @@ def build_midi(tracks, tempo, drum_tracks, labels, title, loop_note, names=None)
     if loop_note:
         for tick, text in loop_note: cond.append((tick, 2, meta(0x06, text)))
     chunks.append(midi_track(cond, 'conductor'))
-    for tn in note_tracks(tracks):
+    for ti, tn in enumerate(note_tracks(tracks)):
         tr = tracks[tn]; ch = chan[tn]; ev = []
         ev.append((0, 0, meta(0x01, labels.get(tn, ''))))
+        if song_id is not None:
+            for t, k in id_notes(ti, song_id):
+                ev.append((t, 4, bytes([0x90 | ch, k, 1])))
+                ev.append((t + 1, 3, bytes([0x80 | ch, k, 0])))
         # bend range RPN 0 = the SSEQ's bend range, set once at the start
         rng = next((b[3] for b in tr['items'] if b[1] == 'bend'), 2)
         ev += [(0, 1, bytes([0xB0 | ch, 101, 0])), (0, 1, bytes([0xB0 | ch, 100, 0])), (0, 1, bytes([0xB0 | ch, 6, min(rng, 24)])), (0, 1, bytes([0xB0 | ch, 38, 0]))]
@@ -382,7 +398,7 @@ def main():
         loops = sorted(set(loops))[:3]
         drum_tracks = drum_tracks_of(tracks, bank)
         mid, chan = build_midi(tracks, tempo, drum_tracks, labels, '%s (%s) from %s' % (name, bankname, os.path.basename(rom_path)), loops,
-                               track_names(tracks, bank, q.bankID))
+                               track_names(tracks, bank, q.bankID), song_id=sid)
         open('%s/%s.mid' % (out, name), 'wb').write(mid)
         with open('%s/%s.tracks.tsv' % (out, name), 'w') as f:
             f.write('sseq_track\tmidi_channel\tbank\tprogram\tsound_name\tinstrument_type\tkey_from\tkey_to\twave_archive\twave_no\tbase_key\twave_file\tlowest_note\thighest_note\tnote_count\n')

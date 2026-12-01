@@ -227,7 +227,8 @@ fn main() {
                     bl[2 * i + 1] += r[i];
                 }
             }
-            if pass == 1 {
+            // (SIGMA_DS_RECORD_FIRST=1: record the very first play instead: is every track right from its first note?)
+            if pass == if std::env::var_os("SIGMA_DS_RECORD_FIRST").is_some() { 0 } else { 1 } {
                 mix.extend_from_slice(&bl);
             }
             pos += block;
