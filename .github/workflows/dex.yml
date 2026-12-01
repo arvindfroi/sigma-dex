@@ -60,6 +60,10 @@ jobs:
         if: github.event_name != 'pull_request'
         continue-on-error: true    # uses Showdown's move list like the step above; the old site/sets.json is kept when it fails
         run: python scripts/set_predictor.py predict
+      - name: Real-team partners for the team helper (scripts/team_model.py; site/partners.json)
+        if: github.event_name != 'pull_request'
+        continue-on-error: true    # the old site/partners.json is kept when it fails
+        run: python scripts/team_model.py predict
       - name: Movepool helper for the website's edit form (scripts/movepool_doctor.py; site/movepool.json)
         if: github.event_name != 'pull_request'
         continue-on-error: true    # same move list as above; the old site/movepool.json is kept when it fails

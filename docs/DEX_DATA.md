@@ -304,6 +304,28 @@ it was 65.5. Two of the test runs in between were wrong and are not counted: the
 trained on everything (the test Pokemon too), so `test` switches it off for the comparison. `set_predictor.py predict` takes the sets
 from it (data/engine/set_gen.pkl, 5.9 MB); the usage lists (moves, items, abilities with %) stay from the older models.
 
+**Real-team partners (1 Dec 2026)**, `scripts/team_model.py` (Arvind: "selve team comp å velge 6 mons for et lag som
+passer godt sammen og generell teambuilding hjelp"). Smogon's Champions usage lists every Pokemon's teammates (who was on
+its team, weighted by rating): singles = OU + Battle Stadium (~195,000 battles), doubles = VGC (~1.9 million). For a pair the
+target is the lift (log2: how much more often together than by chance). A tree model learns it from everything but the
+names: both Pokemon's stats, types and weaknesses, ability kinds (weather, terrain, Intimidate, Regenerator), what their
+movepools can do (hazards, removal, pivoting, Trick Room, Tailwind, Fake Out, redirection, screens, setup, recovery,
+priority, spread moves) and the pair (shared weaknesses, covering each other's weaknesses, weather setter + user, Trick Room
+setter + slow partner, speed gap). Rule written before the test: used if, on unseen Pokemon (5 folds by family), its rank
+correlation with the real lift beats a rule of thumb (cover each other's weaknesses, share few, weather and Trick Room
+fits) by 0.05 and it finds more of the real top 10 partners. Singles 0.178 vs 0.114 (top 10: 15.9 % vs 15.7 %), doubles
+0.349 vs 0.150 (15.2 % vs 8.8 %): passed both (singles only just). `predict` writes `site/partners.json` (every pair of
+ours, both formats; on every sync). The website centres it per Pokemon (a rare Pokemon is not bad with everyone), shows
+"Partners real players would pick" on Balance > Teams and adds it to the team helper ("players pair it with X").
+
+**Balance page (1 Dec 2026, Arvind: "balance nettsiden er rotete")**: four cards on top (non-legendaries at the top tier,
+strong for their stats, gaps, Pokemon in the team tests) and four tabs: Strength (tier list + for its stats; how it works
+folded), Teams (real-team partners; our battle-test partners and synergy folded), Dex shape (lines, types, BST) and Gaps
+(what is empty and makes the tests guess: no moves, under 20 moves, no ability, abilities with no written effect, missing
+stats, missing size/egg group; Arvind: "Har vi noen null vi må fylle"). The story legendaries that are not on the
+legendary list count as legendary there and in the team helper's "no legendary" rule (no evolution, BST >= 580 or catch
+rate <= 5).
+
 **Ability, item, nature (1 Dec 2026)**, `scripts/set_parts2.py` (Arvind: "testet du med ulike ability og slik? ... kan
 du gjøre det bedre?"). Until then only the moves had a test on unseen Pokemon. `set_parts2.py test` does the same for
 the rest of a set, with the moves the move model guesses (not the real ones), the old way refitted on the same folds:
