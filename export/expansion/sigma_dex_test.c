@@ -3673,62 +3673,6 @@ SINGLE_BATTLE_TEST("Sigma dex: Big musi can use its first move in battle")
     }
 }
 
-TEST("Sigma dex: Iron Bulb has the data from its species file")
-{
-    const struct SpeciesInfo *info = &gSpeciesInfo[SPECIES_IRON_BULB];
-    EXPECT_EQ(info->baseHP, 50);
-    EXPECT_EQ(info->baseAttack, 90);
-    EXPECT_EQ(info->baseDefense, 55);
-    EXPECT_EQ(info->baseSpeed, 65);
-    EXPECT_EQ(info->baseSpAttack, 255);
-    EXPECT_EQ(info->baseSpDefense, 55);
-    EXPECT_EQ(info->types[0], TYPE_ELECTRIC);
-    EXPECT_EQ(info->types[1], TYPE_ELECTRIC);
-    EXPECT_EQ(info->abilities[0], ABILITY_QUARK_DRIVE);
-    EXPECT_EQ(info->levelUpLearnset[0].move, MOVE_LEER);
-    EXPECT_EQ(GetSpeciesName(SPECIES_IRON_BULB)[0], CHAR_I);
-}
-
-SINGLE_BATTLE_TEST("Sigma dex: Iron Bulb can use its first move in battle")
-{
-    GIVEN {
-        PLAYER(SPECIES_IRON_BULB) { Moves(MOVE_LEER); }
-        OPPONENT(SPECIES_WOBBUFFET);
-    } WHEN {
-        TURN { MOVE(player, MOVE_LEER); }
-    } SCENE {
-        ANIMATION(ANIM_TYPE_MOVE, MOVE_LEER, player);
-    }
-}
-
-TEST("Sigma dex: Goatjo has the data from its species file")
-{
-    const struct SpeciesInfo *info = &gSpeciesInfo[SPECIES_GOATJO];
-    EXPECT_EQ(info->baseHP, 1);
-    EXPECT_EQ(info->baseAttack, 100);
-    EXPECT_EQ(info->baseDefense, 67);
-    EXPECT_EQ(info->baseSpeed, 100);
-    EXPECT_EQ(info->baseSpAttack, 100);
-    EXPECT_EQ(info->baseSpDefense, 67);
-    EXPECT_EQ(info->types[0], TYPE_PSYCHIC);
-    EXPECT_EQ(info->types[1], TYPE_DRAGON);
-    EXPECT_EQ(info->abilities[0], ABILITY_WONDER_GUARD);
-    EXPECT_EQ(info->levelUpLearnset[0].move, MOVE_CONFUSION);
-    EXPECT_EQ(GetSpeciesName(SPECIES_GOATJO)[0], CHAR_G);
-}
-
-SINGLE_BATTLE_TEST("Sigma dex: Goatjo can use its first move in battle")
-{
-    GIVEN {
-        PLAYER(SPECIES_GOATJO) { Moves(MOVE_CONFUSION); }
-        OPPONENT(SPECIES_WOBBUFFET);
-    } WHEN {
-        TURN { MOVE(player, MOVE_CONFUSION); }
-    } SCENE {
-        ANIMATION(ANIM_TYPE_MOVE, MOVE_CONFUSION, player);
-    }
-}
-
 TEST("Sigma dex: Santrock has the data from its species file")
 {
     const struct SpeciesInfo *info = &gSpeciesInfo[SPECIES_SANTROCK];
@@ -3810,6 +3754,62 @@ SINGLE_BATTLE_TEST("Sigma dex: Custodix can use its first move in battle")
         TURN { MOVE(player, MOVE_EMBER); }
     } SCENE {
         ANIMATION(ANIM_TYPE_MOVE, MOVE_EMBER, player);
+    }
+}
+
+TEST("Sigma dex: Iron Bulb has the data from its species file")
+{
+    const struct SpeciesInfo *info = &gSpeciesInfo[SPECIES_IRON_BULB];
+    EXPECT_EQ(info->baseHP, 50);
+    EXPECT_EQ(info->baseAttack, 90);
+    EXPECT_EQ(info->baseDefense, 55);
+    EXPECT_EQ(info->baseSpeed, 65);
+    EXPECT_EQ(info->baseSpAttack, 255);
+    EXPECT_EQ(info->baseSpDefense, 55);
+    EXPECT_EQ(info->types[0], TYPE_ELECTRIC);
+    EXPECT_EQ(info->types[1], TYPE_ELECTRIC);
+    EXPECT_EQ(info->abilities[0], ABILITY_QUARK_DRIVE);
+    EXPECT_EQ(info->levelUpLearnset[0].move, MOVE_LEER);
+    EXPECT_EQ(GetSpeciesName(SPECIES_IRON_BULB)[0], CHAR_I);
+}
+
+SINGLE_BATTLE_TEST("Sigma dex: Iron Bulb can use its first move in battle")
+{
+    GIVEN {
+        PLAYER(SPECIES_IRON_BULB) { Moves(MOVE_LEER); }
+        OPPONENT(SPECIES_WOBBUFFET);
+    } WHEN {
+        TURN { MOVE(player, MOVE_LEER); }
+    } SCENE {
+        ANIMATION(ANIM_TYPE_MOVE, MOVE_LEER, player);
+    }
+}
+
+TEST("Sigma dex: Goatjo has the data from its species file")
+{
+    const struct SpeciesInfo *info = &gSpeciesInfo[SPECIES_GOATJO];
+    EXPECT_EQ(info->baseHP, 1);
+    EXPECT_EQ(info->baseAttack, 100);
+    EXPECT_EQ(info->baseDefense, 67);
+    EXPECT_EQ(info->baseSpeed, 100);
+    EXPECT_EQ(info->baseSpAttack, 100);
+    EXPECT_EQ(info->baseSpDefense, 67);
+    EXPECT_EQ(info->types[0], TYPE_PSYCHIC);
+    EXPECT_EQ(info->types[1], TYPE_DRAGON);
+    EXPECT_EQ(info->abilities[0], ABILITY_WONDER_GUARD);
+    EXPECT_EQ(info->levelUpLearnset[0].move, MOVE_CONFUSION);
+    EXPECT_EQ(GetSpeciesName(SPECIES_GOATJO)[0], CHAR_G);
+}
+
+SINGLE_BATTLE_TEST("Sigma dex: Goatjo can use its first move in battle")
+{
+    GIVEN {
+        PLAYER(SPECIES_GOATJO) { Moves(MOVE_CONFUSION); }
+        OPPONENT(SPECIES_WOBBUFFET);
+    } WHEN {
+        TURN { MOVE(player, MOVE_CONFUSION); }
+    } SCENE {
+        ANIMATION(ANIM_TYPE_MOVE, MOVE_CONFUSION, player);
     }
 }
 
