@@ -5,6 +5,12 @@ Champions VGC (doubles), made to fit Origin HeartGold: only moves the Pokemon le
 items you can get in the game (others become Leftovers), no Terastal. A Pokemon our dex replaces (same name) is left out.
 
     python scripts/sim_official.py EXPORT_DIR      # -> EXPORT_DIR/pools_official.json and EXPORT_DIR/pools_all.json (ours + official)
+    python scripts/sim_official.py EXPORT_DIR --machine   # the same Pokemon, but with sets from OUR set builder
+
+--machine (1 Dec 2026, Arvind: "den tier listen kan ikke stemme"): with Smogon's hand-made sets the official Pokemon had
+expert sets while ours had machine-made ones, and our tiers are read off the official Pokemon. With --machine both sides
+get sets from scripts/set_predictor.py (same rules, same mistakes), so a tier compares Pokemon, not set makers. The tier
+names still come from Smogon (which tier each official Pokemon is in).
 """
 import json
 import re
@@ -35,6 +41,34 @@ def fetch(name):
         req = urllib.request.Request("https://data.pkmn.cc/sets/%s.json" % name, headers={"User-Agent": "sigma-dex balance sims"})
         p.write_bytes(urllib.request.urlopen(req, timeout=60).read())
     return json.loads(p.read_text(encoding="utf-8"))
+
+
+def machine_sets(official, ref, dex, learnable):
+    import numpy as np
+    import set_predictor as sp
+    model = json.loads(sp.MODEL.read_text(encoding="utf-8"))
+    items = model["items"]
+    key = {"hp": "hp", "attack": "atk", "defense": "def", "sp_attack": "spa", "sp_defense": "spd", "speed": "spe"}
+    out = {}
+    for kind, entries in official.items():
+        out[kind] = []
+        for e in entries:
+            x = dex.get(toid(e["species"])) or {}
+            if not x.get("baseStats"):
+                continue
+            ab = x.get("abilities") or {}
+            d = {"base_stats": {sp.TO_STAT[k]: v for k, v in x["baseStats"].items()}, "types": x.get("types") or [],
+                 "abilities": {"primary": ab.get("0"), "secondary": ab.get("1"), "hidden": ab.get("H")}}
+            learn = {m: 0 for m in learnable(e["species"])}
+            if not learn:
+                continue
+            r = sp.predict_one(e["sid"], d, kind, model["kinds"][kind], model, ref["moves"], learn, items, bool(x.get("evos")))
+            sets = [{"moves": st["moves"], "item": st["item"], "ability": st["ability"] or ab.get("0", ""), "nature": st["nature"], "role": st["role"],
+                     "evs": {key[k]: v for k, v in st["evs"].items()}, "ivs": {key[k]: v for k, v in (st.get("ivs") or {}).items()},
+                     "chance": st["chance"]} for st in r["sets"] if len(st["moves"]) == 4]
+            if sets:
+                out[kind].append(dict(e, sets=sets))
+    return out
 
 
 def main():
@@ -106,6 +140,8 @@ def main():
                     if len(e["sets"]) < 3:
                         e["sets"].append(c)
     official = {k: list(v.values()) for k, v in pools.items()}
+    if "--machine" in sys.argv:
+        official = machine_sets(official, ref, dex, learnable)
     (out_dir / "pools_official.json").write_text(json.dumps(official, ensure_ascii=False, indent=1), encoding="utf-8")
     mine = json.loads((out_dir / "pools.json").read_text(encoding="utf-8"))
     both = {k: mine[k] + official[k] for k in ("singles", "doubles")}

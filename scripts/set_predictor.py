@@ -548,7 +548,16 @@ def sigmoid(z):
 # never suggested: banned in Smogon's and the official rules (evasion, one-hit KO moves)
 NEVER = {"Double Team", "Minimize", "Fissure", "Sheer Cold", "Horn Drill", "Guillotine",
          "Steel Beam", "Mind Blown", "Chloroblast",        # (these three cost half its HP: never in a suggested set)
-         "Last Resort", "Belch", "Dream Eater", "Snore"}  # (and these only work in special situations)
+         "Last Resort", "Belch", "Dream Eater", "Snore",  # (and these only work in special situations)
+         "Synchronoise", "Fling", "Natural Gift", "Spit Up", "Swallow", "Stockpile"}   # (1 Dec: hits only its own types / needs a setup)
+# 1 Dec 2026 (Arvind: "den tier listen kan ikke stemme"): the sets decided the battle test, and some were not sets anyone
+# would play (Raymon: Will-O-Wisp / Stun Spore / Spore / Self-Destruct; Octopearl: Recover / Mirror Coat / Hypnosis /
+# Thunder Wave). Rules since then: moves that faint the user never; counter moves do not count as attacks; at most one move
+# that puts a status on the foe and one that heals; Rest only for walls with nothing better, and then with Sleep Talk;
+# walls at most two status moves, so two real attacks.
+COUNTER = {"Counter", "Mirror Coat", "Metal Burst", "Comeuppance", "Bide"}
+HEAL_MOVES = {"Rest", "Wish", "Strength Sap", "Pain Split", "Roost", "Recover", "Slack Off", "Soft-Boiled", "Milk Drink", "Synthesis",
+              "Moonlight", "Morning Sun", "Shore Up", "Heal Order", "Lunar Blessing", "Jungle Healing"}
 ATTACKERS = ("fast_physical", "fast_special", "bulky_physical", "bulky_special")
 WALLS = ("physical_wall", "special_wall", "fast_support")
 WEATHER_ROCK = {"Damp Rock": "RainDance", "Heat Rock": "sunnyday", "Smooth Rock": "Sandstorm", "Icy Rock": "hail"}
@@ -613,7 +622,7 @@ def predict_one(sid, d, kind, K, model, mvref, learn, items, nfe):
     scores = {}
     for mv in learn:
         info = info_of(mv)
-        if not info.get("type") or mv in NEVER:
+        if not info.get("type") or mv in NEVER or info.get("self_ko"):
             continue
         x = (np.array(move_vec(info, mv, mon, cover)) - mu) / sd
         scores[mv] = sigmoid(float(x @ b) + K["move_bias"].get(mv, 0.0))
@@ -698,7 +707,11 @@ def predict_one(sid, d, kind, K, model, mvref, learn, items, nfe):
             strong = [m for m in stab if (info_of(m).get("power") or 0) >= 70]
             if strong or stab:
                 chosen.append(max((strong or stab)[:3], key=strength))
-        max_status = 1 if role in ATTACKERS or role in TRICK_ROOM else 3
+        max_status = 1 if role in ATTACKERS or role in TRICK_ROOM else 2
+        is_att = lambda m: info_of(m).get("category") in ("Physical", "Special") and m not in COUNTER
+        inflicts = lambda m: info_of(m).get("status") in ("par", "brn", "slp", "tox", "psn") or m == "Yawn"
+        heals = lambda m: m in HEAL_MOVES or bool(info_of(m).get("heal") and info_of(m).get("category") == "Status")
+        other_heal = any(heals(m) and m != "Rest" for m in adj if adj[m] > 0)
         if role in TRICK_ROOM and "Trick Room" in adj:      # sets its own Trick Room
             chosen.append("Trick Room")
         for mv in ranked:
@@ -708,7 +721,13 @@ def predict_one(sid, d, kind, K, model, mvref, learn, items, nfe):
                 continue
             info = info_of(mv)
             c = info.get("category")
-            if c in ("Physical", "Special"):
+            if inflicts(mv) and any(inflicts(o) for o in chosen) or heals(mv) and any(heals(o) for o in chosen):
+                continue
+            if mv == "Rest" and (role in ATTACKERS or role in TRICK_ROOM or other_heal or "Sleep Talk" not in adj or len(chosen) > 2):
+                continue
+            if mv == "Sleep Talk" and "Rest" not in chosen:
+                continue
+            if is_att(mv):
                 prio = (info.get("priority") or 0) > 0 and mv != "Fake Out"
                 same = lambda o: info_of(o).get("type") == info.get("type") and (role in WALLS or info_of(o).get("category") == c)
                 if prio and any((info_of(o).get("priority") or 0) > 0 and o != "Fake Out" for o in chosen):
@@ -722,6 +741,8 @@ def predict_one(sid, d, kind, K, model, mvref, learn, items, nfe):
                         or (guard(info) and any(guard(info_of(o)) for o in status)):
                     continue
             chosen.append(mv)
+            if mv == "Rest" and len(chosen) < 4:                 # Rest comes with Sleep Talk
+                chosen.append("Sleep Talk")
         if cat:              # an attacker has at least two attacks of its own side
             while sum(1 for m in chosen if info_of(m).get("category") == cat) < 2:
                 spare = [m for m in ranked if m not in chosen and info_of(m).get("category") == cat and main_ok(m)
@@ -730,11 +751,27 @@ def predict_one(sid, d, kind, K, model, mvref, learn, items, nfe):
                 if not spare or not out_:
                     break
                 chosen[chosen.index(out_[0])] = spare[0]
-        attacks = [m for m in chosen if info_of(m).get("category") in ("Physical", "Special")]
-        if not attacks:
-            att = next((m for m in ranked if info_of(m).get("category") in ("Physical", "Special")), None)
-            if att:
-                chosen[-1:] = [att]
+        # every set has real attacks: walls two (different types, the better side first), attackers at least one
+        need = 2 if role in WALLS else 1
+        while sum(1 for m in chosen if is_att(m)) < need:
+            spare = [m for m in ranked if m not in chosen and is_att(m) and adj[m] > 0 and min(info_of(m).get("accuracy") or 100, 100) >= 70
+                     and not any(is_att(o) and info_of(o).get("type") == info_of(m).get("type") for o in chosen)]
+            out_ = [m for m in reversed(chosen) if not is_att(m) and not heals(m) and m != "Sleep Talk"] or \
+                   [m for m in reversed(chosen) if not is_att(m) and m not in ("Rest", "Sleep Talk")]
+            if not spare:
+                break
+            if len(chosen) < 4:
+                chosen.append(spare[0])
+            elif out_:
+                chosen[chosen.index(out_[0])] = spare[0]
+            else:
+                break
+        # a small movepool: fill the empty slots with what is left (the caps above give way, Rest still needs Sleep Talk)
+        for mv in ranked:
+            if len(chosen) >= 4:
+                break
+            if mv not in chosen and adj[mv] > 0 and mv not in ("Rest", "Sleep Talk"):
+                chosen.append(mv)
         return chosen
 
     def pick_item(moves, role):

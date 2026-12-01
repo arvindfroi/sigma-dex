@@ -325,6 +325,16 @@ moved the result only 0.7 points, so Focus Sash's lead is mostly the simple bot 
 teams. So the sets no longer take the battle test's winners (`APPLY_BATTLE_TEST = False` in set_predictor.py): the website
 only shows it, as a guide. The test was run again with the fixed bot and with Frost Absorb and Climate change (export4).
 
+**Why the tier list looked wrong (1 Dec, Arvind: "den tier listen kan ikke stemme? Det ser feil ut på øyekast")**: two
+causes. (1) The official Pokemon played Smogon's hand-made expert sets, ours played the set builder's sets, and our tiers
+are read off the official ones - so ours were compared with experts. Since round 8 `sim_official.py --machine` gives the
+official Pokemon sets from the same builder. (2) Some built sets were not playable (Raymon: Will-O-Wisp / Stun Spore /
+Spore / Self-Destruct; Octopearl: Recover / Mirror Coat / Hypnosis / Thunder Wave; Oraclaw: Synchronoise; Rest without
+Sleep Talk). New set rules in set_predictor.py: no moves that faint the user, no Synchronoise / Fling / Natural Gift /
+Stockpile moves, counter moves are not attacks, one status-giving move, one healing move, Rest only with Sleep Talk on a
+wall with no other recovery, walls two status moves at most (so two real attacks). Sets breaking these went from 20 to 2
+(the 2 are Pokemon whose movepool has no more moves, like Raymon's 6 level-up moves and no TMs).
+
 Our trainers' to-do list sits next to **Welcome back** (with a name in NAME): for each trainer you
 claimed, NPC you made and Pokemon you designed, the steps still open (name, battle sprite, map figure,
 VS picture, back + throw, story team; type, stats, ability, moves, the four DS sprites). A tap opens it.
