@@ -49,21 +49,31 @@ NAME_BANK, DESC_BANK = 711, 712
 CC = ["arm-none-eabi-gcc", "-mthumb", "-mcpu=arm946e-s", "-Os", "-ffreestanding", "-fno-builtin", "-nostdlib",
       "-fno-pic", "-fno-common", "-Wall", "-Wextra", "-Werror", "-c"]
 
-# Donor abilities (Origin's ids): WATER_ABSORB 11, BEAST_BOOST 224, LEVITATE 26, SUPER_LUCK 105, CLEAR_BODY 29,
-# MULTISCALE 136, PURIFYING_SALT 272 (events 127/128/137 = can't get a status, 117 = Ghost damage halved: left out).
+# An ability = (pairs, own add function or None, flags copied from this Origin ability, description).
+# A pair source is (Origin ability id, (its events...)) = reuse that ability's handlers, or ("c", event, symbol) = our
+# handler in abilities.c, or ("at", event, address) = one Origin handler by address.
+# Donors (Origin ids): WATER_ABSORB 11, ICE_BODY 115, THICK_FAT 47, PUNK_ROCK 244, IMMUNITY 17, STORM_DRAIN 114,
+# MOTOR_DRIVE 78, BEAST_BOOST 224, LEVITATE 26, SUPER_LUCK 105, CLEAR_BODY 29, MULTISCALE 136, PURIFYING_SALT 272
+# (events 127/128/137 = can't get a status; its 117 = Ghost damage halved is left out).
 STATUS_BLOCK = (272, (127, 128, 137))
+LEVITATE = (26, (78, 76, 21, 25))
+DRAW_IN = (114, (160, 66))           # Storm Drain's redirection checks that do not depend on the type
 RECIPES = {
-    # id: (pairs from donors [(donor id, (events...)) ...], own code symbol or None, flags copied from donor id, description)
-    328: ([(11, (88,)), (224, (196,))], None, 11,
-          "Water moves heal it.{NEWLINE}A KO ups its highest stat."),
-    329: ([(26, (78, 76, 21, 25)), (105, (111,))], None, 26,
-          "Immune to Ground moves.{NEWLINE}Ups its critical-hit ratio."),
-    330: ([(29, (170, 169)), STATUS_BLOCK], None, 29,
-          "Stats can't be lowered.{NEWLINE}Can't get a status problem."),
-    331: ([(136, (109,)), STATUS_BLOCK], None, 136,
-          "Half damage at full HP.{NEWLINE}Can't get a status problem."),
-    332: ([], "cc_add", 2,
-          "Turns rain into sun and{NEWLINE}sun into rain on entering."),
+    328: ([(11, (88,)), (224, (196,))], None, 11, "Water moves heal it.{NEWLINE}A KO ups its highest stat."),
+    329: ([LEVITATE, (105, (111,))], None, 26, "Immune to Ground moves.{NEWLINE}Ups its critical-hit ratio."),
+    330: ([(29, (170, 169)), STATUS_BLOCK], None, 29, "Stats can't be lowered.{NEWLINE}Can't get a status problem."),
+    331: ([(136, (109,)), STATUS_BLOCK], None, 136, "Half damage at full HP.{NEWLINE}Can't get a status problem."),
+    332: ([], "cc_add", 2, "Turns rain into sun and{NEWLINE}sun into rain on entering."),
+    333: ([(17, (127, 128, 31, 10, 3)), DRAW_IN, ("c", 159, "sg_radiation_159"), ("c", 88, "sg_radiation_88")], None, 114,
+          "Draws in Poison moves to{NEWLINE}heal; can't be poisoned."),
+    334: ([("c", 117, "sg_fossil_117")], None, 47, "Halves damage from{NEWLINE}Ghost and Dark moves."),
+    335: ([("c", 20, "sg_ore_body_20")], None, 115, "Heals a little each turn{NEWLINE}in a sandstorm."),
+    336: ([("c", 113, "sg_subwoofer_113")], None, 244, "Doubles the power of{NEWLINE}sound-based moves."),
+    339: ([DRAW_IN, ("c", 159, "sg_wind_159"), ("c", 88, "sg_wind_88")], None, 114,
+          "Draws in Flying moves{NEWLINE}to raise its Speed."),
+    340: ([LEVITATE, ("c", 88, "sg_aurora_88")], None, 26, "Ice moves up its Speed{NEWLINE}instead. It levitates."),
+    341: ([LEVITATE, ("c", 88, "sg_rocket_88")], None, 26, "Fire moves up its Speed{NEWLINE}instead. It levitates."),
+    342: ([("c", 88, "sg_frost_absorb_88")], None, 11, "Restores HP if hit by an{NEWLINE}Ice-type move."),
 }
 FILLER_327 = "-"        # Origin's ability 327 has code and a description but no name line
 
@@ -99,16 +109,23 @@ def build_code(ov, ids):
             continue
         donors, own, flag_from, _ = r
         pairs = []
-        for donor, events in donors:
-            have = donor_pairs(ov, donor)
-            for ev in events:
-                assert ev in have, "ability %d: donor %d has no event %d (has %s)" % (aid, donor, ev, sorted(have))
-                pairs.append((ev, have[ev]))
+        for src in donors:
+            if src[0] == "c":
+                c.append("extern void %s(void);" % src[2])
+                pairs.append("{%d, (unsigned int)%s}" % (src[1], src[2]))
+            elif src[0] == "at":
+                pairs.append("{%d, 0x%08X}" % (src[1], src[2]))
+            else:
+                donor, events = src
+                have = donor_pairs(ov, donor)
+                for ev in events:
+                    assert ev in have, "ability %d: donor %d has no event %d (has %s)" % (aid, donor, ev, sorted(have))
+                    pairs.append("{%d, 0x%08X}" % (ev, have[ev]))
         if own:
             c.append("extern const Pair *%s(unsigned int *n);" % own)
             entries.append("(unsigned int)%s" % own)
         else:
-            c.append("static const Pair p%d[] = {%s};" % (aid, ", ".join("{%d, 0x%08X}" % p for p in pairs)))
+            c.append("static const Pair p%d[] = {%s};" % (aid, ", ".join(pairs)))
             c.append("const Pair *sg_add_%d(unsigned int *n) { *n = %d; return p%d; }" % (aid, len(pairs), aid))
             entries.append("(unsigned int)sg_add_%d" % aid)
         flag_rows.append("0x%02X, 0x%02X" % (flags[2 * flag_from], flags[2 * flag_from + 1]))
@@ -217,7 +234,8 @@ def main(src, out, test_trainer=False):
         print("  ability %d %-18s in game: %-12s %s" % (aid, meta["name"], meta.get("short") or meta["name"], RECIPES[aid][3].replace("{NEWLINE}", " / ")))
 
     if test_trainer:
-        make_test_trainer(rom, int(test_trainer) if str(test_trainer).isdigit() else 328)
+        move = next((int(a.split("=")[1]) for a in sys.argv if a.startswith("--test-move=")), 33)
+        make_test_trainer(rom, int(test_trainer) if str(test_trainer).isdigit() else 328, move)
     check(rom, syms, ids)
     Path(out).write_bytes(rom.save())
     Path(str(out) + ".symbols.json").write_text(json.dumps({k: v for k, v in syms.items() if k.startswith(("sg_", "cc_"))}, indent=1))
@@ -227,7 +245,7 @@ def main(src, out, test_trainer=False):
 TEST_TRAINER = 497          # the lab rival; its record has moves (28-byte party entries)
 
 
-def make_test_trainer(rom, ability=328):
+def make_test_trainer(rom, ability=328, move=33):
     """Test build only: trainer 497 (the lab rival, 28-byte party records with moves) = Lv 3 Squirtle with `ability` and
     only Tackle. (A Pokemon that already exists keeps the ability it was made with: changing Pikachu's species data did
     not change the test save's Pikachu, so the ability goes on the trainer's Pokemon, made fresh for every battle.)"""
@@ -239,11 +257,11 @@ def make_test_trainer(rom, ability=328):
     heads.files[TEST_TRAINER] = bytes(h)
     mon = bytearray(party.files[TEST_TRAINER][:28])
     struct.pack_into("<HHHH", mon, 4, ability, 3, 7, 0)
-    struct.pack_into("<4H", mon, 12, 33, 0, 0, 0)
+    struct.pack_into("<4H", mon, 12, move, 0, 0, 0)
     party.files[TEST_TRAINER] = bytes(mon)
     rom.setFileByName("a/0/5/5", heads.save())
     rom.setFileByName("a/0/5/6", party.save())
-    print("  test: trainer %d = Lv 3 Squirtle with ability %d and Tackle" % (TEST_TRAINER, ability))
+    print("  test: trainer %d = Lv 3 Squirtle with ability %d and move %d" % (TEST_TRAINER, ability, move))
 
 
 if __name__ == "__main__":

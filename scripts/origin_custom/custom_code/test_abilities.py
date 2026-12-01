@@ -19,12 +19,23 @@ from savetool import Save, image, PARTY  # noqa: E402
 
 SRC = Path.home() / "sigma-origin/saves/pallet_start_rc8_ai_all.dsv"
 TACKLE, WATER_GUN = 33, 55
-# the lead's moves per ability under test (slot 0 is used first; the copy then uses each other slot once, the last one until the end)
-MOVES = {328: [WATER_GUN, TACKLE],          # Sea Ghost Emperor: Water absorbed; the KO of the lead raises its best stat
-         329: [189, TACKLE],                # Stealth Chopper: Mud-Slap (Ground) does nothing
-         330: [45, 86, TACKLE],             # Crystal Body: Growl lowers nothing, Thunder Wave paralyses nobody
-         331: [86, TACKLE],                 # Egg Armor: Thunder Wave paralyses nobody
-         332: [TACKLE]}
+# the lead's moves per ability under test, and which move slot each turn uses (the last one repeats). Turn 1 is the
+# 2-HP lead (the foe's Tackle knocks it out), then the full-HP copy.
+TESTS = {
+    328: ([WATER_GUN, TACKLE], [0, 1]),          # Sea Ghost Emperor: Water absorbed; the KO of the lead raises its best stat
+    329: ([189, TACKLE], [0, 1]),                # Stealth Chopper: Mud-Slap (Ground) does nothing
+    330: ([45, 86, TACKLE], [0, 1, 2]),          # Crystal Body: Growl lowers nothing, Thunder Wave paralyses nobody
+    331: ([86, TACKLE], [0, 1]),                 # Egg Armor: Thunder Wave paralyses nobody
+    332: ([TACKLE], [0]),
+    333: ([40, 92, TACKLE], [0, 1, 2]),          # Radiation Eater: Poison Sting absorbed, Toxic does nothing
+    334: ([122, TACKLE], [0, 0, 1]),             # Fossil Armor: Lick (Ghost) for half damage
+    335: ([TACKLE, 201], [0, 1, 0]),             # Ore Body: Tackle, then Sandstorm: it heals at the end of the turn
+    339: ([16, TACKLE], [0, 0, 1]),              # Wind Master: Gust: Speed up, no damage
+    340: ([181, 189, TACKLE], [0, 1, 2]),        # Aurora Dancer: Powder Snow: Speed up; Mud-Slap: nothing (levitates)
+    341: ([52, TACKLE], [0, 0, 1]),              # Rocket Science: Ember: Speed up, no damage
+    342: ([181, TACKLE], [0, 0, 1]),             # Frost Absorb: Powder Snow absorbed
+    336: ([TACKLE], [0]),                        # Subwoofer: the foe's Hyper Voice (build with --test-move=304) at x2
+}
 
 
 def prep(out, moves):
@@ -58,7 +69,7 @@ def text_shots(h, shots, until, max_frames=4000):
 
 def main(rom, out, ability):
     out.mkdir(parents=True, exist_ok=True)
-    moves = MOVES[ability]
+    moves, plan = TESTS[int(sys.argv[4]) if len(sys.argv) > 4 else ability]      # 4th argument: use another ability's plan (a control run)
     sav = prep(out, moves)
     h = E.Harness(str(rom), str(sav), out=str(out), verbose=False)
     shots = []
@@ -70,7 +81,7 @@ def main(rom, out, ability):
         h.trainer_battle(497)
         print("battle start:", text_shots(h, shots, lambda h: h.on_screen("battle_menu")))
         try:
-            r = h.battle_turn(0, shots=shots)          # Water Gun into the ability; the foe's Tackle knocks the lead out
+            r = h.battle_turn(plan[0], shots=shots)    # the first test move; the foe's Tackle knocks the lead out
         except RuntimeError as e:
             r = str(e)
         print("turn 1 (slot 0):", r)
@@ -81,7 +92,7 @@ def main(rom, out, ability):
             h.touch(128, 88, frames=10, after=60)
             text_shots(h, shots, lambda h: h.on_screen("battle_menu"), 3000)
         for turn in range(2, 14):
-            slot = min(turn - 1, len(moves) - 1)
+            slot = plan[min(turn - 1, len(plan) - 1)]
             try:
                 r = h.battle_turn(slot, shots=shots)
             except RuntimeError as e:

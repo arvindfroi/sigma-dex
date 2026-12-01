@@ -2,7 +2,9 @@
 
 **Progress (1 Dec 2026):** M0 done for abilities (relocated ability + flag tables, new ids from 328, names and
 descriptions) and M1/M2 done: Sea Ghost Emperor, Stealth Chopper, Crystal Body, Egg Armor and Climate change work in a
-battle in the emulator. Code and results: `scripts/origin_custom/custom_code/` (README there). Ids: `data/engine/custom_ids.yaml`.
+battle in the emulator; later the same day M3 too (Radiation Eater, Fossil Armor, Ore Body, Subwoofer, Wind Master,
+Aurora Dancer, Rocket Science, Frost Absorb: 13 of 32 in all). Code and results: `scripts/origin_custom/custom_code/`
+(README there). Ids: `data/engine/custom_ids.yaml`.
 Scope (Arvind, 1 Dec): only abilities and moves with a description that are on a Pokemon: 32 abilities, 18 moves.
 Next: M3 (the small constant clones), then the moves (M4).
 

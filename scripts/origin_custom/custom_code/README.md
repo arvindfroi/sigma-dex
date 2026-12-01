@@ -21,6 +21,21 @@ descriptions (bank 712). Every patched place is checked first.
 | 330 | Crystal Body | Clear Body + Purifying Salt's status block | Growl: "stats can't be lowered!"; Thunder Wave: no effect |
 | 331 | Egg Armor | Multiscale + Purifying Salt's status block | Thunder Wave: no effect (half damage at full HP not measured) |
 | 332 | Climate change | own Thumb code (`climate_change.s`, the October Weather Switch test) | Vulpix enters: banner + "It started to rain!" |
+| 333 | Radiation Eater | Immunity + Storm Drain's redirection + our Poison absorb (`abilities.c`) | Poison Sting and Toxic: "It doesn't seem to affect" |
+| 334 | Fossil Armor | Thick Fat for Ghost and Dark (`abilities.c`) | Lick: 7 and 6 px of HP bar vs 13 and 13 without it (half) |
+| 335 | Ore Body | Ice Body's weather heal with sand (`abilities.c`) | in sand: HP bar 38 -> 42 and 22 -> 26 at turn ends, no sand damage |
+| 336 | Subwoofer | Punk Rock at x2 (`abilities.c`) | Hyper Voice: 24 px vs 16 px without it (more; exact x2 hard to read at Lv 3) |
+| 339 | Wind Master | Storm Drain's redirection + Motor Drive for Flying (`abilities.c`) | Gust: "Speed rose!", no damage |
+| 340 | Aurora Dancer | Levitate + Motor Drive for Ice (`abilities.c`) | Powder Snow: "Speed rose!"; Mud-Slap: no effect |
+| 341 | Rocket Science | Levitate + Motor Drive for Fire (`abilities.c`) | Ember: "Speed rose!" (twice) |
+| 342 | Frost Absorb | Water Absorb for Ice (`abilities.c`) | Powder Snow: "It doesn't seem to affect" |
+
+Still to do (32 in all): Sloth Combat, Heckler, Cold-hearted, Leaf Mane, Arctic Swimmer, Spinner, Better Late, Channeling,
+Drunken Rage, Punchable Face, Lullaby, Pickle Armor, Toxic Voice, Scarlet Rot, Enticing Lure, Heavenly Pact, Second
+Amendment, Fog Of War, Catch Master; and the 18 moves.
+
+Ore Body also keeps the holder out of sand damage (Ice Body's heal routine does that in hail); the group's text only
+says it heals. Frost Absorb follows its description (Ice); its effect text says Water, which looks like a copy slip.
 
 Learned: a Pokemon that already exists keeps the ability it was made with (changing Pikachu's species data did not
 change the test save's Pikachu), so the tests put the ability on a trainer's Pokemon, made fresh each battle. Our own
