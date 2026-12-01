@@ -8520,7 +8520,7 @@ function npcSection(test, withCreate) {
 // next to the official Pokemon; "for its stats" is how much stronger or weaker it plays than its base stat total says.
 let BATTLE = null, battleKind = remember.get("battle-kind") === "doubles" ? "doubles" : "singles", battleAll = remember.get("battle-all") === "1", battleMode = remember.get("battle-mode") || "";
 const TIER_LOOK = {Ubers: "#b0405a", OU: "#6f55c4", UU: "#3f6fcc", RU: "#2f8a7a", NU: "#5f8a2f", "Below NU": "#8a8076",
-  Top: "#b0405a", Strong: "#6f55c4", Fair: "#3f6fcc", Weak: "#8a8076"};
+  Top: "#b0405a", Strong: "#6f55c4", Good: "#3f6fcc", Fair: "#2f8a7a", Weak: "#8a8076"};
 const TIER_SAY = {Ubers: "plays like the strongest official Pokémon (Smogon's Ubers)", OU: "plays like Smogon's OU, the main competitive tier",
   UU: "plays like Smogon's UU", RU: "plays like Smogon's RU", NU: "plays like Smogon's NU", "Below NU": "weaker than most NU Pokémon",
   Top: "stronger than three in four official doubles picks", Strong: "stronger than half the official doubles picks", Fair: "in the lower half of the official doubles picks",
@@ -8677,7 +8677,7 @@ function battleBox() {
     const mons = (byTier[tr.tier] || []).sort((a, b) => (b.use || 0) - (a.use || 0) || b.s - a.s);
     const odd = tr.tier === topTier ? mons.filter(m => !legs.has(m.sid)).length : 0;
     return h("div", {class: "tierrow", style: "--tier:" + (TIER_LOOK[tr.tier] || "var(--pri)")},
-      h("div", {class: "tiername", title: TIER_SAY[tr.tier] || ""}, h("b", {}, tr.tier), h("span", {}, mons.length + " of ours")),
+      h("div", {class: "tiername", title: tr.say || TIER_SAY[tr.tier] || ""}, h("b", {}, tr.tier), h("span", {}, mons.length + " of ours")),
       h("div", {class: "tiermons"}, mons.length ? mons.map(m => tr.tier === topTier
           ? chip(m, legs.has(m.sid) ? h("span", {class: "legmark", title: "Legendary or mythical: it is meant to be up here"}, "★") : h("span", {class: "oddmark", title: "Not legendary, but plays at the level of the strongest official Pokémon"}, "!"))
           : chip(m)) : h("span", {class: "sub"}, "none of ours"),
@@ -8688,7 +8688,9 @@ function battleBox() {
     ? "Like Smogon makes its tiers: the team-building bot builds the teams that win most (" + M.searches + " searches, every battle played by the AI) from all of ours and " + K.official_n +
       " official Pokémon. Whoever is in at least " + Math.round(1000 * M.share) / 10 + " % of the best teams is the top tier; then those are banned and the bot builds again for the next tier, and so on. Tap one to open it."
     : K.battles.toLocaleString() + " simulated " + battleKind + " battles between random teams of our " + live.length + " Pokémon and " + K.official_n +
-      " official ones with Smogon's sets, in Origin's rules (" + (battleKind === "doubles" ? "level 50" : "level 100") + "). Each of ours lands in the tier of the official Pokémon that did as well. Tap one to open it; point at it for its numbers.";
+      " official ones, all with sets from the same set builder, in Origin's rules (" + (battleKind === "doubles" ? "level 50" : "level 100") + "). " +
+      (battleKind === "singles" ? "Ubers = plays like the strongest official Pokémon. Below that the battles cannot tell Smogon's OU, UU, RU and NU apart (their official Pokémon play almost the same), so the rest is in quarters of the official ones: Strong, Good, Fair, Weak. "
+        : "Each band is a quarter of the official doubles Pokémon. ") + "Tap one to open it; point at it for its numbers.";
   const withStats = live.filter(m => m.fs !== null);
   const strong = withStats.slice().sort((a, b) => b.fs - a.fs).slice(0, 8), weak = withStats.slice().sort((a, b) => a.fs - b.fs).slice(0, 8);
   const top = Math.max(0.01, ...withStats.map(m => Math.abs(m.fs)));

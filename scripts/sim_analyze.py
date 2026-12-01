@@ -202,6 +202,10 @@ def main():
 
 
 SINGLES_TIERS = ["Ubers", "OU", "UU", "RU", "NU"]
+SINGLES_BANDS = [("Strong", 75, "stronger than three in four of the other official Pokémon (OU to NU)"),
+                 ("Good", 50, "stronger than half of the other official Pokémon"),
+                 ("Fair", 25, "in the lower half of the other official Pokémon"),
+                 ("Weak", 0, "weaker than three in four of the other official Pokémon")]
 DOUBLES_BANDS = [("Top", 75), ("Strong", 50), ("Fair", 25), ("Weak", 0)]
 
 
@@ -210,12 +214,15 @@ def tier_lines(kind, t, info):
     off = [x for x in t if x["sid"].startswith("off:")]
     tiers = []
     if kind == "singles" and info.get("tier_mean"):
-        means = [(k, info["tier_mean"][k]) for k in SINGLES_TIERS if k in info["tier_mean"]]
-        cuts = [(means[i][0], (means[i][1] + means[i + 1][1]) / 2) for i in range(len(means) - 1)]
-        nu = sorted(x["strength"] for x in off if TIERS_BY_KIND.get(kind, {}).get(x["sid"]) == means[-1][0])
-        cuts.append((means[-1][0], float(np.percentile(nu, 25)) if nu else -9))
-        cuts.append(("Below NU", -99))
-        tiers = [{"tier": name, "from": round(lo, 3)} for name, lo in cuts]
+        # 1 Dec 2026 (Arvind: "den tier listen kan ikke stemme"): only the Ubers line is clear in these battles; the official
+        # OU, UU, RU and NU Pokemon play within ~0.1 of each other (round 8: +0.10, +0.05, +0.03, -0.02), so lines between
+        # them were noise. Below Ubers: quarters of the official non-Ubers Pokemon, like doubles' bands.
+        m = info["tier_mean"]
+        uber = (m["Ubers"] + m["OU"]) / 2 if "Ubers" in m and "OU" in m else 0.2
+        rest = [x["strength"] for x in off if x["strength"] < uber]
+        tiers = [{"tier": "Ubers", "from": round(uber, 3), "say": "plays like the strongest official Pokémon (Smogon's Ubers)"}]
+        for name, q, say in SINGLES_BANDS:
+            tiers.append({"tier": name, "from": round(float(np.percentile(rest, q)), 3) if q else -99, "say": say})
     else:
         v = [x["strength"] for x in off]
         tiers = [{"tier": name, "from": round(float(np.percentile(v, q)), 3) if q else -99} for name, q in DOUBLES_BANDS]
@@ -229,9 +236,9 @@ def tier_lines(kind, t, info):
 
 def site_data(result, args):
     """site/battle_balance.json for the website's Balance page: a tier for each of ours, read off the official Pokemon in the
-    same battles. Singles: Smogon's tiers (the line between two tiers is halfway between their official averages; below the
-    NU Pokemon's lowest quarter = "Below NU"). Doubles has no tier ladder, so bands by the official doubles Pokemon's
-    quarters (Top = stronger than three in four of them)."""
+    same battles. Singles: Ubers (halfway between the official Ubers and OU averages), then quarters of the other official
+    Pokemon (Strong, Good, Fair, Weak), since OU/UU/RU/NU are too close together in these battles to draw lines between.
+    Doubles has no tier ladder, so bands by the official doubles Pokemon's quarters (Top = stronger than three in four)."""
     import datetime
     out = {"generated": datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d"), "ai": args.ai or "", "kinds": {}}
     bots = {}
@@ -261,6 +268,16 @@ def site_data(result, args):
         out["kinds"][kind] = {"check_ai": args.check_ai if kind in check else None, "battles": info["battles"], "per_100_bst": round(info["per_100_bst"], 3), "tier_rho": info.get("tier_rho"),
                               "official_n": len(off), "tiers": tiers, "mons": mons,
                               "bot": [{"sid": p["sid"], "share": p["share"]} for p in (bot or {}).get("picks", [])[:16]] if bot else []}
+    # keep what other scripts added (synergy, pairs, the strong-team tiers) and the kinds not in these battles
+    try:
+        old = json.load(open(args.site, encoding="utf-8"))
+    except (OSError, ValueError):
+        old = {"kinds": {}}
+    for kind, k in out["kinds"].items():
+        keep = {key: v for key, v in (old.get("kinds", {}).get(kind) or {}).items() if key not in k}
+        out["kinds"][kind] = {**keep, **k}
+    for kind, k in (old.get("kinds") or {}).items():
+        out["kinds"].setdefault(kind, k)
     with open(args.site, "w", encoding="utf-8") as f:
         json.dump(out, f, ensure_ascii=False, separators=(",", ":"))
     print("site data ->", args.site)
