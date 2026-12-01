@@ -1,6 +1,6 @@
 [package]
 name = "sigma_ds"
-version = "0.4.0"
+version = "0.4.1"
 edition = "2021"
 description = "Plays the game's own DS music instruments, recognises our game songs and gives every track its sound"
 publish = false

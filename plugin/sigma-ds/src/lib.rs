@@ -49,6 +49,10 @@ pub struct SigmaDs {
     /// samples of notes coming while the DAW's position stood still (half a second of that = no position from the DAW)
     still_notes: i64,
     was_daw_playing: bool,
+    /// the knobs' last values (volume, pan + 64, expression, vibrato, bend 0..16383); i32::MIN = not looked at yet
+    knob_last: [i32; 5],
+    /// the last value recorded per controller (by CC number; 128 = pitch bend), so only changes are recorded
+    ctl_rec: [i32; 129],
     /// the plugin's own clock: the shared clock (in samples) when this instance first needed it
     clock_base: Option<i64>,
     /// when the last ID note came (samples), and when notes were first held back
@@ -135,6 +139,21 @@ fn release(engine: &mut engine::Engine, route: Route, note: u8, channel: u8, son
     }
 }
 
+/// Records a controller (0-127 = its CC number) or the pitch bend (128) when its value changed. The bend range's RPN
+/// parts (101, 100) are always recorded: they only mean something in order with the data entry (6) after them.
+fn record_control(h: &Handle, last: &mut [i32; 129], beat: f64, cc: u8, value: u32) {
+    let slot = cc.min(128) as usize;
+    if last[slot] == value as i32 && cc != 101 && cc != 100 {
+        return;
+    }
+    last[slot] = value as i32;
+    if cc == 128 {
+        shared::record_ctl(h, beat, 2, 0, value);
+    } else {
+        shared::record_ctl(h, beat, 1, cc, value);
+    }
+}
+
 /// What this instance plays for a note.
 #[derive(Clone, Copy)]
 enum Route {
@@ -187,6 +206,19 @@ struct SigmaParams {
     saved: Arc<parking_lot::RwLock<Saved>>,
     #[id = "gain"]
     gain: FloatParam,
+    /// The game's own controls for this track, as knobs a DAW can automate (FL's channel volume/pan act after the
+    /// plugin and never reach the saved MIDI; Arvind 1 Dec: "volum- og pan-automasjon og pitch bend ... gjør det").
+    /// Untouched, the song's own values play.
+    #[id = "vol"]
+    vol: IntParam,
+    #[id = "pan"]
+    pan: IntParam,
+    #[id = "expr"]
+    expr: IntParam,
+    #[id = "vib"]
+    vib: IntParam,
+    #[id = "bend"]
+    bend: FloatParam,
 }
 
 impl Default for SigmaDs {
@@ -208,6 +240,11 @@ impl Default for SigmaDs {
             .with_unit(" dB")
             .with_value_to_string(formatters::v2s_f32_gain_to_db(1))
             .with_string_to_value(formatters::s2v_f32_gain_to_db()),
+            vol: IntParam::new("Spor-volum", 127, IntRange::Linear { min: 0, max: 127 }),
+            pan: IntParam::new("Panorering", 0, IntRange::Linear { min: -64, max: 63 }),
+            expr: IntParam::new("Uttrykk", 127, IntRange::Linear { min: 0, max: 127 }),
+            vib: IntParam::new("Vibrato", 0, IntRange::Linear { min: 0, max: 127 }),
+            bend: FloatParam::new("Pitch bend", 0.0, FloatRange::Linear { min: -12.0, max: 12.0 }).with_step_size(0.01).with_unit(" halvtoner"),
         });
         SigmaDs {
             handle: shared::register(saved),
@@ -235,6 +272,8 @@ impl Default for SigmaDs {
             notes_until: 0,
             still_notes: 0,
             was_daw_playing: false,
+            knob_last: [i32::MIN; 5],
+            ctl_rec: [i32::MIN; 129],
             clock_base: None,
             id_last: i64::MIN / 2,
             held_at: 0,
@@ -398,6 +437,8 @@ impl Plugin for SigmaDs {
             }
             self.daw_controls = [0; engine::PARTS];
             self.midi_program = [None; 16];
+            self.knob_last = [i32::MIN; 5];
+            self.ctl_rec = [i32::MIN; 129];
             // (an ID still being read: a DAW without a "playing" flag is seen playing a block late)
             if self.samples - self.id_last > (rate * 0.1) as i64 {
                 self.id_len = 0;
@@ -455,6 +496,68 @@ impl Plugin for SigmaDs {
                 }
             }
             _ => engine.seq_volume = 127,
+        }
+        // the knobs: a knob moved (or set in a saved project) is this track's control from then on, and is recorded
+        {
+            let bend14 = (8192.0 + self.params.bend.value() as f64 / 12.0 * 8192.0).round().clamp(0.0, 16383.0) as i32;
+            let now = [self.params.vol.value(), self.params.pan.value() + 64, self.params.expr.value(), self.params.vib.value(), bend14];
+            const DEFAULT: [i32; 5] = [127, 64, 127, 0, 8192];
+            const CC: [u8; 4] = [7, 10, 11, 1];
+            let all_parts = matches!(route, Route::Whole(..) | Route::Free);
+            let beat0 = pos;
+            for k in 0..5 {
+                let v = now[k];
+                if v == self.knob_last[k] {
+                    continue;
+                }
+                let first = self.knob_last[k] == i32::MIN;
+                self.knob_last[k] = v;
+                if first && v == DEFAULT[k] {
+                    continue;
+                }
+                let parts = if all_parts { engine::PARTS } else { 1 };
+                for part in 0..parts {
+                    if k < 4 {
+                        engine.cc(part, CC[k], v as u8);
+                        self.daw_controls[part] |= 1 << control_kind(CC[k]).unwrap_or(0);
+                    } else {
+                        // the knob's bends are in semitones over a range of 12 (set once)
+                        engine.cc(part, 101, 0);
+                        engine.cc(part, 100, 0);
+                        engine.cc(part, 6, 12);
+                        engine.pitch_bend(part, v as f32 / 16383.0);
+                        self.daw_controls[part] |= (1 << 4) | (1 << 5);
+                    }
+                }
+                if let (true, Some(b)) = (playing, beat0) {
+                    if k < 4 {
+                        record_control(&self.handle, &mut self.ctl_rec, b, CC[k], v as u32);
+                    } else {
+                        record_control(&self.handle, &mut self.ctl_rec, b, 101, 0);
+                        record_control(&self.handle, &mut self.ctl_rec, b, 100, 0);
+                        record_control(&self.handle, &mut self.ctl_rec, b, 6, 12);
+                        record_control(&self.handle, &mut self.ctl_rec, b, 128, v as u32);
+                    }
+                }
+            }
+        }
+        // what this track plays with now (the song's own volume/pan/expression curves when the DAW sends none, the
+        // DAW's, or the knobs): recorded when it changes, so the saved MIDI sounds on the website as it does here
+        if let (true, Some(b), Route::Track(..) | Route::Manual(..)) = (playing, pos, route) {
+            // (the first values, found while the ID was read at the very start, belong to the song's start)
+            let b = if self.ctl_rec[7] == i32::MIN && b < 0.25 { 0.0 } else { b };
+            let p = &engine.parts[0];
+            let (vol, pan, expr, depth, bend, range) = (p.volume, p.pan, p.expression, p.mod_depth, p.bend, p.bend_range);
+            record_control(&self.handle, &mut self.ctl_rec, b, 7, vol as u32);
+            record_control(&self.handle, &mut self.ctl_rec, b, 10, pan as u32);
+            record_control(&self.handle, &mut self.ctl_rec, b, 11, expr as u32);
+            record_control(&self.handle, &mut self.ctl_rec, b, 1, depth.clamp(0, 127) as u32);
+            if self.ctl_rec[6] != range {
+                record_control(&self.handle, &mut self.ctl_rec, b, 101, 0);
+                record_control(&self.handle, &mut self.ctl_rec, b, 100, 0);
+                record_control(&self.handle, &mut self.ctl_rec, b, 6, range.clamp(0, 127) as u32);
+            }
+            record_control(&self.handle, &mut self.ctl_rec, b, 128, (8192 + bend * 64).clamp(0, 16383) as u32);
         }
         // more than one MIDI channel: the channels name the song's tracks (the website's MIDI files keep them)
         let by_channel = self.channels.count_ones() >= 2;
@@ -638,6 +741,9 @@ impl Plugin for SigmaDs {
                         }
                         engine.cc(part, cc, v);
                     }
+                    if let (true, Some(p), true) = (playing, pos, matches!(cc, 1 | 6 | 7 | 10 | 11 | 38 | 100 | 101)) {
+                        record_control(&self.handle, &mut self.ctl_rec, p + (time as f64 / rate) * tempo / 60.0, cc, v as u32);
+                    }
                 }
                 NoteEvent::MidiPitchBend { value, channel, .. } => {
                     let part = match route {
@@ -648,6 +754,10 @@ impl Plugin for SigmaDs {
                     if let Some(part) = part {
                         self.daw_controls[part] |= 1 << 4;
                         engine.pitch_bend(part, value);
+                    }
+                    if let (true, Some(p)) = (playing, pos) {
+                        let v = (value as f64 * 16383.0).round().clamp(0.0, 16383.0) as u32;
+                        record_control(&self.handle, &mut self.ctl_rec, p + (time as f64 / rate) * tempo / 60.0, 128, v);
                     }
                 }
                 NoteEvent::MidiProgramChange { program, channel, .. } => self.midi_program[channel as usize & 15] = Some(program as u16),
@@ -858,6 +968,21 @@ impl Plugin for SigmaDs {
                     ui.horizontal(|ui| {
                         ui.label("Volum");
                         ui.add(widgets::ParamSlider::for_param(&params.gain, setter));
+                    });
+                    // the game's own controls for this track: automate these (FL: right-click > Create automation clip),
+                    // not FL's channel volume/pan, which never reach the saved MIDI
+                    egui::CollapsingHeader::new("Spillets kontroller (kan automatiseres, lagres med)").default_open(false).show(ui, |ui| {
+                        for (label, p) in [("Spor-volum", &params.vol), ("Panorering", &params.pan), ("Uttrykk", &params.expr), ("Vibrato", &params.vib)] {
+                            ui.horizontal(|ui| {
+                                ui.label(label);
+                                ui.add(widgets::ParamSlider::for_param(p, setter));
+                            });
+                        }
+                        ui.horizontal(|ui| {
+                            ui.label("Pitch bend");
+                            ui.add(widgets::ParamSlider::for_param(&params.bend, setter));
+                        });
+                        ui.small("Urørt spiller sangens egne verdier. Bruk disse i stedet for DAW-ens volum/pan-knapper: de kommer med i «Lagre MIDI for nettsiden» og i spillet.");
                     });
                     ui.separator();
                     tutorial(ui, conf.is_none());

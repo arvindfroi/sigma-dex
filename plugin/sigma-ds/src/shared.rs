@@ -41,14 +41,16 @@ pub struct Handle {
     pub rec_notes: AtomicUsize,
 }
 
-/// One recorded event: a note-on (vel > 0, with the sound it played: bank << 16 | program) or a note-off (vel 0),
-/// at the song tick (48 per beat, the game's grid).
+/// One recorded event at the song tick (48 per beat, the game's grid): kind 0 = a note-on (vel > 0, with the sound it
+/// played: bank << 16 | program) or a note-off (vel 0); kind 1 = a controller (key = CC number, vel = value: volume,
+/// pan, expression, vibrato, the bend range's RPN); kind 2 = a pitch bend (sound = 0..16383).
 #[derive(Clone, Copy)]
 pub struct Rec {
     pub tick: i32,
     pub key: u8,
     pub vel: u8,
     pub sound: u32,
+    pub kind: u8,
 }
 const REC_CAP: usize = 65536;
 
@@ -56,10 +58,19 @@ const REC_CAP: usize = 65536;
 pub fn record(h: &Handle, beat: f64, key: u8, vel: u8, sound: u32) {
     if let Some(mut r) = h.rec.try_lock() {
         if r.len() < REC_CAP {
-            r.push(Rec { tick: (beat * TICKS_PER_BEAT).round() as i32, key, vel, sound });
+            r.push(Rec { tick: (beat * TICKS_PER_BEAT).round() as i32, key, vel, sound, kind: 0 });
             if vel > 0 {
                 h.rec_notes.fetch_add(1, Ordering::Relaxed);
             }
+        }
+    }
+}
+
+/// a controller (kind 1: cc, value) or a pitch bend (kind 2: 0..16383), from the audio thread
+pub fn record_ctl(h: &Handle, beat: f64, kind: u8, cc: u8, value: u32) {
+    if let Some(mut r) = h.rec.try_lock() {
+        if r.len() < REC_CAP {
+            r.push(Rec { tick: (beat * TICKS_PER_BEAT).round() as i32, key: cc, vel: value.min(127) as u8, sound: value, kind });
         }
     }
 }
@@ -134,7 +145,8 @@ pub fn export_midi(d: &Data) -> Option<(Vec<u8>, usize, usize, String)> {
         vel: u8,
         sound: u32,
     }
-    let mut groups: Vec<(u32, Option<usize>, Vec<N>)> = Vec::new();
+    // (sound, game track, notes, the instance's controls: (tick, kind, cc, value))
+    let mut groups: Vec<(u32, Option<usize>, Vec<N>, Arc<Vec<(i64, u8, u8, u32)>>)> = Vec::new();
     let mut tempos: Vec<(i32, f32)> = Vec::new();
     for h in &handles {
         let recs = h.rec.lock().clone();
@@ -147,7 +159,13 @@ pub fn export_midi(d: &Data) -> Option<(Vec<u8>, usize, usize, String)> {
         }
         let mut notes: Vec<N> = Vec::new();
         let mut open: HashMap<u8, std::collections::VecDeque<usize>> = HashMap::new();
-        for r in &recs {
+        let mut ctl: HashMap<(i64, u8, u8), (usize, u32)> = HashMap::new();
+        for (i, r) in recs.iter().enumerate() {
+            if r.kind != 0 {
+                // the last value at a tick wins (a part played again)
+                ctl.insert((r.tick.max(0) as i64, r.kind, r.key), (i, r.sound));
+                continue;
+            }
             if r.vel > 0 {
                 open.entry(r.key).or_default().push_back(notes.len());
                 notes.push(N { tick: r.tick as i64, dur: -1, key: r.key, vel: r.vel, sound: r.sound });
@@ -173,9 +191,13 @@ pub fn export_midi(d: &Data) -> Option<(Vec<u8>, usize, usize, String)> {
             }
         }
         let single = by_sound.len() == 1;
+        let mut ctl: Vec<((i64, u8, u8), (usize, u32))> = ctl.into_iter().collect();
+        // in time, and in the order they came at one tick (the bend range's RPN parts stay in order)
+        ctl.sort_by_key(|c| (c.0 .0, c.1 .0));
+        let ctl = Arc::new(ctl.into_iter().map(|((t, k, cc), (_, v))| (t, k, cc, v)).collect::<Vec<_>>());
         for (sound, mut ns) in by_sound {
             ns.sort_by_key(|n| (n.tick, n.key));
-            groups.push((sound, if single { one_track } else { None }, ns));
+            groups.push((sound, if single { one_track } else { None }, ns, ctl.clone()));
         }
     }
     if groups.is_empty() {
@@ -217,7 +239,7 @@ pub fn export_midi(d: &Data) -> Option<(Vec<u8>, usize, usize, String)> {
     }
     tracks.push(chunk(&mut ev));
     let mut total = 0usize;
-    for (i, (sound, game_track, ns)) in groups.iter().enumerate() {
+    for (i, (sound, game_track, ns, ctl)) in groups.iter().enumerate() {
         let ch = (i % 16) as u8;
         let (bank, prog) = ((*sound >> 16) as u16, (*sound & 0xFFFF) as u16);
         let mut ev: Vec<(i64, u8, Vec<u8>)> = Vec::new();
@@ -240,6 +262,15 @@ pub fn export_midi(d: &Data) -> Option<(Vec<u8>, usize, usize, String)> {
             for (k, key) in [*t as u8, ((seq >> 8) & 15) as u8, ((seq >> 4) & 15) as u8, (seq & 15) as u8].iter().enumerate() {
                 ev.push((k as i64, 2, vec![0x90 | ch, *key, 1]));
                 ev.push((k as i64 + 1, 0, vec![0x80 | ch, *key, 0]));
+            }
+        }
+        // the controls: before the notes at the same tick
+        for &(t, kind, cc, v) in ctl.iter() {
+            if kind == 1 {
+                ev.push((t, 1, vec![0xB0 | ch, cc & 127, (v.min(127)) as u8]));
+            } else {
+                let v = v.min(16383);
+                ev.push((t, 1, vec![0xE0 | ch, (v & 127) as u8, (v >> 7) as u8]));
             }
         }
         for n in ns {

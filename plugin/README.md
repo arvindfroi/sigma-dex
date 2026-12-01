@@ -129,3 +129,15 @@ Grand Piano on the website):
   per track and key 98.8 % (merged with coarse times 99.3 %). Recognition 171 + 36 copies, 0/500 false alarms, tracks
   1589/1603. The saved MIDI of Champion: Windows byte-identical to Mac; the website plays every track with its tagged
   sound, finds the song by its ID, all game checks pass incl. the loop from the DAW's loop region.
+
+v0.4.1 (2026-12-01; Arvind: "volum- og pan-automasjon og pitch bend ... gjør det"):
+- Knobs a DAW can automate, the game's own controls for the track: Spor-volum (CC7), Panorering (CC10), Uttrykk
+  (CC11), Vibrato (CC1), Pitch bend (±12 semitones, bend range 12 by RPN). Untouched, the song's own values play.
+  FL's channel volume/pan act after the plugin and never reach the saved MIDI: automate these instead.
+- The save records the controls each track played with: the song's own curves when the DAW sends notes only (FL),
+  the DAW's CCs and bends (Logic, Ableton), and the knobs; only changes, the last value per tick wins, the first values
+  at the song's start. Champion saved from notes only, played by the website engine vs the website's own MIDI:
+  loudness 0.999, envelope 0.9995, same left/right balance, 88 % of samples identical (without controls: 1.108 / 0.979,
+  pan off). Logic-style (the file's CCs sent) saves the file's own control lists.
+- Test host: SIGMA_DS_HOST_KNOB="Panorering=24@8;Pitch bend=0.583@24" (CLAP values: an int knob's index from its
+  minimum, a float knob's 0..1), and pitch bends sent in pc mode.

@@ -6,6 +6,7 @@ mod midi_read;
 use clap_sys::audio_buffer::clap_audio_buffer;
 use clap_sys::entry::clap_plugin_entry;
 use clap_sys::events::*;
+use clap_sys::ext::params::{clap_param_info, clap_plugin_params, CLAP_EXT_PARAMS};
 use clap_sys::ext::state::{clap_plugin_state, CLAP_EXT_STATE};
 use clap_sys::factory::plugin_factory::{clap_plugin_factory, CLAP_PLUGIN_FACTORY_ID};
 use clap_sys::fixedpoint::CLAP_BEATTIME_FACTOR;
@@ -26,6 +27,7 @@ unsafe extern "C" fn host_nop(_: *const clap_host) {}
 enum HostEv {
     Note(clap_event_note),
     Midi(clap_event_midi),
+    Param(clap_event_param_value),
 }
 struct Events(Vec<HostEv>);
 unsafe extern "C" fn ev_size(l: *const clap_input_events) -> u32 {
@@ -37,6 +39,7 @@ unsafe extern "C" fn ev_get(l: *const clap_input_events, i: u32) -> *const clap_
     match &ev.0[i as usize] {
         HostEv::Note(n) => &n.header,
         HostEv::Midi(m) => &m.header,
+        HostEv::Param(p) => &p.header,
     }
 }
 unsafe extern "C" fn out_push(_: *const clap_output_events, _: *const clap_event_header) -> bool {
@@ -148,6 +151,39 @@ fn main() {
         let q = |k: &str| std::env::var_os(k).is_some();
         let (not_playing, no_pos, coarse, vel128, no_ids) =
             (q("SIGMA_DS_HOST_NOT_PLAYING"), q("SIGMA_DS_HOST_NO_POS"), q("SIGMA_DS_HOST_COARSE"), q("SIGMA_DS_HOST_VEL128"), q("SIGMA_DS_HOST_NO_IDS"));
+        // SIGMA_DS_HOST_KNOB="Panorering=-40@4;Pitch bend=2@8": a knob set (automated) at a beat, on every instance
+        let mut knobs: Vec<(String, f64, f64)> = std::env::var("SIGMA_DS_HOST_KNOB")
+            .ok()
+            .map(|v| {
+                v.split(';')
+                    .filter_map(|k| {
+                        let (name, rest) = k.split_once('=')?;
+                        let (val, at) = rest.split_once('@')?;
+                        Some((name.to_string(), val.parse().ok()?, at.parse().ok()?))
+                    })
+                    .collect()
+            })
+            .unwrap_or_default();
+        knobs.sort_by(|a, b| a.2.partial_cmp(&b.2).unwrap());
+        // the knobs' param ids, by name
+        let mut knob_ids: Vec<(u32, f64, f64)> = Vec::new();
+        if !knobs.is_empty() {
+            let ext = ((*plugs[0]).get_extension.unwrap())(plugs[0], CLAP_EXT_PARAMS.as_ptr()) as *const clap_plugin_params;
+            assert!(!ext.is_null(), "no params extension");
+            let n = ((*ext).count.unwrap())(plugs[0]);
+            for (name, val, at) in &knobs {
+                for i in 0..n {
+                    let mut info: clap_param_info = std::mem::zeroed();
+                    if ((*ext).get_info.unwrap())(plugs[0], i, &mut info) {
+                        let nm = std::ffi::CStr::from_ptr(info.name.as_ptr()).to_string_lossy().to_string();
+                        if &nm == name {
+                            knob_ids.push((info.id, *val, *at));
+                        }
+                    }
+                }
+            }
+            println!("knobs: {:?}", knob_ids);
+        }
         // SIGMA_DS_HOST_LOOP=a,z: the DAW's loop region in beats
         let lp: Option<(f64, f64)> = std::env::var("SIGMA_DS_HOST_LOOP").ok().and_then(|v| {
             let (a, z) = v.split_once(',')?;
@@ -203,12 +239,30 @@ fn main() {
                 tsig_denom: 4,
             };
             let mut lists: Vec<Events> = plugs.iter().map(|_| Events(Vec::new())).collect();
+            let beat_now = tick_now.0 / ppq as f64;
+            for &(id, val, at) in &knob_ids {
+                let beat_end = beat_now + block as f64 / rate * tick_now.1 / 60.0;
+                if at >= beat_now && at < beat_end {
+                    for l in lists.iter_mut() {
+                        l.0.push(HostEv::Param(clap_event_param_value {
+                            header: clap_event_header { size: std::mem::size_of::<clap_event_param_value>() as u32, time: 0, space_id: CLAP_CORE_EVENT_SPACE_ID, type_: CLAP_EVENT_PARAM_VALUE, flags: 0 },
+                            param_id: id,
+                            cookie: std::ptr::null_mut(),
+                            note_id: -1,
+                            port_index: -1,
+                            channel: -1,
+                            key: -1,
+                            value: val,
+                        }));
+                    }
+                }
+            }
             while ev_i < evs.len() && ev_sec[ev_i] < t1 {
                 let e = &evs[ev_i];
                 let target = if mode == "tracks" { tracks.iter().position(|&t| t == e.track) } else { tracks.contains(&e.track).then_some(0) };
                 if let Some(pi) = target {
                     let st = e.bytes[0] & 0xF0;
-                    if send_pc && (st == 0xC0 || st == 0xB0) {
+                    if send_pc && (st == 0xC0 || st == 0xB0 || st == 0xE0) {
                         // the file's program changes and controllers, as Logic sends them
                         let time = (((ev_sec[ev_i] - t0) * rate) as u32).min(block as u32 - 1);
                         let ch = if mode == "merged" { 0 } else { e.bytes[0] & 15 };
@@ -216,6 +270,7 @@ fn main() {
                             header: clap_event_header { size: std::mem::size_of::<clap_event_midi>() as u32, time, space_id: CLAP_CORE_EVENT_SPACE_ID, type_: CLAP_EVENT_MIDI, flags: 0 },
                             port_index: 0,
                             data: [st | ch, e.bytes[1], if st == 0xC0 { 0 } else { e.bytes[2] }],
+                            // (0xE0: the pitch bend's two bytes as they are)
                         }));
                     }
                     let is_id = e.bytes[1] < 16 && (st == 0x80 || (st == 0x90 && e.bytes[2] <= 10));
