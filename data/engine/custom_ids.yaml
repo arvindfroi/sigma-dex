@@ -1,0 +1,40 @@
+# Our abilities and moves in Origin HeartGold get NEW ids (Arvind 2026-10-08: never take over an existing one).
+# Abilities from 328 (Origin has 0-327), moves from 921 (Origin has 0-920). An id is never renumbered or reused:
+# add new ones at the end. Written 1 Dec 2026 for the abilities that have a description AND are on a Pokemon
+# (Arvind: "bare de som er beskrevet OG er på en pokemon"), in the order of docs/CUSTOM_CODE_PLAN.md.
+# short = the in-game name (12 characters at most); a provisional short name is marked "(provisional)" until the
+# group picks one.
+abilities:
+  328: {name: Sea Ghost Emperor, short: SeaGhostEmpr, note: provisional}
+  329: {name: Stealth Chopper, short: StlthChopper, note: provisional}
+  330: {name: Crystal Body}
+  331: {name: Egg Armor}
+  332: {name: Climate change, short: ClimateChnge, note: provisional}
+  333: {name: Radiation Eater, short: RadiatnEater, note: provisional}
+  334: {name: Fossil Armor}
+  335: {name: Ore Body}
+  336: {name: Subwoofer}
+  337: {name: Sloth Combat}
+  338: {name: Heckler}
+  339: {name: Wind Master}
+  340: {name: Aurora Dancer, short: AuroraDancer}
+  341: {name: Rocket Science, short: RocketScienc, note: provisional}
+  342: {name: Frost Absorb}
+  343: {name: Cold-hearted}
+  344: {name: Leaf Mane}
+  345: {name: Arctic Swimmer, short: ArcticSwimmr, note: provisional}
+  346: {name: Spinner}
+  347: {name: Better Late}
+  348: {name: Channeling}
+  349: {name: Drunken Rage}
+  350: {name: Punchable Face, short: PunchablFace, note: provisional}
+  351: {name: Lullaby}
+  352: {name: Pickle Armor}
+  353: {name: Toxic Voice}
+  354: {name: Scarlet Rot}
+  355: {name: Enticing Lure, short: EnticingLure}
+  356: {name: Heavenly Pact, short: HeavenlyPact}
+  357: {name: Second Amendment, short: 2ndAmendment, note: provisional}
+  358: {name: Fog Of War}
+  359: {name: Catch Master}
+moves: {}

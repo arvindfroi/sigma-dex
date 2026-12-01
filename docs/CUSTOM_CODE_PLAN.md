@@ -1,5 +1,11 @@
 # Plan: our custom abilities and moves in Origin HeartGold (rc8 + AI)
 
+**Progress (1 Dec 2026):** M0 done for abilities (relocated ability + flag tables, new ids from 328, names and
+descriptions) and M1/M2 done: Sea Ghost Emperor, Stealth Chopper, Crystal Body, Egg Armor and Climate change work in a
+battle in the emulator. Code and results: `scripts/origin_custom/custom_code/` (README there). Ids: `data/engine/custom_ids.yaml`.
+Scope (Arvind, 1 Dec): only abilities and moves with a description that are on a Pokemon: 32 abilities, 18 moves.
+Next: M3 (the small constant clones), then the moves (M4).
+
 Written 2026-11-30. Research only: nothing in the ROM, the repo or the database was changed. Scratch scripts that only
 READ the rc8 ROM are in `scripts/origin_custom/plan_tools/`
 (`tab.py` = parse the ability table and the move list of overlay 14, `d14.py <addr>...` = disassemble a handler,
