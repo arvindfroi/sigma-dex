@@ -114,7 +114,16 @@ def main():
     songs_path = ROOT / "data" / "music" / "songs.json"
     music_cfg = config.get("music") or {}
     release = music_cfg.get("release", "").rstrip("/")
-    music = {"songs": json.loads(songs_path.read_text(encoding="utf-8")) if songs_path.exists() else [],
+    # the fan HGSS soundfont's bank:preset -> the game's bank:program (its numbers are not the game's), for the
+    # MUSIC page's player of uploaded versions
+    pcmap = []
+    names_path = ROOT / "data" / "music" / "hg_sound_names_sf2.tsv"
+    if names_path.exists():
+        for line in names_path.read_text(encoding="utf-8").splitlines():
+            f = line.split("\t")
+            if len(f) > 4 and f[0].isdigit() and f[3].isdigit() and f[4].isdigit():
+                pcmap.append("%s:%s=%s:%s" % (f[3], f[4], f[0], f[1]))
+    music = {"pcmap": pcmap, "songs": json.loads(songs_path.read_text(encoding="utf-8")) if songs_path.exists() else [],
              "plugin": {os_: "%s/%s" % (release, music_cfg[os_]) for os_ in ("windows", "mac") if release and music_cfg.get(os_)}}
 
     cursor_path = ROOT / "data" / "web_edits_cursor.txt"

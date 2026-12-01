@@ -29,6 +29,32 @@ Deno.serve(async (req: Request) => {
     if (!keyOk) return reply(403, { message: "Wrong edit key" });
     const editor = String(form.get("editor") ?? "").trim().slice(0, 40) || null;
 
+    if (form.get("action") === "update") {
+      // the game settings of a version: a sound per track and the loop (beats from the file's start)
+      const id = Number(form.get("id"));
+      if (!Number.isInteger(id)) return reply(400, { message: "Which version?" });
+      let sounds: unknown = null;
+      try { sounds = JSON.parse(String(form.get("sounds") ?? "null")); } catch (_e) { return reply(400, { message: "Unreadable sounds" }); }
+      if (sounds !== null && !(Array.isArray(sounds) && sounds.length <= 64 &&
+          sounds.every((x) => x === null || (typeof x === "string" && /^(auto|t\d{1,2}|p\d{3}:\d{1,3})$/.test(x))))) {
+        return reply(400, { message: "Unknown sound" });
+      }
+      const num = (k: string) => {
+        const v = String(form.get(k) ?? "").trim();
+        if (v === "") return null;
+        const n = Number(v);
+        return Number.isFinite(n) && n >= 0 && n < 100000 ? n : NaN;
+      };
+      const loopStart = num("loop_start"), loopEnd = num("loop_end");
+      if (Number.isNaN(loopStart) || Number.isNaN(loopEnd)) return reply(400, { message: "Unreadable loop" });
+      if (loopStart !== null && loopEnd !== null && loopEnd <= loopStart) return reply(400, { message: "The loop must end after it starts" });
+      const { data, error } = await supabase.from("music_versions")
+        .update({ sounds, loop_start: loopStart, loop_end: loopEnd, updated_at: new Date().toISOString() })
+        .eq("id", id).eq("removed", false).select("id, sounds, loop_start, loop_end").maybeSingle();
+      if (error || !data) return reply(404, { message: "That version does not exist" });
+      return reply(200, data);
+    }
+
     if (form.get("action") === "remove") {
       const id = Number(form.get("id"));
       if (!Number.isInteger(id)) return reply(400, { message: "Which version?" });
@@ -60,7 +86,7 @@ Deno.serve(async (req: Request) => {
     const note = String(form.get("note") ?? "").trim().slice(0, 300) || null;
     const { data: row, error: insertError } = await supabase.from("music_versions")
       .insert({ song, path, title, note, editor, bytes: bytes.length })
-      .select("id, song, path, title, note, editor, created_at").single();
+      .select("id, song, path, title, note, editor, created_at, sounds, loop_start, loop_end").single();
     if (insertError) {
       await supabase.storage.from("music").remove([path]);
       return reply(500, { message: "The version could not be registered" });

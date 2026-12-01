@@ -16,6 +16,13 @@ gives every track its sound and keeps a DS checklist. One instance per DAW track
   with the game's sounds on the MUSIC page. Build: `cargo build --release -p sigma_web --target wasm32-unknown-unknown`;
   `scripts/music/make_music_site.py` puts it and the data file into `music_site.zip` (`engine/`).
 
+The website's player (`sigma-web`, v0.2.1) also does the "game check" of an uploaded version: tracks <= 16, notes at
+once <= 16, whole-number tempo 1-1023, the 48-steps-per-beat grid, a game sound for every track (picked on the site,
+else by the song's notes, the name's number, a soundfont preset - the fan HGSS soundfont's numbers mapped through
+`data/music/hg_sound_names_sf2.tsv` - the track's name, the MIDI channel), sounds in the song's own bank, effects the
+game has, size against the song it replaces, and the loop (picked on the site in bars; suggested from loop marks in the
+file, CC111, or the game song's own loop). With a loop it plays to the loop's end and the loop once more (the seam).
+
 What one instance plays (v0.2, Arvind 1 Dec: "alt kommer på samme track ... lydene blir feil", "pass på at lydene ikke
 kan gå feil nesten"): FL's MIDI import without "Create one channel per track" puts a whole song on one piano roll.
 - One track: the song track with the most fitting notes, if it has (nearly) all of them and no other track is heard
@@ -43,6 +50,12 @@ Checks without a DAW (`SIGMA_DS_DATA=../musikk_kit/sigma_ds.dat`):
     cargo run --release --example check -- render SONG.mid SEQ_NAME SECONDS OUT.wav
     cargo run --release --offline --example host -- "target/bundled/Sigma DS.clap/Contents/MacOS/Sigma DS" SONG.mid 20 [tracks|merged|channels] [OUT.wav]
     # (SIGMA_DS_TEST_YES=1 answers Ja by itself; the host plays twice and records the second pass)
+
+Mac (all in one): `./build_mac.sh` builds the VST3, the AU for Logic and `musikk_kit/Sigma_DS_Mac.zip`. The AU is
+`au/CMakeLists.txt`: clap-wrapper (free-audio, MIT) turns the CLAP build into `Sigma DS.component` with the CLAP and its
+data file inside (`Contents/PlugIns`); SDKs are plain clones in `~/sigma-toolchain/src` (clap, clap-wrapper,
+AudioUnitSDK; the newest AudioUnitSDK needs C++23 and clap-wrapper's -Werror off). Checked 2026-12-01 with Apple's
+`auval -v aumu Sgds Sigm` ("AU VALIDATION SUCCEEDED") and an AVAudioEngine offline render (notes sound).
 
 Windows: `build_windows.ps1` on the Legion (Rust + llvm-mingw on D:, target x86_64-pc-windows-gnullvm, static
 unwind; the VST3 needs only Windows' own DLLs). The same test host passed there (9/9 instances, state, clean close).
