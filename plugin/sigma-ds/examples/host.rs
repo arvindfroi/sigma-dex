@@ -23,14 +23,21 @@ unsafe extern "C" fn host_ext(_: *const clap_host, _: *const c_char) -> *const c
 }
 unsafe extern "C" fn host_nop(_: *const clap_host) {}
 
-struct Events(Vec<clap_event_note>);
+enum HostEv {
+    Note(clap_event_note),
+    Midi(clap_event_midi),
+}
+struct Events(Vec<HostEv>);
 unsafe extern "C" fn ev_size(l: *const clap_input_events) -> u32 {
     let ev: &Events = &*((*l).ctx as *const Events);
     ev.0.len() as u32
 }
 unsafe extern "C" fn ev_get(l: *const clap_input_events, i: u32) -> *const clap_event_header {
     let ev: &Events = &*((*l).ctx as *const Events);
-    &ev.0[i as usize].header
+    match &ev.0[i as usize] {
+        HostEv::Note(n) => &n.header,
+        HostEv::Midi(m) => &m.header,
+    }
 }
 unsafe extern "C" fn out_push(_: *const clap_output_events, _: *const clap_event_header) -> bool {
     true
@@ -134,7 +141,9 @@ fn main() {
         let mut mix: Vec<f32> = Vec::new();
         // two passes, as a producer presses play twice: the first lets the plugin hear the song (and, with
         // SIGMA_DS_TEST_YES, answer Ja), the second is recorded
-        for pass in 0..2 {
+        let passes = if std::env::var_os("SIGMA_DS_ONE_PASS").is_some() { 1 } else { 2 };
+        let send_pc = std::env::var_os("SIGMA_DS_SEND_PC").is_some();
+        for pass in 0..passes {
         if pass == 1 {
             std::thread::sleep(std::time::Duration::from_millis(2500));
             energy.iter_mut().for_each(|e| *e = 0.0);
@@ -186,17 +195,27 @@ fn main() {
                 let target = if mode == "tracks" { tracks.iter().position(|&t| t == e.track) } else { tracks.contains(&e.track).then_some(0) };
                 if let Some(pi) = target {
                     let st = e.bytes[0] & 0xF0;
+                    if send_pc && (st == 0xC0 || st == 0xB0) {
+                        // the file's program changes and controllers, as Logic sends them
+                        let time = (((ev_sec[ev_i] - t0) * rate) as u32).min(block as u32 - 1);
+                        let ch = if mode == "merged" { 0 } else { e.bytes[0] & 15 };
+                        lists[pi].0.push(HostEv::Midi(clap_event_midi {
+                            header: clap_event_header { size: std::mem::size_of::<clap_event_midi>() as u32, time, space_id: CLAP_CORE_EVENT_SPACE_ID, type_: CLAP_EVENT_MIDI, flags: 0 },
+                            port_index: 0,
+                            data: [st | ch, e.bytes[1], if st == 0xC0 { 0 } else { e.bytes[2] }],
+                        }));
+                    }
                     if st == 0x90 || st == 0x80 {
                         let on = st == 0x90 && e.bytes[2] > 0;
                         let time = (((ev_sec[ev_i] - t0) * rate) as u32).min(block as u32 - 1);
-                        lists[pi].0.push(clap_event_note {
+                        lists[pi].0.push(HostEv::Note(clap_event_note {
                             header: clap_event_header { size: std::mem::size_of::<clap_event_note>() as u32, time, space_id: CLAP_CORE_EVENT_SPACE_ID, type_: if on { CLAP_EVENT_NOTE_ON } else { CLAP_EVENT_NOTE_OFF }, flags: 0 },
                             note_id: -1,
                             port_index: 0,
                             channel: if mode == "merged" { 0 } else { (e.bytes[0] & 15) as i16 },
                             key: e.bytes[1] as i16,
                             velocity: e.bytes[2] as f64 / 127.0,
-                        });
+                        }));
                     }
                 }
                 ev_i += 1;
@@ -228,7 +247,7 @@ fn main() {
                 }
             }
             // (SIGMA_DS_RECORD_FIRST=1: record the very first play instead: is every track right from its first note?)
-            if pass == if std::env::var_os("SIGMA_DS_RECORD_FIRST").is_some() { 0 } else { 1 } {
+            if pass == if std::env::var_os("SIGMA_DS_RECORD_FIRST").is_some() || passes == 1 { 0 } else { 1 } {
                 mix.extend_from_slice(&bl);
             }
             pos += block;

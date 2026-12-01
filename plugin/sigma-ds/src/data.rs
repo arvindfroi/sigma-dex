@@ -77,9 +77,10 @@ pub struct Song {
 }
 
 impl Track {
-    /// The program the track plays at `tick` (the last change at or before it, else its first).
+    /// The program the track plays at `tick`: the last change at or before it; before any change the sound driver's
+    /// default, program 0 (as the game plays it: Lighthouse has a note before its track's first program change).
     pub fn program_at(&self, tick: i64) -> u16 {
-        let mut p = self.programs.first().map(|x| x.1).unwrap_or(0);
+        let mut p = 0;
         for &(t, prog) in &self.programs {
             if (t as i64) <= tick {
                 p = prog;

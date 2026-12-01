@@ -33,6 +33,16 @@ recognition; the website's player reads them too (all 2092 tracks of the 213 son
 (playing from the middle, or IDs deleted) the plugin falls back to listening. First play of Champion battle from bar 1,
 notes only: 0.97-0.98 like the full MIDI through the engine (tracks / one merged track), with no question.
 
+Every note, end to end (v0.3.1, Arvind 1 Dec: "det viktigste er at den velger den riktige lyden 100 % ved å vite
+sangen og bruke dataen i MIDI-filen"): `python3 every_note.py tracks|pc|merged` plays every note of all 213 songs'
+website MIDI through the built plugin (the CLAP test host, one pass from bar 1, SIGMA_DS_TEST_LOG) and compares each
+note's track and program with the MIDI file's own program changes. 2026-12-01: tracks (one instance per track, notes
+only, as FL imports) 251207 of 251207 notes; pc (the file's program changes sent, as Logic does) 251207 of 251207;
+merged (the whole song on one track) 251186 of 251207 (the rest are notes doubled in two tracks at the same tick and
+key: both still sound, each with one of the two sounds). Fixed on the way: the ID read by the order its notes come in
+(Title screen changes tempo inside its first ticks), a jump back only from half a beat (a tempo change inside a block
+looked like one), and program 0 before a track's first program change (the driver's default; Lighthouse).
+
 What one instance plays (v0.2, Arvind 1 Dec: "alt kommer på samme track ... lydene blir feil", "pass på at lydene ikke
 kan gå feil nesten"): FL's MIDI import without "Create one channel per track" puts a whole song on one piano roll.
 - One track: the song track with the most fitting notes, if it has (nearly) all of them and no other track is heard

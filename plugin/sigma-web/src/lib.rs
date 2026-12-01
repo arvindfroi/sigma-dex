@@ -427,7 +427,7 @@ pub unsafe extern "C" fn sd_render(p: *const u8, n: usize, seq: i32, max_seconds
         if plays.is_none() && !m.ids[ti].is_empty() {
             // the hidden ID Sigma DS's MIDI files carry: this track's place in the game song
             let idn: Vec<(i64, u8)> = m.ids[ti].iter().map(|&(t, k)| (to48(t), k)).collect();
-            if let Some((sid, mask, _)) = shared::decode_id(&d, &idn) {
+            if let Some((sid, mask)) = shared::decode_id(&d, &idn) {
                 if Some(sid) == song_idx {
                     (plays, why) = if mask.count_ones() == 1 { (Some(Plays::Track(mask.trailing_zeros() as usize)), "id") } else { (Some(Plays::Whole), "id") };
                 }

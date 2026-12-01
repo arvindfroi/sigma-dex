@@ -134,18 +134,32 @@ pub const ID_KEYS: u8 = 16;
 
 /// The hidden ID at the start of every track of the website's MIDI files: four tiny notes on four ticks in a row,
 /// keys 0-15: the track's place in the song, then the song's sequence number in three 4-bit pieces. A whole song on one
-/// DAW track brings every track's ID at once (many keys on the first tick). `notes` = (DAW tick, key), any order.
-/// Returns (song index, the tracks as a bit mask, the DAW tick where the song starts).
-pub fn decode_id(d: &Data, notes: &[(i64, u8)]) -> Option<(usize, u16, i64)> {
-    let start = notes.iter().map(|n| n.0).min()?;
-    let at = |dt: i64| notes.iter().filter(move |n| n.0 == start + dt).map(|n| n.1);
+/// DAW track brings every track's ID at once (many keys on the first tick). `notes` = (when, key) in any order, where
+/// "when" only has to keep the order (ticks, or samples: a tempo change inside the first ticks must not matter).
+/// Returns (song index, the tracks as a bit mask).
+pub fn decode_id(d: &Data, notes: &[(i64, u8)]) -> Option<(usize, u16)> {
+    // the first four moments at which ID notes came
+    let mut when = [i64::MAX; 4];
+    for &(t, _) in notes {
+        if when.contains(&t) {
+            continue;
+        }
+        if let Some(i) = when.iter().position(|&w| t < w) {
+            when.copy_within(i..3, i + 1);
+            when[i] = t;
+        }
+    }
+    if when[3] == i64::MAX {
+        return None;
+    }
+    let at = |i: usize| notes.iter().filter(move |n| n.0 == when[i]).map(|n| n.1);
     let mut mask = 0u16;
     for k in at(0) {
         mask |= 1 << (k & 15);
     }
     let mut parts = [0u16; 3];
     for (i, p) in parts.iter_mut().enumerate() {
-        let mut it = at(i as i64 + 1);
+        let mut it = at(i + 1);
         let first = it.next()?;
         if it.any(|k| k != first) {
             return None;
@@ -158,7 +172,7 @@ pub fn decode_id(d: &Data, notes: &[(i64, u8)]) -> Option<(usize, u16, i64)> {
     if mask == 0 || (mask as u32) >> n != 0 {
         return None;
     }
-    Some((song, mask, start))
+    Some((song, mask))
 }
 
 /// (song index, track mask, offset song tick - DAW tick) in one atomic word

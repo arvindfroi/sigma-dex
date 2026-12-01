@@ -8,7 +8,7 @@
 # SDKs are looked for in ~/sigma-toolchain/src (clap, clap-wrapper, AudioUnitSDK; plain git clones).
 cmake_minimum_required(VERSION 3.21)
 set(CMAKE_OSX_DEPLOYMENT_TARGET 11.0 CACHE STRING "Minimum macOS version")
-project(sigma_ds_au VERSION 0.3.0 LANGUAGES C CXX OBJC OBJCXX)
+project(sigma_ds_au VERSION 0.3.1 LANGUAGES C CXX OBJC OBJCXX)
 
 set(SRC "$ENV{HOME}/sigma-toolchain/src")
 set(CLAP_SDK_ROOT "${SRC}/clap" CACHE PATH "")

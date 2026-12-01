@@ -29,11 +29,14 @@ pub struct SigmaDs {
     daw_controls: [u8; engine::PARTS],
     recent: shared::Recent,
     last_track: usize,
-    /// the hidden ID's notes heard since play started: (DAW tick, key)
+    /// the hidden ID's notes heard since play started: (sample count, key), and the DAW tick of the first one
     id_buf: [(i64, u8); 64],
     id_len: usize,
-    /// notes held back for a few milliseconds while a track's ID is read: (key, velocity, channel, already ended)
-    held: [(u8, u8, u8, bool); 32],
+    id_start: i64,
+    /// samples processed so far (orders the ID's notes, whatever the tempo does)
+    samples: i64,
+    /// notes held back for a few milliseconds while a track's ID is read: (key, velocity, channel, already ended, beat)
+    held: [(u8, u8, u8, bool, f64); 32],
     held_len: usize,
     held_since: Option<f64>,
     /// the song position at the end of the last block (a jump back = a loop or a restart)
@@ -59,10 +62,12 @@ fn start_note(
 ) -> Option<(u16, u16)> {
     let song_tick = |off: i64| beat.map(|b| (b * shared::TICKS_PER_BEAT).round() as i64 + off).unwrap_or(0);
     let mut until = -1i64;
+    // the MIDI file's own program change for this channel, when the DAW sends it (Logic does): it says the sound exactly
+    let file_prog = midi_program[channel as usize & 15];
     let (part, bank, prog) = match route {
         Route::Manual(b, p) => (0, b, p),
-        // (a host without a song position: the track's first sound)
-        Route::Track(si, ti, off) => (0, d.songs[si].bank, d.songs[si].tracks[ti].program_at(song_tick(off))),
+        // else the program the game's track plays at this point of the song (a host without a song position: its first)
+        Route::Track(si, ti, off) => (0, d.songs[si].bank, file_prog.unwrap_or_else(|| d.songs[si].tracks[ti].program_at(song_tick(off)))),
         Route::Whole(si, off) => {
             let tick = song_tick(off);
             let by_ch = if by_channel { d.songs[si].track_of_channel(channel).filter(|&t| t < engine::PARTS) } else { None };
@@ -73,12 +78,35 @@ fn start_note(
             let ti = ti.min(d.songs[si].tracks.len() - 1);
             until = end;
             *last_track = ti;
-            (ti, d.songs[si].bank, d.songs[si].tracks[ti].program_at(tick))
+            // (a channel's program change names its track's sound only when the channels name the tracks)
+            let p = if by_ch.is_some() { file_prog } else { None };
+            (ti, d.songs[si].bank, p.unwrap_or_else(|| d.songs[si].tracks[ti].program_at(tick)))
         }
-        Route::Free => (channel as usize, 700, midi_program[channel as usize & 15].unwrap_or(0)),
+        Route::Free => (channel as usize, 700, file_prog.unwrap_or(0)),
     };
     engine.note_on_until(part, note, vel, bank, prog, until);
+    test_log(route, part, note, bank, prog, song_tick(match route {
+        Route::Track(_, _, off) | Route::Whole(_, off) => off,
+        _ => 0,
+    }));
     (!matches!(route, Route::Whole(..))).then_some((bank, prog))
+}
+
+/// Tests only (SIGMA_DS_TEST_LOG=file): every note's track and sound, to check them against the MIDI file.
+fn test_log(route: Route, part: usize, note: u8, bank: u16, prog: u16, song_tick: i64) {
+    use std::io::Write;
+    static LOG: std::sync::OnceLock<Option<parking_lot::Mutex<std::fs::File>>> = std::sync::OnceLock::new();
+    let log = LOG.get_or_init(|| {
+        std::env::var_os("SIGMA_DS_TEST_LOG").and_then(|p| std::fs::OpenOptions::new().create(true).append(true).open(p).ok()).map(parking_lot::Mutex::new)
+    });
+    if let Some(f) = log {
+        let track = match route {
+            Route::Track(_, t, _) => t as i64,
+            Route::Whole(..) => part as i64,
+            _ => -1,
+        };
+        let _ = writeln!(f.lock(), "{} {} {} {} {}", track, song_tick, note, bank, prog);
+    }
 }
 
 /// Ends a note the way this instance plays it.
@@ -179,7 +207,9 @@ impl Default for SigmaDs {
             last_track: 0,
             id_buf: [(0, 0); 64],
             id_len: 0,
-            held: [(0, 0, 0, false); 32],
+            id_start: 0,
+            samples: 0,
+            held: [(0, 0, 0, false, 0.0); 32],
             held_len: 0,
             held_since: None,
             last_pos: None,
@@ -296,6 +326,7 @@ impl Plugin for SigmaDs {
         let rate = self.rate as f64;
         if playing && !self.was_playing {
             self.daw_controls = [0; engine::PARTS];
+            self.midi_program = [None; 16];
             self.id_len = 0;
             self.held_len = 0;
             self.held_since = None;
@@ -306,8 +337,10 @@ impl Plugin for SigmaDs {
         // the song position jumped back while playing (the DAW's loop, or play from the start again): what still
         // sounds is let go, as when the game's tracks jump back together
         if let (true, Some(p), Some(last)) = (playing && self.was_playing, pos, self.last_pos) {
-            if p < last - 0.01 {
+            // (half a beat: a tempo change inside a block shifts the estimate a little, a real jump goes back further)
+            if p < last - 0.5 {
                 engine.all_off();
+                self.midi_program = [None; 16];
                 self.id_len = 0;
                 self.held_len = 0;
                 self.held_since = None;
@@ -357,16 +390,19 @@ impl Plugin for SigmaDs {
                 NoteEvent::NoteOn { note, velocity, .. } if note < shared::ID_KEYS && velocity <= 10.5 / 127.0 => {
                     // the hidden ID at the start of a track (never played): which song and which track this is
                     let Some(b) = pos.map(|p| p + (time as f64 / rate) * tempo / 60.0) else { continue };
+                    if self.id_len == 0 {
+                        self.id_start = (b * shared::TICKS_PER_BEAT).round() as i64;
+                    }
                     if self.id_len < self.id_buf.len() {
-                        self.id_buf[self.id_len] = ((b * shared::TICKS_PER_BEAT).round() as i64, note);
+                        self.id_buf[self.id_len] = (self.samples + time as i64, note);
                         self.id_len += 1;
                     }
                     if manual.is_some() {
                         continue;
                     }
                     match shared::decode_id(d, &self.id_buf[..self.id_len]) {
-                        Some((si, mask, start)) => {
-                            let offset = -start;
+                        Some((si, mask)) => {
+                            let offset = -self.id_start;
                             let packed = shared::pack_id(si, mask, offset);
                             if self.handle.id_assign.load(Ordering::Relaxed) != packed || self.held_len > 0 || self.last_assigned.is_none() {
                                 self.handle.id_assign.store(packed, Ordering::Relaxed);
@@ -388,9 +424,10 @@ impl Plugin for SigmaDs {
                                 // the notes held back while the ID was read start now, with their own sound
                                 let by_channel = self.channels.count_ones() >= 2;
                                 for i in 0..self.held_len {
-                                    let (k, v, c, ended) = self.held[i];
+                                    let (k, v, c, ended, hb) = self.held[i];
+                                    // (its own place in the song: the sound it has there)
                                     if let Some((bk, pg)) = start_note(engine, d, route, self.last_assigned.as_ref(), by_channel, &mut self.recent,
-                                        &mut self.last_track, &self.midi_program, Some(b), k, v, c) {
+                                        &mut self.last_track, &self.midi_program, Some(hb), k, v, c) {
                                         self.handle.sounding.store(((bk as u32) << 16) | pg as u32, Ordering::Relaxed);
                                     }
                                     if ended {
@@ -423,7 +460,7 @@ impl Plugin for SigmaDs {
                     // a track's ID is being read: hold the note back a few milliseconds, then it gets its own sound
                     if let (Some(since), Some(b)) = (self.held_since, beat) {
                         if b - since < 0.25 && self.held_len < self.held.len() {
-                            self.held[self.held_len] = (note, vel, channel, false);
+                            self.held[self.held_len] = (note, vel, channel, false, b);
                             self.held_len += 1;
                             continue;
                         }
@@ -489,9 +526,9 @@ impl Plugin for SigmaDs {
                 // no full ID came: the held notes start with what is known
                 let by_channel = self.channels.count_ones() >= 2;
                 for i in 0..self.held_len {
-                    let (k, v, c, ended) = self.held[i];
+                    let (k, v, c, ended, hb) = self.held[i];
                     start_note(engine, d, route, self.last_assigned.as_ref(), by_channel, &mut self.recent, &mut self.last_track,
-                        &self.midi_program, now, k, v, c);
+                        &self.midi_program, Some(hb), k, v, c);
                     if ended {
                         release(engine, route, k, c, now.map(|b| (b * shared::TICKS_PER_BEAT).round() as i64).unwrap_or(-1));
                     }
@@ -525,6 +562,7 @@ impl Plugin for SigmaDs {
             }
         }
         self.was_playing = playing;
+        self.samples += n as i64;
         self.last_pos = pos.map(|p| p + (n as f64 / rate) * tempo / 60.0);
         ProcessStatus::Normal
     }
