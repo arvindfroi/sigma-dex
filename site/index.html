@@ -9073,7 +9073,7 @@ function setSuggestions(s, apply, redraw, fmtCtl) {
     h("div", {class: "setbtns"}, p.sets.map(set => h("button", {type: "button", class: "setbtn", onclick: () => apply(set)},
       h("b", {}, set.name), h("span", {class: "mvs"}, set.moves.join(" · ")),
       h("span", {class: "sub"}, [set.item, set.ability, set.nature].filter(Boolean).join(" · ")), h("span", {class: "say"}, set.say)))),
-    h("div", {class: "sub"}, "A tap fills in the whole set; change anything after. These are guesses from how players build the official Pokémon in Pokémon Champions (Smogon's usage numbers), worked out from this Pokémon's stats, types and moves."),
+    h("div", {class: "sub"}, SETS && SETS.sets_by === "set_gen" ? "A tap fills in the whole set; change anything after. Written part by part (moves, ability, item, nature, EVs) by a model that learned from about 15,000 of Smogon's written sets of every generation, from this Pokémon's stats, types, abilities, size and movepool - never its name." : "A tap fills in the whole set; change anything after. These are guesses from how players build the official Pokémon in Pokémon Champions (Smogon's usage numbers), worked out from this Pokémon's stats, types and moves."),
     setTestBox(s, now, redraw));
 }
 // Battle test of abilities, items and natures (2026-12-01, Arvind: "testet du med ulike ability og slik? ... kan du gjøre det

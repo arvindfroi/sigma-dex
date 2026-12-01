@@ -816,11 +816,42 @@ def predict_one(sid, d, kind, K, model, mvref, learn, items, nfe):
             say += " " + ITEM_SAY.get(item, "Holds %s." % item)
         sets.append({"name": ROLES[role]["label"], "role": role, "chance": round(float(p), 2), "moves": moves, "item": item, "ability": ability,
                      "nature": nature, "evs": evs, "say": say, **({"ivs": {"speed": 0}} if role in TRICK_ROOM else {})})
+    # 1 Dec 2026: the sets themselves from the set generator v3 (scripts/set_gen.py: written part by part like a language
+    # model writes words, trained on ~15,000 of Smogon's written sets of all generations; on unseen Pokemon its whole-set
+    # score was 65.5 against 59.5 for the builder above). The move/item/ability lists above stay (they are usage guesses).
+    gen = gen_sets(d, kind, learn, nfe, items)
+    if gen:
+        sets = gen
     top_items = pick_item([m for s in sets[:1] for m in s["moves"]], sets[0]["role"] if sets else "fast_physical")[:12]
     # percentages as whole numbers ("used on 27 % of sets" for a move, "27 % pick it" for an item or ability)
     return {"moves": [[m, int(round(100 * p))] for m, p in sorted(scores.items(), key=lambda x: -x[1])[:60] if p >= 0.005],
             "items": [[i, int(round(100 * q))] for i, q in top_items if q >= 0.005], "abilities": [[a, int(round(100 * q))] for a, q in abilities],
             "sets": sets}
+
+
+def gen_sets(d, kind, learn, nfe, items):
+    """up to three sets from scripts/set_gen.py in this file's set format (role, label and sentence from the EV spread)"""
+    try:
+        import set_gen
+        g = set_gen.generate(d, kind, list(learn), nfe, set(items))
+    except Exception as e:                       # a missing or broken model: the builder above stays
+        print("set_gen:", e, file=sys.stderr)
+        return None
+    if not g:
+        return None
+    out, names = [], Counter()
+    for k, st in enumerate(g):
+        pts = "/".join(str(st["evs"].get(x, 0)) for x in STAT_KEYS)
+        role = spread_role("%s:%s" % (st["nature"], pts)) or ("fast_physical" if mon_feats(d.get("base_stats") or {}, [])["phys"] >= 0.5 else "fast_special")
+        names[ROLES[role]["label"]] += 1
+        label = ROLES[role]["label"] + ("" if names[ROLES[role]["label"]] == 1 else " %d" % names[ROLES[role]["label"]])
+        say = "%s: %s." % (ROLES[role]["label"], ROLES[role]["say"])
+        if st["item"]:
+            say += " " + ITEM_SAY.get(st["item"], "Holds %s." % st["item"])
+        out.append({"name": label, "role": role, "chance": [0.5, 0.3, 0.2][k] if k < 3 else 0.1, "moves": st["moves"], "item": st["item"],
+                    "ability": st["ability"], "nature": st["nature"], "evs": st["evs"], "say": say,
+                    **({"ivs": {"speed": 0}} if role in TRICK_ROOM else {})})
+    return out
 
 
 _KNOWN = None
@@ -913,6 +944,7 @@ def cmd_predict(args):
                 prevo[e["into"]] = sid
                 has_evo.add(sid)
     out = {"made_from": "Champions usage %s (%s)" % (model["month"], ", ".join(f for k in model["formats"] for f in model["formats"][k])),
+           "sets_by": "set_gen" if (ROOT / "data" / "engine" / "set_gen.pkl").exists() else "set_predictor",
            "test": model["test"], "species": {}}
     only = set(args.species or [])
     for sid, d in species.items():

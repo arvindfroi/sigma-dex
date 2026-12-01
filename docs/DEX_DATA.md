@@ -284,6 +284,26 @@ and how often every OTHER Pokemon that can learn it uses it. Same test (5 folds 
 `set_model2.py train` writes `data/engine/set_model2.pkl`; `set_predictor.py predict` takes the moves' use from it
 (our own new moves keep the old score); items, roles and the set rules are unchanged.
 
+**Set generator v3 (1 Dec 2026)**, `scripts/set_gen.py` (Arvind: "trene en predictor på sets ved å bruke smogon som
+inspirasjon. Den får en pokemon sine variabler ... alt mulig UTENOM navn ... istedenfor å gjette neste ord så gjetter den
+neste del av settet"). Learns from Smogon's written sets (data.pkmn.cc/sets, Gen 3-9 + Champions, 107 standard singles and
+doubles formats, ~14,700 whole sets of 1078 Pokemon; cached in .cache/sets, never committed) and writes a set one part at
+a time like a language model writes words: move 1-4, ability, item, nature, EV spread, each chosen from the legal options
+given the Pokemon and the parts before. It sees everything but the name: stats, types, abilities (Showdown rating and kind),
+weight, height, colour, egg groups, still evolving, the whole movepool (each move's power/type/side/flags, how it compares
+with the rest, how often other families use it), the format and the parts already chosen. One gradient boosted tree model
+per kind of part. Rules while writing (constrained decoding): one status-giving move, one healing move, at most two status
+moves, Rest only with Sleep Talk, at most one attack of the other side, Choice Band/Specs only on a physical/special set,
+the nature never lowers and the EVs always feed the stat the attacks use, items only from Origin's list.
+Score (Arvind's "reward on a scale, fewer tries is better"): each part 1 / tries until right (a Smogon slot's alternatives
+all count), EVs 1 - share of EVs in the wrong stats; a set's score is the mean. Rule written before the first result:
+replace the builder if >= +2 points with the bootstrap 95 % interval above 0, on unseen families not in the Champions
+data. Result with the rules (1723 unseen sets): 65.1 vs 59.5 (+5.5, 95 % +4.8 to +6.2; per part new/old: moves 0.80/0.71,
+0.71/0.71, 0.59/0.58, 0.47/0.51, ability 0.94/0.88, item 0.47/0.24, nature 0.71/0.63, EVs 0.71/0.69); without the rules
+it was 65.5. Two of the test runs in between were wrong and are not counted: the old builder had picked up the generator
+trained on everything (the test Pokemon too), so `test` switches it off for the comparison. `set_predictor.py predict` takes the sets
+from it (data/engine/set_gen.pkl, 5.9 MB); the usage lists (moves, items, abilities with %) stay from the older models.
+
 **Ability, item, nature (1 Dec 2026)**, `scripts/set_parts2.py` (Arvind: "testet du med ulike ability og slik? ... kan
 du gjøre det bedre?"). Until then only the moves had a test on unseen Pokemon. `set_parts2.py test` does the same for
 the rest of a set, with the moves the move model guesses (not the real ones), the old way refitted on the same folds:

@@ -58,7 +58,8 @@ def machine_sets(official, ref, dex, learnable):
                 continue
             ab = x.get("abilities") or {}
             d = {"base_stats": {sp.TO_STAT[k]: v for k, v in x["baseStats"].items()}, "types": x.get("types") or [],
-                 "abilities": {"primary": ab.get("0"), "secondary": ab.get("1"), "hidden": ab.get("H")}}
+                 "abilities": {"primary": ab.get("0"), "secondary": ab.get("1"), "hidden": ab.get("H")},
+                 "weight_kg": x.get("weightkg"), "height_m": x.get("heightm"), "color": x.get("color"), "egg_groups": x.get("eggGroups") or []}
             learn = {m: 0 for m in learnable(e["species"])}
             if not learn:
                 continue
