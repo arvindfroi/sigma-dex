@@ -39,7 +39,7 @@ if (isMainThread) {
   const bySid = Object.fromEntries(pools.map(p => [p.sid, p]));
   const doubles = workerData.kind === "doubles";
   const format = doubles ? "gen9sigmaorigindoubles" : "gen9sigmaoriginsingles";
-  const size = doubles ? 4 : 3;
+  const size = Number(process.env.SIGMA_TEAM_SIZE) || (doubles ? 4 : 3);     // env SIGMA_TEAM_SIZE=6 for full teams
   let s = workerData.seed >>> 0;
   const rng = () => { s = (s * 1664525 + 1013904223) >>> 0; return s / 4294967296; };
   const pickSet = sets => { let r = rng() * sets.reduce((a, x) => a + x.chance, 0); for (let i = 0; i < sets.length; i++) { r -= sets[i].chance; if (r <= 0) return i; } return 0; };

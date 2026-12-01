@@ -311,6 +311,13 @@ tested set). Abilities the simulation lacks are shown as "not tested"; Frost Abs
 mod on 1 Dec (after the first run). The bot (scripts/sim/ai_v1.js) uses Showdown's real damage numbers, so abilities that
 change damage count, but it plays tricky abilities worse than a good player would.
 
+First run (1 Dec, singles: 122 Pokemon x 1500 battles x ~7 variants = 1.3 million battles, 50 min with 8 workers): of 154
+other abilities 12 won surely more and 36 surely less; of 488 items 59 surely more (mostly Focus Sash over Choice Scarf /
+Leftovers) and 168 surely less; natures hardly mattered (4 more, 3 less). Every winner was played again in full 6 vs 6
+battles (800 each, `SIGMA_TEAM_SIZE=6`, `sim_variants.py check6`): items held 30 of 32 (about half the size, as one Pokemon
+is a sixth of the team instead of a third), abilities 9 of 10 (Gaiafinn's Iron Fist did not), natures 2 of 4. Only
+winners that held in both are taken: 30 items, 9 abilities, 2 natures in the singles sets.
+
 Our trainers' to-do list sits next to **Welcome back** (with a name in NAME): for each trainer you
 claimed, NPC you made and Pokemon you designed, the steps still open (name, battle sprite, map figure,
 VS picture, back + throw, story team; type, stats, ability, moves, the four DS sprites). A tap opens it.

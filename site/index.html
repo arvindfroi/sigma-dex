@@ -9075,10 +9075,11 @@ function setTestBox(s, fmt, redraw) {
       h("div", {class: "stchips"}, b.rows.slice().sort((x, y) => (y.base ? 0 : y.diff) - (x.base ? 0 : x.diff)).map(r =>
         h("span", {class: "stchip" + (r.base ? " base" : r.in_sim === false ? " off" : r.sure ? (r.diff > 0 ? " up" : " down") : ""),
           title: r.base ? "as suggested: wins " + t.win + " %" : r.in_sim === false ? "not in the battle test (the simulation does not have this ability yet)"
-            : "wins " + r.win + " % (" + pts(r.diff) + " points, ± " + r.ci + ")" + (r.sure ? "" : " - too small to be sure")},
+            : "wins " + r.win + " % (" + pts(r.diff) + " points, ± " + r.ci + ")" + (r.sure ? "" : " - too small to be sure") +
+              (r.check6 ? "; checked again 6 vs 6: " + pts(r.check6.diff) + (r.check6.diff > 0 ? "" : " (did not hold, so not used)") : "")},
           r.value, " ", h("small", {}, r.base ? "suggested" : r.in_sim === false ? "not tested" : pts(r.diff))))))),
-    h("div", {class: "sub"}, "The first suggested set played " + t.trials + " times (" + (fmt === "doubles" ? "4 against 4" : "3 against 3") +
-      ", random teammates and foes, the same battles for every choice), with only one thing swapped. Points = how many more battles out of 100 it won. Green or red = sure; grey = too close to call. Played by a simple battle bot, so tricky abilities may count for less than with a good player."));
+    h("div", {class: "sub"}, "The first set, " + t.trials + " battles (" + (fmt === "doubles" ? "4 vs 4" : "3 vs 3") +
+      "), the same battles for each swap. Points = extra wins per 100. Green / red = sure, grey = too close. Played by a simple bot."));
 }
 
 // The moves a Pokemon can have: its own learnset and every earlier stage's.

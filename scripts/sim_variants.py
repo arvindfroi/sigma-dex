@@ -5,6 +5,7 @@ det bedre?"): which of a Pokemon's abilities, items and natures wins more when e
     python scripts/sim_variants.py make EXPORT_DIR             # EXPORT_DIR/pools_final.json + variants.json (from sim_export.py)
     node scripts/sim/variant_test.js EXPORT_DIR/pools_final.json EXPORT_DIR/variants.json OUT.jsonl singles 1000 8
     python scripts/sim_variants.py analyse EXPORT_DIR OUT_singles.jsonl [OUT_doubles.jsonl]   # -> site/set_tests.json
+    python scripts/sim_variants.py check6 singles CHECK_VARIANTS.json CHECK.jsonl ...   # the winners again in 6 vs 6
 
 The tested Pokemon are our fully evolved ones (and those that never evolve). Variants of the suggested set (the first
 set in site/sets.json): every other ability it can have, the four items the suggester ranks highest (Choice items only for
@@ -171,12 +172,45 @@ def cmd_analyse(exp, files):
     return res
 
 
+def cmd_check6(kind, pairs):
+    """the winners again in full 6-against-6 battles (SIGMA_TEAM_SIZE=6 node variant_test.js CHECK_VARIANTS.json ...): a winner
+    in the small battles could be an effect of the small teams (Focus Sash counts more when a team has three Pokemon).
+    Writes check6 = {diff, ci} on those variants in site/set_tests.json; set_predictor.py only takes a winner whose check6
+    is above 0 too."""
+    res = json.loads(OUT.read_text(encoding="utf-8"))
+    for vfile, jfile in zip(pairs[::2], pairs[1::2]):
+        V = json.loads(Path(vfile).read_text(encoding="utf-8"))[kind]
+        by = defaultdict(list)
+        for line in open(jfile, encoding="utf-8"):
+            try:
+                r = json.loads(line)
+            except ValueError:
+                continue
+            if "o" in r:
+                by[r["sid"]].append(r["o"])
+        for sid, trials in by.items():
+            n = len(trials)
+            for i, x in enumerate(V[sid]["variants"]):
+                if i == 0:
+                    continue
+                d = [t[i] - t[0] for t in trials]
+                m = sum(d) / n
+                sd = math.sqrt(sum((y - m) ** 2 for y in d) / max(1, n - 1))
+                for v in res["kinds"][kind][sid]["variants"]:
+                    if v["what"] == x["what"] and v["value"] == x["value"]:
+                        v["check6"] = {"diff": round(100 * m, 1), "ci": round(100 * Z * sd / math.sqrt(n), 1), "trials": n}
+                        print("%-22s %-8s %-16s small %+5.1f  6v6 %+5.1f (± %.1f)" % (sid, x["what"], x["value"], v["diff"], 100 * m, 100 * Z * sd / math.sqrt(n)))
+    OUT.write_text(json.dumps(res, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8")
+
+
 def main():
     cmd = sys.argv[1]
     if cmd == "make":
         cmd_make(sys.argv[2])
     elif cmd == "analyse":
         cmd_analyse(sys.argv[2], sys.argv[3:])
+    elif cmd == "check6":
+        cmd_check6(sys.argv[2], sys.argv[3:])
     else:
         raise SystemExit(__doc__)
 

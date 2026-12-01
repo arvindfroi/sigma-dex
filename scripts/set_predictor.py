@@ -831,7 +831,10 @@ def apply_battle_test(sid, kind, r, d):
     for what in ("ability", "item", "nature"):
         if what == "ability" and t["base"].get("in_sim") is False:
             continue
-        wins = [v for v in t["variants"] if v["what"] == what and v.get("in_sim", True) and v.get("sure") and v["diff"] > 0]
+        # and still ahead in full 6 vs 6 battles: once a winner was checked, only checked ones count (a second-best never is)
+        checked = any("check6" in v for v in t["variants"] if v["what"] == what)
+        wins = [v for v in t["variants"] if v["what"] == what and v.get("in_sim", True) and v.get("sure") and v["diff"] > 0
+                and (not checked or (v.get("check6") or {}).get("diff", 0) > 0)]
         if not wins:
             continue
         best = max(wins, key=lambda v: v["diff"])
