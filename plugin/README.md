@@ -141,3 +141,11 @@ v0.4.1 (2026-12-01; Arvind: "volum- og pan-automasjon og pitch bend ... gjør de
   pan off). Logic-style (the file's CCs sent) saves the file's own control lists.
 - Test host: SIGMA_DS_HOST_KNOB="Panorering=24@8;Pitch bend=0.583@24" (CLAP values: an int knob's index from its
   minimum, a float knob's 0..1), and pitch bends sent in pc mode.
+
+v0.4.2 (2026-12-01): first real DAW test. Waveform Free 14.1 on this Mac (VST3), Arceus imported as 9 tracks, Sigma DS
+on each: every instance read its hidden ID at once (Arceus track 1..9, the right one per track), Waveform sends its
+playing flag and beats; the recording held all 827 notes on 9 tracks; the saved MIDI (12 tracks, a sound tag each,
+the IDs) is found as Arceus by the website and passes every game check but the loop (none set); website render vs the
+game MIDI: loudness 1.04, envelope 0.998, balance 0.588/0.583. Fixes from it: the status line's tick was a glyph the
+window's font lacks (now ✔); the save is named "<song> - min versjon.mid" (it had become "Arceus 2.mid" beside the
+game song's own Arceus.mid). The first click into the plugin window only focuses it in Waveform.

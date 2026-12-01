@@ -291,16 +291,17 @@ pub fn export_midi(d: &Data) -> Option<(Vec<u8>, usize, usize, String)> {
     Some((out, groups.len(), total, title))
 }
 
-/// Writes the recording to the user's Music/Sigma DS folder, a new name each time ("Champion battle 2.mid").
+/// Writes the recording to the user's Music/Sigma DS folder, a new name each time ("Arceus - min versjon 2.mid").
 pub fn save_midi(d: &Data) -> Result<(std::path::PathBuf, usize, usize), String> {
     let (bytes, tracks, notes, title) = export_midi(d).ok_or("Ingenting tatt opp ennå: spill sangen fra takt 1 til slutt først.")?;
     let dir = log_path().and_then(|p| p.parent().map(|p| p.to_path_buf())).ok_or("Fant ikke Musikk-mappa.")?;
     std::fs::create_dir_all(&dir).map_err(|e| e.to_string())?;
     let clean: String = title.chars().map(|c| if "\\/:*?\"<>|".contains(c) { '-' } else { c }).collect();
-    let mut path = dir.join(format!("{clean}.mid"));
+    // ("- min versjon": the game song's own MIDI may lie in the same folder, as Arceus.mid did in Waveform's test)
+    let mut path = dir.join(format!("{clean} - min versjon.mid"));
     let mut n = 2;
     while path.exists() {
-        path = dir.join(format!("{clean} {n}.mid"));
+        path = dir.join(format!("{clean} - min versjon {n}.mid"));
         n += 1;
     }
     std::fs::write(&path, bytes).map_err(|e| e.to_string())?;

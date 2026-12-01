@@ -1072,7 +1072,7 @@ fn status(ui: &mut egui::Ui, h: &Handle) {
         format!(
             "Toner inn: {} · ID: {} · DAW spiller: {} · posisjon: {}",
             notes,
-            if read { "lest ✓".to_string() } else if ids > 0 { format!("{} av 4 toner", ids.min(4)) } else { "ingen (spill fra takt 1)".to_string() },
+            if read { "lest ✔".to_string() } else if ids > 0 { format!("{} av 4 toner", ids.min(4)) } else { "ingen (spill fra takt 1)".to_string() },
             if g.daw_playing.load(Ordering::Relaxed) { "ja" } else if g.playing.load(Ordering::Relaxed) { "nei (ser at den spiller)" } else { "nei" },
             pos
         )
