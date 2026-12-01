@@ -546,17 +546,44 @@ canvas.pcbox { width: 360px; max-width: 100%; image-rendering: pixelated; border
 .setbtn:hover { border-color: var(--pri); }
 .setbtn .mvs { font-size: 13px; }
 .setbtn .say { font-size: 12px; color: var(--muted); }
-.settest { margin-top: 8px; font-size: 13px; }
-.settest summary { cursor: pointer; }
-.settest .strow { display: flex; gap: 8px; align-items: baseline; margin: 6px 0; flex-wrap: wrap; }
-.settest .stlabel { width: 56px; color: var(--muted); flex: none; }
-.settest .stchips { display: flex; flex-wrap: wrap; gap: 4px; min-width: 0; }
-.settest .stchip { border: 2px solid var(--line); padding: 1px 6px; white-space: nowrap; }
-.settest .stchip small { color: var(--muted); }
-.settest .stchip.base { border-style: dashed; }
-.settest .stchip.up { border-color: var(--good); } .settest .stchip.up small { color: var(--good); font-weight: 700; }
-.settest .stchip.down { border-color: var(--bad); } .settest .stchip.down small { color: var(--bad); font-weight: 700; }
-.settest .stchip.off { opacity: .55; }
+.settest { margin-top: 10px; border: 2px solid var(--line); background: var(--soft); font-size: 13px; }
+.settest > summary { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; padding: 7px 10px; cursor: pointer; list-style: none; }
+.settest > summary::-webkit-details-marker { display: none; }
+.settest > summary::before { content: "▶"; font-size: 10px; color: var(--pri); transition: transform .15s; }
+.settest[open] > summary::before { transform: rotate(90deg); }
+.settest[open] > summary { border-bottom: 2px solid var(--line); }
+.settest .sttitle { font-family: var(--display); font-size: 14px; color: var(--ink); margin-right: 2px; }
+.settest .stpill { font-family: var(--display); font-size: 12px; padding: 1px 7px; border: 2px solid; white-space: nowrap; }
+.settest .stpill.up { color: var(--good); border-color: var(--good); background: color-mix(in srgb, var(--good) 10%, var(--panel)); }
+.settest .stpill.ok { color: var(--muted); border-color: var(--edge2); background: var(--panel); }
+.settest .stbody { padding: 4px 10px 10px; }
+.settest .stgroup { margin-top: 8px; }
+.settest .sthead, .settest .strow { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(64px, 1fr) 38px; gap: 8px; align-items: center; }
+.settest .sthead { font-family: var(--display); font-size: 12px; color: var(--muted); text-transform: uppercase; letter-spacing: .5px; margin-bottom: 2px; }
+.settest .staxis { display: flex; justify-content: space-between; gap: 4px; text-transform: none; letter-spacing: 0; }
+.settest .staxis small { font-family: var(--body); font-size: 10px; opacity: .8; white-space: nowrap; }
+.settest .strow { padding: 3px 0; }
+.settest .strow + .strow { border-top: 1px dashed var(--line); }
+.settest .stname { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.settest .stname small { display: block; font-size: 10px; color: var(--muted); line-height: 1.2; }
+.settest .stval { text-align: right; font-family: var(--display); font-size: 12px; color: var(--muted); }
+.settest .stbar { position: relative; height: 14px; background: var(--panel); border: 1px solid var(--line); }
+.settest .stbar::after { content: ""; position: absolute; left: 50%; top: -3px; bottom: -3px; width: 2px; margin-left: -1px; background: var(--edge); }
+.settest .stbar.off { background: repeating-linear-gradient(45deg, var(--panel) 0 4px, var(--line) 4px 6px); opacity: .6; }
+.settest .stbar i { position: absolute; top: 0; bottom: 0; }
+.settest .stbar .rng { top: 4px; bottom: 4px; background: var(--edge2); opacity: .45; }
+.settest .stbar .fill { top: 2px; bottom: 2px; background: var(--muted); opacity: .55; }
+.settest .stbar .mid { left: 50%; width: 10px; margin-left: -5px; top: 1px; bottom: 1px; background: var(--pri); }
+.settest .strow.up .fill, .settest .strow.taken .fill { background: var(--good); opacity: 1; }
+.settest .strow.down .fill { background: var(--bad); opacity: 1; }
+.settest .strow.up .stval, .settest .strow.taken .stval { color: var(--good); }
+.settest .strow.down .stval { color: var(--bad); }
+.settest .strow.taken .stname { font-weight: 700; }
+.settest .strow.taken .stname small { color: var(--good); font-weight: 400; }
+.settest .strow.taken .stname::before { content: "★ "; color: var(--gold); }
+.settest .strow.base .stname small { color: var(--pri); }
+.settest .strow.off { opacity: .6; }
+.settest .stfoot { margin-top: 10px; font-size: 11px; color: var(--muted); line-height: 1.4; }
 .threats { display: flex; flex-wrap: wrap; gap: 6px; }
 .threat { display: flex; align-items: center; gap: 6px; padding: 2px 8px 2px 2px; min-height: 0; background: var(--panel); border: 2px solid var(--line); color: var(--ink); }
 .threat img { width: 32px; height: 32px; object-fit: cover; object-position: top; }
@@ -9058,28 +9085,46 @@ function setTestBox(s, fmt, redraw) {
   const t = SETTESTS && ((SETTESTS.kinds || {})[fmt] || {})[s.id];
   if (!t) return null;
   const pts = v => (v > 0 ? "+" : v < 0 ? "−" : "±") + Math.abs(v).toFixed(1);
-  const best = what => {
-    const rows = [{value: t.base[what], diff: 0, base: true, in_sim: what !== "ability" || t.base.in_sim !== false}]
-      .concat(t.variants.filter(v => v.what === what));
-    const top = rows.filter(r => r.in_sim !== false).sort((a, b) => b.diff - a.diff)[0];
-    if (what === "ability" && t.base.in_sim === false) return {rows, top: null};      // its own ability is not in the simulation: no winner
-    return {rows, top: top && (top.base || top.sure) ? top : null};
+  // the same rule as set_predictor.py apply_battle_test: a sure winner, still ahead 6 vs 6 where that was checked, is in the set now
+  const part = what => {
+    const ab = what === "ability";
+    const rows = [{value: t.base[what], diff: 0, base: true, in_sim: !ab || t.base.in_sim !== false}].concat(t.variants.filter(v => v.what === what));
+    const checked = rows.some(r => r.check6);
+    const ok = r => !r.base && r.in_sim !== false && r.sure && r.diff > 0 && (!checked || (r.check6 && r.check6.diff > 0));
+    const taken = ab && t.base.in_sim === false ? null : rows.filter(ok).sort((a, b) => b.diff - a.diff)[0] || null;
+    return {what, rows, taken, baseOff: ab && t.base.in_sim === false};
   };
-  const parts = ["ability", "item", "nature"].map(what => [what, best(what)]).filter(([, b]) => b.rows.length > 1);
+  const parts = ["ability", "item", "nature"].map(part).filter(p => p.rows.length > 1);
   if (!parts.length) return null;
-  const winners = parts.map(([what, b]) => b.top && !b.top.base ? b.top.value : null).filter(Boolean);
+  const scale = Math.max(5, Math.min(30, ...parts.flatMap(p => p.rows.filter(r => r.in_sim !== false).map(r => Math.abs(r.diff) + (r.ci || 0)))));
+  const pct = v => 50 + 50 * Math.max(-1, Math.min(1, v / scale));
+  const taken = parts.filter(p => p.taken);
+  const bar = r => {
+    if (r.in_sim === false) return h("div", {class: "stbar off"});
+    const a = pct(Math.min(0, r.diff)), b = pct(Math.max(0, r.diff));
+    return h("div", {class: "stbar"},
+      r.base ? null : h("i", {class: "rng", style: "left:" + pct(r.diff - r.ci) + "%;width:" + (pct(r.diff + r.ci) - pct(r.diff - r.ci)) + "%"}),
+      r.base ? h("i", {class: "mid"}) : h("i", {class: "fill", style: "left:" + a + "%;width:" + Math.max(1, b - a) + "%"}));
+  };
+  const row = (p, r) => {
+    const cls = r.base ? "base" : r.in_sim === false ? "off" : r === p.taken ? "taken" : r.sure ? (r.diff > 0 ? "up" : "down") : "close";
+    const tag = r.base ? (p.taken ? "was suggested" : p.baseOff ? "suggested · not in the sim" : "suggested") : r === p.taken ? "suggested now" : r.in_sim === false ? "not in the sim" : "";
+    const tip = r.base ? "As suggested: wins " + t.win + " of 100" : r.in_sim === false ? "The simulation does not have this ability yet"
+      : "Wins " + r.win + " of 100 (" + pts(r.diff) + ", ± " + r.ci + ")" + (r.sure ? "" : ", too close to call") +
+        (r.check6 ? ". Again 6 vs 6: " + pts(r.check6.diff) + (r.check6.diff > 0 ? "" : ", did not hold") : "");
+    return h("div", {class: "strow " + cls, title: tip},
+      h("span", {class: "stname"}, r.value, tag ? h("small", {}, tag) : null), bar(r),
+      h("span", {class: "stval"}, r.base || r.in_sim === false ? "" : pts(r.diff)));
+  };
   return h("details", {class: "settest"},
-    h("summary", {}, h("b", {}, "Battle test"), " ", winners.length ? winners.join(", ") + " won more than the suggestion"
-      : "the suggested " + parts.map(([what]) => what).join(parts.length > 2 ? ", " : " and ").replace(/, (?=[^,]*$)/, " and ") + " held up"),
-    parts.map(([what, b]) => h("div", {class: "strow"}, h("span", {class: "stlabel"}, what[0].toUpperCase() + what.slice(1)),
-      h("div", {class: "stchips"}, b.rows.slice().sort((x, y) => (y.base ? 0 : y.diff) - (x.base ? 0 : x.diff)).map(r =>
-        h("span", {class: "stchip" + (r.base ? " base" : r.in_sim === false ? " off" : r.sure ? (r.diff > 0 ? " up" : " down") : ""),
-          title: r.base ? "as suggested: wins " + t.win + " %" : r.in_sim === false ? "not in the battle test (the simulation does not have this ability yet)"
-            : "wins " + r.win + " % (" + pts(r.diff) + " points, ± " + r.ci + ")" + (r.sure ? "" : " - too small to be sure") +
-              (r.check6 ? "; checked again 6 vs 6: " + pts(r.check6.diff) + (r.check6.diff > 0 ? "" : " (did not hold, so not used)") : "")},
-          r.value, " ", h("small", {}, r.base ? "suggested" : r.in_sim === false ? "not tested" : pts(r.diff))))))),
-    h("div", {class: "sub"}, "The first set, " + t.trials + " battles (" + (fmt === "doubles" ? "4 vs 4" : "3 vs 3") +
-      "), the same battles for each swap. Points = extra wins per 100. Green / red = sure, grey = too close. Played by a simple bot."));
+    h("summary", {}, h("span", {class: "sttitle"}, "Battle test"),
+      taken.length ? taken.map(p => h("span", {class: "stpill up"}, "↑ " + p.taken.value)) : h("span", {class: "stpill ok"}, "✓ suggestion holds up")),
+    h("div", {class: "stbody"},
+      parts.map(p => h("div", {class: "stgroup"},
+        h("div", {class: "sthead"}, h("span", {}, p.what), h("span", {class: "staxis"}, h("small", {}, "− worse"), h("small", {}, "better +"))),
+        p.rows.slice().sort((x, y) => (y.base ? 0 : y.in_sim === false ? -99 : y.diff) - (x.base ? 0 : x.in_sim === false ? -99 : x.diff)).map(r => row(p, r)))),
+      h("div", {class: "stfoot"}, t.trials + " battles (" + (fmt === "doubles" ? "4 vs 4" : "3 vs 3") + "), the same ones for every swap; " +
+        Math.round(t.win) + " of 100 won as suggested. Bar = extra wins per 100, band = how sure, colour = sure. ★ = now in the set (held in 6 vs 6 too).")));
 }
 
 // The moves a Pokemon can have: its own learnset and every earlier stage's.
