@@ -71,7 +71,12 @@ Checks without a DAW (`SIGMA_DS_DATA=../musikk_kit/sigma_ds.dat`):
     cargo run --release --offline --example host -- "target/bundled/Sigma DS.clap/Contents/MacOS/Sigma DS" SONG.mid 20 [tracks|merged|channels] [OUT.wav]
     # (SIGMA_DS_TEST_YES=1 answers Ja by itself; the host plays twice and records the second pass)
 
-Mac (all in one): `./build_mac.sh` builds the VST3, the AU for Logic and `musikk_kit/Sigma_DS_Mac.zip`. The AU is
+Mac (all in one): `./build_mac.sh` builds the VST3, the AU for Logic and `musikk_kit/Sigma_DS_Mac.zip`, universal
+(Apple chips + Intel; the Intel half is not run here: no Rosetta on this Mac). Users install with one Terminal line,
+`curl -fsSL https://arvindfroi.github.io/sigma-dex/music/install_mac.sh | sh` (`scripts/music/install_mac.sh`, in
+music_site.zip; the MUSIC page's MAC button copies it): it fetches the zip from the release with curl (so no
+quarantine), copies the VST3 and the AU into ~/Library/Audio/Plug-Ins, the sample songs to ~/Music/Sigma DS, refreshes
+the AU registry and runs `auval` (Arvind 1 Dec: Logic users did not get "run the same line again with that path"). The AU is
 `au/CMakeLists.txt`: clap-wrapper (free-audio, MIT) turns the CLAP build into `Sigma DS.component` with the CLAP and its
 data file inside (`Contents/PlugIns`); SDKs are plain clones in `~/sigma-toolchain/src` (clap, clap-wrapper,
 AudioUnitSDK; the newest AudioUnitSDK needs C++23 and clap-wrapper's -Werror off). Checked 2026-12-01 with Apple's

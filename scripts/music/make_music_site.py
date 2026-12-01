@@ -116,7 +116,9 @@ def main():
         # the website's player for uploaded versions: Sigma DS's engine (plugin/sigma-web, built with
         # `cargo build --release -p sigma_web --target wasm32-unknown-unknown`) and the plugin's data file
         engine = [(os.path.join(ROOT, 'plugin/target/wasm32-unknown-unknown/release/sigma_web.wasm'), 'engine/sigma_web.wasm'),
-                  (a.dat, 'engine/sigma_ds.dat')]
+                  (a.dat, 'engine/sigma_ds.dat'),
+                  # the Mac installer the MUSIC page's MAC button copies a Terminal line for
+                  (os.path.join(HERE, 'install_mac.sh'), 'install_mac.sh')]
         for src, _ in engine:
             if not os.path.exists(src): sys.exit('missing %s (build it first)' % src)
         with zipfile.ZipFile(out + '/music_site.zip', 'w', zipfile.ZIP_STORED) as z:
