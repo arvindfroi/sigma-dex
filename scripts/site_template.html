@@ -243,6 +243,11 @@ img[src$="ds-icon.png"] { aspect-ratio: 1 / 1; object-fit: cover !important; obj
 .mtools input { flex: 1 1 220px; }
 .mtools select { flex: 0 1 230px; }
 .mtools .n { font-family: var(--display); font-size: 13px; color: var(--muted); }
+.mtools .upbig { flex: 0 0 auto; }
+.steps div > button { margin-top: 6px; }
+.vfound { grid-column: 1 / -1; font-size: 13px; color: var(--muted); min-height: 1em; }
+.vfound button { margin-left: 6px; }
+.vhow { margin: 6px 0 0; padding-left: 18px; }
 .dexlist.songs tr.mon td:first-child { padding-left: 6px; width: 44px; }
 .dexlist.songs tr.mon td:first-child::before { content: none; }
 .dexlist.songs .pl { width: 34px; height: 30px; padding: 0; font-size: 13px; }
@@ -10739,31 +10744,113 @@ function checkRow(v, s) {
   if (!v.info && !v.checking) refreshCheck(v, s);
   return h("tr", {class: "vcheck"}, td);
 }
-function uploadVersion(s) {
-  const file = h("input", {type: "file", accept: ".mid,.midi,audio/midi"});
-  const title = h("input", {type: "text", maxlength: 80, placeholder: "e.g. Champion (rock remix)"});
+// Several MIDI files picked at once become one (Ableton exports one clip per file: one file per track): every file's
+// tracks side by side in a type-1 file. They must share the timing (ticks per quarter note).
+function mergeMidi(files) {
+  if (files.length === 1) return files[0];
+  let ppq = null; const chunks = [];
+  for (const b of files) {
+    const dv = new DataView(b.buffer, b.byteOffset, b.byteLength);
+    if (b.length < 14 || dv.getUint32(0) !== 0x4d546864) throw new Error("One of the files is not a MIDI file (.mid).");
+    const div = dv.getUint16(12);
+    if (div & 0x8000) throw new Error("One of the files uses film timing (SMPTE): export it as a normal MIDI file.");
+    if (ppq !== null && div !== ppq) throw new Error("The files have different timing: export them all from the same program.");
+    ppq = div;
+    let pos = 8 + dv.getUint32(4);
+    for (let t = 0, n = dv.getUint16(10); t < n && pos + 8 <= b.length && dv.getUint32(pos) === 0x4d54726b; t++) {
+      const end = Math.min(b.length, pos + 8 + dv.getUint32(pos + 4));
+      chunks.push(b.subarray(pos, end)); pos = end;
+    }
+  }
+  const out = new Uint8Array(14 + chunks.reduce((a, c) => a + c.length, 0));
+  out.set([0x4d, 0x54, 0x68, 0x64, 0, 0, 0, 6, 0, 1, chunks.length >> 8, chunks.length & 255, ppq >> 8, ppq & 255]);
+  let at = 14;
+  for (const c of chunks) { out.set(c, at); at += c.length; }
+  return out;
+}
+// How to get the MIDI out of each DAW (2026-12-01, Arvind: people who build their own Champion theme did not know where
+// or how to upload, nor what to export): the format is a MIDI file, never the FL project or audio.
+const EXPORT_HOW = [["FL Studio", "File → Export → MIDI file (the whole song in one file)"],
+  ["Logic", "select all regions (⌘A), File → Export → Selection as MIDI File"],
+  ["Ableton", "per track: select from bar 1, Consolidate (⌘J), right-click → Export MIDI Clip. Pick all the files at once"]];
+// Which game song a file is: its hidden ID (the page's MIDI files, kept through FL and Logic), else its notes; null for a
+// song of one's own. The engine's sd_identify; 213/213 by ID, no random song taken for a game song (0/300).
+async function identifySong(bytes) {
+  const x = await loadEngine();
+  if (!x.sd_identify) return null;          // an engine from before 1 Dec
+  const p = x.sd_alloc(bytes.length);
+  new Uint8Array(x.memory.buffer, p, bytes.length).set(bytes);
+  const r = x.sd_identify(p, bytes.length);
+  x.sd_free(p, bytes.length);
+  if (r === -2) throw new Error("That file could not be read as MIDI.");
+  const info = JSON.parse(new TextDecoder().decode(new Uint8Array(x.memory.buffer, x.sd_info(), x.sd_info_len())));
+  const song = r >= 0 ? DEX.music.songs.find(z => z.seq === r) : null;
+  return song ? {song, how: info.how} : null;
+}
+// Upload a version: from the big button above the list (start = null) or a song's own ⬆ (start = that song). The song it
+// goes under is found from the file when it is built on the game song; a song of one's own asks which song it replaces.
+function uploadVersion(start) {
+  const songs = DEX.music.songs.slice().sort((a, b) => a.title.localeCompare(b.title));
+  const file = h("input", {type: "file", multiple: true, accept: ".mid,.midi,audio/midi,.flp"});
+  const pick = h("select", {}, h("option", {value: ""}, "Pick the song it replaces"),
+    songs.map(z => h("option", {value: z.name}, z.title + " · " + z.group)));
+  if (start) pick.value = start.name;
+  const found = h("div", {class: "vfound"});
+  const title = h("input", {type: "text", maxlength: 80, placeholder: "e.g. Champion (my own)"});
   const note = h("input", {type: "text", maxlength: 300, placeholder: "optional"});
   const error = h("div", {class: "error", role: "alert"});
   const save = h("button", {type: "submit", class: "primary"}, "Upload");
+  let bytes = null, fname = "", reading = 0;
+  file.addEventListener("change", async () => {
+    const list = [...file.files], mine = ++reading;
+    bytes = null; error.textContent = ""; found.replaceChildren();
+    if (!list.length) return;
+    try {
+      const bufs = await Promise.all(list.map(async f => new Uint8Array(await f.arrayBuffer())));
+      if (bufs.some((b, i) => /\.flp$/i.test(list[i].name) || (b[0] === 0x46 && b[1] === 0x4c && b[2] === 0x68 && b[3] === 0x64)))
+        throw new Error("That is the FL project (.flp). The page needs a MIDI file: in FL, File → Export → MIDI file, then pick that file.");
+      const merged = mergeMidi(bufs);
+      if (merged.length < 14 || merged[0] !== 0x4d || merged[1] !== 0x54 || merged[2] !== 0x68 || merged[3] !== 0x64)
+        throw new Error("That is not a MIDI file. Export the song as MIDI (.mid), not as audio.");
+      if (merged.length > 1024 * 1024) throw new Error("The MIDI file is larger than 1 MB.");
+      bytes = merged; fname = list.length === 1 ? list[0].name.replace(/\.midi$/i, ".mid") : "merged.mid";
+      if (!title.value.trim()) title.value = list[0].name.replace(/\.(midi?|mid)$/i, "").slice(0, 80);
+      found.textContent = (list.length > 1 ? list.length + " files, made into one. " : "") + "Looking for the song…";
+      const hit = await identifySong(bytes).catch(() => null);
+      if (mine !== reading) return;
+      const files = list.length > 1 ? list.length + " files, made into one. " : "";
+      if (!hit) { found.textContent = files + (pick.value ? "A song of your own: it goes under the song picked below." : "A song of your own: pick the song it replaces below."); return; }
+      if (!start) pick.value = hit.song.name;
+      const why = hit.how === "id" ? "its hidden ID" : "its notes";
+      found.replaceChildren(...[files + (pick.value === hit.song.name ? "✓ It is " + hit.song.title + " (from " + why + ")."
+        : "The file looks like " + hit.song.title + " (from " + why + "). "),
+        pick.value !== hit.song.name ? h("button", {type: "button", class: "small", onclick: ev => { pick.value = hit.song.name; ev.currentTarget.remove(); }}, "Use it") : null].filter(Boolean));
+    } catch (err) { if (mine === reading) { error.textContent = err.message; found.replaceChildren(); } }
+  });
   async function submit(ev) {
     ev.preventDefault();
-    const f = file.files[0];
-    if (!f) { error.textContent = "Pick your MIDI file (.mid)."; return; }
-    if (f.size > 1024 * 1024) { error.textContent = "The MIDI file is larger than 1 MB."; return; }
-    save.disabled = true; error.textContent = "Uploading\u2026";
+    const s = DEX.music.songs.find(z => z.name === pick.value);
+    if (!bytes) { error.textContent = error.textContent || "Pick your MIDI file (.mid)."; return; }
+    if (!s) { error.textContent = "Pick the game song it replaces."; return; }
+    save.disabled = true; error.textContent = "Uploading…";
     try {
       const row = await postForm("music-version", {key: remember.get("key"), song: s.name, title: title.value.trim(), note: note.value.trim(), editor: me(),
-        file: new File([f], f.name.replace(/\.midi$/i, ".mid"), {type: "audio/midi"})});
+        file: new File([bytes], fname, {type: "audio/midi"})});
       ((musicVersions ||= {})[s.name] ||= []).unshift(row);
       checksOpen.add(row.id);
-      closeDialog(); drawSongRows();
+      closeDialog();
+      // show it: the whole list, the new version under its song with its game check open
+      musicQuery = ""; musicGroup = ""; renderMusic();
+      const at = document.getElementById("vck-" + row.id);
+      if (at) at.closest("tr").scrollIntoView({block: "center", behavior: "smooth"});
     } catch (err) { error.textContent = err.message; save.disabled = false; }
   }
   showDialog(h("form", {novalidate: true, onsubmit: submit},
-    h("div", {class: "top"}, h("div", {}, h("div", {class: "sub"}, "Your version of"), h("h3", {}, s.title)),
+    h("div", {class: "top"}, h("div", {}, h("div", {class: "sub"}, start ? "Your version of" : "Upload"), h("h3", {}, start ? start.title : "Your song")),
       h("div", {class: "actions"}, h("button", {type: "button", onclick: closeDialog}, "Cancel"))),
-    h("div", {class: "hint"}, "Export your song from FL, Ableton or Logic as MIDI. It plays here with the game's sounds, under the original, with a check of what the game can play."),
-    h("div", {class: "fields"}, field("MIDI file", file, "wide"), field("Title", title, "wide"), field("Note", note, "wide")),
+    h("div", {class: "hint"}, "A MIDI file (.mid), not the project or audio. It plays here with the game's sounds, with a check of what the game can play. Your own song? Afterwards pick a game sound per track under CHECK.",
+      h("ul", {class: "vhow"}, EXPORT_HOW.map(([daw, how]) => h("li", {}, h("b", {}, daw + ": "), how)))),
+    h("div", {class: "fields"}, field("MIDI file", file, "wide"), found, field("Replaces", pick, "wide"), field("Title", title, "wide"), field("Note", note, "wide")),
     h("div", {class: "savebar"}, error, save)));
 }
 function playSong(s) {
@@ -10871,7 +10958,8 @@ function renderMusic() {
           h("div", {}, h("b", {}, "Install"), h("span", {}, "Mac: one line \u00b7 Windows: copy a folder")),
           h("div", {}, h("b", {}, "Import"), h("span", {}, "FL: tick \u201cCreate one channel per track\u201d")),
           h("div", {}, h("b", {}, "Play"), h("span", {}, "from bar 1: every track gets its sound")),
-          h("div", {}, h("b", {}, "Upload"), h("span", {}, "your version \u2b06 under the song")))),
+          h("div", {}, h("b", {}, "Upload"), h("span", {}, "your song as MIDI (.mid)"),
+            DEX.web.url ? h("button", {type: "button", class: "primary small", onclick: () => uploadVersion(null)}, "\u2b06 UPLOAD") : null))),
       h("details", {class: "mhelp"}, h("summary", {}, "Install help"),
         h("div", {},
           h("b", {}, "Mac (FL, Ableton and Logic): "), "press MAC above, open Terminal (\u2318 + space, type Terminal, Enter), paste with \u2318V and press Enter. It installs everything and says when it is done. Then restart your DAW: in Logic it is under AU Instruments \u2192 Sigma", h("br"),
@@ -10880,8 +10968,11 @@ function renderMusic() {
           h("b", {}, "Import: "), "FL: File \u2192 Import \u2192 MIDI file, tick ", code("Create one channel per track"), " (not by dragging onto the Channel rack) \u00b7 Ableton: drag the file into Arrangement \u00b7 Logic: File \u2192 Import \u2192 MIDI File. One track per instrument", h("br"),
           h("b", {}, "Then: "), "Sigma DS on every track, press play from bar 1: every track gets its sound at once (each track starts with a hidden ID, four tiny notes at the very bottom: keep them)", h("br"),
           h("b", {}, "Own song? "), "skip the MIDI and pick a sound per track in the plugin", h("br"),
+          h("b", {}, "Upload: "), "export a MIDI file (.mid), not the project or audio. ", EXPORT_HOW.map(([daw, how]) => [daw + ": " + how, " \u00b7 "]).flat().slice(0, -1),
+          ". Then \u2b06 UPLOAD YOUR SONG above the list and pick the song it replaces", h("br"),
           h("b", {}, "Mac by hand: "), h("a", {href: M.plugin.mac}, "the Mac zip"), " (the line above does the same)"))),
     h("div", {class: "mtools"},
+      DEX.web.url ? h("button", {type: "button", class: "primary upbig", onclick: () => uploadVersion(null)}, "\u2b06 UPLOAD YOUR SONG") : null,
       h("input", {type: "search", placeholder: "Search songs", "aria-label": "Search songs", value: musicQuery,
         oninput: ev => { musicQuery = ev.target.value; drawSongRows(); }}),
       h("select", {"aria-label": "Kind of song", onchange: ev => { musicGroup = ev.target.value; drawSongRows(); }},

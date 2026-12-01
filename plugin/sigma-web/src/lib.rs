@@ -341,6 +341,49 @@ fn cc_name(cc: u8) -> String {
     }
 }
 
+/// Which game song a MIDI file is (the website's upload finds it, the person confirms it): the hidden ID at the start
+/// of the tracks (Sigma DS's own MIDI files, kept through FL/Logic), else the notes (at least 30 % of the first 600 must
+/// sit in one song at one offset, over at least 8 keys, as the plugin's own recognition asks with 60 %).
+/// Returns the song's sequence number, -1 = not a game song's notes, -2 = not a MIDI file, -3 = sounds not loaded.
+/// sd_info() then holds {"seq":..,"how":"id"|"notes"|null}.
+///
+/// # Safety
+/// `p..p+n` must be readable.
+#[no_mangle]
+pub unsafe extern "C" fn sd_identify(p: *const u8, n: usize) -> i32 {
+    let i = &mut *std::ptr::addr_of_mut!(INFO);
+    *i = "{\"seq\":-1,\"how\":null}".into();
+    let Some(d) = (&*std::ptr::addr_of!(DATA)).clone() else { return -3 };
+    let Some(m) = read_midi(std::slice::from_raw_parts(p, n)) else { return -2 };
+    let to48 = |t: u64| ((t as f64) * 48.0 / m.ppq as f64).round() as i64;
+    // the IDs: the song most tracks name
+    let mut by_id: HashMap<usize, usize> = HashMap::new();
+    for ids in &m.ids {
+        let idn: Vec<(i64, u8)> = ids.iter().map(|&(t, k)| (to48(t), k)).collect();
+        if let Some((sid, _)) = shared::decode_id(&d, &idn) {
+            *by_id.entry(sid).or_insert(0) += 1;
+        }
+    }
+    let found = if let Some((&sid, _)) = by_id.iter().max_by_key(|(s, c)| (**c, std::cmp::Reverse(**s))) {
+        Some((sid, "id"))
+    } else {
+        let mut heard: Vec<(i64, u8)> =
+            m.evs.iter().filter(|e| e.bytes[0] & 0xF0 == 0x90 && e.bytes[2] > 0).map(|e| (to48(e.tick), e.bytes[1])).collect();
+        heard.sort();
+        heard.dedup();
+        heard.truncate(600);
+        shared::recognise_share(&shared::build_index(&d), &heard, &HashSet::new(), None, 0.3).map(|c| (c.song, "notes"))
+    };
+    match found {
+        Some((sid, how)) => {
+            let seq = d.songs[sid].seq as i32;
+            *i = format!("{{\"seq\":{},\"how\":\"{}\"}}", seq, how);
+            seq
+        }
+        None => -1,
+    }
+}
+
 /// # Safety
 /// `p..p+n` and `sp..sp+sn` must be readable; sd_load must have succeeded.
 #[no_mangle]
@@ -374,7 +417,19 @@ pub unsafe extern "C" fn sd_render(p: *const u8, n: usize, seq: i32, max_seconds
         if let Some((&off, &v)) = votes.iter().max_by_key(|(o, v)| (**v, -o.abs())) {
             // a version built on the game song: a fair share of its notes are the song's (a new song's notes hit
             // some by chance)
-            if v >= 8 && v * 10 >= considered * 3 {
+            // and over at least 8 different keys, as the plugin asks: a song of one's own in a narrow range (a bass or
+            // drum part, keys 30-42) hit 30 % by chance and got the song's first sound (Emil's upload, 1 Dec 2026)
+            let keys: HashSet<u8> = m
+                .evs
+                .iter()
+                .filter(|e| e.bytes[0] & 0xF0 == 0x90 && e.bytes[2] > 0)
+                .take(400)
+                .filter(|e| by_key[e.bytes[1] as usize & 127].contains(&(to48(e.tick) + off)))
+                .map(|e| e.bytes[1])
+                .collect();
+            // (a short jingle with fewer keys than that needs all of its own)
+            let song_keys = by_key.iter().filter(|k| !k.is_empty()).count();
+            if v >= 8 && v * 10 >= considered * 3 && keys.len() >= 8.min(song_keys) {
                 offset = off;
                 matched_song = true;
             }

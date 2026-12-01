@@ -450,6 +450,12 @@ pub fn build_index(d: &Data) -> Index {
 /// The best song for the notes heard: votes for (song, offset) by every note's key; the offset is song tick minus
 /// DAW tick, so a clip may sit anywhere in the DAW.
 pub fn recognise(ix: &Index, heard: &[(i64, u8)], skip: &HashSet<usize>, only: Option<usize>) -> Option<Candidate> {
+    recognise_share(ix, heard, skip, only, 0.6)
+}
+
+/// `recognise` with the share of the heard notes the best song must hold (the plugin asks 60 %; the website's upload,
+/// where the person confirms the song, takes a remix that keeps 30 %).
+pub fn recognise_share(ix: &Index, heard: &[(i64, u8)], skip: &HashSet<usize>, only: Option<usize>, share: f64) -> Option<Candidate> {
     if heard.len() < 16 {
         return None;
     }
@@ -475,7 +481,7 @@ pub fn recognise(ix: &Index, heard: &[(i64, u8)], skip: &HashSet<usize>, only: O
     ranked.sort_by(|a, b| b.0.cmp(&a.0).then(a.1.cmp(&b.1)));
     let (n, s, off) = *ranked.first()?;
     // at least 16 notes, and 60 % of what was heard, so a new song of one's own is not taken for a game song
-    let need = (heard.len() as f64 * 0.6).max(16.0) as u32;
+    let need = (heard.len() as f64 * share).max(16.0) as u32;
     if n < need {
         return None;
     }
