@@ -235,6 +235,14 @@ fn read_midi(b: &[u8]) -> Option<Midi> {
     Some(Midi { ppq, tempos, evs, names, marks, bar: bar.unwrap_or(4.0), ids })
 }
 
+/// "Trumpet [700:29]": the bank and program in square brackets at the end of a track's name
+fn sound_tag(name: &str) -> Option<(u16, u16)> {
+    let a = name.rfind('[')?;
+    let inner = name[a + 1..].strip_suffix(']')?;
+    let (b, p) = inner.split_once(':')?;
+    Some((b.trim().parse().ok()?, p.trim().parse().ok()?))
+}
+
 fn seconds_at(tick: u64, tempos: &[(u64, u32)], ppq: u64) -> f64 {
     let (mut s, mut pt, mut us) = (0.0, 0u64, 500_000u32);
     for &(t, u) in tempos {
@@ -462,6 +470,16 @@ pub unsafe extern "C" fn sd_render(p: *const u8, n: usize, seq: i32, max_seconds
     let sets: Vec<HashSet<(i64, u8)>> = song_idx
         .map(|si| d.songs[si].tracks.iter().map(|t| t.notes.iter().map(|n| (n.tick as i64, n.key)).collect()).collect())
         .unwrap_or_default();
+    // FL's "Prepare for MIDI export" gives every channel program 0 (Emil's export, 1 Dec 2026: all Grand Piano): a
+    // program 0 on every track says nothing, the names say more
+    let pcs: Vec<(u8, u8)> = (0..ntracks)
+        .filter_map(|ti| {
+            let pc = m.evs.iter().find(|e| e.track == ti && e.bytes[0] & 0xF0 == 0xC0)?.bytes[1];
+            let cc0 = m.evs.iter().find(|e| e.track == ti && e.bytes[0] & 0xF0 == 0xB0 && e.bytes[1] == 0).map(|e| e.bytes[2]).unwrap_or(0);
+            Some((pc, cc0))
+        })
+        .collect();
+    let pc_says_nothing = pcs.len() >= 2 && pcs.iter().all(|&p| p == (0, 0));
     for ti in 0..ntracks {
         let notes: Vec<(i64, u8)> = m
             .evs
@@ -469,7 +487,7 @@ pub unsafe extern "C" fn sd_render(p: *const u8, n: usize, seq: i32, max_seconds
             .filter(|e| e.track == ti && e.bytes[0] & 0xF0 == 0x90 && e.bytes[2] > 0)
             .map(|e| (to48(e.tick), e.bytes[1]))
             .collect();
-        let first_pc = m.evs.iter().find(|e| e.track == ti && e.bytes[0] & 0xF0 == 0xC0).map(|e| e.bytes[1]);
+        let first_pc = m.evs.iter().find(|e| e.track == ti && e.bytes[0] & 0xF0 == 0xC0).map(|e| e.bytes[1]).filter(|_| !pc_says_nothing);
         let first_cc0 = m.evs.iter().find(|e| e.track == ti && e.bytes[0] & 0xF0 == 0xB0 && e.bytes[1] == 0).map(|e| e.bytes[2]).unwrap_or(0);
         let channel = m.evs.iter().find(|e| e.track == ti && e.bytes[0] & 0xF0 == 0x90).map(|e| e.bytes[0] & 15);
         let name = &m.names[ti];
@@ -478,6 +496,14 @@ pub unsafe extern "C" fn sd_render(p: *const u8, n: usize, seq: i32, max_seconds
         if let Some(choice) = settings.parts.get(&ti) {
             plays = Some(choice.clone());
             why = "picked";
+        }
+        if plays.is_none() {
+            // the sound Sigma DS played, in the name its "Save MIDI for the website" gives the track: "Trumpet [700:29]"
+            if let Some((bk, pg)) = sound_tag(name) {
+                if d.program(bk, pg).is_some() {
+                    (plays, why) = (Some(Plays::Sound(bk, pg)), "plugin");
+                }
+            }
         }
         if plays.is_none() && !m.ids[ti].is_empty() {
             // the hidden ID Sigma DS's MIDI files carry: this track's place in the game song
@@ -525,13 +551,22 @@ pub unsafe extern "C" fn sd_render(p: *const u8, n: usize, seq: i32, max_seconds
             }
         }
         if plays.is_none() {
-            // the track's name names a sound ("Trumpet", "Strings 2")
+            // the track's name names a sound ("Trumpet", "Strings 2", "Bells" = Tubular Bell, "Lead" = Square lead,
+            // "808 Kick" = the drum kit)
             let lname = name.to_lowercase();
+            let drums = ["kick", "snare", "hihat", "hi-hat", "hi hat", "hat", "clap", "808", "drum", "perc", "cymbal", "crash", "ride", "tom", "beat"];
+            let is_drum = drums.iter().any(|w| lname.split(|c: char| !c.is_alphanumeric() && c != '-').any(|x| x == *w || (w.len() >= 4 && x.starts_with(w))));
             let mut best: Option<(usize, u16, u16)> = None;
             for (bk, pg, pn) in &programs {
                 let pl = pn.to_lowercase();
-                let word = pl.split_whitespace().next().unwrap_or("");
-                let hit = if pl.len() >= 4 && lname.contains(&pl) { pl.len() + 100 } else if word.len() >= 4 && lname.contains(word) { word.len() } else { 0 };
+                let word_hit = pl.split_whitespace().filter(|w| w.len() >= 4 && lname.contains(*w)).map(|w| w.len()).max().unwrap_or(0);
+                let hit = if pl.len() >= 4 && lname.contains(&pl) {
+                    pl.len() + 100
+                } else if is_drum && pl.contains("drum kit") {
+                    50
+                } else {
+                    word_hit
+                };
                 if hit > 0 && best.is_none_or(|b| hit > b.0) {
                     best = Some((hit, *bk, *pg));
                 }
@@ -627,7 +662,10 @@ pub unsafe extern "C" fn sd_render(p: *const u8, n: usize, seq: i32, max_seconds
             }
         }
     }
-    let lp = settings.lp.map(|(a, z)| (a, if z < 0.0 { end_beats } else { z })).filter(|(a, z)| z > a);
+    // the loop picked on the site, else one the file marks itself (the DAW's loop region in Sigma DS's saved MIDI, or a
+    // producer's "loop start" marker): a mark is meant, a guess from the game song is only suggested
+    let marked = suggest.filter(|x| x.2 == "a mark in the file").map(|x| (x.0, x.1));
+    let lp = settings.lp.or(marked).map(|(a, z)| (a, if z < 0.0 { end_beats } else { z })).filter(|(a, z)| z > a);
 
     // checks: what the game can play
     let mut checks: Vec<(Option<bool>, String)> = Vec::new();

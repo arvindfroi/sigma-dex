@@ -143,6 +143,16 @@ fn main() {
         // SIGMA_DS_TEST_YES, answer Ja), the second is recorded
         let passes = if std::env::var_os("SIGMA_DS_ONE_PASS").is_some() { 1 } else { 2 };
         let send_pc = std::env::var_os("SIGMA_DS_SEND_PC").is_some();
+        // FL-like quirks (1 Dec 2026, FL found nothing on a stream): no "playing" flag, no position at all, event
+        // times at the block start, velocity out of 128, the hidden IDs gone
+        let q = |k: &str| std::env::var_os(k).is_some();
+        let (not_playing, no_pos, coarse, vel128, no_ids) =
+            (q("SIGMA_DS_HOST_NOT_PLAYING"), q("SIGMA_DS_HOST_NO_POS"), q("SIGMA_DS_HOST_COARSE"), q("SIGMA_DS_HOST_VEL128"), q("SIGMA_DS_HOST_NO_IDS"));
+        // SIGMA_DS_HOST_LOOP=a,z: the DAW's loop region in beats
+        let lp: Option<(f64, f64)> = std::env::var("SIGMA_DS_HOST_LOOP").ok().and_then(|v| {
+            let (a, z) = v.split_once(',')?;
+            Some((a.parse().ok()?, z.parse().ok()?))
+        });
         for pass in 0..passes {
         if pass == 1 {
             std::thread::sleep(std::time::Duration::from_millis(2500));
@@ -175,13 +185,16 @@ fn main() {
             };
             let transport = clap_event_transport {
                 header: clap_event_header { size: std::mem::size_of::<clap_event_transport>() as u32, time: 0, space_id: CLAP_CORE_EVENT_SPACE_ID, type_: CLAP_EVENT_TRANSPORT, flags: 0 },
-                flags: CLAP_TRANSPORT_HAS_TEMPO | CLAP_TRANSPORT_HAS_BEATS_TIMELINE | CLAP_TRANSPORT_IS_PLAYING,
+                flags: CLAP_TRANSPORT_HAS_TEMPO
+                    | if no_pos { 0 } else { CLAP_TRANSPORT_HAS_BEATS_TIMELINE }
+                    | if not_playing { 0 } else { CLAP_TRANSPORT_IS_PLAYING }
+                    | if lp.is_some() { CLAP_TRANSPORT_IS_LOOP_ACTIVE } else { 0 },
                 song_pos_beats: (tick_now.0 / ppq as f64 * CLAP_BEATTIME_FACTOR as f64) as i64,
                 song_pos_seconds: 0,
                 tempo: tick_now.1,
                 tempo_inc: 0.0,
-                loop_start_beats: 0,
-                loop_end_beats: 0,
+                loop_start_beats: lp.map(|l| (l.0 * CLAP_BEATTIME_FACTOR as f64) as i64).unwrap_or(0),
+                loop_end_beats: lp.map(|l| (l.1 * CLAP_BEATTIME_FACTOR as f64) as i64).unwrap_or(0),
                 loop_start_seconds: 0,
                 loop_end_seconds: 0,
                 bar_start: 0,
@@ -205,16 +218,17 @@ fn main() {
                             data: [st | ch, e.bytes[1], if st == 0xC0 { 0 } else { e.bytes[2] }],
                         }));
                     }
-                    if st == 0x90 || st == 0x80 {
+                    let is_id = e.bytes[1] < 16 && (st == 0x80 || (st == 0x90 && e.bytes[2] <= 10));
+                    if (st == 0x90 || st == 0x80) && !(no_ids && is_id) {
                         let on = st == 0x90 && e.bytes[2] > 0;
-                        let time = (((ev_sec[ev_i] - t0) * rate) as u32).min(block as u32 - 1);
+                        let time = if coarse { 0 } else { (((ev_sec[ev_i] - t0) * rate) as u32).min(block as u32 - 1) };
                         lists[pi].0.push(HostEv::Note(clap_event_note {
                             header: clap_event_header { size: std::mem::size_of::<clap_event_note>() as u32, time, space_id: CLAP_CORE_EVENT_SPACE_ID, type_: if on { CLAP_EVENT_NOTE_ON } else { CLAP_EVENT_NOTE_OFF }, flags: 0 },
                             note_id: -1,
                             port_index: 0,
                             channel: if mode == "merged" { 0 } else { (e.bytes[0] & 15) as i16 },
                             key: e.bytes[1] as i16,
-                            velocity: e.bytes[2] as f64 / 127.0,
+                            velocity: e.bytes[2] as f64 / if vel128 { 128.0 } else { 127.0 },
                         }));
                     }
                 }

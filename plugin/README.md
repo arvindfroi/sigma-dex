@@ -99,3 +99,33 @@ track's sound (99.63 % when 5 % of the notes are changed; the changed ones 88 %)
 (the rest: tiny jingle tracks doubled inside another), tracks rewritten by half still one track 2006/2026; recognition
 unchanged (171 + 36 copies, 0/500 false alarms). Champion battle through the built plugin, notes only (as FL imports):
 one merged instance vs the full MIDI through the engine: spectrum 0.96, loudness 0.997; Windows build = Mac build (1.000).
+
+v0.4 (2026-12-01; Arvind watched an FL producer's stream: split tracks, "den oppdaget ingenting", then everything
+Grand Piano on the website):
+- Not trusting the DAW to say it all: position = the DAW's beats, else its samples at the tempo, else the plugin's own
+  clock (shared start, then samples processed); playing = the DAW says so, or its position moves, or (no position)
+  notes come. Notes of a block before the position is seen moving are kept and recorded once it moves; an ID being
+  read is not reset when "playing" is seen a block late. All-off only when the DAW itself says it stopped.
+- Found from the notes = taken at once (no Ja button no one sees in 16 windows), "Feil sang" undoes it, "Velg sangen
+  selv" picks it by hand. A tick either way counts in recognise/which_track (FL's grid is 96, ours 48).
+- A grey status line per instance (notes in, ID read, DAW playing, position from) and a log file,
+  ~/Music/Sigma DS/logg.txt (Windows: %USERPROFILE%\Music\Sigma DS), written by the brain thread: a line per instance
+  when anything changes. Testers send it when something does not work.
+- "Lagre MIDI for nettsiden": every instance records what it played (note, beat, the sound each note had; play from
+  bar 1 = new take; a part played again keeps its last take) and the button writes one MIDI (48 ticks per beat, the
+  DAW's tempo, its loop region as "loop start"/"loop end" marks, the song's hidden ID on one-game-track tracks), one
+  track per DAW track and sound, named "Trumpet [722:29]": the website plays that exact sound (`sound_tag` in
+  sigma-web). FL's own MIDI export loses the sounds (Prepare for MIDI export = program 0 everywhere, names
+  "Sigma DS #2"), and in Pattern mode exports one pattern (~2 s).
+- Test host switches for FL-like hosts: SIGMA_DS_HOST_NOT_PLAYING, _NO_POS, _COARSE (event times at block start),
+  _VEL128, _NO_IDS; SIGMA_DS_TEST_SAVE=file writes the recording when the first instance closes;
+  every_note.py with EVERY_NOTE_TWO_PASS=1 (first play only listens).
+- The ID is read by the times its notes came, else by their order alone (`decode_id_any`: four equal groups), for a
+  host that gives every event in a block one time. (A first try that started a new moment after each ID note-off broke
+  whole songs on one track: 1 %; fixed.)
+- Results 2026-12-01 (every_note.py, all 213 songs): tracks 251207/251207, pc 251207/251207, merged 99.992 % (as
+  v0.3.1); no "playing" flag 251207/251207; no IDs, second play 97.7 % (the rest: songs whose notes are another song's,
+  which only the ID tells apart); no position + no playing flag + event times at block start + velocity /128, sound
+  per track and key 98.8 % (merged with coarse times 99.3 %). Recognition 171 + 36 copies, 0/500 false alarms, tracks
+  1589/1603. The saved MIDI of Champion: Windows byte-identical to Mac; the website plays every track with its tagged
+  sound, finds the song by its ID, all game checks pass incl. the loop from the DAW's loop region.

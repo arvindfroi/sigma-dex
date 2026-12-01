@@ -473,6 +473,8 @@ canvas.pcbox { width: 360px; max-width: 100%; image-rendering: pixelated; border
 .exp { display: flex; align-items: center; gap: 14px; font-family: var(--display); }
 .exp .track { flex: 1; height: 14px; background: #3a3450; box-shadow: 0 0 0 3px #ffffff, 0 0 0 6px #241c3c; }
 .exp .track i { display: block; height: 100%; background: linear-gradient(180deg, #a8d8ff 0 4px, #4a90e0 4px); }
+.exp .track.seek { cursor: pointer; touch-action: none; height: 18px; }
+.exp .track.seek:focus-visible { outline: 3px solid #ffd860; outline-offset: 5px; }
 .badges { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; }
 .badges .b { display: flex; flex-direction: column; align-items: center; gap: 2px; text-align: center; font-size: 13px; padding: 6px 2px; }
 .badges .b.locked { opacity: .55; }
@@ -10963,8 +10965,11 @@ function stopVersion() {
   clearInterval(verTimer);
 }
 // from/dur (seconds): play only a stretch (the loop's seam)
+let verStartedAt = 0, verFrom = 0;
+const verAt = () => verFrom + (verSrc ? cryAudio().currentTime - verStartedAt : 0);
 async function playVersion(v, s, from, dur) {
   const part = from !== undefined;
+  const jump = part && dur === undefined && musicPlaying === v;   // the seek bar: keep the top screen as it is
   if (musicPlaying === v && !part) { stopVersion(); musicPlaying = null; drawTop(); drawSongRows(); return; }
   const ctx = cryAudio();                   // made inside the click, so the browser lets it play
   musicAudio.pause(); stopVersion();
@@ -10985,12 +10990,14 @@ async function playVersion(v, s, from, dur) {
   verSrc.connect(ctx.destination);
   verSrc.onended = () => { if (musicPlaying === v) { musicPlaying = null; clearInterval(verTimer); if (view === "music") { drawTop(); drawSongRows(); } } };
   const start = ctx.currentTime, len = v.audio.buf.duration, at0 = from || 0;
-  if (part) verSrc.start(0, at0, dur); else verSrc.start();
+  verStartedAt = start; verFrom = at0;
+  if (part && dur !== undefined) verSrc.start(0, at0, dur); else verSrc.start(0, at0);
   verTimer = setInterval(() => {
     const bar = document.getElementById("songpos"), t = document.getElementById("songtime"), el = at0 + ctx.currentTime - start;
     if (bar) bar.style.width = Math.min(100, 100 * el / len) + "%";
     if (t) t.textContent = mmss(el);
   }, 250);
+  if (jump) return;
   drawTop(); drawSongRows();
 }
 function versionInfo(v) {
@@ -11102,9 +11109,12 @@ function mergeMidi(files) {
 }
 // How to get the MIDI out of each DAW (2026-12-01, Arvind: people who build their own Champion theme did not know where
 // or how to upload, nor what to export): the format is a MIDI file, never the FL project or audio.
-const EXPORT_HOW = [["FL Studio", "File → Export → MIDI file (the whole song in one file)"],
-  ["Logic", "select all regions (⌘A), File → Export → Selection as MIDI File"],
-  ["Ableton", "per track: select from bar 1, Consolidate (⌘J), right-click → Export MIDI Clip. Pick all the files at once"]];
+// FL's own export loses Sigma DS's sounds (every channel program 0, named "Sigma DS #2": Emil's upload played all Grand
+// Piano), and in Pattern mode gives one pattern: the plugin's own save comes first.
+const EXPORT_HOW = [["Sigma DS (best)", "play the song from bar 1 to the end, then press \u201cLagre MIDI for nettsiden\u201d in the plugin: every track keeps the game sound it had. The file is in Music \u2192 Sigma DS"],
+  ["FL Studio", "save first, then Tools \u2192 Macros \u2192 Prepare for MIDI export, then File \u2192 Export \u2192 MIDI file with Mode: Song (Pattern gives one pattern, about 2 s). Don't save after the macro. Name channels after their sounds (Trumpet, Bells, 808 Kick)"],
+  ["Logic", "select all regions (\u2318A), File \u2192 Export \u2192 Selection as MIDI File"],
+  ["Ableton", "per track: select from bar 1, Consolidate (\u2318J), right-click \u2192 Export MIDI Clip. Pick all the files at once"]];
 // Which game song a file is: its hidden ID (the page's MIDI files, kept through FL and Logic), else its notes; null for a
 // song of one's own. The engine's sd_identify; 213/213 by ID, no random song taken for a game song (0/300).
 async function identifySong(bytes) {
@@ -11185,6 +11195,32 @@ function uploadVersion(start) {
     h("div", {class: "fields"}, field("MIDI file", file, "wide"), found, field("Replaces", pick, "wide"), field("Title", title, "wide"), field("Note", note, "wide")),
     h("div", {class: "savebar"}, error, save)));
 }
+// Forward and back (Arvind 1 Dec: "det må også gå an å spole frem og tilbake"): click or drag the bar, or the arrow keys
+// on it (5 s). An original plays its 40 s preview, a version its whole song.
+function seekBar() {
+  const fill = h("i", {id: "songpos", style: "width:0%"});
+  const bar = h("div", {class: "track seek", tabindex: "0", role: "slider", "aria-label": "Position in the song", title: "Click or drag to jump"}, fill);
+  const length = () => isVersion(musicPlaying) ? (musicPlaying.audio ? musicPlaying.audio.buf.duration : 0) : (musicAudio.duration || 0);
+  const now = () => isVersion(musicPlaying) ? verAt() : musicAudio.currentTime;
+  const go = sec => {
+    const len = length();
+    if (!len || !musicPlaying) return;
+    sec = Math.max(0, Math.min(len - 0.05, sec));
+    fill.style.width = (100 * sec / len) + "%";
+    if (isVersion(musicPlaying)) playVersion(musicPlaying, DEX.music.songs.find(z => z.name === musicPlaying.song), sec);
+    else musicAudio.currentTime = sec;
+  };
+  const at = ev => { const r = bar.getBoundingClientRect(); return (ev.clientX - r.left) / Math.max(1, r.width) * length(); };
+  let dragging = false;
+  bar.addEventListener("pointerdown", ev => { dragging = true; bar.setPointerCapture(ev.pointerId); fill.style.width = (100 * at(ev) / (length() || 1)) + "%"; });
+  bar.addEventListener("pointermove", ev => { if (dragging) fill.style.width = Math.max(0, Math.min(100, 100 * at(ev) / (length() || 1))) + "%"; });
+  bar.addEventListener("pointerup", ev => { if (dragging) { dragging = false; go(at(ev)); } });
+  bar.addEventListener("pointercancel", () => { dragging = false; });
+  bar.addEventListener("keydown", ev => {
+    if (ev.key === "ArrowRight" || ev.key === "ArrowLeft") { ev.preventDefault(); go(now() + (ev.key === "ArrowRight" ? 5 : -5)); }
+  });
+  return bar;
+}
 function playSong(s) {
   stopVersion();
   if (isVersion(musicPlaying)) musicPlaying = null;
@@ -11211,7 +11247,7 @@ function drawSongTop(screen, s) {
       : h("div", {class: "preview-types songfacts"}, h("span", {}, s.group), h("span", {}, mmss(s.seconds)), h("span", {}, s.bpm + " BPM"), h("span", {}, s.tracks + " tracks")),
     h("div", {class: "stage"}, h("div", {class: "noart songnote" + (playing ? " on" : "")}, "♪")),
     playing ? h("div", {class: "exp"}, h("span", {id: "songtime"}, mmss(v ? 0 : musicAudio.currentTime || 0)),
-      h("div", {class: "track"}, h("i", {id: "songpos", style: "width:0%"})), h("span", {}, mmss(v ? v.audio.buf.duration : s.preview_seconds || 40))) : null,
+      seekBar(), h("span", {}, mmss(v ? v.audio.buf.duration : s.preview_seconds || 40))) : null,
     h("div", {class: "dlg"}, v ? "Of " + s.title + "\n" + versionInfo(v)
       : (s.instruments.length ? s.instruments.slice(0, 5).join(", ") + more : "—") + "\n" + (s.loop_from !== null ? "Loops at " + mmss(s.loop_from) + "." : "Plays once.")),
     h("button", {type: "button", class: "primary open-mon", onclick: () => v ? playVersion(v, s) : playSong(s)}, playing ? "❚❚ STOP" : v ? "\u2026" : "▶ LISTEN")].filter(Boolean));
@@ -11285,7 +11321,7 @@ function renderMusic() {
           h("div", {class: "logo"}, "SIGMA DS"),
           h("div", {class: "mtag"}, "The game's own instruments in FL Studio, Ableton and Logic. It knows every song in the game."),
           h("div", {class: "dl"}, dl("WINDOWS", M.plugin.windows), macInstall()),
-          h("div", {class: "for"}, "VST3 \u00b7 AU (Logic) \u00b7 free \u00b7 v0.3.2")),
+          h("div", {class: "for"}, "VST3 \u00b7 AU (Logic) \u00b7 free \u00b7 v0.4.0")),
         h("div", {class: "steps"},
           h("div", {}, h("b", {}, "Install"), h("span", {}, "Mac: one line \u00b7 Windows: copy a folder")),
           h("div", {}, h("b", {}, "Import"), h("span", {}, "FL: tick \u201cCreate one channel per track\u201d")),
@@ -11300,8 +11336,7 @@ function renderMusic() {
           h("b", {}, "Import: "), "FL: File \u2192 Import \u2192 MIDI file, tick ", code("Create one channel per track"), " (not by dragging onto the Channel rack) \u00b7 Ableton: drag the file into Arrangement \u00b7 Logic: File \u2192 Import \u2192 MIDI File. One track per instrument", h("br"),
           h("b", {}, "Then: "), "Sigma DS on every track, press play from bar 1: every track gets its sound at once (each track starts with a hidden ID, four tiny notes at the very bottom: keep them)", h("br"),
           h("b", {}, "Own song? "), "skip the MIDI and pick a sound per track in the plugin", h("br"),
-          h("b", {}, "Upload: "), "export a MIDI file (.mid), not the project or audio. ", EXPORT_HOW.map(([daw, how]) => [daw + ": " + how, " \u00b7 "]).flat().slice(0, -1),
-          ". Then \u2b06 UPLOAD YOUR SONG above the list and pick the song it replaces", h("br"),
+          h("b", {}, "Upload: "), "a MIDI file (.mid). Best: play the song once from bar 1, then ", code("Lagre MIDI for nettsiden"), " in the plugin (every track keeps its sound). FL, Logic and Ableton steps are under \u2b06 UPLOAD", h("br"),
           h("b", {}, "Mac by hand: "), h("a", {href: M.plugin.mac}, "the Mac zip"), " (the line above does the same)"))),
     h("div", {class: "mtools"},
       DEX.web.url ? h("button", {type: "button", class: "primary upbig", onclick: () => uploadVersion(null)}, "\u2b06 UPLOAD YOUR SONG") : null,
