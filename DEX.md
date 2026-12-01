@@ -182,7 +182,7 @@ What is still missing for each one: [TODO.md](TODO.md)
 | 171 | [Eiv](data/species/eiv.yaml) | Normal |  |  | Eivind (Friendship) | 17% |
 | 172 | [Eivind](data/species/eivind.yaml) | Normal / Fighting | Drunken Rage |  |  | 45% |
 | 173 | [Goatjo](data/species/goatjo.yaml) | Psychic / Dragon | Wonder Guard | 435 |  | 66% |
-| 174 | [Sukunomon](data/species/sukunomon.yaml) | Fire / Dark |  | 600 |  | 62% |
+| 174 | [Sukunomon](data/species/sukunomon.yaml) | Fire / Dark | MalevolentShrine | 600 |  | 66% |
 | 175 | [Thooji](data/species/thooji.yaml) | Fighting | Heavenly Pact |  |  | 17% |
 | 176 | [Endermon](data/species/endermon.yaml) | Dark | Anger Point | 680 |  | 62% |
 | 177 | [Crepawmon](data/species/crepawmon.yaml) | Normal / Grass | Lightning Rod | 680 |  | 62% |

@@ -43688,7 +43688,7 @@
       "weight_kg": 179.6,
       "body_color": "brown",
       "abilities": {
-        "primary": null,
+        "primary": "MalevolentShrine",
         "secondary": null,
         "hidden": null
       },
@@ -43824,15 +43824,15 @@
           "Payback",
           "Giga Impact",
           "Stone Edge",
+          "Swords Dance",
           "Dark Pulse",
           "Rock Slide",
           "Sleep Talk",
           "Swagger",
+          "U-turn",
           "Substitute",
           "Flame Charge",
-          "Foul Play",
-          "Swords Dance",
-          "U-turn"
+          "Foul Play"
         ],
         "tutor": [
           "Body Slam",

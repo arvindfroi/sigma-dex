@@ -162,6 +162,14 @@ abilities:
   name: Lullaby
   effect: any pokemon on the field that is asleep gets 1/8 of thier health restored every round
   designer: Arvind
+- id: malevolentshrine
+  name: MalevolentShrine
+  description: '• Domain Expansion: Malevolent Shrine.'
+  effect: traps the opponents pokemon in his domain called malevolent shrine.The opponents Pokemon can't
+    be switched or escape it and they take 1/8 hp per turn until the opponent dies or the Sukunomon dies.
+    but this can only occur once in a match on one of the opponents pokemon so it can't be repeated.
+  similar_to: Shadow Tag
+  designer: Ivar
 - id: ol-no-reliable
   name: Ol' No Reliable
   description: Changes form when HP is above 25%
