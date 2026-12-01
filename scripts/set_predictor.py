@@ -810,6 +810,9 @@ ITEM_SAY = {"Leftovers": "Leftovers heals it a little every turn.", "Life Orb": 
 
 
 _TESTS = None
+# Off since 1 Dec 2026 (Arvind: "jeg føler ikke den infoen stemmer" - Focus Sash won over almost every item with the simple
+# battle bot): the battle test is only shown on the website; the sets stay the models' own until he says otherwise.
+APPLY_BATTLE_TEST = False
 
 
 def apply_battle_test(sid, kind, r, d):
@@ -817,6 +820,8 @@ def apply_battle_test(sid, kind, r, d):
     abilities, its likely items and natures in the same battles. Where another choice won clearly more (beyond its 95 %
     range), the sets take it: the ability for every set, the item and the nature for the tested set (same role)."""
     global _TESTS
+    if not APPLY_BATTLE_TEST:
+        return
     if _TESTS is None:
         p = ROOT / "site" / "set_tests.json"
         try:

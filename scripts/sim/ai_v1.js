@@ -44,9 +44,21 @@ function damageShare(battle, attacker, target, moveId) {
   return Math.min(1.5, dmg * hits / Math.max(1, target.hp)) * acc;
 }
 
+// the move an active Pokemon is locked into (a Choice item or Gorilla Tactics, Encore), or null. Fixed 1 Dec 2026: before,
+// the bot judged a locked Pokemon by its best move, so it never switched out of a locked move that did nothing (Arvind
+// saw Choice Scarf lose to every other item in the battle test of items).
+function lockedMove(p) {
+  const v = p && p.isActive && p.volatiles;
+  if (!v) return null;
+  if (v.choicelock && v.choicelock.move) return v.choicelock.move;
+  if (v.encore && v.encore.move) return v.encore.move;
+  return null;
+}
+
 function bestShare(battle, attacker, target) {
+  const lock = lockedMove(attacker);
   let best = 0;
-  for (const s of attacker.moveSlots) best = Math.max(best, damageShare(battle, attacker, target, s.id));
+  for (const s of attacker.moveSlots) if (!lock || s.id === lock) best = Math.max(best, damageShare(battle, attacker, target, s.id));
   return best;
 }
 
@@ -171,6 +183,11 @@ function decide(battle, side, rng) {
     if (!me || me.fainted) { parts.push("pass"); return; }
     const mv = bestMove(battle, side, slot, ra, doubles, rng, planned);
     if (mv.target) planned[mv.target - 1] += mv.share;
+    // locked into a move that does (almost) nothing: switch out when it can
+    if (lockedMove(me) && mv.score < 0.12 && !ra.trapped && !ra.maybeTrapped) {
+      const s = pickSwitch(battle, side, taken);
+      if (s) { taken.add(s.index); parts.push("switch " + (s.index + 1)); return; }
+    }
     // switch out of a clearly lost match-up (not when trapped), now and then, to a clearly better Pokemon
     if (!ra.trapped && !ra.maybeTrapped && rng() < 0.75) {
       const foes = side.foe.active.filter(f => f && !f.fainted);

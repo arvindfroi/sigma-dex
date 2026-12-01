@@ -316,7 +316,14 @@ other abilities 12 won surely more and 36 surely less; of 488 items 59 surely mo
 Leftovers) and 168 surely less; natures hardly mattered (4 more, 3 less). Every winner was played again in full 6 vs 6
 battles (800 each, `SIGMA_TEAM_SIZE=6`, `sim_variants.py check6`): items held 30 of 32 (about half the size, as one Pokemon
 is a sixth of the team instead of a third), abilities 9 of 10 (Gaiafinn's Iron Fist did not), natures 2 of 4. Only
-winners that held in both are taken: 30 items, 9 abilities, 2 natures in the singles sets.
+winners that held in both were taken: 30 items, 9 abilities, 2 natures in the singles sets.
+
+Same day, Arvind: "jeg føler ikke den infoen stemmer" (Focus Sash beat almost every item, Choice Scarf lost to all). Two
+things came out of it: the bot judged a Choice-locked Pokemon by its best move, so it never switched out of a locked move
+that did nothing - fixed in ai_v1.js (`lockedMove`; Choice items, Gorilla Tactics, Encore), but on the 15 Choice sets that
+moved the result only 0.7 points, so Focus Sash's lead is mostly the simple bot (it never plays around a Sash) and small
+teams. So the sets no longer take the battle test's winners (`APPLY_BATTLE_TEST = False` in set_predictor.py): the website
+only shows it, as a guide. The test was run again with the fixed bot and with Frost Absorb and Climate change (export4).
 
 Our trainers' to-do list sits next to **Welcome back** (with a name in NAME): for each trainer you
 claimed, NPC you made and Pokemon you designed, the steps still open (name, battle sprite, map figure,
