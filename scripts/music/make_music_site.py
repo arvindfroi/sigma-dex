@@ -19,6 +19,27 @@ from make_plugin_data import want, title_of, load_names, DATA
 CM = os.path.expanduser('~/creature-maker/editor')
 
 
+# Who actually hears each battle theme in OUR game (Origin HG rc8 tables, checked 2026-12-02): seq -> (full line, spoiler-free line).
+# The site shows the full line, and the spoiler-free one under SPOILERS > NO SPOILERS (no trainer names). Kept here so a rebuild of songs.json keeps it.
+WHO = {
+    1116: ('Wild Pok\u00e9mon (Kanto: the Kanto version).', 'Wild Pok\u00e9mon (Kanto: the Kanto version).'),
+    1117: ('Almost every trainer (also Red, Green, Gold, Crystal, Steven, Cynthia, Goh, Norman, Janine, Archie, Maxie, Cyrus, Karen, Will, the Kimono Girls), Blue as your partner, and every double or multi battle, even gym leaders.',
+           'Almost every trainer, and every double or multi battle, even gym leaders.'),
+    1118: ('The Johto gym leaders and the Elite Four (Lorelei, Lance, Agatha, Bruno).', 'The Johto gym leaders and the Elite Four.'),
+    1119: ('Silver only. The main rival Blue never gets it.', 'One rival only, not the main one.'),
+    1120: ('Team Rocket: grunts, Archer, Ariana, Proton, Petrel and Giovanni as Rocket Boss.', 'Team Rocket and its leaders.'),
+    1121: ('Suicune.', 'Suicune.'), 1122: ('Entei.', 'Entei.'), 1123: ('Raikou.', 'Raikou.'),
+    1124: ('Giovanni (Hall of Fame, Victory Road, Mt. Silver) and Gold at the Mt. Silver summit. Not the League champion.',
+           'A few late-game fights (Mt. Silver and others). Not the League champion.'),
+    1125: ('Wild Pok\u00e9mon in Kanto after a flag, and Mewtwo, Latios and Latias.', 'Wild Pok\u00e9mon in Kanto after a flag, and a few legendaries.'),
+    1126: ('The Kanto version of the trainer battle.', 'The Kanto version of the trainer battle.'),
+    1127: ('The Kanto gym leaders, Misty, and Blue in all his own battles: his rival battles and the Champion\u2019s room.',
+           'The Kanto gym leaders and the main rival in all his own battles.'),
+    1132: ('Ho-Oh, by species.', 'Ho-Oh, by species.'), 1133: ('Lugia, by species.', 'Lugia, by species.'),
+    1147: ('Not used in Sigma (a free slot).', 'Not used in Sigma (a free slot).'),
+    1174: ('Groudon, Kyogre and Rayquaza. Arceus has no battle theme.', 'Groudon, Kyogre and Rayquaza. Arceus has no battle theme.'),
+}
+
 def group_of(name):
     n = name.replace('SEQ_', '')
     if n.startswith('ME_'): return 'Jingles'
@@ -111,6 +132,8 @@ def main():
     shutil.rmtree(out + '/tmp', ignore_errors=True)
 
     if not a.only:
+        for s in songs:
+            if s['seq'] in WHO: s['who'], s['who_nospoil'] = WHO[s['seq']]
         with open(os.path.join(ROOT, 'data/music/songs.json'), 'w') as f:
             json.dump(songs, f, ensure_ascii=False, indent=1)
         # the website's player for uploaded versions: Sigma DS's engine (plugin/sigma-web, built with

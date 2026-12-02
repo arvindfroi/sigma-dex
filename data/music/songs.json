@@ -2961,7 +2961,9 @@
   ],
   "midi": "music/midi/SEQ_GS_VS_NORAPOKE.mid",
   "preview": "music/preview/SEQ_GS_VS_NORAPOKE.mp3",
-  "preview_seconds": 40.0
+  "preview_seconds": 40.0,
+  "who": "Wild Pokémon (Kanto: the Kanto version).",
+  "who_nospoil": "Wild Pokémon (Kanto: the Kanto version)."
  },
  {
   "seq": 1117,
@@ -3000,7 +3002,9 @@
   ],
   "midi": "music/midi/SEQ_GS_VS_TRAINER.mid",
   "preview": "music/preview/SEQ_GS_VS_TRAINER.mp3",
-  "preview_seconds": 40.0
+  "preview_seconds": 40.0,
+  "who": "Almost every trainer (also Red, Green, Gold, Crystal, Steven, Cynthia, Goh, Norman, Janine, Archie, Maxie, Cyrus, Karen, Will, the Kimono Girls), Blue as your partner, and every double or multi battle, even gym leaders.",
+  "who_nospoil": "Almost every trainer, and every double or multi battle, even gym leaders."
  },
  {
   "seq": 1118,
@@ -3026,7 +3030,9 @@
   ],
   "midi": "music/midi/SEQ_GS_VS_GYMREADER.mid",
   "preview": "music/preview/SEQ_GS_VS_GYMREADER.mp3",
-  "preview_seconds": 40.0
+  "preview_seconds": 40.0,
+  "who": "The Johto gym leaders and the Elite Four (Lorelei, Lance, Agatha, Bruno).",
+  "who_nospoil": "The Johto gym leaders and the Elite Four."
  },
  {
   "seq": 1119,
@@ -3060,7 +3066,9 @@
   ],
   "midi": "music/midi/SEQ_GS_VS_RIVAL.mid",
   "preview": "music/preview/SEQ_GS_VS_RIVAL.mp3",
-  "preview_seconds": 40.0
+  "preview_seconds": 40.0,
+  "who": "Silver only. The main rival Blue never gets it.",
+  "who_nospoil": "One rival only, not the main one."
  },
  {
   "seq": 1120,
@@ -3084,7 +3092,9 @@
   ],
   "midi": "music/midi/SEQ_GS_VS_ROCKET.mid",
   "preview": "music/preview/SEQ_GS_VS_ROCKET.mp3",
-  "preview_seconds": 40.0
+  "preview_seconds": 40.0,
+  "who": "Team Rocket: grunts, Archer, Ariana, Proton, Petrel and Giovanni as Rocket Boss.",
+  "who_nospoil": "Team Rocket and its leaders."
  },
  {
   "seq": 1121,
@@ -3113,7 +3123,9 @@
   ],
   "midi": "music/midi/SEQ_GS_VS_SUICUNE.mid",
   "preview": "music/preview/SEQ_GS_VS_SUICUNE.mp3",
-  "preview_seconds": 40.0
+  "preview_seconds": 40.0,
+  "who": "Suicune.",
+  "who_nospoil": "Suicune."
  },
  {
   "seq": 1122,
@@ -3140,7 +3152,9 @@
   ],
   "midi": "music/midi/SEQ_GS_VS_ENTEI.mid",
   "preview": "music/preview/SEQ_GS_VS_ENTEI.mp3",
-  "preview_seconds": 40.0
+  "preview_seconds": 40.0,
+  "who": "Entei.",
+  "who_nospoil": "Entei."
  },
  {
   "seq": 1123,
@@ -3167,7 +3181,9 @@
   ],
   "midi": "music/midi/SEQ_GS_VS_RAIKOU.mid",
   "preview": "music/preview/SEQ_GS_VS_RAIKOU.mp3",
-  "preview_seconds": 40.0
+  "preview_seconds": 40.0,
+  "who": "Raikou.",
+  "who_nospoil": "Raikou."
  },
  {
   "seq": 1124,
@@ -3196,7 +3212,9 @@
   ],
   "midi": "music/midi/SEQ_GS_VS_CHAMP.mid",
   "preview": "music/preview/SEQ_GS_VS_CHAMP.mp3",
-  "preview_seconds": 40.0
+  "preview_seconds": 40.0,
+  "who": "Giovanni (Hall of Fame, Victory Road, Mt. Silver) and Gold at the Mt. Silver summit. Not the League champion.",
+  "who_nospoil": "A few late-game fights (Mt. Silver and others). Not the League champion."
  },
  {
   "seq": 1125,
@@ -3223,7 +3241,9 @@
   ],
   "midi": "music/midi/SEQ_GS_VS_NORAPOKE_KANTO.mid",
   "preview": "music/preview/SEQ_GS_VS_NORAPOKE_KANTO.mp3",
-  "preview_seconds": 40.0
+  "preview_seconds": 40.0,
+  "who": "Wild Pokémon in Kanto after a flag, and Mewtwo, Latios and Latias.",
+  "who_nospoil": "Wild Pokémon in Kanto after a flag, and a few legendaries."
  },
  {
   "seq": 1126,
@@ -3256,7 +3276,9 @@
   ],
   "midi": "music/midi/SEQ_GS_VS_TRAINER_KANTO.mid",
   "preview": "music/preview/SEQ_GS_VS_TRAINER_KANTO.mp3",
-  "preview_seconds": 40.0
+  "preview_seconds": 40.0,
+  "who": "The Kanto version of the trainer battle.",
+  "who_nospoil": "The Kanto version of the trainer battle."
  },
  {
   "seq": 1127,
@@ -3301,7 +3323,9 @@
   ],
   "midi": "music/midi/SEQ_GS_VS_GYMREADER_KANTO.mid",
   "preview": "music/preview/SEQ_GS_VS_GYMREADER_KANTO.mp3",
-  "preview_seconds": 40.0
+  "preview_seconds": 40.0,
+  "who": "The Kanto gym leaders, Misty, and Blue in all his own battles: his rival battles and the Champion’s room.",
+  "who_nospoil": "The Kanto gym leaders and the main rival in all his own battles."
  },
  {
   "seq": 1128,
@@ -3441,7 +3465,9 @@
   ],
   "midi": "music/midi/SEQ_GS_VS_HOUOU.mid",
   "preview": "music/preview/SEQ_GS_VS_HOUOU.mp3",
-  "preview_seconds": 40.0
+  "preview_seconds": 40.0,
+  "who": "Ho-Oh, by species.",
+  "who_nospoil": "Ho-Oh, by species."
  },
  {
   "seq": 1133,
@@ -3479,7 +3505,9 @@
   ],
   "midi": "music/midi/SEQ_GS_VS_LUGIA.mid",
   "preview": "music/preview/SEQ_GS_VS_LUGIA.mp3",
-  "preview_seconds": 40.0
+  "preview_seconds": 40.0,
+  "who": "Lugia, by species.",
+  "who_nospoil": "Lugia, by species."
  },
  {
   "seq": 1134,
@@ -3847,7 +3875,9 @@
   ],
   "midi": "music/midi/SEQ_GS_BA_BRAIN.mid",
   "preview": "music/preview/SEQ_GS_BA_BRAIN.mp3",
-  "preview_seconds": 40.0
+  "preview_seconds": 40.0,
+  "who": "Not used in Sigma (a free slot).",
+  "who_nospoil": "Not used in Sigma (a free slot)."
  },
  {
   "seq": 1148,
@@ -4491,7 +4521,7 @@
  {
   "seq": 1174,
   "name": "SEQ_GS_VS_KODAI",
-  "title": "Legendary battle (Sinjoh)",
+  "title": "Legendary battle (Groudon, Kyogre, Rayquaza)",
   "group": "Battles",
   "bank": "BGM_BATTLE1",
   "seconds": 49.2,
@@ -4512,7 +4542,9 @@
   ],
   "midi": "music/midi/SEQ_GS_VS_KODAI.mid",
   "preview": "music/preview/SEQ_GS_VS_KODAI.mp3",
-  "preview_seconds": 40.0
+  "preview_seconds": 40.0,
+  "who": "Groudon, Kyogre and Rayquaza. Arceus has no battle theme.",
+  "who_nospoil": "Groudon, Kyogre and Rayquaza. Arceus has no battle theme."
  },
  {
   "seq": 1175,

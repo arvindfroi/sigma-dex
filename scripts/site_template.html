@@ -262,6 +262,7 @@ img[src$="ds-icon.png"] { aspect-ratio: 1 / 1; object-fit: cover !important; obj
 @media (max-width: 520px) { .dexlist.songs td.dl { width: 62px; } .dexlist.songs td.dl .w { display: none; } .dexlist.songs td.dl .up { margin-left: 4px; padding: 2px 5px; }
   .dexlist.songs th:nth-child(2), .dexlist.songs tr.mon td:nth-child(2), .dexlist.songs tr.ver td:nth-child(2) { display: none; } }
 .dexlist.songs tr.ver td { background: var(--soft); border-top: 0; }
+.dexlist.songs .nm small.who { margin-top: 2px; font-style: italic; }
 .dexlist.songs tr.ver td.nm { padding-left: 18px; font-size: 14px; }
 .dexlist.songs tr.ver td.nm::before { content: "\21b3  "; color: var(--muted); }
 .dexlist.songs tr.ver .pl { width: 30px; height: 26px; font-size: 12px; }
@@ -10990,6 +10991,8 @@ function songList() {
   return DEX.music.songs.filter(s => (!musicGroup || s.group === musicGroup)
     && (!q || (s.title + " " + s.name + " " + s.group + " " + s.instruments.join(" ")).toLowerCase().includes(q)));
 }
+// Who hears a battle theme in OUR game (rc8 tables, 2026-12-02); NO SPOILERS shows the line without trainer names.
+const songWho = s => { const w = NOSPOIL.names ? s.who_nospoil : s.who; return w ? h("small", {class: "who"}, "In Sigma: " + w) : null; };
 function drawSongRows() {
   const body = document.getElementById("songrows");
   if (!body) return;
@@ -11000,7 +11003,7 @@ function drawSongRows() {
     h("td", {}, h("button", {type: "button", class: "small pl", "aria-label": (musicPlaying === s ? "Stop " : "Listen to ") + s.title,
       onclick: ev => { ev.stopPropagation(); playSong(s); }}, musicPlaying === s ? "\u275a\u275a" : "\u25b6")),
     h("td", {class: "sub"}, songNo(s)),
-    h("td", {class: "nm"}, s.title, h("small", {}, s.group)),
+    h("td", {class: "nm"}, s.title, h("small", {}, s.group), songWho(s)),
     h("td", {class: "num"}, mmss(s.seconds)),
     h("td", {class: "dl"}, h("a", {href: s.midi, title: "Download the MIDI", download: s.title.replace(/[\\/:*?"<>|]/g, "") + ".mid"}, "\u2b07", h("span", {class: "w"}, " MIDI")),
       DEX.web.url ? h("button", {type: "button", class: "small up", title: "Upload your version of " + s.title, "aria-label": "Upload your version of " + s.title,

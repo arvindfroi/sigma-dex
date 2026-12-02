@@ -56,7 +56,7 @@ WORDS = {
     'VS_ROCKET': 'Team Rocket battle', 'VS_SUICUNE': 'Suicune battle', 'VS_ENTEI': 'Entei battle', 'VS_RAIKOU': 'Raikou battle',
     'VS_CHAMP': 'Champion battle', 'VS_NORAPOKE_KANTO': 'Wild battle (Kanto)', 'VS_TRAINER_KANTO': 'Trainer battle (Kanto)',
     'VS_GYMREADER_KANTO': 'Gym Leader battle (Kanto)', 'WIN1': 'Victory (trainer)', 'WIN2': 'Victory (wild)', 'WIN2_NOT_FAN': 'Victory (wild, no fanfare)',
-    'WIN3': 'Victory (Gym Leader)', 'VS_HOUOU': 'Ho-Oh battle', 'VS_LUGIA': 'Lugia battle', 'VS_KODAI': 'Legendary battle (Sinjoh)',
+    'WIN3': 'Victory (Gym Leader)', 'VS_HOUOU': 'Ho-Oh battle', 'VS_LUGIA': 'Lugia battle', 'VS_KODAI': 'Legendary battle (Groudon, Kyogre, Rayquaza)',
     'BF_FACTORY': 'Battle Factory', 'BF_STAGE': 'Battle Arcade', 'BF_ROULETTE': 'Battle Hall', 'BF_CASTLE': 'Battle Castle',
     'BA_BRAIN': 'Frontier Brain battle', 'WINBRAIN': 'Victory (Frontier Brain)', 'GURUGURU': 'Spin trade', 'BLD_GTC': 'Global Terminal',
     'SAFARI_ROAD': 'Safari Zone gate', 'SAFARI_HOUSE': 'Safari Zone house', 'SAFARI_FIELD': 'Safari Zone', 'E_SUPPORT_M': 'Ethan',
