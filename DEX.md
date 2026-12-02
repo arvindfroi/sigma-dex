@@ -236,7 +236,7 @@ What is still missing for each one: [TODO.md](TODO.md)
 | 225 | [Wild Claws](data/species/wild-claws.yaml) | Fire / Fairy | Protosynthesis | 570 |  | 17% |
 | 226 | [Iron Bulb](data/species/iron-wire.yaml) | Electric | Quark Drive | 570 |  | 72% |
 | 227 | [Thooji](data/species/thooji.yaml) | Fighting | Heavenly Pact |  |  | 17% |
-| 228 | [Goatjo](data/species/goatjo.yaml) | Psychic / Dragon | Wonder Guard | 435 |  | 66% |
+| 228 | [Goatjo](data/species/goatjo.yaml) | Psychic / Dragon | Wonder Guard | 600 |  | 66% |
 | 229 | [Sukunomon](data/species/sukunomon.yaml) | Fire / Dark | MalevolentShrine | 600 |  | 66% |
 | 230 | [Entrigon](data/species/entrigon.yaml) | Electric / Fire | Galvanize, Motor Drive (H) | 600 |  | 69% |
 | 231 | [Tsunamo](data/species/tsunamo.yaml) | Ice / Water | Refrigerate, Frost Absorb (H) | 600 |  | 72% |

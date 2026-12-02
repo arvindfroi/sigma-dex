@@ -47435,10 +47435,10 @@
       "base_stats": {
         "hp": 1,
         "attack": 100,
-        "defense": 67,
+        "defense": 147,
         "sp_attack": 100,
-        "sp_defense": 67,
-        "speed": 100
+        "sp_defense": 147,
+        "speed": 105
       },
       "ev_yield": {
         "attack": 1,

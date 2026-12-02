@@ -6721,10 +6721,10 @@
     {
         .baseHP = 1,
         .baseAttack = 100,
-        .baseDefense = 67,
-        .baseSpeed = 100,
+        .baseDefense = 147,
+        .baseSpeed = 105,
         .baseSpAttack = 100,
-        .baseSpDefense = 67,
+        .baseSpDefense = 147,
         .types = MON_TYPES(TYPE_PSYCHIC, TYPE_DRAGON),
         .catchRate = 45,
         .expYield = 152,

@@ -3790,10 +3790,10 @@ TEST("Sigma dex: Goatjo has the data from its species file")
     const struct SpeciesInfo *info = &gSpeciesInfo[SPECIES_GOATJO];
     EXPECT_EQ(info->baseHP, 1);
     EXPECT_EQ(info->baseAttack, 100);
-    EXPECT_EQ(info->baseDefense, 67);
-    EXPECT_EQ(info->baseSpeed, 100);
+    EXPECT_EQ(info->baseDefense, 147);
+    EXPECT_EQ(info->baseSpeed, 105);
     EXPECT_EQ(info->baseSpAttack, 100);
-    EXPECT_EQ(info->baseSpDefense, 67);
+    EXPECT_EQ(info->baseSpDefense, 147);
     EXPECT_EQ(info->types[0], TYPE_PSYCHIC);
     EXPECT_EQ(info->types[1], TYPE_DRAGON);
     EXPECT_EQ(info->abilities[0], ABILITY_WONDER_GUARD);
