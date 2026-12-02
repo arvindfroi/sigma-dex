@@ -888,7 +888,12 @@ button.big { font-size: 22px; padding: 10px 24px; margin-top: 10px; }
 .storyset .tstats input[type=range] { width: 100%; min-width: 60px; }
 .storyset .tstats tr > :nth-child(3) { display: none; }      /* the base-stat bar: the stat at its last battle needs the room */
 @media (max-width: 900px) { .storyset .tedit { grid-template-columns: 1fr; } }
-.storycard .setline { font-size: 11px; text-align: center; }
+.storycard .setline { font-size: 11px; text-align: center; border: 2px solid var(--pri); color: var(--pri); padding: 1px 6px; font-family: var(--display); }
+details.inlinemore { display: inline; } details.inlinemore > summary { display: inline; cursor: pointer; color: var(--pri); font-size: 12px; }
+details.inlinemore[open] { display: block; margin-top: 4px; }
+.storycard .setline.has { font-family: inherit; border-style: dashed; }
+.bset.edit { cursor: pointer; } .bset.edit:hover, .bset.edit:focus-visible { border-color: var(--pri); }
+.bsetedit { color: var(--pri); }
 .storysetplan td, .storysetplan th { vertical-align: top; white-space: normal; }
 .balance.storysetplan { min-width: 0; }                      /* three columns fit a phone (other .balance tables scroll there) */
 .storypickhead { display: flex; gap: 6px; align-items: center; flex-wrap: wrap; margin-bottom: 6px; }
@@ -5878,6 +5883,19 @@ function teamUse(teamId) {
   for (const c of DEX.characters || []) { const cl = claimOf(c.id); for (const [i, tid] of Object.entries(cl.slots || {})) if (tid === teamId) return {c, battle: Number(i) + 1}; }
   return null;
 }
+// Every battle each team is picked for: team id -> [{c, battle}]. A team should sit in one battle only (2026-12-02, Arvind:
+// "når vi lager manuelle lag og bytter på level så virker det som det påvirker de andre lagene. slik skal det ikke være"),
+// but picking a battle's team in another battle's menu used to link the same team to both.
+function teamUseMap() {
+  const out = new Map();
+  for (const c of DEX.characters || []) for (const [i, tid] of Object.entries(claimOf(c.id).slots || {})) {
+    if (!out.has(tid)) out.set(tid, []);
+    out.get(tid).push({c, battle: Number(i) + 1});
+  }
+  return out;
+}
+// The battle a team in the editor belongs to: the battle box it is built in (useAt), else the first battle that picked it.
+const teamUseOf = team => (team && team.useAt) || (team && team.shared && team.shared.id && claims ? teamUse(team.shared.id) : null);
 let charOrder = null;          // a random order, made once per visit, so the list gives nothing away
 function shuffledCharacters() {
   if (!charOrder) { charOrder = (DEX.characters || []).slice(); for (let i = charOrder.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [charOrder[i], charOrder[j]] = [charOrder[j], charOrder[i]]; } }
@@ -5897,7 +5915,7 @@ const storyIvs = (iv, level) => Object.assign(allStats(iv), {hp: storyHpIv(level
 // A team picked for a battle gets that battle's IVs, whatever its owner set (Arvind, 2026-11-17: "hvordan vet nettsiden
 // hva iv skal være"): the IVs belong to the battle, not to the team. Returns the battle's IV level, or null.
 function battleIv(team) {
-  const id = team && team.shared && team.shared.id, u = id && claims ? teamUse(id) : null;
+  const u = teamUseOf(team);
   const b = u && (u.c.teams || [])[u.battle - 1];
   return b && Number.isInteger(b.iv) ? b.iv : null;
 }
@@ -6018,12 +6036,15 @@ function storyTeamText(team) {
 // battle list: "sykt dårlig og utydelig ... ikke space efficient ... bare gjør det som showdown"): picture, name and level on
 // top, item, ability and nature under the name, the four moves in a 2x2 block edged with their type's colour (bold = chosen in
 // the story team). m = {species: an id or a name, level, ability, item, nature, evs, moves, own}.
-function battleSet(m) {
+// onEdit (an auto team on the owner's page, 2026-12-02, Arvind: "man burde få full kontroll over story laget ... nå er det slik
+// at folk unngår å bruke story team fordi de ikke liker movesets"): a tap opens the story slot's set, which every battle uses.
+function battleSet(m, onEdit) {
   const s = byId.get(m.species) || speciesByName(m.species || ""), name = s ? s.data.name : m.species || "?";
   const own = m.own || [], evs = m.evs ? STATS.filter(([k]) => m.evs[k]) : [];
-  return h("div", {class: "bset"},
+  return h("div", onEdit ? {class: "bset edit", role: "button", tabindex: "0", title: "Tap to build " + name + "'s set (moves, item, ability, nature, EVs): every battle uses it",
+      onclick: onEdit, onkeydown: ev => { if (ev.key === "Enter") onEdit(); }} : {class: "bset"},
     h("div", {class: "bsetpic"}, monImg(s, m) || h("span", {class: "letter"}, (name || "?")[0])),
-    h("div", {class: "bsethead"}, h("b", {}, name), h("span", {class: "bsetlv"}, "Lv " + m.level)),
+    h("div", {class: "bsethead"}, h("b", {}, name), h("span", {class: "bsetlv"}, "Lv " + m.level, onEdit ? h("span", {class: "bsetedit", "aria-hidden": "true"}, " ✎") : null)),
     h("div", {class: "bsetinfo"}, [m.item ? "@ " + m.item : "", m.ability || "", m.nature || ""].filter(Boolean).join(" · ") || "\u2014",
       evs.length ? h("div", {}, "EVs " + evs.map(([k]) => m.evs[k] + " " + SHORT_STAT[k]).join(" / ")) : null),
     h("div", {class: "bsetmoves"}, [0, 1, 2, 3].map(j => {
@@ -6034,7 +6055,7 @@ function battleSet(m) {
         title: [mv, info.type, info.category, info.power ? info.power + " power" : "", mine ? "chosen in the story team" : ""].filter(Boolean).join(" · ")}, mv);
     })));
 }
-const battleSets = team => h("div", {class: "bsets"}, team.map(battleSet));
+const battleSets = (team, onEdit) => h("div", {class: "bsets"}, team.map((m, k) => battleSet(m, onEdit && (() => onEdit(k)))));
 // Every evolution line for the story team picker, worked out once: the last evolution, every stage's name and abilities, the
 // moves the line can learn (learnable walks back through the earlier stages), egg groups, the last stage's stats.
 let storyRowsCache = null;
@@ -6693,7 +6714,7 @@ function renderCharacterPage(c) {
             when.options.map(([o, label]) => h("button", {type: "button", class: "whenrow" + (o === storyView[entry.when] ? " on" : ""), title: "The Pokemon " + whenPhrase(entry.when, label) + " (tap to build its set or change it)", onclick: () => openSet(k, o)},
               h("span", {class: "sub"}, label), mini(entry.options[o]), h("span", {}, nameOf(entry.options[o]) || "choose", (entry.sets || {})[o] ? " ✎" : ""))))
           : h("span", {class: "sub", style: "font-size:11px;text-align:center"}, storyChain(id).map(nameOf).join(" → ")),
-        !when ? h("span", {class: "sub setline"}, setWords.length ? "✎ " + setWords.join(" · ") : "automatic set") : null,
+        !when ? h("span", {class: "setline" + (setWords.length ? " has" : "")}, setWords.length ? "✎ " + setWords.join(" · ") : "✎ BUILD SET") : null,
         h("span", {class: "sub lvl"}, lv.length ? "Lv " + lv[0] + (lv.length > 1 ? " → " + lv[lv.length - 1] : "") + " · " + lv.length + " battle" + (lv.length > 1 ? "s" : "") : "not in a battle yet"),
         when ? h("button", {type: "button", class: "link whenbtn", onclick: () => toOne(k)}, "one line for all")
           : h("span", {class: "whenbtn sub"}, "depends on: ", h("button", {type: "button", class: "link", onclick: () => toWhen(k, "starter")}, "starter"), " · ",
@@ -6714,18 +6735,24 @@ function renderCharacterPage(c) {
     // Manual (built in the box); under it the team as set cards side by side, as Showdown shows a team.
     const sideWords = {with: "fights next to you", both: "against you, and next to you in another battle"};
     const fmtWords = {singles: "singles", doubles: "doubles", both: "singles or doubles (the player picks)"};
+    const uses = teamUseMap();
     const battles = h("div", {class: "battles"}, plan.map((b, i) => {
       const tid = (cl.slots || {})[i], t = (lib.teams || []).find(x => x.id === tid), gen = storyTeam(c, story, i);
+      const usedElsewhere = id => (uses.get(id) || []).filter(u => !(u.c.id === c.id && u.battle === i + 1));
+      const battleName = (charName(c) + " battle " + (i + 1)).slice(0, 40);
       // Manual (2026-11-30): the team is made right here - a copy of the auto team, or an empty one - shared with the group as
       // a team (as Copy to TEAMS did since 2026-11-17, so others and the game read it the same way), picked for this battle,
       // and built in this box with TEAMS' editor (Arvind: "jeg vil bare gjør det inne på karakteren pagen. ikke gå helt til
       // teams"). Before, the menu listed only teams already shared in TEAMS, and Copy to TEAMS left the page.
-      const makeManual = async ctl => {
-        const name = (charName(c) + " battle " + (i + 1)).slice(0, 40);
-        const team = {name, mons: gen.map(m => Object.assign(blankMon(), {species: m.species, level: m.level, ability: m.ability, ivs: storyIvs(m.iv, m.level), moves: m.moves.concat(["", "", "", ""]).slice(0, 4),
-          item: m.item || "", nature: m.nature || "Hardy", evs: Object.assign(allStats(0), m.evs || {})})),
+      // from = a team another battle already has (picked in the menu): this battle gets its own copy of it, so a change in
+      // one battle never changes the other (2026-12-02).
+      const makeManual = async (ctl, from) => {
+        const name = battleName;
+        const team = {name, mons: from ? sharedMons(from).map(x => Object.assign(blankMon(), deepCopy(x)))
+          : gen.map(m => Object.assign(blankMon(), {species: m.species, level: m.level, ability: m.ability, ivs: storyIvs(m.iv, m.level), moves: m.moves.concat(["", "", "", ""]).slice(0, 4),
+            item: m.item || "", nature: m.nature || "Hardy", evs: Object.assign(allStats(0), m.evs || {})})),
           shared: {id: newTeamId(name), by: person(me()), battle: name}};
-        ctl.disabled = true; status.textContent = gen.length ? "Copying the auto team..." : "Making the team...";
+        ctl.disabled = true; status.textContent = from || gen.length ? "Copying the team..." : "Making the team...";
         try {
           if (lib.teams === null) await loadLibrary();
           await pushShared(team);
@@ -6737,37 +6764,65 @@ function renderCharacterPage(c) {
       };
       const pick = h("select", {"aria-label": "Team for battle " + (i + 1), onchange: ev => {
           if (ev.target.value === "*manual") { makeManual(ev.target); return; }
+          const x = ev.target.value && myTeams.find(y => y.id === ev.target.value);
+          if (x && usedElsewhere(x.id).length) { makeManual(ev.target, x); return; }
           const slots = Object.assign({}, cl.slots || {}); if (ev.target.value) slots[i] = ev.target.value; else delete slots[i]; saveClaim(cl.by, slots, cl.story); }},
         h("option", {value: ""}, "Auto: made from your story team"),
         t ? null : h("option", {value: "*manual"}, gen.length ? "Manual: change this team" : "Manual: build it yourself"),
         myTeams.map(x => { const n = (x.id === tid && manualWork.get(x.id) ? manualWork.get(x.id).mons : sharedMons(x)).filter(m => m && m.species).length;   // teams often share a name: the count tells them apart
-          return h("option", {value: x.id, selected: x.id === tid ? "" : null}, (x.id === tid ? "Manual: " : "") + x.name + " (" + n + " Pokemon)"); }));
+          return h("option", {value: x.id, selected: x.id === tid ? "" : null}, (x.id === tid ? "Manual: " : usedElsewhere(x.id).length ? "Copy of " : "") + x.name + " (" + n + " Pokemon)"); }));
       // the chosen team, built in this box: six slots as in TEAMS, and the editor under the open one
       const manualBox = () => {
-        let w = manualWork.get(t.id);
-        if (!w) { w = {name: t.name, mons: sharedMons(t).map(x => Object.assign(blankMon(), deepCopy(x))), shared: {id: t.id, by: t.by, battle: t.battle || (charName(c) + " battle " + (i + 1))}}; manualWork.set(t.id, w); }
+        // A team that sits in more than one battle (linked before 2026-12-02) gets a working copy per battle; its first change
+        // makes it this battle's own team (a new shared team, picked here), and the other battles keep the old one.
+        const others = usedElsewhere(t.id), key = others.length ? t.id + "@" + c.id + ":" + i : t.id;
+        let w = manualWork.get(key);
+        if (!w) { w = {name: t.name, mons: sharedMons(t).map(x => Object.assign(blankMon(), deepCopy(x))), shared: {id: t.id, by: t.by, battle: t.battle || battleName}, split: others.length > 0}; manualWork.set(key, w); }
+        w.useAt = {c, battle: i + 1};
+        const splitOff = async () => {
+          const old = {name: w.name, shared: w.shared}, id = newTeamId(battleName);
+          w.name = battleName; w.shared = {id, by: person(me()), battle: battleName};
+          const wasOpen = manualEdit && manualEdit.id === key ? manualEdit.slot : -1;
+          try {
+            await pushShared(w);
+            w.split = false; manualWork.delete(key); manualWork.set(id, w);
+            if (wasOpen >= 0) manualEdit = {id, slot: wasOpen};
+            const slots = Object.assign({}, cl.slots || {}); slots[i] = id;
+            await saveClaim(cl.by, slots, cl.story);     // redraws the page with this battle's own team
+            if ((claimOf(c.id).slots || {})[i] !== id) throw new Error(status.textContent || "Not saved.");
+            w.splitting = null;
+            queueManual(w);              // changes made while the copy was being saved
+          } catch (err) {
+            Object.assign(w, old, {split: true, splitting: null}); manualWork.delete(id); manualWork.set(key, w);
+            if (wasOpen >= 0) manualEdit = {id: key, slot: wasOpen};
+            status.textContent = err.message;
+          }
+        };
+        const save = () => { if (!w.split) queueManual(w); else if (!w.splitting) w.splitting = splitOff(); };
         const box = h("div", {class: "bline manualteam"});
         const draw = () => {
-          const open = manualEdit && manualEdit.id === t.id && w.mons[manualEdit.slot] ? manualEdit.slot : -1;
+          const open = manualEdit && manualEdit.id === key && w.mons[manualEdit.slot] ? manualEdit.slot : -1;
           const row = h("div", {class: "tslots"}, Array.from({length: 6}, (_, k) => {
             const m = w.mons[k], s = m && speciesByName(m.species);
             if (!m && k > w.mons.length) return h("div", {class: "tslot empty"});
             return h("button", {type: "button", class: "tslot", "aria-selected": String(open === k), title: m ? "Build this Pokemon" : "Add a Pokemon", onclick: () => {
                 if (!m) w.mons.push(Object.assign(blankMon(), {level: b.lv}));
-                manualEdit = m && open === k ? null : {id: t.id, slot: k}; draw(); }},
+                manualEdit = m && open === k ? null : {id: key, slot: k}; draw(); }},
               m ? [s ? monImg(s, m) : h("span", {class: "letter"}, (m.species || "?")[0] || "?"),
                    h("span", {class: "nm"}, m.nickname || (s ? s.data.name : m.species) || "(choose)"), h("span", {class: "types"}, monTypes(m).map(typeChip)),
                    m.species ? h("span", {class: "sub"}, "Lv " + m.level) : null]
                 : h("span", {class: "nm"}, "+ Add"));
           }));
-          dragSlots(row, w.mons.length, (from, to) => { w.mons = moveInList(w.mons, from, to); manualEdit = {id: t.id, slot: to}; queueManual(w); draw(); });
+          dragSlots(row, w.mons.length, (from, to) => { w.mons = moveInList(w.mons, from, to); manualEdit = {id: key, slot: to}; save(); draw(); });
           const m = open >= 0 ? w.mons[open] : null;
           const filledN = w.mons.filter(x => x.species).length;
           box.replaceChildren(row,
             h("div", {class: "sub manualnote"}, filledN + " of the original's " + b.size + " Pokemon" + (filledN ? "" : " so far") + ". Tap a slot to build that Pokemon here; changes are saved by themselves. ",
               h("span", {"data-manual-note": t.id}, manualNote.get(t.id) || ""), " ",
               manualTimers.has(t.id) ? h("button", {type: "button", class: "small", onclick: () => flushManual(w)}, "Save now") : null),
-            m ? monEditor(m, w, () => { queueManual(w); draw(); }, {save: () => queueManual(w), full: draw, removed: () => { manualEdit = null; }}) : null);
+            w.split ? h("div", {class: "sub manualnote"}, "This team is also picked for " + others.map(u => (u.c.id === c.id ? "" : charName(u.c) + " ") + "battle " + u.battle).join(", ") +
+              ". Your first change here gives this battle its own copy, so " + (others.length > 1 ? "those battles keep theirs." : "that battle keeps its team.")) : null,
+            m ? monEditor(m, w, () => { save(); draw(); }, {save, full: draw, removed: () => { manualEdit = null; }}) : null);
         };
         draw();
         return box;
@@ -6782,18 +6837,22 @@ function renderCharacterPage(c) {
           h("span", {class: "bpick"}, pick)),
         b.note ? h("div", {class: "bline sub"}, h("b", {}, "Note: "), b.note) : null,
         t ? manualBox()
-          : gen.length ? battleSets(gen) : h("div", {class: "bline sub"}, "Add lines to your story team above, or choose Manual in the menu to build this team yourself."),
+          : gen.length ? battleSets(gen, k => { const e = story.lines[k]; openSet(k, e && typeof e === "object" && e.when ? storyView[e.when] : undefined); }) : h("div", {class: "bline sub"}, "Add lines to your story team above, or choose Manual in the menu to build this team yourself."),
         !t && gen.length && gen.length < b.size ? h("div", {class: "bline sub"}, "This battle has room for " + (b.size - gen.length) + " more: add lines to your story team.") : null,
         h("details", {class: "spoiler bline"}, h("summary", {}, "The original team in Origin (spoiler)"), h("div", {class: "sub"}, b.original)));
     }));
     main = h("div", {class: "charmain"},
       h("h3", {id: "char-team", style: "margin-top:0"}, npcHere ? (npcHere2 ? (npcHere.name || "NPC") + " and " + (npcHere2.name || "NPC") : npcHere.name || "The NPC") + "'s story team" : "Your story team"),
-      h("div", {class: "sub"}, "Tap an empty slot to add an evolution line (by its last evolution), and tap a Pokemon to build its set as in TEAMS: how far it evolves, moves, ability, item, nature and EVs (or swap or remove it). Rank them by dragging, or with the arrows. No. 1 is your star: it is there from the first battle and is always the highest level. The team grows by itself: each battle gets as many Pokemon as the original, the top-ranked lines first, at the right stage for the level, with your set where it can have it and sensible moves for the rest. Levels and IVs are set by themselves, exactly as in the original game: low early, high late."),
+      h("div", {class: "sub"}, h("b", {}, "Build each Pokemon once, in full: "), "tap it for moves, item, ability, nature, EVs and how far it evolves. Every battle uses that set at its own level. ",
+        h("details", {class: "inlinemore"}, h("summary", {}, "How the team grows"),
+          "Tap an empty slot to add an evolution line (by its last evolution). Rank them by dragging, or with the arrows. No. 1 is your star: it is there from the first battle and is always the highest level. Each battle gets as many Pokemon as the original, the top-ranked lines first, at the right stage for the level, with your set where it can have it (a level-up move comes from its level) and sensible moves for the rest. Levels and IVs are set by themselves, exactly as in the original game: low early, high late.")),
       storyMates.length ? h("div", {class: "notice info"}, "This story team is shared with " + storyMates.map(x => charName(charById(x))).join(", ") +
         " (merged): it grows over the battles of " + (storyMates.length > 1 ? "all of them" : "both") + ", and a change here changes it there too.") : null,
       slots, viewBar, pickBox, setBox,
       h("h3", {}, "Every battle"),
-      h("div", {class: "sub"}, "Auto: the website makes each battle's team from your story team (how many Pokemon, levels, stages and moves). To change a battle's team, choose Manual in its menu: you build the team right there in the battle's box (it starts as a copy of the auto team), and what you change is saved by itself. You can also pick one of your shared teams in the menu. The others only see your teams behind spoiler buttons. IVs belong to the battle, as in the game, whatever team you pick: the battle's IV level for five stats, and HP from each Pokemon's level (10 up to Lv. 40, 20 up to 79, then 31)."),
+      h("div", {class: "sub"}, "Auto teams come from your story team: tap a Pokemon to change its set, and it changes in every battle. Manual in a battle's menu builds that one battle by hand. ",
+        h("details", {class: "inlinemore"}, h("summary", {}, "More"),
+          "A Manual team starts as a copy of the auto team and is built right in the battle's box; what you change is saved by itself and belongs to that battle only. You can also pick one of your shared teams in the menu (a team another battle has becomes a copy). The others only see your teams behind spoiler buttons. IVs belong to the battle, as in the game, whatever team you pick: the battle's IV level for five stats, and HP from each Pokemon's level (10 up to Lv. 40, 20 up to 79, then 31).")),
       battles);
     // the open set stays open when the page is drawn again (after SAVE, or after picking another Pokemon for it)
     if (storyEdit && storyEdit.c === c.id && charTab === "team") { openSet.quiet = true; openSet(storyEdit.k, storyEdit.opt); openSet.quiet = false; }
@@ -8839,7 +8898,7 @@ const predOf = (sid, fmt) => (SETS && SETS.species && (SETS.species[sid] || {})[
 // "both" and teams with no battle follow the remembered choice.
 const teamFmt = new Map();          // team id -> "singles" | "doubles", chosen on this page
 function battleFormat(team) {
-  const id = team && team.shared && team.shared.id, u = id && claims ? teamUse(id) : null, b = u && (u.c.teams || [])[u.battle - 1];
+  const id = team && team.shared && team.shared.id, u = teamUseOf(team), b = u && (u.c.teams || [])[u.battle - 1];
   if (!b) return null;
   const fixed = b.fmt === "doubles" || b.fmt === "singles" ? b.fmt : null;
   return {fmt: teamFmt.get(id) || fixed || setFormat, set: k => teamFmt.set(id, k),
