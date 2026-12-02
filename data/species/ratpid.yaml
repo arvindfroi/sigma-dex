@@ -22,10 +22,10 @@ abilities:
   hidden: Quick Feet     # optional
 
 base_stats:              # each 1-255
-  hp: 50
+  hp: 52
   attack: 81
   defense: 50
-  sp_attack: 42
+  sp_attack: 40
   sp_defense: 50
   speed: 142
 
@@ -84,6 +84,7 @@ learnset:
     - {level: 41, move: Foul Play}
     - {level: 46, move: Night Slash}
     - {level: 52, move: Play Rough}
+    - {level: 56, move: Extreme Speed}
   # e.g. [Cut, Solar Beam] - only the game's TMs and HMs
   tm_hm: [Toxic, Hidden Power, Sunny Day, Taunt, Hyper Beam, Protect, Rain Dance,
           Frustration, Iron Tail, Return, Dig, Shadow Ball, Brick Break, Double Team,

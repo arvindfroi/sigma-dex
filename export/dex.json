@@ -5347,6 +5347,14 @@
           {
             "level": 43,
             "move": "Double-Edge"
+          },
+          {
+            "level": 46,
+            "move": "Belly Drum"
+          },
+          {
+            "level": 50,
+            "move": "Extreme Speed"
           }
         ],
         "tm_hm": [
@@ -5401,7 +5409,10 @@
           "Seed Bomb",
           "Super Fang",
           "Zen Headbutt",
-          "Icy Wind"
+          "Icy Wind",
+          "Fake Out",
+          "Baton Pass",
+          "Gunk Shot"
         ],
         "egg": []
       },
@@ -7129,8 +7140,8 @@
         "hidden": "Oblivious"
       },
       "base_stats": {
-        "hp": 85,
-        "attack": 105,
+        "hp": 80,
+        "attack": 110,
         "defense": 67,
         "sp_attack": 15,
         "sp_defense": 67,
@@ -39481,7 +39492,7 @@
       "abilities": {
         "primary": "Rain Dish",
         "secondary": "Water Absorb",
-        "hidden": "Oblivious"
+        "hidden": "Unaware"
       },
       "base_stats": {
         "hp": 40,
@@ -40655,7 +40666,7 @@
       },
       "types": [
         "Dragon",
-        "Rock"
+        "Ground"
       ],
       "category": null,
       "description": null,
@@ -40745,19 +40756,21 @@
       "weight_kg": null,
       "body_color": null,
       "abilities": {
-        "primary": null,
+        "primary": "Heat Vocoder",
         "secondary": null,
         "hidden": null
       },
       "base_stats": {
-        "hp": null,
-        "attack": null,
-        "defense": null,
-        "sp_attack": null,
-        "sp_defense": null,
-        "speed": null
+        "hp": 106,
+        "attack": 67,
+        "defense": 76,
+        "sp_attack": 121,
+        "sp_defense": 100,
+        "speed": 50
       },
-      "ev_yield": null,
+      "ev_yield": {
+        "sp_attack": 3
+      },
       "catch_rate": null,
       "base_exp": null,
       "growth_rate": null,
@@ -41778,10 +41791,10 @@
         "hidden": "Quick Feet"
       },
       "base_stats": {
-        "hp": 50,
+        "hp": 52,
         "attack": 81,
         "defense": 50,
-        "sp_attack": 42,
+        "sp_attack": 40,
         "sp_defense": 50,
         "speed": 142
       },
@@ -41876,6 +41889,10 @@
           {
             "level": 52,
             "move": "Play Rough"
+          },
+          {
+            "level": 56,
+            "move": "Extreme Speed"
           }
         ],
         "tm_hm": [
@@ -49365,7 +49382,7 @@
         "artist": "Arvind"
       },
       "types": [
-        "Dark"
+        "Psychic"
       ],
       "category": null,
       "description": null,
@@ -49379,14 +49396,14 @@
       },
       "base_stats": {
         "hp": 125,
-        "attack": 145,
+        "attack": 135,
         "defense": 80,
         "sp_attack": 120,
         "sp_defense": 80,
-        "speed": 130
+        "speed": 140
       },
       "ev_yield": {
-        "attack": 3
+        "speed": 3
       },
       "catch_rate": 3,
       "base_exp": 306,
@@ -49870,12 +49887,12 @@
         "hidden": null
       },
       "base_stats": {
-        "hp": 110,
-        "attack": 157,
+        "hp": 120,
+        "attack": 147,
         "defense": 135,
-        "sp_attack": 75,
+        "sp_attack": 76,
         "sp_defense": 135,
-        "speed": 68
+        "speed": 67
       },
       "ev_yield": {
         "attack": 3
@@ -51293,8 +51310,8 @@
         "artist": null
       },
       "types": [
-        "Dragon",
-        "Dark"
+        "Ghost",
+        "Flying"
       ],
       "category": null,
       "description": null,
@@ -52262,6 +52279,10 @@
             "move": "Peck"
           },
           {
+            "level": 6,
+            "move": "Tackle"
+          },
+          {
             "level": 8,
             "move": "Charge"
           },
@@ -52280,6 +52301,10 @@
           {
             "level": 19,
             "move": "Mach Punch"
+          },
+          {
+            "level": 20,
+            "move": "Electro Ball"
           },
           {
             "level": 22,
@@ -52334,8 +52359,16 @@
             "move": "Thunder"
           },
           {
-            "level": 62,
+            "level": 60,
+            "move": "Rising Voltage"
+          },
+          {
+            "level": 64,
             "move": "Plasma Fists"
+          },
+          {
+            "level": 70,
+            "move": "Volt Tackle"
           }
         ],
         "tm_hm": [
@@ -52347,6 +52380,7 @@
           "Sunny Day",
           "Taunt",
           "Hyper Beam",
+          "Light Screen",
           "Protect",
           "Rain Dance",
           "Frustration",
@@ -52371,6 +52405,7 @@
           "Drain Punch",
           "Payback",
           "Giga Impact",
+          "Flash",
           "Stone Edge",
           "Thunder Wave",
           "Swords Dance",
@@ -52412,7 +52447,8 @@
           "Volt Switch",
           "Mach Punch",
           "Nasty Plot",
-          "Fake Out"
+          "Fake Out",
+          "Sucker Punch"
         ],
         "egg": []
       },

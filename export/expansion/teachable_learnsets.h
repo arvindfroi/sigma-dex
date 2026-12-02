@@ -924,6 +924,9 @@ static const u16 sCoatailTeachableLearnset[] = {
     MOVE_SUPER_FANG,
     MOVE_ZEN_HEADBUTT,
     MOVE_ICY_WIND,
+    MOVE_FAKE_OUT,
+    MOVE_BATON_PASS,
+    MOVE_GUNK_SHOT,
     MOVE_UNAVAILABLE,
 };
 
@@ -7236,6 +7239,7 @@ static const u16 sZyzzfuTeachableLearnset[] = {
     MOVE_SUNNY_DAY,
     MOVE_TAUNT,
     MOVE_HYPER_BEAM,
+    MOVE_LIGHT_SCREEN,
     MOVE_PROTECT,
     MOVE_RAIN_DANCE,
     MOVE_FRUSTRATION,
@@ -7260,6 +7264,7 @@ static const u16 sZyzzfuTeachableLearnset[] = {
     MOVE_DRAIN_PUNCH,
     MOVE_PAYBACK,
     MOVE_GIGA_IMPACT,
+    MOVE_FLASH,
     MOVE_STONE_EDGE,
     MOVE_THUNDER_WAVE,
     MOVE_SWORDS_DANCE,
@@ -7300,6 +7305,7 @@ static const u16 sZyzzfuTeachableLearnset[] = {
     MOVE_MACH_PUNCH,
     MOVE_NASTY_PLOT,
     MOVE_FAKE_OUT,
+    MOVE_SUCKER_PUNCH,
     MOVE_UNAVAILABLE,
 };
 

@@ -19,7 +19,7 @@ body_color: blue         # red blue yellow green black brown purple gray white p
 abilities:
   primary: Rain Dish
   secondary: Water Absorb # optional
-  hidden: Oblivious      # optional
+  hidden: Unaware        # optional
 
 base_stats:              # each 1-255
   hp: 40

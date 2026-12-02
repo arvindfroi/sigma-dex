@@ -16,9 +16,9 @@ A Pokemon is complete when every item below is filled in. What each field means:
 | Dex page | height | 204 / 219 |
 | Dex page | weight | 204 / 219 |
 | Dex page | body color | 203 / 219 |
-| Stats | base stats | 206 / 219 |
-| Stats | ability | 207 / 219 |
-| Stats | EV yield | 204 / 219 |
+| Stats | base stats | 207 / 219 |
+| Stats | ability | 208 / 219 |
+| Stats | EV yield | 205 / 219 |
 | Stats | catch rate | 202 / 219 |
 | Stats | base exp | 201 / 219 |
 | Stats | growth rate | 202 / 219 |
@@ -1089,10 +1089,10 @@ DS sprites for Origin HeartGold (approved in the sprite studio, not counted in t
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon, footprint, shiny palette, cry
 
-### #158 [Wondertusk](data/species/tusksir.yaml) - 10%
+### #158 [Wondertusk](data/species/tusksir.yaml) - 21%
 
 - **Dex page:** category, description, height, weight, body color
-- **Stats:** base stats, ability, EV yield, catch rate, base exp, growth rate, base friendship
+- **Stats:** catch rate, base exp, growth rate, base friendship
 - **Breeding:** gender, egg groups, egg cycles
 - **Moves:** level-up moves, TM/HM moves
 - **Location:** encounters

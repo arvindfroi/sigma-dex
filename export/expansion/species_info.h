@@ -1149,8 +1149,8 @@
 
     [SPECIES_FREEZRICK] =
     {
-        .baseHP = 85,
-        .baseAttack = 105,
+        .baseHP = 80,
+        .baseAttack = 110,
         .baseDefense = 67,
         .baseSpeed = 81,
         .baseSpAttack = 15,
@@ -5990,7 +5990,7 @@
         .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_FAST,
         .eggGroups = MON_EGG_GROUPS(EGG_GROUP_WATER_1),
-        .abilities = { ABILITY_RAIN_DISH, ABILITY_WATER_ABSORB, ABILITY_OBLIVIOUS },
+        .abilities = { ABILITY_RAIN_DISH, ABILITY_WATER_ABSORB, ABILITY_UNAWARE },
         .bodyColor = BODY_COLOR_BLUE,
         .speciesName = _("Aqualoom"),
         .cryId = CRY_NONE,
@@ -6319,11 +6319,11 @@
 
     [SPECIES_RATPID] =
     {
-        .baseHP = 50,
+        .baseHP = 52,
         .baseAttack = 81,
         .baseDefense = 50,
         .baseSpeed = 142,
-        .baseSpAttack = 42,
+        .baseSpAttack = 40,
         .baseSpDefense = 50,
         .types = MON_TYPES(TYPE_DARK),
         .catchRate = 90,
@@ -6868,15 +6868,15 @@
     [SPECIES_ENDERMON] =
     {
         .baseHP = 125,
-        .baseAttack = 145,
+        .baseAttack = 135,
         .baseDefense = 80,
-        .baseSpeed = 130,
+        .baseSpeed = 140,
         .baseSpAttack = 120,
         .baseSpDefense = 80,
-        .types = MON_TYPES(TYPE_DARK),
+        .types = MON_TYPES(TYPE_PSYCHIC),
         .catchRate = 3,
         .expYield = 306,
-        .evYield_Attack = 3,
+        .evYield_Speed = 3,
         .genderRatio = MON_GENDERLESS,
         .eggCycles = 120,
         .friendship = 0,
@@ -6965,11 +6965,11 @@
 
     [SPECIES_VILTECTOR] =
     {
-        .baseHP = 110,
-        .baseAttack = 157,
+        .baseHP = 120,
+        .baseAttack = 147,
         .baseDefense = 135,
-        .baseSpeed = 68,
-        .baseSpAttack = 75,
+        .baseSpeed = 67,
+        .baseSpAttack = 76,
         .baseSpDefense = 135,
         .types = MON_TYPES(TYPE_STEEL),
         .catchRate = 3,

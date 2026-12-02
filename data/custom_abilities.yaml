@@ -109,8 +109,14 @@ abilities:
 - id: frost-absorb
   name: Frost Absorb
   description: Heal 1/4 of its max HP when hit by Ice moves; Ice immunity.
-  effect: This Pokemon heals 1/4 of its max HP when hit by Water moves; Water immunity.
+  effect: This Pokemon heals 1/4 of its max HP when hit by Ice-type moves; Ice immunity.
   designer: Emil
+- id: heat-vocoder
+  name: Heat Vocoder
+  description: Sound based moves become Fire-Type
+  effect: Heat Vocoder turns the user's sound-based moves into Fire-type moves, and they receive the usual
+    same-type attack bonus (STAB). Any target hit by one of these moves has 10% a chance of being burned.
+  similar_to: Liquid Voice
 - id: heavenly-pact
   name: Heavenly Pact
   effect: 'The Pokémon''s physical capabilities are enhanced in proportion to its lack of special power.
@@ -291,10 +297,10 @@ abilities:
   name: Toxic Voice
   description: Sound-based moves become Poison type. They may also badly poison the t
   effect: 'Toxic Voice turns the user''s sound-based moves into Poison-type moves, and they receive the
-    usual same-type attack bonus (STAB). Any target hit by one of these moves has a chance of being badly
-    poisoned, with damage that grows worse each turn. Because the moves are still sound-based, they bypass
-    Substitute, and the type change applies to every sound move the user knows, such as Hyper Voice, Bug
-    Buzz, and Boomburst.
+    usual same-type attack bonus (STAB). Any target hit by one of these moves has a 10% chance of being
+    badly poisoned, with damage that grows worse each turn. Because the moves are still sound-based, they
+    bypass Substitute, and the type change applies to every sound move the user knows, such as Hyper Voice,
+    Bug Buzz, and Boomburst.
 
     Poison type Pokémon also gain STAB from those moves.'
   similar_to: Liquid Voice

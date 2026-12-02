@@ -71,11 +71,13 @@ learnset:
     - {level: 1, move: Quick Attack}
     - {level: 1, move: Thunder Shock}
     - {level: 6, move: Peck}
+    - {level: 6, move: Tackle}
     - {level: 8, move: Charge}
     - {level: 9, move: Detect}
     - {level: 10, move: Rock Smash}
     - {level: 18, move: Low Kick}
     - {level: 19, move: Mach Punch}
+    - {level: 20, move: Electro Ball}
     - {level: 22, move: Feint}
     - {level: 26, move: Spark}
     - {level: 30, move: Brick Break}
@@ -89,13 +91,15 @@ learnset:
     - {level: 50, move: Close Combat}
     - {level: 54, move: Superpower}
     - {level: 58, move: Thunder}
-    - {level: 62, move: Plasma Fists}
+    - {level: 60, move: Rising Voltage}
+    - {level: 64, move: Plasma Fists}
+    - {level: 70, move: Volt Tackle}
   # e.g. [Cut, Solar Beam] - only the game's TMs and HMs
   tm_hm: [Focus Punch, Calm Mind, Toxic, Bulk Up, Hidden Power, Sunny Day, Taunt,
-          Hyper Beam, Protect, Rain Dance, Frustration, Thunderbolt, Thunder, Earthquake,
-          Return, Dig, Brick Break, Double Team, Shock Wave, Rock Tomb, Facade,
+          Hyper Beam, Light Screen, Protect, Rain Dance, Frustration, Thunderbolt, Thunder,
+          Earthquake, Return, Dig, Brick Break, Double Team, Shock Wave, Rock Tomb, Facade,
           Secret Power, Rest, Attract, Thief, Focus Blast, Fling, Charge Beam, Endure,
-          Drain Punch, Payback, Giga Impact, Stone Edge, Thunder Wave, Swords Dance,
+          Drain Punch, Payback, Giga Impact, Flash, Stone Edge, Thunder Wave, Swords Dance,
           Rock Slide, Sleep Talk, Poison Jab, Grass Knot, Swagger, Pluck, U-turn,
           Substitute, Flame Charge, Low Sweep, Bulldoze, Electroweb, Play Rough,
           Eerie Impulse, Electric Terrain, Nuzzle, Lunge, Smart Strike, Body Press,
@@ -103,7 +107,7 @@ learnset:
   # moves a move tutor can teach it
   tutor: [Aura Sphere, Body Slam, Close Combat, Endeavor, Fire Punch, Ice Punch,
           Power-Up Punch, Thunder Fang, Thunder Punch, Volt Switch, Mach Punch, Nasty Plot,
-          Fake Out]
+          Fake Out, Sucker Punch]
   egg: []                # only needed for the first stage of an evolution line
 
 # --- Where it is found ---

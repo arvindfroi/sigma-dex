@@ -92,6 +92,8 @@ learnset:
     - {level: 36, move: Sucker Punch}
     - {level: 40, move: Body Slam}
     - {level: 43, move: Double-Edge}
+    - {level: 46, move: Belly Drum}
+    - {level: 50, move: Extreme Speed}
   # e.g. [Cut, Solar Beam] - only the game's TMs and HMs
   tm_hm: [Toxic, Bullet Seed, Hidden Power, Sunny Day, Taunt, Blizzard, Protect, Rain Dance,
           Frustration, Iron Tail, Thunderbolt, Thunder, Return, Dig, Shadow Ball,
@@ -101,7 +103,7 @@ learnset:
           Cut, Surf, Strength, Rock Smash]
   # moves a move tutor can teach it
   tutor: [Aqua Tail, Body Slam, Charm, Endeavor, Hyper Voice, Seed Bomb, Super Fang,
-          Zen Headbutt, Icy Wind]
+          Zen Headbutt, Icy Wind, Fake Out, Baton Pass, Gunk Shot]
   egg: []                # only needed for the first stage of an evolution line
 
 # --- Where it is found ---

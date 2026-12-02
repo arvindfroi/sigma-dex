@@ -652,8 +652,8 @@ SINGLE_BATTLE_TEST("Sigma dex: Snobbit can use its first move in battle")
 TEST("Sigma dex: Freezrick has the data from its species file")
 {
     const struct SpeciesInfo *info = &gSpeciesInfo[SPECIES_FREEZRICK];
-    EXPECT_EQ(info->baseHP, 85);
-    EXPECT_EQ(info->baseAttack, 105);
+    EXPECT_EQ(info->baseHP, 80);
+    EXPECT_EQ(info->baseAttack, 110);
     EXPECT_EQ(info->baseDefense, 67);
     EXPECT_EQ(info->baseSpeed, 81);
     EXPECT_EQ(info->baseSpAttack, 15);
@@ -3564,11 +3564,11 @@ SINGLE_BATTLE_TEST("Sigma dex: Racedent can use its first move in battle")
 TEST("Sigma dex: Ratpid has the data from its species file")
 {
     const struct SpeciesInfo *info = &gSpeciesInfo[SPECIES_RATPID];
-    EXPECT_EQ(info->baseHP, 50);
+    EXPECT_EQ(info->baseHP, 52);
     EXPECT_EQ(info->baseAttack, 81);
     EXPECT_EQ(info->baseDefense, 50);
     EXPECT_EQ(info->baseSpeed, 142);
-    EXPECT_EQ(info->baseSpAttack, 42);
+    EXPECT_EQ(info->baseSpAttack, 40);
     EXPECT_EQ(info->baseSpDefense, 50);
     EXPECT_EQ(info->types[0], TYPE_DARK);
     EXPECT_EQ(info->types[1], TYPE_DARK);
@@ -3873,13 +3873,13 @@ TEST("Sigma dex: Endermon has the data from its species file")
 {
     const struct SpeciesInfo *info = &gSpeciesInfo[SPECIES_ENDERMON];
     EXPECT_EQ(info->baseHP, 125);
-    EXPECT_EQ(info->baseAttack, 145);
+    EXPECT_EQ(info->baseAttack, 135);
     EXPECT_EQ(info->baseDefense, 80);
-    EXPECT_EQ(info->baseSpeed, 130);
+    EXPECT_EQ(info->baseSpeed, 140);
     EXPECT_EQ(info->baseSpAttack, 120);
     EXPECT_EQ(info->baseSpDefense, 80);
-    EXPECT_EQ(info->types[0], TYPE_DARK);
-    EXPECT_EQ(info->types[1], TYPE_DARK);
+    EXPECT_EQ(info->types[0], TYPE_PSYCHIC);
+    EXPECT_EQ(info->types[1], TYPE_PSYCHIC);
     EXPECT_EQ(info->abilities[0], ABILITY_ANGER_POINT);
     EXPECT_EQ(info->levelUpLearnset[0].move, MOVE_LEER);
     EXPECT_EQ(GetSpeciesName(SPECIES_ENDERMON)[0], CHAR_E);
@@ -3928,11 +3928,11 @@ SINGLE_BATTLE_TEST("Sigma dex: Crepawmon can use its first move in battle")
 TEST("Sigma dex: Viltector has the data from its species file")
 {
     const struct SpeciesInfo *info = &gSpeciesInfo[SPECIES_VILTECTOR];
-    EXPECT_EQ(info->baseHP, 110);
-    EXPECT_EQ(info->baseAttack, 157);
+    EXPECT_EQ(info->baseHP, 120);
+    EXPECT_EQ(info->baseAttack, 147);
     EXPECT_EQ(info->baseDefense, 135);
-    EXPECT_EQ(info->baseSpeed, 68);
-    EXPECT_EQ(info->baseSpAttack, 75);
+    EXPECT_EQ(info->baseSpeed, 67);
+    EXPECT_EQ(info->baseSpAttack, 76);
     EXPECT_EQ(info->baseSpDefense, 135);
     EXPECT_EQ(info->types[0], TYPE_STEEL);
     EXPECT_EQ(info->types[1], TYPE_STEEL);

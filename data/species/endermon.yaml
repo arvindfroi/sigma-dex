@@ -6,7 +6,7 @@ credits:
   designer: Arvind       # who came up with it (Discord name)
   artist: Arvind         # who drew the concept art
 
-types: [Dark]            # 1 or 2 types, e.g. [Grass, Steel]
+types: [Psychic]         # 1 or 2 types, e.g. [Grass, Steel]
 
 # --- Pokedex page ---
 category:                # e.g. Seed  (shown in game as "Seed Pokemon"), max 12 characters
@@ -23,13 +23,13 @@ abilities:
 
 base_stats:              # each 1-255
   hp: 125
-  attack: 145
+  attack: 135
   defense: 80
   sp_attack: 120
   sp_defense: 80
-  speed: 130
+  speed: 140
 
-ev_yield: {attack: 3}    # EVs given when defeated, 1-3 points total, e.g. {speed: 1}
+ev_yield: {speed: 3}     # EVs given when defeated, 1-3 points total, e.g. {speed: 1}
 catch_rate: 3            # 3 (legendary) to 255 (very easy)
 base_exp: 306            # exp yield when defeated, e.g. 64
 growth_rate: slow        # erratic fast medium_fast medium_slow slow fluctuating
