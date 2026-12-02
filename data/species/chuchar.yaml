@@ -89,8 +89,8 @@ learnset:
   tm_hm: [Calm Mind, Toxic, Hidden Power, Sunny Day, Taunt, Hyper Beam, Protect, Rain Dance,
           Giga Drain, Frustration, Solar Beam, Thunderbolt, Thunder, Return, Psychic,
           Shadow Ball, Double Team, Sludge Bomb, Torment, Facade, Secret Power, Rest,
-          Attract, Thief, Skill Swap, Snatch, Energy Ball, Endure, Will-O-Wisp, Embargo,
-          Payback, Giga Impact, Thunder Wave, Psych Up, Captivate, Dark Pulse, Sleep Talk,
+          Attract, Thief, Snatch, Energy Ball, Endure, Will-O-Wisp, Embargo, Payback,
+          Giga Impact, Thunder Wave, Psych Up, Captivate, Dark Pulse, Sleep Talk,
           Natural Gift, Swagger, Substitute, Trick Room, Foul Play]
   # moves a move tutor can teach it
   tutor: [Curse, Nasty Plot, Poltergeist, Icy Wind]
