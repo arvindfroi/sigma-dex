@@ -377,6 +377,26 @@ Stockpile moves, counter moves are not attacks, one status-giving move, one heal
 wall with no other recovery, walls two status moves at most (so two real attacks). Sets breaking these went from 20 to 2
 (the 2 are Pokemon whose movepool has no more moves, like Raymon's 6 level-up moves and no TMs).
 
+**Tier model (2 Dec, Arvind: "Jeg vil bare at våres tierlist skal være accurate og nøyaktig")**: the singles tiers now
+come from `scripts/tier_model.py`, not from battle strength alone. Round 10 (`sim_official.py --machine` with PU and ZU
+added: 402 official Pokemon, Ubers 82 / OU 82 / UU 44 / RU 48 / NU 44 / PU 54 / ZU 48, plus 202 of ours, all sets from
+the set generator; 258,905 singles battles; the Legion restarted at 13:17 on 1 Dec and stopped the run at 58 % of
+450k, which was plenty) gives each Pokemon a battle strength. A gradient-boosted model learns the official Pokemon's
+real Smogon tier (ZU 1 ... Ubers 7) from that strength and how sure it is, stats, types, weaknesses and resistances,
+its best ability (Showdown's rating) and its movepool (best same-type attack, coverage, recovery, setup, priority,
+hazards, pivoting ...), never the name; then it places ours. Rule written before the test: on official Pokemon it never
+saw (5 folds by evolution family, 3 fold splits) its rank correlation with Smogon's tier must beat the battle strength
+alone by 0.05. Round 10: **0.687 vs 0.586** (model without battles 0.643) - passed. Its tier is exactly right 32 % of
+the time, at most one tier off 69 % (seven tiers). How sure: for each of ours, the 60 official Pokemon whose unseen
+predictions are closest show how far the real tier falls from such a prediction; that gives a chance per tier. The page
+puts a Pokemon in its middle tier (the most likely tier instead put nobody in UU: OU and ZU hold the most official
+Pokemon) and shows its chance and 80 % range when you point at it. Checked on unseen official Pokemon: shown 23 / 40 /
+67 % on average, right 24 / 39 / 73 %. A first try (40 refits on resamples, "sure" at 70 %) was overconfident: tiers it
+called 70-90 % sure were right 44 %. ZU also holds anything weaker; nothing below ZU is in the test. Run:
+`python scripts/sim_analyze.py r10_singles.jsonl --tiers pools_official.json --json r10s.json --site site/battle_balance.json`,
+then `python scripts/tier_model.py test r10s.json pools_official.json` and `... site r10s.json pools_official.json
+--test-line "..."`. Doubles keeps its quarter bands (Smogon's tiers are singles).
+
 Our trainers' to-do list sits next to **Welcome back** (with a name in NAME): for each trainer you
 claimed, NPC you made and Pokemon you designed, the steps still open (name, battle sprite, map figure,
 VS picture, back + throw, story team; type, stats, ability, moves, the four DS sprites). A tap opens it.

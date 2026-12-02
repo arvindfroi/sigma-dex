@@ -24,7 +24,7 @@ import dexlib
 import moveset_data as md
 from dexlib import ROOT
 
-SINGLES = [("gen9ubers", "Ubers"), ("gen9ou", "OU"), ("gen9uu", "UU"), ("gen9ru", "RU"), ("gen9nu", "NU")]
+SINGLES = [("gen9ubers", "Ubers"), ("gen9ou", "OU"), ("gen9uu", "UU"), ("gen9ru", "RU"), ("gen9nu", "NU"), ("gen9pu", "PU"), ("gen9zu", "ZU")]
 DOUBLES = [("gen9doublesou", "DOU"), ("championsvgc2026", "VGC")]
 STAT = {"hp": "hp", "atk": "atk", "def": "def", "spa": "spa", "spd": "spd", "spe": "spe"}
 CACHE = ROOT / ".cache" / "sets"

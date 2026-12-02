@@ -8603,7 +8603,7 @@ function npcSection(test, withCreate) {
 // official ones with Smogon's sets, in Origin's rules, played by the battle AI. Each of ours gets the tier where it lands
 // next to the official Pokemon; "for its stats" is how much stronger or weaker it plays than its base stat total says.
 let BATTLE = null, battleKind = remember.get("battle-kind") === "doubles" ? "doubles" : "singles", battleAll = remember.get("battle-all") === "1", battleMode = remember.get("battle-mode") || "";
-const TIER_LOOK = {Ubers: "#b0405a", OU: "#6f55c4", UU: "#3f6fcc", RU: "#2f8a7a", NU: "#5f8a2f", "Below NU": "#8a8076",
+const TIER_LOOK = {Ubers: "#b0405a", OU: "#6f55c4", UU: "#3f6fcc", RU: "#2f8a7a", NU: "#5f8a2f", PU: "#8a7a2f", ZU: "#8a5a2f", "Below NU": "#8a8076", "Below ZU": "#8a8076",
   Top: "#b0405a", Strong: "#6f55c4", Good: "#3f6fcc", Fair: "#2f8a7a", Weak: "#8a8076"};
 const TIER_SAY = {Ubers: "plays like the strongest official Pokémon (Smogon's Ubers)", OU: "plays like Smogon's OU, the main competitive tier",
   UU: "plays like Smogon's UU", RU: "plays like Smogon's RU", NU: "plays like Smogon's NU", "Below NU": "weaker than most NU Pokémon",
@@ -8789,7 +8789,8 @@ function battleBox(only) {
     onchange: ev => { battleAll = ev.target.checked; remember.set("battle-all", battleAll ? "1" : ""); render(); }}), " earlier stages too");
   const chip = (m, extra) => {
     const s = byId.get(m.sid), ic = (DEX.ds_sprites[m.sid] || {}).icon;
-    return h("button", {type: "button", class: "bmon", title: s.data.name + " · strength " + sign(m.s) + " (±" + (1.96 * m.se).toFixed(2) + ") · its team won " + Math.round(100 * m.w) + " % of " + m.b.toLocaleString() + " battles" + (m.fs !== null ? " · for its stats " + sign(m.fs) : "") + (m.use ? " · in " + Math.round(100 * m.use) + " % of the strong teams of its tier" : ""), onclick: () => openDetail(s)},
+    return h("button", {type: "button", class: "bmon", title: s.data.name + " · strength " + sign(m.s) + " (±" + (1.96 * m.se).toFixed(2) + ") · its team won " + Math.round(100 * m.w) + " % of " + m.b.toLocaleString() + " battles" + (m.fs !== null ? " · for its stats " + sign(m.fs) : "") + (m.use ? " · in " + Math.round(100 * m.use) + " % of the strong teams of its tier" : "") +
+      (m.chance != null && !m.use ? " · " + Math.round(100 * m.chance) + " % chance it is exactly " + m.t + (m.range && m.range.length > 1 ? ", 80 % between " + m.range[0] + " and " + m.range[1] : "") : ""), onclick: () => openDetail(s)},
       ic ? h("img", {class: "px", src: ic, alt: ""}) : h("span", {class: "letter"}, s.data.name[0]), h("span", {class: "nm"}, s.data.name), extra || null);
   };
   // legendaries belong at the top; anyone else up there is the first thing to look at
@@ -8832,7 +8833,10 @@ function battleBox(only) {
       " official Pokémon. Whoever is in at least " + Math.round(1000 * M.share) / 10 + " % of the best teams is the top tier; then those are banned and the bot builds again for the next tier, and so on. Tap one to open it."
     : K.battles.toLocaleString() + " simulated " + battleKind + " battles between random teams of our " + live.length + " Pokémon and " + K.official_n +
       " official ones, all with sets from the same set builder, in Origin's rules (" + (battleKind === "doubles" ? "level 50" : "level 100") + "). " +
-      (battleKind === "singles" ? "Ubers = plays like the strongest official Pokémon. Below that the battles cannot tell Smogon's OU, UU, RU and NU apart (their official Pokémon play almost the same), so the rest is in quarters of the official ones: Strong, Good, Fair, Weak. "
+      (battleKind === "singles" && K.tier_method === "model" ? "A model learned where Smogon puts the official Pokémon from their strength here plus their stats, typing, ability and movepool (never names), and places ours the same way. " +
+        "A Pokémon's chances come from how far the real tier of official Pokémon with a similar prediction fell from it; on official Pokémon the model never saw, those chances matched how often it was right. " +
+        "ZU also holds anything weaker: there is nothing below ZU to learn from. "
+        : battleKind === "singles" ? "Ubers = plays like the strongest official Pokémon. Below that the battles cannot tell Smogon's OU, UU, RU and NU apart (their official Pokémon play almost the same), so the rest is in quarters of the official ones: Strong, Good, Fair, Weak. "
         : "Each band is a quarter of the official doubles Pokémon. ") + "Tap one to open it; point at it for its numbers.";
   const withStats = live.filter(m => m.fs !== null);
   const strong = withStats.slice().sort((a, b) => b.fs - a.fs).slice(0, 8), weak = withStats.slice().sort((a, b) => a.fs - b.fs).slice(0, 8);
@@ -8867,7 +8871,9 @@ function battleBox(only) {
         }))) : null);
   return h("section", {class: "balbox simbox"},
     h("h2", {}, "Strength", pick, allBox),
-    h("p", {class: "sub", style: "margin-top:0"}, (battleKind === "singles" ? "Where each of ours lands next to " + K.official_n + " official Pokémon in " + K.battles.toLocaleString() + " simulated battles. Ubers = plays like the strongest official ones; below that, quarters of the rest."
+    h("p", {class: "sub", style: "margin-top:0"}, (battleKind === "singles" && K.tier_method === "model" ? "Smogon's tiers for ours, placed by a model that learned where Smogon puts " + K.official_n +
+      " official Pokémon from their battle strength here and what they are (stats, typing, ability, movepool), never names." + (K.tier_model && K.tier_model.test ? " " + K.tier_model.test : "") + " Point at one for its chances."
+      : battleKind === "singles" ? "Where each of ours lands next to " + K.official_n + " official Pokémon in " + K.battles.toLocaleString() + " simulated battles. Ubers = plays like the strongest official ones; below that, quarters of the rest."
       : "Where each of ours lands next to " + K.official_n + " official doubles Pokémon in " + K.battles.toLocaleString() + " simulated battles, in quarters.") + " Tap one to open it."),
     h("div", {class: "tierlist"}, rows),
     h("div", {class: "fscols"},

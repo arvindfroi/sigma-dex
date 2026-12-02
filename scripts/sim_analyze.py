@@ -131,7 +131,7 @@ def table(rows, kind=None):
     tier_mean = {t: float(np.mean(v)) for t, v in tiers.items() if len(v) >= 5}
     # how well the simulation knows real Pokemon: the official ones' strength against their Smogon tier, as a rank
     # correlation (1 = the tiers come out in exactly Smogon's order; the yardstick for comparing battle AIs)
-    rank = {"Ubers": 5, "OU": 4, "UU": 3, "RU": 2, "NU": 1}
+    rank = {"Ubers": 7, "OU": 6, "UU": 5, "RU": 4, "NU": 3, "PU": 2, "ZU": 1}
     pairs = [(rank[TIERS[x["sid"]]], x["strength"]) for x in out if TIERS.get(x["sid"]) in rank]
     tier_rho = None
     if len(pairs) >= 20:
@@ -201,7 +201,7 @@ def main():
         site_data(result, args)
 
 
-SINGLES_TIERS = ["Ubers", "OU", "UU", "RU", "NU"]
+SINGLES_TIERS = ["Ubers", "OU", "UU", "RU", "NU", "PU", "ZU"]
 SINGLES_BANDS = [("Strong", 75, "stronger than three in four of the other official Pokémon (OU to NU)"),
                  ("Good", 50, "stronger than half of the other official Pokémon"),
                  ("Fair", 25, "in the lower half of the other official Pokémon"),
