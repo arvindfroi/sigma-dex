@@ -31678,7 +31678,7 @@
       "category": "Hero",
       "description": "Bugmight fights for smiles and justice. It flares its wings like a cape to inspire its allies and crush evil with overwhelming might.",
       "height_m": 1.9,
-      "weight_kg": 75,
+      "weight_kg": 105,
       "body_color": "blue",
       "abilities": {
         "primary": "Justified",
@@ -32706,8 +32706,8 @@
       ],
       "category": null,
       "description": null,
-      "height_m": 1.5,
-      "weight_kg": 57.4,
+      "height_m": 2,
+      "weight_kg": 157.4,
       "body_color": "green",
       "abilities": {
         "primary": "Mold Breaker",
@@ -32898,9 +32898,7 @@
           "base friendship",
           "gender",
           "egg groups",
-          "egg cycles",
-          "height",
-          "weight"
+          "egg cycles"
         ],
         "claude_sure": {
           "body shape": 80,
@@ -32916,9 +32914,7 @@
           "base friendship": 90,
           "gender": 74,
           "egg groups": 61,
-          "egg cycles": 65,
-          "height": 55,
-          "weight": 45
+          "egg cycles": 65
         },
         "body_shape": "an insect body with a hard shell",
         "movement": "It flies, flapping its wings.",
@@ -53489,7 +53485,7 @@
           "changes": "battle",
           "how": "It holds a Origin forme item.",
           "base_stats": {
-            "hp": 100,
+            "hp": 80,
             "attack": 120,
             "defense": 65,
             "sp_attack": 120,

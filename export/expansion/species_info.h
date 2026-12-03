@@ -4570,7 +4570,7 @@
         .natDexNum = NATIONAL_DEX_BUGMIGHT,
         .categoryName = _("Hero"),
         .height = 19,
-        .weight = 750,
+        .weight = 1050,
         .description = COMPOUND_STRING(
             "Bugmight fights for smiles and justice.\n"
             "It flares its wings like a cape to\n"
@@ -4769,8 +4769,8 @@
         .cryId = CRY_NONE,
         .natDexNum = NATIONAL_DEX_DREADFANG,
         .categoryName = _("Unknown"),
-        .height = 15,
-        .weight = 574,
+        .height = 20,
+        .weight = 1574,
         .description = COMPOUND_STRING(
             "This Pokemon has no Pokedex entry yet."),
         .pokemonScale = 256,

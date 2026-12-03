@@ -58,7 +58,7 @@ forms:
   - name: Origin forme
     changes: battle
     how: It holds a Origin forme item.
-    base_stats: {hp: 100, attack: 120, defense: 65, sp_attack: 120, sp_defense: 65, speed: 130}
+    base_stats: {hp: 80, attack: 120, defense: 65, sp_attack: 120, sp_defense: 65, speed: 130}
     look: has wings and has more brutal attacks and speed.
     sid: malenio-form-mega
 
