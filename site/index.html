@@ -2480,7 +2480,7 @@ function suggestionPanel(s, ed) {
       const claude = sg.claude || {};
       const count = Object.values(claude).reduce((a, b) => a + b.length, 0);
       const done = h("span", {class: "hint"});
-      const go = h("button", {type: "button", class: "small"}, "Replace Claude's moves with this");
+      const go = h("button", {type: "button", class: "small"}, count ? "Replace Claude's moves with this" : "Add the ticked moves to the form");
       go.onclick = () => {
         const lu = new Set((claude.level_up || []).map(norm)), tu = new Set((claude.tutor || []).map(norm)), eg = new Set((claude.egg || []).map(norm));
         ed.levelUp.removeWhere(r => lu.has(norm(r.move || ""))); ed.evoMoves.removeWhere(r => lu.has(norm(r.move || "")));
@@ -2490,7 +2490,7 @@ function suggestionPanel(s, ed) {
         done.textContent = count + " of Claude's earlier moves taken out, " + n + " new ones added below. Your own moves stayed. Check them, then press YES to save.";
         go.disabled = true;
       };
-      area.replaceChildren(h("div", {class: "hint"}, "A new proposal for the part Claude filled in before (" + count + " moves). The moves your group wrote yourselves stay." +
+      area.replaceChildren(h("div", {class: "hint"}, (count ? "A new proposal for the part Claude filled in before (" + count + " moves)." : "A whole learnset as official Pokémon like this one have it (more than Fill gaps, which only adds moves the model is fairly sure of).") + " The moves your group wrote yourselves stay." +
         (sg.fresh_example && sg.fresh_example.length ? " Example set: " + sg.fresh_example.join(" / ") + "." : "")), l.el, go, " ", done);
     }
     tabFill.onclick = showFill; tabFresh.onclick = showFresh;

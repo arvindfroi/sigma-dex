@@ -454,56 +454,78 @@ KEEP_REASON = ("before it evolves", "a bit later", "can learn it too", "design",
 
 
 def move_habits(ref):
-    """from every official learnset: per move how many learn it, how many by level-up / egg, the usual level per class"""
+    """from every official learnset: per move how many learn it, how many by level-up / egg, the usual level per class, and
+    how many of those that learn it by level-up have it from the start (level 1), per class and overall"""
     import dex_audit
     n, n_lv, n_egg = defaultdict(int), defaultdict(int), defaultdict(int)
     lv = defaultdict(list)
+    at1 = defaultdict(lambda: [0, 0])          # (move, class) and (move, None) -> [learned at level 1, learned by level-up]
     for name, s in ref["species"].items():
         if not s.get("obtainable", True):
             continue
         k = dex_audit.klass(s.get("stage") or 0, s.get("line_length") or 1, s.get("final", True), s.get("legendary"))
         for mv in lp.learned(s):
             n[mv] += 1
-        seen = set()
+        first = {}
         for L, mv in s.get("level_up") or []:
-            if mv not in seen:
-                n_lv[mv] += 1
-                seen.add(mv)
+            first[mv] = min(first.get(mv, 999), L or 0)
             if L and L > 1:
                 lv[(mv, k)].append(L)
                 lv[(mv, None)].append(L)
+        for mv, L in first.items():
+            n_lv[mv] += 1
+            for key in ((mv, k), (mv, None)):
+                at1[key][1] += 1
+                at1[key][0] += int(L <= 1)
         for mv in set(s.get("egg") or []):
             n_egg[mv] += 1
-    return n, n_lv, n_egg, lv
+    return n, n_lv, n_egg, lv, at1
 
 
 def cmd_suggest(args):
     """the website's Moveset suggestions from this model: run after `moveset_fill.py suggest` (whose themes, flags and
-    line/design reasons stay); "fill" and "fresh" are remade from the model's chances over ALL Pokemon"""
+    line/design reasons stay); "fill" and "fresh" are remade from the model's chances over ALL Pokemon.
+
+    3 Dec 2026 (Arvind on Wondertusk: "ingen levelup moves"): Fill gaps used to take the 16 likeliest moves of all kinds,
+    and the likeliest are always TMs (Protect, Rest ...), so a Pokemon without moves got no level-up at all. Now each kind
+    has its own room, up to the usual size of an official learnset of its class (level-up 14-16, TM 51-63, tutor 17-21,
+    egg 6-11), and level-up is built as a real level-up list: what Pokemon like this learn BY LEVEL-UP, a weak / middle /
+    strong attack of each own type on its attack side, levels where official Pokemon of its class learn them, the usual
+    number at level 1, stronger moves of a type later, no two new moves on one level."""
     import datetime
     import dex_audit
     import set_predictor as sp
     model, ctx = load_or_train()
     ref, species, moves, egg, MT = ctx
+    info = ref["moves"]
     sugg = json.loads(SUGGESTIONS.read_text(encoding="utf-8"))
     ours_t = dex_audit.our_table()
-    sids = [sid for sid in sugg["species"] if "our:" + sid in species and sid in ours_t]
+    only = set(getattr(args, "species", None) or [])
+    sids = [sid for sid in sugg["species"] if "our:" + sid in species and sid in ours_t and (not only or sid in only)]
     P = cached_scores(model, ctx, sids)
-    n, n_lv, n_egg, lv = move_habits(ref)
-    tms = {m for m, v in ref["moves"].items() if v.get("tm")}
+    n, n_lv, n_egg, lv, at1 = move_habits(ref)
+    tms = {m for m, v in info.items() if v.get("tm")}
     tutors = set((ref.get("tutors") or {}).keys())
-    # how big an official learnset of each class is (median per category), for a full new proposal
+    # how big an official learnset of each class is (median per kind), and how many moves it has at level 1
     sizes = defaultdict(lambda: defaultdict(list))
     for name, s in ref["species"].items():
         if s.get("obtainable", True) and s.get("stats"):
             k = dex_audit.klass(s.get("stage") or 0, s.get("line_length") or 1, s.get("final", True), s.get("legendary"))
-            sizes[k]["level_up"].append(len({m for _, m in s.get("level_up") or []}))
+            lu = s.get("level_up") or []
+            sizes[k]["level_up"].append(len({m for _, m in lu}))
             sizes[k]["tm_hm"].append(len(s.get("tm_hm") or []))
             sizes[k]["tutor"].append(len(s.get("tutor") or []))
             sizes[k]["egg"].append(len(s.get("egg") or []))
-    never = set(sp.NEVER)
+            sizes[k]["lv1"].append(len({m for L, m in lu if (L or 0) <= 1}))
+    import moveset_fill
+    # never handed out (sp.NEVER, and moveset_fill's too strong / too special ones: Spore, Shell Smash, Extreme Speed ...);
+    # the classic TMs nearly every Pokemon gets (Return, Attract ...) only as TMs, never by level-up
+    TM_ONLY = {"Return", "Frustration", "Hidden Power", "Secret Power", "Attract", "Swagger", "Captivate", "Natural Gift",
+               "Snatch", "Embargo", "Recycle", "Psych Up", "Fling"}
+    never = set(sp.NEVER) | (set(moveset_fill.NEVER_ADD) - TM_ONLY)
     mi = {m: i for i, m in enumerate(moves)}
     n_off = sum(1 for s in ref["species"].values() if s.get("obtainable", True))
+    ATTACK = ("Physical", "Special")
 
     def place(mv, k, stage):
         if mv in tms:
@@ -515,11 +537,127 @@ def cmd_suggest(args):
         if lv_share >= 0.4 or mv not in tutors:
             if stage == 0 and egg_share >= 0.5 and lv_share < 0.4:
                 return "egg", None
-            levels = lv.get((mv, k)) or lv.get((mv, None)) or []
-            pw = (ref["moves"][mv].get("power") or 40)
-            L = int(np.median(levels)) if levels else int(min(60, max(5, pw / 2)))
-            return "level_up", max(1, min(100, L))
+            return "level_up", None
         return "tutor", None
+
+    def lv_share(mv):
+        return n_lv[mv] / n[mv] if n[mv] else 0.0
+
+    def level_of(mv, k):
+        """the level official Pokemon of this class learn it at (level 1 when most of them have it from the start)"""
+        a1, tot = at1[(mv, k)] if at1.get((mv, k)) and at1[(mv, k)][1] >= 5 else (at1.get((mv, None)) or (0, 0))
+        weak = info[mv].get("category") not in ATTACK or (info[mv].get("power") or 0) <= 60
+        if weak and n_lv[mv] >= 20 and tot and a1 / tot >= 0.5:    # no Hammer Arm or rare field move at level 1
+            return 1
+        levels = lv.get((mv, k)) or lv.get((mv, None)) or []
+        pw = info[mv].get("power") or 40
+        return int(np.median(levels)) if levels else int(min(60, max(5, pw / 2)))
+
+    def attack_side(d):
+        st = d.get("base_stats") or {}
+        a, s = st.get("attack") or 0, st.get("sp_attack") or 0
+        return "Physical" if a >= s + 15 else "Special" if s >= a + 15 else None
+
+    def step(m):
+        """the step of the same-type ladder an attack is: weak (up to 60 power), middle (65-80), strong (85+, 85 %+ sure)"""
+        x = info.get(m) or {}
+        if x.get("category") not in ATTACK or (x.get("priority") or 0) > 0 or x.get("recharge") or x.get("self_ko") \
+                or x.get("charge") or x.get("variable_power") or x.get("ohko"):
+            return None
+        pw, acc = x.get("power") or 0, x.get("accuracy") or 100
+        if pw < 20:
+            return None
+        return "weak" if pw <= 60 else "middle" if pw < 85 else "strong" if acc >= 85 else None
+
+    def ok(mv):
+        return mv in mi and mv not in never and n[mv] >= 4
+
+    def level_up(p, d, k, have, have_lv, taken, budget, cap_lv, why):
+        """new level-up moves (see cmd_suggest): returns [[level, move, reason], ...]"""
+        types = d.get("types") or []
+        side = attack_side(d)
+        on_side = lambda m: side is None or info[m].get("category") == side
+        score = {}
+        for mv in moves:
+            if mv in have or mv in taken or not ok(mv) or mv in TM_ONLY or lv_share(mv) < 0.1:
+                continue
+            s = p[mi[mv]] * lv_share(mv)
+            if info[mv].get("category") in ATTACK and not on_side(mv):
+                s *= 0.75
+            score[mv] = s
+        picked = {}
+        for mv in sorted(score, key=lambda m: -score[m]):
+            if len(picked) >= budget or score[mv] < 0.03:
+                break
+            picked[mv] = "%s; %d %% of the official Pokemon that learn it get it by level-up" % (why(mv), round(100 * lv_share(mv)))
+        # Game Freak's ladder: a weak, a middle and a strong attack of each own type by level-up, on its attack side
+        # (a move it has as TM or tutor may come by level-up too)
+        for t in types:
+            steps = {step(m) for m in list(have_lv) + list(picked) if info.get(m, {}).get("type") == t and on_side(m)}
+            for st_ in ("weak", "middle", "strong"):
+                if st_ in steps:
+                    continue
+                cands = [m for m in moves if m not in have_lv and m not in taken and m not in picked and ok(m) and info[m].get("type") == t
+                         and step(m) == st_ and on_side(m) and lv_share(m) >= 0.1]
+                if not cands:
+                    continue
+                best = max(cands, key=lambda m: p[mi[m]] * (0.5 + lv_share(m)))
+                picked[best] = "a %s %s attack by level-up, like Game Freak gives every Pokemon of its type (%s)" % (st_, t, why(best))
+        if not picked:
+            return []
+        lvls = {m: level_of(m, k) for m in picked}
+        # the usual number of moves at level 1 for its class: the weakest stay there, the others go to their next usual level
+        room1 = max(1, int(np.median(sizes[k]["lv1"]) if sizes[k]["lv1"] else 2) - sum(1 for L in have_lv.values() if (L or 0) <= 1))
+        first = sorted((m for m in picked if lvls[m] == 1), key=lambda m: (info[m].get("category") in ATTACK, info[m].get("power") or 0))
+        for m in first[room1:]:
+            later = lv.get((m, k)) or lv.get((m, None)) or []
+            lvls[m] = int(np.median(later)) if later else 5
+        # a stronger attack of a type comes after a weaker one of that type and side (weak, then middle, then strong;
+        # moves of one step keep their own order)
+        rank = lambda m: (lambda pw: 0 if pw <= 60 else 1 if pw < 85 else 2)(info[m].get("power") or 0)
+        groups = defaultdict(list)
+        for m in picked:
+            if info[m].get("category") in ATTACK and lvls[m] > 1 and not (info[m].get("priority") or 0) > 0:
+                groups[(info[m]["type"], info[m]["category"])].append(m)
+        for g in groups.values():
+            for m, L in zip(sorted(g, key=lambda m: (rank(m), lvls[m])), sorted(lvls[m] for m in g)):
+                lvls[m] = L
+        # no two new moves on one level, and none on a level the Pokemon already learns something
+        used = {L for L in have_lv.values() if L and L > 1}
+        out = []
+        for m in sorted(picked, key=lambda m: (lvls[m], info[m].get("power") or 0)):
+            L = max(1, min(cap_lv, lvls[m]))
+            if L > 1:
+                for dL in (0, 1, 2, 3, -1, 4, -2, 5, 6, -3):
+                    if 1 < L + dL <= cap_lv and L + dL not in used:
+                        L += dL
+                        break
+                used.add(L)
+            out.append([L, m, picked[m]])
+        return out
+
+    def others(p, k, stage, have, taken, room, threshold, extra_ok, why):
+        """TM/HM, tutor and egg moves, likeliest first, up to the usual number for its class (`room`); a few more above 80 %"""
+        out = {"tm_hm": [], "tutor": [], "egg": []}
+        extra = 0
+        for i in np.argsort(-p):
+            mv = moves[i]
+            if p[i] < threshold:
+                break
+            if mv in have or mv in taken or not ok(mv):
+                continue
+            key, _ = place(mv, k, stage)
+            if key not in out:
+                continue                       # level-up moves come from level_up()
+            if room[key] > 0:
+                room[key] -= 1
+            elif extra < extra_ok and p[i] >= 0.8:
+                extra += 1
+            else:
+                continue
+            out[key].append([mv, why(mv)])
+            taken.add(mv)
+        return out
 
     def kept(e, part):
         out = {"level_up": [], "tm_hm": [], "tutor": [], "egg": []}
@@ -538,54 +676,55 @@ def cmd_suggest(args):
         o = ours_t[sid]
         d, k, stage = o["d"], o["klass"], o["stage"]
         ls = d.get("learnset") or {}
-        have = {x.get("move") for x in ls.get("level_up") or [] if isinstance(x, dict)} | set(ls.get("tm_hm") or []) | set(ls.get("tutor") or []) | set(ls.get("egg") or [])
+        lv_rows = {x["move"]: x.get("level") for x in ls.get("level_up") or [] if isinstance(x, dict) and x.get("move")}
+        other_rows = {key: set(ls.get(key) or []) for key in ("tm_hm", "tutor", "egg")}
+        have = set(lv_rows) | set().union(*other_rows.values())
         p = P[sid]
-        why = lambda mv: "a Pokemon like this learns it %d %% of the time (learned from all %d official Pokemon and your group's)" % (round(100 * p[mi[mv]]), n_off)
-        ok = lambda mv: mv in mi and mv not in never and n[mv] >= 4
-        fill = kept(e, "fill")
-        taken = {it[1] if key == "level_up" else it[0] for key, items in fill.items() for it in items}
-        for i in np.argsort(-p):
-            mv = moves[i]
-            if p[i] < 0.5 or sum(len(v) for v in fill.values()) >= 16:
-                break
-            if mv in have or mv in taken or not ok(mv):
-                continue
-            key, L = place(mv, k, stage)
-            if not key:
-                continue
-            fill[key].append([L, mv, why(mv)] if key == "level_up" else [mv, why(mv)])
-            taken.add(mv)
-        # a new proposal for Claude's part: the designers' moves stay; Claude's are replaced by the model's best, up to the
-        # usual size of an official learnset of its class
+        why = lambda mv, p=p: "a Pokemon like this learns it %d %% of the time (learned from all %d official Pokemon and your group's)" % (
+            round(100 * p[mi[mv]]), n_off)
+        want = {key: int(np.median(v)) for key, v in sizes[k].items()}
+        cap_lv = 90 if k == "legendary" else 70
+        no_egg = stage > 0 or k == "legendary" or str(d.get("gender") or "").lower() == "genderless" or \
+            "undiscovered" in [str(g).lower() for g in d.get("egg_groups") or []]
+
+        def build(base_lv, base_other, part, threshold, lv_extra, extra_ok):
+            base_all = set(base_lv) | set().union(*base_other.values())
+            taken = {it[1] if key == "level_up" else it[0] for key, items in part.items() for it in items}
+            lv_have = dict(base_lv)
+            lv_have.update({it[1]: it[0] for it in part["level_up"]})
+            budget = max(0, want["level_up"] + lv_extra - len(lv_have))
+            part["level_up"] += level_up(p, d, k, base_all, lv_have, taken, budget, cap_lv, why)
+            taken |= {it[1] for it in part["level_up"]}
+            room = {key: max(0, want[key] - len(base_other[key]) - len(part[key])) for key in ("tm_hm", "tutor", "egg")}
+            if no_egg:
+                room["egg"] = 0
+            for key, items in others(p, k, stage, base_all, taken, room, threshold, extra_ok, why).items():
+                part[key] += items
+            part["level_up"].sort(key=lambda it: (it[0] or 0, it[1]))
+            return part
+
+        # Fill gaps: what it lacks next to everything it has now (TMs etc. only when the model is fairly sure)
+        e["fill"] = build(lv_rows, other_rows, kept(e, "fill"), 0.5, 0, 6)
+        # New proposal: the designers' moves stay; Claude's are replaced by the model's best (a full proposal when Claude
+        # added nothing)
         claude = e.get("claude") or {}
         claude_set = set(claude.get("level_up") or []) | set(claude.get("tm_hm") or []) | set(claude.get("tutor") or []) | set(claude.get("egg") or [])
-        if claude_set:
-            designers = have - claude_set
-            want = {key: int(np.median(v)) for key, v in sizes[k].items()} if sizes.get(k) else {}
-            fresh = kept(e, "fresh")
-            count = defaultdict(int)
-            count["tm_hm"] = sum(1 for mv in designers if mv in tms)
-            count["level_up"] = sum(1 for mv in designers if mv not in tms)
-            ftaken = set(designers) | {it[1] if key == "level_up" else it[0] for key, items in fresh.items() for it in items}
-            for i in np.argsort(-p):
-                mv = moves[i]
-                if p[i] < 0.2:
-                    break
-                if mv in ftaken or not ok(mv):
-                    continue
-                key, L = place(mv, k, stage)
-                if not key or count[key] >= want.get(key, 0) + (2 if key == "level_up" else 0):
-                    continue
-                fresh[key].append([L, mv, why(mv)] if key == "level_up" else [mv, why(mv)])
-                count[key] += 1
-                ftaken.add(mv)
-            fresh["level_up"].sort(key=lambda it: (it[0] or 0, it[1]))
-            e["fresh"] = fresh
-        fill["level_up"].sort(key=lambda it: (it[0] or 0, it[1]))
-        e["fill"] = fill
+        base_lv = {m: L for m, L in lv_rows.items() if m not in claude_set}
+        base_other = {key: {m for m in v if m not in claude_set} for key, v in other_rows.items()}
+        e["fresh"] = build(base_lv, base_other, kept(e, "fresh"), 0.25, 2, 0)
         e["inspired"] = []
         e["model"] = "v2"
         changed += 1
+    if only:
+        for sid in sids:
+            e = sugg["species"][sid]
+            for part in ("fill", "fresh"):
+                f = e.get(part) or {}
+                print("== %s %s: %s" % (e.get("name"), part, ", ".join("%s %d" % (k_, len(v)) for k_, v in f.items())))
+                print("   level-up: " + ", ".join("%s %s" % (it[0], it[1]) for it in f.get("level_up") or []))
+                print("   TM: " + ", ".join(it[0] for it in f.get("tm_hm") or []))
+                print("   tutor: " + ", ".join(it[0] for it in f.get("tutor") or []) + " | egg: " + ", ".join(it[0] for it in f.get("egg") or []))
+        return
     sugg["generated"] = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
     sugg["model"] = {"name": "learnset model v2", "official": n_off, "test_official": 67.0, "test_group": 75.0}
     SUGGESTIONS.write_text(json.dumps(sugg, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8")
@@ -607,7 +746,8 @@ def main():
     t.add_argument("--folds", type=int, default=5)
     sub.add_parser("test-ours")
     sub.add_parser("train")
-    sub.add_parser("suggest")
+    sg = sub.add_parser("suggest")
+    sg.add_argument("species", nargs="*", help="only print these (nothing is written)")
     args = p.parse_args()
     {"test": cmd_test, "test-ours": cmd_test_ours, "train": cmd_train, "suggest": cmd_suggest}[args.cmd](args)
 

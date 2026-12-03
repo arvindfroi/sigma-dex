@@ -831,8 +831,19 @@ move) and what ALL other Pokemon do (how many of its types / egg groups / colour
 similarity-weighted share over every Pokemon; never its own line). Tested on whole lines it never saw: it finds 67.0 %
 of a real learnset (the old ways: 63.3 % best, 60.8 % copying the 5 most similar), and 75.0 % of the group's own
 learnsets (65.6 % before). `learnset_model2.py suggest` (on every sync, after `moveset_fill.py suggest`) remakes "Fill
-gaps" and "New proposal" from its chances: a TM of Origin goes in as TM, else level-up at the level official Pokemon of
-its stage usually learn it, else tutor or egg; moves that are TMs only in later games are not handed out. Reasons about
+gaps" and "New proposal" from its chances: a TM of Origin goes in as TM, else level-up, else tutor or egg; moves that are
+TMs only in later games are not handed out. **Each kind has its own room** (3 Dec 2026, Arvind on Wondertusk: "ingen
+levelup moves"; before, Fill gaps took the 16 likeliest moves of all kinds, which are always TMs such as Protect and Rest,
+so a Pokemon without moves got no level-up): up to the usual size of an official learnset of its class (single-stage:
+15 level-up, 55 TM, 17 tutor, 6 egg; first stage 14/51/18/11; last stage 16/63/21/0; legendary 16/61/17/0), counting
+what it already has. Fill gaps adds TMs/tutors/eggs the model gives 50 %+ (and up to 6 more at 80 %+ when the room is
+full); New proposal goes down to 25 % and is a whole learnset when Claude added nothing. **Level-up** is built as a real
+level-up list: the moves Pokemon like this learn BY LEVEL-UP (chance x how often official Pokemon get that move by
+level-up), a weak (up to 60), middle (65-80) and strong (85+, 85 %+ accuracy) attack of each own type on its attack side
+(Game Freak's ladder; one it has as TM or tutor may come by level-up too), levels where official Pokemon of its class
+learn each move, the usual number of moves at level 1 (only weak moves there), stronger attacks of a type after weaker
+ones, and no two new moves on one level or on a level it already learns something. moveset_fill's never-added moves
+(Spore, Shell Smash, Extreme Speed ...) are not handed out; Return, Attract and the like only as TMs. Reasons about
 its own line or its design (from moveset_fill) stay; "same move as <official>" is gone. The model is
 `data/engine/learnset_model2.pkl` (sklearn 1.9.1, pinned in requirements.txt); scores of unchanged Pokemon are kept
 between syncs (`.cache/learnset_scores_v2.npz`, actions/cache).
