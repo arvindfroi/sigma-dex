@@ -4763,7 +4763,7 @@
         .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_FAST,
         .eggGroups = MON_EGG_GROUPS(EGG_GROUP_BUG),
-        .abilities = { ABILITY_MOLD_BREAKER, ABILITY_BATTLE_ARMOR, ABILITY_STRONG_JAW },
+        .abilities = { ABILITY_MOLD_BREAKER, ABILITY_MOXIE, ABILITY_STRONG_JAW },
         .bodyColor = BODY_COLOR_GREEN,
         .speciesName = _("Dreadfang"),
         .cryId = CRY_NONE,
