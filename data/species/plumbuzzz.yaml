@@ -48,7 +48,7 @@ held_items:              # items wild ones can hold (optional)
 evolutions:
   - into: demetiscet
     method: level
-    level: 21
+    level: 18
 
 # --- Forms: other forms of this Pokemon (only what differs from the normal form) ---
 forms: []

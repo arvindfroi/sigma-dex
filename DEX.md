@@ -171,8 +171,8 @@ What is still missing for each one: [TODO.md](TODO.md)
 | 160 | [Steinarur](data/species/steinarur.yaml) | Rock / Poison | Sturdy, Rock Head, Simple (H) | 420 |  | 21% |
 | 161 | [Fleinar](data/species/fleinar.yaml) | Poison / Psychic | Curious Medicine, Effect Spore, Contrary (H) | 420 | Fleinmush (Other: level up with pokerus) | 62% |
 | 162 | [Fleinmush](data/species/fleinmuch.yaml) | Poison / Psychic | Curious Medicine, Effect Spore, Contrary (H) | 420 |  | 21% |
-| 163 | [Daytard](data/species/daytard.yaml) | Bug |  |  | plumbuzzz (Lv 12) | 14% |
-| 164 | [plumbuzzz](data/species/plumbuzzz.yaml) | Bug |  |  | Demetiscet (Lv 21) | 14% |
+| 163 | [Daytard](data/species/daytard.yaml) | Bug |  |  | plumbuzzz (Lv 11) | 14% |
+| 164 | [plumbuzzz](data/species/plumbuzzz.yaml) | Bug |  |  | Demetiscet (Lv 18) | 14% |
 | 165 | [Demetiscet](data/species/demetiscet.yaml) | Bug |  |  |  | 14% |
 | 166 | [Racedent](data/species/racedent.yaml) | Dark | Speed Boost, Limber, Quick Feet (H) | 255 | Ratpid (Lv 20) | 62% |
 | 167 | [Ratpid](data/species/ratpid.yaml) | Dark | Speed Boost, Limber, Quick Feet (H) | 415 |  | 62% |
