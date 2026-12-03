@@ -167,10 +167,10 @@ What is still missing for each one: [TODO.md](TODO.md)
 | 156 | [Horaxander](data/species/horaxander.yaml) | Steel / Dragon | Bulletproof, Download, Sheer Force (H) | 540 |  | 69% |
 | 157 | [Dinoactyl](data/species/dinoactyl.yaml) | Dragon / Ground | Rough Skin, Compound Eyes | 515 |  | 28% |
 | 158 | [Wondertusk](data/species/tusksir.yaml) | Normal / Fire | Heat Vocoder | 580 |  | 28% |
-| 159 | [Steinar](data/species/steinar.yaml) | Rock / Poison | Sturdy, Rock Head | 420 | Steinarur (Other: Levled up with pokerus) | 66% |
-| 160 | [Steinarur](data/species/steinarur.yaml) | Rock / Poison | Sturdy, Rock Head | 420 |  | 21% |
-| 161 | [Fleinar](data/species/fleinar.yaml) | Poison / Psychic | Curious Medicine, Effect Spore | 420 | Fleinmush (Other: level up with pokerus) | 62% |
-| 162 | [Fleinmush](data/species/fleinmuch.yaml) | Poison / Psychic | Curious Medicine, Effect Spore | 420 |  | 17% |
+| 159 | [Steinar](data/species/steinar.yaml) | Rock / Poison | Sturdy, Rock Head, Simple (H) | 420 | Steinarur (Other: Levled up with pokerus) | 66% |
+| 160 | [Steinarur](data/species/steinarur.yaml) | Rock / Poison | Sturdy, Rock Head, Simple (H) | 420 |  | 21% |
+| 161 | [Fleinar](data/species/fleinar.yaml) | Poison / Psychic | Curious Medicine, Effect Spore, Contrary (H) | 420 | Fleinmush (Other: level up with pokerus) | 62% |
+| 162 | [Fleinmush](data/species/fleinmuch.yaml) | Poison / Psychic | Curious Medicine, Effect Spore, Contrary (H) | 420 |  | 21% |
 | 163 | [Daytard](data/species/daytard.yaml) | Bug |  |  | plumbuzzz (Lv 12) | 14% |
 | 164 | [plumbuzzz](data/species/plumbuzzz.yaml) | Bug |  |  | Demetiscet (Lv 21) | 14% |
 | 165 | [Demetiscet](data/species/demetiscet.yaml) | Bug |  |  |  | 14% |

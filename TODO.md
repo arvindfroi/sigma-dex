@@ -18,7 +18,7 @@ A Pokemon is complete when every item below is filled in. What each field means:
 | Dex page | body color | 203 / 223 |
 | Stats | base stats | 210 / 223 |
 | Stats | ability | 214 / 223 |
-| Stats | EV yield | 207 / 223 |
+| Stats | EV yield | 208 / 223 |
 | Stats | catch rate | 202 / 223 |
 | Stats | base exp | 201 / 223 |
 | Stats | growth rate | 202 / 223 |
@@ -1121,10 +1121,10 @@ DS sprites for Origin HeartGold (approved in the sprite studio, not counted in t
 - **Design:** concept
 - **Art:** front sprite, front animation frame, back sprite, icon, footprint, shiny palette, cry
 
-### #162 [Fleinmush](data/species/fleinmuch.yaml) - 17%
+### #162 [Fleinmush](data/species/fleinmuch.yaml) - 21%
 
 - **Dex page:** category, description, height, weight, body color
-- **Stats:** EV yield, catch rate, base exp, growth rate, base friendship
+- **Stats:** catch rate, base exp, growth rate, base friendship
 - **Breeding:** gender, egg groups, egg cycles
 - **Moves:** level-up moves, TM/HM moves
 - **Location:** encounters

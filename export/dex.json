@@ -40895,7 +40895,7 @@
       "abilities": {
         "primary": "Sturdy",
         "secondary": "Rock Head",
-        "hidden": null
+        "hidden": "Simple"
       },
       "base_stats": {
         "hp": 90,
@@ -41135,7 +41135,7 @@
       "abilities": {
         "primary": "Sturdy",
         "secondary": "Rock Head",
-        "hidden": null
+        "hidden": "Simple"
       },
       "base_stats": {
         "hp": 96,
@@ -41219,7 +41219,7 @@
       "abilities": {
         "primary": "Curious Medicine",
         "secondary": "Effect Spore",
-        "hidden": null
+        "hidden": "Contrary"
       },
       "base_stats": {
         "hp": 90,
@@ -41230,7 +41230,7 @@
         "speed": 30
       },
       "ev_yield": {
-        "sp_defense": 2
+        "sp_defense": 1
       },
       "catch_rate": 60,
       "base_exp": 147,
@@ -41467,7 +41467,7 @@
       "abilities": {
         "primary": "Curious Medicine",
         "secondary": "Effect Spore",
-        "hidden": null
+        "hidden": "Contrary"
       },
       "base_stats": {
         "hp": 96,
@@ -41477,7 +41477,9 @@
         "sp_defense": 110,
         "speed": 19
       },
-      "ev_yield": null,
+      "ev_yield": {
+        "sp_defense": 2
+      },
       "catch_rate": null,
       "base_exp": null,
       "growth_rate": null,

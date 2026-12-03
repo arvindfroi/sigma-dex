@@ -19,7 +19,7 @@ body_color:              # red blue yellow green black brown purple gray white p
 abilities:
   primary: Sturdy
   secondary: Rock Head   # optional
-  hidden:                # optional
+  hidden: Simple         # optional
 
 base_stats:              # each 1-255
   hp: 96
