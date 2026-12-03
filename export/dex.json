@@ -34643,6 +34643,10 @@
           },
           {
             "level": 72,
+            "move": "Oblivion Wing"
+          },
+          {
+            "level": 76,
             "move": "Judgment"
           }
         ],
@@ -34651,6 +34655,7 @@
           "Toxic",
           "Hidden Power",
           "Sunny Day",
+          "Ice Beam",
           "Hyper Beam",
           "Protect",
           "Rain Dance",
@@ -34674,12 +34679,16 @@
           "Focus Blast",
           "Energy Ball",
           "Endure",
+          "Silver Wind",
           "Giga Impact",
           "Flash",
+          "Thunder Wave",
           "Psych Up",
           "Captivate",
+          "Dark Pulse",
           "Sleep Talk",
           "Natural Gift",
+          "Dream Eater",
           "Swagger",
           "Pluck",
           "U-turn",
@@ -34687,7 +34696,9 @@
           "Trick Room",
           "Psyshock",
           "Misty Terrain",
+          "Mystical Fire",
           "Psychic Terrain",
+          "Meteor Beam",
           "Dual Wingbeat",
           "Fly"
         ],

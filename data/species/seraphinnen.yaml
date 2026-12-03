@@ -92,14 +92,17 @@ learnset:
     - {level: 58, move: Hyper Beam}
     - {level: 62, move: Bleakwind Storm}
     - {level: 67, move: Aeroblast}
-    - {level: 72, move: Judgment}
+    - {level: 72, move: Oblivion Wing}
+    - {level: 76, move: Judgment}
   # e.g. [Cut, Solar Beam] - only the game's TMs and HMs
-  tm_hm: [Calm Mind, Toxic, Hidden Power, Sunny Day, Hyper Beam, Protect, Rain Dance,
-          Giga Drain, Frustration, Solar Beam, Thunderbolt, Thunder, Return, Psychic,
-          Shadow Ball, Double Team, Aerial Ace, Facade, Secret Power, Rest, Attract, Thief,
-          Steel Wing, Roost, Focus Blast, Energy Ball, Endure, Giga Impact, Flash, Psych Up,
-          Captivate, Sleep Talk, Natural Gift, Swagger, Pluck, U-turn, Substitute,
-          Trick Room, Psyshock, Misty Terrain, Psychic Terrain, Dual Wingbeat, Fly]
+  tm_hm: [Calm Mind, Toxic, Hidden Power, Sunny Day, Ice Beam, Hyper Beam, Protect,
+          Rain Dance, Giga Drain, Frustration, Solar Beam, Thunderbolt, Thunder, Return,
+          Psychic, Shadow Ball, Double Team, Aerial Ace, Facade, Secret Power, Rest,
+          Attract, Thief, Steel Wing, Roost, Focus Blast, Energy Ball, Endure, Silver Wind,
+          Giga Impact, Flash, Thunder Wave, Psych Up, Captivate, Dark Pulse, Sleep Talk,
+          Natural Gift, Dream Eater, Swagger, Pluck, U-turn, Substitute, Trick Room,
+          Psyshock, Misty Terrain, Mystical Fire, Psychic Terrain, Meteor Beam,
+          Dual Wingbeat, Fly]
   # moves a move tutor can teach it
   tutor: [Air Slash, Brave Bird, Heat Wave, Hurricane, Icy Wind, Sky Attack, Extrasensory,
           Dazzling Gleam, Moonblast, Calm Mind]
