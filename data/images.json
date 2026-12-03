@@ -12591,5 +12591,47 @@
     "file": "assets/concept-art/steinarur/7537.png",
     "caption": "[ds-back2] sprite #1367",
     "editor": "Arvind"
+  },
+  {
+    "id": 7538,
+    "species": "fleinmuch",
+    "file": "assets/concept-art/fleinmuch/7538.png",
+    "caption": "[ds-front] sprite #1368",
+    "editor": "Arvind"
+  },
+  {
+    "id": 7539,
+    "species": "fleinmuch",
+    "file": "assets/concept-art/fleinmuch/7539.png",
+    "caption": "[ds-back] sprite #1368",
+    "editor": "Arvind"
+  },
+  {
+    "id": 7540,
+    "species": "fleinmuch",
+    "file": "assets/concept-art/fleinmuch/7540.png",
+    "caption": "[ds-icon] sprite #1368",
+    "editor": "Arvind"
+  },
+  {
+    "id": 7541,
+    "species": "fleinmuch",
+    "file": "assets/concept-art/fleinmuch/7541.png",
+    "caption": "[ds-follower] sprite #1368",
+    "editor": "Arvind"
+  },
+  {
+    "id": 7542,
+    "species": "fleinmuch",
+    "file": "assets/concept-art/fleinmuch/7542.png",
+    "caption": "[ds-front2] sprite #1368",
+    "editor": "Arvind"
+  },
+  {
+    "id": 7543,
+    "species": "fleinmuch",
+    "file": "assets/concept-art/fleinmuch/7543.png",
+    "caption": "[ds-back2] sprite #1368",
+    "editor": "Arvind"
   }
 ]
