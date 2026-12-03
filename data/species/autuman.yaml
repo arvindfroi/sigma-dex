@@ -22,9 +22,9 @@ abilities:
   hidden: Wind Rider     # optional
 
 base_stats:              # each 1-255
-  hp: 82
+  hp: 92
   attack: 108
-  defense: 92
+  defense: 82
   sp_attack: 45
   sp_defense: 55
   speed: 118

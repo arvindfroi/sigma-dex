@@ -2528,9 +2528,9 @@ SINGLE_BATTLE_TEST("Sigma dex: Shadrove can use its first move in battle")
 TEST("Sigma dex: Autuman has the data from its species file")
 {
     const struct SpeciesInfo *info = &gSpeciesInfo[SPECIES_AUTUMAN];
-    EXPECT_EQ(info->baseHP, 82);
+    EXPECT_EQ(info->baseHP, 92);
     EXPECT_EQ(info->baseAttack, 108);
-    EXPECT_EQ(info->baseDefense, 92);
+    EXPECT_EQ(info->baseDefense, 82);
     EXPECT_EQ(info->baseSpeed, 118);
     EXPECT_EQ(info->baseSpAttack, 45);
     EXPECT_EQ(info->baseSpDefense, 55);

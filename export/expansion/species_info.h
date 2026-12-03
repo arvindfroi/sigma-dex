@@ -4499,9 +4499,9 @@
 
     [SPECIES_AUTUMAN] =
     {
-        .baseHP = 82,
+        .baseHP = 92,
         .baseAttack = 108,
-        .baseDefense = 92,
+        .baseDefense = 82,
         .baseSpeed = 118,
         .baseSpAttack = 45,
         .baseSpDefense = 55,

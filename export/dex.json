@@ -31420,9 +31420,9 @@
         "hidden": "Wind Rider"
       },
       "base_stats": {
-        "hp": 82,
+        "hp": 92,
         "attack": 108,
-        "defense": 92,
+        "defense": 82,
         "sp_attack": 45,
         "sp_defense": 55,
         "speed": 118
