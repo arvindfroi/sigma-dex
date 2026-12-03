@@ -34638,15 +34638,39 @@
             "move": "Bleakwind Storm"
           },
           {
+            "level": 63,
+            "move": "Springtide Storm"
+          },
+          {
+            "level": 64,
+            "move": "Wildbolt Storm"
+          },
+          {
+            "level": 65,
+            "move": "Sandsear Storm"
+          },
+          {
             "level": 67,
             "move": "Aeroblast"
+          },
+          {
+            "level": 69,
+            "move": "Sky Attack"
           },
           {
             "level": 72,
             "move": "Oblivion Wing"
           },
           {
+            "level": 74,
+            "move": "Doom Desire"
+          },
+          {
             "level": 76,
+            "move": "Fleur Cannon"
+          },
+          {
+            "level": 80,
             "move": "Judgment"
           }
         ],
@@ -34656,6 +34680,7 @@
           "Hidden Power",
           "Sunny Day",
           "Ice Beam",
+          "Blizzard",
           "Hyper Beam",
           "Protect",
           "Rain Dance",
