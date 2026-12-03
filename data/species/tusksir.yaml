@@ -22,12 +22,12 @@ abilities:
   hidden:                # optional
 
 base_stats:              # each 1-255
-  hp: 106
-  attack: 67
-  defense: 76
-  sp_attack: 121
-  sp_defense: 100
-  speed: 50
+  hp: 115
+  attack: 75
+  defense: 80
+  sp_attack: 130
+  sp_defense: 115
+  speed: 65
 
 ev_yield: {sp_attack: 3} # EVs given when defeated, 1-3 points total, e.g. {speed: 1}
 catch_rate:              # 3 (legendary) to 255 (very easy)
@@ -64,9 +64,15 @@ forms: []
 
 # --- Moves ---
 learnset:
-  level_up: []           # e.g. [{level: 1, move: Tackle}, {level: 7, move: Vine Whip}]; level 0 = learned when evolving into this Pokemon
-  tm_hm: []              # e.g. [Cut, Solar Beam] - only the game's TMs and HMs
-  tutor: []              # moves a move tutor can teach it
+  # e.g. [{level: 1, move: Tackle}, {level: 7, move: Vine Whip}]; level 0 = learned when evolving into this Pokemon
+  level_up:
+    - {level: 50, move: Torch Song}
+  # e.g. [Cut, Solar Beam] - only the game's TMs and HMs
+  tm_hm: [Hidden Power, Sunny Day, Hyper Beam, Protect, Rain Dance, Flamethrower,
+          Fire Blast, Facade, Rest, Overheat, Endure, Will-O-Wisp, Giga Impact, Sleep Talk,
+          Substitute]
+  # moves a move tutor can teach it
+  tutor: [Heat Wave, Hyper Voice, Work Up]
   egg: []                # only needed for the first stage of an evolution line
 
 # --- Where it is found ---

@@ -12514,5 +12514,40 @@
     "file": "assets/concept-art/cryoblade/7521.png",
     "caption": "[ds-icon] sprite #1366",
     "editor": "Arvind"
+  },
+  {
+    "id": 7525,
+    "species": "steinarur",
+    "file": "assets/concept-art/steinarur/7525.webp",
+    "caption": null,
+    "editor": "Arvind"
+  },
+  {
+    "id": 7526,
+    "species": "fleinmuch",
+    "file": "assets/concept-art/fleinmuch/7526.png",
+    "caption": null,
+    "editor": "Arvind"
+  },
+  {
+    "id": 7527,
+    "species": "helldes",
+    "file": "assets/concept-art/helldes/7527.webp",
+    "caption": null,
+    "editor": "Arvind"
+  },
+  {
+    "id": 7528,
+    "species": "gravideity",
+    "file": "assets/concept-art/gravideity/7528.webp",
+    "caption": null,
+    "editor": "Arvind"
+  },
+  {
+    "id": 7529,
+    "species": "gravideity",
+    "file": "assets/concept-art/gravideity/7529.webp",
+    "caption": "pasted",
+    "editor": "Arvind"
   }
 ]

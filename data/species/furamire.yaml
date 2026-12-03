@@ -82,10 +82,13 @@ learnset:
     - {level: 25, move: Dazzling Gleam}
     - {level: 27, move: Sweet Kiss}
     - {level: 31, move: Flirty Punch}
-    - {level: 35, move: Hyper Voice}
+    - {level: 33, move: Hyper Voice}
+    - {level: 35, move: Tidy Up}
     - {level: 39, move: Moonblast}
     - {level: 42, move: Sweet Scent}
     - {level: 45, move: Petal Dance}
+    - {level: 48, move: Relic Song}
+    - {level: 52, move: Perish Song}
   # e.g. [Cut, Solar Beam] - only the game's TMs and HMs
   tm_hm: [Calm Mind, Toxic, Hidden Power, Sunny Day, Taunt, Ice Beam, Hyper Beam,
           Light Screen, Protect, Rain Dance, Safeguard, Frustration, Solar Beam,
@@ -97,7 +100,7 @@ learnset:
           Baby-Doll Eyes]
   # moves a move tutor can teach it
   tutor: [Body Slam, Charm, Dazzling Gleam, Endeavor, Heal Bell, Hyper Voice, Magical Leaf,
-          Follow Me, Baton Pass, Encore]
+          Follow Me, Baton Pass, Encore, Sparkling Aria, Torch Song]
   # only needed for the first stage of an evolution line
   egg: [Lucky Chant, Fake Out, After You, Endeavor]
 

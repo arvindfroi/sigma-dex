@@ -17,8 +17,8 @@ body_color: gray         # red blue yellow green black brown purple gray white p
 
 # --- Battle data ---
 abilities:
-  primary:
-  secondary:             # optional
+  primary: Sturdy
+  secondary: Rock Head   # optional
   hidden:                # optional
 
 base_stats:              # each 1-255
@@ -45,13 +45,10 @@ held_items:              # items wild ones can hold (optional)
   rare:
 
 # --- Evolution: what THIS Pokemon evolves INTO ---
-evolutions: []
-# evolutions:
-#   - into: leafsteel    # file name of the target, without .yaml
-#     method: level      # level | item | trade | friendship | ... full list in docs/DEX_DATA.md#field-guide
-#     level: 16          # for method: level
-#     item:              # for method: item, e.g. Thunder Stone
-#     note:              # anything else worth knowing
+evolutions:
+  - into: steinarur
+    method: other
+    note: Levled up with pokerus
 
 # --- Forms: other forms of this Pokemon (only what differs from the normal form) ---
 forms: []

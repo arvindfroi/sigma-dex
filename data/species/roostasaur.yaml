@@ -85,15 +85,15 @@ learnset:
     - {level: 50, move: Thrash}
     - {level: 51, move: Double-Edge}
   # e.g. [Cut, Solar Beam] - only the game's TMs and HMs
-  tm_hm: [Dragon Claw, Toxic, Hidden Power, Sunny Day, Taunt, Hyper Beam, Protect,
-          Rain Dance, Frustration, Earthquake, Return, Brick Break, Double Team,
-          Flamethrower, Fire Blast, Rock Tomb, Aerial Ace, Facade, Secret Power, Rest,
-          Attract, Thief, Roost, Endure, Dragon Pulse, Shadow Claw, Giga Impact,
-          Swords Dance, Rock Slide, Sleep Talk, Natural Gift, Swagger, U-turn, Substitute,
-          Cut, Fly, Strength, Rock Smash]
+  tm_hm: [Focus Punch, Dragon Claw, Toxic, Hidden Power, Sunny Day, Taunt, Hyper Beam,
+          Protect, Rain Dance, Frustration, Iron Tail, Earthquake, Return, Brick Break,
+          Double Team, Flamethrower, Fire Blast, Rock Tomb, Aerial Ace, Facade,
+          Secret Power, Rest, Attract, Thief, Roost, Endure, Dragon Pulse, Shadow Claw,
+          Giga Impact, Stone Edge, Swords Dance, Rock Slide, Sleep Talk, Natural Gift,
+          Swagger, U-turn, Substitute, Play Rough, Cut, Fly, Strength, Rock Smash]
   # moves a move tutor can teach it
   tutor: [Body Slam, Close Combat, Draco Meteor, Endeavor, Fire Fang, Fire Punch,
-          Hyper Voice, Iron Head, Outrage, Zen Headbutt, Fake Out]
+          Hyper Voice, Iron Head, Outrage, Zen Headbutt, Fake Out, Sucker Punch]
   # only needed for the first stage of an evolution line
   egg: [Endeavor, Flail, Fury Swipes, Crush Claw, Feint]
 

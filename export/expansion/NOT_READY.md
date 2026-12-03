@@ -2,9 +2,9 @@
 
 # Game export status
 
-**149** Pokemon are written as game code: Leaflet, Leafling, Leafaxer, Waffy, Wealther, Warrallier, Torchbat, Princinder, Monarkhan, Erobi, Harpie, Bolthook, Wump, Twemp, Florantula, Pipwi, Blutie, Coatail, Cowfin, Mooceon, Lapper, Brawleo, Snobbit, Freezrick, Bulbtle, Bulbtoise, Wispole, Croakble, Galfrogtom, Cloudgnome, Nukfae, Toxiren, Stonma, Sigmauler, Tinky, Motinky, Gortiki, Chebbi, Devampry, Chillalit, Zapana, Ampeel, Beatld, Fleuroom, Sporeshade, Razox, Unknighted, Nucloid, Nuclobyl, Julius, Conqrilla, Gorambe, Anjane, Janenon, Saucerl, Abyssys, Octopearl, Roostasaur, Leadling, Leadleak, Blylem, Globzar, Iglomodo, Furamire, Puptive, Detepup, Snownin, Vires, Flurina, Dragem, ROKU, Skiirtle, ambuger, Tortoplasm, Slothbaby, Terratyson, Obsidog, Geronimok, Slamquake, Limulk, Mortbulk, Phantomb, Phantail, Oraclaw, Minimonk, Aminimonk, Sparktera, Zapitera, Shadeem, Shadrove, Autuman, Bugmight, Jawie, Jawbreaker, Dreadipede, Dreadfang, Aquat, Aquway, Grincho, Charcadet, Glacépée, Diedo, Riftbloom, riftlees, G-Circuit, Strawboo, Wreckingbo, Wreckdrake, Rosie, Rosievoir, Sealma, Narburr, Whaldrill, Venofrib, Vendepiede, Venorax, Raymon, Crysteel, Whyrmshade, Abysspero, Aqualoom, Cabat, Cobramp, Horaxigon, Horaxander, Fleinar, Racedent, Ratpid, S.Rotom, Subwooca, Big musi, Santrock, Cindreon, Custodix, Iron Bulb, Goatjo, Entrigon, Tsunamo, Endermon, Crepawmon, Viltector, Bergflabb, Sabertann, Tenebravis, Solidedge, Everdark, Zyzzfu, gb vance, de es lite
+**150** Pokemon are written as game code: Leaflet, Leafling, Leafaxer, Waffy, Wealther, Warrallier, Torchbat, Princinder, Monarkhan, Erobi, Harpie, Bolthook, Wump, Twemp, Florantula, Pipwi, Blutie, Coatail, Cowfin, Mooceon, Lapper, Brawleo, Snobbit, Freezrick, Bulbtle, Bulbtoise, Wispole, Croakble, Galfrogtom, Cloudgnome, Nukfae, Toxiren, Stonma, Sigmauler, Tinky, Motinky, Gortiki, Chebbi, Devampry, Chillalit, Zapana, Ampeel, Beatld, Fleuroom, Sporeshade, Razox, Unknighted, Nucloid, Nuclobyl, Julius, Conqrilla, Gorambe, Anjane, Janenon, Saucerl, Abyssys, Octopearl, Roostasaur, Leadling, Leadleak, Blylem, Globzar, Iglomodo, Furamire, Puptive, Detepup, Snownin, Vires, Flurina, Dragem, ROKU, Skiirtle, ambuger, Tortoplasm, Slothbaby, Terratyson, Obsidog, Geronimok, Slamquake, Limulk, Mortbulk, Phantomb, Phantail, Oraclaw, Minimonk, Aminimonk, Sparktera, Zapitera, Shadeem, Shadrove, Autuman, Bugmight, Jawie, Jawbreaker, Dreadipede, Dreadfang, Aquat, Aquway, Grincho, Charcadet, Glacépée, Diedo, Riftbloom, riftlees, G-Circuit, Strawboo, Wreckingbo, Wreckdrake, Rosie, Rosievoir, Sealma, Narburr, Whaldrill, Venofrib, Vendepiede, Venorax, Raymon, Crysteel, Whyrmshade, Abysspero, Aqualoom, Cabat, Cobramp, Horaxigon, Horaxander, Steinar, Fleinar, Racedent, Ratpid, S.Rotom, Subwooca, Big musi, Santrock, Cindreon, Custodix, Iron Bulb, Goatjo, Entrigon, Tsunamo, Endermon, Crepawmon, Viltector, Bergflabb, Sabertann, Tenebravis, Solidedge, Everdark, Zyzzfu, gb vance, de es lite
 
-## Not exported yet (70)
+## Not exported yet (73)
 
 A Pokemon is exported once it has base stats, a valid type, an ability and a level-up move.
 
@@ -39,9 +39,10 @@ A Pokemon is exported once it has base stats, a valid type, an ability and a lev
 - **Viridub Utvikling** needs: an ability that exists in the game, a name of at most 10 letters
 - **Seraphinnen** needs: a name of at most 10 letters
 - **Crystax** needs: an ability that exists in the game
-- **Dinoactyl** needs: base stats, a level-up move that exists in the game
-- **Wondertusk** needs: an ability that exists in the game, a level-up move that exists in the game
-- **Steinar** needs: an ability that exists in the game
+- **Dinoactyl** needs: a level-up move that exists in the game
+- **Wondertusk** needs: an ability that exists in the game
+- **Steinarur** needs: a level-up move that exists in the game
+- **Fleinmush** needs: a level-up move that exists in the game
 - **Daytard** needs: base stats, an ability that exists in the game, a level-up move that exists in the game
 - **plumbuzzz** needs: base stats, an ability that exists in the game, a level-up move that exists in the game
 - **Demetiscet** needs: base stats, an ability that exists in the game, a level-up move that exists in the game
@@ -66,7 +67,9 @@ A Pokemon is exported once it has base stats, a valid type, an ability and a lev
 - **Wild Claws** needs: a level-up move that exists in the game
 - **Thooji** needs: base stats, an ability that exists in the game, a level-up move that exists in the game
 - **Sukunomon** needs: an ability that exists in the game
+- **Gravideity** needs: base stats, an ability that exists in the game, a level-up move that exists in the game
 - **Gingalaxy** needs: an ability that exists in the game, a level-up move that exists in the game
+- **Helldes** needs: base stats, an ability that exists in the game, a level-up move that exists in the game
 - **Ledrake** needs: an ability that exists in the game, a level-up move that exists in the game
 - **Felk** needs: an ability that exists in the game
 - **Moosus** needs: an ability that exists in the game
@@ -89,6 +92,7 @@ A Pokemon is exported once it has base stats, a valid type, an ability and a lev
 - Cobramp: ability 'Heckler' is not in the game yet, left out
 - Crysteel: evolution into Crystax left out until that Pokemon is ready
 - Diedo: evolution into Seraphinnen left out until that Pokemon is ready
+- Fleinar: evolution into Fleinmush left out until that Pokemon is ready
 - Florantula: ability 'Enticing Lure' is not in the game yet, left out
 - Freezrick: move 'Ice Egg' is not in the game yet, left out
 - Furamire: move 'Flirty Punch' is not in the game yet, left out
@@ -107,6 +111,7 @@ A Pokemon is exported once it has base stats, a valid type, an ability and a lev
 - Sigmauler: move 'Rock Hammer' is not in the game yet, left out
 - Skiirtle: evolution into McSkiirtle left out until that Pokemon is ready
 - Slothbaby: evolution into Slothku left out until that Pokemon is ready
+- Steinar: evolution into Steinarur left out until that Pokemon is ready
 - Strawboo: ability 'Enticing Lure' is not in the game yet, left out
 - Subwooca: ability 'Subwoofer' is not in the game yet, left out
 - Subwooca: evolution into Cicadj left out until that Pokemon is ready

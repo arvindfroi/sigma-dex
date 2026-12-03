@@ -658,6 +658,12 @@ static const u16 sHoraxigonEggMoveLearnset[] = {
     MOVE_UNAVAILABLE,
 };
 
+static const u16 sSteinarEggMoveLearnset[] = {
+    MOVE_HEAD_SMASH,
+    MOVE_CURSE,
+    MOVE_UNAVAILABLE,
+};
+
 static const u16 sRacedentEggMoveLearnset[] = {
     MOVE_FEINT_ATTACK,
     MOVE_PURSUIT,

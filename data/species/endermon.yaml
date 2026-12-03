@@ -86,11 +86,16 @@ learnset:
     - {level: 80, move: Bite}
     - {level: 85, move: Hyper Beam}
   # e.g. [Cut, Solar Beam] - only the game's TMs and HMs
-  tm_hm: [Toxic, Hidden Power, Sunny Day, Taunt, Hyper Beam, Protect, Rain Dance,
-          Frustration, Return, Brick Break, Double Team, Aerial Ace, Torment, Facade,
-          Secret Power, Rest, Thief, Fling, Endure, Shadow Claw, Payback, Giga Impact,
-          Dark Pulse, Rock Slide, Sleep Talk, Swagger, U-turn, Substitute, Foul Play, Cut]
-  tutor: [Body Slam, Snarl, Zen Headbutt]
+  tm_hm: [Calm Mind, Toxic, Hidden Power, Sunny Day, Taunt, Hyper Beam, Light Screen,
+          Protect, Rain Dance, Safeguard, Frustration, Thunder, Earthquake, Return,
+          Shadow Ball, Brick Break, Double Team, Reflect, Aerial Ace, Torment, Facade,
+          Secret Power, Rest, Thief, Skill Swap, Focus Blast, Fling, Charge Beam, Endure,
+          Drain Punch, Shadow Claw, Payback, Giga Impact, Thunder Wave, Psych Up,
+          Dark Pulse, Rock Slide, Sleep Talk, Swagger, U-turn, Substitute, Trick Room,
+          Psyshock, Foul Play, Psychic Terrain, Expanding Force, Cut]
+  # moves a move tutor can teach it
+  tutor: [Body Slam, Snarl, Zen Headbutt, Future Sight, Close Combat, Teleport,
+          Future Sight, Close Combat, Teleport]
   egg: []                # only needed for the first stage of an evolution line
 
 # --- Where it is found ---

@@ -9,47 +9,47 @@ A Pokemon is complete when every item below is filled in. What each field means:
 
 | Area | Item | Filled in |
 |------|------|----------:|
-| Identity | types | 219 / 219 |
-| Identity | designer credit | 216 / 219 |
-| Dex page | category | 48 / 219 |
-| Dex page | description | 48 / 219 |
-| Dex page | height | 204 / 219 |
-| Dex page | weight | 204 / 219 |
-| Dex page | body color | 203 / 219 |
-| Stats | base stats | 207 / 219 |
-| Stats | ability | 208 / 219 |
-| Stats | EV yield | 205 / 219 |
-| Stats | catch rate | 202 / 219 |
-| Stats | base exp | 201 / 219 |
-| Stats | growth rate | 202 / 219 |
-| Stats | base friendship | 201 / 219 |
-| Breeding | gender | 202 / 219 |
-| Breeding | egg groups | 202 / 219 |
-| Breeding | egg cycles | 201 / 219 |
-| Moves | level-up moves | 203 / 219 |
-| Moves | TM/HM moves | 202 / 219 |
-| Location | encounters | 3 / 219 |
-| Design | concept | 46 / 219 |
-| Art | concept art | 213 / 219 |
-| Art | front sprite | 4 / 219 |
-| Art | front animation frame | 4 / 219 |
-| Art | back sprite | 4 / 219 |
-| Art | icon | 4 / 219 |
-| Art | footprint | 145 / 219 |
-| Art | shiny palette | 131 / 219 |
-| Art | cry | 178 / 219 |
+| Identity | types | 223 / 223 |
+| Identity | designer credit | 220 / 223 |
+| Dex page | category | 48 / 223 |
+| Dex page | description | 48 / 223 |
+| Dex page | height | 204 / 223 |
+| Dex page | weight | 204 / 223 |
+| Dex page | body color | 203 / 223 |
+| Stats | base stats | 210 / 223 |
+| Stats | ability | 213 / 223 |
+| Stats | EV yield | 207 / 223 |
+| Stats | catch rate | 202 / 223 |
+| Stats | base exp | 201 / 223 |
+| Stats | growth rate | 202 / 223 |
+| Stats | base friendship | 201 / 223 |
+| Breeding | gender | 202 / 223 |
+| Breeding | egg groups | 202 / 223 |
+| Breeding | egg cycles | 201 / 223 |
+| Moves | level-up moves | 204 / 223 |
+| Moves | TM/HM moves | 203 / 223 |
+| Location | encounters | 3 / 223 |
+| Design | concept | 46 / 223 |
+| Art | concept art | 217 / 223 |
+| Art | front sprite | 4 / 223 |
+| Art | front animation frame | 4 / 223 |
+| Art | back sprite | 4 / 223 |
+| Art | icon | 4 / 223 |
+| Art | footprint | 145 / 223 |
+| Art | shiny palette | 131 / 223 |
+| Art | cry | 178 / 223 |
 
 DS sprites for Origin HeartGold (approved in the sprite studio, not counted in the percentages):
 
 | Item | Approved |
 |------|---------:|
-| DS front sprite 80x80 | 208 / 219 |
-| DS back sprite 80x80 | 208 / 219 |
-| DS icon 32x32 | 208 / 219 |
+| DS front sprite 80x80 | 208 / 223 |
+| DS back sprite 80x80 | 208 / 223 |
+| DS icon 32x32 | 208 / 223 |
 
-## Open dex slots (35)
+## Open dex slots (31)
 
-#184, #185, #186, #187, #188, #189, #190, #191, #192, #193, #194, #195, #196, #197, #198, #199, #200, #201, #202, #203, #204, #205, #206, #207, #208, #209, #210, #211, #212, #213, #214, #215, #216, #217, #218
+#186, #187, #188, #189, #190, #191, #192, #193, #194, #195, #196, #197, #198, #199, #200, #201, #202, #203, #204, #205, #206, #207, #208, #209, #210, #211, #212, #213, #214, #215, #216
 
 ## Missing per Pokemon
 
@@ -1080,16 +1080,31 @@ DS sprites for Origin HeartGold (approved in the sprite studio, not counted in t
 - **Design:** concept
 - **Art:** front sprite, front animation frame, back sprite, icon, footprint
 
-### #157 [Dinoactyl](data/species/dinoactyl.yaml) - 21%
+### #157 [Dinoactyl](data/species/dinoactyl.yaml) - 28%
 
 - **Dex page:** category, description, height, weight
-- **Stats:** base stats, EV yield, catch rate, base exp, growth rate, base friendship
+- **Stats:** catch rate, base exp, growth rate, base friendship
 - **Breeding:** gender, egg groups, egg cycles
 - **Moves:** level-up moves, TM/HM moves
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon, footprint, shiny palette, cry
 
-### #158 [Wondertusk](data/species/tusksir.yaml) - 21%
+### #158 [Wondertusk](data/species/tusksir.yaml) - 28%
+
+- **Dex page:** category, description, height, weight, body color
+- **Stats:** catch rate, base exp, growth rate, base friendship
+- **Breeding:** gender, egg groups, egg cycles
+- **Location:** encounters
+- **Design:** concept
+- **Art:** front sprite, front animation frame, back sprite, icon, footprint, shiny palette, cry
+
+### #159 [Steinar](data/species/steinar.yaml) - 66%
+
+- **Dex page:** category, description
+- **Location:** encounters
+- **Art:** front sprite, front animation frame, back sprite, icon, footprint, shiny palette, cry
+
+### #160 [Steinarur](data/species/steinarur.yaml) - 21%
 
 - **Dex page:** category, description, height, weight, body color
 - **Stats:** catch rate, base exp, growth rate, base friendship
@@ -1099,21 +1114,24 @@ DS sprites for Origin HeartGold (approved in the sprite studio, not counted in t
 - **Design:** concept
 - **Art:** front sprite, front animation frame, back sprite, icon, footprint, shiny palette, cry
 
-### #159 [Steinar](data/species/steinar.yaml) - 62%
-
-- **Dex page:** category, description
-- **Stats:** ability
-- **Location:** encounters
-- **Art:** front sprite, front animation frame, back sprite, icon, footprint, shiny palette, cry
-
-### #160 [Fleinar](data/species/fleinar.yaml) - 62%
+### #161 [Fleinar](data/species/fleinar.yaml) - 62%
 
 - **Dex page:** category, description
 - **Location:** encounters
 - **Design:** concept
 - **Art:** front sprite, front animation frame, back sprite, icon, footprint, shiny palette, cry
 
-### #161 [Daytard](data/species/daytard.yaml) - 14%
+### #162 [Fleinmush](data/species/fleinmuch.yaml) - 17%
+
+- **Dex page:** category, description, height, weight, body color
+- **Stats:** EV yield, catch rate, base exp, growth rate, base friendship
+- **Breeding:** gender, egg groups, egg cycles
+- **Moves:** level-up moves, TM/HM moves
+- **Location:** encounters
+- **Design:** concept
+- **Art:** front sprite, front animation frame, back sprite, icon, footprint, shiny palette, cry
+
+### #163 [Daytard](data/species/daytard.yaml) - 14%
 
 - **Dex page:** category, description, height, weight, body color
 - **Stats:** base stats, ability, EV yield, catch rate, base exp, growth rate, base friendship
@@ -1122,7 +1140,7 @@ DS sprites for Origin HeartGold (approved in the sprite studio, not counted in t
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon, footprint, shiny palette, cry
 
-### #162 [plumbuzzz](data/species/plumbuzzz.yaml) - 14%
+### #164 [plumbuzzz](data/species/plumbuzzz.yaml) - 14%
 
 - **Dex page:** category, description, height, weight, body color
 - **Stats:** base stats, ability, EV yield, catch rate, base exp, growth rate, base friendship
@@ -1131,7 +1149,7 @@ DS sprites for Origin HeartGold (approved in the sprite studio, not counted in t
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon, footprint, shiny palette, cry
 
-### #163 [Demetiscet](data/species/demetiscet.yaml) - 14%
+### #165 [Demetiscet](data/species/demetiscet.yaml) - 14%
 
 - **Dex page:** category, description, height, weight, body color
 - **Stats:** base stats, ability, EV yield, catch rate, base exp, growth rate, base friendship
@@ -1140,28 +1158,28 @@ DS sprites for Origin HeartGold (approved in the sprite studio, not counted in t
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon, footprint, shiny palette, cry
 
-### #164 [Racedent](data/species/racedent.yaml) - 62%
+### #166 [Racedent](data/species/racedent.yaml) - 62%
 
 - **Dex page:** category, description
 - **Location:** encounters
 - **Design:** concept
 - **Art:** front sprite, front animation frame, back sprite, icon, footprint, shiny palette, cry
 
-### #165 [Ratpid](data/species/ratpid.yaml) - 62%
+### #167 [Ratpid](data/species/ratpid.yaml) - 62%
 
 - **Dex page:** category, description
 - **Location:** encounters
 - **Design:** concept
 - **Art:** front sprite, front animation frame, back sprite, icon, footprint, shiny palette, cry
 
-### #166 [S.Rotom](data/species/s-rotom.yaml) - 62%
+### #168 [S.Rotom](data/species/s-rotom.yaml) - 62%
 
 - **Dex page:** category, description
 - **Location:** encounters
 - **Design:** concept
 - **Art:** front sprite, front animation frame, back sprite, icon, footprint, shiny palette, cry
 
-### #167 [Eiv](data/species/eiv.yaml) - 17%
+### #169 [Eiv](data/species/eiv.yaml) - 17%
 
 - **Dex page:** category, description, height, weight, body color
 - **Stats:** base stats, ability, EV yield, catch rate, base exp, growth rate, base friendship
@@ -1170,7 +1188,7 @@ DS sprites for Origin HeartGold (approved in the sprite studio, not counted in t
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon, footprint, shiny palette
 
-### #168 [Eivind](data/species/eivind.yaml) - 45%
+### #170 [Eivind](data/species/eivind.yaml) - 45%
 
 - **Dex page:** category, description, body color
 - **Stats:** base stats, EV yield, base exp, base friendship
@@ -1179,14 +1197,14 @@ DS sprites for Origin HeartGold (approved in the sprite studio, not counted in t
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon, footprint, shiny palette
 
-### #169 [Subwooca](data/species/subwocada.yaml) - 62%
+### #171 [Subwooca](data/species/subwocada.yaml) - 62%
 
 - **Dex page:** category, description
 - **Location:** encounters
 - **Design:** concept
 - **Art:** front sprite, front animation frame, back sprite, icon, footprint, shiny palette, cry
 
-### #170 [Cicadj](data/species/cicadj.yaml) - 14%
+### #172 [Cicadj](data/species/cicadj.yaml) - 14%
 
 - **Identity:** designer credit
 - **Dex page:** category, description, height, weight, body color
@@ -1197,7 +1215,7 @@ DS sprites for Origin HeartGold (approved in the sprite studio, not counted in t
 - **Design:** concept
 - **Art:** concept art, front sprite, front animation frame, back sprite, icon, footprint, shiny palette, cry
 
-### #171 [Ibur](data/species/ibur.yaml) - 14%
+### #173 [Ibur](data/species/ibur.yaml) - 14%
 
 - **Dex page:** category, description, height, weight, body color
 - **Stats:** base stats, EV yield, catch rate, base exp, growth rate, base friendship
@@ -1207,7 +1225,7 @@ DS sprites for Origin HeartGold (approved in the sprite studio, not counted in t
 - **Design:** concept
 - **Art:** front sprite, front animation frame, back sprite, icon, footprint, shiny palette, cry
 
-### #172 [Tbur](data/species/tbur.yaml) - 14%
+### #174 [Tbur](data/species/tbur.yaml) - 14%
 
 - **Dex page:** category, description, height, weight, body color
 - **Stats:** base stats, EV yield, catch rate, base exp, growth rate, base friendship
@@ -1217,7 +1235,7 @@ DS sprites for Origin HeartGold (approved in the sprite studio, not counted in t
 - **Design:** concept
 - **Art:** front sprite, front animation frame, back sprite, icon, footprint, shiny palette, cry
 
-### #173 [Nebur](data/species/nebur.yaml) - 17%
+### #175 [Nebur](data/species/nebur.yaml) - 17%
 
 - **Dex page:** category, description, height, weight, body color
 - **Stats:** base stats, EV yield, catch rate, base exp, growth rate, base friendship
@@ -1226,7 +1244,7 @@ DS sprites for Origin HeartGold (approved in the sprite studio, not counted in t
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon, footprint, shiny palette, cry
 
-### #174 [Rhamp](data/species/rhamp.yaml) - 59%
+### #176 [Rhamp](data/species/rhamp.yaml) - 59%
 
 - **Dex page:** category, description
 - **Stats:** ability
@@ -1234,7 +1252,7 @@ DS sprites for Origin HeartGold (approved in the sprite studio, not counted in t
 - **Design:** concept
 - **Art:** front sprite, front animation frame, back sprite, icon, footprint, shiny palette, cry
 
-### #175 [Minant](data/species/minant.yaml) - 7%
+### #177 [Minant](data/species/minant.yaml) - 7%
 
 - **Dex page:** category, description, height, weight, body color
 - **Stats:** base stats, ability, EV yield, catch rate, base exp, growth rate, base friendship
@@ -1244,42 +1262,42 @@ DS sprites for Origin HeartGold (approved in the sprite studio, not counted in t
 - **Design:** concept
 - **Art:** concept art, front sprite, front animation frame, back sprite, icon, footprint, shiny palette, cry
 
-### #176 [Leo](data/species/leo.yaml) - 66%
+### #178 [Leo](data/species/leo.yaml) - 66%
 
 - **Dex page:** category, description
 - **Location:** encounters
 - **Design:** concept
 - **Art:** front sprite, front animation frame, back sprite, icon, footprint, shiny palette
 
-### #177 [Leorime](data/species/leorime.yaml) - 66%
+### #179 [Leorime](data/species/leorime.yaml) - 66%
 
 - **Dex page:** category, description
 - **Location:** encounters
 - **Design:** concept
 - **Art:** front sprite, front animation frame, back sprite, icon, footprint, shiny palette
 
-### #178 [Leothrax](data/species/leothrax.yaml) - 66%
+### #180 [Leothrax](data/species/leothrax.yaml) - 66%
 
 - **Dex page:** category, description
 - **Location:** encounters
 - **Design:** concept
 - **Art:** front sprite, front animation frame, back sprite, icon, footprint, shiny palette
 
-### #179 [Big musi](data/species/big-musi.yaml) - 62%
+### #181 [Big musi](data/species/big-musi.yaml) - 62%
 
 - **Dex page:** category, description
 - **Location:** encounters
 - **Design:** concept
 - **Art:** front sprite, front animation frame, back sprite, icon, footprint, shiny palette, cry
 
-### #180 [Turtling](data/species/ghurtling.yaml) - 66%
+### #182 [Turtling](data/species/ghurtling.yaml) - 66%
 
 - **Dex page:** category, description
 - **Location:** encounters
 - **Design:** concept
 - **Art:** front sprite, front animation frame, back sprite, icon, footprint, cry
 
-### #181 [Ghurtle](data/species/ghurtle.yaml) - 59%
+### #183 [Ghurtle](data/species/ghurtle.yaml) - 59%
 
 - **Dex page:** category, description
 - **Stats:** ability
@@ -1287,7 +1305,7 @@ DS sprites for Origin HeartGold (approved in the sprite studio, not counted in t
 - **Design:** concept
 - **Art:** front sprite, front animation frame, back sprite, icon, footprint, shiny palette, cry
 
-### #182 [Ghortoise](data/species/ghortoise.yaml) - 59%
+### #184 [Ghortoise](data/species/ghortoise.yaml) - 59%
 
 - **Dex page:** category, description
 - **Stats:** ability
@@ -1295,47 +1313,47 @@ DS sprites for Origin HeartGold (approved in the sprite studio, not counted in t
 - **Design:** concept
 - **Art:** front sprite, front animation frame, back sprite, icon, footprint, shiny palette, cry
 
-### #183 [Clut](data/species/clut.yaml) - 72%
+### #185 [Clut](data/species/clut.yaml) - 72%
 
 - **Art:** concept art, front sprite, front animation frame, back sprite, icon, footprint, shiny palette, cry
 
-### #219 [Balleisk](data/species/balleisk.yaml) - 72%
+### #217 [Balleisk](data/species/balleisk.yaml) - 72%
 
 - **Dex page:** category, description
 - **Location:** encounters
 - **Design:** concept
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #220 [Greation](data/species/greation.yaml) - 72%
+### #218 [Greation](data/species/greation.yaml) - 72%
 
 - **Dex page:** category, description
 - **Location:** encounters
 - **Design:** concept
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #221 [Ultragon](data/species/ultragon.yaml) - 72%
+### #219 [Ultragon](data/species/ultragon.yaml) - 72%
 
 - **Dex page:** category, description
 - **Location:** encounters
 - **Design:** concept
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #222 [Santrock](data/species/santrock.yaml) - 76%
+### #220 [Santrock](data/species/santrock.yaml) - 76%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon, footprint, shiny palette
 
-### #223 [Cindreon](data/species/cindreon.yaml) - 76%
+### #221 [Cindreon](data/species/cindreon.yaml) - 76%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon, footprint, shiny palette
 
-### #224 [Custodix](data/species/custodix.yaml) - 76%
+### #222 [Custodix](data/species/custodix.yaml) - 76%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon, footprint, shiny palette
 
-### #225 [Wild Claws](data/species/wild-claws.yaml) - 17%
+### #223 [Wild Claws](data/species/wild-claws.yaml) - 17%
 
 - **Dex page:** category, description, height, weight, body color
 - **Stats:** catch rate, base exp, growth rate, base friendship
@@ -1345,13 +1363,13 @@ DS sprites for Origin HeartGold (approved in the sprite studio, not counted in t
 - **Design:** concept
 - **Art:** concept art, front sprite, front animation frame, back sprite, icon, footprint, shiny palette, cry
 
-### #226 [Iron Bulb](data/species/iron-wire.yaml) - 72%
+### #224 [Iron Bulb](data/species/iron-wire.yaml) - 72%
 
 - **Dex page:** category, description
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon, footprint
 
-### #227 [Thooji](data/species/thooji.yaml) - 17%
+### #225 [Thooji](data/species/thooji.yaml) - 17%
 
 - **Dex page:** category, description, height, weight, body color
 - **Stats:** base stats, EV yield, catch rate, base exp, growth rate, base friendship
@@ -1361,35 +1379,45 @@ DS sprites for Origin HeartGold (approved in the sprite studio, not counted in t
 - **Design:** concept
 - **Art:** front sprite, front animation frame, back sprite, icon, footprint, shiny palette, cry
 
-### #228 [Goatjo](data/species/goatjo.yaml) - 66%
+### #226 [Goatjo](data/species/goatjo.yaml) - 66%
 
 - **Dex page:** category, description
 - **Location:** encounters
 - **Design:** concept
 - **Art:** front sprite, front animation frame, back sprite, icon, footprint, shiny palette
 
-### #229 [Sukunomon](data/species/sukunomon.yaml) - 66%
+### #227 [Sukunomon](data/species/sukunomon.yaml) - 66%
 
 - **Dex page:** category, description
 - **Location:** encounters
 - **Design:** concept
 - **Art:** front sprite, front animation frame, back sprite, icon, footprint, shiny palette
 
-### #230 [Entrigon](data/species/entrigon.yaml) - 69%
+### #228 [Entrigon](data/species/entrigon.yaml) - 69%
 
 - **Dex page:** category, description
 - **Location:** encounters
 - **Design:** concept
 - **Art:** front sprite, front animation frame, back sprite, icon, footprint
 
-### #231 [Tsunamo](data/species/tsunamo.yaml) - 72%
+### #229 [Tsunamo](data/species/tsunamo.yaml) - 72%
 
 - **Dex page:** category, description
 - **Location:** encounters
 - **Design:** concept
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #232 [Gingalaxy](data/species/pegalaxy.yaml) - 24%
+### #230 [Gravideity](data/species/gravideity.yaml) - 14%
+
+- **Dex page:** category, description, height, weight, body color
+- **Stats:** base stats, EV yield, catch rate, base exp, growth rate, base friendship
+- **Breeding:** gender, egg groups, egg cycles
+- **Moves:** level-up moves, TM/HM moves
+- **Location:** encounters
+- **Design:** concept
+- **Art:** front sprite, front animation frame, back sprite, icon, footprint, shiny palette, cry
+
+### #231 [Gingalaxy](data/species/pegalaxy.yaml) - 24%
 
 - **Dex page:** category, description, height, weight, body color
 - **Stats:** catch rate, base exp, growth rate, base friendship
@@ -1398,6 +1426,16 @@ DS sprites for Origin HeartGold (approved in the sprite studio, not counted in t
 - **Location:** encounters
 - **Design:** concept
 - **Art:** front sprite, front animation frame, back sprite, icon, footprint, cry
+
+### #232 [Helldes](data/species/helldes.yaml) - 14%
+
+- **Dex page:** category, description, height, weight, body color
+- **Stats:** base stats, EV yield, catch rate, base exp, growth rate, base friendship
+- **Breeding:** gender, egg groups, egg cycles
+- **Moves:** level-up moves, TM/HM moves
+- **Location:** encounters
+- **Design:** concept
+- **Art:** front sprite, front animation frame, back sprite, icon, footprint, shiny palette, cry
 
 ### #233 [Ledrake](data/species/ledrake.yaml) - 28%
 

@@ -73,6 +73,7 @@ learnset:
     - {level: 10, move: Focus Energy}
     - {level: 12, move: Helping Hand}
     - {level: 15, move: Aerial Ace}
+    - {level: 18, move: Mach Punch}
     - {level: 25, move: Counter}
     - {level: 30, move: Arm Thrust}
     - {level: 35, move: Pin Missile}
@@ -80,7 +81,7 @@ learnset:
     - {level: 44, move: Thrash}
     - {level: 48, move: First Impression}
     - {level: 50, move: Reversal}
-    - {level: 50, move: Swords Dance}
+    - {level: 53, move: Swords Dance}
     - {level: 55, move: Hammer Arm}
     - {level: 60, move: Megahorn}
     - {level: 64, move: Close Combat}

@@ -1,5 +1,5 @@
 # Sigma Dex species file. What every field means: docs/DEX_DATA.md#field-guide
-dex: 221
+dex: 219
 name: Ultragon
 
 credits:
@@ -84,6 +84,7 @@ learnset:
     - {level: 22, move: Agility}
     - {level: 22, move: Scary Face}
     - {level: 25, move: Slam}
+    - {level: 26, move: Focus Energy}
     - {level: 27, move: Crunch}
     - {level: 28, move: Double Hit}
     - {level: 28, move: Dragon Pulse}
@@ -102,16 +103,18 @@ learnset:
     - {level: 64, move: Draco Meteor}
     - {level: 75, move: Double-Edge}
   # e.g. [Cut, Solar Beam] - only the game's TMs and HMs
-  tm_hm: [Dragon Claw, Roar, Toxic, Hidden Power, Sunny Day, Hyper Beam, Protect,
-          Rain Dance, Frustration, Iron Tail, Earthquake, Return, Dig, Brick Break,
-          Double Team, Flamethrower, Fire Blast, Rock Tomb, Aerial Ace, Facade,
-          Secret Power, Rest, Attract, Steel Wing, Roost, Endure, Dragon Pulse, Silver Wind,
-          Shadow Claw, Giga Impact, Stone Edge, Captivate, Rock Slide, X-Scissor,
-          Sleep Talk, Natural Gift, Poison Jab, Swagger, U-turn, Substitute, Struggle Bug,
-          Bulldoze, Lunge, Brutal Swing, Dual Wingbeat, Cut, Fly, Strength, Rock Smash]
+  tm_hm: [Dragon Claw, Roar, Toxic, Hidden Power, Sunny Day, Taunt, Hyper Beam,
+          Light Screen, Protect, Rain Dance, Frustration, Iron Tail, Earthquake, Return,
+          Dig, Brick Break, Double Team, Flamethrower, Fire Blast, Rock Tomb, Aerial Ace,
+          Facade, Secret Power, Rest, Attract, Thief, Steel Wing, Roost, Endure,
+          Dragon Pulse, Silver Wind, Shadow Claw, Giga Impact, Stone Edge, Swords Dance,
+          Captivate, Rock Slide, X-Scissor, Sleep Talk, Natural Gift, Poison Jab, Swagger,
+          U-turn, Substitute, Struggle Bug, Bulldoze, Lunge, Brutal Swing, Dual Wingbeat,
+          Cut, Fly, Strength, Rock Smash]
   # moves a move tutor can teach it
   tutor: [Air Slash, Body Slam, Bug Bite, Draco Meteor, Dragon Dance, Fire Fang, Iron Head,
-          Outrage, Thunder Fang, Zen Headbutt]
+          Outrage, Thunder Fang, Zen Headbutt, Leech Life, Tailwind, Leech Life, Tailwind,
+          Earth Power]
   egg: []                # only needed for the first stage of an evolution line
 
 # --- Where it is found ---

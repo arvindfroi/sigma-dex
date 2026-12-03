@@ -3505,6 +3505,34 @@ SINGLE_BATTLE_TEST("Sigma dex: Horaxander can use its first move in battle")
     }
 }
 
+TEST("Sigma dex: Steinar has the data from its species file")
+{
+    const struct SpeciesInfo *info = &gSpeciesInfo[SPECIES_STEINAR];
+    EXPECT_EQ(info->baseHP, 90);
+    EXPECT_EQ(info->baseAttack, 80);
+    EXPECT_EQ(info->baseDefense, 100);
+    EXPECT_EQ(info->baseSpeed, 30);
+    EXPECT_EQ(info->baseSpAttack, 50);
+    EXPECT_EQ(info->baseSpDefense, 70);
+    EXPECT_EQ(info->types[0], TYPE_ROCK);
+    EXPECT_EQ(info->types[1], TYPE_POISON);
+    EXPECT_EQ(info->abilities[0], ABILITY_STURDY);
+    EXPECT_EQ(info->levelUpLearnset[0].move, MOVE_HARDEN);
+    EXPECT_EQ(GetSpeciesName(SPECIES_STEINAR)[0], CHAR_S);
+}
+
+SINGLE_BATTLE_TEST("Sigma dex: Steinar can use its first move in battle")
+{
+    GIVEN {
+        PLAYER(SPECIES_STEINAR) { Moves(MOVE_HARDEN); }
+        OPPONENT(SPECIES_WOBBUFFET);
+    } WHEN {
+        TURN { MOVE(player, MOVE_HARDEN); }
+    } SCENE {
+        ANIMATION(ANIM_TYPE_MOVE, MOVE_HARDEN, player);
+    }
+}
+
 TEST("Sigma dex: Fleinar has the data from its species file")
 {
     const struct SpeciesInfo *info = &gSpeciesInfo[SPECIES_FLEINAR];
