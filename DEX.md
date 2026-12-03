@@ -240,7 +240,7 @@ What is still missing for each one: [TODO.md](TODO.md)
 | 229 | [Tsunamo](data/species/tsunamo.yaml) | Ice / Water | Refrigerate, Frost Absorb (H) | 600 |  | 72% |
 | 230 | [Gravideity](data/species/gravideity.yaml) | Steel | Spinner, Stance Change (H) |  |  | 14% |
 | 231 | [Gingalaxy](data/species/pegalaxy.yaml) | Flying | Spinner, Chilling Neigh (H) | 580 |  | 24% |
-| 232 | [Helldes](data/species/helldes.yaml) | Fire | Spinner |  |  | 14% |
+| 232 | [Helldes](data/species/helldes.yaml) | Fire | Spinner, Stamina (H) |  |  | 14% |
 | 233 | [Ledrake](data/species/ledrake.yaml) | Dragon | Spinner, Regenerator (H) | 580 |  | 28% |
 | 234 | [Felk](data/species/felk.yaml) | Grass / Flying | Wind Master | 600 |  | 69% |
 | 235 | [Moosus](data/species/moosus.yaml) | Ice / Fairy | Aurora Dancer | 600 |  | 76% |

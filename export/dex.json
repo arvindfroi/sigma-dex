@@ -48901,7 +48901,7 @@
       "abilities": {
         "primary": "Spinner",
         "secondary": null,
-        "hidden": null
+        "hidden": "Stamina"
       },
       "base_stats": {
         "hp": null,
