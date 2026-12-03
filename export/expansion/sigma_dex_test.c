@@ -2530,9 +2530,9 @@ TEST("Sigma dex: Autuman has the data from its species file")
     const struct SpeciesInfo *info = &gSpeciesInfo[SPECIES_AUTUMAN];
     EXPECT_EQ(info->baseHP, 92);
     EXPECT_EQ(info->baseAttack, 108);
-    EXPECT_EQ(info->baseDefense, 82);
+    EXPECT_EQ(info->baseDefense, 87);
     EXPECT_EQ(info->baseSpeed, 118);
-    EXPECT_EQ(info->baseSpAttack, 45);
+    EXPECT_EQ(info->baseSpAttack, 40);
     EXPECT_EQ(info->baseSpDefense, 55);
     EXPECT_EQ(info->types[0], TYPE_GRASS);
     EXPECT_EQ(info->types[1], TYPE_FIGHTING);
@@ -2559,8 +2559,8 @@ TEST("Sigma dex: Bugmight has the data from its species file")
     EXPECT_EQ(info->baseHP, 108);
     EXPECT_EQ(info->baseAttack, 118);
     EXPECT_EQ(info->baseDefense, 92);
-    EXPECT_EQ(info->baseSpeed, 82);
-    EXPECT_EQ(info->baseSpAttack, 45);
+    EXPECT_EQ(info->baseSpeed, 87);
+    EXPECT_EQ(info->baseSpAttack, 40);
     EXPECT_EQ(info->baseSpDefense, 55);
     EXPECT_EQ(info->types[0], TYPE_BUG);
     EXPECT_EQ(info->types[1], TYPE_FIGHTING);
