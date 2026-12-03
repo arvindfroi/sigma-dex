@@ -524,8 +524,14 @@ Each card shows which Pokemon use it and whether it is already programmed into t
 ### What happens after saving
 
 - Everyone who opens the site sees your save right away, marked "just edited".
-- Every 15 minutes the dex picks up new saves, checks them and stores them in this
-  repository. `DEX.md`, `TODO.md` and the game export update with it.
+- Within about 15 minutes the dex picks up new saves, checks them and stores them in this
+  repository. `DEX.md`, `TODO.md` and the game export update with it. (How: every 5 minutes Supabase checks for new
+  saves or pictures and, if there are any, starts the Dex workflow on GitHub (`private.dispatch_dex_sync()`, pg_cron +
+  pg_net, `supabase/migrations/2026-12-03_sync_trigger.sql`); the run takes 3-6 minutes. GitHub's own 15-minute
+  schedule in `dex.yml` only ran 1-4 times a day, so it is just the fallback. It needs a GitHub fine-grained token for
+  this repository with "Actions: Read and write" in Supabase Vault as `github_dispatch_token`; when it expires, make a
+  new one and replace the secret. Check it with `select * from private.sync_state;` in Supabase's SQL editor:
+  `last_status` 204 = GitHub started a run.)
 - If a save cannot be used (for example a stat of 999), it is listed in a box at the top of
   the front page with the reason. Open the Pokemon, fix it, save again.
 - Things that work but look off (a move that is not in the game yet, a name over 12 letters)
