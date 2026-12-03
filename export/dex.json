@@ -14142,7 +14142,7 @@
       "abilities": {
         "primary": "Ore Body",
         "secondary": "Stamina",
-        "hidden": "Sand Force"
+        "hidden": "Bulletproof"
       },
       "base_stats": {
         "hp": 95,
@@ -40236,7 +40236,7 @@
       "weight_kg": 12,
       "body_color": "gray",
       "abilities": {
-        "primary": "Mold Breaker",
+        "primary": "Bulletproof",
         "secondary": "Download",
         "hidden": "Sheer Force"
       },
@@ -40453,7 +40453,7 @@
       "weight_kg": 83,
       "body_color": "gray",
       "abilities": {
-        "primary": "Mold Breaker",
+        "primary": "Bulletproof",
         "secondary": "Download",
         "hidden": "Sheer Force"
       },
@@ -43303,7 +43303,14 @@
         "rare": null
       },
       "evolutions": [],
-      "forms": [],
+      "forms": [
+        {
+          "name": "Unfused",
+          "changes": "battle",
+          "how": "this is the base form",
+          "sid": "nebur-form-unfused"
+        }
+      ],
       "learnset": {
         "level_up": [],
         "tm_hm": [],

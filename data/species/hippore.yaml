@@ -19,7 +19,7 @@ body_color: gray         # red blue yellow green black brown purple gray white p
 abilities:
   primary: Ore Body
   secondary: Stamina     # optional
-  hidden: Sand Force     # optional
+  hidden: Bulletproof    # optional
 
 base_stats:              # each 1-255
   hp: 95

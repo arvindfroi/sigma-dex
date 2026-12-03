@@ -3460,7 +3460,7 @@ TEST("Sigma dex: Horaxigon has the data from its species file")
     EXPECT_EQ(info->baseSpDefense, 50);
     EXPECT_EQ(info->types[0], TYPE_STEEL);
     EXPECT_EQ(info->types[1], TYPE_DRAGON);
-    EXPECT_EQ(info->abilities[0], ABILITY_MOLD_BREAKER);
+    EXPECT_EQ(info->abilities[0], ABILITY_BULLETPROOF);
     EXPECT_EQ(info->levelUpLearnset[0].move, MOVE_LEER);
     EXPECT_EQ(GetSpeciesName(SPECIES_HORAXIGON)[0], CHAR_H);
 }
@@ -3488,7 +3488,7 @@ TEST("Sigma dex: Horaxander has the data from its species file")
     EXPECT_EQ(info->baseSpDefense, 85);
     EXPECT_EQ(info->types[0], TYPE_STEEL);
     EXPECT_EQ(info->types[1], TYPE_DRAGON);
-    EXPECT_EQ(info->abilities[0], ABILITY_MOLD_BREAKER);
+    EXPECT_EQ(info->abilities[0], ABILITY_BULLETPROOF);
     EXPECT_EQ(info->levelUpLearnset[0].move, MOVE_FLASH_CANNON);
     EXPECT_EQ(GetSpeciesName(SPECIES_HORAXANDER)[0], CHAR_H);
 }
