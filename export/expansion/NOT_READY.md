@@ -46,8 +46,8 @@ A Pokemon is exported once it has base stats, a valid type, an ability and a lev
 - **Daytard** needs: base stats, an ability that exists in the game, a level-up move that exists in the game
 - **plumbuzzz** needs: base stats, an ability that exists in the game, a level-up move that exists in the game
 - **Demetiscet** needs: base stats, an ability that exists in the game, a level-up move that exists in the game
-- **Eiv** needs: base stats, an ability that exists in the game, a level-up move that exists in the game
-- **Eivind** needs: base stats, an ability that exists in the game, a level-up move that exists in the game
+- **Eiv** needs: base stats, a level-up move that exists in the game
+- **Eivind** needs: base stats, a level-up move that exists in the game
 - **Cicadj** needs: a level-up move that exists in the game
 - **Ibur** needs: base stats, a level-up move that exists in the game
 - **Tbur** needs: base stats, a level-up move that exists in the game

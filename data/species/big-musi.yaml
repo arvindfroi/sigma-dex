@@ -17,7 +17,7 @@ body_color: green        # red blue yellow green black brown purple gray white p
 
 # --- Battle data ---
 abilities:
-  primary: Anger Point
+  primary: Fluffy
   secondary: Heckler     # optional
   hidden: Soundproof     # optional
 
@@ -101,9 +101,9 @@ learnset:
   tm_hm: [Focus Punch, Toxic, Bulk Up, Hidden Power, Sunny Day, Taunt, Hyper Beam, Protect,
           Rain Dance, Frustration, Earthquake, Return, Dig, Brick Break, Double Team,
           Rock Tomb, Facade, Secret Power, Rest, Attract, Thief, Focus Blast, Fling, Endure,
-          Drain Punch, Payback, Giga Impact, Stone Edge, Rock Slide, Sleep Talk, Poison Jab,
-          Swagger, Substitute, Low Sweep, Bulldoze, High Horsepower, Coaching, Strength,
-          Rock Smash, Shadow Claw, Captivate, Natural Gift]
+          Drain Punch, Shadow Claw, Payback, Giga Impact, Stone Edge, Captivate, Rock Slide,
+          Sleep Talk, Natural Gift, Poison Jab, Swagger, Substitute, Low Sweep, Bulldoze,
+          High Horsepower, Coaching, Strength, Rock Smash]
   # moves a move tutor can teach it
   tutor: [Body Slam, Close Combat, Counter, Endeavor, Fire Punch, Ice Punch, Iron Head,
           Power-Up Punch, Thunder Punch, Zen Headbutt, Curse, Flare Blitz]

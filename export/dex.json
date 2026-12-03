@@ -42605,7 +42605,7 @@
       "weight_kg": null,
       "body_color": null,
       "abilities": {
-        "primary": null,
+        "primary": "Skill Link",
         "secondary": null,
         "hidden": null
       },
@@ -42692,7 +42692,7 @@
       "weight_kg": 80,
       "body_color": null,
       "abilities": {
-        "primary": "Drunken Rage",
+        "primary": "Skill Link",
         "secondary": null,
         "hidden": null
       },
@@ -44394,7 +44394,7 @@
       "weight_kg": 143.4,
       "body_color": "green",
       "abilities": {
-        "primary": "Anger Point",
+        "primary": "Fluffy",
         "secondary": "Heckler",
         "hidden": "Soundproof"
       },
@@ -44579,11 +44579,14 @@
           "Fling",
           "Endure",
           "Drain Punch",
+          "Shadow Claw",
           "Payback",
           "Giga Impact",
           "Stone Edge",
+          "Captivate",
           "Rock Slide",
           "Sleep Talk",
+          "Natural Gift",
           "Poison Jab",
           "Swagger",
           "Substitute",
@@ -44592,10 +44595,7 @@
           "High Horsepower",
           "Coaching",
           "Strength",
-          "Rock Smash",
-          "Shadow Claw",
-          "Captivate",
-          "Natural Gift"
+          "Rock Smash"
         ],
         "tutor": [
           "Body Slam",

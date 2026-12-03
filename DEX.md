@@ -177,8 +177,8 @@ What is still missing for each one: [TODO.md](TODO.md)
 | 166 | [Racedent](data/species/racedent.yaml) | Dark | Speed Boost, Limber, Quick Feet (H) | 255 | Ratpid (Lv 20) | 62% |
 | 167 | [Ratpid](data/species/ratpid.yaml) | Dark | Speed Boost, Limber, Quick Feet (H) | 415 |  | 62% |
 | 168 | [S.Rotom](data/species/s-rotom.yaml) | Electric | Levitate | 440 |  | 62% |
-| 169 | [Eiv](data/species/eiv.yaml) | Normal |  |  | Eivind (Friendship) | 17% |
-| 170 | [Eivind](data/species/eivind.yaml) | Normal / Fighting | Drunken Rage |  |  | 45% |
+| 169 | [Eiv](data/species/eiv.yaml) | Normal | Skill Link |  | Eivind (Friendship) | 21% |
+| 170 | [Eivind](data/species/eivind.yaml) | Normal / Fighting | Skill Link |  |  | 45% |
 | 171 | [Subwooca](data/species/subwocada.yaml) | Bug / Electric | Swarm, Subwoofer, Compound Eyes (H) | 320 | Cicadj (Lv 28) | 62% |
 | 172 | [Cicadj](data/species/cicadj.yaml) | Bug / Electric | Swarm, Subwoofer, Compound Eyes (H) | 475 |  | 14% |
 | 173 | [Ibur](data/species/ibur.yaml) | Ice | Snow Cloak |  |  | 14% |
@@ -189,7 +189,7 @@ What is still missing for each one: [TODO.md](TODO.md)
 | 178 | [Leo](data/species/leo.yaml) | Ice / Water | Arctic Swimmer, Oblivious, Thick Fat (H) | 280 | Leorime (Lv 25) | 66% |
 | 179 | [Leorime](data/species/leorime.yaml) | Ice / Water | Arctic Swimmer, Oblivious, Thick Fat (H) | 450 | Leothrax (Lv 42) | 66% |
 | 180 | [Leothrax](data/species/leothrax.yaml) | Ice / Dragon | Arctic Swimmer, Marvel Scale, Thick Fat (H) | 530 |  | 66% |
-| 181 | [Big musi](data/species/big-musi.yaml) | Fighting | Anger Point, Heckler, Soundproof (H) | 545 |  | 62% |
+| 181 | [Big musi](data/species/big-musi.yaml) | Fighting | Fluffy, Heckler, Soundproof (H) | 545 |  | 62% |
 | 182 | [Turtling](data/species/ghurtling.yaml) | Normal / Poison | Egg Armor, Run Away (H) | 230 | Ghurtle (Lv 30), Ghortoise (Lv 30) | 66% |
 | 183 | [Ghurtle](data/species/ghurtle.yaml) | Ghost / Poison | Anger Shell, Dry Skin (H) | 480 |  | 59% |
 | 184 | [Ghortoise](data/species/ghortoise.yaml) | Ghost / Poison | Anger Shell, Sand Rush (H) | 480 |  | 59% |

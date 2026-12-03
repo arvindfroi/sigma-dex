@@ -6532,7 +6532,7 @@
         .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_SLOW,
         .eggGroups = MON_EGG_GROUPS(EGG_GROUP_HUMAN_LIKE),
-        .abilities = { ABILITY_ANGER_POINT, ABILITY_NONE, ABILITY_SOUNDPROOF },
+        .abilities = { ABILITY_FLUFFY, ABILITY_NONE, ABILITY_SOUNDPROOF },
         .bodyColor = BODY_COLOR_GREEN,
         .speciesName = _("Big musi"),
         .cryId = CRY_NONE,

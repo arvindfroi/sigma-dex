@@ -3684,7 +3684,7 @@ TEST("Sigma dex: Big musi has the data from its species file")
     EXPECT_EQ(info->baseSpDefense, 118);
     EXPECT_EQ(info->types[0], TYPE_FIGHTING);
     EXPECT_EQ(info->types[1], TYPE_FIGHTING);
-    EXPECT_EQ(info->abilities[0], ABILITY_ANGER_POINT);
+    EXPECT_EQ(info->abilities[0], ABILITY_FLUFFY);
     EXPECT_EQ(info->levelUpLearnset[0].move, MOVE_FOCUS_ENERGY);
     EXPECT_EQ(GetSpeciesName(SPECIES_BIG_MUSI)[0], CHAR_B);
 }
