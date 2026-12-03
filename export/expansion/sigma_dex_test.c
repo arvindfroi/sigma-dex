@@ -3561,6 +3561,34 @@ SINGLE_BATTLE_TEST("Sigma dex: Fleinar can use its first move in battle")
     }
 }
 
+TEST("Sigma dex: plumbuzzz has the data from its species file")
+{
+    const struct SpeciesInfo *info = &gSpeciesInfo[SPECIES_PLUMBUZZZ];
+    EXPECT_EQ(info->baseHP, 60);
+    EXPECT_EQ(info->baseAttack, 55);
+    EXPECT_EQ(info->baseDefense, 85);
+    EXPECT_EQ(info->baseSpeed, 40);
+    EXPECT_EQ(info->baseSpAttack, 45);
+    EXPECT_EQ(info->baseSpDefense, 75);
+    EXPECT_EQ(info->types[0], TYPE_BUG);
+    EXPECT_EQ(info->types[1], TYPE_BUG);
+    EXPECT_EQ(info->abilities[0], ABILITY_SWARM);
+    EXPECT_EQ(info->levelUpLearnset[0].move, MOVE_REST);
+    EXPECT_EQ(GetSpeciesName(SPECIES_PLUMBUZZZ)[0], CHAR_P);
+}
+
+SINGLE_BATTLE_TEST("Sigma dex: plumbuzzz can use its first move in battle")
+{
+    GIVEN {
+        PLAYER(SPECIES_PLUMBUZZZ) { Moves(MOVE_REST); }
+        OPPONENT(SPECIES_WOBBUFFET);
+    } WHEN {
+        TURN { MOVE(player, MOVE_REST); }
+    } SCENE {
+        ANIMATION(ANIM_TYPE_MOVE, MOVE_REST, player);
+    }
+}
+
 TEST("Sigma dex: Demetiscet has the data from its species file")
 {
     const struct SpeciesInfo *info = &gSpeciesInfo[SPECIES_DEMETISCET];

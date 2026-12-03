@@ -41547,19 +41547,21 @@
       "weight_kg": null,
       "body_color": null,
       "abilities": {
-        "primary": null,
+        "primary": "Oblivious",
         "secondary": null,
-        "hidden": null
+        "hidden": "Simple"
       },
       "base_stats": {
-        "hp": null,
-        "attack": null,
-        "defense": null,
-        "sp_attack": null,
-        "sp_defense": null,
-        "speed": null
+        "hp": 20,
+        "attack": 30,
+        "defense": 30,
+        "sp_attack": 30,
+        "sp_defense": 30,
+        "speed": 55
       },
-      "ev_yield": null,
+      "ev_yield": {
+        "speed": 1
+      },
       "catch_rate": null,
       "base_exp": null,
       "growth_rate": null,
@@ -41666,7 +41668,16 @@
       ],
       "forms": [],
       "learnset": {
-        "level_up": [],
+        "level_up": [
+          {
+            "level": 0,
+            "move": "Rest"
+          },
+          {
+            "level": 0,
+            "move": "Sleep Talk"
+          }
+        ],
         "tm_hm": [],
         "tutor": [],
         "egg": []

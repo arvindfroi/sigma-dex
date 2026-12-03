@@ -16,9 +16,9 @@ A Pokemon is complete when every item below is filled in. What each field means:
 | Dex page | height | 204 / 223 |
 | Dex page | weight | 204 / 223 |
 | Dex page | body color | 203 / 223 |
-| Stats | base stats | 212 / 223 |
-| Stats | ability | 216 / 223 |
-| Stats | EV yield | 209 / 223 |
+| Stats | base stats | 213 / 223 |
+| Stats | ability | 217 / 223 |
+| Stats | EV yield | 210 / 223 |
 | Stats | catch rate | 202 / 223 |
 | Stats | base exp | 201 / 223 |
 | Stats | growth rate | 202 / 223 |
@@ -26,7 +26,7 @@ A Pokemon is complete when every item below is filled in. What each field means:
 | Breeding | gender | 202 / 223 |
 | Breeding | egg groups | 202 / 223 |
 | Breeding | egg cycles | 201 / 223 |
-| Moves | level-up moves | 205 / 223 |
+| Moves | level-up moves | 206 / 223 |
 | Moves | TM/HM moves | 203 / 223 |
 | Location | encounters | 3 / 223 |
 | Design | concept | 46 / 223 |
@@ -1131,21 +1131,21 @@ DS sprites for Origin HeartGold (approved in the sprite studio, not counted in t
 - **Design:** concept
 - **Art:** front sprite, front animation frame, back sprite, icon, footprint, shiny palette, cry
 
-### #163 [Daytard](data/species/daytard.yaml) - 14%
+### #163 [Daytard](data/species/daytard.yaml) - 24%
 
 - **Dex page:** category, description, height, weight, body color
-- **Stats:** base stats, ability, EV yield, catch rate, base exp, growth rate, base friendship
+- **Stats:** catch rate, base exp, growth rate, base friendship
 - **Breeding:** gender, egg groups, egg cycles
 - **Moves:** level-up moves, TM/HM moves
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon, footprint, shiny palette, cry
 
-### #164 [plumbuzzz](data/species/plumbuzzz.yaml) - 21%
+### #164 [plumbuzzz](data/species/plumbuzzz.yaml) - 24%
 
 - **Dex page:** category, description, height, weight, body color
 - **Stats:** EV yield, catch rate, base exp, growth rate, base friendship
 - **Breeding:** gender, egg groups, egg cycles
-- **Moves:** level-up moves, TM/HM moves
+- **Moves:** TM/HM moves
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon, footprint, shiny palette, cry
 
