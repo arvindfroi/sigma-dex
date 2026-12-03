@@ -12549,5 +12549,47 @@
     "file": "assets/concept-art/gravideity/7529.webp",
     "caption": "pasted",
     "editor": "Arvind"
+  },
+  {
+    "id": 7532,
+    "species": "steinarur",
+    "file": "assets/concept-art/steinarur/7532.png",
+    "caption": "[ds-front] sprite #1367",
+    "editor": "Arvind"
+  },
+  {
+    "id": 7533,
+    "species": "steinarur",
+    "file": "assets/concept-art/steinarur/7533.png",
+    "caption": "[ds-back] sprite #1367",
+    "editor": "Arvind"
+  },
+  {
+    "id": 7534,
+    "species": "steinarur",
+    "file": "assets/concept-art/steinarur/7534.png",
+    "caption": "[ds-icon] sprite #1367",
+    "editor": "Arvind"
+  },
+  {
+    "id": 7535,
+    "species": "steinarur",
+    "file": "assets/concept-art/steinarur/7535.png",
+    "caption": "[ds-follower] sprite #1367",
+    "editor": "Arvind"
+  },
+  {
+    "id": 7536,
+    "species": "steinarur",
+    "file": "assets/concept-art/steinarur/7536.png",
+    "caption": "[ds-front2] sprite #1367",
+    "editor": "Arvind"
+  },
+  {
+    "id": 7537,
+    "species": "steinarur",
+    "file": "assets/concept-art/steinarur/7537.png",
+    "caption": "[ds-back2] sprite #1367",
+    "editor": "Arvind"
   }
 ]
