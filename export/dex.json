@@ -34498,7 +34498,7 @@
       "types": [
         "Flying"
       ],
-      "category": null,
+      "category": "Angel",
       "description": null,
       "height_m": 1.4,
       "weight_kg": 25,
@@ -34737,7 +34737,8 @@
           "Extrasensory",
           "Dazzling Gleam",
           "Moonblast",
-          "Calm Mind"
+          "Calm Mind",
+          "Power Gem"
         ],
         "egg": []
       },

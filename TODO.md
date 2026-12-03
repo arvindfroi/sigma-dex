@@ -11,7 +11,7 @@ A Pokemon is complete when every item below is filled in. What each field means:
 |------|------|----------:|
 | Identity | types | 223 / 223 |
 | Identity | designer credit | 220 / 223 |
-| Dex page | category | 48 / 223 |
+| Dex page | category | 49 / 223 |
 | Dex page | description | 48 / 223 |
 | Dex page | height | 204 / 223 |
 | Dex page | weight | 204 / 223 |
@@ -910,9 +910,9 @@ DS sprites for Origin HeartGold (approved in the sprite studio, not counted in t
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #132 [Seraphinnen](data/species/seraphinnen.yaml) - 72%
+### #132 [Seraphinnen](data/species/seraphinnen.yaml) - 76%
 
-- **Dex page:** category, description
+- **Dex page:** description
 - **Location:** encounters
 - **Design:** concept
 - **Art:** front sprite, front animation frame, back sprite, icon

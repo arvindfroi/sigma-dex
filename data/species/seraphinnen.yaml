@@ -9,7 +9,7 @@ credits:
 types: [Flying]          # 1 or 2 types, e.g. [Grass, Steel]
 
 # --- Pokedex page ---
-category:                # e.g. Seed  (shown in game as "Seed Pokemon"), max 12 characters
+category: Angel          # e.g. Seed  (shown in game as "Seed Pokemon"), max 12 characters
 description:             # the Pokedex entry text: max 4 lines of about 40 characters
 height_m: 1.4            # e.g. 0.7
 weight_kg: 25            # e.g. 6.9
@@ -111,7 +111,7 @@ learnset:
           Dual Wingbeat, Fly]
   # moves a move tutor can teach it
   tutor: [Air Slash, Brave Bird, Heat Wave, Hurricane, Icy Wind, Sky Attack, Extrasensory,
-          Dazzling Gleam, Moonblast, Calm Mind]
+          Dazzling Gleam, Moonblast, Calm Mind, Power Gem]
   egg: []                # only needed for the first stage of an evolution line
 
 # --- Where it is found ---
