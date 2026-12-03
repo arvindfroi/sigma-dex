@@ -6256,6 +6256,10 @@ static const u16 sFleinarTeachableLearnset[] = {
     MOVE_UNAVAILABLE,
 };
 
+static const u16 sDemetiscetTeachableLearnset[] = {
+    MOVE_UNAVAILABLE,
+};
+
 static const u16 sRacedentTeachableLearnset[] = {
     MOVE_TOXIC,
     MOVE_HIDDEN_POWER,

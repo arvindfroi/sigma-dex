@@ -41633,17 +41633,17 @@
       "weight_kg": null,
       "body_color": null,
       "abilities": {
-        "primary": null,
+        "primary": "Swarm",
         "secondary": null,
-        "hidden": null
+        "hidden": "Pure Power"
       },
       "base_stats": {
-        "hp": null,
-        "attack": null,
-        "defense": null,
-        "sp_attack": null,
-        "sp_defense": null,
-        "speed": null
+        "hp": 60,
+        "attack": 55,
+        "defense": 85,
+        "sp_attack": 45,
+        "sp_defense": 75,
+        "speed": 40
       },
       "ev_yield": null,
       "catch_rate": null,
@@ -41720,19 +41720,23 @@
       "weight_kg": null,
       "body_color": null,
       "abilities": {
-        "primary": null,
+        "primary": "Slow Start",
         "secondary": null,
-        "hidden": null
+        "hidden": "Truant"
       },
       "base_stats": {
-        "hp": null,
-        "attack": null,
-        "defense": null,
-        "sp_attack": null,
-        "sp_defense": null,
-        "speed": null
+        "hp": 40,
+        "attack": 72,
+        "defense": 79,
+        "sp_attack": 84,
+        "sp_defense": 90,
+        "speed": 30
       },
-      "ev_yield": null,
+      "ev_yield": {
+        "defense": 1,
+        "sp_attack": 1,
+        "sp_defense": 1
+      },
       "catch_rate": null,
       "base_exp": null,
       "growth_rate": null,
@@ -41747,7 +41751,12 @@
       "evolutions": [],
       "forms": [],
       "learnset": {
-        "level_up": [],
+        "level_up": [
+          {
+            "level": 1,
+            "move": "Entrainment"
+          }
+        ],
         "tm_hm": [],
         "tutor": [],
         "egg": []

@@ -3224,6 +3224,11 @@ static const struct LevelUpMove sFleinarLevelUpLearnset[] = {
     LEVEL_UP_END
 };
 
+static const struct LevelUpMove sDemetiscetLevelUpLearnset[] = {
+    LEVEL_UP_MOVE( 1, MOVE_ENTRAINMENT),
+    LEVEL_UP_END
+};
+
 static const struct LevelUpMove sRacedentLevelUpLearnset[] = {
     LEVEL_UP_MOVE( 1, MOVE_GROWL),
     LEVEL_UP_MOVE( 1, MOVE_SCRATCH),
