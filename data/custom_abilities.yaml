@@ -155,6 +155,12 @@ abilities:
     Scrappy-style immunity to Intimidate-like effects are not affected, and Contrary, Defiant, Competitive,
     and Guard Dog react as they would to any stat drop. Substitute does not block it.
   designer: Emil
+- id: hype-man
+  name: Hype man
+  description: On switch-in, raises an ally's Attack and Special Attack by one stage.
+  effect: On switch-in, raises an ally's Attack and Special Attack by one stage. If there is no ally,
+    nothing happens.
+  designer: Emil
 - id: leaf-mane
   name: Leaf Mane
   description: Raises the user’s Attack by one stage when harsh sunlight is active

@@ -649,34 +649,6 @@ SINGLE_BATTLE_TEST("Sigma dex: Snobbit can use its first move in battle")
     }
 }
 
-TEST("Sigma dex: Freezrick has the data from its species file")
-{
-    const struct SpeciesInfo *info = &gSpeciesInfo[SPECIES_FREEZRICK];
-    EXPECT_EQ(info->baseHP, 80);
-    EXPECT_EQ(info->baseAttack, 110);
-    EXPECT_EQ(info->baseDefense, 67);
-    EXPECT_EQ(info->baseSpeed, 81);
-    EXPECT_EQ(info->baseSpAttack, 15);
-    EXPECT_EQ(info->baseSpDefense, 67);
-    EXPECT_EQ(info->types[0], TYPE_ICE);
-    EXPECT_EQ(info->types[1], TYPE_ICE);
-    EXPECT_EQ(info->abilities[0], ABILITY_ICE_BODY);
-    EXPECT_EQ(info->levelUpLearnset[0].move, MOVE_FURY_SWIPES);
-    EXPECT_EQ(GetSpeciesName(SPECIES_FREEZRICK)[0], CHAR_F);
-}
-
-SINGLE_BATTLE_TEST("Sigma dex: Freezrick can use its first move in battle")
-{
-    GIVEN {
-        PLAYER(SPECIES_FREEZRICK) { Moves(MOVE_FURY_SWIPES); }
-        OPPONENT(SPECIES_WOBBUFFET);
-    } WHEN {
-        TURN { MOVE(player, MOVE_FURY_SWIPES); }
-    } SCENE {
-        ANIMATION(ANIM_TYPE_MOVE, MOVE_FURY_SWIPES, player);
-    }
-}
-
 TEST("Sigma dex: Bulbtle has the data from its species file")
 {
     const struct SpeciesInfo *info = &gSpeciesInfo[SPECIES_BULBTLE];

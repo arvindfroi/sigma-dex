@@ -7135,7 +7135,7 @@
       "weight_kg": 60,
       "body_color": "blue",
       "abilities": {
-        "primary": "Ice Body",
+        "primary": "Hypeman",
         "secondary": "Slush Rush",
         "hidden": "Oblivious"
       },
@@ -7265,6 +7265,7 @@
           "Toxic",
           "Hail",
           "Hidden Power",
+          "Taunt",
           "Ice Beam",
           "Blizzard",
           "Hyper Beam",
@@ -7286,6 +7287,7 @@
           "Giga Impact",
           "Stone Edge",
           "Avalanche",
+          "Swords Dance",
           "Rock Slide",
           "Sleep Talk",
           "Poison Jab",
@@ -7310,7 +7312,8 @@
           "Ice Punch",
           "Icicle Spear",
           "Icy Wind",
-          "Iron Head"
+          "Iron Head",
+          "Zen Headbutt"
         ],
         "egg": []
       },

@@ -1143,58 +1143,6 @@
         .levelUpLearnset = sSnobbitLevelUpLearnset,
         .teachableLearnset = sSnobbitTeachableLearnset,
         .eggMoveLearnset = sSnobbitEggMoveLearnset,
-        .evolutions = EVOLUTION({EVO_LEVEL, 28, SPECIES_FREEZRICK}),
-        FOOTPRINT(QuestionMark)
-    },
-
-    [SPECIES_FREEZRICK] =
-    {
-        .baseHP = 80,
-        .baseAttack = 110,
-        .baseDefense = 67,
-        .baseSpeed = 81,
-        .baseSpAttack = 15,
-        .baseSpDefense = 67,
-        .types = MON_TYPES(TYPE_ICE),
-        .catchRate = 60,
-        .expYield = 147,
-        .evYield_Attack = 2,
-        .genderRatio = PERCENT_FEMALE(50),
-        .eggCycles = 20,
-        .friendship = STANDARD_FRIENDSHIP,
-        .growthRate = GROWTH_MEDIUM_FAST,
-        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD),
-        .abilities = { ABILITY_ICE_BODY, ABILITY_SLUSH_RUSH, ABILITY_OBLIVIOUS },
-        .bodyColor = BODY_COLOR_BLUE,
-        .speciesName = _("Freezrick"),
-        .cryId = CRY_NONE,
-        .natDexNum = NATIONAL_DEX_FREEZRICK,
-        .categoryName = _("Ice Rabbit"),
-        .height = 9,
-        .weight = 600,
-        .description = COMPOUND_STRING(
-            "Freezrick evolved by gaining more ice\n"
-            "mass and perfecting control over its\n"
-            "frigid aura. Its hair bangs, made of\n"
-            "fine ice crystals, are so cold they\n"),
-        .pokemonScale = 256,
-        .pokemonOffset = 0,
-        .trainerScale = 256,
-        .trainerOffset = 0,
-        .frontPic = gMonFrontPic_CircledQuestionMark,
-        .frontPicSize = MON_COORDS_SIZE(64, 64),
-        .frontPicYOffset = 0,
-        .frontAnimFrames = sAnims_SingleFramePlaceHolder,
-        .backPic = gMonBackPic_CircledQuestionMark,
-        .backPicSize = MON_COORDS_SIZE(64, 64),
-        .backPicYOffset = 7,
-        .backAnimId = BACK_ANIM_NONE,
-        .palette = gMonPalette_CircledQuestionMark,
-        .shinyPalette = gMonShinyPalette_CircledQuestionMark,
-        .iconSprite = gMonIcon_QuestionMark,
-        .iconPalIndex = 0,
-        .levelUpLearnset = sFreezrickLevelUpLearnset,
-        .teachableLearnset = sFreezrickTeachableLearnset,
         FOOTPRINT(QuestionMark)
     },
 
