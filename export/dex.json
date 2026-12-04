@@ -19946,10 +19946,6 @@
       "learnset": {
         "level_up": [
           {
-            "level": 0,
-            "move": "Armor Cannon"
-          },
-          {
             "level": 1,
             "move": "Stealth Rock"
           },
@@ -20066,7 +20062,7 @@
             "move": "Meteor Beam"
           },
           {
-            "level": 61,
+            "level": 63,
             "move": "Belch"
           }
         ],

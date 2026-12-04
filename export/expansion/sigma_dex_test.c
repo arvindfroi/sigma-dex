@@ -1697,19 +1697,19 @@ TEST("Sigma dex: Blylem has the data from its species file")
     EXPECT_EQ(info->types[0], TYPE_ROCK);
     EXPECT_EQ(info->types[1], TYPE_POISON);
     EXPECT_EQ(info->abilities[0], ABILITY_STURDY);
-    EXPECT_EQ(info->levelUpLearnset[0].move, MOVE_ARMOR_CANNON);
+    EXPECT_EQ(info->levelUpLearnset[0].move, MOVE_STEALTH_ROCK);
     EXPECT_EQ(GetSpeciesName(SPECIES_BLYLEM)[0], CHAR_B);
 }
 
 SINGLE_BATTLE_TEST("Sigma dex: Blylem can use its first move in battle")
 {
     GIVEN {
-        PLAYER(SPECIES_BLYLEM) { Moves(MOVE_ARMOR_CANNON); }
+        PLAYER(SPECIES_BLYLEM) { Moves(MOVE_STEALTH_ROCK); }
         OPPONENT(SPECIES_WOBBUFFET);
     } WHEN {
-        TURN { MOVE(player, MOVE_ARMOR_CANNON); }
+        TURN { MOVE(player, MOVE_STEALTH_ROCK); }
     } SCENE {
-        ANIMATION(ANIM_TYPE_MOVE, MOVE_ARMOR_CANNON, player);
+        ANIMATION(ANIM_TYPE_MOVE, MOVE_STEALTH_ROCK, player);
     }
 }
 

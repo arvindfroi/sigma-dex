@@ -66,7 +66,6 @@ forms: []
 learnset:
   # e.g. [{level: 1, move: Tackle}, {level: 7, move: Vine Whip}]; level 0 = learned when evolving into this Pokemon
   level_up:
-    - {level: 0, move: Armor Cannon}
     - {level: 1, move: Stealth Rock}
     - {level: 1, move: Harden}
     - {level: 1, move: Rock Throw}
@@ -96,7 +95,7 @@ learnset:
     - {level: 54, move: Stone Edge}
     - {level: 55, move: Sludge Wave}
     - {level: 60, move: Meteor Beam}
-    - {level: 61, move: Belch}
+    - {level: 63, move: Belch}
   # e.g. [Cut, Solar Beam] - only the game's TMs and HMs
   tm_hm: [Toxic, Hidden Power, Sunny Day, Hyper Beam, Protect, Rain Dance, Frustration,
           Earthquake, Return, Dig, Shadow Ball, Double Team, Sludge Bomb, Sandstorm,

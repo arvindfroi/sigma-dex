@@ -1577,7 +1577,6 @@ static const struct LevelUpMove sLeadleakLevelUpLearnset[] = {
 };
 
 static const struct LevelUpMove sBlylemLevelUpLearnset[] = {
-    LEVEL_UP_MOVE( 0, MOVE_ARMOR_CANNON),
     LEVEL_UP_MOVE( 1, MOVE_STEALTH_ROCK),
     LEVEL_UP_MOVE( 1, MOVE_HARDEN),
     LEVEL_UP_MOVE( 1, MOVE_ROCK_THROW),
@@ -1607,7 +1606,7 @@ static const struct LevelUpMove sBlylemLevelUpLearnset[] = {
     LEVEL_UP_MOVE(54, MOVE_STONE_EDGE),
     LEVEL_UP_MOVE(55, MOVE_SLUDGE_WAVE),
     LEVEL_UP_MOVE(60, MOVE_METEOR_BEAM),
-    LEVEL_UP_MOVE(61, MOVE_BELCH),
+    LEVEL_UP_MOVE(63, MOVE_BELCH),
     LEVEL_UP_END
 };
 
