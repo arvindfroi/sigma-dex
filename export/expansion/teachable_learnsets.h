@@ -7038,15 +7038,19 @@ static const u16 sBergflabbTeachableLearnset[] = {
 
 static const u16 sSabertannTeachableLearnset[] = {
     MOVE_WATER_PULSE,
+    MOVE_ROAR,
     MOVE_TOXIC,
+    MOVE_BULK_UP,
     MOVE_HIDDEN_POWER,
     MOVE_SUNNY_DAY,
     MOVE_TAUNT,
+    MOVE_ICE_BEAM,
     MOVE_HYPER_BEAM,
     MOVE_PROTECT,
     MOVE_RAIN_DANCE,
     MOVE_FRUSTRATION,
     MOVE_RETURN,
+    MOVE_SHADOW_BALL,
     MOVE_BRICK_BREAK,
     MOVE_DOUBLE_TEAM,
     MOVE_ROCK_TOMB,
@@ -7066,6 +7070,7 @@ static const u16 sSabertannTeachableLearnset[] = {
     MOVE_SUBSTITUTE,
     MOVE_FOUL_PLAY,
     MOVE_PLAY_ROUGH,
+    MOVE_PSYCHIC_FANGS,
     MOVE_LIQUIDATION,
     MOVE_BODY_PRESS,
     MOVE_FLIP_TURN,
@@ -7077,6 +7082,8 @@ static const u16 sSabertannTeachableLearnset[] = {
     MOVE_SNARL,
     MOVE_ZEN_HEADBUTT,
     MOVE_ICE_FANG,
+    MOVE_THUNDER_FANG,
+    MOVE_FIRE_FANG,
     MOVE_UNAVAILABLE,
 };
 

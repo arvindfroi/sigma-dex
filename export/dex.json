@@ -51658,7 +51658,11 @@
             "move": "Crunch"
           },
           {
-            "level": 45,
+            "level": 44,
+            "move": "Shore Up"
+          },
+          {
+            "level": 46,
             "move": "Night Slash"
           },
           {
@@ -51674,7 +51678,7 @@
             "move": "Sucker Punch"
           },
           {
-            "level": 56,
+            "level": 58,
             "move": "Swords Dance"
           },
           {
@@ -51684,19 +51688,31 @@
           {
             "level": 62,
             "move": "Ice Spinner"
+          },
+          {
+            "level": 67,
+            "move": "Wave Crash"
+          },
+          {
+            "level": 70,
+            "move": "Fishious Rend"
           }
         ],
         "tm_hm": [
           "Water Pulse",
+          "Roar",
           "Toxic",
+          "Bulk Up",
           "Hidden Power",
           "Sunny Day",
           "Taunt",
+          "Ice Beam",
           "Hyper Beam",
           "Protect",
           "Rain Dance",
           "Frustration",
           "Return",
+          "Shadow Ball",
           "Brick Break",
           "Double Team",
           "Rock Tomb",
@@ -51716,6 +51732,7 @@
           "Substitute",
           "Foul Play",
           "Play Rough",
+          "Psychic Fangs",
           "Liquidation",
           "Body Press",
           "Flip Turn",
@@ -51728,7 +51745,9 @@
           "Body Slam",
           "Snarl",
           "Zen Headbutt",
-          "Ice Fang"
+          "Ice Fang",
+          "Thunder Fang",
+          "Fire Fang"
         ],
         "egg": []
       },

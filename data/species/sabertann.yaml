@@ -83,21 +83,25 @@ learnset:
     - {level: 40, move: Throat Chop}
     - {level: 41, move: Aqua Tail}
     - {level: 42, move: Crunch}
-    - {level: 45, move: Night Slash}
+    - {level: 44, move: Shore Up}
+    - {level: 46, move: Night Slash}
     - {level: 49, move: Jaw Lock}
     - {level: 54, move: Thrash}
     - {level: 55, move: Sucker Punch}
-    - {level: 56, move: Swords Dance}
+    - {level: 58, move: Swords Dance}
     - {level: 60, move: Foul Play}
     - {level: 62, move: Ice Spinner}
+    - {level: 67, move: Wave Crash}
+    - {level: 70, move: Fishious Rend}
   # e.g. [Cut, Solar Beam] - only the game's TMs and HMs
-  tm_hm: [Water Pulse, Toxic, Hidden Power, Sunny Day, Taunt, Hyper Beam, Protect,
-          Rain Dance, Frustration, Return, Brick Break, Double Team, Rock Tomb, Facade,
-          Secret Power, Rest, Thief, Fling, Endure, Payback, Giga Impact, Swords Dance,
-          Dark Pulse, Rock Slide, Sleep Talk, Swagger, Substitute, Foul Play, Play Rough,
-          Liquidation, Body Press, Flip Turn, Surf, Whirlpool, Waterfall]
+  tm_hm: [Water Pulse, Roar, Toxic, Bulk Up, Hidden Power, Sunny Day, Taunt, Ice Beam,
+          Hyper Beam, Protect, Rain Dance, Frustration, Return, Shadow Ball, Brick Break,
+          Double Team, Rock Tomb, Facade, Secret Power, Rest, Thief, Fling, Endure, Payback,
+          Giga Impact, Swords Dance, Dark Pulse, Rock Slide, Sleep Talk, Swagger,
+          Substitute, Foul Play, Play Rough, Psychic Fangs, Liquidation, Body Press,
+          Flip Turn, Surf, Whirlpool, Waterfall]
   # moves a move tutor can teach it
-  tutor: [Aqua Tail, Body Slam, Snarl, Zen Headbutt, Ice Fang]
+  tutor: [Aqua Tail, Body Slam, Snarl, Zen Headbutt, Ice Fang, Thunder Fang, Fire Fang]
   egg: []                # only needed for the first stage of an evolution line
 
 # --- Where it is found ---

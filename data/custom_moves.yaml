@@ -55,7 +55,7 @@ moves:
   name: Gravirel’s Curse
   type: Ghost
   category: special
-  power: 90
+  power: 100
   accuracy: 100
   pp: 10
   target: one opponent
@@ -102,10 +102,11 @@ moves:
   name: Hiv og Hoi
   type: Dark
   category: physical
-  power: 70
+  power: 100
   accuracy: 100
   pp: 5
   target: one opponent
+  contact: true
   effect: 'Dersom Sabeltann ikke holder en item, stjeler han motstanderens item.
 
     Dersom Sabeltann allerede holder en item, bytter han item med motstanderen. Han ender dermed alltid
