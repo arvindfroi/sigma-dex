@@ -19,7 +19,7 @@ body_color: black        # red blue yellow green black brown purple gray white p
 abilities:
   primary: Strong Jaw
   secondary: Intimidate  # optional
-  hidden: Pressure       # optional
+  hidden: Moxie          # optional
 
 base_stats:              # each 1-255
   hp: 95

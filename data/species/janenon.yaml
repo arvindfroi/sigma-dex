@@ -88,13 +88,14 @@ learnset:
     - {level: 40, move: Recover}
     - {level: 45, move: Moonblast}
     - {level: 48, move: Aura Sphere}
+    - {level: 52, move: Fleur Cannon}
   # e.g. [Cut, Solar Beam] - only the game's TMs and HMs
   tm_hm: [Calm Mind, Toxic, Hidden Power, Sunny Day, Taunt, Hyper Beam, Light Screen,
-          Protect, Rain Dance, Safeguard, Frustration, Return, Psychic, Shadow Ball,
-          Double Team, Reflect, Facade, Secret Power, Rest, Attract, Thief, Energy Ball,
-          Fling, Endure, Payback, Giga Impact, Psych Up, Dark Pulse, Sleep Talk, Swagger,
-          Substitute, Trick Room, Psyshock, Foul Play, Draining Kiss, Misty Terrain,
-          Play Rough, Solar Beam, Flash Cannon]
+          Protect, Rain Dance, Safeguard, Frustration, Solar Beam, Return, Psychic,
+          Shadow Ball, Double Team, Reflect, Facade, Secret Power, Rest, Attract, Thief,
+          Energy Ball, Fling, Endure, Payback, Giga Impact, Psych Up, Dark Pulse,
+          Sleep Talk, Swagger, Substitute, Flash Cannon, Trick Room, Psyshock, Foul Play,
+          Draining Kiss, Misty Terrain, Play Rough]
   # moves a move tutor can teach it
   tutor: [Body Slam, Charm, Dazzling Gleam, Nasty Plot, Snarl, Hyper Voice, Curse]
   egg: []                # only needed for the first stage of an evolution line

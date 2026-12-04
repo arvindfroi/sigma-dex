@@ -3386,7 +3386,7 @@
       "abilities": {
         "primary": "Strong Jaw",
         "secondary": "Intimidate",
-        "hidden": "Pressure"
+        "hidden": "Moxie"
       },
       "base_stats": {
         "hp": 95,
@@ -17956,6 +17956,10 @@
           {
             "level": 48,
             "move": "Aura Sphere"
+          },
+          {
+            "level": 52,
+            "move": "Fleur Cannon"
           }
         ],
         "tm_hm": [
@@ -17970,6 +17974,7 @@
           "Rain Dance",
           "Safeguard",
           "Frustration",
+          "Solar Beam",
           "Return",
           "Psychic",
           "Shadow Ball",
@@ -17990,14 +17995,13 @@
           "Sleep Talk",
           "Swagger",
           "Substitute",
+          "Flash Cannon",
           "Trick Room",
           "Psyshock",
           "Foul Play",
           "Draining Kiss",
           "Misty Terrain",
-          "Play Rough",
-          "Solar Beam",
-          "Flash Cannon"
+          "Play Rough"
         ],
         "tutor": [
           "Body Slam",

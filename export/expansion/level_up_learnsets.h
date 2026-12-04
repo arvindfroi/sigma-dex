@@ -1427,6 +1427,7 @@ static const struct LevelUpMove sJanenonLevelUpLearnset[] = {
     LEVEL_UP_MOVE(40, MOVE_RECOVER),
     LEVEL_UP_MOVE(45, MOVE_MOONBLAST),
     LEVEL_UP_MOVE(48, MOVE_AURA_SPHERE),
+    LEVEL_UP_MOVE(52, MOVE_FLEUR_CANNON),
     LEVEL_UP_END
 };
 
