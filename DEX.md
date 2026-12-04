@@ -190,7 +190,7 @@ What is still missing for each one: [TODO.md](TODO.md)
 | 179 | [Leorime](data/species/leorime.yaml) | Ice / Water | Arctic Swimmer, Oblivious, Thick Fat (H) | 450 | Leothrax (Lv 42) | 66% |
 | 180 | [Leothrax](data/species/leothrax.yaml) | Ice / Dragon | Arctic Swimmer, Marvel Scale, Thick Fat (H) | 530 |  | 66% |
 | 181 | [Big musi](data/species/big-musi.yaml) | Fighting | Fluffy, Heckler, Soundproof (H) | 545 |  | 62% |
-| 182 | [Turtling](data/species/ghurtling.yaml) | Normal / Poison | Egg Armor, Run Away (H) | 230 | Ghurtle (Lv 30), Ghortoise (Lv 30) | 66% |
+| 182 | [Turtling](data/species/ghurtling.yaml) | Normal / Poison | Egg Armor, Run Away (H) | 245 | Ghurtle (Lv 30), Ghortoise (Lv 30) | 66% |
 | 183 | [Ghurtle](data/species/ghurtle.yaml) | Ghost / Poison | Anger Shell, Dry Skin (H) | 480 |  | 59% |
 | 184 | [Ghortoise](data/species/ghortoise.yaml) | Ghost / Poison | Anger Shell, Sand Rush (H) | 480 |  | 59% |
 | 185 | [Clut](data/species/clut.yaml) | Ground / Poison | Roll, Lick, Herald of the Apocalypse (H) | 209 |  | 72% |
