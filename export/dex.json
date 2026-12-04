@@ -8535,6 +8535,14 @@
           },
           {
             "level": 64,
+            "move": "Bitter Malice"
+          },
+          {
+            "level": 67,
+            "move": "Electro Shot"
+          },
+          {
+            "level": 70,
             "move": "Zap Cannon"
           }
         ],

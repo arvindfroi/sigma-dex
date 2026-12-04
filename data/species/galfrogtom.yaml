@@ -93,7 +93,9 @@ learnset:
     - {level: 51, move: Hydro Pump}
     - {level: 55, move: Thunder}
     - {level: 60, move: Electric Terrain}
-    - {level: 64, move: Zap Cannon}
+    - {level: 64, move: Bitter Malice}
+    - {level: 67, move: Electro Shot}
+    - {level: 70, move: Zap Cannon}
   # e.g. [Cut, Solar Beam] - only the game's TMs and HMs
   tm_hm: [Water Pulse, Toxic, Hail, Hidden Power, Sunny Day, Taunt, Ice Beam, Blizzard,
           Hyper Beam, Light Screen, Protect, Rain Dance, Frustration, Thunderbolt, Thunder,
