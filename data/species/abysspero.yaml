@@ -87,8 +87,11 @@ learnset:
     - {level: 37, move: Payback}
     - {level: 38, move: Screech}
     - {level: 42, move: Nasty Plot}
+    - {level: 45, move: Dragon Pulse}
     - {level: 48, move: Shadow Ball}
     - {level: 53, move: Power Gem}
+    - {level: 56, move: Clangorous Soul}
+    - {level: 60, move: Draco Meteor}
     - {level: 66, move: Curse}
   # e.g. [Cut, Solar Beam] - only the game's TMs and HMs
   tm_hm: [Dragon Claw, Calm Mind, Toxic, Hidden Power, Sunny Day, Taunt, Hyper Beam,
@@ -96,8 +99,8 @@ learnset:
           Psychic, Shadow Ball, Double Team, Flamethrower, Fire Blast, Torment, Facade,
           Secret Power, Rest, Attract, Thief, Skill Swap, Snatch, Focus Blast, Energy Ball,
           Endure, Dragon Pulse, Will-O-Wisp, Embargo, Shadow Claw, Payback, Giga Impact,
-          Flash, Psych Up, Captivate, Dark Pulse, Sleep Talk, Natural Gift, Swagger, U-turn,
-          Substitute, Trick Room, Foul Play]
+          Flash, Psych Up, Captivate, Dark Pulse, Sleep Talk, Natural Gift, Dream Eater,
+          Swagger, U-turn, Substitute, Trick Room, Foul Play, Mystical Fire]
   # moves a move tutor can teach it
   tutor: [Body Slam, Curse, Draco Meteor, Nasty Plot, Outrage, Poltergeist, Dazzling Gleam,
           Icy Wind, Magical Leaf, Dragon Dance]

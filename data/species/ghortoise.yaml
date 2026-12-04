@@ -95,13 +95,14 @@ learnset:
     - {level: 49, move: Double-Edge}
     - {level: 52, move: Amnesia}
     - {level: 53, move: Tri Attack}
-    - {level: 64, move: Gunk Shot}
+    - {level: 56, move: Poltergeist}
+    - {level: 60, move: Gunk Shot}
   # e.g. [Cut, Solar Beam] - only the game's TMs and HMs
-  tm_hm: [Toxic, Hidden Power, Sunny Day, Hyper Beam, Protect, Rain Dance, Frustration,
-          Return, Shadow Ball, Double Team, Sludge Bomb, Facade, Secret Power, Rest,
-          Attract, Thief, Endure, Will-O-Wisp, Shadow Claw, Giga Impact, Sleep Talk,
-          Poison Jab, Swagger, Substitute, Venoshock, Bulldoze, Giga Drain, Solar Beam,
-          Iron Tail, Dig, Captivate, Natural Gift, Acid Spray, Sandstorm]
+  tm_hm: [Toxic, Hidden Power, Sunny Day, Hyper Beam, Protect, Rain Dance, Giga Drain,
+          Frustration, Solar Beam, Iron Tail, Return, Dig, Shadow Ball, Double Team,
+          Sludge Bomb, Sandstorm, Facade, Secret Power, Rest, Attract, Thief, Endure,
+          Will-O-Wisp, Shadow Claw, Giga Impact, Captivate, Sleep Talk, Natural Gift,
+          Poison Jab, Swagger, Substitute, Venoshock, Acid Spray, Bulldoze]
   # moves a move tutor can teach it
   tutor: [Body Slam, Curse, Poltergeist, Endeavor, Hyper Voice, Seed Bomb]
   egg: []                # only needed for the first stage of an evolution line

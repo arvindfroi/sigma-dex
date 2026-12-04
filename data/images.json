@@ -12633,5 +12633,61 @@
     "file": "assets/concept-art/fleinmuch/7543.png",
     "caption": "[ds-back2] sprite #1368",
     "editor": "Arvind"
+  },
+  {
+    "id": 7544,
+    "species": "ghortoise",
+    "file": "assets/concept-art/ghortoise/7544.png",
+    "caption": "[ds-front] sprite #1369",
+    "editor": "Emil"
+  },
+  {
+    "id": 7545,
+    "species": "ghortoise",
+    "file": "assets/concept-art/ghortoise/7545.png",
+    "caption": "[ds-back] sprite #1369",
+    "editor": "Emil"
+  },
+  {
+    "id": 7546,
+    "species": "ghortoise",
+    "file": "assets/concept-art/ghortoise/7546.png",
+    "caption": "[ds-icon] sprite #1369",
+    "editor": "Emil"
+  },
+  {
+    "id": 7547,
+    "species": "ghortoise",
+    "file": "assets/concept-art/ghortoise/7547.png",
+    "caption": "[ds-follower] sprite #1369",
+    "editor": "Emil"
+  },
+  {
+    "id": 7548,
+    "species": "ghurtle",
+    "file": "assets/concept-art/ghurtle/7548.png",
+    "caption": "[ds-front] sprite #1370",
+    "editor": "Emil"
+  },
+  {
+    "id": 7549,
+    "species": "ghurtle",
+    "file": "assets/concept-art/ghurtle/7549.png",
+    "caption": "[ds-back] sprite #1370",
+    "editor": "Emil"
+  },
+  {
+    "id": 7550,
+    "species": "ghurtle",
+    "file": "assets/concept-art/ghurtle/7550.png",
+    "caption": "[ds-icon] sprite #1370",
+    "editor": "Emil"
+  },
+  {
+    "id": 7551,
+    "species": "ghurtle",
+    "file": "assets/concept-art/ghurtle/7551.png",
+    "caption": "[ds-follower] sprite #1370",
+    "editor": "Emil"
   }
 ]

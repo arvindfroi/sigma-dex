@@ -39448,12 +39448,24 @@
             "move": "Nasty Plot"
           },
           {
+            "level": 45,
+            "move": "Dragon Pulse"
+          },
+          {
             "level": 48,
             "move": "Shadow Ball"
           },
           {
             "level": 53,
             "move": "Power Gem"
+          },
+          {
+            "level": 56,
+            "move": "Clangorous Soul"
+          },
+          {
+            "level": 60,
+            "move": "Draco Meteor"
           },
           {
             "level": 66,
@@ -39503,11 +39515,13 @@
           "Dark Pulse",
           "Sleep Talk",
           "Natural Gift",
+          "Dream Eater",
           "Swagger",
           "U-turn",
           "Substitute",
           "Trick Room",
-          "Foul Play"
+          "Foul Play",
+          "Mystical Fire"
         ],
         "tutor": [
           "Body Slam",
@@ -45205,8 +45219,8 @@
             "move": "Shadow Ball"
           },
           {
-            "level": 49,
-            "move": "Double-Edge"
+            "level": 50,
+            "move": "Surf"
           },
           {
             "level": 53,
@@ -45220,8 +45234,12 @@
           "Hyper Beam",
           "Protect",
           "Rain Dance",
+          "Giga Drain",
           "Frustration",
+          "Solar Beam",
+          "Iron Tail",
           "Return",
+          "Dig",
           "Psychic",
           "Shadow Ball",
           "Double Team",
@@ -45230,6 +45248,7 @@
           "Secret Power",
           "Rest",
           "Attract",
+          "Thief",
           "Endure",
           "Will-O-Wisp",
           "Giga Impact",
@@ -45237,17 +45256,16 @@
           "Dark Pulse",
           "Sleep Talk",
           "Natural Gift",
+          "Poison Jab",
           "Swagger",
           "Substitute",
+          "Trick Room",
           "Venoshock",
           "Acid Spray",
-          "Giga Drain",
-          "Solar Beam",
-          "Iron Tail",
-          "Dig",
-          "Thief",
-          "Poison Jab",
-          "Trick Room"
+          "Flip Turn",
+          "Surf",
+          "Whirlpool",
+          "Waterfall"
         ],
         "tutor": [
           "Body Slam",
@@ -45486,7 +45504,11 @@
             "move": "Tri Attack"
           },
           {
-            "level": 64,
+            "level": 56,
+            "move": "Poltergeist"
+          },
+          {
+            "level": 60,
             "move": "Gunk Shot"
           }
         ],
@@ -45497,11 +45519,16 @@
           "Hyper Beam",
           "Protect",
           "Rain Dance",
+          "Giga Drain",
           "Frustration",
+          "Solar Beam",
+          "Iron Tail",
           "Return",
+          "Dig",
           "Shadow Ball",
           "Double Team",
           "Sludge Bomb",
+          "Sandstorm",
           "Facade",
           "Secret Power",
           "Rest",
@@ -45511,20 +45538,15 @@
           "Will-O-Wisp",
           "Shadow Claw",
           "Giga Impact",
+          "Captivate",
           "Sleep Talk",
+          "Natural Gift",
           "Poison Jab",
           "Swagger",
           "Substitute",
           "Venoshock",
-          "Bulldoze",
-          "Giga Drain",
-          "Solar Beam",
-          "Iron Tail",
-          "Dig",
-          "Captivate",
-          "Natural Gift",
           "Acid Spray",
-          "Sandstorm"
+          "Bulldoze"
         ],
         "tutor": [
           "Body Slam",
