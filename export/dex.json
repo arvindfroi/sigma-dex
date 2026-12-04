@@ -10063,10 +10063,14 @@
           },
           {
             "level": 44,
-            "move": "Toxic Love"
+            "move": "Take Heart"
           },
           {
             "level": 46,
+            "move": "Toxic Love"
+          },
+          {
+            "level": 48,
             "move": "Moonblast"
           },
           {
@@ -20845,11 +20849,15 @@
             "move": "Tidy Up"
           },
           {
-            "level": 39,
+            "level": 38,
+            "move": "Take Heart"
+          },
+          {
+            "level": 40,
             "move": "Moonblast"
           },
           {
-            "level": 42,
+            "level": 43,
             "move": "Sweet Scent"
           },
           {

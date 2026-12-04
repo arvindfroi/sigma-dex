@@ -84,8 +84,9 @@ learnset:
     - {level: 31, move: Flirty Punch}
     - {level: 33, move: Hyper Voice}
     - {level: 35, move: Tidy Up}
-    - {level: 39, move: Moonblast}
-    - {level: 42, move: Sweet Scent}
+    - {level: 38, move: Take Heart}
+    - {level: 40, move: Moonblast}
+    - {level: 43, move: Sweet Scent}
     - {level: 45, move: Petal Dance}
     - {level: 48, move: Relic Song}
     - {level: 52, move: Perish Song}

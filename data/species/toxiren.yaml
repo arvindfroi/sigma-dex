@@ -94,8 +94,9 @@ learnset:
     - {level: 37, move: Play Rough}
     - {level: 39, move: Dazzling Gleam}
     - {level: 42, move: Recover}
-    - {level: 44, move: Toxic Love}
-    - {level: 46, move: Moonblast}
+    - {level: 44, move: Take Heart}
+    - {level: 46, move: Toxic Love}
+    - {level: 48, move: Moonblast}
     - {level: 50, move: Sludge Wave}
     - {level: 55, move: Belch}
   # e.g. [Cut, Solar Beam] - only the game's TMs and HMs
