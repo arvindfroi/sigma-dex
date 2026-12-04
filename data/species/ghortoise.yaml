@@ -66,7 +66,7 @@ forms: []
 learnset:
   # e.g. [{level: 1, move: Tackle}, {level: 7, move: Vine Whip}]; level 0 = learned when evolving into this Pokemon
   level_up:
-    - {level: 0, move: Shadow Sneak}
+    - {level: 0, move: Land's Wrath}
     - {level: 1, move: Astonish}
     - {level: 1, move: Growl}
     - {level: 1, move: Poison Sting}
@@ -83,6 +83,7 @@ learnset:
     - {level: 28, move: Crunch}
     - {level: 28, move: Shadow Claw}
     - {level: 29, move: Toxic}
+    - {level: 32, move: Shadow Sneak}
     - {level: 34, move: Poison Jab}
     - {level: 35, move: Iron Defense}
     - {level: 35, move: Sludge Bomb}
@@ -99,10 +100,12 @@ learnset:
     - {level: 60, move: Gunk Shot}
   # e.g. [Cut, Solar Beam] - only the game's TMs and HMs
   tm_hm: [Toxic, Hidden Power, Sunny Day, Hyper Beam, Protect, Rain Dance, Giga Drain,
-          Frustration, Solar Beam, Iron Tail, Return, Dig, Shadow Ball, Double Team,
-          Sludge Bomb, Sandstorm, Facade, Secret Power, Rest, Attract, Thief, Endure,
-          Will-O-Wisp, Shadow Claw, Giga Impact, Captivate, Sleep Talk, Natural Gift,
-          Poison Jab, Swagger, Substitute, Venoshock, Acid Spray, Bulldoze]
+          Frustration, Solar Beam, Iron Tail, Earthquake, Return, Dig, Shadow Ball,
+          Double Team, Sludge Bomb, Sandstorm, Rock Tomb, Facade, Secret Power, Rest,
+          Attract, Thief, Endure, Will-O-Wisp, Shadow Claw, Giga Impact, Stone Edge,
+          Stealth Rock, Captivate, Rock Slide, Sleep Talk, Natural Gift, Poison Jab,
+          Swagger, Substitute, Venoshock, Acid Spray, Bulldoze, High Horsepower, Body Press,
+          Rock Climb]
   # moves a move tutor can teach it
   tutor: [Body Slam, Curse, Poltergeist, Endeavor, Hyper Voice, Seed Bomb]
   egg: []                # only needed for the first stage of an evolution line

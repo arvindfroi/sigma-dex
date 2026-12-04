@@ -66,6 +66,7 @@ forms: []
 learnset:
   # e.g. [{level: 1, move: Tackle}, {level: 7, move: Vine Whip}]; level 0 = learned when evolving into this Pokemon
   level_up:
+    - {level: 0, move: Surf}
     - {level: 1, move: Aromatic Mist}
     - {level: 1, move: Hex}
     - {level: 1, move: Mega Drain}
@@ -96,13 +97,14 @@ learnset:
     - {level: 43, move: Body Slam}
     - {level: 44, move: Curse}
     - {level: 48, move: Shadow Ball}
-    - {level: 50, move: Surf}
-    - {level: 53, move: Tri Attack}
+    - {level: 52, move: Tri Attack}
+    - {level: 56, move: Sludge Wave}
+    - {level: 60, move: Bitter Malice}
   # e.g. [Cut, Solar Beam] - only the game's TMs and HMs
-  tm_hm: [Toxic, Hidden Power, Sunny Day, Hyper Beam, Protect, Rain Dance, Giga Drain,
-          Frustration, Solar Beam, Iron Tail, Return, Dig, Psychic, Shadow Ball,
-          Double Team, Sludge Bomb, Facade, Secret Power, Rest, Attract, Thief, Endure,
-          Will-O-Wisp, Giga Impact, Captivate, Dark Pulse, Sleep Talk, Natural Gift,
+  tm_hm: [Toxic, Hidden Power, Sunny Day, Ice Beam, Blizzard, Hyper Beam, Protect,
+          Rain Dance, Giga Drain, Frustration, Solar Beam, Iron Tail, Return, Dig, Psychic,
+          Shadow Ball, Double Team, Sludge Bomb, Facade, Secret Power, Rest, Attract, Thief,
+          Endure, Will-O-Wisp, Giga Impact, Captivate, Dark Pulse, Sleep Talk, Natural Gift,
           Poison Jab, Swagger, Substitute, Trick Room, Venoshock, Acid Spray, Flip Turn,
           Surf, Whirlpool, Waterfall]
   # moves a move tutor can teach it

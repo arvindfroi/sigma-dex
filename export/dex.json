@@ -45099,6 +45099,10 @@
       "learnset": {
         "level_up": [
           {
+            "level": 0,
+            "move": "Surf"
+          },
+          {
             "level": 1,
             "move": "Aromatic Mist"
           },
@@ -45219,18 +45223,24 @@
             "move": "Shadow Ball"
           },
           {
-            "level": 50,
-            "move": "Surf"
+            "level": 52,
+            "move": "Tri Attack"
           },
           {
-            "level": 53,
-            "move": "Tri Attack"
+            "level": 56,
+            "move": "Sludge Wave"
+          },
+          {
+            "level": 60,
+            "move": "Bitter Malice"
           }
         ],
         "tm_hm": [
           "Toxic",
           "Hidden Power",
           "Sunny Day",
+          "Ice Beam",
+          "Blizzard",
           "Hyper Beam",
           "Protect",
           "Rain Dance",
@@ -45389,7 +45399,7 @@
         "level_up": [
           {
             "level": 0,
-            "move": "Shadow Sneak"
+            "move": "Land's Wrath"
           },
           {
             "level": 1,
@@ -45454,6 +45464,10 @@
           {
             "level": 29,
             "move": "Toxic"
+          },
+          {
+            "level": 32,
+            "move": "Shadow Sneak"
           },
           {
             "level": 34,
@@ -45523,12 +45537,14 @@
           "Frustration",
           "Solar Beam",
           "Iron Tail",
+          "Earthquake",
           "Return",
           "Dig",
           "Shadow Ball",
           "Double Team",
           "Sludge Bomb",
           "Sandstorm",
+          "Rock Tomb",
           "Facade",
           "Secret Power",
           "Rest",
@@ -45538,7 +45554,10 @@
           "Will-O-Wisp",
           "Shadow Claw",
           "Giga Impact",
+          "Stone Edge",
+          "Stealth Rock",
           "Captivate",
+          "Rock Slide",
           "Sleep Talk",
           "Natural Gift",
           "Poison Jab",
@@ -45546,7 +45565,10 @@
           "Substitute",
           "Venoshock",
           "Acid Spray",
-          "Bulldoze"
+          "Bulldoze",
+          "High Horsepower",
+          "Body Press",
+          "Rock Climb"
         ],
         "tutor": [
           "Body Slam",
