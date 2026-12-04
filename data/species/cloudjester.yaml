@@ -88,16 +88,18 @@ learnset:
     - {level: 40, move: Dazzling Gleam}
     - {level: 42, move: Sweet Scent}
     - {level: 50, move: Hurricane}
+    - {level: 56, move: Springtide Storm}
   # e.g. [Cut, Solar Beam] - only the game's TMs and HMs
   tm_hm: [Calm Mind, Toxic, Hidden Power, Sunny Day, Taunt, Hyper Beam, Light Screen,
           Protect, Rain Dance, Safeguard, Frustration, Solar Beam, Return, Psychic,
           Shadow Ball, Double Team, Reflect, Aerial Ace, Facade, Secret Power, Rest,
           Attract, Thief, Steel Wing, Roost, Focus Blast, Energy Ball, Endure, Giga Impact,
           Flash, Thunder Wave, Psych Up, Captivate, Sleep Talk, Natural Gift, Grass Knot,
-          Swagger, U-turn, Substitute, Draining Kiss, Play Rough, Fly]
+          Swagger, U-turn, Substitute, Trick Room, Draining Kiss, Misty Terrain, Play Rough,
+          Fly]
   # moves a move tutor can teach it
   tutor: [Air Slash, Charm, Dazzling Gleam, Heat Wave, Hurricane, Sky Attack, Fake Out,
-          Endeavor]
+          Endeavor, Baton Pass]
   egg: [Defog]           # only needed for the first stage of an evolution line
 
 # --- Where it is found ---
