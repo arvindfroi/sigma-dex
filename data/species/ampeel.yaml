@@ -93,10 +93,12 @@ learnset:
     - {level: 42, move: Volt Switch}
     - {level: 45, move: Coil}
     - {level: 47, move: Wild Charge}
-    - {level: 52, move: Thunder}
-    - {level: 56, move: Hydro Pump}
+    - {level: 50, move: Zing Zap}
+    - {level: 53, move: Hydro Pump}
+    - {level: 56, move: Thunder}
     - {level: 60, move: Supercell Slam}
     - {level: 64, move: Wave Crash}
+    - {level: 67, move: Electro Shot}
   # e.g. [Cut, Solar Beam] - only the game's TMs and HMs
   tm_hm: [Water Pulse, Toxic, Hail, Hidden Power, Taunt, Ice Beam, Blizzard, Hyper Beam,
           Light Screen, Protect, Rain Dance, Frustration, Thunderbolt, Thunder, Return,
