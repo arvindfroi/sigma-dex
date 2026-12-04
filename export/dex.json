@@ -35206,6 +35206,10 @@
             "move": "Trick"
           },
           {
+            "level": 29,
+            "move": "Switcheroo"
+          },
+          {
             "level": 32,
             "move": "Agility"
           },
@@ -38328,12 +38332,16 @@
             "move": "Sludge Wave"
           },
           {
-            "level": 54,
+            "level": 53,
             "move": "Gunk Shot"
           },
           {
-            "level": 58,
+            "level": 56,
             "move": "Flare Blitz"
+          },
+          {
+            "level": 60,
+            "move": "Fire Blast"
           }
         ],
         "tm_hm": [
@@ -38352,6 +38360,7 @@
           "Earthquake",
           "Return",
           "Dig",
+          "Shadow Ball",
           "Brick Break",
           "Double Team",
           "Flamethrower",
@@ -38381,6 +38390,7 @@
           "Venoshock",
           "Flame Charge",
           "Acid Spray",
+          "Foul Play",
           "Mystical Fire",
           "Cut",
           "Rock Smash"
@@ -38395,7 +38405,11 @@
           "Leaf Storm",
           "Seed Bomb",
           "Rage Powder",
-          "Grass Knot"
+          "Grass Knot",
+          "Nasty Plot",
+          "Work Up",
+          "Power-Up Punch",
+          "Thunder Punch"
         ],
         "egg": []
       },
@@ -39390,6 +39404,10 @@
             "move": "Confuse Ray"
           },
           {
+            "level": 16,
+            "move": "Spite"
+          },
+          {
             "level": 18,
             "move": "Protect"
           },
@@ -39418,6 +39436,10 @@
             "move": "Pain Split"
           },
           {
+            "level": 37,
+            "move": "Payback"
+          },
+          {
             "level": 38,
             "move": "Screech"
           },
@@ -39440,49 +39462,52 @@
         ],
         "tm_hm": [
           "Dragon Claw",
+          "Calm Mind",
           "Toxic",
           "Hidden Power",
           "Sunny Day",
+          "Taunt",
           "Hyper Beam",
           "Protect",
           "Rain Dance",
+          "Giga Drain",
           "Frustration",
+          "Thunderbolt",
+          "Thunder",
           "Return",
           "Psychic",
           "Shadow Ball",
           "Double Team",
           "Flamethrower",
+          "Fire Blast",
+          "Torment",
           "Facade",
+          "Secret Power",
           "Rest",
           "Attract",
           "Thief",
+          "Skill Swap",
+          "Snatch",
+          "Focus Blast",
+          "Energy Ball",
           "Endure",
           "Dragon Pulse",
           "Will-O-Wisp",
+          "Embargo",
+          "Shadow Claw",
+          "Payback",
           "Giga Impact",
+          "Flash",
           "Psych Up",
+          "Captivate",
           "Dark Pulse",
           "Sleep Talk",
-          "Swagger",
-          "Substitute",
-          "Calm Mind",
-          "Taunt",
-          "Giga Drain",
-          "Thunderbolt",
-          "Thunder",
-          "Torment",
-          "Secret Power",
-          "Skill Swap",
-          "Snatch",
-          "Energy Ball",
-          "Embargo",
-          "Payback",
-          "Flash",
-          "Captivate",
           "Natural Gift",
+          "Swagger",
+          "U-turn",
+          "Substitute",
           "Trick Room",
-          "Foul Play",
-          "U-turn"
+          "Foul Play"
         ],
         "tutor": [
           "Body Slam",
@@ -39493,7 +39518,8 @@
           "Poltergeist",
           "Dazzling Gleam",
           "Icy Wind",
-          "Magical Leaf"
+          "Magical Leaf",
+          "Dragon Dance"
         ],
         "egg": []
       },

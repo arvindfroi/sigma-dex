@@ -99,19 +99,21 @@ learnset:
     - {level: 45, move: Fire Punch}
     - {level: 46, move: Sludge Bomb}
     - {level: 50, move: Sludge Wave}
-    - {level: 54, move: Gunk Shot}
-    - {level: 58, move: Flare Blitz}
+    - {level: 53, move: Gunk Shot}
+    - {level: 56, move: Flare Blitz}
+    - {level: 60, move: Fire Blast}
   # e.g. [Cut, Solar Beam] - only the game's TMs and HMs
   tm_hm: [Focus Punch, Toxic, Hidden Power, Sunny Day, Taunt, Hyper Beam, Protect,
           Rain Dance, Giga Drain, Frustration, Solar Beam, Iron Tail, Earthquake, Return,
-          Dig, Brick Break, Double Team, Flamethrower, Sludge Bomb, Fire Blast, Facade,
-          Secret Power, Rest, Attract, Thief, Overheat, Energy Ball, Fling, Endure,
+          Dig, Shadow Ball, Brick Break, Double Team, Flamethrower, Sludge Bomb, Fire Blast,
+          Facade, Secret Power, Rest, Attract, Thief, Overheat, Energy Ball, Fling, Endure,
           Will-O-Wisp, Payback, Giga Impact, Swords Dance, Captivate, Dark Pulse,
           Sleep Talk, Natural Gift, Poison Jab, Swagger, U-turn, Substitute, Venoshock,
-          Flame Charge, Acid Spray, Mystical Fire, Cut, Rock Smash]
+          Flame Charge, Acid Spray, Foul Play, Mystical Fire, Cut, Rock Smash]
   # moves a move tutor can teach it
   tutor: [Body Slam, Fire Fang, Fire Punch, Flare Blitz, Heat Wave, Iron Head, Leaf Storm,
-          Seed Bomb, Rage Powder, Grass Knot]
+          Seed Bomb, Rage Powder, Grass Knot, Nasty Plot, Work Up, Power-Up Punch,
+          Thunder Punch]
   egg: []                # only needed for the first stage of an evolution line
 
 # --- Where it is found ---
