@@ -12689,5 +12689,19 @@
     "file": "assets/concept-art/ghurtle/7551.png",
     "caption": "[ds-follower] sprite #1370",
     "editor": "Emil"
+  },
+  {
+    "id": 7552,
+    "species": "gravideity",
+    "file": "assets/concept-art/gravideity/7552.png",
+    "caption": null,
+    "editor": null
+  },
+  {
+    "id": 7553,
+    "species": "gravideity",
+    "file": "assets/concept-art/gravideity/7553.png",
+    "caption": "pasted",
+    "editor": null
   }
 ]
