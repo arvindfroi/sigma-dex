@@ -61,7 +61,14 @@ forms:
 
 # --- Moves ---
 learnset:
-  level_up: []           # e.g. [{level: 1, move: Tackle}, {level: 7, move: Vine Whip}]; level 0 = learned when evolving into this Pokemon
+  # e.g. [{level: 1, move: Tackle}, {level: 7, move: Vine Whip}]; level 0 = learned when evolving into this Pokemon
+  level_up:
+    - {level: 1, move: Glare}
+    - {level: 1, move: King's Shield}
+    - {level: 1, move: Behemoth Blade}
+    - {level: 23, move: Freezing Glare}
+    - {level: 45, move: Sacred Sword}
+    - {level: 50, move: Behemoth Bash}
   tm_hm: []              # e.g. [Cut, Solar Beam] - only the game's TMs and HMs
   tutor: []              # moves a move tutor can teach it
   egg: []                # only needed for the first stage of an evolution line

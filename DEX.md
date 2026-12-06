@@ -238,7 +238,7 @@ What is still missing for each one: [TODO.md](TODO.md)
 | 227 | [Sukunomon](data/species/sukunomon.yaml) | Fire / Dark | MalevolentShrine | 600 |  | 66% |
 | 228 | [Entrigon](data/species/entrigon.yaml) | Electric / Fire | Galvanize, Motor Drive (H) | 600 |  | 69% |
 | 229 | [Tsunamo](data/species/tsunamo.yaml) | Ice / Water | Refrigerate, Frost Absorb (H) | 600 |  | 72% |
-| 230 | [Gravideity](data/species/gravideity.yaml) | Steel | Spinner, Stance Change (H) |  |  | 17% |
+| 230 | [Gravideity](data/species/gravideity.yaml) | Steel | Spinner, Stance Change (H) |  |  | 21% |
 | 231 | [Gingalaxy](data/species/pegalaxy.yaml) | Flying | Spinner, Chilling Neigh (H) | 580 |  | 24% |
 | 232 | [Helldes](data/species/helldes.yaml) | Fire | Spinner, Stamina (H) |  |  | 14% |
 | 233 | [Ledrake](data/species/ledrake.yaml) | Dragon | Spinner, Regenerator (H) | 580 |  | 28% |

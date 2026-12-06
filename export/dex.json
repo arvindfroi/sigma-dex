@@ -48906,7 +48906,32 @@
         }
       ],
       "learnset": {
-        "level_up": [],
+        "level_up": [
+          {
+            "level": 1,
+            "move": "Glare"
+          },
+          {
+            "level": 1,
+            "move": "King's Shield"
+          },
+          {
+            "level": 1,
+            "move": "Behemoth Blade"
+          },
+          {
+            "level": 23,
+            "move": "Freezing Glare"
+          },
+          {
+            "level": 45,
+            "move": "Sacred Sword"
+          },
+          {
+            "level": 50,
+            "move": "Behemoth Bash"
+          }
+        ],
         "tm_hm": [],
         "tutor": [],
         "egg": []
