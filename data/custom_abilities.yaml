@@ -119,27 +119,23 @@ abilities:
   similar_to: Liquid Voice
 - id: heavenly-pact
   name: Heavenly Pact
-  effect: 'The Pokémon''s physical capabilities are enhanced in proportion to its lack of special power.
-    The ability dynamically calculates two separate multipliers using the Pokémon''s current in-battle
-    stats:
+  description: The less Sp. Atk and Sp. Def it has, the higher its Attack and Speed (x0.5 to x2).
+  effect: 'The less cursed energy this Pokémon has, the stronger its body becomes. Its cursed energy is
+    the average of its current Special Attack and Special Defense with the level taken out: (stat − 5)
+    × 100 ÷ level, times the stat-stage multiplier. Its Attack and Speed are both multiplied by 180 ÷
+    cursed energy, at least 0.5× and at most 2×, applied at the end like Huge Power (Attack only for physical
+    moves).
 
 
-    - **Attack:** Its Attack stat is multiplied based on the ratio between its current Attack and Special
-    Attack. The lower its Special Attack relative to its Attack, the greater the multiplier, reaching
-    a maximum of 2×.
-
-    - **Speed:** Its Speed stat is multiplied based on the ratio between its current Speed and Special
-    Defense. The lower its Special Defense relative to its Speed, the greater the multiplier, reaching
-    a maximum of 2×.
+    IVs, EVs, nature and stat changes all count and are read again every time, so lowering its Special
+    Attack or Special Defense makes it stronger and faster, and raising them makes it weaker. The result
+    is the same at every level. A Pokémon that gets the ability (Skill Swap, Trace...) uses its own Special
+    Attack and Special Defense, so one with less cursed energy gains more.
 
 
-    Both calculations use the Pokémon''s actual current stats rather than base stats, meaning EVs, IVs,
-    natures and stat-stage changes can influence the multipliers. Stat reductions and increases must dynamically
-    recalculate the ability''s effects during battle.
-
-
-    The multipliers should be applied at the final stage of the respective stat calculations, following
-    the general implementation principle of Huge Power.
+    Examples at base 70 Sp. Atk and Sp. Def: a normal set 1.11×; Sp. Atk and Sp. Def IVs of 1 with a −Sp.
+    Atk nature 1.35×; plus one Close Combat (Sp. Def −1) 1.64×; plus −1 Sp. Atk and −1 Sp. Def 2×; +2
+    Sp. Atk and +2 Sp. Def 0.56×.
 
 
     **Design intention:** A Pokémon with virtually no Special Attack and Special Defense can achieve extraordinary
