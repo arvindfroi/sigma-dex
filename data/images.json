@@ -12766,5 +12766,47 @@
     "file": "assets/concept-art/helldes/7579.webp",
     "caption": "pasted",
     "editor": "Arvind"
+  },
+  {
+    "id": 7580,
+    "species": "helldes",
+    "file": "assets/concept-art/helldes/7580.png",
+    "caption": "[ds-front] sprite #1376",
+    "editor": null
+  },
+  {
+    "id": 7581,
+    "species": "helldes",
+    "file": "assets/concept-art/helldes/7581.png",
+    "caption": "[ds-back] sprite #1376",
+    "editor": null
+  },
+  {
+    "id": 7582,
+    "species": "helldes",
+    "file": "assets/concept-art/helldes/7582.png",
+    "caption": "[ds-icon] sprite #1376",
+    "editor": null
+  },
+  {
+    "id": 7583,
+    "species": "helldes",
+    "file": "assets/concept-art/helldes/7583.png",
+    "caption": "[ds-follower] sprite #1376",
+    "editor": null
+  },
+  {
+    "id": 7584,
+    "species": "helldes",
+    "file": "assets/concept-art/helldes/7584.png",
+    "caption": "[ds-front2] sprite #1376",
+    "editor": null
+  },
+  {
+    "id": 7585,
+    "species": "helldes",
+    "file": "assets/concept-art/helldes/7585.png",
+    "caption": "[ds-back2] sprite #1376",
+    "editor": null
   }
 ]
