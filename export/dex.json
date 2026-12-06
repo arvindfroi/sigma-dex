@@ -48871,7 +48871,7 @@
       "description": null,
       "height_m": null,
       "weight_kg": null,
-      "body_color": null,
+      "body_color": "purple",
       "abilities": {
         "primary": "Spinner",
         "secondary": null,
