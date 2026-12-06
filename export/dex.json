@@ -48919,8 +48919,8 @@
         "wishes": null,
         "claude_fill": false,
         "filled_by_claude": [],
-        "body_shape": null,
-        "movement": null,
+        "body_shape": "an upright body on two legs without a tail",
+        "movement": "It walks upright on two legs.",
         "look": null
       },
       "assets": {
