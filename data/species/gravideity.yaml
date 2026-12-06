@@ -57,6 +57,7 @@ evolutions: []
 forms:
   - name: stance change offence
     changes: battle
+    how: "Gravideity goes into every battle in this offence form (unlike Aegislash, which starts in its shield form). Its normal form is the defence form: that is the one on its icon and the one that walks behind you."
     sid: gravideity-form-stance-change-offence
 
 # --- Moves ---
