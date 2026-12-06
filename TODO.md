@@ -30,7 +30,7 @@ A Pokemon is complete when every item below is filled in. What each field means:
 | Moves | TM/HM moves | 203 / 224 |
 | Location | encounters | 3 / 224 |
 | Design | concept | 223 / 224 |
-| Art | concept art | 217 / 224 |
+| Art | concept art | 218 / 224 |
 | Art | front sprite | 4 / 224 |
 | Art | front animation frame | 4 / 224 |
 | Art | back sprite | 4 / 224 |
@@ -1025,14 +1025,14 @@ DS sprites for Origin HeartGold (approved in the sprite studio, not counted in t
 
 - **Art:** concept art, front sprite, front animation frame, back sprite, icon, shiny palette, cry
 
-### #216 [Kvartide](data/species/kvartide.yaml) - 14%
+### #216 [Kvartide](data/species/kvartide.yaml) - 17%
 
 - **Dex page:** category, description, height, weight, body color
 - **Stats:** base stats, ability, EV yield, catch rate, base exp, growth rate, base friendship
 - **Breeding:** gender, egg groups, egg cycles
 - **Moves:** TM/HM moves
 - **Location:** encounters
-- **Art:** concept art, front sprite, front animation frame, back sprite, icon, footprint, shiny palette, cry
+- **Art:** front sprite, front animation frame, back sprite, icon, footprint, shiny palette, cry
 
 ### #217 [Balleisk](data/species/balleisk.yaml) - 83%
 
