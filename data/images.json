@@ -12544,9 +12544,9 @@
     "editor": "Arvind"
   },
   {
-    "id": 7529,
+    "id": 7530,
     "species": "gravideity",
-    "file": "assets/concept-art/gravideity/7529.webp",
+    "file": "assets/concept-art/gravideity/7530.webp",
     "caption": "pasted",
     "editor": "Arvind"
   },
@@ -12691,45 +12691,52 @@
     "editor": "Emil"
   },
   {
-    "id": 7554,
+    "id": 7552,
     "species": "gravideity",
-    "file": "assets/concept-art/gravideity/7554.png",
+    "file": "assets/concept-art/gravideity/7552.png",
+    "caption": null,
+    "editor": null
+  },
+  {
+    "id": 7553,
+    "species": "gravideity",
+    "file": "assets/concept-art/gravideity/7553.png",
     "caption": "pasted",
     "editor": null
   },
   {
-    "id": 7560,
+    "id": 7555,
     "species": "gravideity",
-    "file": "assets/concept-art/gravideity/7560.png",
-    "caption": "[ds-front] sprite #1373",
-    "editor": "Arvind"
+    "file": "assets/concept-art/gravideity/7555.png",
+    "caption": "[ds-front] sprite #1375",
+    "editor": "Claude"
   },
   {
-    "id": 7561,
+    "id": 7556,
     "species": "gravideity",
-    "file": "assets/concept-art/gravideity/7561.png",
-    "caption": "[ds-back] sprite #1373",
-    "editor": "Arvind"
+    "file": "assets/concept-art/gravideity/7556.png",
+    "caption": "[ds-back] sprite #1375",
+    "editor": "Claude"
+  },
+  {
+    "id": 7558,
+    "species": "gravideity",
+    "file": "assets/concept-art/gravideity/7558.png",
+    "caption": "[ds-front2] sprite #1375",
+    "editor": "Claude"
+  },
+  {
+    "id": 7559,
+    "species": "gravideity",
+    "file": "assets/concept-art/gravideity/7559.png",
+    "caption": "[ds-back2] sprite #1375",
+    "editor": "Claude"
   },
   {
     "id": 7562,
     "species": "gravideity",
     "file": "assets/concept-art/gravideity/7562.png",
     "caption": "[ds-icon] sprite #1373",
-    "editor": "Arvind"
-  },
-  {
-    "id": 7563,
-    "species": "gravideity",
-    "file": "assets/concept-art/gravideity/7563.png",
-    "caption": "[ds-front2] sprite #1373",
-    "editor": "Arvind"
-  },
-  {
-    "id": 7564,
-    "species": "gravideity",
-    "file": "assets/concept-art/gravideity/7564.png",
-    "caption": "[ds-back2] sprite #1373",
     "editor": "Arvind"
   },
   {
