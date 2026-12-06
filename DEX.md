@@ -3,7 +3,7 @@
 
 # Council of the Sigmas Pokedex
 
-**223 / 254** slots have a Pokemon - **0** are fully complete - average completeness **77%**.
+**224 / 254** slots have a Pokemon - **0** are fully complete - average completeness **77%**.
 
 What is still missing for each one: [TODO.md](TODO.md)
 
@@ -224,7 +224,7 @@ What is still missing for each one: [TODO.md](TODO.md)
 | 213 | *open slot* | | | | | |
 | 214 | *open slot* | | | | | |
 | 215 | *open slot* | | | | | |
-| 216 | *open slot* | | | | | |
+| 216 | [Kvartide](data/species/kvartide.yaml) | Water / Ghost |  |  |  | 14% |
 | 217 | [Balleisk](data/species/balleisk.yaml) | Dragon / Bug | Catch Master, Shield Dust (H) | 300 | Greation (Lv 30) | 83% |
 | 218 | [Greation](data/species/greation.yaml) | Dragon / Bug | Catch Master, Shield Dust (H) | 420 | Ultragon (Lv 55) | 83% |
 | 219 | [Ultragon](data/species/ultragon.yaml) | Dragon / Bug | Catch Master, Shield Dust (H) | 600 |  | 83% |
