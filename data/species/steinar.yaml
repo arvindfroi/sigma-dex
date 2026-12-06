@@ -9,8 +9,12 @@ credits:
 types: [Rock, Poison]    # 1 or 2 types, e.g. [Grass, Steel]
 
 # --- Pokedex page ---
-category:                # e.g. Seed  (shown in game as "Seed Pokemon"), max 12 characters
-description:             # the Pokedex entry text: max 4 lines of about 40 characters
+category: Rock           # e.g. Seed  (shown in game as "Seed Pokemon"), max 12 characters
+description: |           # the Pokedex entry text: max 4 lines of about 40 characters
+  It looks like an ordinary rock until it
+  gets up and walks away. Toxic moss grows
+  in the cracks of its body and poisons
+  anyone who touches it.
 height_m: 1.3            # e.g. 0.7
 weight_kg: 76.7          # e.g. 6.9
 body_color: gray         # red blue yellow green black brown purple gray white pink
@@ -104,7 +108,7 @@ design:
   # fields Claude filled in (people can change them)
   filled_by_claude: [level-up moves, "TM/HM moves", tutor moves, egg moves, height, weight,
                      body color, catch rate, base exp, growth rate, base friendship, gender,
-                     egg groups, egg cycles]
+                     egg groups, egg cycles, category, description, look, footprint]
   claude_sure:             # how sure Claude is about each field it filled in, 0-100 (docs/DEX_DATA.md#letting-claude-fill-in-a-pokemon)
     level-up moves: 55
     "TM/HM moves": 60
@@ -120,9 +124,13 @@ design:
     gender: 68
     egg groups: 57
     egg cycles: 65
+    category: 70
+    description: 70
+    look: 80
+    footprint: 60
   body_shape: an upright body on two legs without a tail
   movement: It walks upright on two legs.
-  look:                  # what it looks like, a few plain sentences: It is a ...
+  look: "It is a dark grey rock-like body with two glowing green eyes and a small red mouth. It has four thin dark grey stick limbs with knobbed ends, two for arms and two for legs."
 
 # --- Assets (paths inside this repo, leave empty until the file exists) ---
 assets:
@@ -131,7 +139,7 @@ assets:
   front_anim:            # anim_front.png 64x128, two frames stacked
   back_sprite:           # back.png       64x64, same 16 colors as the front
   icon:                  # icon.png       32x64, two frames stacked
-  footprint:             # footprint.png  16x16, black and white
+  footprint: "hgss:75"   # footprint.png  16x16, black and white
   shiny_palette:         # shiny.pal      the 16 colors of the shiny version
   cry:                   # sound file
 

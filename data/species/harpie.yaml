@@ -9,8 +9,12 @@ credits:
 types: [Normal, Flying]  # 1 or 2 types, e.g. [Grass, Steel]
 
 # --- Pokedex page ---
-category:                # e.g. Seed  (shown in game as "Seed Pokemon"), max 12 characters
-description:             # the Pokedex entry text: max 4 lines of about 40 characters
+category: Sunface        # e.g. Seed  (shown in game as "Seed Pokemon"), max 12 characters
+description: |           # the Pokedex entry text: max 4 lines of about 40 characters
+  The sunflower feathers around its face
+  gather sunlight. Its smile calms smaller
+  Pokémon, and it leads flocks of Erobi
+  across breezy plains.
 height_m: 0.8            # e.g. 0.7
 weight_kg: 11.6          # e.g. 6.9
 body_color: white        # red blue yellow green black brown purple gray white pink
@@ -102,7 +106,7 @@ encounters: []           # e.g. [{location: Route 1, method: grass, levels: 2-4,
 
 # --- Design ---
 design:
-  concept:               # what is it? one or two sentences
+  concept: "A white bird whose face is a smiling sunflower, the middle stage of the Erobi line."
   name_origin:
   notes:
   wishes:                # for Claude: how it should play, move ideas
@@ -110,7 +114,8 @@ design:
   # fields Claude filled in (people can change them)
   filled_by_claude: [body shape, look, movement, level-up moves, "TM/HM moves", tutor moves,
                      body color, EV yield, catch rate, base exp, growth rate,
-                     base friendship, gender, egg groups, egg cycles]
+                     base friendship, gender, egg groups, egg cycles, category, description,
+                     concept]
   claude_sure:             # how sure Claude is about each field it filled in, 0-100 (docs/DEX_DATA.md#letting-claude-fill-in-a-pokemon)
     body shape: 80
     look: 80
@@ -127,6 +132,9 @@ design:
     gender: 76
     egg groups: 70
     egg cycles: 65
+    category: 90
+    description: 90
+    concept: 75
   body_shape: a body with one pair of wings
   movement: It walks on two legs with its wings folded.
   look: "It is a small, round, white fluffy bird with a long feathered tail, dark thin legs with sharp claws, and a black lightning-bolt mark on its wing. Its face is a bright yellow sunflower head with a ring of petals, a smile and a black band across it where the eyes would be."

@@ -9,8 +9,11 @@ credits:
 types: [Psychic]         # 1 or 2 types, e.g. [Grass, Steel]
 
 # --- Pokedex page ---
-category:                # e.g. Seed  (shown in game as "Seed Pokemon"), max 12 characters
-description:             # the Pokedex entry text: max 4 lines of about 40 characters
+category: Void           # e.g. Seed  (shown in game as "Seed Pokemon"), max 12 characters
+description: |           # the Pokedex entry text: max 4 lines of about 40 characters
+  It is very tall and silent. It teleports
+  from place to place and gets angry if
+  anyone looks it straight in the eyes.
 height_m: 2.7            # e.g. 0.7
 weight_kg: 157.5         # e.g. 6.9
 body_color: black        # red blue yellow green black brown purple gray white pink
@@ -103,7 +106,7 @@ encounters: []           # e.g. [{location: Route 1, method: grass, levels: 2-4,
 
 # --- Design ---
 design:
-  concept:               # what is it? one or two sentences
+  concept: "A tall, thin black creature that teleports."
   name_origin:
   notes:
   wishes:                # for Claude: how it should play, move ideas
@@ -111,7 +114,7 @@ design:
   # fields Claude filled in (people can change them)
   filled_by_claude: [level-up moves, "TM/HM moves", tutor moves, height, weight, body color,
                      catch rate, base exp, growth rate, base friendship, gender, egg groups,
-                     egg cycles]
+                     egg cycles, category, description, concept, footprint]
   claude_sure:             # how sure Claude is about each field it filled in, 0-100 (docs/DEX_DATA.md#letting-claude-fill-in-a-pokemon)
     level-up moves: 74
     "TM/HM moves": 79
@@ -126,6 +129,10 @@ design:
     gender: 75
     egg groups: 90
     egg cycles: 90
+    category: 70
+    description: 70
+    concept: 75
+    footprint: 60
   body_shape: an upright body on two legs without a tail
   movement: It walks upright on two legs.
   look: Enderman from minecraft # what it looks like, a few plain sentences: It is a ...
@@ -137,7 +144,7 @@ assets:
   front_anim:            # anim_front.png 64x128, two frames stacked
   back_sprite:           # back.png       64x64, same 16 colors as the front
   icon:                  # icon.png       32x64, two frames stacked
-  footprint:             # footprint.png  16x16, black and white
+  footprint: "hgss:124"  # footprint.png  16x16, black and white
   shiny_palette:         # shiny.pal      the 16 colors of the shiny version
   cry:                   # sound file
 

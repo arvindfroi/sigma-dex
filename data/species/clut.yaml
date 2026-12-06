@@ -84,7 +84,9 @@ design:
   notes:
   wishes: "It would make trainers and other Pokémon pity it so much the only feel sorry for it. Clut could do a slow roll towards its target damaging Clut more than the other Pokémon. Also a licking attack that just makes everyone else gross."
   claude_fill: true      # true = Claude may fill in what is missing
-  filled_by_claude: []   # fields Claude filled in (people can change them)
+  filled_by_claude: [footprint] # fields Claude filled in (people can change them)
+  claude_sure:             # how sure Claude is about each field it filled in, 0-100 (docs/DEX_DATA.md#letting-claude-fill-in-a-pokemon)
+    footprint: 60
   body_shape: only a head # for the sprite studio, e.g. a quadruped body (docs/ART.md#the-sprite-studio)
   movement: "It glides on the ground, and rolls for faster movement."
   look: "Wet, gross mud ball. Looks really sad and useless."
@@ -96,7 +98,7 @@ assets:
   front_anim:            # anim_front.png 64x128, two frames stacked
   back_sprite:           # back.png       64x64, same 16 colors as the front
   icon:                  # icon.png       32x64, two frames stacked
-  footprint:             # footprint.png  16x16, black and white
+  footprint: "hgss:88"   # footprint.png  16x16, black and white
   shiny_palette:         # shiny.pal      the 16 colors of the shiny version
   cry:                   # sound file
 

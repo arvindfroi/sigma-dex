@@ -9,8 +9,12 @@ credits:
 types: [Ice, Ground]     # 1 or 2 types, e.g. [Grass, Steel]
 
 # --- Pokedex page ---
-category:                # e.g. Seed  (shown in game as "Seed Pokemon"), max 12 characters
-description:             # the Pokedex entry text: max 4 lines of about 40 characters
+category: Drill Whale    # e.g. Seed  (shown in game as "Seed Pokemon"), max 12 characters
+description: |           # the Pokedex entry text: max 4 lines of about 40 characters
+  It burrows through frozen tundra and
+  rocky ground with its drill horn. It
+  bursts out from under the ice or sand to
+  ambush its prey.
 height_m: 1.7            # e.g. 0.7
 weight_kg: 180           # e.g. 6.9
 body_color: brown        # red blue yellow green black brown purple gray white pink
@@ -101,14 +105,15 @@ encounters: []           # e.g. [{location: Route 1, method: grass, levels: 2-4,
 
 # --- Design ---
 design:
-  concept:               # what is it? one or two sentences
+  concept: "The middle stage of the Whaldrill line, a narwhal-like seal with a drill horn."
   name_origin:
   notes:
   wishes:                # for Claude: how it should play, move ideas
   claude_fill: false     # true = Claude may fill in what is missing
   # fields Claude filled in (people can change them)
   filled_by_claude: [level-up moves, "TM/HM moves", tutor moves, body color, catch rate,
-                     base exp, growth rate, base friendship, gender, egg groups, egg cycles]
+                     base exp, growth rate, base friendship, gender, egg groups, egg cycles,
+                     category, description, body shape, movement, footprint, concept]
   claude_sure:             # how sure Claude is about each field it filled in, 0-100 (docs/DEX_DATA.md#letting-claude-fill-in-a-pokemon)
     level-up moves: 80
     "TM/HM moves": 85
@@ -121,8 +126,14 @@ design:
     gender: 80
     egg groups: 61
     egg cycles: 65
-  body_shape:            # for the sprite studio, e.g. a quadruped body (docs/ART.md#the-sprite-studio)
-  movement:              # e.g. It walks on four legs. / It floats in the air.
+    category: 90
+    description: 90
+    body shape: 80
+    movement: 80
+    footprint: 60
+    concept: 75
+  body_shape: a body with fins # for the sprite studio, e.g. a quadruped body (docs/ART.md#the-sprite-studio)
+  movement: It slithers along the ground.
   look: "It has a warm brown body with darker oval spots across its back and a creamy white belly. Its most distinctive feature is a long, pointed, segmented, spiral-like horn or tusk extending from the front of its head. It has small flippers on either side and a long, tapering rear body ending in a tail. Its appearance is unusual, gentle, and somewhat prehistoric."
 
 # --- Assets (paths inside this repo, leave empty until the file exists) ---
@@ -132,7 +143,7 @@ assets:
   front_anim:            # anim_front.png 64x128, two frames stacked
   back_sprite:           # back.png       64x64, same 16 colors as the front
   icon:                  # icon.png       32x64, two frames stacked
-  footprint:             # footprint.png  16x16, black and white
+  footprint: "hgss:364"  # footprint.png  16x16, black and white
   shiny_palette: "assets/shiny/whaldrill.json"
   cry: "assets/cries/whaldrill.json" # sound file
 

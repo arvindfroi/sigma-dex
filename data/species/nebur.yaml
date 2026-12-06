@@ -9,11 +9,15 @@ credits:
 types: [Ice, Electric]   # 1 or 2 types, e.g. [Grass, Steel]
 
 # --- Pokedex page ---
-category:                # e.g. Seed  (shown in game as "Seed Pokemon"), max 12 characters
-description:             # the Pokedex entry text: max 4 lines of about 40 characters
-height_m:                # e.g. 0.7
-weight_kg:               # e.g. 6.9
-body_color:              # red blue yellow green black brown purple gray white pink
+category: Storm Rider    # e.g. Seed  (shown in game as "Seed Pokemon"), max 12 characters
+description: |           # the Pokedex entry text: max 4 lines of about 40 characters
+  It rides an eagle made of pure
+  electricity. It is said to be born when
+  a Tbur jumped on a Zapitera during a
+  great storm.
+height_m: 2.4            # e.g. 0.7
+weight_kg: 75            # e.g. 6.9
+body_color: yellow       # red blue yellow green black brown purple gray white pink
 
 # --- Battle data ---
 abilities:
@@ -77,7 +81,15 @@ design:
   notes:
   wishes:                # for Claude: how it should play, move ideas
   claude_fill: false     # true = Claude may fill in what is missing
-  filled_by_claude: []   # fields Claude filled in (people can change them)
+  # fields Claude filled in (people can change them)
+  filled_by_claude: [category, description, body color, footprint, height, weight]
+  claude_sure:             # how sure Claude is about each field it filled in, 0-100 (docs/DEX_DATA.md#letting-claude-fill-in-a-pokemon)
+    height: 40
+    weight: 40
+    category: 70
+    description: 70
+    body color: 90
+    footprint: 60
   body_shape: a body with one pair of wings
   movement: "It flies, flapping its wings."
   look: A muscely Snowman with a hat and a blue scarf standing on top of an eagle made of pure electricity. Make sure that the head of the snowman turns the same way as the head of the eagle
@@ -89,7 +101,7 @@ assets:
   front_anim:            # anim_front.png 64x128, two frames stacked
   back_sprite:           # back.png       64x64, same 16 colors as the front
   icon:                  # icon.png       32x64, two frames stacked
-  footprint:             # footprint.png  16x16, black and white
+  footprint: "hgss:145"  # footprint.png  16x16, black and white
   shiny_palette:         # shiny.pal      the 16 colors of the shiny version
   cry:                   # sound file
 

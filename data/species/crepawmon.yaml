@@ -9,8 +9,12 @@ credits:
 types: [Normal, Grass]   # 1 or 2 types, e.g. [Grass, Steel]
 
 # --- Pokedex page ---
-category:                # e.g. Seed  (shown in game as "Seed Pokemon"), max 12 characters
-description:             # the Pokedex entry text: max 4 lines of about 40 characters
+category: Creeper        # e.g. Seed  (shown in game as "Seed Pokemon"), max 12 characters
+description: |           # the Pokedex entry text: max 4 lines of about 40 characters
+  It sneaks up silently behind people. If
+  it gets too close it starts to hiss, so
+  step away quickly when you hear the
+  sound.
 height_m: 3              # e.g. 0.7
 weight_kg: 215           # e.g. 6.9
 body_color: green        # red blue yellow green black brown purple gray white pink
@@ -109,7 +113,7 @@ encounters: []           # e.g. [{location: Route 1, method: grass, levels: 2-4,
 
 # --- Design ---
 design:
-  concept:               # what is it? one or two sentences
+  concept: A green blocky creature that sneaks up on people and hisses.
   name_origin:
   notes:
   wishes:                # for Claude: how it should play, move ideas
@@ -117,7 +121,7 @@ design:
   # fields Claude filled in (people can change them)
   filled_by_claude: [level-up moves, "TM/HM moves", tutor moves, height, weight, body color,
                      catch rate, base exp, growth rate, base friendship, gender, egg groups,
-                     egg cycles]
+                     egg cycles, category, description, concept, footprint]
   claude_sure:             # how sure Claude is about each field it filled in, 0-100 (docs/DEX_DATA.md#letting-claude-fill-in-a-pokemon)
     level-up moves: 58
     "TM/HM moves": 63
@@ -132,6 +136,10 @@ design:
     gender: 75
     egg groups: 90
     egg cycles: 90
+    category: 70
+    description: 70
+    concept: 75
+    footprint: 60
   body_shape: a quadruped body # for the sprite studio, e.g. a quadruped body (docs/ART.md#the-sprite-studio)
   movement: It walks on four legs. # e.g. It walks on four legs. / It floats in the air.
   look: creeper          # what it looks like, a few plain sentences: It is a ...
@@ -143,7 +151,7 @@ assets:
   front_anim:            # anim_front.png 64x128, two frames stacked
   back_sprite:           # back.png       64x64, same 16 colors as the front
   icon:                  # icon.png       32x64, two frames stacked
-  footprint:             # footprint.png  16x16, black and white
+  footprint: "hgss:459"  # footprint.png  16x16, black and white
   shiny_palette: "assets/shiny/crepawmon.json"
   cry:                   # sound file
 

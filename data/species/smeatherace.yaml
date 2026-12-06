@@ -109,7 +109,7 @@ encounters: []           # e.g. [{location: Route 1, method: grass, levels: 2-4,
 
 # --- Design ---
 design:
-  concept:               # what is it? one or two sentences
+  concept: "The final stage of the Erobi line, a large tern with a smiley emoji on its chest."
   name_origin:
   notes: "From the Discord concept card (BUST, 2026-05-02): also on the card: Gender ratio -."
   wishes:                # for Claude: how it should play, move ideas
@@ -117,7 +117,7 @@ design:
   # fields Claude filled in (people can change them)
   filled_by_claude: [body shape, look, movement, level-up moves, "TM/HM moves", tutor moves,
                      body color, EV yield, catch rate, base exp, growth rate,
-                     base friendship, gender, egg groups, egg cycles]
+                     base friendship, gender, egg groups, egg cycles, concept]
   claude_sure:             # how sure Claude is about each field it filled in, 0-100 (docs/DEX_DATA.md#letting-claude-fill-in-a-pokemon)
     body shape: 80
     look: 80
@@ -134,6 +134,7 @@ design:
     gender: 76
     egg groups: 70
     egg cycles: 65
+    concept: 75
   body_shape: a body with one pair of wings
   movement: "It flies, flapping its wings."
   look: "It is a large white tern-like bird with long narrow wings that have black zigzag lines, a long pointed beak, and a forked feathered tail. A yellow patch on its throat and chest shows a black smiley-face marking."

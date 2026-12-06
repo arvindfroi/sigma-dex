@@ -9,8 +9,12 @@ credits:
 types: [Fire, Electric]  # 1 or 2 types, e.g. [Grass, Steel]
 
 # --- Pokedex page ---
-category:                # e.g. Seed  (shown in game as "Seed Pokemon"), max 12 characters
-description:             # the Pokedex entry text: max 4 lines of about 40 characters
+category: Turbo          # e.g. Seed  (shown in game as "Seed Pokemon"), max 12 characters
+description: |           # the Pokedex entry text: max 4 lines of about 40 characters
+  The rocket booster on its back lets it
+  reach incredible speeds. It leaves a
+  trail of flames and sparks wherever it
+  races.
 height_m: 1.2            # e.g. 0.7
 weight_kg: 90            # e.g. 6.9
 body_color: purple       # red blue yellow green black brown purple gray white pink
@@ -114,7 +118,7 @@ encounters: []           # e.g. [{location: Route 1, method: grass, levels: 2-4,
 
 # --- Design ---
 design:
-  concept:               # what is it? one or two sentences
+  concept: "The evolution of Skiirtle, a purple racing turtle with a red booster shell."
   name_origin:
   notes:
   wishes:                # for Claude: how it should play, move ideas
@@ -122,7 +126,8 @@ design:
   # fields Claude filled in (people can change them)
   filled_by_claude: [body shape, movement, level-up moves, "TM/HM moves", tutor moves,
                      body color, EV yield, catch rate, base exp, growth rate,
-                     base friendship, gender, egg groups, egg cycles, height, weight]
+                     base friendship, gender, egg groups, egg cycles, height, weight,
+                     category, description, concept]
   claude_sure:             # how sure Claude is about each field it filled in, 0-100 (docs/DEX_DATA.md#letting-claude-fill-in-a-pokemon)
     body shape: 80
     movement: 80
@@ -140,6 +145,9 @@ design:
     egg cycles: 65
     height: 65
     weight: 65
+    category: 70
+    description: 70
+    concept: 75
   body_shape: a quadruped body # for the sprite studio, e.g. a quadruped body (docs/ART.md#the-sprite-studio)
   movement: It walks on four legs. # e.g. It walks on four legs. / It floats in the air.
   look: "It is a purple turtle with a smooth snout and dark sunglasses with frames, and a glossy red segmented shell trimmed with chrome and yellow lightning bolts. It has four stubby clawed legs and flames and electric sparks streaming from the back of its booster. Its tail is replaced with a turbo rocket booster"

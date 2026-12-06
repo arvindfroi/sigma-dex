@@ -9,8 +9,12 @@ credits:
 types: [Normal]          # 1 or 2 types, e.g. [Grass, Steel]
 
 # --- Pokedex page ---
-category:                # e.g. Seed  (shown in game as "Seed Pokemon"), max 12 characters
-description:             # the Pokedex entry text: max 4 lines of about 40 characters
+category: Drowsy         # e.g. Seed  (shown in game as "Seed Pokemon"), max 12 characters
+description: |           # the Pokedex entry text: max 4 lines of about 40 characters
+  It clings to a bottle of its special
+  brew wherever it goes. The soothing
+  toxins dull its weariness and keep it in
+  a pleasant haze all day.
 height_m: 0.5            # e.g. 0.7
 weight_kg: 15            # e.g. 6.9
 body_color: green        # red blue yellow green black brown purple gray white pink
@@ -102,7 +106,8 @@ design:
   # fields Claude filled in (people can change them)
   filled_by_claude: [body shape, look, movement, level-up moves, "TM/HM moves", tutor moves,
                      egg moves, body color, catch rate, base exp, growth rate,
-                     base friendship, gender, egg groups, egg cycles, height, weight]
+                     base friendship, gender, egg groups, egg cycles, height, weight,
+                     category, description]
   claude_sure:             # how sure Claude is about each field it filled in, 0-100 (docs/DEX_DATA.md#letting-claude-fill-in-a-pokemon)
     body shape: 80
     look: 80
@@ -121,6 +126,8 @@ design:
     egg cycles: 65
     height: 65
     weight: 65
+    category: 90
+    description: 90
   body_shape: an upright body on two legs without a tail
   movement: It walks on its legs. # e.g. It walks on four legs. / It floats in the air.
   look: "It is a green koala-like creature with big rounded green ears with orange insides, a large dark grey oval nose, and X-shaped closed eyes. It sits hugging a cream bottle with a red band and white crosses, with dark round paw pads and a small white tail tuft."

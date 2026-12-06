@@ -113,7 +113,7 @@ encounters: []           # e.g. [{location: Route 1, method: grass, levels: 2-4,
 
 # --- Design ---
 design:
-  concept:               # what is it? one or two sentences
+  concept: "The final stage of the Leadling line, a lead and bone golem."
   name_origin:
   notes: "From the Discord concept card (SLOTHBABY, 2026-05-10): also on the card: Hidden Ability: Sand Stream; height 8'06\", weight 908.3 lbs."
   wishes:                # for Claude: how it should play, move ideas
@@ -121,7 +121,7 @@ design:
   # fields Claude filled in (people can change them)
   filled_by_claude: [body shape, look, movement, level-up moves, "TM/HM moves", tutor moves,
                      body color, catch rate, base exp, growth rate, base friendship, gender,
-                     egg groups, egg cycles]
+                     egg groups, egg cycles, concept]
   claude_sure:             # how sure Claude is about each field it filled in, 0-100 (docs/DEX_DATA.md#letting-claude-fill-in-a-pokemon)
     body shape: 80
     look: 80
@@ -137,6 +137,7 @@ design:
     gender: 65
     egg groups: 49
     egg cycles: 65
+    concept: 75
   body_shape: an upright body on two legs without a tail
   movement: It walks upright on two legs.
   look: "It is a large golem with a body of grey pebbly rock covered in cream-coloured bones, ribs and spikes. It has a bone skull for a head with glowing purple eyes, and its fists are bone-rimmed cannon-like holes leaking purple smoke."

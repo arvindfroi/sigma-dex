@@ -105,7 +105,7 @@ encounters: []           # e.g. [{location: Route 1, method: grass, levels: 2-4,
 
 # --- Design ---
 design:
-  concept:               # what is it? one or two sentences
+  concept: A huge storm bird with an enormous hooked beak that strikes like thunder.
   name_origin:
   notes: "From the Discord concept card (Arvind Frøiland, 2026-05-02): also on the card: Notable moves: Crunch, Brutal Swing, Hurricane, Knock Off. Extra note: Its beak is so heavy that it must spread its wings wide to take off. It rarely flaps unless it needs to strike.."
   wishes:                # for Claude: how it should play, move ideas
@@ -113,7 +113,7 @@ design:
   # fields Claude filled in (people can change them)
   filled_by_claude: [body shape, look, movement, level-up moves, "TM/HM moves", tutor moves,
                      egg moves, body color, catch rate, base exp, growth rate,
-                     base friendship, gender, egg groups, egg cycles]
+                     base friendship, gender, egg groups, egg cycles, concept]
   claude_sure:             # how sure Claude is about each field it filled in, 0-100 (docs/DEX_DATA.md#letting-claude-fill-in-a-pokemon)
     body shape: 80
     look: 80
@@ -130,6 +130,7 @@ design:
     gender: 76
     egg groups: 60
     egg cycles: 65
+    concept: 75
   body_shape: a body with one pair of wings
   movement: It walks on two legs with its wings folded.
   look: "It is a large bird with slate-blue and grey feathers, a spiky crest and yellow eyes. It has an enormous cream-coloured hooked beak with a dark tip and a purple mouth, long dark clawed legs, and big wings with purple diamond markings."

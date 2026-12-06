@@ -9,8 +9,12 @@ credits:
 types: [Normal]          # 1 or 2 types, e.g. [Grass, Steel]
 
 # --- Pokedex page ---
-category:                # e.g. Seed  (shown in game as "Seed Pokemon"), max 12 characters
-description:             # the Pokedex entry text: max 4 lines of about 40 characters
+category: Costume        # e.g. Seed  (shown in game as "Seed Pokemon"), max 12 characters
+description: |           # the Pokedex entry text: max 4 lines of about 40 characters
+  It is said to be a person in a Meowth
+  costume. It works part time for a gang
+  of crooks, but it is always too sleepy
+  to get anything done.
 height_m: 1.6            # e.g. 0.7
 weight_kg: 60            # e.g. 6.9
 body_color: white        # red blue yellow green black brown purple gray white pink
@@ -104,7 +108,8 @@ design:
   claude_fill: false     # true = Claude may fill in what is missing
   # fields Claude filled in (people can change them)
   filled_by_claude: [height, weight, body color, EV yield, catch rate, base exp,
-                     growth rate, base friendship, gender, egg groups, egg cycles]
+                     growth rate, base friendship, gender, egg groups, egg cycles, category,
+                     description, look, body shape, movement, footprint]
   claude_sure:             # how sure Claude is about each field it filled in, 0-100 (docs/DEX_DATA.md#letting-claude-fill-in-a-pokemon)
     height: 65
     weight: 65
@@ -117,9 +122,15 @@ design:
     gender: 63
     egg groups: 56
     egg cycles: 65
-  body_shape:            # for the sprite studio, e.g. a quadruped body (docs/ART.md#the-sprite-studio)
-  movement:              # e.g. It walks on four legs. / It floats in the air.
-  look:                  # what it looks like, a few plain sentences: It is a ...
+    category: 70
+    description: 70
+    look: 80
+    body shape: 80
+    movement: 80
+    footprint: 60
+  body_shape: an upright body on two legs without a tail
+  movement: It walks upright on two legs.
+  look: "It is a person in a cream-coloured Meowth costume with cat ears and a gold coin on the hood, showing a tired human face. It wears a black jacket with a red R and a red scarf, has big brown feet and holds a glowing blue psychic ball."
 
 # --- Assets (paths inside this repo, leave empty until the file exists) ---
 assets:
@@ -128,7 +139,7 @@ assets:
   front_anim:            # anim_front.png 64x128, two frames stacked
   back_sprite:           # back.png       64x64, same 16 colors as the front
   icon:                  # icon.png       32x64, two frames stacked
-  footprint:             # footprint.png  16x16, black and white
+  footprint: "hgss:52"   # footprint.png  16x16, black and white
   shiny_palette: "assets/shiny/meowthwo.json"
   cry: "assets/cries/meowthwo.json" # sound file
 

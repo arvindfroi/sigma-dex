@@ -9,8 +9,12 @@ credits:
 types: [Dark]            # 1 or 2 types, e.g. [Grass, Steel]
 
 # --- Pokedex page ---
-category:                # e.g. Seed  (shown in game as "Seed Pokemon"), max 12 characters
-description:             # the Pokedex entry text: max 4 lines of about 40 characters
+category: Curious        # e.g. Seed  (shown in game as "Seed Pokemon"), max 12 characters
+description: |           # the Pokedex entry text: max 4 lines of about 40 characters
+  It keeps its single eye open at all
+  times. Its wide grin shows its
+  curiosity, and it explores everything
+  around it with its long arms.
 height_m: 0.8            # e.g. 0.7
 weight_kg: 12.5          # e.g. 6.9
 body_color: white        # red blue yellow green black brown purple gray white pink
@@ -99,7 +103,7 @@ encounters:
 
 # --- Design ---
 design:
-  concept:               # what is it? one or two sentences
+  concept: A curious one-eyed creature in a beret with long black claws.
   name_origin:
   notes:
   wishes:                # for Claude: how it should play, move ideas
@@ -107,7 +111,8 @@ design:
   # fields Claude filled in (people can change them)
   filled_by_claude: [body shape, look, movement, level-up moves, "TM/HM moves", tutor moves,
                      egg moves, body color, EV yield, catch rate, base exp, growth rate,
-                     base friendship, gender, egg groups, egg cycles]
+                     base friendship, gender, egg groups, egg cycles, category, description,
+                     concept]
   claude_sure:             # how sure Claude is about each field it filled in, 0-100 (docs/DEX_DATA.md#letting-claude-fill-in-a-pokemon)
     body shape: 80
     look: 80
@@ -125,6 +130,9 @@ design:
     gender: 58
     egg groups: 74
     egg cycles: 65
+    category: 90
+    description: 90
+    concept: 75
   body_shape: an upright body on two legs without a tail
   movement: It walks upright on two legs.
   look: "It is a thin cream-coloured creature with a tall rounded head with one big pale yellow eye with a black slit pupil and a wide toothy grin, and a small red beret with a stalk on top. It has a small round body, long thin legs with long-toed feet, and long arms ending in long black claw-like fingers."

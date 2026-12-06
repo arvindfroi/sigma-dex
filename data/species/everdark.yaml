@@ -9,8 +9,12 @@ credits:
 types: [Dark, Psychic]   # 1 or 2 types, e.g. [Grass, Steel]
 
 # --- Pokedex page ---
-category:                # e.g. Seed  (shown in game as "Seed Pokemon"), max 12 characters
-description:             # the Pokedex entry text: max 4 lines of about 40 characters
+category: Eye Tyrant     # e.g. Seed  (shown in game as "Seed Pokemon"), max 12 characters
+description: |           # the Pokedex entry text: max 4 lines of about 40 characters
+  The eyes in its palms see the thoughts
+  of others. It never sleeps, and those
+  who meet its gaze in the dark feel as if
+  they are being watched.
 height_m: 1.7            # e.g. 0.7
 weight_kg: 85            # e.g. 6.9
 body_color: red          # red blue yellow green black brown purple gray white pink
@@ -104,7 +108,7 @@ encounters: []           # e.g. [{location: Route 1, method: grass, levels: 2-4,
 
 # --- Design ---
 design:
-  concept:               # what is it? one or two sentences
+  concept: A dark armoured creature with eyes on its hands and a scorpion tail.
   name_origin:
   notes:
   wishes: "Its a fast frail mixed attacker. It gets both nasty plot and swords dance. When facing it, you are never sure if its running a physical, special or mixed set. Its move pool should be diverse, but mostly psychic and dark type moves"
@@ -112,7 +116,8 @@ design:
   # fields Claude filled in (people can change them)
   filled_by_claude: [body shape, look, movement, level-up moves, "TM/HM moves", tutor moves,
                      egg moves, body color, catch rate, base exp, growth rate,
-                     base friendship, gender, egg groups, egg cycles]
+                     base friendship, gender, egg groups, egg cycles, category, description,
+                     concept]
   claude_sure:             # how sure Claude is about each field it filled in, 0-100 (docs/DEX_DATA.md#letting-claude-fill-in-a-pokemon)
     body shape: 80
     look: 80
@@ -129,6 +134,9 @@ design:
     gender: 55
     egg groups: 55
     egg cycles: 55
+    category: 70
+    description: 70
+    concept: 75
   body_shape: an upright body on two legs with a tail
   movement: It walks upright on two legs.
   look: "It is a slender upright dark maroon creature with red glowing vein lines and grey-lavender armour plates. Its head has a yellow slit eye and a crown of tube-like red-ringed tendrils; its hands have large curved grey claws with yellow eyes in the palms, and it has a long segmented scorpion-like tail ending in a claw."

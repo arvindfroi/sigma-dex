@@ -784,6 +784,15 @@ Wreckingdrake's card says 1980 kg; the website's old 999.9 limit was raised to 9
 as a whole number of 100 g and shows it as text). Where the rule did not fit the design after reading
 its look and art, Claude's value is in `proposals/height_weight_review.json` (with the reason) and wins over the rule.
 
+**Dex text and the rest of the page (6 Dec 2026).** Arvind asked Claude to fill every empty Pokedex entry, category,
+height, weight, footprint, body colour, look, body shape, movement and concept. About 175 entries were written in the
+games' tone, wrapped to at most 4 lines of 40 characters. Where a designer's concept art card prints its own dex text,
+category or size (about 40 cards), that was used, shortened to fit; those count 90 in `claude_sure`. Where Claude's
+earlier height and weight disagreed with the designer's card (Subwooca, Aqualoom, Riftloom, Tenebravis, Crysteel, Crystax,
+the Venofrib line, Whyrmshade, Abysspero), the card's numbers replaced them. Five Pokemon have no art at all
+(Croakble, Viridub Utvikling, Cicadj, Minant, Wild Claws): their look stays empty and their entries are guesses from
+the name, type and line (35 in `claude_sure`). Entries people wrote that are longer than the page fits were left as they are.
+
 Not filled: **where it is found** (encounters). That depends on Origin HeartGold's maps and the story plan
 (`docs/STORY.md` ("Story roles: which Pokémon Origin HeartGold's story needs, and who from our dex takes them")), so it is decided there.
 
