@@ -64,7 +64,7 @@ A Pokemon is exported once it has base stats, a valid type, an ability and a lev
 - **Greation** needs: an ability that exists in the game
 - **Ultragon** needs: an ability that exists in the game
 - **Wild Claws** needs: a level-up move that exists in the game
-- **Thooji** needs: base stats, an ability that exists in the game, a level-up move that exists in the game
+- **Thooji** needs: an ability that exists in the game, a level-up move that exists in the game
 - **Sukunomon** needs: an ability that exists in the game
 - **Gravideity** needs: base stats, an ability that exists in the game, a level-up move that exists in the game
 - **Gingalaxy** needs: an ability that exists in the game, a level-up move that exists in the game
