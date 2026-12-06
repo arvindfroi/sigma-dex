@@ -60,7 +60,7 @@ A Pokemon is exported once it has base stats, a valid type, an ability and a lev
 - **Ghurtle** needs: an ability that exists in the game
 - **Ghortoise** needs: an ability that exists in the game
 - **Clut** needs: an ability that exists in the game
-- **Kvartide** needs: base stats, an ability that exists in the game
+- **Kvartide** needs: an ability that exists in the game
 - **Balleisk** needs: an ability that exists in the game
 - **Greation** needs: an ability that exists in the game
 - **Ultragon** needs: an ability that exists in the game
