@@ -12810,9 +12810,16 @@
     "editor": null
   },
   {
-    "id": 7586,
+    "id": 7588,
     "species": "kvartide",
-    "file": "assets/concept-art/kvartide/7586.webp",
+    "file": "assets/concept-art/kvartide/7588.webp",
+    "caption": "pasted",
+    "editor": "Casper"
+  },
+  {
+    "id": 7589,
+    "species": "kvartide",
+    "file": "assets/concept-art/kvartide/7589.png",
     "caption": "pasted",
     "editor": "Casper"
   }
