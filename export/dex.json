@@ -49111,9 +49111,9 @@
         "wishes": null,
         "claude_fill": false,
         "filled_by_claude": [],
-        "body_shape": null,
-        "movement": null,
-        "look": null
+        "body_shape": "a quadruped body",
+        "movement": "It walks on four legs.",
+        "look": "yellow Three headed dog spirit with purple flames"
       },
       "assets": {
         "concept_art": "assets/concept-art/helldes/7527.webp",
