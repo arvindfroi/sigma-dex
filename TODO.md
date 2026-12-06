@@ -1317,7 +1317,7 @@ DS sprites for Origin HeartGold (approved in the sprite studio, not counted in t
 
 - **Art:** concept art, front sprite, front animation frame, back sprite, icon, footprint, shiny palette, cry
 
-### #216 [Kvartide](data/species/kvartide.yaml) - 45%
+### #216 [Mantrage](data/species/kvartide.yaml) - 45%
 
 - **Stats:** catch rate, base exp, growth rate, base friendship
 - **Breeding:** gender, egg groups, egg cycles
