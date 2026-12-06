@@ -45770,11 +45770,11 @@
         "Water",
         "Ghost"
       ],
-      "category": null,
-      "description": null,
-      "height_m": null,
-      "weight_kg": null,
-      "body_color": null,
+      "category": "Phantom ray",
+      "description": "It guards the waters off Kristiansand. Its glowing fins guide lost sailors home. Beneath its jaws, tiny limbs grasp prey and a ghastly horror is unveiled. Locals insist it only visits in fine weather.",
+      "height_m": 2.4,
+      "weight_kg": 180,
+      "body_color": "black",
       "abilities": {
         "primary": "Sea Ghost Emperor",
         "secondary": "Cursed Body",
@@ -45867,9 +45867,9 @@
         "wishes": null,
         "claude_fill": false,
         "filled_by_claude": [],
-        "body_shape": null,
-        "movement": null,
-        "look": null
+        "body_shape": "a body with fins",
+        "movement": "It floats in the air, swimming with its fins.",
+        "look": "A broad, muscular manta ray with a black upper body, grey underside and glowing cyan edges. Large cyan eyes sit beneath swept-back, hornlike fins. Its curved jaws frame a dark-purple mouth containing small, jointed crustacean limbs. Three spikes line each outer wing, while two steering fins sit beneath its body. Its curved, cyan-edged tail ends in two translucent, leaf-shaped flukes."
       },
       "assets": {
         "concept_art": "assets/concept-art/kvartide/7588.webp",
