@@ -79,7 +79,7 @@ design:
   filled_by_claude: []   # fields Claude filled in (people can change them)
   body_shape: an upright body on two legs without a tail
   movement: It walks upright on two legs.
-  look:                  # what it looks like, a few plain sentences: It is a ...
+  look: a gladiator with sword and shield. snake hair
 
 # --- Assets (paths inside this repo, leave empty until the file exists) ---
 assets:
