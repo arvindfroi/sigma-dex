@@ -908,7 +908,7 @@ DS sprites for Origin HeartGold (approved in the sprite studio, not counted in t
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon, shiny palette
 
-### #171 [Eivind](data/species/eivind.yaml) - 66%
+### #171 [Eivfield](data/species/eivind.yaml) - 66%
 
 - **Stats:** EV yield, base exp, base friendship
 - **Breeding:** egg cycles

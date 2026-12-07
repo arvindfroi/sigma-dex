@@ -178,8 +178,8 @@ What is still missing for each one: [TODO.md](TODO.md)
 | 167 | [Racedent](data/species/racedent.yaml) | Dark | Speed Boost, Limber, Quick Feet (H) | 255 | Ratpid (Lv 20) | 76% |
 | 168 | [Ratpid](data/species/ratpid.yaml) | Dark | Speed Boost, Limber, Quick Feet (H) | 415 |  | 76% |
 | 169 | [S.Rotom](data/species/s-rotom.yaml) | Electric | Levitate | 440 |  | 76% |
-| 170 | [Eiv](data/species/eiv.yaml) | Normal | Skill Link | 365 | Eivind (Friendship) | 45% |
-| 171 | [Eivind](data/species/eivind.yaml) | Normal / Fighting | Ball Knowledge | 470 |  | 66% |
+| 170 | [Eiv](data/species/eiv.yaml) | Normal | Skill Link | 365 | Eivfield (Friendship) | 45% |
+| 171 | [Eivfield](data/species/eivind.yaml) | Normal / Fighting | Ball Knowledge | 470 |  | 66% |
 | 172 | [Subwooca](data/species/subwocada.yaml) | Bug / Electric | Swarm, Subwoofer, Compound Eyes (H) | 320 | Cicadj (Lv 28) | 76% |
 | 173 | [Cicadj](data/species/cicadj.yaml) | Bug / Electric | Swarm, Subwoofer, Compound Eyes (H) | 475 |  | 17% |
 | 174 | [Ibur](data/species/ibur.yaml) | Ice | Snow Cloak |  | Tbur (Lv 24) | 38% |
