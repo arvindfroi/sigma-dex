@@ -19,15 +19,15 @@ A Pokemon is complete when every item below is filled in. What each field means:
 | Stats | base stats | 215 / 224 |
 | Stats | ability | 218 / 224 |
 | Stats | EV yield | 215 / 224 |
-| Stats | catch rate | 214 / 224 |
-| Stats | base exp | 213 / 224 |
-| Stats | growth rate | 214 / 224 |
-| Stats | base friendship | 213 / 224 |
-| Breeding | gender | 214 / 224 |
-| Breeding | egg groups | 214 / 224 |
-| Breeding | egg cycles | 213 / 224 |
+| Stats | catch rate | 213 / 224 |
+| Stats | base exp | 212 / 224 |
+| Stats | growth rate | 213 / 224 |
+| Stats | base friendship | 212 / 224 |
+| Breeding | gender | 213 / 224 |
+| Breeding | egg groups | 213 / 224 |
+| Breeding | egg cycles | 212 / 224 |
 | Moves | level-up moves | 214 / 224 |
-| Moves | TM/HM moves | 214 / 224 |
+| Moves | TM/HM moves | 213 / 224 |
 | Location | encounters | 3 / 224 |
 | Design | concept | 219 / 224 |
 | Art | concept art | 218 / 224 |
@@ -1008,8 +1008,11 @@ DS sprites for Origin HeartGold (approved in the sprite studio, not counted in t
 
 - **Art:** concept art, front sprite, front animation frame, back sprite, icon, shiny palette, cry
 
-### #216 [Mantrage](data/species/kvartide.yaml) - 72%
+### #216 [Mantrage](data/species/kvartide.yaml) - 45%
 
+- **Stats:** catch rate, base exp, growth rate, base friendship
+- **Breeding:** gender, egg groups, egg cycles
+- **Moves:** TM/HM moves
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon, footprint, shiny palette, cry
 

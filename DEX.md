@@ -224,7 +224,7 @@ What is still missing for each one: [TODO.md](TODO.md)
 | 213 | *open slot* | | | | | |
 | 214 | *open slot* | | | | | |
 | 215 | *open slot* | | | | | |
-| 216 | [Mantrage](data/species/kvartide.yaml) | Water / Ghost | Sea Ghost Emperor, Cursed Body | 620 |  | 72% |
+| 216 | [Mantrage](data/species/kvartide.yaml) | Water / Ghost | Sea Ghost Emperor, Cursed Body | 620 |  | 45% |
 | 217 | [Balleisk](data/species/balleisk.yaml) | Dragon / Bug | Catch Master, Shield Dust (H) | 300 | Greation (Lv 30) | 83% |
 | 218 | [Greation](data/species/greation.yaml) | Dragon / Bug | Catch Master, Shield Dust (H) | 420 | Ultragon (Lv 55) | 83% |
 | 219 | [Ultragon](data/species/ultragon.yaml) | Dragon / Bug | Catch Master, Shield Dust (H) | 600 |  | 83% |

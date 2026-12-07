@@ -40,7 +40,7 @@ growth_rate: slow        # erratic fast medium_fast medium_slow slow fluctuating
 base_friendship: 90      # 70 is the standard value
 
 # --- Breeding ---
-gender: 100              # percent male: 0, 12.5, 25, 50, 75, 87.5, 100 - or genderless
+gender: genderless       # percent male: 0, 12.5, 25, 50, 75, 87.5, 100 - or genderless
 egg_groups: [undiscovered] # 1 or 2, e.g. [field, grass]
 egg_cycles: 120          # hatch time, 20 is typical
 
@@ -121,7 +121,7 @@ design:
     base exp: 85
     growth rate: 90
     base friendship: 66
-    gender: 75
+    gender: 80
     egg groups: 90
     egg cycles: 90
     level-up moves: 60

@@ -30,15 +30,15 @@ base_stats:              # each 1-255
   speed: 75
 
 ev_yield: {sp_attack: 3} # EVs given when defeated, 1-3 points total, e.g. {speed: 1}
-catch_rate: 3            # 3 (legendary) to 255 (very easy)
-base_exp: 279            # exp yield when defeated, e.g. 64
-growth_rate: slow        # erratic fast medium_fast medium_slow slow fluctuating
-base_friendship: 0       # 70 is the standard value
+catch_rate:              # 3 (legendary) to 255 (very easy)
+base_exp:                # exp yield when defeated, e.g. 64
+growth_rate:             # erratic fast medium_fast medium_slow slow fluctuating
+base_friendship:         # 70 is the standard value
 
 # --- Breeding ---
-gender: genderless       # percent male: 0, 12.5, 25, 50, 75, 87.5, 100 - or genderless
-egg_groups: [undiscovered] # 1 or 2, e.g. [field, grass]
-egg_cycles: 120          # hatch time, 20 is typical
+gender:                  # percent male: 0, 12.5, 25, 50, 75, 87.5, 100 - or genderless
+egg_groups: []           # 1 or 2, e.g. [field, grass]
+egg_cycles:              # hatch time, 20 is typical
 
 held_items:              # items wild ones can hold (optional)
   common:
@@ -78,11 +78,7 @@ learnset:
     - {level: 40, move: Shadow Ball}
     - {level: 50, move: Hydro Pump}
     - {level: 60, move: Destiny Bond}
-  # e.g. [Cut, Solar Beam] - only the game's TMs and HMs
-  tm_hm: [Rest, Sleep Talk, Substitute, Protect, Endure, Rain Dance, Facade, Hyper Beam,
-          Surf, Swagger, Toxic, Sunny Day, Hidden Power, Giga Impact, Return, Frustration,
-          Scald, Whirlpool, Attract, Secret Power, Waterfall, Liquidation, Blizzard, Thief,
-          Ice Beam, Psych Up, Flip Turn, Will-O-Wisp, Taunt, Calm Mind, Hail]
+  tm_hm: []              # e.g. [Cut, Solar Beam] - only the game's TMs and HMs
   tutor: []              # moves a move tutor can teach it
   egg: []                # only needed for the first stage of an evolution line
 
@@ -96,18 +92,7 @@ design:
   notes:
   wishes:                # for Claude: how it should play, move ideas
   claude_fill: false     # true = Claude may fill in what is missing
-  # fields Claude filled in (people can change them)
-  filled_by_claude: [catch rate, base exp, growth rate, base friendship, gender, egg groups,
-                     egg cycles, "TM/HM moves"]
-  claude_sure:             # how sure Claude is about each field it filled in, 0-100 (docs/DEX_DATA.md#letting-claude-fill-in-a-pokemon)
-    catch rate: 90
-    base exp: 85
-    growth rate: 90
-    base friendship: 51
-    gender: 75
-    egg groups: 90
-    egg cycles: 90
-    "TM/HM moves": 65
+  filled_by_claude: []   # fields Claude filled in (people can change them)
   body_shape: a body with fins # for the sprite studio, e.g. a quadruped body (docs/ART.md#the-sprite-studio)
   movement: "It floats in the air, swimming with its fins."
   look: "A broad, muscular manta ray with a black upper body, grey underside and glowing cyan edges. Large cyan eyes sit beneath swept-back, hornlike fins. Its curved jaws frame a dark-purple mouth containing small, jointed crustacean limbs. Three spikes line each outer wing, while two steering fins sit beneath its body. Its curved, cyan-edged tail ends in two translucent, leaf-shaped flukes."

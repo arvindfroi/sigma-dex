@@ -47973,15 +47973,13 @@
       "ev_yield": {
         "sp_attack": 3
       },
-      "catch_rate": 3,
-      "base_exp": 279,
-      "growth_rate": "slow",
-      "base_friendship": 0,
-      "gender": "genderless",
-      "egg_groups": [
-        "undiscovered"
-      ],
-      "egg_cycles": 120,
+      "catch_rate": null,
+      "base_exp": null,
+      "growth_rate": null,
+      "base_friendship": null,
+      "gender": null,
+      "egg_groups": [],
+      "egg_cycles": null,
       "held_items": {
         "common": null,
         "rare": null
@@ -48039,39 +48037,7 @@
             "move": "Destiny Bond"
           }
         ],
-        "tm_hm": [
-          "Rest",
-          "Sleep Talk",
-          "Substitute",
-          "Protect",
-          "Endure",
-          "Rain Dance",
-          "Facade",
-          "Hyper Beam",
-          "Surf",
-          "Swagger",
-          "Toxic",
-          "Sunny Day",
-          "Hidden Power",
-          "Giga Impact",
-          "Return",
-          "Frustration",
-          "Scald",
-          "Whirlpool",
-          "Attract",
-          "Secret Power",
-          "Waterfall",
-          "Liquidation",
-          "Blizzard",
-          "Thief",
-          "Ice Beam",
-          "Psych Up",
-          "Flip Turn",
-          "Will-O-Wisp",
-          "Taunt",
-          "Calm Mind",
-          "Hail"
-        ],
+        "tm_hm": [],
         "tutor": [],
         "egg": []
       },
@@ -48082,26 +48048,7 @@
         "notes": null,
         "wishes": null,
         "claude_fill": false,
-        "filled_by_claude": [
-          "catch rate",
-          "base exp",
-          "growth rate",
-          "base friendship",
-          "gender",
-          "egg groups",
-          "egg cycles",
-          "TM/HM moves"
-        ],
-        "claude_sure": {
-          "catch rate": 90,
-          "base exp": 85,
-          "growth rate": 90,
-          "base friendship": 51,
-          "gender": 75,
-          "egg groups": 90,
-          "egg cycles": 90,
-          "TM/HM moves": 65
-        },
+        "filled_by_claude": [],
         "body_shape": "a body with fins",
         "movement": "It floats in the air, swimming with its fins.",
         "look": "A broad, muscular manta ray with a black upper body, grey underside and glowing cyan edges. Large cyan eyes sit beneath swept-back, hornlike fins. Its curved jaws frame a dark-purple mouth containing small, jointed crustacean limbs. Three spikes line each outer wing, while two steering fins sit beneath its body. Its curved, cyan-edged tail ends in two translucent, leaf-shaped flukes."
@@ -51614,7 +51561,7 @@
       "base_exp": 261,
       "growth_rate": "slow",
       "base_friendship": 90,
-      "gender": 100,
+      "gender": "genderless",
       "egg_groups": [
         "undiscovered"
       ],
@@ -51764,7 +51711,7 @@
           "base exp": 85,
           "growth rate": 90,
           "base friendship": 66,
-          "gender": 75,
+          "gender": 80,
           "egg groups": 90,
           "egg cycles": 90,
           "level-up moves": 60,

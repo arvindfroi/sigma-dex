@@ -3,7 +3,7 @@
 # A Pokemon that is not listed here is judged from its stats and its design text ("legendary" in the concept).
 # Earlier stages of a legendary (like Cosmog) count as part of a legendary line.
 
-legendary: [bergflabbser, maagamad, sabertann, gravriel, rockedeer, moosus, felk]
+legendary: [bergflabbser, maagamad, sabertann, gravriel, rockedeer, moosus, felk, tusksir, ledrake, pegalaxy, thooji]   # last four: Arvind 7 Dec 2026
 mythical: [sandrema]
 
 # Groups that belong together (they get matching numbers).
