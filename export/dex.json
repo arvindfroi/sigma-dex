@@ -45442,6 +45442,7 @@
           "name": "Unfused",
           "changes": "battle",
           "how": "this is the base form",
+          "look": "A muscled Snowman with a hat and a blue scarf standing on skis",
           "sid": "nebur-form-unfused"
         }
       ],
@@ -53690,6 +53691,14 @@
           ],
           "abilities": {
             "primary": "Wither Storm"
+          },
+          "base_stats": {
+            "hp": 255,
+            "attack": 130,
+            "defense": 215,
+            "sp_attack": 200,
+            "sp_defense": 215,
+            "speed": 110
           },
           "look": "Withstar grown into the huge Wither Storm: a dark purple body with three heads, writhing tentacles and a glowing command block in its middle. It floats inside a dark storm.",
           "notes": "Stats not decided yet (empty = same as Withstar). The look text is Claude's draft: change it to match your sprites.",

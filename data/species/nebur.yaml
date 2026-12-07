@@ -62,6 +62,7 @@ forms:
   - name: Unfused
     changes: battle
     how: this is the base form
+    look: A muscled Snowman with a hat and a blue scarf standing on skis
     sid: nebur-form-unfused
 
 # --- Moves ---

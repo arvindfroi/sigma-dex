@@ -64,6 +64,7 @@ forms:
     how: "In battle, the first time it would faint (a hit, or poison, sandstorm, Leech Seed and the like), it stays in the battle instead, changes into this form and heals to full HP. Its ability changes from Channeling to Wither Storm, which starts the storm. Once per battle; after that it can faint. Both the boss and the player's own Withstar do this."
     types: [Ghost, Dragon]
     abilities: {primary: Wither Storm}
+    base_stats: {hp: 255, attack: 130, defense: 215, sp_attack: 200, sp_defense: 215, speed: 110}
     look: "Withstar grown into the huge Wither Storm: a dark purple body with three heads, writhing tentacles and a glowing command block in its middle. It floats inside a dark storm."
     notes: "Stats not decided yet (empty = same as Withstar). The look text is Claude's draft: change it to match your sprites."
     sid: withstar-form-wither-storm
