@@ -65,7 +65,7 @@ A Pokemon is exported once it has base stats, a valid type, an ability and a lev
 - **Sukunomon** needs: an ability that exists in the game
 - **Gravideity** needs: an ability that exists in the game
 - **Gingalaxy** needs: an ability that exists in the game
-- **Helldes** needs: base stats, an ability that exists in the game, a level-up move that exists in the game
+- **Helldes** needs: an ability that exists in the game, a level-up move that exists in the game
 - **Ledrake** needs: an ability that exists in the game
 - **Felk** needs: an ability that exists in the game
 - **Moosus** needs: an ability that exists in the game

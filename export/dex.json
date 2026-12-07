@@ -51778,15 +51778,15 @@
       "abilities": {
         "primary": "Spinner",
         "secondary": null,
-        "hidden": "Stamina"
+        "hidden": "Bad Dreams"
       },
       "base_stats": {
-        "hp": null,
-        "attack": null,
-        "defense": null,
-        "sp_attack": null,
-        "sp_defense": null,
-        "speed": null
+        "hp": 93,
+        "attack": 145,
+        "defense": 105,
+        "sp_attack": 81,
+        "sp_defense": 66,
+        "speed": 90
       },
       "ev_yield": null,
       "catch_rate": null,
