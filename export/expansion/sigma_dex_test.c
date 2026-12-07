@@ -3477,6 +3477,34 @@ SINGLE_BATTLE_TEST("Sigma dex: Horaxander can use its first move in battle")
     }
 }
 
+TEST("Sigma dex: Dinoactyl has the data from its species file")
+{
+    const struct SpeciesInfo *info = &gSpeciesInfo[SPECIES_DINOACTYL];
+    EXPECT_EQ(info->baseHP, 85);
+    EXPECT_EQ(info->baseAttack, 70);
+    EXPECT_EQ(info->baseDefense, 75);
+    EXPECT_EQ(info->baseSpeed, 70);
+    EXPECT_EQ(info->baseSpAttack, 125);
+    EXPECT_EQ(info->baseSpDefense, 90);
+    EXPECT_EQ(info->types[0], TYPE_DRAGON);
+    EXPECT_EQ(info->types[1], TYPE_GROUND);
+    EXPECT_EQ(info->abilities[0], ABILITY_ROUGH_SKIN);
+    EXPECT_EQ(info->levelUpLearnset[0].move, MOVE_LEER);
+    EXPECT_EQ(GetSpeciesName(SPECIES_DINOACTYL)[0], CHAR_D);
+}
+
+SINGLE_BATTLE_TEST("Sigma dex: Dinoactyl can use its first move in battle")
+{
+    GIVEN {
+        PLAYER(SPECIES_DINOACTYL) { Moves(MOVE_LEER); }
+        OPPONENT(SPECIES_WOBBUFFET);
+    } WHEN {
+        TURN { MOVE(player, MOVE_LEER); }
+    } SCENE {
+        ANIMATION(ANIM_TYPE_MOVE, MOVE_LEER, player);
+    }
+}
+
 TEST("Sigma dex: Steinar has the data from its species file")
 {
     const struct SpeciesInfo *info = &gSpeciesInfo[SPECIES_STEINAR];
@@ -3497,6 +3525,34 @@ SINGLE_BATTLE_TEST("Sigma dex: Steinar can use its first move in battle")
 {
     GIVEN {
         PLAYER(SPECIES_STEINAR) { Moves(MOVE_HARDEN); }
+        OPPONENT(SPECIES_WOBBUFFET);
+    } WHEN {
+        TURN { MOVE(player, MOVE_HARDEN); }
+    } SCENE {
+        ANIMATION(ANIM_TYPE_MOVE, MOVE_HARDEN, player);
+    }
+}
+
+TEST("Sigma dex: Steinarur has the data from its species file")
+{
+    const struct SpeciesInfo *info = &gSpeciesInfo[SPECIES_STEINARUR];
+    EXPECT_EQ(info->baseHP, 96);
+    EXPECT_EQ(info->baseAttack, 100);
+    EXPECT_EQ(info->baseDefense, 110);
+    EXPECT_EQ(info->baseSpeed, 19);
+    EXPECT_EQ(info->baseSpAttack, 15);
+    EXPECT_EQ(info->baseSpDefense, 80);
+    EXPECT_EQ(info->types[0], TYPE_ROCK);
+    EXPECT_EQ(info->types[1], TYPE_POISON);
+    EXPECT_EQ(info->abilities[0], ABILITY_STURDY);
+    EXPECT_EQ(info->levelUpLearnset[0].move, MOVE_HARDEN);
+    EXPECT_EQ(GetSpeciesName(SPECIES_STEINARUR)[0], CHAR_S);
+}
+
+SINGLE_BATTLE_TEST("Sigma dex: Steinarur can use its first move in battle")
+{
+    GIVEN {
+        PLAYER(SPECIES_STEINARUR) { Moves(MOVE_HARDEN); }
         OPPONENT(SPECIES_WOBBUFFET);
     } WHEN {
         TURN { MOVE(player, MOVE_HARDEN); }
@@ -3530,6 +3586,62 @@ SINGLE_BATTLE_TEST("Sigma dex: Fleinar can use its first move in battle")
         TURN { MOVE(player, MOVE_ACID); }
     } SCENE {
         ANIMATION(ANIM_TYPE_MOVE, MOVE_ACID, player);
+    }
+}
+
+TEST("Sigma dex: Fleinmush has the data from its species file")
+{
+    const struct SpeciesInfo *info = &gSpeciesInfo[SPECIES_FLEINMUSH];
+    EXPECT_EQ(info->baseHP, 96);
+    EXPECT_EQ(info->baseAttack, 15);
+    EXPECT_EQ(info->baseDefense, 80);
+    EXPECT_EQ(info->baseSpeed, 19);
+    EXPECT_EQ(info->baseSpAttack, 100);
+    EXPECT_EQ(info->baseSpDefense, 110);
+    EXPECT_EQ(info->types[0], TYPE_POISON);
+    EXPECT_EQ(info->types[1], TYPE_PSYCHIC);
+    EXPECT_EQ(info->abilities[0], ABILITY_CURIOUS_MEDICINE);
+    EXPECT_EQ(info->levelUpLearnset[0].move, MOVE_ACID);
+    EXPECT_EQ(GetSpeciesName(SPECIES_FLEINMUSH)[0], CHAR_F);
+}
+
+SINGLE_BATTLE_TEST("Sigma dex: Fleinmush can use its first move in battle")
+{
+    GIVEN {
+        PLAYER(SPECIES_FLEINMUSH) { Moves(MOVE_ACID); }
+        OPPONENT(SPECIES_WOBBUFFET);
+    } WHEN {
+        TURN { MOVE(player, MOVE_ACID); }
+    } SCENE {
+        ANIMATION(ANIM_TYPE_MOVE, MOVE_ACID, player);
+    }
+}
+
+TEST("Sigma dex: Daytard has the data from its species file")
+{
+    const struct SpeciesInfo *info = &gSpeciesInfo[SPECIES_DAYTARD];
+    EXPECT_EQ(info->baseHP, 20);
+    EXPECT_EQ(info->baseAttack, 30);
+    EXPECT_EQ(info->baseDefense, 30);
+    EXPECT_EQ(info->baseSpeed, 55);
+    EXPECT_EQ(info->baseSpAttack, 30);
+    EXPECT_EQ(info->baseSpDefense, 30);
+    EXPECT_EQ(info->types[0], TYPE_BUG);
+    EXPECT_EQ(info->types[1], TYPE_BUG);
+    EXPECT_EQ(info->abilities[0], ABILITY_OBLIVIOUS);
+    EXPECT_EQ(info->levelUpLearnset[0].move, MOVE_GROWL);
+    EXPECT_EQ(GetSpeciesName(SPECIES_DAYTARD)[0], CHAR_D);
+}
+
+SINGLE_BATTLE_TEST("Sigma dex: Daytard can use its first move in battle")
+{
+    GIVEN {
+        PLAYER(SPECIES_DAYTARD) { Moves(MOVE_GROWL); }
+        OPPONENT(SPECIES_WOBBUFFET);
+    } WHEN {
+        TURN { MOVE(player, MOVE_GROWL); }
+    } SCENE {
+        ANIMATION(ANIM_TYPE_MOVE, MOVE_GROWL, player);
     }
 }
 

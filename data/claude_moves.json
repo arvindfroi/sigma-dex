@@ -4247,6 +4247,75 @@
    "Fake Out"
   ]
  },
+ "clut": {
+  "_hash": "492bc2e1f89a",
+  "level_up": [
+   [
+    1,
+    "Sand Attack"
+   ],
+   [
+    1,
+    "Smog"
+   ],
+   [
+    4,
+    "Tackle"
+   ],
+   [
+    6,
+    "Acid"
+   ],
+   [
+    9,
+    "Mud Shot"
+   ],
+   [
+    14,
+    "Hypnosis"
+   ],
+   [
+    16,
+    "Acid Spray"
+   ],
+   [
+    21,
+    "Ancient Power"
+   ],
+   [
+    24,
+    "Venoshock"
+   ],
+   [
+    30,
+    "Stealth Rock"
+   ],
+   [
+    31,
+    "Sludge Wave"
+   ],
+   [
+    34,
+    "Sandstorm"
+   ],
+   [
+    45,
+    "Earth Power"
+   ],
+   [
+    1,
+    "Tearful Look"
+   ],
+   [
+    3,
+    "Mud-Slap"
+   ],
+   [
+    12,
+    "Rollout"
+   ]
+  ]
+ },
  "coatail": {
   "_hash": "57817df963e8",
   "level_up": [
@@ -6124,6 +6193,85 @@
    "Zen Headbutt"
   ]
  },
+ "daytard": {
+  "_hash": "28a0a143c870",
+  "level_up": [
+   [
+    1,
+    "Growl"
+   ],
+   [
+    1,
+    "String Shot"
+   ],
+   [
+    9,
+    "Struggle Bug"
+   ],
+   [
+    10,
+    "Tackle"
+   ],
+   [
+    11,
+    "Fell Stinger"
+   ],
+   [
+    12,
+    "Supersonic"
+   ],
+   [
+    15,
+    "Bug Bite"
+   ],
+   [
+    20,
+    "Headbutt"
+   ],
+   [
+    25,
+    "Pin Missile"
+   ],
+   [
+    28,
+    "Take Down"
+   ],
+   [
+    32,
+    "Giga Drain"
+   ],
+   [
+    41,
+    "First Impression"
+   ],
+   [
+    44,
+    "Leech Life"
+   ],
+   [
+    45,
+    "Bug Buzz"
+   ],
+   [
+    46,
+    "Double-Edge"
+   ]
+  ],
+  "tm_hm": [
+   "Sleep Talk",
+   "Protect",
+   "Endure",
+   "Facade",
+   "Rest",
+   "Substitute",
+   "Hidden Power",
+   "Attract",
+   "Swagger",
+   "Return",
+   "Toxic",
+   "Frustration"
+  ]
+ },
  "de-es-lite": {
   "_hash": "b1b1a6a920d5",
   "level_up": [
@@ -6233,6 +6381,100 @@
    "Thunder Fang",
    "Thunder Punch",
    "Volt Switch"
+  ]
+ },
+ "demetiscet": {
+  "_hash": "f07564785bf4",
+  "level_up": [
+   [
+    1,
+    "Leer"
+   ],
+   [
+    1,
+    "Struggle Bug"
+   ],
+   [
+    1,
+    "Tackle"
+   ],
+   [
+    3,
+    "Quick Attack"
+   ],
+   [
+    5,
+    "Sweet Scent"
+   ],
+   [
+    8,
+    "Screech"
+   ],
+   [
+    15,
+    "Withdraw"
+   ],
+   [
+    20,
+    "Bug Bite"
+   ],
+   [
+    23,
+    "Take Down"
+   ],
+   [
+    29,
+    "Agility"
+   ],
+   [
+    31,
+    "Sucker Punch"
+   ],
+   [
+    37,
+    "Flail"
+   ],
+   [
+    40,
+    "X-Scissor"
+   ],
+   [
+    41,
+    "Bug Buzz"
+   ],
+   [
+    47,
+    "Double-Edge"
+   ]
+  ],
+  "tm_hm": [
+   "Sludge Bomb",
+   "Substitute",
+   "Endure",
+   "Rest",
+   "Sleep Talk",
+   "Facade",
+   "Protect",
+   "Swagger",
+   "Toxic",
+   "Hidden Power",
+   "Return",
+   "Frustration",
+   "Giga Impact",
+   "Attract",
+   "Hyper Beam",
+   "Secret Power",
+   "Sunny Day",
+   "Rain Dance",
+   "Lunge",
+   "Thief",
+   "Solar Beam",
+   "Giga Drain",
+   "Captivate",
+   "Aerial Ace",
+   "Silver Wind",
+   "U-turn",
+   "Rock Smash"
   ]
  },
  "detecup": {
@@ -6671,6 +6913,105 @@
    "Heat Wave",
    "Hurricane",
    "Sky Attack"
+  ]
+ },
+ "dinoactyl": {
+  "_hash": "fac921ac1945",
+  "level_up": [
+   [
+    1,
+    "Leer"
+   ],
+   [
+    1,
+    "Sand Attack"
+   ],
+   [
+    4,
+    "Tackle"
+   ],
+   [
+    5,
+    "Supersonic"
+   ],
+   [
+    9,
+    "Mud Shot"
+   ],
+   [
+    10,
+    "Focus Energy"
+   ],
+   [
+    16,
+    "Bite"
+   ],
+   [
+    20,
+    "Scary Face"
+   ],
+   [
+    30,
+    "Dragon Breath"
+   ],
+   [
+    33,
+    "Dragon Claw"
+   ],
+   [
+    36,
+    "Screech"
+   ],
+   [
+    43,
+    "Dragon Dance"
+   ],
+   [
+    45,
+    "Earth Power"
+   ],
+   [
+    48,
+    "Dragon Pulse"
+   ],
+   [
+    49,
+    "Outrage"
+   ],
+   [
+    70,
+    "Dragon Rush"
+   ]
+  ],
+  "tm_hm": [
+   "Protect",
+   "Sleep Talk",
+   "Substitute",
+   "Rest",
+   "Endure",
+   "Facade",
+   "Sunny Day",
+   "Attract",
+   "Hyper Beam",
+   "Rain Dance",
+   "Hidden Power",
+   "Swagger",
+   "Earthquake",
+   "Return",
+   "Toxic",
+   "Bulldoze",
+   "Giga Impact",
+   "Stealth Rock",
+   "Dig",
+   "Sandstorm",
+   "Frustration",
+   "Secret Power",
+   "Rock Tomb",
+   "Rock Slide",
+   "Stone Edge",
+   "Scorching Sands",
+   "Focus Blast",
+   "High Horsepower"
   ]
  },
  "docuphant": {
@@ -8185,6 +8526,116 @@
   "tutor": [
    "Body Slam",
    "Zen Headbutt"
+  ]
+ },
+ "fleinmuch": {
+  "_hash": "d3d6f2d68421",
+  "level_up": [
+   [
+    1,
+    "Acid"
+   ],
+   [
+    1,
+    "Confusion"
+   ],
+   [
+    1,
+    "Hypnosis"
+   ],
+   [
+    1,
+    "Smog"
+   ],
+   [
+    12,
+    "Clear Smog"
+   ],
+   [
+    14,
+    "Poison Powder"
+   ],
+   [
+    16,
+    "Acid Spray"
+   ],
+   [
+    17,
+    "Poison Gas"
+   ],
+   [
+    18,
+    "Stored Power"
+   ],
+   [
+    19,
+    "Psybeam"
+   ],
+   [
+    22,
+    "Venoshock"
+   ],
+   [
+    27,
+    "Psyshock"
+   ],
+   [
+    33,
+    "Nasty Plot"
+   ],
+   [
+    38,
+    "Extrasensory"
+   ],
+   [
+    41,
+    "Psychic"
+   ],
+   [
+    50,
+    "Sludge Wave"
+   ],
+   [
+    51,
+    "Future Sight"
+   ]
+  ],
+  "tm_hm": [
+   "Thief",
+   "Rest",
+   "Endure",
+   "Substitute",
+   "Sleep Talk",
+   "Protect",
+   "Facade",
+   "Toxic",
+   "Giga Impact",
+   "Sludge Bomb",
+   "Hyper Beam",
+   "Light Screen",
+   "Attract",
+   "Swagger",
+   "Calm Mind",
+   "Sunny Day",
+   "Frustration",
+   "Return",
+   "Hidden Power",
+   "Rain Dance",
+   "Reflect",
+   "Shadow Ball",
+   "Trick Room",
+   "Secret Power",
+   "Skill Swap",
+   "Expanding Force",
+   "Energy Ball",
+   "Flash",
+   "Psychic Terrain",
+   "Psych Up",
+   "Safeguard",
+   "Grass Knot",
+   "Captivate",
+   "Thunder Wave",
+   "Poison Jab"
   ]
  },
  "fleuroom": {
@@ -12964,6 +13415,42 @@
    "Hyper Voice"
   ]
  },
+ "kvartide": {
+  "_hash": "bd52c75baeea",
+  "tm_hm": [
+   "Rest",
+   "Sleep Talk",
+   "Substitute",
+   "Protect",
+   "Endure",
+   "Rain Dance",
+   "Facade",
+   "Hyper Beam",
+   "Surf",
+   "Swagger",
+   "Toxic",
+   "Sunny Day",
+   "Hidden Power",
+   "Giga Impact",
+   "Return",
+   "Frustration",
+   "Scald",
+   "Whirlpool",
+   "Attract",
+   "Secret Power",
+   "Waterfall",
+   "Liquidation",
+   "Blizzard",
+   "Thief",
+   "Ice Beam",
+   "Psych Up",
+   "Flip Turn",
+   "Will-O-Wisp",
+   "Taunt",
+   "Calm Mind",
+   "Hail"
+  ]
+ },
  "lapper": {
   "_hash": "bfdf8558a489",
   "egg": [
@@ -13789,6 +14276,109 @@
    "Curse",
    "Zen Headbutt",
    "Night Slash"
+  ]
+ },
+ "ledrake": {
+  "_hash": "b204a0d2a237",
+  "level_up": [
+   [
+    1,
+    "Focus Energy"
+   ],
+   [
+    1,
+    "Growl"
+   ],
+   [
+    1,
+    "Leer"
+   ],
+   [
+    6,
+    "Tackle"
+   ],
+   [
+    13,
+    "Bite"
+   ],
+   [
+    18,
+    "Dragon Breath"
+   ],
+   [
+    30,
+    "Scary Face"
+   ],
+   [
+    36,
+    "Dragon Dance"
+   ],
+   [
+    37,
+    "Dragon Claw"
+   ],
+   [
+    40,
+    "Crunch"
+   ],
+   [
+    42,
+    "Dragon Pulse"
+   ],
+   [
+    48,
+    "Flamethrower"
+   ],
+   [
+    56,
+    "Dragon Rush"
+   ],
+   [
+    77,
+    "Outrage"
+   ],
+   [
+    7,
+    "Ember"
+   ],
+   [
+    72,
+    "Draco Meteor"
+   ]
+  ],
+  "tm_hm": [
+   "Sleep Talk",
+   "Rest",
+   "Protect",
+   "Substitute",
+   "Rain Dance",
+   "Endure",
+   "Hidden Power",
+   "Facade",
+   "Swagger",
+   "Frustration",
+   "Return",
+   "Hyper Beam",
+   "Toxic",
+   "Attract",
+   "Giga Impact",
+   "Sunny Day",
+   "Secret Power",
+   "Fire Blast",
+   "Surf",
+   "Earthquake",
+   "Shock Wave",
+   "Light Screen",
+   "Iron Tail",
+   "Focus Blast",
+   "Aerial Ace",
+   "Shadow Claw",
+   "Safeguard",
+   "Rock Slide",
+   "Solar Beam",
+   "Rock Tomb",
+   "Ice Beam",
+   "Meteor Beam"
   ]
  },
  "leo": {
@@ -16750,6 +17340,107 @@
    "Poltergeist"
   ]
  },
+ "pegalaxy": {
+  "_hash": "d0c50d4a4222",
+  "level_up": [
+   [
+    1,
+    "Growl"
+   ],
+   [
+    1,
+    "Leer"
+   ],
+   [
+    6,
+    "Tackle"
+   ],
+   [
+    9,
+    "Quick Attack"
+   ],
+   [
+    13,
+    "Bite"
+   ],
+   [
+    19,
+    "Wing Attack"
+   ],
+   [
+    27,
+    "Tailwind"
+   ],
+   [
+    35,
+    "Agility"
+   ],
+   [
+    36,
+    "Air Slash"
+   ],
+   [
+    40,
+    "Roost"
+   ],
+   [
+    41,
+    "Crunch"
+   ],
+   [
+    65,
+    "Brave Bird"
+   ],
+   [
+    67,
+    "Hurricane"
+   ],
+   [
+    1,
+    "Gust"
+   ],
+   [
+    15,
+    "Stomp"
+   ],
+   [
+    24,
+    "Swift"
+   ],
+   [
+    31,
+    "Bounce"
+   ]
+  ],
+  "tm_hm": [
+   "Protect",
+   "Sleep Talk",
+   "Substitute",
+   "Rest",
+   "Endure",
+   "Facade",
+   "Aerial Ace",
+   "Giga Impact",
+   "Swagger",
+   "Attract",
+   "Hyper Beam",
+   "Rain Dance",
+   "Hidden Power",
+   "Frustration",
+   "Sunny Day",
+   "Fly",
+   "Toxic",
+   "Dual Wingbeat",
+   "Return",
+   "Thief",
+   "Steel Wing",
+   "Taunt",
+   "U-turn",
+   "Secret Power",
+   "Swords Dance",
+   "Captivate"
+  ]
+ },
  "phantomb": {
   "_hash": "79a1577568fc",
   "egg": [
@@ -17142,6 +17833,87 @@
    "Solar Blade",
    "Synthesis",
    "Body Slam"
+  ]
+ },
+ "plumbuzzz": {
+  "_hash": "3d18a1391a30",
+  "level_up": [
+   [
+    1,
+    "Fury Cutter"
+   ],
+   [
+    1,
+    "Leer"
+   ],
+   [
+    1,
+    "Tackle"
+   ],
+   [
+    3,
+    "Quick Attack"
+   ],
+   [
+    5,
+    "Sweet Scent"
+   ],
+   [
+    10,
+    "Silver Wind"
+   ],
+   [
+    15,
+    "Withdraw"
+   ],
+   [
+    20,
+    "Bug Bite"
+   ],
+   [
+    22,
+    "Struggle Bug"
+   ],
+   [
+    28,
+    "Sucker Punch"
+   ],
+   [
+    32,
+    "Bug Buzz"
+   ],
+   [
+    36,
+    "X-Scissor"
+   ],
+   [
+    42,
+    "First Impression"
+   ]
+  ],
+  "tm_hm": [
+   "Thief",
+   "U-turn",
+   "Protect",
+   "Substitute",
+   "Facade",
+   "Endure",
+   "Swagger",
+   "Return",
+   "Frustration",
+   "Attract",
+   "Hidden Power",
+   "Toxic",
+   "Secret Power",
+   "Lunge",
+   "Sunny Day",
+   "Aerial Ace",
+   "Rain Dance",
+   "Rock Smash",
+   "Giga Drain",
+   "Brick Break",
+   "Flash",
+   "Solar Beam"
   ]
  },
  "praxis": {
@@ -17719,6 +18491,62 @@
   "tutor": [
    "Nasty Plot",
    "Snarl"
+  ]
+ },
+ "raymon": {
+  "_hash": "cbef74ab6452",
+  "tm_hm": [
+   "Rest",
+   "Sleep Talk",
+   "Protect",
+   "Substitute",
+   "Endure",
+   "Facade",
+   "Sunny Day",
+   "Rain Dance",
+   "Hyper Beam",
+   "Swagger",
+   "Hidden Power",
+   "Attract",
+   "Frustration",
+   "Giga Impact",
+   "Return",
+   "Secret Power",
+   "Shadow Ball",
+   "Thunderbolt",
+   "Shock Wave",
+   "Thunder Wave",
+   "Thunder",
+   "Blizzard",
+   "Captivate",
+   "Thief",
+   "Psych Up",
+   "Ice Beam",
+   "Solar Beam",
+   "Charge Beam",
+   "Focus Blast",
+   "Water Pulse",
+   "Flash",
+   "Light Screen",
+   "Calm Mind",
+   "Safeguard",
+   "Flamethrower",
+   "Whirlpool",
+   "Dig",
+   "Grass Knot",
+   "Surf",
+   "Strength",
+   "Taunt",
+   "U-turn",
+   "Focus Punch",
+   "Play Rough",
+   "Fire Blast",
+   "Rock Smash",
+   "Rock Tomb",
+   "Rock Slide",
+   "Reflect",
+   "Brick Break",
+   "Earthquake"
   ]
  },
  "razox": {
@@ -21555,6 +22383,119 @@
    "Power Gem"
   ]
  },
+ "steinarur": {
+  "_hash": "96368485ba53",
+  "level_up": [
+   [
+    1,
+    "Harden"
+   ],
+   [
+    1,
+    "Poison Sting"
+   ],
+   [
+    1,
+    "Rock Throw"
+   ],
+   [
+    1,
+    "Rollout"
+   ],
+   [
+    1,
+    "Tackle"
+   ],
+   [
+    15,
+    "Rock Polish"
+   ],
+   [
+    16,
+    "Headbutt"
+   ],
+   [
+    17,
+    "Poison Fang"
+   ],
+   [
+    18,
+    "Bite"
+   ],
+   [
+    20,
+    "Ancient Power"
+   ],
+   [
+    20,
+    "Iron Defense"
+   ],
+   [
+    26,
+    "Rock Slide"
+   ],
+   [
+    30,
+    "Take Down"
+   ],
+   [
+    32,
+    "Rock Blast"
+   ],
+   [
+    40,
+    "Poison Jab"
+   ],
+   [
+    47,
+    "Earthquake"
+   ],
+   [
+    51,
+    "Gunk Shot"
+   ],
+   [
+    54,
+    "Stone Edge"
+   ],
+   [
+    59,
+    "Head Smash"
+   ]
+  ],
+  "tm_hm": [
+   "Endure",
+   "Protect",
+   "Substitute",
+   "Sleep Talk",
+   "Facade",
+   "Rest",
+   "Toxic",
+   "Giga Impact",
+   "Rock Tomb",
+   "Sandstorm",
+   "Return",
+   "Swagger",
+   "Hidden Power",
+   "Frustration",
+   "Attract",
+   "Stealth Rock",
+   "Secret Power",
+   "Hyper Beam",
+   "Dig",
+   "Bulldoze",
+   "Sunny Day",
+   "Rock Smash",
+   "Strength",
+   "Sludge Bomb",
+   "Rain Dance",
+   "Captivate",
+   "Venoshock",
+   "Meteor Beam",
+   "Thief",
+   "Body Press"
+  ]
+ },
  "stonma": {
   "_hash": "23032173ea2a",
   "egg": [
@@ -22290,6 +23231,110 @@
    "Aqua Tail",
    "Body Slam",
    "Icy Wind"
+  ]
+ },
+ "thooji": {
+  "_hash": "696ad8dcce54",
+  "level_up": [
+   [
+    1,
+    "Focus Energy"
+   ],
+   [
+    1,
+    "Leer"
+   ],
+   [
+    6,
+    "Tackle"
+   ],
+   [
+    7,
+    "Arm Thrust"
+   ],
+   [
+    9,
+    "Quick Attack"
+   ],
+   [
+    14,
+    "Feint"
+   ],
+   [
+    15,
+    "Slash"
+   ],
+   [
+    16,
+    "Mach Punch"
+   ],
+   [
+    17,
+    "Vital Throw"
+   ],
+   [
+    29,
+    "Detect"
+   ],
+   [
+    32,
+    "Bulk Up"
+   ],
+   [
+    50,
+    "Hammer Arm"
+   ],
+   [
+    54,
+    "Superpower"
+   ],
+   [
+    70,
+    "Close Combat"
+   ],
+   [
+    11,
+    "Smokescreen"
+   ]
+  ],
+  "tm_hm": [
+   "Rest",
+   "Sleep Talk",
+   "Substitute",
+   "Protect",
+   "Endure",
+   "Facade",
+   "Brick Break",
+   "Focus Blast",
+   "Giga Impact",
+   "Coaching",
+   "Sunny Day",
+   "Rock Smash",
+   "Attract",
+   "Toxic",
+   "Swagger",
+   "Hyper Beam",
+   "Frustration",
+   "Low Sweep",
+   "Return",
+   "Rain Dance",
+   "Hidden Power",
+   "Rock Slide",
+   "Stone Edge",
+   "Earthquake",
+   "Drain Punch",
+   "Rock Tomb",
+   "Bulldoze",
+   "Payback",
+   "Taunt",
+   "Swords Dance",
+   "Secret Power",
+   "Dig",
+   "Strength",
+   "Poison Jab",
+   "Thief",
+   "Focus Punch",
+   "Body Press"
   ]
  },
  "tinky": {
@@ -23162,6 +24207,95 @@
    "Body Slam",
    "Icicle Spear",
    "Icy Wind"
+  ]
+ },
+ "tusksir": {
+  "_hash": "5d8e3eb6f190",
+  "level_up": [
+   [
+    1,
+    "Growl"
+   ],
+   [
+    1,
+    "Leer"
+   ],
+   [
+    1,
+    "Tail Whip"
+   ],
+   [
+    6,
+    "Tackle"
+   ],
+   [
+    7,
+    "Ember"
+   ],
+   [
+    9,
+    "Quick Attack"
+   ],
+   [
+    14,
+    "Fire Spin"
+   ],
+   [
+    19,
+    "Flame Charge"
+   ],
+   [
+    26,
+    "Focus Energy"
+   ],
+   [
+    27,
+    "Incinerate"
+   ],
+   [
+    35,
+    "Agility"
+   ],
+   [
+    36,
+    "Echoed Voice"
+   ],
+   [
+    37,
+    "Tri Attack"
+   ],
+   [
+    42,
+    "Take Down"
+   ],
+   [
+    47,
+    "Hyper Voice"
+   ],
+   [
+    48,
+    "Lava Plume"
+   ],
+   [
+    49,
+    "Flamethrower"
+   ],
+   [
+    57,
+    "Inferno"
+   ],
+   [
+    78,
+    "Flare Blitz"
+   ],
+   [
+    20,
+    "Horn Attack"
+   ],
+   [
+    32,
+    "Hypnosis"
+   ]
   ]
  },
  "twemp": {

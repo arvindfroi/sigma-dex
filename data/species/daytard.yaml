@@ -34,15 +34,15 @@ base_stats:              # each 1-255
   speed: 55
 
 ev_yield: {speed: 1}     # EVs given when defeated, 1-3 points total, e.g. {speed: 1}
-catch_rate:              # 3 (legendary) to 255 (very easy)
-base_exp:                # exp yield when defeated, e.g. 64
-growth_rate:             # erratic fast medium_fast medium_slow slow fluctuating
-base_friendship:         # 70 is the standard value
+catch_rate: 190          # 3 (legendary) to 255 (very easy)
+base_exp: 39             # exp yield when defeated, e.g. 64
+growth_rate: medium_fast # erratic fast medium_fast medium_slow slow fluctuating
+base_friendship: 70      # 70 is the standard value
 
 # --- Breeding ---
-gender:                  # percent male: 0, 12.5, 25, 50, 75, 87.5, 100 - or genderless
-egg_groups: []           # 1 or 2, e.g. [field, grass]
-egg_cycles:              # hatch time, 20 is typical
+gender: 50               # percent male: 0, 12.5, 25, 50, 75, 87.5, 100 - or genderless
+egg_groups: [bug]        # 1 or 2, e.g. [field, grass]
+egg_cycles: 15           # hatch time, 20 is typical
 
 held_items:              # items wild ones can hold (optional)
   common:
@@ -65,8 +65,26 @@ forms: []
 
 # --- Moves ---
 learnset:
-  level_up: []           # e.g. [{level: 1, move: Tackle}, {level: 7, move: Vine Whip}]; level 0 = learned when evolving into this Pokemon
-  tm_hm: []              # e.g. [Cut, Solar Beam] - only the game's TMs and HMs
+  # e.g. [{level: 1, move: Tackle}, {level: 7, move: Vine Whip}]; level 0 = learned when evolving into this Pokemon
+  level_up:
+    - {level: 1, move: Growl}
+    - {level: 1, move: String Shot}
+    - {level: 9, move: Struggle Bug}
+    - {level: 10, move: Tackle}
+    - {level: 11, move: Fell Stinger}
+    - {level: 12, move: Supersonic}
+    - {level: 15, move: Bug Bite}
+    - {level: 20, move: Headbutt}
+    - {level: 25, move: Pin Missile}
+    - {level: 28, move: Take Down}
+    - {level: 32, move: Giga Drain}
+    - {level: 41, move: First Impression}
+    - {level: 44, move: Leech Life}
+    - {level: 45, move: Bug Buzz}
+    - {level: 46, move: Double-Edge}
+  # e.g. [Cut, Solar Beam] - only the game's TMs and HMs
+  tm_hm: [Sleep Talk, Protect, Endure, Facade, Rest, Substitute, Hidden Power, Attract,
+          Swagger, Return, Toxic, Frustration]
   tutor: []              # moves a move tutor can teach it
   egg: []                # only needed for the first stage of an evolution line
 
@@ -81,7 +99,9 @@ design:
   wishes:                # for Claude: how it should play, move ideas
   claude_fill: false     # true = Claude may fill in what is missing
   # fields Claude filled in (people can change them)
-  filled_by_claude: [category, description, look, body color, footprint, height, weight]
+  filled_by_claude: [category, description, look, body color, footprint, height, weight,
+                     catch rate, base exp, growth rate, base friendship, gender, egg groups,
+                     egg cycles, level-up moves, "TM/HM moves"]
   claude_sure:             # how sure Claude is about each field it filled in, 0-100 (docs/DEX_DATA.md#letting-claude-fill-in-a-pokemon)
     height: 45
     weight: 45
@@ -90,6 +110,15 @@ design:
     look: 80
     body color: 90
     footprint: 60
+    catch rate: 60
+    base exp: 85
+    growth rate: 56
+    base friendship: 90
+    gender: 78
+    egg groups: 75
+    egg cycles: 65
+    level-up moves: 60
+    "TM/HM moves": 65
   body_shape: a body with one pair of wings
   movement: "It flies, flapping its wings."
   look: "It is a fat white and pink round fly with a huge open grinning mouth and a small green-rimmed eye. It has two small green wings on its back, a green sprout on its head and short thin legs."
