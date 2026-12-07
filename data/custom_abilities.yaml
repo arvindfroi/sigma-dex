@@ -44,6 +44,9 @@ abilities:
     weather
 
     If snow, sand, or no weather it randomly spawns sunlight OR rain'
+  notes: 'In the game (7 Dec 2026): Wither Storm is switched like Delta Stream (extremely harsh sunlight
+    or heavy rain at random). The strong weathers it makes last 5 turns; rain and sun 5 turns (8 with
+    Damp Rock / Heat Rock).'
   designer: arvind
 - id: cold-hearted
   name: Cold-hearted
@@ -316,20 +319,21 @@ abilities:
   name: Wither Storm
   description: Calls a Wither Storm that hides Ghost weak spots and heals it.
   effect: 'When this Pokémon enters battle or gets this ability, it calls up the Wither Storm. Withstar
-    gets the ability when it changes into its Wither Storm form at half HP, so the storm starts then.
+    gets the ability when it changes into its Wither Storm form (the first time it would faint), so the
+    storm starts then.
 
 
     The Wither Storm is a strong weather like Delta Stream: rain, sun, sandstorm and snow can''t replace
-    it ("The Wither Storm rages on regardless!"), and it ends when no Pokémon with this ability is on
-    the field. While it lasts:
+    it ("The Wither Storm rages on regardless!"). Only Delta Stream, Primordial Sea, Desolate Land and
+    Climate change can. It ends when no Pokémon with this ability is on the field. While it lasts:
 
     - Ghost-type Pokémon lose their Ghost weaknesses: a Ghost or Dark move that would be super effective
     because of the Ghost type does neutral damage instead ("The Wither Storm weakened the attack!").
 
     - The Pokémon with the ability heals 1/16 of its max HP at the end of each turn.'
   similar_to: Delta Stream
-  notes: 'Version B (Arvind 7 Dec 2026). The change at half HP, the full heal and the 1 HP guard are Withstar''s
-    own rule (see its Wither Storm form), not part of this ability. The storm was tested in a test ROM
-    on a stand-in Pokémon. Battle texts: "A Wither Storm is protecting Ghost-type Pokémon!" when it starts,
-    "The Wither Storm has died down!" when it ends.'
+  notes: 'Version B (Arvind 7 Dec 2026). The change, the full heal and staying in the battle are Withstar''s
+    own rule (see its Wither Storm form), not part of this ability. Built into the game''s engine and
+    tested on a stand-in Pokémon. Battle texts: "A Wither Storm is protecting Ghost-type Pokémon!" when
+    it starts, "The Wither Storm has died down!" when it ends.'
   designer: Arvind
