@@ -34,15 +34,15 @@ base_stats:              # each 1-255
   speed: 70
 
 ev_yield: {sp_attack: 3} # EVs given when defeated, 1-3 points total, e.g. {speed: 1}
-catch_rate:              # 3 (legendary) to 255 (very easy)
-base_exp:                # exp yield when defeated, e.g. 64
-growth_rate:             # erratic fast medium_fast medium_slow slow fluctuating
-base_friendship:         # 70 is the standard value
+catch_rate: 45           # 3 (legendary) to 255 (very easy)
+base_exp: 181            # exp yield when defeated, e.g. 64
+growth_rate: medium_fast # erratic fast medium_fast medium_slow slow fluctuating
+base_friendship: 70      # 70 is the standard value
 
 # --- Breeding ---
-gender:                  # percent male: 0, 12.5, 25, 50, 75, 87.5, 100 - or genderless
-egg_groups: []           # 1 or 2, e.g. [field, grass]
-egg_cycles:              # hatch time, 20 is typical
+gender: 50               # percent male: 0, 12.5, 25, 50, 75, 87.5, 100 - or genderless
+egg_groups: [dragon, field] # 1 or 2, e.g. [field, grass]
+egg_cycles: 20           # hatch time, 20 is typical
 
 held_items:              # items wild ones can hold (optional)
   common:
@@ -68,8 +68,29 @@ forms: []
 
 # --- Moves ---
 learnset:
-  level_up: []           # e.g. [{level: 1, move: Tackle}, {level: 7, move: Vine Whip}]; level 0 = learned when evolving into this Pokemon
-  tm_hm: []              # e.g. [Cut, Solar Beam] - only the game's TMs and HMs
+  # e.g. [{level: 1, move: Tackle}, {level: 7, move: Vine Whip}]; level 0 = learned when evolving into this Pokemon
+  level_up:
+    - {level: 1, move: Leer}
+    - {level: 1, move: Sand Attack}
+    - {level: 4, move: Tackle}
+    - {level: 5, move: Supersonic}
+    - {level: 9, move: Mud Shot}
+    - {level: 10, move: Focus Energy}
+    - {level: 16, move: Bite}
+    - {level: 20, move: Scary Face}
+    - {level: 30, move: Dragon Breath}
+    - {level: 33, move: Dragon Claw}
+    - {level: 36, move: Screech}
+    - {level: 43, move: Dragon Dance}
+    - {level: 45, move: Earth Power}
+    - {level: 48, move: Dragon Pulse}
+    - {level: 49, move: Outrage}
+    - {level: 70, move: Dragon Rush}
+  # e.g. [Cut, Solar Beam] - only the game's TMs and HMs
+  tm_hm: [Protect, Sleep Talk, Substitute, Rest, Endure, Facade, Sunny Day, Attract,
+          Hyper Beam, Rain Dance, Hidden Power, Swagger, Earthquake, Return, Toxic,
+          Bulldoze, Giga Impact, Stealth Rock, Dig, Sandstorm, Frustration, Secret Power,
+          Rock Tomb, Rock Slide, Stone Edge, Scorching Sands, Focus Blast, High Horsepower]
   tutor: []              # moves a move tutor can teach it
   egg: []                # only needed for the first stage of an evolution line
 
@@ -84,13 +105,24 @@ design:
   wishes:                # for Claude: how it should play, move ideas
   claude_fill: false     # true = Claude may fill in what is missing
   # fields Claude filled in (people can change them)
-  filled_by_claude: [category, description, footprint, height, weight]
+  filled_by_claude: [category, description, footprint, height, weight, catch rate, base exp,
+                     growth rate, base friendship, gender, egg groups, egg cycles,
+                     level-up moves, "TM/HM moves"]
   claude_sure:             # how sure Claude is about each field it filled in, 0-100 (docs/DEX_DATA.md#letting-claude-fill-in-a-pokemon)
     height: 45
     weight: 45
     category: 70
     description: 70
     footprint: 60
+    catch rate: 60
+    base exp: 85
+    growth rate: 53
+    base friendship: 90
+    gender: 69
+    egg groups: 42
+    egg cycles: 65
+    level-up moves: 60
+    "TM/HM moves": 65
   body_shape: a body with one pair of wings
   movement: It crawls along the ground on its many legs.
   look: A dragon with 6 eyes and 6 legs connecting its batlike wings together. it has a iridescent skin that looks like bronze or rainbows

@@ -41,7 +41,7 @@ base_friendship: 70      # 70 is the standard value
 
 # --- Breeding ---
 gender: genderless       # percent male: 0, 12.5, 25, 50, 75, 87.5, 100 - or genderless
-egg_groups: [mineral, undiscovered] # 1 or 2, e.g. [field, grass]
+egg_groups: [mineral]    # 1 or 2, e.g. [field, grass]
 egg_cycles: 40           # hatch time, 20 is typical
 
 held_items:              # items wild ones can hold (optional)
@@ -142,6 +142,7 @@ design:
     base friendship: 90
     egg cycles: 90
     footprint: 60
+    egg groups: 85
   body_shape: an upright body on two legs with a tail
   movement: It walks on four legs. # e.g. It walks on four legs. / It floats in the air.
   look: "Custodix is a powerful golden lion with a majestic grey-white mane and two smooth fur tufts covering its eyes. A bright sun emblem marks its forehead, while dark rocky armor with glowing magma cracks protects its shoulders and legs. Its long tail ends in a grey-white tuft, and it can stand upright on its hind legs."

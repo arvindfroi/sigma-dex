@@ -34,15 +34,15 @@ base_stats:              # each 1-255
   speed: 19
 
 ev_yield: {hp: 1, defense: 2} # EVs given when defeated, 1-3 points total, e.g. {speed: 1}
-catch_rate:              # 3 (legendary) to 255 (very easy)
-base_exp:                # exp yield when defeated, e.g. 64
-growth_rate:             # erratic fast medium_fast medium_slow slow fluctuating
-base_friendship:         # 70 is the standard value
+catch_rate: 60           # 3 (legendary) to 255 (very easy)
+base_exp: 147            # exp yield when defeated, e.g. 64
+growth_rate: medium_fast # erratic fast medium_fast medium_slow slow fluctuating
+base_friendship: 70      # 70 is the standard value
 
 # --- Breeding ---
-gender:                  # percent male: 0, 12.5, 25, 50, 75, 87.5, 100 - or genderless
-egg_groups: []           # 1 or 2, e.g. [field, grass]
-egg_cycles:              # hatch time, 20 is typical
+gender: 50               # percent male: 0, 12.5, 25, 50, 75, 87.5, 100 - or genderless
+egg_groups: [mineral]    # 1 or 2, e.g. [field, grass]
+egg_cycles: 20           # hatch time, 20 is typical
 
 held_items:              # items wild ones can hold (optional)
   common:
@@ -68,8 +68,33 @@ forms: []
 
 # --- Moves ---
 learnset:
-  level_up: []           # e.g. [{level: 1, move: Tackle}, {level: 7, move: Vine Whip}]; level 0 = learned when evolving into this Pokemon
-  tm_hm: []              # e.g. [Cut, Solar Beam] - only the game's TMs and HMs
+  # e.g. [{level: 1, move: Tackle}, {level: 7, move: Vine Whip}]; level 0 = learned when evolving into this Pokemon
+  level_up:
+    - {level: 1, move: Harden}
+    - {level: 1, move: Poison Sting}
+    - {level: 1, move: Rock Throw}
+    - {level: 1, move: Rollout}
+    - {level: 1, move: Tackle}
+    - {level: 15, move: Rock Polish}
+    - {level: 16, move: Headbutt}
+    - {level: 17, move: Poison Fang}
+    - {level: 18, move: Bite}
+    - {level: 20, move: Ancient Power}
+    - {level: 20, move: Iron Defense}
+    - {level: 26, move: Rock Slide}
+    - {level: 30, move: Take Down}
+    - {level: 32, move: Rock Blast}
+    - {level: 40, move: Poison Jab}
+    - {level: 47, move: Earthquake}
+    - {level: 51, move: Gunk Shot}
+    - {level: 54, move: Stone Edge}
+    - {level: 59, move: Head Smash}
+  # e.g. [Cut, Solar Beam] - only the game's TMs and HMs
+  tm_hm: [Endure, Protect, Substitute, Sleep Talk, Facade, Rest, Toxic, Giga Impact,
+          Rock Tomb, Sandstorm, Return, Swagger, Hidden Power, Frustration, Attract,
+          Stealth Rock, Secret Power, Hyper Beam, Dig, Bulldoze, Sunny Day, Rock Smash,
+          Strength, Sludge Bomb, Rain Dance, Captivate, Venoshock, Meteor Beam, Thief,
+          Body Press]
   tutor: []              # moves a move tutor can teach it
   egg: []                # only needed for the first stage of an evolution line
 
@@ -85,7 +110,8 @@ design:
   claude_fill: false     # true = Claude may fill in what is missing
   # fields Claude filled in (people can change them)
   filled_by_claude: [category, description, look, concept, body color, footprint, height,
-                     weight]
+                     weight, catch rate, base exp, growth rate, base friendship, gender,
+                     egg groups, egg cycles, level-up moves, "TM/HM moves"]
   claude_sure:             # how sure Claude is about each field it filled in, 0-100 (docs/DEX_DATA.md#letting-claude-fill-in-a-pokemon)
     height: 55
     weight: 55
@@ -95,6 +121,15 @@ design:
     concept: 75
     body color: 90
     footprint: 60
+    catch rate: 60
+    base exp: 85
+    growth rate: 54
+    base friendship: 90
+    gender: 74
+    egg groups: 60
+    egg cycles: 65
+    level-up moves: 60
+    "TM/HM moves": 65
   body_shape: an upright body on two legs without a tail
   movement: It walks upright on two legs.
   look: "It is a grey stone statue with a long carved face, a heavy brow, a long nose and two glowing green eyes. Its body is a diamond-shaped stone with patches of green moss, and it has thick stone arms raised up and short stone legs."

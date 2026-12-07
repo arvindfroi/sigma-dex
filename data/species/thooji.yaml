@@ -33,16 +33,16 @@ base_stats:              # each 1-255
   sp_defense: 70
   speed: 115
 
-ev_yield:                # EVs given when defeated, 1-3 points total, e.g. {speed: 1}
-catch_rate:              # 3 (legendary) to 255 (very easy)
-base_exp:                # exp yield when defeated, e.g. 64
-growth_rate:             # erratic fast medium_fast medium_slow slow fluctuating
-base_friendship:         # 70 is the standard value
+ev_yield: {attack: 2, defense: 1} # EVs given when defeated, 1-3 points total, e.g. {speed: 1}
+catch_rate: 3            # 3 (legendary) to 255 (very easy)
+base_exp: 300            # exp yield when defeated, e.g. 64
+growth_rate: slow        # erratic fast medium_fast medium_slow slow fluctuating
+base_friendship: 0       # 70 is the standard value
 
 # --- Breeding ---
-gender:                  # percent male: 0, 12.5, 25, 50, 75, 87.5, 100 - or genderless
-egg_groups: []           # 1 or 2, e.g. [field, grass]
-egg_cycles:              # hatch time, 20 is typical
+gender: genderless       # percent male: 0, 12.5, 25, 50, 75, 87.5, 100 - or genderless
+egg_groups: [undiscovered] # 1 or 2, e.g. [field, grass]
+egg_cycles: 120          # hatch time, 20 is typical
 
 held_items:              # items wild ones can hold (optional)
   common:
@@ -71,7 +71,27 @@ learnset:
   # e.g. [{level: 1, move: Tackle}, {level: 7, move: Vine Whip}]; level 0 = learned when evolving into this Pokemon
   level_up:
     - {level: 1, move: Inverted Bite of Heaven}
-  tm_hm: []              # e.g. [Cut, Solar Beam] - only the game's TMs and HMs
+    - {level: 1, move: Focus Energy}
+    - {level: 1, move: Leer}
+    - {level: 6, move: Tackle}
+    - {level: 7, move: Arm Thrust}
+    - {level: 9, move: Quick Attack}
+    - {level: 11, move: Smokescreen}
+    - {level: 14, move: Feint}
+    - {level: 15, move: Slash}
+    - {level: 16, move: Mach Punch}
+    - {level: 17, move: Vital Throw}
+    - {level: 29, move: Detect}
+    - {level: 32, move: Bulk Up}
+    - {level: 50, move: Hammer Arm}
+    - {level: 54, move: Superpower}
+    - {level: 70, move: Close Combat}
+  # e.g. [Cut, Solar Beam] - only the game's TMs and HMs
+  tm_hm: [Rest, Sleep Talk, Substitute, Protect, Endure, Facade, Brick Break, Focus Blast,
+          Giga Impact, Coaching, Sunny Day, Rock Smash, Attract, Toxic, Swagger, Hyper Beam,
+          Frustration, Low Sweep, Return, Rain Dance, Hidden Power, Rock Slide, Stone Edge,
+          Earthquake, Drain Punch, Rock Tomb, Bulldoze, Payback, Taunt, Swords Dance,
+          Secret Power, Dig, Strength, Poison Jab, Thief, Focus Punch, Body Press]
   tutor: []              # moves a move tutor can teach it
   egg: []                # only needed for the first stage of an evolution line
 
@@ -87,7 +107,8 @@ design:
   claude_fill: false     # true = Claude may fill in what is missing
   # fields Claude filled in (people can change them)
   filled_by_claude: [body color, footprint, category, description, look, concept, height,
-                     weight]
+                     weight, catch rate, base exp, growth rate, base friendship, gender,
+                     egg groups, egg cycles, level-up moves, "TM/HM moves", EV yield]
   claude_sure:             # how sure Claude is about each field it filled in, 0-100 (docs/DEX_DATA.md#letting-claude-fill-in-a-pokemon)
     height: 45
     weight: 45
@@ -97,6 +118,16 @@ design:
     description: 70
     look: 80
     concept: 75
+    catch rate: 90
+    base exp: 85
+    growth rate: 90
+    base friendship: 62
+    gender: 75
+    egg groups: 90
+    egg cycles: 90
+    level-up moves: 60
+    "TM/HM moves": 65
+    EV yield: 85
   body_shape: a quadruped body # for the sprite studio, e.g. a quadruped body (docs/ART.md#the-sprite-studio)
   movement: It walks on four legs. # e.g. It walks on four legs. / It floats in the air.
   look: "It is a low, four-legged creature with spiky dark navy hair over a pale grey face, a dark navy front body and legs and a white back half. A tall, wavy purple plume of smoke rises from its back like a tail."

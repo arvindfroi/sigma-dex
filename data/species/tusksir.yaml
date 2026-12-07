@@ -34,15 +34,15 @@ base_stats:              # each 1-255
   speed: 65
 
 ev_yield: {sp_attack: 3} # EVs given when defeated, 1-3 points total, e.g. {speed: 1}
-catch_rate:              # 3 (legendary) to 255 (very easy)
-base_exp:                # exp yield when defeated, e.g. 64
-growth_rate:             # erratic fast medium_fast medium_slow slow fluctuating
-base_friendship:         # 70 is the standard value
+catch_rate: 3            # 3 (legendary) to 255 (very easy)
+base_exp: 261            # exp yield when defeated, e.g. 64
+growth_rate: slow        # erratic fast medium_fast medium_slow slow fluctuating
+base_friendship: 100     # 70 is the standard value
 
 # --- Breeding ---
-gender:                  # percent male: 0, 12.5, 25, 50, 75, 87.5, 100 - or genderless
-egg_groups: []           # 1 or 2, e.g. [field, grass]
-egg_cycles:              # hatch time, 20 is typical
+gender: genderless       # percent male: 0, 12.5, 25, 50, 75, 87.5, 100 - or genderless
+egg_groups: [undiscovered] # 1 or 2, e.g. [field, grass]
+egg_cycles: 120          # hatch time, 20 is typical
 
 held_items:              # items wild ones can hold (optional)
   common:
@@ -70,7 +70,28 @@ forms: []
 learnset:
   # e.g. [{level: 1, move: Tackle}, {level: 7, move: Vine Whip}]; level 0 = learned when evolving into this Pokemon
   level_up:
+    - {level: 1, move: Growl}
+    - {level: 1, move: Leer}
+    - {level: 1, move: Tail Whip}
+    - {level: 6, move: Tackle}
+    - {level: 7, move: Ember}
+    - {level: 9, move: Quick Attack}
+    - {level: 14, move: Fire Spin}
+    - {level: 19, move: Flame Charge}
+    - {level: 20, move: Horn Attack}
+    - {level: 26, move: Focus Energy}
+    - {level: 27, move: Incinerate}
+    - {level: 32, move: Hypnosis}
+    - {level: 35, move: Agility}
+    - {level: 36, move: Echoed Voice}
+    - {level: 37, move: Tri Attack}
+    - {level: 42, move: Take Down}
+    - {level: 47, move: Hyper Voice}
+    - {level: 48, move: Lava Plume}
+    - {level: 49, move: Flamethrower}
     - {level: 50, move: Torch Song}
+    - {level: 57, move: Inferno}
+    - {level: 78, move: Flare Blitz}
   # e.g. [Cut, Solar Beam] - only the game's TMs and HMs
   tm_hm: [Hidden Power, Sunny Day, Hyper Beam, Protect, Rain Dance, Flamethrower,
           Fire Blast, Facade, Rest, Overheat, Endure, Will-O-Wisp, Giga Impact, Sleep Talk,
@@ -91,7 +112,8 @@ design:
   claude_fill: false     # true = Claude may fill in what is missing
   # fields Claude filled in (people can change them)
   filled_by_claude: [category, description, look, concept, body color, footprint, height,
-                     weight]
+                     weight, catch rate, base exp, growth rate, base friendship, gender,
+                     egg groups, egg cycles, level-up moves]
   claude_sure:             # how sure Claude is about each field it filled in, 0-100 (docs/DEX_DATA.md#letting-claude-fill-in-a-pokemon)
     height: 50
     weight: 50
@@ -101,6 +123,14 @@ design:
     concept: 75
     body color: 90
     footprint: 60
+    catch rate: 90
+    base exp: 85
+    growth rate: 90
+    base friendship: 49
+    gender: 75
+    egg groups: 90
+    egg cycles: 90
+    level-up moves: 60
   body_shape: a quadruped body # for the sprite studio, e.g. a quadruped body (docs/ART.md#the-sprite-studio)
   movement: It walks on four legs. # e.g. It walks on four legs. / It floats in the air.
   look: "It is a stout brown four-legged creature with a big red and orange swirling heart-shaped head with two dark eyes. Two huge curved tusks, striped black and white, curl out from the sides of its head, and it has two small fangs and short legs."

@@ -35,13 +35,13 @@ base_stats:              # each 1-255
 ev_yield: {attack: 1}    # EVs given when defeated, 1-3 points total, e.g. {speed: 1}
 catch_rate: 90           # 3 (legendary) to 255 (very easy)
 base_exp: 51             # exp yield when defeated, e.g. 64
-growth_rate: slow        # erratic fast medium_fast medium_slow slow fluctuating
+growth_rate: medium_fast # erratic fast medium_fast medium_slow slow fluctuating
 base_friendship: 50      # 70 is the standard value
 
 # --- Breeding ---
 gender: 50               # percent male: 0, 12.5, 25, 50, 75, 87.5, 100 - or genderless
 egg_groups: [human_like] # 1 or 2, e.g. [field, grass]
-egg_cycles: 35           # hatch time, 20 is typical
+egg_cycles: 20           # hatch time, 20 is typical
 
 held_items:              # items wild ones can hold (optional)
   common:
@@ -121,7 +121,7 @@ design:
     body color: 90
     catch rate: 60
     base exp: 85
-    growth rate: 60
+    growth rate: 59
     base friendship: 90
     gender: 75
     egg groups: 42

@@ -794,6 +794,20 @@ the Venofrib line, Whyrmshade, Abysspero), the card's numbers replaced them. Fiv
 dex entry. So these five keep an empty entry, category, concept and look (Cicadj, Minant and Wild Claws also no height
 or weight) until someone draws or describes them; only their footprints were filled. Entries people wrote that are longer than the page fits were left as they are.
 
+**Core numbers and movesets (7 Dec 2026).** Arvind asked for a careful pass over category, entry, size, colour, the
+numbers, moves and concept. The website's own suggestions (`site/species_suggestions.json`, `site/moveset_suggestions.json`,
+made by the 15-minute sync, as PokeAPI/Showdown cannot be reached from Claude's cloud) filled the empty numbers Arvind asked for (catch rate, exp, growth, friendship, gender, egg groups, egg
+cycles, and EV yield for the 4 with base stats but none yet; never base stats) of 12 Pokemon and the empty or unfinished (under 4 moves) level-up and TM lists of 13. Claude then read each design and
+changed the move suggestions where they did not fit: no beak moves for the pegasus Gingalaxy (Gust, Stomp, Swift,
+Bounce instead), no Water moves for the fire meteor Ledrake (Ember, Draco Meteor, Meteor Beam), no Sacred Sword for
+Thooji (Smokescreen for its smoke tail), Horn Attack and Hypnosis for Wondertusk, and for Clut no Earthquake (Attack 1)
+but Tearful Look, Mud-Slap and Rollout (its wishes). Wondertusk, Ledrake, Gingalaxy and Thooji got
+legendary numbers; Arvind confirmed they are legendary, so they are now in `data/legendaries.yaml`. Gingalaxy is
+genderless like the Regis whose role it takes (Drive doc "Sigma – lister til Claude"). Mantrage (`kvartide`, added on
+the website by Casper on 6 Dec) was not known to Arvind, so only its misspelt Shadow Sneak was fixed. Seven lines
+had Claude-filled growth, gender, egg group or egg cycle values that differed inside the line (the evolutions were
+linked later); they now share the line's value. The five Pokemon without art keep every field empty.
+
 Not filled: **where it is found** (encounters). That depends on Origin HeartGold's maps and the story plan
 (`docs/STORY.md` ("Story roles: which Pokémon Origin HeartGold's story needs, and who from our dex takes them")), so it is decided there.
 
