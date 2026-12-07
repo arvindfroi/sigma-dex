@@ -12829,5 +12829,47 @@
     "file": "assets/concept-art/clut/7590.jpg",
     "caption": null,
     "editor": "Arvind"
+  },
+  {
+    "id": 7602,
+    "species": "clut",
+    "file": "assets/concept-art/clut/7602.png",
+    "caption": "[ds-front] sprite #1378",
+    "editor": "Arvind"
+  },
+  {
+    "id": 7603,
+    "species": "clut",
+    "file": "assets/concept-art/clut/7603.png",
+    "caption": "[ds-back] sprite #1378",
+    "editor": "Arvind"
+  },
+  {
+    "id": 7604,
+    "species": "clut",
+    "file": "assets/concept-art/clut/7604.png",
+    "caption": "[ds-icon] sprite #1378",
+    "editor": "Arvind"
+  },
+  {
+    "id": 7605,
+    "species": "clut",
+    "file": "assets/concept-art/clut/7605.png",
+    "caption": "[ds-follower] sprite #1378",
+    "editor": "Arvind"
+  },
+  {
+    "id": 7606,
+    "species": "clut",
+    "file": "assets/concept-art/clut/7606.png",
+    "caption": "[ds-front2] sprite #1378",
+    "editor": "Arvind"
+  },
+  {
+    "id": 7607,
+    "species": "clut",
+    "file": "assets/concept-art/clut/7607.png",
+    "caption": "[ds-back2] sprite #1378",
+    "editor": "Arvind"
   }
 ]
