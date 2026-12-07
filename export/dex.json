@@ -45445,7 +45445,8 @@
           "look": "A muscled Snowman with a hat and a blue scarf standing on skis",
           "body_shape": "a head and a base",
           "movement": "It slithers along the ground.",
-          "sid": "nebur-form-unfused"
+          "sid": "nebur-form-unfused",
+          "anim_from": "Combee"
         }
       ],
       "learnset": {

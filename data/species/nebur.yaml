@@ -66,6 +66,7 @@ forms:
     body_shape: a head and a base
     movement: It slithers along the ground.
     sid: nebur-form-unfused
+    anim_from: Combee
 
 # --- Moves ---
 learnset:
