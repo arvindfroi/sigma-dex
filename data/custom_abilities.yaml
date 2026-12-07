@@ -16,8 +16,7 @@ abilities:
   designer: Emil
 - id: ball-knowledge
   name: Ball Knowledge
-  effect: Boosts ball type moves are boosted by 10% and always uses the highest attacking stat when calculating
-    damage
+  effect: Increases critical hit ratio of ball type moves by one stage
 - id: better-late
   name: Better Late
   description: Has gotten ready

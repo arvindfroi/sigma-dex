@@ -65,6 +65,15 @@ moves:
     Pokémon
   effect_chance: 50
   designer: Emil
+- id: foot-ball
+  name: Foot Ball
+  type: Fighting
+  category: physical
+  power: 100
+  accuracy: 90
+  pp: 5
+  target: one opponent
+  effect: High crit ratio
 - id: gravirel-s-curse
   name: Gravirel’s Curse
   type: Ghost
