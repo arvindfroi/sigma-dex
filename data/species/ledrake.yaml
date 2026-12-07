@@ -73,7 +73,7 @@ learnset:
     - {level: 1, move: Focus Energy}
     - {level: 1, move: Growl}
     - {level: 1, move: Leer}
-    - {level: 1, move: Dragon Emperor Supreme Flight}
+    - {level: 1, move: Emperor's Flight}
     - {level: 6, move: Tackle}
     - {level: 7, move: Ember}
     - {level: 13, move: Bite}

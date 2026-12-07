@@ -46,9 +46,12 @@ moves:
   accuracy: 100
   pp: 5
   target: one opponent
-  effect: A mix between water spout/ eruption and bide. The first turn the user prepares to attack. Any
+  effect: 'A mix between water spout/ eruption and bide. The first turn the user prepares to attack. Any
     contact taken between the first turn and the second actually heals the user and drains hp from the
     opponent. The next round it attacks based on its HP.
+
+
+    Move is in the new spinner category'
 - id: flirt-punch
   name: Flirty Punch
   type: Fairy
