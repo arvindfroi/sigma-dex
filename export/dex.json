@@ -44655,12 +44655,12 @@
         "hidden": null
       },
       "base_stats": {
-        "hp": null,
-        "attack": null,
-        "defense": null,
-        "sp_attack": null,
-        "sp_defense": null,
-        "speed": null
+        "hp": 67,
+        "attack": 80,
+        "defense": 47,
+        "sp_attack": 50,
+        "sp_defense": 53,
+        "speed": 68
       },
       "ev_yield": null,
       "catch_rate": null,
@@ -44748,23 +44748,23 @@
         "Normal",
         "Fighting"
       ],
-      "category": "Gangster",
+      "category": "Baller",
       "description": "It stands up for Pokémon that are picked\non by others. It is tough and fearless,\nand bullies run away as soon as they see\nit coming.\n",
       "height_m": 1.9,
       "weight_kg": 80,
       "body_color": "green",
       "abilities": {
-        "primary": "Skill Link",
+        "primary": "Ball Knowledge",
         "secondary": null,
         "hidden": null
       },
       "base_stats": {
-        "hp": null,
-        "attack": null,
-        "defense": null,
-        "sp_attack": null,
-        "sp_defense": null,
-        "speed": null
+        "hp": 80,
+        "attack": 113,
+        "defense": 67,
+        "sp_attack": 80,
+        "sp_defense": 50,
+        "speed": 80
       },
       "ev_yield": null,
       "catch_rate": 55,
@@ -44783,7 +44783,44 @@
       "evolutions": [],
       "forms": [],
       "learnset": {
-        "level_up": [],
+        "level_up": [
+          {
+            "level": 0,
+            "move": "Foot Ball"
+          },
+          {
+            "level": 1,
+            "move": "Electro Ball"
+          },
+          {
+            "level": 6,
+            "move": "Energy Ball"
+          },
+          {
+            "level": 11,
+            "move": "Gyro Ball"
+          },
+          {
+            "level": 16,
+            "move": "Ice Ball"
+          },
+          {
+            "level": 21,
+            "move": "Mist Ball"
+          },
+          {
+            "level": 26,
+            "move": "Pyro Ball"
+          },
+          {
+            "level": 31,
+            "move": "Shadow Ball"
+          },
+          {
+            "level": 36,
+            "move": "Weather Ball"
+          }
+        ],
         "tm_hm": [
           "Focus Punch",
           "Calm Mind",
@@ -44828,7 +44865,6 @@
         "wishes": "Quick and tanky, but also fragile. Only physical moves, except elemental punches and kicks",
         "claude_fill": true,
         "filled_by_claude": [
-          "category",
           "description",
           "body shape",
           "movement",
@@ -44836,7 +44872,6 @@
           "footprint"
         ],
         "claude_sure": {
-          "category": 70,
           "description": 70,
           "body shape": 80,
           "movement": 80,

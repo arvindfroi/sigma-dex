@@ -14,6 +14,10 @@ abilities:
     stage. User is Levitating
   similar_to: Motor Drive
   designer: Emil
+- id: ball-knowledge
+  name: Ball Knowledge
+  effect: Boosts ball type moves are boosted by 10% and always uses the highest attacking stat when calculating
+    damage
 - id: better-late
   name: Better Late
   description: Has gotten ready

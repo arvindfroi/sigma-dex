@@ -671,12 +671,12 @@ inside a cloud of red energy. It grins
 at people and slips into electronic
 devices to cause trouble.
 ",A floating black ghostly head wrapped in red energy.,,,Magnus,Magnus
-169,Eiv,Normal,,Skill Link,,,=SUM(I171:N171),,,,,,,,,Helper,0.9,25,brown,,,,,,,,,,,,,,,,,"It is a quiet and friendly Pokémon known
+169,Eiv,Normal,,Skill Link,,,=SUM(I171:N171),67,80,47,50,53,68,,,Helper,0.9,25,brown,,,,,,,,,,,,,,,,,"It is a quiet and friendly Pokémon known
 for never causing trouble for others. It
 wears a big green hood and smiles all
 the time.
 ","Eiv, den lille pokemonen kjent for å aldri lage problemer for andre.",,,Eiv,
-170,Eivind,Normal,Fighting,Skill Link,,,=SUM(I172:N172),,,,,,,Eiv,Friendship,Gangster,1.9,80,green,,55,,medium_fast,,100,human_like,,,,,,"Focus Punch, Calm Mind, Bulk Up, Protect, Return, Brick Break, Torment, Facade, Rest, Attract, Thief, Snatch, False Swipe, Fling, Endure, Drain Punch, Flash, Poison Jab, Pluck, Substitute, Heavy Slam, Low Sweep, Foul Play, Draining Kiss, Play Rough, Brutal Swing, Body Press, Triple Axel, Cut, Strength, Rock Smash",,,,"It stands up for Pokémon that are picked
+170,Eivind,Normal,Fighting,Ball Knowledge,,,=SUM(I172:N172),80,113,67,80,50,80,Eiv,Friendship,Baller,1.9,80,green,,55,,medium_fast,,100,human_like,,,,,"Foot Ball (evo), Electro Ball (1), Energy Ball (6), Gyro Ball (11), Ice Ball (16), Mist Ball (21), Pyro Ball (26), Shadow Ball (31), Weather Ball (36)","Focus Punch, Calm Mind, Bulk Up, Protect, Return, Brick Break, Torment, Facade, Rest, Attract, Thief, Snatch, False Swipe, Fling, Endure, Drain Punch, Flash, Poison Jab, Pluck, Substitute, Heavy Slam, Low Sweep, Foul Play, Draining Kiss, Play Rough, Brutal Swing, Body Press, Triple Axel, Cut, Strength, Rock Smash",,,,"It stands up for Pokémon that are picked
 on by others. It is tough and fearless,
 and bullies run away as soon as they see
 it coming.

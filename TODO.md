@@ -16,7 +16,7 @@ A Pokemon is complete when every item below is filled in. What each field means:
 | Dex page | height | 221 / 224 |
 | Dex page | weight | 221 / 224 |
 | Dex page | body color | 221 / 224 |
-| Stats | base stats | 217 / 224 |
+| Stats | base stats | 219 / 224 |
 | Stats | ability | 218 / 224 |
 | Stats | EV yield | 215 / 224 |
 | Stats | catch rate | 213 / 224 |
@@ -26,7 +26,7 @@ A Pokemon is complete when every item below is filled in. What each field means:
 | Breeding | gender | 213 / 224 |
 | Breeding | egg groups | 213 / 224 |
 | Breeding | egg cycles | 212 / 224 |
-| Moves | level-up moves | 215 / 224 |
+| Moves | level-up moves | 216 / 224 |
 | Moves | TM/HM moves | 213 / 224 |
 | Location | encounters | 3 / 224 |
 | Design | concept | 219 / 224 |
@@ -895,19 +895,18 @@ DS sprites for Origin HeartGold (approved in the sprite studio, not counted in t
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon, shiny palette, cry
 
-### #169 [Eiv](data/species/eiv.yaml) - 41%
+### #169 [Eiv](data/species/eiv.yaml) - 45%
 
-- **Stats:** base stats, EV yield, catch rate, base exp, growth rate, base friendship
+- **Stats:** EV yield, catch rate, base exp, growth rate, base friendship
 - **Breeding:** gender, egg groups, egg cycles
 - **Moves:** level-up moves, TM/HM moves
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon, shiny palette
 
-### #170 [Eivind](data/species/eivind.yaml) - 59%
+### #170 [Eivind](data/species/eivind.yaml) - 66%
 
-- **Stats:** base stats, EV yield, base exp, base friendship
+- **Stats:** EV yield, base exp, base friendship
 - **Breeding:** egg cycles
-- **Moves:** level-up moves
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon, shiny palette
 
