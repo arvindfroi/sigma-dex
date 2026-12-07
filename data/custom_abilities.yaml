@@ -314,11 +314,9 @@ abilities:
   designer: Emil
 - id: wither-storm
   name: Wither Storm
-  description: At half HP it becomes the Wither Storm, heals fully and calls a storm.
-  effect: 'Once per battle, when this Pokémon is at half HP or less (after a hit or at the end of a turn),
-    it changes into its Wither Storm form, heals to full HP and starts the Wither Storm. Until it has
-    changed, a hit that would knock it out leaves it at 1 HP instead, so the change always happens. It
-    works the same for a boss and for a player''s own Pokémon.
+  description: Calls a Wither Storm that hides Ghost weak spots and heals it.
+  effect: 'When this Pokémon enters battle or gets this ability, it calls up the Wither Storm. Withstar
+    gets the ability when it changes into its Wither Storm form at half HP, so the storm starts then.
 
 
     The Wither Storm is a strong weather like Delta Stream: rain, sun, sandstorm and snow can''t replace
@@ -328,12 +326,10 @@ abilities:
     - Ghost-type Pokémon lose their Ghost weaknesses: a Ghost or Dark move that would be super effective
     because of the Ghost type does neutral damage instead ("The Wither Storm weakened the attack!").
 
-    - The Pokémon with the ability heals 1/16 of its max HP at the end of each turn.
-
-
-    If it switches out and comes back in its Wither Storm form, the storm starts again.'
+    - The Pokémon with the ability heals 1/16 of its max HP at the end of each turn.'
   similar_to: Delta Stream
-  notes: 'Version B (Arvind 7 Dec 2026). Built and tested in a test ROM on a stand-in Pokémon. Battle
-    texts: "A Wither Storm is protecting Ghost-type Pokémon!" when it starts, "The Wither Storm has died
-    down!" when it ends.'
+  notes: 'Version B (Arvind 7 Dec 2026). The change at half HP, the full heal and the 1 HP guard are Withstar''s
+    own rule (see its Wither Storm form), not part of this ability. The storm was tested in a test ROM
+    on a stand-in Pokémon. Battle texts: "A Wither Storm is protecting Ghost-type Pokémon!" when it starts,
+    "The Wither Storm has died down!" when it ends.'
   designer: Arvind

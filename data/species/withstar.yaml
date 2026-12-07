@@ -61,7 +61,7 @@ evolutions: []
 forms:
   - name: Wither Storm
     changes: battle
-    how: "In battle, at half HP or less (once per battle) it changes into this form, heals to full HP and starts its Wither Storm. A hit that would knock it out before that leaves it at 1 HP, so it always changes. Both the boss and the player's own Withstar do this."
+    how: "In battle, at half HP or less (once per battle) it changes into this form and heals to full HP. Its ability changes from Channeling to Wither Storm, which starts the storm. A hit that would knock it out before that leaves it at 1 HP, so it always changes. Both the boss and the player's own Withstar do this."
     types: [Ghost, Dragon]
     abilities: {primary: Wither Storm}
     look: "Withstar grown into the huge Wither Storm: a dark purple body with three heads, writhing tentacles and a glowing command block in its middle. It floats inside a dark storm."

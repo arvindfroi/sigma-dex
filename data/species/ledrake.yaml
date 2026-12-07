@@ -73,6 +73,7 @@ learnset:
     - {level: 1, move: Focus Energy}
     - {level: 1, move: Growl}
     - {level: 1, move: Leer}
+    - {level: 1, move: Dragon Emperor Supreme Flight}
     - {level: 6, move: Tackle}
     - {level: 7, move: Ember}
     - {level: 13, move: Bite}
@@ -87,11 +88,11 @@ learnset:
     - {level: 72, move: Draco Meteor}
     - {level: 77, move: Outrage}
   # e.g. [Cut, Solar Beam] - only the game's TMs and HMs
-  tm_hm: [Sleep Talk, Rest, Protect, Substitute, Rain Dance, Endure, Hidden Power, Facade,
-          Swagger, Frustration, Return, Hyper Beam, Toxic, Attract, Giga Impact, Sunny Day,
-          Secret Power, Fire Blast, Surf, Earthquake, Shock Wave, Light Screen, Iron Tail,
-          Focus Blast, Aerial Ace, Shadow Claw, Safeguard, Rock Slide, Solar Beam,
-          Rock Tomb, Ice Beam, Meteor Beam]
+  tm_hm: [Toxic, Hidden Power, Sunny Day, Ice Beam, Hyper Beam, Light Screen, Protect,
+          Rain Dance, Safeguard, Frustration, Solar Beam, Iron Tail, Earthquake, Return,
+          Shock Wave, Fire Blast, Rock Tomb, Aerial Ace, Facade, Secret Power, Rest,
+          Attract, Focus Blast, Endure, Shadow Claw, Giga Impact, Rock Slide, Sleep Talk,
+          Swagger, Substitute, Meteor Beam, Surf]
   tutor: []              # moves a move tutor can teach it
   egg: []                # only needed for the first stage of an evolution line
 
