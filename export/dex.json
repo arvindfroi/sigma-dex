@@ -51423,12 +51423,12 @@
         "hidden": "Stance Change"
       },
       "base_stats": {
-        "hp": null,
-        "attack": null,
-        "defense": null,
-        "sp_attack": null,
-        "sp_defense": null,
-        "speed": null
+        "hp": 145,
+        "attack": 140,
+        "defense": 50,
+        "sp_attack": 90,
+        "sp_defense": 50,
+        "speed": 105
       },
       "ev_yield": null,
       "catch_rate": null,
