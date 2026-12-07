@@ -1377,14 +1377,11 @@
         .speciesName = _("Croakble"),
         .cryId = CRY_NONE,
         .natDexNum = NATIONAL_DEX_CROAKBLE,
-        .categoryName = _("Frog"),
+        .categoryName = _("Unknown"),
         .height = 12,
         .weight = 382,
         .description = COMPOUND_STRING(
-            "It sits at the edge of ponds and croaks\n"
-            "loudly on rainy nights. Its powerful\n"
-            "legs let it leap across a whole pond in\n"
-            "a single jump."),
+            "This Pokemon has no Pokedex entry yet."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,

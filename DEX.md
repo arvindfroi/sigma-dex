@@ -39,7 +39,7 @@ What is still missing for each one: [TODO.md](TODO.md)
 | 28 | [Bulbtle](data/species/bulbtle.yaml) | Ground / Electric | Shell Armor, Earth Eater, Electric Surge (H) | 280 | Bulbtoise (Lv 30) | 83% |
 | 29 | [Bulbtoise](data/species/bulbtoise.yaml) | Ground / Electric | Shell Armor, Earth Eater, Electric Surge (H) | 470 |  | 83% |
 | 30 | [Wispole](data/species/wispole.yaml) | Water | Swift Swim, Water Veil, Water Bubble (H) | 230 | Galfrogtom (Thunder Stone), Croakble (Lv 30) | 83% |
-| 31 | [Croakble](data/species/croakble.yaml) | Water | Swift Swim, Liquid Voice, Water Bubble (H) | 504 |  | 72% |
+| 31 | [Croakble](data/species/croakble.yaml) | Water | Swift Swim, Liquid Voice, Water Bubble (H) | 504 |  | 62% |
 | 32 | [Galfrogtom](data/species/galfrogtom.yaml) | Ghost / Electric | Cursed Body, Lightning Rod, Galvanize (H) | 504 |  | 83% |
 | 33 | [Cloudgnome](data/species/cloudgnome.yaml) | Fairy / Flying | Prankster | 278 | Cloudjester (Lv 25) | 83% |
 | 34 | [Cloudjester](data/species/cloudjester.yaml) | Fairy / Flying | Prankster | 478 |  | 83% |
@@ -125,7 +125,7 @@ What is still missing for each one: [TODO.md](TODO.md)
 | 114 | [Sparktera](data/species/zapitera-mindre-utv.yaml) | Steel / Electric | Volt Absorb, Magnet Pull, Steely Spirit (H) | 305 | Zapitera (Lv 35) | 79% |
 | 115 | [Zapitera](data/species/zapitera.yaml) | Steel / Electric | Levitate, Magnet Pull, Stalwart (H) | 505 |  | 83% |
 | 116 | [Viridub](data/species/viridub.yaml) | Grass | Leaf Mane, Grass Pelt, Chlorophyll (H) | 369 | Viridub Utvikling (Leaf Stone) | 83% |
-| 117 | [Viridub Utvikling](data/species/viridub-utvikling.yaml) | Grass | Leaf Mane, Grass Pelt, Chlorophyll (H) | 510 |  | 69% |
+| 117 | [Viridub Utvikling](data/species/viridub-utvikling.yaml) | Grass | Leaf Mane, Grass Pelt, Chlorophyll (H) | 510 |  | 59% |
 | 118 | [Shadeem](data/species/shadeem.yaml) | Dark | Illusion | 330 | Shadrove (Dusk Stone) | 86% |
 | 119 | [Shadrove](data/species/shadrove.yaml) | Dark | Illusion | 510 |  | 83% |
 | 120 | [Autuman](data/species/autuman.yaml) | Grass / Fighting | Justified, Guts, Wind Rider (H) | 500 |  | 79% |
@@ -180,12 +180,12 @@ What is still missing for each one: [TODO.md](TODO.md)
 | 169 | [Eiv](data/species/eiv.yaml) | Normal | Skill Link |  | Eivind (Friendship) | 41% |
 | 170 | [Eivind](data/species/eivind.yaml) | Normal / Fighting | Skill Link |  |  | 59% |
 | 171 | [Subwooca](data/species/subwocada.yaml) | Bug / Electric | Swarm, Subwoofer, Compound Eyes (H) | 320 | Cicadj (Lv 28) | 76% |
-| 172 | [Cicadj](data/species/cicadj.yaml) | Bug / Electric | Swarm, Subwoofer, Compound Eyes (H) | 475 |  | 34% |
+| 172 | [Cicadj](data/species/cicadj.yaml) | Bug / Electric | Swarm, Subwoofer, Compound Eyes (H) | 475 |  | 17% |
 | 173 | [Ibur](data/species/ibur.yaml) | Ice | Snow Cloak |  |  | 38% |
 | 174 | [Tbur](data/species/tbur.yaml) | Ice | Snow Cloak |  |  | 38% |
 | 175 | [Nebur](data/species/nebur.yaml) | Ice / Electric | As One |  |  | 38% |
 | 176 | [Rhamp](data/species/rhamp.yaml) | Psychic / Rock |  | 515 |  | 72% |
-| 177 | [Minant](data/species/minant.yaml) | Bug / Ground |  |  |  | 28% |
+| 177 | [Minant](data/species/minant.yaml) | Bug / Ground |  |  |  | 10% |
 | 178 | [Leo](data/species/leo.yaml) | Ice / Water | Arctic Swimmer, Oblivious, Thick Fat (H) | 280 | Leorime (Lv 25) | 79% |
 | 179 | [Leorime](data/species/leorime.yaml) | Ice / Water | Arctic Swimmer, Oblivious, Thick Fat (H) | 450 | Leothrax (Lv 42) | 79% |
 | 180 | [Leothrax](data/species/leothrax.yaml) | Ice / Dragon | Arctic Swimmer, Marvel Scale, Thick Fat (H) | 530 |  | 79% |
@@ -231,7 +231,7 @@ What is still missing for each one: [TODO.md](TODO.md)
 | 220 | [Santrock](data/species/santrock.yaml) | Fire / Rock | Fire Mane, Flame Body, Solar Power (H) | 300 | Cindreon (Lv 30) | 79% |
 | 221 | [Cindreon](data/species/cindreon.yaml) | Fire / Rock | Fire Mane, Flame Body, Solar Power (H) | 420 | Custodix (Lv 55) | 79% |
 | 222 | [Custodix](data/species/custodix.yaml) | Fire / Rock | Fire Mane, Drought, Solar Power (H) | 600 |  | 79% |
-| 223 | [Wild Claws](data/species/wild-claws.yaml) | Fire / Fairy | Protosynthesis | 570 |  | 34% |
+| 223 | [Wild Claws](data/species/wild-claws.yaml) | Fire / Fairy | Protosynthesis | 570 |  | 21% |
 | 224 | [Iron Bulb](data/species/iron-wire.yaml) | Electric | Quark Drive | 570 |  | 83% |
 | 225 | [Thooji](data/species/thooji.yaml) | Fighting | Heavenly Pact | 600 |  | 45% |
 | 226 | [Goatjo](data/species/goatjo.yaml) | Psychic / Dragon | Wonder Guard | 600 |  | 79% |

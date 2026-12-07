@@ -8283,8 +8283,8 @@
       "types": [
         "Water"
       ],
-      "category": "Frog",
-      "description": "It sits at the edge of ponds and croaks\nloudly on rainy nights. Its powerful\nlegs let it leap across a whole pond in\na single jump.\n",
+      "category": null,
+      "description": null,
       "height_m": 1.2,
       "weight_kg": 38.2,
       "body_color": "brown",
@@ -8454,7 +8454,7 @@
       },
       "encounters": [],
       "design": {
-        "concept": "The final stage of the Wispole line, a frog.",
+        "concept": null,
         "name_origin": null,
         "notes": null,
         "wishes": null,
@@ -8472,10 +8472,7 @@
           "egg groups",
           "egg cycles",
           "height",
-          "weight",
-          "category",
-          "description",
-          "concept"
+          "weight"
         ],
         "claude_sure": {
           "level-up moves": 68,
@@ -8490,10 +8487,7 @@
           "egg groups": 49,
           "egg cycles": 65,
           "height": 55,
-          "weight": 45,
-          "category": 35,
-          "description": 35,
-          "concept": 40
+          "weight": 45
         },
         "body_shape": null,
         "movement": null,
@@ -31229,8 +31223,8 @@
       "types": [
         "Grass"
       ],
-      "category": "Leaf Lion",
-      "description": "Its leafy mane grows thick and green in\nsummer. It rests in tall grass during\nthe day and its roar makes the leaves of\nthe forest shake.\n",
+      "category": null,
+      "description": null,
       "height_m": 1.3,
       "weight_kg": 55,
       "body_color": "green",
@@ -31406,7 +31400,7 @@
       },
       "encounters": [],
       "design": {
-        "concept": "The evolution of Viridub, a grown lion with a leafy mane.",
+        "concept": null,
         "name_origin": null,
         "notes": null,
         "wishes": null,
@@ -31424,10 +31418,7 @@
           "egg groups",
           "egg cycles",
           "height",
-          "weight",
-          "category",
-          "description",
-          "concept"
+          "weight"
         ],
         "claude_sure": {
           "level-up moves": 62,
@@ -31442,10 +31433,7 @@
           "egg groups": 50,
           "egg cycles": 65,
           "height": 65,
-          "weight": 65,
-          "category": 35,
-          "description": 35,
-          "concept": 40
+          "weight": 65
         },
         "body_shape": null,
         "movement": null,
@@ -44285,10 +44273,10 @@
         "Bug",
         "Electric"
       ],
-      "category": "DJ",
-      "description": "It mixes the songs of other bugs into\nmusic. On summer nights its loud beats\necho through the forest and make other\nPokémon dance.\n",
-      "height_m": 1.3,
-      "weight_kg": 30,
+      "category": null,
+      "description": null,
+      "height_m": null,
+      "weight_kg": null,
       "body_color": null,
       "abilities": {
         "primary": "Swarm",
@@ -44327,25 +44315,15 @@
       },
       "encounters": [],
       "design": {
-        "concept": "The evolution of Subwooca, a cicada DJ.",
+        "concept": null,
         "name_origin": null,
         "notes": null,
         "wishes": null,
         "claude_fill": false,
         "filled_by_claude": [
-          "category",
-          "description",
-          "concept",
-          "footprint",
-          "height",
-          "weight"
+          "footprint"
         ],
         "claude_sure": {
-          "height": 35,
-          "weight": 35,
-          "category": 35,
-          "description": 35,
-          "concept": 40,
           "footprint": 60
         },
         "body_shape": null,
@@ -44926,10 +44904,10 @@
         "Bug",
         "Ground"
       ],
-      "category": "Miner Ant",
-      "description": "It digs long tunnels deep underground\nwith its strong jaws. It works all day\nlong and carries rocks many times its\nown weight.\n",
-      "height_m": 0.4,
-      "weight_kg": 5.5,
+      "category": null,
+      "description": null,
+      "height_m": null,
+      "weight_kg": null,
       "body_color": null,
       "abilities": {
         "primary": null,
@@ -44966,25 +44944,15 @@
       },
       "encounters": [],
       "design": {
-        "concept": "A small ant that digs mines.",
+        "concept": null,
         "name_origin": null,
         "notes": null,
         "wishes": null,
         "claude_fill": false,
         "filled_by_claude": [
-          "category",
-          "description",
-          "concept",
-          "footprint",
-          "height",
-          "weight"
+          "footprint"
         ],
         "claude_sure": {
-          "height": 30,
-          "weight": 30,
-          "category": 35,
-          "description": 35,
-          "concept": 40,
           "footprint": 60
         },
         "body_shape": null,
@@ -48915,10 +48883,10 @@
         "Fire",
         "Fairy"
       ],
-      "category": "Paradox",
-      "description": "It has been seen only a few times, deep\nin ancient forests. Its claws burn with\na strange pink flame, and its origin is\nstill a mystery.\n",
-      "height_m": 1.2,
-      "weight_kg": 35,
+      "category": null,
+      "description": null,
+      "height_m": null,
+      "weight_kg": null,
       "body_color": null,
       "abilities": {
         "primary": "Protosynthesis",
@@ -48963,17 +48931,9 @@
         "wishes": null,
         "claude_fill": false,
         "filled_by_claude": [
-          "category",
-          "description",
-          "footprint",
-          "height",
-          "weight"
+          "footprint"
         ],
         "claude_sure": {
-          "height": 25,
-          "weight": 25,
-          "category": 35,
-          "description": 35,
           "footprint": 60
         },
         "body_shape": null,

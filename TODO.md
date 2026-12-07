@@ -11,10 +11,10 @@ A Pokemon is complete when every item below is filled in. What each field means:
 |------|------|----------:|
 | Identity | types | 224 / 224 |
 | Identity | designer credit | 221 / 224 |
-| Dex page | category | 224 / 224 |
-| Dex page | description | 224 / 224 |
-| Dex page | height | 224 / 224 |
-| Dex page | weight | 224 / 224 |
+| Dex page | category | 219 / 224 |
+| Dex page | description | 219 / 224 |
+| Dex page | height | 221 / 224 |
+| Dex page | weight | 221 / 224 |
 | Dex page | body color | 221 / 224 |
 | Stats | base stats | 215 / 224 |
 | Stats | ability | 218 / 224 |
@@ -29,7 +29,7 @@ A Pokemon is complete when every item below is filled in. What each field means:
 | Moves | level-up moves | 208 / 224 |
 | Moves | TM/HM moves | 203 / 224 |
 | Location | encounters | 3 / 224 |
-| Design | concept | 223 / 224 |
+| Design | concept | 219 / 224 |
 | Art | concept art | 218 / 224 |
 | Art | front sprite | 4 / 224 |
 | Art | front animation frame | 4 / 224 |
@@ -199,9 +199,11 @@ DS sprites for Origin HeartGold (approved in the sprite studio, not counted in t
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #31 [Croakble](data/species/croakble.yaml) - 72%
+### #31 [Croakble](data/species/croakble.yaml) - 62%
 
+- **Dex page:** category, description
 - **Location:** encounters
+- **Design:** concept
 - **Art:** concept art, front sprite, front animation frame, back sprite, icon, shiny palette, cry
 
 ### #32 [Galfrogtom](data/species/galfrogtom.yaml) - 83%
@@ -631,10 +633,12 @@ DS sprites for Origin HeartGold (approved in the sprite studio, not counted in t
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #117 [Viridub Utvikling](data/species/viridub-utvikling.yaml) - 69%
+### #117 [Viridub Utvikling](data/species/viridub-utvikling.yaml) - 59%
 
 - **Identity:** designer credit
+- **Dex page:** category, description
 - **Location:** encounters
+- **Design:** concept
 - **Art:** concept art, front sprite, front animation frame, back sprite, icon, shiny palette, cry
 
 ### #118 [Shadeem](data/species/shadeem.yaml) - 86%
@@ -935,14 +939,15 @@ DS sprites for Origin HeartGold (approved in the sprite studio, not counted in t
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon, shiny palette, cry
 
-### #172 [Cicadj](data/species/cicadj.yaml) - 34%
+### #172 [Cicadj](data/species/cicadj.yaml) - 17%
 
 - **Identity:** designer credit
-- **Dex page:** body color
+- **Dex page:** category, description, height, weight, body color
 - **Stats:** catch rate, base exp, growth rate, base friendship
 - **Breeding:** gender, egg groups, egg cycles
 - **Moves:** level-up moves, TM/HM moves
 - **Location:** encounters
+- **Design:** concept
 - **Art:** concept art, front sprite, front animation frame, back sprite, icon, shiny palette, cry
 
 ### #173 [Ibur](data/species/ibur.yaml) - 38%
@@ -975,13 +980,14 @@ DS sprites for Origin HeartGold (approved in the sprite studio, not counted in t
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon, shiny palette, cry
 
-### #177 [Minant](data/species/minant.yaml) - 28%
+### #177 [Minant](data/species/minant.yaml) - 10%
 
-- **Dex page:** body color
+- **Dex page:** category, description, height, weight, body color
 - **Stats:** base stats, ability, EV yield, catch rate, base exp, growth rate, base friendship
 - **Breeding:** gender, egg groups, egg cycles
 - **Moves:** level-up moves, TM/HM moves
 - **Location:** encounters
+- **Design:** concept
 - **Art:** concept art, front sprite, front animation frame, back sprite, icon, shiny palette, cry
 
 ### #178 [Leo](data/species/leo.yaml) - 79%
@@ -1063,9 +1069,9 @@ DS sprites for Origin HeartGold (approved in the sprite studio, not counted in t
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon, shiny palette
 
-### #223 [Wild Claws](data/species/wild-claws.yaml) - 34%
+### #223 [Wild Claws](data/species/wild-claws.yaml) - 21%
 
-- **Dex page:** body color
+- **Dex page:** category, description, height, weight, body color
 - **Stats:** catch rate, base exp, growth rate, base friendship
 - **Breeding:** gender, egg groups, egg cycles
 - **Moves:** level-up moves, TM/HM moves

@@ -790,8 +790,9 @@ games' tone, wrapped to at most 4 lines of 40 characters. Where a designer's con
 category or size (about 40 cards), that was used, shortened to fit; those count 90 in `claude_sure`. Where Claude's
 earlier height and weight disagreed with the designer's card (Subwooca, Aqualoom, Riftloom, Tenebravis, Crysteel, Crystax,
 the Venofrib line, Whyrmshade, Abysspero), the card's numbers replaced them. Five Pokemon have no art at all
-(Croakble, Viridub Utvikling, Cicadj, Minant, Wild Claws): their look stays empty and their entries are guesses from
-the name, type and line (35 in `claude_sure`). Entries people wrote that are longer than the page fits were left as they are.
+(Croakble, Viridub Utvikling, Cicadj, Minant, Wild Claws). Arvind's rule: where Claude cannot be confident, it writes no
+dex entry. So these five keep an empty entry, category, concept and look (Cicadj, Minant and Wild Claws also no height
+or weight) until someone draws or describes them; only their footprints were filled. Entries people wrote that are longer than the page fits were left as they are.
 
 Not filled: **where it is found** (encounters). That depends on Origin HeartGold's maps and the story plan
 (`docs/STORY.md` ("Story roles: which Pokémon Origin HeartGold's story needs, and who from our dex takes them")), so it is decided there.
