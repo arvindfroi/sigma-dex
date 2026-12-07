@@ -45443,6 +45443,8 @@
           "changes": "battle",
           "how": "this is the base form",
           "look": "A muscled Snowman with a hat and a blue scarf standing on skis",
+          "body_shape": "a head and a base",
+          "movement": "It slithers along the ground.",
           "sid": "nebur-form-unfused"
         }
       ],
@@ -53684,7 +53686,7 @@
         {
           "name": "Wither Storm",
           "changes": "battle",
-          "how": "In battle, the first time it would faint (a hit, or poison, sandstorm, Leech Seed and the like), it stays in the battle instead, changes into this form and heals to full HP. Its ability changes from Channeling to Wither Storm, which starts the storm. Once per battle; after that it can faint. Both the boss and the player's own Withstar do this.",
+          "how": "In battle, the first time it would faint (any way: a hit, a one-hit KO move, poison, sandstorm, Leech Seed, Perish Song, Destiny Bond ...), it stays in the battle instead, changes into this form and heals to full HP. Its ability changes from Channeling to Wither Storm, which starts the storm. Once per battle; after that it can faint. If it is switched out it keeps this form and Wither Storm, and the storm starts again when it comes back. It is Withstar again after the battle. Both the boss and the player's own Withstar do this.",
           "types": [
             "Ghost",
             "Dragon"
@@ -53700,8 +53702,8 @@
             "sp_defense": 215,
             "speed": 110
           },
-          "look": "Withstar grown into the huge Wither Storm: a dark purple body with three heads, writhing tentacles and a glowing command block in its middle. It floats inside a dark storm.",
-          "notes": "Stats not decided yet (empty = same as Withstar). The look text is Claude's draft: change it to match your sprites.",
+          "look": "Withstar awakened as the Wither Storm: a big dark grey-blue body with three skull heads with glowing white eyes, ringed by many curved grey claws, and a large glowing white-lavender star crystal (the beacon) in its chest that shoots a cyan beam of light up and to the left.",
+          "notes": "The look text follows Arvind's artwork (7 Dec 2026).",
           "sid": "withstar-form-wither-storm"
         }
       ],

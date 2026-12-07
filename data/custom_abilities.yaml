@@ -44,9 +44,11 @@ abilities:
     weather
 
     If snow, sand, or no weather it randomly spawns sunlight OR rain'
-  notes: 'In the game (7 Dec 2026): Wither Storm is switched like Delta Stream (extremely harsh sunlight
-    or heavy rain at random). The strong weathers it makes last 5 turns; rain and sun 5 turns (8 with
-    Damp Rock / Heat Rock).'
+  notes: 'In the game (7 Dec 2026): rain and sun last 5 turns (8 with Damp Rock / Heat Rock). Desolate
+    Land or Primordial Sea made from Primordial Sea, Desolate Land, Delta Stream or Wither Storm (the
+    last two: one of them at random) lasts like those abilities'' own: until the Pokémon with Climate
+    change leaves the field (or another Pokémon holding that weather''s ability, or another Climate change,
+    is still out).'
   designer: arvind
 - id: cold-hearted
   name: Cold-hearted
@@ -334,6 +336,8 @@ abilities:
   similar_to: Delta Stream
   notes: 'Version B (Arvind 7 Dec 2026). The change, the full heal and staying in the battle are Withstar''s
     own rule (see its Wither Storm form), not part of this ability. Built into the game''s engine and
-    tested on a stand-in Pokémon. Battle texts: "A Wither Storm is protecting Ghost-type Pokémon!" when
-    it starts, "The Wither Storm has died down!" when it ends.'
+    tested on a stand-in Pokémon. When it starts, the screen turns dark purple with falling streaks (like
+    the rain animation; Delta Stream, Primordial Sea and Desolate Land also only show an animation when
+    they start). Battle texts: "A Wither Storm is protecting Ghost-type Pokémon!" when it starts, "The
+    Wither Storm has died down!" when it ends.'
   designer: Arvind
