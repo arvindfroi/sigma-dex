@@ -75,11 +75,14 @@
         .speciesName = _("Leafling"),
         .cryId = CRY_NONE,
         .natDexNum = NATIONAL_DEX_LEAFLING,
-        .categoryName = _("Unknown"),
+        .categoryName = _("Leaf Armor"),
         .height = 14,
         .weight = 700,
         .description = COMPOUND_STRING(
-            "This Pokemon has no Pokedex entry yet."),
+            "The leaves on its back harden like\n"
+            "plates when it is threatened. It swings\n"
+            "the steel blade on its tail to cut paths\n"
+            "through tall grass."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -124,11 +127,14 @@
         .speciesName = _("Leafaxer"),
         .cryId = CRY_NONE,
         .natDexNum = NATIONAL_DEX_LEAFAXER,
-        .categoryName = _("Unknown"),
+        .categoryName = _("Axe Tail"),
         .height = 21,
         .weight = 3000,
         .description = COMPOUND_STRING(
-            "This Pokemon has no Pokedex entry yet."),
+            "One swing of the great axe on its tail\n"
+            "can fell an old tree. Its leaf scales\n"
+            "are as hard as steel, yet it lies still\n"
+            "for hours to soak up sunlight."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -172,11 +178,14 @@
         .speciesName = _("Waffy"),
         .cryId = CRY_NONE,
         .natDexNum = NATIONAL_DEX_WAFFY,
-        .categoryName = _("Unknown"),
+        .categoryName = _("Platypus"),
         .height = 4,
         .weight = 65,
         .description = COMPOUND_STRING(
-            "This Pokemon has no Pokedex entry yet."),
+            "It paddles with its flat tail and digs\n"
+            "in riverbanks with its webbed claws. Its\n"
+            "bill senses the tiny sparks given off by\n"
+            "prey in mud."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -223,11 +232,14 @@
         .speciesName = _("Wealther"),
         .cryId = CRY_NONE,
         .natDexNum = NATIONAL_DEX_WEALTHER,
-        .categoryName = _("Unknown"),
+        .categoryName = _("Bandit"),
         .height = 9,
         .weight = 245,
         .description = COMPOUND_STRING(
-            "This Pokemon has no Pokedex entry yet."),
+            "The black mask on its face hides its\n"
+            "eyes from prey. It sneaks through rivers\n"
+            "at night and snatches food with its\n"
+            "sharp claws before anyone notices."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -273,11 +285,14 @@
         .speciesName = _("Warrallier"),
         .cryId = CRY_NONE,
         .natDexNum = NATIONAL_DEX_WARRALLIER,
-        .categoryName = _("Unknown"),
+        .categoryName = _("Warrior"),
         .height = 16,
         .weight = 550,
         .description = COMPOUND_STRING(
-            "This Pokemon has no Pokedex entry yet."),
+            "It fights with its fists and with the\n"
+            "venomous spurs on its heels. It guards\n"
+            "its river fiercely and slaps the water\n"
+            "with its tail to warn off rivals."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -321,11 +336,14 @@
         .speciesName = _("Torchbat"),
         .cryId = CRY_NONE,
         .natDexNum = NATIONAL_DEX_TORCHBAT,
-        .categoryName = _("Unknown"),
+        .categoryName = _("Flame Bat"),
         .height = 8,
         .weight = 125,
         .description = COMPOUND_STRING(
-            "This Pokemon has no Pokedex entry yet."),
+            "Its ears and tail burn with intense\n"
+            "flame, which it uses to find its way in\n"
+            "the dark. It stretches its long arms to\n"
+            "glide and shoots sparks at its foes."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -372,11 +390,14 @@
         .speciesName = _("Princinder"),
         .cryId = CRY_NONE,
         .natDexNum = NATIONAL_DEX_PRINCINDER,
-        .categoryName = _("Unknown"),
+        .categoryName = _("Flame Bat"),
         .height = 11,
         .weight = 240,
         .description = COMPOUND_STRING(
-            "This Pokemon has no Pokedex entry yet."),
+            "It hangs from cave ceilings during the\n"
+            "day. When it takes flight, small embers\n"
+            "drift around its body and light up the\n"
+            "tunnels like candles."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -421,11 +442,14 @@
         .speciesName = _("Monarkhan"),
         .cryId = CRY_NONE,
         .natDexNum = NATIONAL_DEX_MONARKHAN,
-        .categoryName = _("Unknown"),
+        .categoryName = _("Blaze King"),
         .height = 18,
         .weight = 750,
         .description = COMPOUND_STRING(
-            "This Pokemon has no Pokedex entry yet."),
+            "It rules the skies over volcanoes. A\n"
+            "single beat of its fiery wings sends a\n"
+            "wave of heat across the land that dries\n"
+            "rivers to dust."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -522,11 +546,14 @@
         .speciesName = _("Harpie"),
         .cryId = CRY_NONE,
         .natDexNum = NATIONAL_DEX_HARPIE,
-        .categoryName = _("Unknown"),
+        .categoryName = _("Sunface"),
         .height = 8,
         .weight = 116,
         .description = COMPOUND_STRING(
-            "This Pokemon has no Pokedex entry yet."),
+            "The sunflower feathers around its face\n"
+            "gather sunlight. Its smile calms smaller\n"
+            "Pokémon, and it leads flocks of Erobi\n"
+            "across breezy plains."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -622,11 +649,14 @@
         .speciesName = _("Wump"),
         .cryId = CRY_NONE,
         .natDexNum = NATIONAL_DEX_WUMP,
-        .categoryName = _("Unknown"),
+        .categoryName = _("Web"),
         .height = 4,
         .weight = 43,
         .description = COMPOUND_STRING(
-            "This Pokemon has no Pokedex entry yet."),
+            "It lives in the middle of its own web\n"
+            "and never leaves it. It carries the web\n"
+            "on its long legs and spreads it wide to\n"
+            "catch drifting seeds and bugs."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -673,11 +703,14 @@
         .speciesName = _("Twemp"),
         .cryId = CRY_NONE,
         .natDexNum = NATIONAL_DEX_TWEMP,
-        .categoryName = _("Unknown"),
+        .categoryName = _("Web Bloom"),
         .height = 5,
         .weight = 73,
         .description = COMPOUND_STRING(
-            "This Pokemon has no Pokedex entry yet."),
+            "It plants itself in gardens and lights\n"
+            "the colourful bulbs around its crown at\n"
+            "night. Bugs drawn to the light are\n"
+            "caught in the web on its face."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -723,11 +756,14 @@
         .speciesName = _("Florantula"),
         .cryId = CRY_NONE,
         .natDexNum = NATIONAL_DEX_FLORANTULA,
-        .categoryName = _("Unknown"),
+        .categoryName = _("Flower Web"),
         .height = 15,
         .weight = 850,
         .description = COMPOUND_STRING(
-            "This Pokemon has no Pokedex entry yet."),
+            "The huge flower on its back smells sweet\n"
+            "and looks harmless. Prey that lands on\n"
+            "the petals gets stuck in the web at its\n"
+            "centre and is never seen again."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -771,11 +807,14 @@
         .speciesName = _("Pipwi"),
         .cryId = CRY_NONE,
         .natDexNum = NATIONAL_DEX_PIPWI,
-        .categoryName = _("Unknown"),
+        .categoryName = _("Kiwi"),
         .height = 4,
         .weight = 38,
         .description = COMPOUND_STRING(
-            "This Pokemon has no Pokedex entry yet."),
+            "It pokes its long beak into the soil to\n"
+            "find grubs. When it feels shy it hides\n"
+            "its kiwi face under its leaf feathers\n"
+            "and stays perfectly still."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -820,11 +859,14 @@
         .speciesName = _("Blutie"),
         .cryId = CRY_NONE,
         .natDexNum = NATIONAL_DEX_BLUTIE,
-        .categoryName = _("Unknown"),
+        .categoryName = _("Coati"),
         .height = 3,
         .weight = 60,
         .description = COMPOUND_STRING(
-            "This Pokemon has no Pokedex entry yet."),
+            "It is very quick and sneaks into fields\n"
+            "at night to nibble on farmers' crops. It\n"
+            "wraps its long, thick tail around itself\n"
+            "when it sleeps."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -870,11 +912,14 @@
         .speciesName = _("Coatail"),
         .cryId = CRY_NONE,
         .natDexNum = NATIONAL_DEX_COATAIL,
-        .categoryName = _("Unknown"),
+        .categoryName = _("Coati"),
         .height = 13,
         .weight = 300,
         .description = COMPOUND_STRING(
-            "This Pokemon has no Pokedex entry yet."),
+            "It plants the berry seeds it has stolen\n"
+            "to grow its own berries. The more berry\n"
+            "trees it grows, the bigger the territory\n"
+            "it claims."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -918,11 +963,14 @@
         .speciesName = _("Cowfin"),
         .cryId = CRY_NONE,
         .natDexNum = NATIONAL_DEX_COWFIN,
-        .categoryName = _("Unknown"),
+        .categoryName = _("Sea Calf"),
         .height = 5,
         .weight = 112,
         .description = COMPOUND_STRING(
-            "This Pokemon has no Pokedex entry yet."),
+            "It splashes about in shallow water near\n"
+            "the shore. Its loud moo carries far\n"
+            "across the waves and calls its herd back\n"
+            "together."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -968,11 +1016,14 @@
         .speciesName = _("Mooceon"),
         .cryId = CRY_NONE,
         .natDexNum = NATIONAL_DEX_MOOCEON,
-        .categoryName = _("Unknown"),
+        .categoryName = _("Sea Cow"),
         .height = 22,
         .weight = 2100,
         .description = COMPOUND_STRING(
-            "This Pokemon has no Pokedex entry yet."),
+            "It grazes on seagrass in warm bays and\n"
+            "swims with its whale-like tail. Sailors\n"
+            "say a herd of them in the bay means calm\n"
+            "weather is coming."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -1020,7 +1071,10 @@
         .height = 5,
         .weight = 68,
         .description = COMPOUND_STRING(
-            "This Pokemon has no Pokedex entry yet."),
+            "Its ears are so large they cover its\n"
+            "eyes. It swings them to slap its foes,\n"
+            "but since it can barely see, it is quite\n"
+            "clumsy and often misses."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -1420,11 +1474,14 @@
         .speciesName = _("Cloudgnome"),
         .cryId = CRY_NONE,
         .natDexNum = NATIONAL_DEX_CLOUDGNOME,
-        .categoryName = _("Unknown"),
+        .categoryName = _("Daydream"),
         .height = 6,
         .weight = 74,
         .description = COMPOUND_STRING(
-            "This Pokemon has no Pokedex entry yet."),
+            "It is often seen floating on soft\n"
+            "clouds, lost in its own daydreams. It is\n"
+            "said to bring a sense of calm to those\n"
+            "who spot it in the sky."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -1625,11 +1682,14 @@
         .speciesName = _("Sigmauler"),
         .cryId = CRY_NONE,
         .natDexNum = NATIONAL_DEX_SIGMAULER,
-        .categoryName = _("Unknown"),
+        .categoryName = _("Mason Golem"),
         .height = 22,
         .weight = 3800,
         .description = COMPOUND_STRING(
-            "This Pokemon has no Pokedex entry yet."),
+            "When groups of Stonma unite they form\n"
+            "Sigmauler. It protects ancient ruins and\n"
+            "smashes through bedrock with\n"
+            "disciplined, crushing blows."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -1831,7 +1891,7 @@
         .speciesName = _("Chebbi"),
         .cryId = CRY_NONE,
         .natDexNum = NATIONAL_DEX_CHEBBI,
-        .categoryName = _("Unknown"),
+        .categoryName = _("Loudmouth"),
         .height = 6,
         .weight = 120,
         .description = COMPOUND_STRING(
@@ -1884,7 +1944,7 @@
         .speciesName = _("Devampry"),
         .cryId = CRY_NONE,
         .natDexNum = NATIONAL_DEX_DEVAMPRY,
-        .categoryName = _("Unknown"),
+        .categoryName = _("Rock Star"),
         .height = 10,
         .weight = 260,
         .description = COMPOUND_STRING(
@@ -2090,11 +2150,14 @@
         .speciesName = _("Beatld"),
         .cryId = CRY_NONE,
         .natDexNum = NATIONAL_DEX_BEATLD,
-        .categoryName = _("Unknown"),
+        .categoryName = _("Beat Bug"),
         .height = 10,
         .weight = 307,
         .description = COMPOUND_STRING(
-            "This Pokemon has no Pokedex entry yet."),
+            "Four of them are always seen together.\n"
+            "They walk in a line across the street,\n"
+            "and their catchy songs are said to make\n"
+            "crowds faint with joy."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -2139,11 +2202,14 @@
         .speciesName = _("Fleuroom"),
         .cryId = CRY_NONE,
         .natDexNum = NATIONAL_DEX_FLEUROOM,
-        .categoryName = _("Unknown"),
+        .categoryName = _("Mushroom"),
         .height = 4,
         .weight = 60,
         .description = COMPOUND_STRING(
-            "This Pokemon has no Pokedex entry yet."),
+            "It spreads sweet spores from the pores\n"
+            "in its cap. Those who breathe them feel\n"
+            "oddly happy and relaxed, then fall into\n"
+            "a deep, dreamlike sleep."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -2189,11 +2255,14 @@
         .speciesName = _("Sporeshade"),
         .cryId = CRY_NONE,
         .natDexNum = NATIONAL_DEX_SPORESHADE,
-        .categoryName = _("Unknown"),
+        .categoryName = _("Bloomshade"),
         .height = 11,
         .weight = 156,
         .description = COMPOUND_STRING(
-            "This Pokemon has no Pokedex entry yet."),
+            "It waves its flower-tipped staff to\n"
+            "release enchanting spores. They show\n"
+            "beautiful illusions, but those who\n"
+            "linger fall into a deep sleep."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -2237,11 +2306,14 @@
         .speciesName = _("Razox"),
         .cryId = CRY_NONE,
         .natDexNum = NATIONAL_DEX_RAZOX,
-        .categoryName = _("Unknown"),
+        .categoryName = _("Frost Ox"),
         .height = 8,
         .weight = 300,
         .description = COMPOUND_STRING(
-            "This Pokemon has no Pokedex entry yet."),
+            "The ice crystals on its head work like\n"
+            "wings and let it hop over snowdrifts.\n"
+            "Its warm pink body never freezes, even\n"
+            "in a blizzard."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -2440,11 +2512,14 @@
         .speciesName = _("Julius"),
         .cryId = CRY_NONE,
         .natDexNum = NATIONAL_DEX_JULIUS,
-        .categoryName = _("Unknown"),
+        .categoryName = _("Chimpanzee"),
         .height = 11,
         .weight = 400,
         .description = COMPOUND_STRING(
-            "This Pokemon has no Pokedex entry yet."),
+            "It is very aggressive and picks fights\n"
+            "with anything that looks at it. It beats\n"
+            "its chest and screams to show off its\n"
+            "strength."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -2490,11 +2565,14 @@
         .speciesName = _("Conqrilla"),
         .cryId = CRY_NONE,
         .natDexNum = NATIONAL_DEX_CONQRILLA,
-        .categoryName = _("Unknown"),
+        .categoryName = _("Conqueror"),
         .height = 28,
         .weight = 3207,
         .description = COMPOUND_STRING(
-            "This Pokemon has no Pokedex entry yet."),
+            "It uses its very long arms to hurl large\n"
+            "rocks at its foes. Its body is covered\n"
+            "in battle scars and its armour is\n"
+            "cracked from countless fights."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -2539,11 +2617,14 @@
         .speciesName = _("Gorambe"),
         .cryId = CRY_NONE,
         .natDexNum = NATIONAL_DEX_GORAMBE,
-        .categoryName = _("Unknown"),
+        .categoryName = _("Gorilla"),
         .height = 20,
         .weight = 1800,
         .description = COMPOUND_STRING(
-            "This Pokemon has no Pokedex entry yet."),
+            "It sits cross-legged and waves gently at\n"
+            "those who visit it. The ghostly flames\n"
+            "around its body are said to be the love\n"
+            "of those it once protected."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -2690,11 +2771,14 @@
         .speciesName = _("Saucerl"),
         .cryId = CRY_NONE,
         .natDexNum = NATIONAL_DEX_SAUCERL,
-        .categoryName = _("Unknown"),
+        .categoryName = _("Swim Ring"),
         .height = 5,
         .weight = 40,
         .description = COMPOUND_STRING(
-            "This Pokemon has no Pokedex entry yet."),
+            "It floats on the surface of the sea like\n"
+            "a swim ring. It always looks worried,\n"
+            "and it uses its psychic power to stay\n"
+            "afloat in rough waves."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -2741,11 +2825,14 @@
         .speciesName = _("Abyssys"),
         .cryId = CRY_NONE,
         .natDexNum = NATIONAL_DEX_ABYSSYS,
-        .categoryName = _("Unknown"),
+        .categoryName = _("Deep Sea"),
         .height = 8,
         .weight = 140,
         .description = COMPOUND_STRING(
-            "This Pokemon has no Pokedex entry yet."),
+            "It drifts in the deep sea with the eye\n"
+            "on its stalk held up high. It reads the\n"
+            "thoughts of prey that pass and lures\n"
+            "them into its opening."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -2791,11 +2878,14 @@
         .speciesName = _("Octopearl"),
         .cryId = CRY_NONE,
         .natDexNum = NATIONAL_DEX_OCTOPEARL,
-        .categoryName = _("Unknown"),
+        .categoryName = _("Pearl"),
         .height = 14,
         .weight = 480,
         .description = COMPOUND_STRING(
-            "This Pokemon has no Pokedex entry yet."),
+            "Its six petals open to show the shining\n"
+            "centre of its body. It grips its foes\n"
+            "with its long frilled tube and squeezes\n"
+            "them with psychic force."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -2839,11 +2929,14 @@
         .speciesName = _("Roostasaur"),
         .cryId = CRY_NONE,
         .natDexNum = NATIONAL_DEX_ROOSTASAUR,
-        .categoryName = _("Unknown"),
+        .categoryName = _("Drumstick"),
         .height = 15,
         .weight = 400,
         .description = COMPOUND_STRING(
-            "This Pokemon has no Pokedex entry yet."),
+            "It swings the huge drumsticks on its\n"
+            "shoulders like clubs. When it flaps its\n"
+            "wings, flames burst from them and it\n"
+            "rockets into the sky."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -2888,11 +2981,14 @@
         .speciesName = _("Leadling"),
         .cryId = CRY_NONE,
         .natDexNum = NATIONAL_DEX_LEADLING,
-        .categoryName = _("Unknown"),
+        .categoryName = _("Lead Golem"),
         .height = 5,
         .weight = 123,
         .description = COMPOUND_STRING(
-            "This Pokemon has no Pokedex entry yet."),
+            "Its body is made of soft lead, so it\n"
+            "walks with a heavy, slow gait. The skull\n"
+            "mask on its face protects a weak core\n"
+            "inside its body."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -2938,11 +3034,14 @@
         .speciesName = _("Leadleak"),
         .cryId = CRY_NONE,
         .natDexNum = NATIONAL_DEX_LEADLEAK,
-        .categoryName = _("Unknown"),
+        .categoryName = _("Lead Leak"),
         .height = 14,
         .weight = 1100,
         .description = COMPOUND_STRING(
-            "This Pokemon has no Pokedex entry yet."),
+            "Toxic fumes leak from the cracks in its\n"
+            "body, so it wears a mask to filter them.\n"
+            "Bones stick out where its lead body has\n"
+            "worn away."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -3038,11 +3137,14 @@
         .speciesName = _("Globzar"),
         .cryId = CRY_NONE,
         .natDexNum = NATIONAL_DEX_GLOBZAR,
-        .categoryName = _("Unknown"),
+        .categoryName = _("Snow Globe"),
         .height = 10,
         .weight = 500,
         .description = COMPOUND_STRING(
-            "This Pokemon has no Pokedex entry yet."),
+            "It carries a snow globe on its back.\n"
+            "When it shakes its body, snow swirls\n"
+            "inside the globe and a cold wind blows\n"
+            "through the area."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -3139,11 +3241,14 @@
         .speciesName = _("Furamire"),
         .cryId = CRY_NONE,
         .natDexNum = NATIONAL_DEX_FURAMIRE,
-        .categoryName = _("Unknown"),
+        .categoryName = _("Velvet"),
         .height = 16,
         .weight = 382,
         .description = COMPOUND_STRING(
-            "This Pokemon has no Pokedex entry yet."),
+            "It is calm and watches people from a\n"
+            "distance. It weaves the long hair on its\n"
+            "head into delicate shapes and can sense\n"
+            "the feelings of others."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -3188,11 +3293,14 @@
         .speciesName = _("Puptive"),
         .cryId = CRY_NONE,
         .natDexNum = NATIONAL_DEX_PUPTIVE,
-        .categoryName = _("Unknown"),
+        .categoryName = _("Puppy"),
         .height = 5,
         .weight = 66,
         .description = COMPOUND_STRING(
-            "This Pokemon has no Pokedex entry yet."),
+            "It is a curious puppy that sniffs every\n"
+            "corner it passes. It follows interesting\n"
+            "smells for hours and always finds what\n"
+            "was lost."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -3239,11 +3347,14 @@
         .speciesName = _("Detepup"),
         .cryId = CRY_NONE,
         .natDexNum = NATIONAL_DEX_DETEPUP,
-        .categoryName = _("Unknown"),
+        .categoryName = _("Detective"),
         .height = 11,
         .weight = 355,
         .description = COMPOUND_STRING(
-            "This Pokemon has no Pokedex entry yet."),
+            "It solves any mystery with its sharp\n"
+            "nose and its magnifying glass. It never\n"
+            "gives up on a case until the culprit has\n"
+            "been found."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -3287,11 +3398,14 @@
         .speciesName = _("Snownin"),
         .cryId = CRY_NONE,
         .natDexNum = NATIONAL_DEX_SNOWNIN,
-        .categoryName = _("Unknown"),
+        .categoryName = _("Snow Ninja"),
         .height = 14,
         .weight = 220,
         .description = COMPOUND_STRING(
-            "This Pokemon has no Pokedex entry yet."),
+            "It hides under a cloak that looks just\n"
+            "like a snowdrift. Travellers who step\n"
+            "too close are frozen by a blast of cold\n"
+            "from its floating hand."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -3336,11 +3450,14 @@
         .speciesName = _("Vires"),
         .cryId = CRY_NONE,
         .natDexNum = NATIONAL_DEX_VIRES,
-        .categoryName = _("Unknown"),
+        .categoryName = _("Virus"),
         .height = 3,
         .weight = 20,
         .description = COMPOUND_STRING(
-            "This Pokemon has no Pokedex entry yet."),
+            "It clings to other Pokémon with its six\n"
+            "thin legs. It is harmless on its own,\n"
+            "but large groups of them can make a\n"
+            "whole town feel feverish."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -3386,11 +3503,14 @@
         .speciesName = _("Flurina"),
         .cryId = CRY_NONE,
         .natDexNum = NATIONAL_DEX_FLURINA,
-        .categoryName = _("Unknown"),
+        .categoryName = _("Virus"),
         .height = 8,
         .weight = 220,
         .description = COMPOUND_STRING(
-            "This Pokemon has no Pokedex entry yet."),
+            "It is calm and composed and floats\n"
+            "gently on its ribbon-like legs. Its\n"
+            "crystal body shines in the sun, and\n"
+            "those who touch it catch a fever."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -3434,11 +3554,14 @@
         .speciesName = _("Dragem"),
         .cryId = CRY_NONE,
         .natDexNum = NATIONAL_DEX_DRAGEM,
-        .categoryName = _("Unknown"),
+        .categoryName = _("Gem Croc"),
         .height = 16,
         .weight = 1257,
         .description = COMPOUND_STRING(
-            "This Pokemon has no Pokedex entry yet."),
+            "It lies still in desert sand for days\n"
+            "with only the stones on its back\n"
+            "showing. The stalks on its back sense\n"
+            "the footsteps of prey."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -3483,11 +3606,14 @@
         .speciesName = _("ROKU"),
         .cryId = CRY_NONE,
         .natDexNum = NATIONAL_DEX_ROKU,
-        .categoryName = _("Unknown"),
+        .categoryName = _("Stone Guard"),
         .height = 29,
         .weight = 6800,
         .description = COMPOUND_STRING(
-            "This Pokemon has no Pokedex entry yet."),
+            "A stone warrior whose rock slabs are\n"
+            "held together by psychic power. It\n"
+            "guards lost ruins, and its painted smile\n"
+            "hides great sorrow."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -3531,11 +3657,14 @@
         .speciesName = _("Skiirtle"),
         .cryId = CRY_NONE,
         .natDexNum = NATIONAL_DEX_SKIIRTLE,
-        .categoryName = _("Unknown"),
+        .categoryName = _("Hot Rod"),
         .height = 5,
         .weight = 120,
         .description = COMPOUND_STRING(
-            "This Pokemon has no Pokedex entry yet."),
+            "Flames roar out of the back of its shell\n"
+            "when it gets excited. It loves speed and\n"
+            "races anything that moves, even when it\n"
+            "cannot win."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -3580,11 +3709,14 @@
         .speciesName = _("ambuger"),
         .cryId = CRY_NONE,
         .natDexNum = NATIONAL_DEX_AMBUGER,
-        .categoryName = _("Unknown"),
+        .categoryName = _("Amber Bug"),
         .height = 3,
         .weight = 35,
         .description = COMPOUND_STRING(
-            "This Pokemon has no Pokedex entry yet."),
+            "It was trapped in amber for thousands of\n"
+            "years and brought back to life by\n"
+            "science. It still tries to suck sap from\n"
+            "trees with its long nose."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -3629,11 +3761,14 @@
         .speciesName = _("Tortoplasm"),
         .cryId = CRY_NONE,
         .natDexNum = NATIONAL_DEX_TORTOPLASM,
-        .categoryName = _("Unknown"),
+        .categoryName = _("Fossil Shell"),
         .height = 6,
         .weight = 300,
         .description = COMPOUND_STRING(
-            "This Pokemon has no Pokedex entry yet."),
+            "Its ghostly body took over an ancient\n"
+            "fossil shell. It swims through the sea\n"
+            "at night and its pale head glows faintly\n"
+            "in the dark water."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -3678,11 +3813,14 @@
         .speciesName = _("Slothbaby"),
         .cryId = CRY_NONE,
         .natDexNum = NATIONAL_DEX_SLOTHBABY,
-        .categoryName = _("Unknown"),
+        .categoryName = _("Sloth"),
         .height = 10,
         .weight = 284,
         .description = COMPOUND_STRING(
-            "This Pokemon has no Pokedex entry yet."),
+            "It naps most of the day, even surrounded\n"
+            "by flames. The steady fire on its head\n"
+            "keeps it warm and drowsy, but it bursts\n"
+            "into flame if startled."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -3727,11 +3865,14 @@
         .speciesName = _("Terratyson"),
         .cryId = CRY_NONE,
         .natDexNum = NATIONAL_DEX_TERRATYSON,
-        .categoryName = _("Unknown"),
+        .categoryName = _("Land Shark"),
         .height = 18,
         .weight = 1050,
         .description = COMPOUND_STRING(
-            "This Pokemon has no Pokedex entry yet."),
+            "It swims through sand and dirt as easily\n"
+            "as through water. It bursts out of the\n"
+            "ground and throws punches with its huge\n"
+            "gloved fists."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -3776,11 +3917,14 @@
         .speciesName = _("Obsidog"),
         .cryId = CRY_NONE,
         .natDexNum = NATIONAL_DEX_OBSIDOG,
-        .categoryName = _("Unknown"),
+        .categoryName = _("Gargoyle"),
         .height = 6,
         .weight = 300,
         .description = COMPOUND_STRING(
-            "This Pokemon has no Pokedex entry yet."),
+            "Its body is made of volcanic glass. It\n"
+            "guards ancient ruins and sits silently\n"
+            "until intruders come near. Its fangs and\n"
+            "claws can cut steel."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -3876,11 +4020,14 @@
         .speciesName = _("Slamquake"),
         .cryId = CRY_NONE,
         .natDexNum = NATIONAL_DEX_SLAMQUAKE,
-        .categoryName = _("Unknown"),
+        .categoryName = _("Furnace"),
         .height = 19,
         .weight = 3160,
         .description = COMPOUND_STRING(
-            "This Pokemon has no Pokedex entry yet."),
+            "A fire burns in the furnace in its\n"
+            "belly. It stomps so hard that the ground\n"
+            "shakes, and it never draws the sword on\n"
+            "its back without reason."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -3925,11 +4072,14 @@
         .speciesName = _("Limulk"),
         .cryId = CRY_NONE,
         .natDexNum = NATIONAL_DEX_LIMULK,
-        .categoryName = _("Unknown"),
+        .categoryName = _("Fuzzball"),
         .height = 6,
         .weight = 140,
         .description = COMPOUND_STRING(
-            "This Pokemon has no Pokedex entry yet."),
+            "It is always angry and swings its round\n"
+            "fists at anything nearby. It trains\n"
+            "every day so that it can grow as strong\n"
+            "as its evolutions."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -3975,11 +4125,14 @@
         .speciesName = _("Mortbulk"),
         .cryId = CRY_NONE,
         .natDexNum = NATIONAL_DEX_MORTBULK,
-        .categoryName = _("Unknown"),
+        .categoryName = _("Kick"),
         .height = 16,
         .weight = 950,
         .description = COMPOUND_STRING(
-            "This Pokemon has no Pokedex entry yet."),
+            "One of its legs is far bigger than the\n"
+            "other. It balances on the thin leg and\n"
+            "lands kicks with the giant one strong\n"
+            "enough to crack boulders."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -4024,11 +4177,14 @@
         .speciesName = _("Phantomb"),
         .cryId = CRY_NONE,
         .natDexNum = NATIONAL_DEX_PHANTOMB,
-        .categoryName = _("Unknown"),
+        .categoryName = _("Hooded Ghost"),
         .height = 5,
         .weight = 22,
         .description = COMPOUND_STRING(
-            "This Pokemon has no Pokedex entry yet."),
+            "It hides its face under a striped hood\n"
+            "and drifts silently through graveyards.\n"
+            "Its three eyes glow red when it spots\n"
+            "someone alone at night."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -4074,11 +4230,14 @@
         .speciesName = _("Phantail"),
         .cryId = CRY_NONE,
         .natDexNum = NATIONAL_DEX_PHANTAIL,
-        .categoryName = _("Unknown"),
+        .categoryName = _("Phantom"),
         .height = 12,
         .weight = 100,
         .description = COMPOUND_STRING(
-            "This Pokemon has no Pokedex entry yet."),
+            "It spreads its cloak like wings and\n"
+            "flies faster than the eye can follow. It\n"
+            "is hard to spot, and those who see it\n"
+            "say it was only a shadow."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -4173,11 +4332,14 @@
         .speciesName = _("Minimonk"),
         .cryId = CRY_NONE,
         .natDexNum = NATIONAL_DEX_MINIMONK,
-        .categoryName = _("Unknown"),
+        .categoryName = _("Foil Hat"),
         .height = 4,
         .weight = 48,
         .description = COMPOUND_STRING(
-            "This Pokemon has no Pokedex entry yet."),
+            "It wears a hat of foil to hold in its\n"
+            "immense psychic powers. If the hat comes\n"
+            "off, its third eye opens and its powers\n"
+            "run out of control."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -4223,11 +4385,14 @@
         .speciesName = _("Aminimonk"),
         .cryId = CRY_NONE,
         .natDexNum = NATIONAL_DEX_AMINIMONK,
-        .categoryName = _("Unknown"),
+        .categoryName = _("Foil Monk"),
         .height = 13,
         .weight = 433,
         .description = COMPOUND_STRING(
-            "This Pokemon has no Pokedex entry yet."),
+            "It floats in deep meditation on one leg,\n"
+            "with its powers fully under control. Its\n"
+            "foil body glows and psychic winds swirl\n"
+            "around it."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -4271,11 +4436,14 @@
         .speciesName = _("Sparktera"),
         .cryId = CRY_NONE,
         .natDexNum = NATIONAL_DEX_SPARKTERA,
-        .categoryName = _("Unknown"),
+        .categoryName = _("Gadget Bird"),
         .height = 7,
         .weight = 78,
         .description = COMPOUND_STRING(
-            "This Pokemon has no Pokedex entry yet."),
+            "It is a curious bird that plays with any\n"
+            "VR headset it finds. It is said to be\n"
+            "always searching for new digital\n"
+            "experiences."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -4321,11 +4489,14 @@
         .speciesName = _("Zapitera"),
         .cryId = CRY_NONE,
         .natDexNum = NATIONAL_DEX_ZAPITERA,
-        .categoryName = _("Unknown"),
+        .categoryName = _("Thunderbird"),
         .height = 15,
         .weight = 342,
         .description = COMPOUND_STRING(
-            "This Pokemon has no Pokedex entry yet."),
+            "Its wings generate powerful electric\n"
+            "currents. It soars through the skies,\n"
+            "giving off bolts of electricity from the\n"
+            "tips of its feathers."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -4369,11 +4540,14 @@
         .speciesName = _("Shadeem"),
         .cryId = CRY_NONE,
         .natDexNum = NATIONAL_DEX_SHADEEM,
-        .categoryName = _("Unknown"),
+        .categoryName = _("Curious"),
         .height = 8,
         .weight = 125,
         .description = COMPOUND_STRING(
-            "This Pokemon has no Pokedex entry yet."),
+            "It keeps its single eye open at all\n"
+            "times. Its wide grin shows its\n"
+            "curiosity, and it explores everything\n"
+            "around it with its long arms."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -4419,11 +4593,14 @@
         .speciesName = _("Shadrove"),
         .cryId = CRY_NONE,
         .natDexNum = NATIONAL_DEX_SHADROVE,
-        .categoryName = _("Unknown"),
+        .categoryName = _("Trickster"),
         .height = 16,
         .weight = 580,
         .description = COMPOUND_STRING(
-            "This Pokemon has no Pokedex entry yet."),
+            "It moves through tight spaces with its\n"
+            "long arms and pops up where it should\n"
+            "not be. Its grin grows wider each time\n"
+            "it fools someone."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -4467,11 +4644,14 @@
         .speciesName = _("Autuman"),
         .cryId = CRY_NONE,
         .natDexNum = NATIONAL_DEX_AUTUMAN,
-        .categoryName = _("Unknown"),
+        .categoryName = _("Autumn"),
         .height = 14,
         .weight = 380,
         .description = COMPOUND_STRING(
-            "This Pokemon has no Pokedex entry yet."),
+            "It appears when the leaves start to\n"
+            "turn. It wraps itself in a cape of maple\n"
+            "leaves and fights off anyone who tries\n"
+            "to stop autumn."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -4568,11 +4748,14 @@
         .speciesName = _("Jawie"),
         .cryId = CRY_NONE,
         .natDexNum = NATIONAL_DEX_JAWIE,
-        .categoryName = _("Unknown"),
+        .categoryName = _("Chained Jaw"),
         .height = 7,
         .weight = 194,
         .description = COMPOUND_STRING(
-            "This Pokemon has no Pokedex entry yet."),
+            "It is always grinning and chomps on hard\n"
+            "things to sharpen its teeth. The chain\n"
+            "around its neck is said to keep its\n"
+            "fiery temper in check."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -4618,11 +4801,14 @@
         .speciesName = _("Jawbreaker"),
         .cryId = CRY_NONE,
         .natDexNum = NATIONAL_DEX_JAWBREAKER,
-        .categoryName = _("Unknown"),
+        .categoryName = _("Jawbreaker"),
         .height = 17,
         .weight = 1241,
         .description = COMPOUND_STRING(
-            "This Pokemon has no Pokedex entry yet."),
+            "It broke free of its chains when it\n"
+            "evolved. Its jaws can crush boulders,\n"
+            "and it breathes fire hot enough to melt\n"
+            "iron."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -4666,11 +4852,14 @@
         .speciesName = _("Dreadipede"),
         .cryId = CRY_NONE,
         .natDexNum = NATIONAL_DEX_DREADIPEDE,
-        .categoryName = _("Unknown"),
+        .categoryName = _("Scorpion"),
         .height = 4,
         .weight = 52,
         .description = COMPOUND_STRING(
-            "This Pokemon has no Pokedex entry yet."),
+            "It hides under fallen leaves and waits\n"
+            "for prey. It can fly only short hops,\n"
+            "but the sting of its tail can paralyse a\n"
+            "much bigger Pokémon."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -4716,11 +4905,14 @@
         .speciesName = _("Dreadfang"),
         .cryId = CRY_NONE,
         .natDexNum = NATIONAL_DEX_DREADFANG,
-        .categoryName = _("Unknown"),
+        .categoryName = _("Scorpion"),
         .height = 20,
         .weight = 1574,
         .description = COMPOUND_STRING(
-            "This Pokemon has no Pokedex entry yet."),
+            "It hunts from the air on four clear\n"
+            "wings. It grabs prey with its claws,\n"
+            "bites with its snake-like fangs and\n"
+            "finishes them with its sting."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -4764,11 +4956,14 @@
         .speciesName = _("Aquat"),
         .cryId = CRY_NONE,
         .natDexNum = NATIONAL_DEX_AQUAT,
-        .categoryName = _("Unknown"),
+        .categoryName = _("Water Cat"),
         .height = 4,
         .weight = 72,
         .description = COMPOUND_STRING(
-            "This Pokemon has no Pokedex entry yet."),
+            "It wears a ring of water around its neck\n"
+            "to stay afloat. It loves to play in the\n"
+            "waves and steers with the fin at the end\n"
+            "of its tail."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -4814,11 +5009,14 @@
         .speciesName = _("Aquway"),
         .cryId = CRY_NONE,
         .natDexNum = NATIONAL_DEX_AQUWAY,
-        .categoryName = _("Unknown"),
+        .categoryName = _("Wave Rider"),
         .height = 11,
         .weight = 333,
         .description = COMPOUND_STRING(
-            "This Pokemon has no Pokedex entry yet."),
+            "It rides the waves with the big water\n"
+            "fin on its back. It is so fast that it\n"
+            "can run along tunnels and rivers without\n"
+            "ever slowing down."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -4862,11 +5060,14 @@
         .speciesName = _("Grincho"),
         .cryId = CRY_NONE,
         .natDexNum = NATIONAL_DEX_GRINCHO,
-        .categoryName = _("Unknown"),
+        .categoryName = _("Smile"),
         .height = 19,
         .weight = 442,
         .description = COMPOUND_STRING(
-            "This Pokemon has no Pokedex entry yet."),
+            "It is seen in quiet places at night,\n"
+            "holding a strange orb. It is said that\n"
+            "if it shows you its grin, it will follow\n"
+            "you forever."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -4911,11 +5112,13 @@
         .speciesName = _("Charcadet"),
         .cryId = CRY_NONE,
         .natDexNum = NATIONAL_DEX_CHARCADET,
-        .categoryName = _("Unknown"),
+        .categoryName = _("Ice Fencer"),
         .height = 6,
         .weight = 105,
         .description = COMPOUND_STRING(
-            "This Pokemon has no Pokedex entry yet."),
+            "It practises fencing moves with its arms\n"
+            "every day. The snowflake on its head\n"
+            "grows bigger as its skill improves."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -4961,11 +5164,14 @@
         .speciesName = _("Glacépée"),
         .cryId = CRY_NONE,
         .natDexNum = NATIONAL_DEX_GLAC_P_E,
-        .categoryName = _("Unknown"),
+        .categoryName = _("Ice Fencer"),
         .height = 17,
         .weight = 520,
         .description = COMPOUND_STRING(
-            "This Pokemon has no Pokedex entry yet."),
+            "It fights with the precision of a fencer\n"
+            "and the power of ice. It hardens its\n"
+            "blade in an instant, and every move it\n"
+            "makes is calculated."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -5009,11 +5215,14 @@
         .speciesName = _("Diedo"),
         .cryId = CRY_NONE,
         .natDexNum = NATIONAL_DEX_DIEDO,
-        .categoryName = _("Unknown"),
+        .categoryName = _("Little Dove"),
         .height = 3,
         .weight = 3,
         .description = COMPOUND_STRING(
-            "This Pokemon has no Pokedex entry yet."),
+            "It is a quiet bird with a small halo\n"
+            "floating above its head. It is said to\n"
+            "watch over travellers and lead lost ones\n"
+            "back home."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -5058,11 +5267,14 @@
         .speciesName = _("Riftbloom"),
         .cryId = CRY_NONE,
         .natDexNum = NATIONAL_DEX_RIFTBLOOM,
-        .categoryName = _("Unknown"),
+        .categoryName = _("Rift"),
         .height = 6,
         .weight = 48,
         .description = COMPOUND_STRING(
-            "This Pokemon has no Pokedex entry yet."),
+            "It opens small rifts in space to peek\n"
+            "into far-off places. Its face shows\n"
+            "simple expressions, but no one knows\n"
+            "what it sees on the other side."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -5108,11 +5320,14 @@
         .speciesName = _("riftlees"),
         .cryId = CRY_NONE,
         .natDexNum = NATIONAL_DEX_RIFTLEES,
-        .categoryName = _("Unknown"),
-        .height = 10,
-        .weight = 207,
+        .categoryName = _("Rift"),
+        .height = 12,
+        .weight = 126,
         .description = COMPOUND_STRING(
-            "This Pokemon has no Pokedex entry yet."),
+            "It sends three of itself through its\n"
+            "rift to watch, record and share what\n"
+            "they see. It drifts silently, and its\n"
+            "rift pulses with distant light."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -5156,11 +5371,14 @@
         .speciesName = _("G-Circuit"),
         .cryId = CRY_NONE,
         .natDexNum = NATIONAL_DEX_G_CIRCUIT,
-        .categoryName = _("Unknown"),
+        .categoryName = _("Light Bulb"),
         .height = 16,
         .weight = 300,
         .description = COMPOUND_STRING(
-            "This Pokemon has no Pokedex entry yet."),
+            "A flame burns inside its glass head. It\n"
+            "bounces around on its spring body, and\n"
+            "its sparks are bright enough to light up\n"
+            "a whole room."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -5205,11 +5423,14 @@
         .speciesName = _("Strawboo"),
         .cryId = CRY_NONE,
         .natDexNum = NATIONAL_DEX_STRAWBOO,
-        .categoryName = _("Unknown"),
+        .categoryName = _("Tiny Lure"),
         .height = 4,
         .weight = 80,
         .description = COMPOUND_STRING(
-            "This Pokemon has no Pokedex entry yet."),
+            "It bobs in shallow water like a toy. Its\n"
+            "glowing lure draws curious children and\n"
+            "prey out into deeper water, where it\n"
+            "shows its true nature."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -5256,11 +5477,14 @@
         .speciesName = _("Wreckingbo"),
         .cryId = CRY_NONE,
         .natDexNum = NATIONAL_DEX_WRECKINGBO,
-        .categoryName = _("Unknown"),
+        .categoryName = _("Lure"),
         .height = 10,
         .weight = 350,
         .description = COMPOUND_STRING(
-            "This Pokemon has no Pokedex entry yet."),
+            "It cannot breathe underwater, so it\n"
+            "floats on the surface. It lures prey\n"
+            "close with the smiling face on its\n"
+            "stalk, then grabs them with its hands."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -5305,11 +5529,14 @@
         .speciesName = _("Wreckdrake"),
         .cryId = CRY_NONE,
         .natDexNum = NATIONAL_DEX_WRECKDRAKE,
-        .categoryName = _("Unknown"),
+        .categoryName = _("Abyssal Lure"),
         .height = 72,
         .weight = 19800,
         .description = COMPOUND_STRING(
-            "This Pokemon has no Pokedex entry yet."),
+            "It rules the deep sea. It makes glowing\n"
+            "currents that look like rescue signals\n"
+            "and drags those who follow them down\n"
+            "into the abyss."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -5353,11 +5580,14 @@
         .speciesName = _("Rosie"),
         .cryId = CRY_NONE,
         .natDexNum = NATIONAL_DEX_ROSIE,
-        .categoryName = _("Unknown"),
+        .categoryName = _("Rosebud"),
         .height = 6,
         .weight = 101,
         .description = COMPOUND_STRING(
-            "This Pokemon has no Pokedex entry yet."),
+            "It dances in gardens on spring mornings.\n"
+            "The rosebud on its chest opens only for\n"
+            "people it trusts, and its scent makes\n"
+            "others smile."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -5403,11 +5633,14 @@
         .speciesName = _("Rosievoir"),
         .cryId = CRY_NONE,
         .natDexNum = NATIONAL_DEX_ROSIEVOIR,
-        .categoryName = _("Unknown"),
+        .categoryName = _("Rose Gown"),
         .height = 13,
         .weight = 460,
         .description = COMPOUND_STRING(
-            "This Pokemon has no Pokedex entry yet."),
+            "It protects its trainer with its life.\n"
+            "When it spreads its petal gown, a sweet\n"
+            "scent fills the air and calms even the\n"
+            "angriest foes."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -5451,11 +5684,14 @@
         .speciesName = _("Sealma"),
         .cryId = CRY_NONE,
         .natDexNum = NATIONAL_DEX_SEALMA,
-        .categoryName = _("Unknown"),
+        .categoryName = _("Shell Seal"),
         .height = 7,
         .weight = 350,
         .description = COMPOUND_STRING(
-            "This Pokemon has no Pokedex entry yet."),
+            "It balances a spiral shell on its head\n"
+            "and never lets it fall. It slides across\n"
+            "ice on its belly and rams snow with its\n"
+            "shell to dig dens."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -5502,11 +5738,14 @@
         .speciesName = _("Narburr"),
         .cryId = CRY_NONE,
         .natDexNum = NATIONAL_DEX_NARBURR,
-        .categoryName = _("Unknown"),
+        .categoryName = _("Drill Whale"),
         .height = 17,
         .weight = 1800,
         .description = COMPOUND_STRING(
-            "This Pokemon has no Pokedex entry yet."),
+            "It burrows through frozen tundra and\n"
+            "rocky ground with its drill horn. It\n"
+            "bursts out from under the ice or sand to\n"
+            "ambush its prey."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -5552,11 +5791,14 @@
         .speciesName = _("Whaldrill"),
         .cryId = CRY_NONE,
         .natDexNum = NATIONAL_DEX_WHALDRILL,
-        .categoryName = _("Unknown"),
+        .categoryName = _("Drill Whale"),
         .height = 30,
         .weight = 4200,
         .description = COMPOUND_STRING(
-            "This Pokemon has no Pokedex entry yet."),
+            "Its huge drill horn can bore through\n"
+            "glaciers. It digs tunnels under the ice\n"
+            "and rests on frozen shores, where its\n"
+            "weight cracks the ice."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -5600,11 +5842,14 @@
         .speciesName = _("Venofrib"),
         .cryId = CRY_NONE,
         .natDexNum = NATIONAL_DEX_VENOFRIB,
-        .categoryName = _("Unknown"),
-        .height = 7,
-        .weight = 118,
+        .categoryName = _("Warning Frog"),
+        .height = 8,
+        .weight = 243,
         .description = COMPOUND_STRING(
-            "This Pokemon has no Pokedex entry yet."),
+            "Its bright frill warns others of the\n"
+            "poison it carries. It lurks in marshes\n"
+            "and uses the toxins in its skin to keep\n"
+            "predators away."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -5650,11 +5895,14 @@
         .speciesName = _("Vendepiede"),
         .cryId = CRY_NONE,
         .natDexNum = NATIONAL_DEX_VENDEPIEDE,
-        .categoryName = _("Unknown"),
-        .height = 9,
-        .weight = 202,
+        .categoryName = _("Toxic Frill"),
+        .height = 14,
+        .weight = 568,
         .description = COMPOUND_STRING(
-            "This Pokemon has no Pokedex entry yet."),
+            "Its frill is now larger and brighter,\n"
+            "and its skin makes a stronger poison. It\n"
+            "frightens rivals by raising itself up to\n"
+            "its full height."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -5700,11 +5948,14 @@
         .speciesName = _("Venorax"),
         .cryId = CRY_NONE,
         .natDexNum = NATIONAL_DEX_VENORAX,
-        .categoryName = _("Unknown"),
-        .height = 14,
-        .weight = 475,
+        .categoryName = _("Toxic Crown"),
+        .height = 19,
+        .weight = 876,
         .description = COMPOUND_STRING(
-            "This Pokemon has no Pokedex entry yet."),
+            "It rules its land with a frill that\n"
+            "releases a paralysing mist. Its poison\n"
+            "grows stronger with age, and a brief\n"
+            "breath of it causes visions."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -5743,15 +5994,17 @@
         .growthRate = GROWTH_MEDIUM_FAST,
         .eggGroups = MON_EGG_GROUPS(EGG_GROUP_NO_EGGS_DISCOVERED),
         .abilities = { ABILITY_NATURAL_CURE, ABILITY_BAD_DREAMS, ABILITY_NONE },
-        .bodyColor = BODY_COLOR_GRAY,
+        .bodyColor = BODY_COLOR_YELLOW,
         .speciesName = _("Raymon"),
         .cryId = CRY_NONE,
         .natDexNum = NATIONAL_DEX_RAYMON,
-        .categoryName = _("Unknown"),
+        .categoryName = _("Limbless"),
         .height = 10,
         .weight = 180,
         .description = COMPOUND_STRING(
-            "This Pokemon has no Pokedex entry yet."),
+            "Its hands and feet float freely around\n"
+            "its body. It can throw its fist like a\n"
+            "ball and it always comes back to it."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -5795,11 +6048,14 @@
         .speciesName = _("Crysteel"),
         .cryId = CRY_NONE,
         .natDexNum = NATIONAL_DEX_CRYSTEEL,
-        .categoryName = _("Unknown"),
-        .height = 5,
-        .weight = 92,
+        .categoryName = _("Alloy Core"),
+        .height = 13,
+        .weight = 824,
         .description = COMPOUND_STRING(
-            "This Pokemon has no Pokedex entry yet."),
+            "Its body is a tough alloy around a\n"
+            "crystal core. It lives near mineral\n"
+            "deposits and collects rare crystals to\n"
+            "make itself stronger."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -5844,11 +6100,14 @@
         .speciesName = _("Whyrmshade"),
         .cryId = CRY_NONE,
         .natDexNum = NATIONAL_DEX_WHYRMSHADE,
-        .categoryName = _("Unknown"),
-        .height = 7,
-        .weight = 10,
+        .categoryName = _("Wisp"),
+        .height = 12,
+        .weight = 40,
         .description = COMPOUND_STRING(
-            "This Pokemon has no Pokedex entry yet."),
+            "A drifting mass of spirit flames, said\n"
+            "to be the soul of an ancient dragon. Its\n"
+            "eerie fire burns away memories instead\n"
+            "of matter."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -5894,11 +6153,14 @@
         .speciesName = _("Abysspero"),
         .cryId = CRY_NONE,
         .natDexNum = NATIONAL_DEX_ABYSSPERO,
-        .categoryName = _("Unknown"),
-        .height = 14,
-        .weight = 353,
+        .categoryName = _("Wisp"),
+        .height = 30,
+        .weight = 1500,
         .description = COMPOUND_STRING(
-            "This Pokemon has no Pokedex entry yet."),
+            "Its spirit flames have hardened into\n"
+            "jagged armour. It stalks ruined castles\n"
+            "on all fours, leaving trails of burning\n"
+            "shadows behind it."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -5943,11 +6205,14 @@
         .speciesName = _("Aqualoom"),
         .cryId = CRY_NONE,
         .natDexNum = NATIONAL_DEX_AQUALOOM,
-        .categoryName = _("Unknown"),
-        .height = 14,
-        .weight = 626,
+        .categoryName = _("Liquid Ghost"),
+        .height = 8,
+        .weight = 124,
         .description = COMPOUND_STRING(
-            "This Pokemon has no Pokedex entry yet."),
+            "Its body is made of a strange liquid. It\n"
+            "appears where strong feelings linger and\n"
+            "soaks them up into its floating drops of\n"
+            "water."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -5992,11 +6257,14 @@
         .speciesName = _("Cabat"),
         .cryId = CRY_NONE,
         .natDexNum = NATIONAL_DEX_CABAT,
-        .categoryName = _("Unknown"),
+        .categoryName = _("Cat Bat"),
         .height = 4,
         .weight = 41,
         .description = COMPOUND_STRING(
-            "This Pokemon has no Pokedex entry yet."),
+            "It hangs upside down in dark caves and\n"
+            "purrs in its sleep. At night it flies\n"
+            "out to hunt, and its yellow eyes shine\n"
+            "in the dark."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -6042,11 +6310,14 @@
         .speciesName = _("Cobramp"),
         .cryId = CRY_NONE,
         .natDexNum = NATIONAL_DEX_COBRAMP,
-        .categoryName = _("Unknown"),
+        .categoryName = _("Vampire"),
         .height = 11,
         .weight = 319,
         .description = COMPOUND_STRING(
-            "This Pokemon has no Pokedex entry yet."),
+            "It swoops down on prey from above with\n"
+            "its huge mouth wide open. It drains\n"
+            "their energy and leaves them too weak to\n"
+            "fly away."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -6090,11 +6361,14 @@
         .speciesName = _("Horaxigon"),
         .cryId = CRY_NONE,
         .natDexNum = NATIONAL_DEX_HORAXIGON,
-        .categoryName = _("Unknown"),
+        .categoryName = _("Steel Drake"),
         .height = 6,
         .weight = 120,
         .description = COMPOUND_STRING(
-            "This Pokemon has no Pokedex entry yet."),
+            "Its steel scales are still soft. It\n"
+            "bites on metal to harden them and\n"
+            "sharpens its claws on rocks until they\n"
+            "shine."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -6141,11 +6415,14 @@
         .speciesName = _("Horaxander"),
         .cryId = CRY_NONE,
         .natDexNum = NATIONAL_DEX_HORAXANDER,
-        .categoryName = _("Unknown"),
+        .categoryName = _("Steel Drake"),
         .height = 17,
         .weight = 830,
         .description = COMPOUND_STRING(
-            "This Pokemon has no Pokedex entry yet."),
+            "Its armour is harder than any metal made\n"
+            "by people. With one beat of its blade-\n"
+            "edged wings it can slice through a steel\n"
+            "tower."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -6189,11 +6466,14 @@
         .speciesName = _("Steinar"),
         .cryId = CRY_NONE,
         .natDexNum = NATIONAL_DEX_STEINAR,
-        .categoryName = _("Unknown"),
+        .categoryName = _("Rock"),
         .height = 13,
         .weight = 767,
         .description = COMPOUND_STRING(
-            "This Pokemon has no Pokedex entry yet."),
+            "It looks like an ordinary rock until it\n"
+            "gets up and walks away. Toxic moss grows\n"
+            "in the cracks of its body and poisons\n"
+            "anyone who touches it."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -6238,11 +6518,14 @@
         .speciesName = _("Fleinar"),
         .cryId = CRY_NONE,
         .natDexNum = NATIONAL_DEX_FLEINAR,
-        .categoryName = _("Unknown"),
+        .categoryName = _("Toadstool"),
         .height = 12,
         .weight = 420,
         .description = COMPOUND_STRING(
-            "This Pokemon has no Pokedex entry yet."),
+            "It floats around forests with a worried\n"
+            "look. Breathing in the spores from its\n"
+            "cap causes strange visions and fits of\n"
+            "laughter."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -6281,15 +6564,18 @@
         .growthRate = GROWTH_MEDIUM_FAST,
         .eggGroups = MON_EGG_GROUPS(EGG_GROUP_NO_EGGS_DISCOVERED),
         .abilities = { ABILITY_SWARM, ABILITY_NONE, ABILITY_PURE_POWER },
-        .bodyColor = BODY_COLOR_GRAY,
+        .bodyColor = BODY_COLOR_WHITE,
         .speciesName = _("plumbuzzz"),
         .cryId = CRY_NONE,
         .natDexNum = NATIONAL_DEX_PLUMBUZZZ,
-        .categoryName = _("Unknown"),
-        .height = 0,
-        .weight = 0,
+        .categoryName = _("Lazy Fly"),
+        .height = 7,
+        .weight = 180,
         .description = COMPOUND_STRING(
-            "This Pokemon has no Pokedex entry yet."),
+            "It is too lazy to move and lies on its\n"
+            "back all day. Leaves sprout from its\n"
+            "body, and it is often mistaken for a\n"
+            "turnip in the field."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -6332,15 +6618,18 @@
         .growthRate = GROWTH_MEDIUM_FAST,
         .eggGroups = MON_EGG_GROUPS(EGG_GROUP_NO_EGGS_DISCOVERED),
         .abilities = { ABILITY_SLOW_START, ABILITY_NONE, ABILITY_TRUANT },
-        .bodyColor = BODY_COLOR_GRAY,
+        .bodyColor = BODY_COLOR_WHITE,
         .speciesName = _("Demetiscet"),
         .cryId = CRY_NONE,
         .natDexNum = NATIONAL_DEX_DEMETISCET,
-        .categoryName = _("Unknown"),
-        .height = 0,
-        .weight = 0,
+        .categoryName = _("Old Fly"),
+        .height = 11,
+        .weight = 260,
         .description = COMPOUND_STRING(
-            "This Pokemon has no Pokedex entry yet."),
+            "It is very old and walks with a cane\n"
+            "made from a twig. It slowly flies from\n"
+            "flower to flower and tells young flies\n"
+            "about the old days."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -6384,11 +6673,14 @@
         .speciesName = _("Racedent"),
         .cryId = CRY_NONE,
         .natDexNum = NATIONAL_DEX_RACEDENT,
-        .categoryName = _("Unknown"),
+        .categoryName = _("Race Rat"),
         .height = 4,
         .weight = 101,
         .description = COMPOUND_STRING(
-            "This Pokemon has no Pokedex entry yet."),
+            "It races through city streets at top\n"
+            "speed with a flag waving from its tail.\n"
+            "It steals food from shops and is gone\n"
+            "before anyone notices."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -6434,11 +6726,14 @@
         .speciesName = _("Ratpid"),
         .cryId = CRY_NONE,
         .natDexNum = NATIONAL_DEX_RATPID,
-        .categoryName = _("Unknown"),
+        .categoryName = _("Race Rat"),
         .height = 11,
         .weight = 375,
         .description = COMPOUND_STRING(
-            "This Pokemon has no Pokedex entry yet."),
+            "It runs so fast that it can outrun cars.\n"
+            "It waves the flag on its tail at the\n"
+            "finish line and laughs at those it left\n"
+            "behind."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -6483,11 +6778,14 @@
         .speciesName = _("S.Rotom"),
         .cryId = CRY_NONE,
         .natDexNum = NATIONAL_DEX_S_ROTOM,
-        .categoryName = _("Unknown"),
+        .categoryName = _("Plasma"),
         .height = 3,
         .weight = 3,
         .description = COMPOUND_STRING(
-            "This Pokemon has no Pokedex entry yet."),
+            "A strange plasma Pokémon that floats\n"
+            "inside a cloud of red energy. It grins\n"
+            "at people and slips into electronic\n"
+            "devices to cause trouble."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -6532,11 +6830,13 @@
         .speciesName = _("Subwooca"),
         .cryId = CRY_NONE,
         .natDexNum = NATIONAL_DEX_SUBWOOCA,
-        .categoryName = _("Unknown"),
-        .height = 1,
-        .weight = 6,
+        .categoryName = _("Subwoofer"),
+        .height = 10,
+        .weight = 185,
         .description = COMPOUND_STRING(
-            "This Pokemon has no Pokedex entry yet."),
+            "It sends sound waves from the speaker on\n"
+            "its back. The bass can be felt from far\n"
+            "away and makes the ground shake."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -6583,11 +6883,13 @@
         .speciesName = _("Big musi"),
         .cryId = CRY_NONE,
         .natDexNum = NATIONAL_DEX_BIG_MUSI,
-        .categoryName = _("Unknown"),
+        .categoryName = _("Big Fist"),
         .height = 19,
         .weight = 1434,
         .description = COMPOUND_STRING(
-            "This Pokemon has no Pokedex entry yet."),
+            "Its fur is so thick that punches bounce\n"
+            "right off it. It rarely moves, but when\n"
+            "it does, its fists can flatten a house."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -6786,11 +7088,14 @@
         .speciesName = _("Iron Bulb"),
         .cryId = CRY_NONE,
         .natDexNum = NATIONAL_DEX_IRON_BULB,
-        .categoryName = _("Unknown"),
+        .categoryName = _("Paradox"),
         .height = 7,
         .weight = 40,
         .description = COMPOUND_STRING(
-            "This Pokemon has no Pokedex entry yet."),
+            "It is said to be a future form of a\n"
+            "plant Pokémon. Wires twist all over its\n"
+            "body, and it plugs its hands into\n"
+            "outlets to feed on power."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -6836,11 +7141,14 @@
         .speciesName = _("Goatjo"),
         .cryId = CRY_NONE,
         .natDexNum = NATIONAL_DEX_GOATJO,
-        .categoryName = _("Unknown"),
+        .categoryName = _("Mystic Goat"),
         .height = 13,
         .weight = 403,
         .description = COMPOUND_STRING(
-            "This Pokemon has no Pokedex entry yet."),
+            "It wanders lonely mountain peaks. The\n"
+            "orb at the tip of its tail holds great\n"
+            "psychic power, and it can bend the space\n"
+            "around it."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -6886,11 +7194,14 @@
         .speciesName = _("Entrigon"),
         .cryId = CRY_NONE,
         .natDexNum = NATIONAL_DEX_ENTRIGON,
-        .categoryName = _("Unknown"),
+        .categoryName = _("Engine"),
         .height = 15,
         .weight = 505,
         .description = COMPOUND_STRING(
-            "This Pokemon has no Pokedex entry yet."),
+            "An engine burns inside its body. It runs\n"
+            "on its long legs at great speed and\n"
+            "sparks fly from the glowing pipes along\n"
+            "its back."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -6934,11 +7245,14 @@
         .speciesName = _("Tsunamo"),
         .cryId = CRY_NONE,
         .natDexNum = NATIONAL_DEX_TSUNAMO,
-        .categoryName = _("Unknown"),
+        .categoryName = _("Tidal Fox"),
         .height = 17,
         .weight = 661,
         .description = COMPOUND_STRING(
-            "This Pokemon has no Pokedex entry yet."),
+            "It walks on the surface of the sea. With\n"
+            "a swing of its many tails it raises\n"
+            "great waves, and its icy breath turns\n"
+            "them to frost."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -6982,11 +7296,13 @@
         .speciesName = _("Endermon"),
         .cryId = CRY_NONE,
         .natDexNum = NATIONAL_DEX_ENDERMON,
-        .categoryName = _("Unknown"),
+        .categoryName = _("Void"),
         .height = 27,
         .weight = 1575,
         .description = COMPOUND_STRING(
-            "This Pokemon has no Pokedex entry yet."),
+            "It is very tall and silent. It teleports\n"
+            "from place to place and gets angry if\n"
+            "anyone looks it straight in the eyes."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -7032,11 +7348,14 @@
         .speciesName = _("Crepawmon"),
         .cryId = CRY_NONE,
         .natDexNum = NATIONAL_DEX_CREPAWMON,
-        .categoryName = _("Unknown"),
+        .categoryName = _("Creeper"),
         .height = 30,
         .weight = 2150,
         .description = COMPOUND_STRING(
-            "This Pokemon has no Pokedex entry yet."),
+            "It sneaks up silently behind people. If\n"
+            "it gets too close it starts to hiss, so\n"
+            "step away quickly when you hear the\n"
+            "sound."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -7080,11 +7399,14 @@
         .speciesName = _("Viltector"),
         .cryId = CRY_NONE,
         .natDexNum = NATIONAL_DEX_VILTECTOR,
-        .categoryName = _("Unknown"),
+        .categoryName = _("Iron Golem"),
         .height = 25,
         .weight = 5679,
         .description = COMPOUND_STRING(
-            "This Pokemon has no Pokedex entry yet."),
+            "It protects villages and the people\n"
+            "living there. Vines grow on its iron\n"
+            "body, and it gently gives flowers to\n"
+            "children it trusts."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -7179,11 +7501,14 @@
         .speciesName = _("Sabertann"),
         .cryId = CRY_NONE,
         .natDexNum = NATIONAL_DEX_SABERTANN,
-        .categoryName = _("Unknown"),
+        .categoryName = _("Pirate"),
         .height = 30,
         .weight = 4100,
         .description = COMPOUND_STRING(
-            "This Pokemon has no Pokedex entry yet."),
+            "It roams the seven seas with a ship on\n"
+            "its back. It raids other ships with its\n"
+            "long tusks, and it is said to hide its\n"
+            "treasure on lonely islands."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -7228,11 +7553,14 @@
         .speciesName = _("Tenebravis"),
         .cryId = CRY_NONE,
         .natDexNum = NATIONAL_DEX_TENEBRAVIS,
-        .categoryName = _("Unknown"),
-        .height = 15,
-        .weight = 505,
+        .categoryName = _("Fallen Halo"),
+        .height = 23,
+        .weight = 964,
         .description = COMPOUND_STRING(
-            "This Pokemon has no Pokedex entry yet."),
+            "It is said to have fallen from the\n"
+            "heavens. It dwells in shadowy places and\n"
+            "is still guided by the faint halo\n"
+            "floating above its head."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -7277,11 +7605,14 @@
         .speciesName = _("Solidedge"),
         .cryId = CRY_NONE,
         .natDexNum = NATIONAL_DEX_SOLIDEDGE,
-        .categoryName = _("Unknown"),
+        .categoryName = _("Jellyfish"),
         .height = 22,
         .weight = 280,
         .description = COMPOUND_STRING(
-            "This Pokemon has no Pokedex entry yet."),
+            "Its brain floats inside a glass dome on\n"
+            "its head. It reads the thoughts of its\n"
+            "prey and wraps them in its long striped\n"
+            "body."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -7325,11 +7656,14 @@
         .speciesName = _("Everdark"),
         .cryId = CRY_NONE,
         .natDexNum = NATIONAL_DEX_EVERDARK,
-        .categoryName = _("Unknown"),
+        .categoryName = _("Eye Tyrant"),
         .height = 17,
         .weight = 850,
         .description = COMPOUND_STRING(
-            "This Pokemon has no Pokedex entry yet."),
+            "The eyes in its palms see the thoughts\n"
+            "of others. It never sleeps, and those\n"
+            "who meet its gaze in the dark feel as if\n"
+            "they are being watched."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -7375,11 +7709,14 @@
         .speciesName = _("Zyzzfu"),
         .cryId = CRY_NONE,
         .natDexNum = NATIONAL_DEX_ZYZZFU,
-        .categoryName = _("Unknown"),
+        .categoryName = _("Thunder Fist"),
         .height = 17,
         .weight = 750,
         .description = COMPOUND_STRING(
-            "This Pokemon has no Pokedex entry yet."),
+            "It trains its body every day and fights\n"
+            "with fast, crackling punches. It pulls a\n"
+            "fierce pose before each fight to scare\n"
+            "its foe."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -7424,11 +7761,13 @@
         .speciesName = _("gb vance"),
         .cryId = CRY_NONE,
         .natDexNum = NATIONAL_DEX_GB_VANCE,
-        .categoryName = _("Unknown"),
+        .categoryName = _("Handheld"),
         .height = 10,
         .weight = 311,
         .description = COMPOUND_STRING(
-            "This Pokemon has no Pokedex entry yet."),
+            "It lived inside an old game console. It\n"
+            "loves playing games and gets very sad\n"
+            "when its batteries start to run low."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -7474,11 +7813,14 @@
         .speciesName = _("de es lite"),
         .cryId = CRY_NONE,
         .natDexNum = NATIONAL_DEX_DE_ES_LITE,
-        .categoryName = _("Unknown"),
+        .categoryName = _("Handheld"),
         .height = 18,
         .weight = 666,
         .description = COMPOUND_STRING(
-            "This Pokemon has no Pokedex entry yet."),
+            "It has two screens, and its face moves\n"
+            "between them. It walks around on its\n"
+            "little legs looking for someone to play\n"
+            "games with."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,

@@ -101,7 +101,7 @@ encounters: []           # e.g. [{location: Route 1, method: grass, levels: 2-4,
 
 # --- Design ---
 design:
-  concept:               # what is it? one or two sentences
+  concept: "The evolution of Ciggiti, a scheming smoke ghost in a bowler hat with a cigar."
   name_origin:
   notes: "From the Discord concept card (BUST, 2026-05-03): card name: CHURCHAR; evolution on the card: Evolved from CIGGITI; also on the card: Smoked Up: This Pokemon faints after three turns in the field.."
   wishes:                # for Claude: how it should play, move ideas
@@ -109,7 +109,7 @@ design:
   # fields Claude filled in (people can change them)
   filled_by_claude: [body shape, look, movement, level-up moves, "TM/HM moves", tutor moves,
                      body color, EV yield, catch rate, base exp, growth rate,
-                     base friendship, gender, egg groups, egg cycles]
+                     base friendship, gender, egg groups, egg cycles, concept]
   claude_sure:             # how sure Claude is about each field it filled in, 0-100 (docs/DEX_DATA.md#letting-claude-fill-in-a-pokemon)
     body shape: 80
     look: 80
@@ -126,6 +126,7 @@ design:
     gender: 75
     egg groups: 67
     egg cycles: 65
+    concept: 75
   body_shape: only a head # for the sprite studio, e.g. a quadruped body (docs/ART.md#the-sprite-studio)
   movement: It floats in the air. # e.g. It walks on four legs. / It floats in the air.
   look: It is a floating ball of black smoke with a grinning white-toothed face and purple-shaded eyes. It wears a black bowler hat with a purple band and holds a large brown lit cigar with a skull badge in its mouth. Wavy purple smoke curls drift around it.

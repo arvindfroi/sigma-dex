@@ -116,7 +116,7 @@ encounters: []           # e.g. [{location: Route 1, method: grass, levels: 2-4,
 
 # --- Design ---
 design:
-  concept:               # what is it? one or two sentences
+  concept: "The evolution of Nukfae, a toxic slime siren with alluring tentacles."
   name_origin:
   notes: "From the Discord concept card (SLOTHBABY, 2026-09-13): card name: Toxsiren; also on the card: Regenerator is hidden ability."
   wishes:                # for Claude: how it should play, move ideas
@@ -124,7 +124,7 @@ design:
   # fields Claude filled in (people can change them)
   filled_by_claude: [body shape, movement, level-up moves, "TM/HM moves", tutor moves,
                      body color, catch rate, base exp, growth rate, base friendship,
-                     egg groups, egg cycles]
+                     egg groups, egg cycles, concept]
   claude_sure:             # how sure Claude is about each field it filled in, 0-100 (docs/DEX_DATA.md#letting-claude-fill-in-a-pokemon)
     body shape: 80
     movement: 80
@@ -138,6 +138,7 @@ design:
     base friendship: 90
     egg groups: 46
     egg cycles: 65
+    concept: 75
   body_shape: tentacles or many legs # for the sprite studio, e.g. a quadruped body (docs/ART.md#the-sprite-studio)
   movement: It slithers along the ground.
   look: "It is a slimy, translucent creature of glossy green goo with swirling rainbow pastel patches. It has a hooded head with long floppy lobes, a green face with pink eyes, two long tentacle-like arms with purple round spots, and a body that melts into a puddle at the base, dripping drops. sexy and curvy"

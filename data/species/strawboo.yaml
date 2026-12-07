@@ -9,8 +9,12 @@ credits:
 types: [Water]           # 1 or 2 types, e.g. [Grass, Steel]
 
 # --- Pokedex page ---
-category:                # e.g. Seed  (shown in game as "Seed Pokemon"), max 12 characters
-description:             # the Pokedex entry text: max 4 lines of about 40 characters
+category: Tiny Lure      # e.g. Seed  (shown in game as "Seed Pokemon"), max 12 characters
+description: |           # the Pokedex entry text: max 4 lines of about 40 characters
+  It bobs in shallow water like a toy. Its
+  glowing lure draws curious children and
+  prey out into deeper water, where it
+  shows its true nature.
 height_m: 0.4            # e.g. 0.7
 weight_kg: 8             # e.g. 6.9
 body_color: red          # red blue yellow green black brown purple gray white pink
@@ -96,7 +100,7 @@ encounters: []           # e.g. [{location: Route 1, method: grass, levels: 2-4,
 
 # --- Design ---
 design:
-  concept:               # what is it? one or two sentences
+  concept: "A round, toy-like anglerfish that lures prey into deep water."
   name_origin:
   notes:
   wishes:                # for Claude: how it should play, move ideas
@@ -104,7 +108,8 @@ design:
   # fields Claude filled in (people can change them)
   filled_by_claude: [body shape, look, movement, level-up moves, "TM/HM moves", tutor moves,
                      egg moves, body color, catch rate, base exp, growth rate,
-                     base friendship, gender, egg groups, egg cycles]
+                     base friendship, gender, egg groups, egg cycles, category, description,
+                     concept, footprint]
   claude_sure:             # how sure Claude is about each field it filled in, 0-100 (docs/DEX_DATA.md#letting-claude-fill-in-a-pokemon)
     body shape: 80
     look: 80
@@ -121,6 +126,10 @@ design:
     gender: 56
     egg groups: 40
     egg cycles: 65
+    category: 90
+    description: 90
+    concept: 75
+    footprint: 60
   body_shape: a body with fins # for the sprite studio, e.g. a quadruped body (docs/ART.md#the-sprite-studio)
   movement: "It floats in the air, swimming with its fins."
   look: "It is a small round dark red creature with a black zigzag crack down its middle, blue oval spots, and white spikes around its body. It has two mismatched eyes, one blue target-ringed and one tall blue oval, and a black mouth with a green tongue. Four pointed red fins stick out, two at the sides and two at the bottom, and a green stalk on top ends in a glowing yellow ball."
@@ -132,7 +141,7 @@ assets:
   front_anim:            # anim_front.png 64x128, two frames stacked
   back_sprite:           # back.png       64x64, same 16 colors as the front
   icon:                  # icon.png       32x64, two frames stacked
-  footprint:             # footprint.png  16x16, black and white
+  footprint: "hgss:170"  # footprint.png  16x16, black and white
   shiny_palette: "assets/shiny/strawboo.json"
   cry: "assets/cries/strawboo.json" # sound file
 

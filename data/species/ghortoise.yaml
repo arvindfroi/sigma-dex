@@ -9,8 +9,12 @@ credits:
 types: [Ghost, Poison]   # 1 or 2 types, e.g. [Grass, Steel]
 
 # --- Pokedex page ---
-category:                # e.g. Seed  (shown in game as "Seed Pokemon"), max 12 characters
-description:             # the Pokedex entry text: max 4 lines of about 40 characters
+category: Ghost Turtle   # e.g. Seed  (shown in game as "Seed Pokemon"), max 12 characters
+description: |           # the Pokedex entry text: max 4 lines of about 40 characters
+  It wanders through old swamps on its
+  strong legs. A poisonous purple mist
+  seeps from its shell and makes plants
+  wither where it walks.
 height_m: 1.4            # e.g. 0.7
 weight_kg: 51.9          # e.g. 6.9
 body_color: purple       # red blue yellow green black brown purple gray white pink
@@ -115,7 +119,7 @@ encounters: []           # e.g. [{location: Route 1, method: grass, levels: 2-4,
 
 # --- Design ---
 design:
-  concept:               # what is it? one or two sentences
+  concept: A purple ghostly tortoise with a tail.
   name_origin:
   notes:
   wishes:                # for Claude: how it should play, move ideas
@@ -123,7 +127,8 @@ design:
   # fields Claude filled in (people can change them)
   filled_by_claude: [level-up moves, "TM/HM moves", tutor moves, height, weight, body color,
                      catch rate, base exp, growth rate, base friendship, gender, egg groups,
-                     egg cycles]
+                     egg cycles, category, description, body shape, movement, concept,
+                     footprint]
   claude_sure:             # how sure Claude is about each field it filled in, 0-100 (docs/DEX_DATA.md#letting-claude-fill-in-a-pokemon)
     level-up moves: 57
     "TM/HM moves": 62
@@ -138,8 +143,14 @@ design:
     gender: 74
     egg groups: 43
     egg cycles: 65
-  body_shape:            # for the sprite studio, e.g. a quadruped body (docs/ART.md#the-sprite-studio)
-  movement:              # e.g. It walks on four legs. / It floats in the air.
+    category: 70
+    description: 70
+    body shape: 80
+    movement: 80
+    concept: 75
+    footprint: 60
+  body_shape: a quadruped body # for the sprite studio, e.g. a quadruped body (docs/ART.md#the-sprite-studio)
+  movement: It walks on four legs. # e.g. It walks on four legs. / It floats in the air.
   look: "tortoise, with tail, purple" # what it looks like, a few plain sentences: It is a ...
 
 # --- Assets (paths inside this repo, leave empty until the file exists) ---
@@ -149,7 +160,7 @@ assets:
   front_anim:            # anim_front.png 64x128, two frames stacked
   back_sprite:           # back.png       64x64, same 16 colors as the front
   icon:                  # icon.png       32x64, two frames stacked
-  footprint:             # footprint.png  16x16, black and white
+  footprint: "hgss:389"  # footprint.png  16x16, black and white
   shiny_palette:         # shiny.pal      the 16 colors of the shiny version
   cry:                   # sound file
 

@@ -9,8 +9,12 @@ credits:
 types: [Grass]           # 1 or 2 types, e.g. [Grass, Steel]
 
 # --- Pokedex page ---
-category:                # e.g. Seed  (shown in game as "Seed Pokemon"), max 12 characters
-description:             # the Pokedex entry text: max 4 lines of about 40 characters
+category: Leaf Armor     # e.g. Seed  (shown in game as "Seed Pokemon"), max 12 characters
+description: |           # the Pokedex entry text: max 4 lines of about 40 characters
+  The leaves on its back harden like
+  plates when it is threatened. It swings
+  the steel blade on its tail to cut paths
+  through tall grass.
 height_m: 1.4            # e.g. 0.7
 weight_kg: 70            # e.g. 6.9
 body_color: green        # red blue yellow green black brown purple gray white pink
@@ -104,7 +108,7 @@ encounters: []           # e.g. [{location: Route 1, method: grass, levels: 2-4,
 
 # --- Design ---
 design:
-  concept:               # what is it? one or two sentences
+  concept: "The middle stage of the Grass starter line, a leaf-armoured lizard whose tail is turning to steel."
   name_origin:
   notes: "The design, art and sprites were Leafing's until 2026-11-16 (Arvind: it fits a second-stage starter better). Leafsteel's own older pictures are in Lost and found."
   wishes:                # for Claude: how it should play, move ideas
@@ -112,7 +116,7 @@ design:
   # fields Claude filled in (people can change them)
   filled_by_claude: [body shape, look, movement, level-up moves, "TM/HM moves", tutor moves,
                      body color, catch rate, base exp, growth rate, base friendship, gender,
-                     egg cycles, egg groups, height, weight]
+                     egg cycles, egg groups, height, weight, category, description, concept]
   claude_sure:             # how sure Claude is about each field it filled in, 0-100 (docs/DEX_DATA.md#letting-claude-fill-in-a-pokemon)
     body shape: 80
     look: 80
@@ -126,6 +130,9 @@ design:
     base friendship: 90
     height: 65
     weight: 65
+    category: 70
+    description: 70
+    concept: 75
   body_shape: a quadruped body # for the sprite studio, e.g. a quadruped body (docs/ART.md#the-sprite-studio)
   movement: It walks on four legs. # e.g. It walks on four legs. / It floats in the air.
   look: "It is a small green long-necked creature with a rounded body covered in overlapping green leaves, four short legs with white claws, and a curved tail ending in a grey blade. It has a smiling face with big brown eyes and a single leaf standing up on its head."

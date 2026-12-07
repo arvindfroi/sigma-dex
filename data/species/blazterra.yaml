@@ -9,8 +9,12 @@ credits:
 types: [Fire, Flying]    # 1 or 2 types, e.g. [Grass, Steel]
 
 # --- Pokedex page ---
-category:                # e.g. Seed  (shown in game as "Seed Pokemon"), max 12 characters
-description:             # the Pokedex entry text: max 4 lines of about 40 characters
+category: Blaze King     # e.g. Seed  (shown in game as "Seed Pokemon"), max 12 characters
+description: |           # the Pokedex entry text: max 4 lines of about 40 characters
+  It rules the skies over volcanoes. A
+  single beat of its fiery wings sends a
+  wave of heat across the land that dries
+  rivers to dust.
 height_m: 1.8            # e.g. 0.7
 weight_kg: 75            # e.g. 6.9
 body_color: red          # red blue yellow green black brown purple gray white pink
@@ -116,7 +120,7 @@ encounters: []           # e.g. [{location: Route 1, method: grass, levels: 2-4,
 
 # --- Design ---
 design:
-  concept:               # what is it? one or two sentences
+  concept: "The final Fire starter, a slender bat-dragon with huge fire-patterned wings."
   name_origin:
   notes:
   wishes:                # for Claude: how it should play, move ideas
@@ -124,7 +128,7 @@ design:
   # fields Claude filled in (people can change them)
   filled_by_claude: [body shape, look, movement, level-up moves, "TM/HM moves", tutor moves,
                      body color, catch rate, base exp, growth rate, base friendship, gender,
-                     egg groups, egg cycles, height, weight]
+                     egg groups, egg cycles, height, weight, category, description, concept]
   claude_sure:             # how sure Claude is about each field it filled in, 0-100 (docs/DEX_DATA.md#letting-claude-fill-in-a-pokemon)
     body shape: 80
     look: 80
@@ -142,6 +146,9 @@ design:
     egg cycles: 90
     height: 65
     weight: 65
+    category: 70
+    description: 70
+    concept: 75
   body_shape: a body with one pair of wings
   movement: "It flies, flapping its wings."
   look: "It is a slender, bat-like dragon with red-orange scaly skin and a tan belly. It has two huge fire-patterned orange wings with yellow claws at the tips, large pointed ears with flames on top, a yellow crest on its head, two clawed legs and a long thin pointed tail."

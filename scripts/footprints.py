@@ -77,6 +77,36 @@ FOOT = {
     "moosus": 234, "rockedeer": 78, "sabertann": 221, "gravriel": 355,
     "balleisk": 371, "greation": 372, "ultragon": 373,           # Bagon line
     "bergflabbser": 382, "maagamad": 279, "sandrema": 150,       # Kyogre, Pelipper, Mewtwo
+    # 2026-12-06: the 78 Pokemon that had none yet, matched the same way (feet, body, line)
+    "apeshit": 190, "julius": 56, "harambe": 57, "big-musi": 289,  # Aipom, Mankey, Primeape; Slaking
+    "roku": 378, "viltector": 379,                               # Regice, Registeel (stone and iron golems)
+    "riftlees": 426, "aqualoom": 358, "s-rotom": 479,            # Drifblim, Chimecho, Rotom (no feet)
+    "strawboo": 170, "wreckingboo": 171, "wreckingdrake": 130,   # Chinchou, Lanturn; Gyarados
+    "rosie": 315,                                                # Roselia
+    "whaldrill0": 363, "whaldrill": 364, "whaldrill3": 365,      # Spheal line
+    "venofrib": 252, "vendepiede": 253, "venorax": 254,          # Treecko line (frilled lizards)
+    "raymon": 237, "crysteel": 281, "crystax": 282,              # Hitmontop; Kirlia, Gardevoir
+    "whyrmshade": 429, "abysspero": 445,                         # Mismagius (no feet); Garchomp
+    "catbat": 41, "horaxigon": 246, "horaxander": 248,           # Zubat; Larvitar, Tyranitar
+    "dinoactyl": 142, "tusksir": 323,                            # Aerodactyl; Camerupt
+    "steinar": 75, "steinarur": 299,                             # Graveler; Nosepass
+    "fleinar": 187, "fleinmuch": 188,                            # Hoppip, Skiploom (floating)
+    "daytard": 48, "plumbuzzz": 15, "demetiscet": 49,            # Venonat, Beedrill, Venomoth
+    "racedent": 19, "ratpid": 20,                                # Rattata, Raticate
+    "eiv": 66, "eivind": 107,                                    # Machop; Hitmonchan
+    "subwocada": 401, "cicadj": 402,                             # Kricketot, Kricketune
+    "ibur": 361, "tbur": 362, "nebur": 145,                      # Snorunt, Glalie; Zapdos
+    "rhamp": 337, "minant": 328, "clut": 88,                     # Lunatone; Trapinch; Grimer
+    "leo": 86, "leorime": 87, "leothrax": 131,                   # Seel, Dewgong; Lapras
+    "ghurtling": 175, "ghurtle": 8, "ghortoise": 389,            # Togepi (egg); Wartortle; Torterra
+    "santrock": 309, "cindreon": 243, "custodix": 244,           # Electrike; Raikou, Entei
+    "iron-wire": 70, "thooji": 215, "goatjo": 359,               # Weepinbell; Sneasel; Absol
+    "sukunomon": 467, "entrigon": 310, "gravideity": 466,        # Magmortar; Manectric; Electivire
+    "pegalaxy": 493, "helldes": 262, "ledrake": 384,             # Arceus; Mightyena; Rayquaza
+    "felk": 203, "endermon": 124, "crepawmon": 459,              # Girafarig; Jynx; Snover
+    "withstar": 477, "voraxia": 487, "tenebravis": 197,          # Dusknoir; Giratina; Umbreon
+    "solidedge": 73, "gb-vance": 137, "de-es-lite": 233,         # Tentacruel; Porygon, Porygon2
+    "malenio": 416, "meowthwo": 52, "wild-claws": 136,           # Vespiquen; Meowth; Flareon
 }
 
 

@@ -9,11 +9,15 @@ credits:
 types: [Bug]             # 1 or 2 types, e.g. [Grass, Steel]
 
 # --- Pokedex page ---
-category:                # e.g. Seed  (shown in game as "Seed Pokemon"), max 12 characters
-description:             # the Pokedex entry text: max 4 lines of about 40 characters
-height_m:                # e.g. 0.7
-weight_kg:               # e.g. 6.9
-body_color:              # red blue yellow green black brown purple gray white pink
+category: Old Fly        # e.g. Seed  (shown in game as "Seed Pokemon"), max 12 characters
+description: |           # the Pokedex entry text: max 4 lines of about 40 characters
+  It is very old and walks with a cane
+  made from a twig. It slowly flies from
+  flower to flower and tells young flies
+  about the old days.
+height_m: 1.1            # e.g. 0.7
+weight_kg: 26            # e.g. 6.9
+body_color: white        # red blue yellow green black brown purple gray white pink
 
 # --- Battle data ---
 abilities:
@@ -81,10 +85,19 @@ design:
   notes:
   wishes:                # for Claude: how it should play, move ideas
   claude_fill: false     # true = Claude may fill in what is missing
-  filled_by_claude: []   # fields Claude filled in (people can change them)
+  # fields Claude filled in (people can change them)
+  filled_by_claude: [category, description, look, body color, footprint, height, weight]
+  claude_sure:             # how sure Claude is about each field it filled in, 0-100 (docs/DEX_DATA.md#letting-claude-fill-in-a-pokemon)
+    height: 45
+    weight: 45
+    category: 70
+    description: 70
+    look: 80
+    body color: 90
+    footprint: 60
   body_shape: an insect body with a hard shell
   movement: "It flies, flapping its wings."
-  look:                  # what it looks like, a few plain sentences: It is a ...
+  look: "It is an old white and pink turnip-like fly with a curled shell body, droopy green eyebrows and a moustache. It has two thin green wings, small green legs and leans on a long green twig like a cane."
 
 # --- Assets (paths inside this repo, leave empty until the file exists) ---
 assets:
@@ -93,7 +106,7 @@ assets:
   front_anim:            # anim_front.png 64x128, two frames stacked
   back_sprite:           # back.png       64x64, same 16 colors as the front
   icon:                  # icon.png       32x64, two frames stacked
-  footprint:             # footprint.png  16x16, black and white
+  footprint: "hgss:49"   # footprint.png  16x16, black and white
   shiny_palette:         # shiny.pal      the 16 colors of the shiny version
   cry:                   # sound file
 

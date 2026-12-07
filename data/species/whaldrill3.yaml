@@ -9,8 +9,12 @@ credits:
 types: [Ice, Ground]     # 1 or 2 types, e.g. [Grass, Steel]
 
 # --- Pokedex page ---
-category:                # e.g. Seed  (shown in game as "Seed Pokemon"), max 12 characters
-description:             # the Pokedex entry text: max 4 lines of about 40 characters
+category: Drill Whale    # e.g. Seed  (shown in game as "Seed Pokemon"), max 12 characters
+description: |           # the Pokedex entry text: max 4 lines of about 40 characters
+  Its huge drill horn can bore through
+  glaciers. It digs tunnels under the ice
+  and rests on frozen shores, where its
+  weight cracks the ice.
 height_m: 3              # e.g. 0.7
 weight_kg: 420           # e.g. 6.9
 body_color: brown        # red blue yellow green black brown purple gray white pink
@@ -108,7 +112,7 @@ encounters: []           # e.g. [{location: Route 1, method: grass, levels: 2-4,
 
 # --- Design ---
 design:
-  concept:               # what is it? one or two sentences
+  concept: "The final stage of the Whaldrill line, a giant narwhal-like walrus with a drill horn."
   name_origin:
   notes:
   wishes:                # for Claude: how it should play, move ideas
@@ -116,7 +120,8 @@ design:
   # fields Claude filled in (people can change them)
   filled_by_claude: [level-up moves, "TM/HM moves", tutor moves, body color, catch rate,
                      base exp, growth rate, base friendship, gender, egg groups, egg cycles,
-                     height, weight]
+                     height, weight, category, description, look, body shape, movement,
+                     concept, footprint]
   claude_sure:             # how sure Claude is about each field it filled in, 0-100 (docs/DEX_DATA.md#letting-claude-fill-in-a-pokemon)
     level-up moves: 69
     "TM/HM moves": 74
@@ -131,9 +136,16 @@ design:
     egg cycles: 65
     height: 65
     weight: 65
-  body_shape:            # for the sprite studio, e.g. a quadruped body (docs/ART.md#the-sprite-studio)
-  movement:              # e.g. It walks on four legs. / It floats in the air.
-  look:                  # what it looks like, a few plain sentences: It is a ...
+    category: 70
+    description: 70
+    look: 80
+    body shape: 80
+    movement: 80
+    concept: 75
+    footprint: 60
+  body_shape: a body with fins # for the sprite studio, e.g. a quadruped body (docs/ART.md#the-sprite-studio)
+  movement: It slithers along the ground.
+  look: "It is a huge, heavy whale-like creature standing upright on its tail, with a grey-brown spotted back and a white belly. A long blue and white spiral drill horn grows from its head, and it has a white face mask with blue eyes and big ice-crystal flippers."
 
 # --- Assets (paths inside this repo, leave empty until the file exists) ---
 assets:
@@ -142,7 +154,7 @@ assets:
   front_anim:            # anim_front.png 64x128, two frames stacked
   back_sprite:           # back.png       64x64, same 16 colors as the front
   icon:                  # icon.png       32x64, two frames stacked
-  footprint:             # footprint.png  16x16, black and white
+  footprint: "hgss:365"  # footprint.png  16x16, black and white
   shiny_palette: "assets/shiny/whaldrill3.json"
   cry: "assets/cries/whaldrill3.json" # sound file
 

@@ -9,8 +9,12 @@ credits:
 types: [Fire, Fighting]  # 1 or 2 types, e.g. [Grass, Steel]
 
 # --- Pokedex page ---
-category:                # e.g. Seed  (shown in game as "Seed Pokemon"), max 12 characters
-description:             # the Pokedex entry text: max 4 lines of about 40 characters
+category: Fire Sloth     # e.g. Seed  (shown in game as "Seed Pokemon"), max 12 characters
+description: |           # the Pokedex entry text: max 4 lines of about 40 characters
+  It moves slowly, but its long claws
+  strike faster than the eye can see. When
+  it fights, the flames on its mane flare
+  up into a raging blaze.
 height_m: 2.3            # e.g. 0.7
 weight_kg: 176.4         # e.g. 6.9
 body_color: red          # red blue yellow green black brown purple gray white pink
@@ -117,7 +121,7 @@ encounters: []           # e.g. [{location: Route 1, method: grass, levels: 2-4,
 
 # --- Design ---
 design:
-  concept:               # what is it? one or two sentences
+  concept: "The evolution of Slothbaby, a big fighting sloth with a mane of flames."
   name_origin:
   notes:
   wishes:                # for Claude: how it should play, move ideas
@@ -125,7 +129,7 @@ design:
   # fields Claude filled in (people can change them)
   filled_by_claude: [body shape, look, movement, level-up moves, "TM/HM moves", tutor moves,
                      body color, catch rate, base exp, growth rate, base friendship, gender,
-                     egg groups, egg cycles]
+                     egg groups, egg cycles, category, description, concept]
   claude_sure:             # how sure Claude is about each field it filled in, 0-100 (docs/DEX_DATA.md#letting-claude-fill-in-a-pokemon)
     body shape: 80
     look: 80
@@ -141,6 +145,9 @@ design:
     gender: 53
     egg groups: 72
     egg cycles: 65
+    category: 70
+    description: 70
+    concept: 75
   body_shape: a quadruped body # for the sprite studio, e.g. a quadruped body (docs/ART.md#the-sprite-studio)
   movement: It walks on four legs. # e.g. It walks on four legs. / It floats in the air.
   look: "It is a big orange sloth-like creature with long shaggy orange fur and a tall mane of red and yellow flame-like spikes. It has very long arms with huge cream claws and yellow bands on its wrists and waist, a small grumpy face, and a bushy flame-patterned tail."

@@ -9,8 +9,12 @@ credits:
 types: [Rock, Poison]    # 1 or 2 types, e.g. [Grass, Steel]
 
 # --- Pokedex page ---
-category:                # e.g. Seed  (shown in game as "Seed Pokemon"), max 12 characters
-description:             # the Pokedex entry text: max 4 lines of about 40 characters
+category: Lead Leak      # e.g. Seed  (shown in game as "Seed Pokemon"), max 12 characters
+description: |           # the Pokedex entry text: max 4 lines of about 40 characters
+  Toxic fumes leak from the cracks in its
+  body, so it wears a mask to filter them.
+  Bones stick out where its lead body has
+  worn away.
 height_m: 1.4            # e.g. 0.7
 weight_kg: 110           # e.g. 6.9
 body_color: blue         # red blue yellow green black brown purple gray white pink
@@ -100,7 +104,7 @@ encounters: []           # e.g. [{location: Route 1, method: grass, levels: 2-4,
 
 # --- Design ---
 design:
-  concept:               # what is it? one or two sentences
+  concept: "The middle stage of the Leadling line, a leaking lead skeleton in a gas mask."
   name_origin:
   notes:
   wishes:                # for Claude: how it should play, move ideas
@@ -108,7 +112,8 @@ design:
   # fields Claude filled in (people can change them)
   filled_by_claude: [level-up moves, "TM/HM moves", tutor moves, body color, catch rate,
                      base exp, growth rate, base friendship, gender, egg groups, egg cycles,
-                     height, weight]
+                     height, weight, category, description, look, body shape, movement,
+                     concept]
   claude_sure:             # how sure Claude is about each field it filled in, 0-100 (docs/DEX_DATA.md#letting-claude-fill-in-a-pokemon)
     level-up moves: 59
     "TM/HM moves": 64
@@ -123,9 +128,15 @@ design:
     egg cycles: 65
     height: 65
     weight: 65
-  body_shape:            # for the sprite studio, e.g. a quadruped body (docs/ART.md#the-sprite-studio)
-  movement:              # e.g. It walks on four legs. / It floats in the air.
-  look:                  # what it looks like, a few plain sentences: It is a ...
+    category: 70
+    description: 70
+    look: 80
+    body shape: 80
+    movement: 80
+    concept: 75
+  body_shape: an upright body on two legs without a tail
+  movement: It walks upright on two legs.
+  look: "It is a thin, bony grey-green golem with a cracked skull head with glowing purple eyes and a gas mask with purple filters over its mouth. Its body is made of crumbling grey lead plates over cream-coloured bones, with long thin bony arms and legs and clawed fingers."
 
 # --- Assets (paths inside this repo, leave empty until the file exists) ---
 assets:

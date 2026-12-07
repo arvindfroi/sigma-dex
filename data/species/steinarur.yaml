@@ -9,11 +9,15 @@ credits:
 types: [Rock, Poison]    # 1 or 2 types, e.g. [Grass, Steel]
 
 # --- Pokedex page ---
-category:                # e.g. Seed  (shown in game as "Seed Pokemon"), max 12 characters
-description:             # the Pokedex entry text: max 4 lines of about 40 characters
-height_m:                # e.g. 0.7
-weight_kg:               # e.g. 6.9
-body_color:              # red blue yellow green black brown purple gray white pink
+category: Moai           # e.g. Seed  (shown in game as "Seed Pokemon"), max 12 characters
+description: |           # the Pokedex entry text: max 4 lines of about 40 characters
+  It stands still on hilltops for years
+  like an old statue. When disturbed, it
+  swings its heavy stone arms and spreads
+  poisonous dust.
+height_m: 2              # e.g. 0.7
+weight_kg: 210           # e.g. 6.9
+body_color: gray         # red blue yellow green black brown purple gray white pink
 
 # --- Battle data ---
 abilities:
@@ -74,15 +78,26 @@ encounters: []           # e.g. [{location: Route 1, method: grass, levels: 2-4,
 
 # --- Design ---
 design:
-  concept:               # what is it? one or two sentences
+  concept: "The evolution of Steinar, a living stone statue."
   name_origin:
   notes:
   wishes:                # for Claude: how it should play, move ideas
   claude_fill: false     # true = Claude may fill in what is missing
-  filled_by_claude: []   # fields Claude filled in (people can change them)
+  # fields Claude filled in (people can change them)
+  filled_by_claude: [category, description, look, concept, body color, footprint, height,
+                     weight]
+  claude_sure:             # how sure Claude is about each field it filled in, 0-100 (docs/DEX_DATA.md#letting-claude-fill-in-a-pokemon)
+    height: 55
+    weight: 55
+    category: 70
+    description: 70
+    look: 80
+    concept: 75
+    body color: 90
+    footprint: 60
   body_shape: an upright body on two legs without a tail
   movement: It walks upright on two legs.
-  look:                  # what it looks like, a few plain sentences: It is a ...
+  look: "It is a grey stone statue with a long carved face, a heavy brow, a long nose and two glowing green eyes. Its body is a diamond-shaped stone with patches of green moss, and it has thick stone arms raised up and short stone legs."
 
 # --- Assets (paths inside this repo, leave empty until the file exists) ---
 assets:
@@ -91,7 +106,7 @@ assets:
   front_anim:            # anim_front.png 64x128, two frames stacked
   back_sprite:           # back.png       64x64, same 16 colors as the front
   icon:                  # icon.png       32x64, two frames stacked
-  footprint:             # footprint.png  16x16, black and white
+  footprint: "hgss:299"  # footprint.png  16x16, black and white
   shiny_palette:         # shiny.pal      the 16 colors of the shiny version
   cry:                   # sound file
 

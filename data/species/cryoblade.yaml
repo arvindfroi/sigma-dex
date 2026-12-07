@@ -10,7 +10,11 @@ types: [Ice]             # 1 or 2 types, e.g. [Grass, Steel]
 
 # --- Pokedex page ---
 category: Frozen Executioner # e.g. Seed  (shown in game as "Seed Pokemon"), max 12 characters
-description:             # the Pokedex entry text: max 4 lines of about 40 characters
+description: |           # the Pokedex entry text: max 4 lines of about 40 characters
+  It guards its territory with arms and
+  legs made of solid ice. With its icy
+  breath it can freeze everything around
+  it in an instant.
 height_m: 2.1            # e.g. 0.7
 weight_kg: 182           # e.g. 6.9
 body_color: blue         # red blue yellow green black brown purple gray white pink
@@ -103,7 +107,7 @@ encounters: []           # e.g. [{location: Route 1, method: grass, levels: 2-4,
 
 # --- Design ---
 design:
-  concept:               # what is it? one or two sentences
+  concept: A spiky ice golem with crab-like claws.
   name_origin:
   notes: "From the Discord concept card (#kanteradet, dr.grey8421, 2026-05-01)."
   wishes:                # for Claude: how it should play, move ideas
@@ -111,7 +115,7 @@ design:
   # fields Claude filled in (people can change them)
   filled_by_claude: [body shape, look, movement, level-up moves, "TM/HM moves", tutor moves,
                      egg moves, body color, catch rate, base exp, growth rate,
-                     base friendship, gender, egg groups, egg cycles]
+                     base friendship, gender, egg groups, egg cycles, description, concept]
   claude_sure:             # how sure Claude is about each field it filled in, 0-100 (docs/DEX_DATA.md#letting-claude-fill-in-a-pokemon)
     body shape: 80
     look: 80
@@ -128,6 +132,8 @@ design:
     gender: 78
     egg groups: 40
     egg cycles: 65
+    description: 90
+    concept: 75
   body_shape: an upright body on two legs with a tail
   movement: It walks upright on two legs.
   look: "It is a pale blue-white ice creature with a spiky crown-shaped head, a diamond gem on its forehead and a wide mouth full of sharp teeth. It has a big rectangular block torso with blue diamond crystals, two long arms with dark-blue bands ending in crab-like ice claws, large ice spikes on its shoulders, thick legs with dark-blue knees and sharp claws, and a thin blue tail with an arrow tip."

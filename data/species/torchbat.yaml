@@ -9,8 +9,12 @@ credits:
 types: [Fire]            # 1 or 2 types, e.g. [Grass, Steel]
 
 # --- Pokedex page ---
-category:                # e.g. Seed  (shown in game as "Seed Pokemon"), max 12 characters
-description:             # the Pokedex entry text: max 4 lines of about 40 characters
+category: Flame Bat      # e.g. Seed  (shown in game as "Seed Pokemon"), max 12 characters
+description: |           # the Pokedex entry text: max 4 lines of about 40 characters
+  Its ears and tail burn with intense
+  flame, which it uses to find its way in
+  the dark. It stretches its long arms to
+  glide and shoots sparks at its foes.
 height_m: 0.8            # e.g. 0.7
 weight_kg: 12.5          # e.g. 6.9
 body_color: red          # red blue yellow green black brown purple gray white pink
@@ -99,7 +103,7 @@ encounters: []           # e.g. [{location: Route 1, method: grass, levels: 2-4,
 
 # --- Design ---
 design:
-  concept:               # what is it? one or two sentences
+  concept: "The Fire starter, a small round bat with burning ears and very long arms."
   name_origin:
   notes: DRAFT level-up moves added by Claude on 2026-10-03 so the starter can be tested in the game - replace them with the real ones.
   wishes:                # for Claude: how it should play, move ideas
@@ -107,7 +111,8 @@ design:
   # fields Claude filled in (people can change them)
   filled_by_claude: [body shape, look, movement, level-up moves, "TM/HM moves", tutor moves,
                      egg moves, body color, catch rate, base exp, growth rate,
-                     base friendship, gender, egg groups, egg cycles]
+                     base friendship, gender, egg groups, egg cycles, category, description,
+                     concept]
   claude_sure:             # how sure Claude is about each field it filled in, 0-100 (docs/DEX_DATA.md#letting-claude-fill-in-a-pokemon)
     body shape: 80
     look: 80
@@ -124,6 +129,9 @@ design:
     gender: 90
     egg groups: 48
     egg cycles: 90
+    category: 90
+    description: 90
+    concept: 75
   body_shape: a body with one pair of wings
   movement: "It flies, flapping its wings."
   look: "It is a small, round, red-orange creature with a cream belly patch, a cream pig-like snout with small fangs and big ears burning with flames. It has very long thin arms with white claws at the tips, small round feet and a long thin tail ending in a flame."
