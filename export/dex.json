@@ -47922,7 +47922,7 @@
         "look": "Wet, gross mud ball. Looks really sad and useless."
       },
       "assets": {
-        "concept_art": null,
+        "concept_art": "assets/concept-art/clut/7590.jpg",
         "front_sprite": null,
         "front_anim": null,
         "back_sprite": null,

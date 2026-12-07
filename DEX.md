@@ -193,7 +193,7 @@ What is still missing for each one: [TODO.md](TODO.md)
 | 182 | [Turtling](data/species/ghurtling.yaml) | Normal / Poison | Egg Armor, Run Away (H) | 245 | Ghurtle (Lv 30), Ghortoise (Lv 30) | 79% |
 | 183 | [Ghurtle](data/species/ghurtle.yaml) | Ghost / Poison | Anger Shell, Dry Skin (H) | 480 |  | 72% |
 | 184 | [Ghortoise](data/species/ghortoise.yaml) | Ghost / Poison | Anger Shell, Sand Rush (H) | 480 |  | 72% |
-| 185 | [Clut](data/species/clut.yaml) | Ground / Poison | Roll, Lick, Herald of the Apocalypse (H) | 209 |  | 76% |
+| 185 | [Clut](data/species/clut.yaml) | Ground / Poison | Roll, Lick, Herald of the Apocalypse (H) | 209 |  | 79% |
 | 186 | *open slot* | | | | | |
 | 187 | *open slot* | | | | | |
 | 188 | *open slot* | | | | | |
