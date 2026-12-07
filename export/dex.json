@@ -39284,9 +39284,7 @@
         "sp_defense": 135,
         "speed": 55
       },
-      "ev_yield": {
-        "hp": 2
-      },
+      "ev_yield": null,
       "catch_rate": 45,
       "base_exp": 190,
       "growth_rate": "fast",
@@ -39403,7 +39401,6 @@
           "concept",
           "body color",
           "footprint",
-          "EV yield",
           "catch rate",
           "base exp",
           "growth rate",
@@ -39424,7 +39421,6 @@
           "concept": 75,
           "body color": 90,
           "footprint": 60,
-          "EV yield": 85,
           "catch rate": 60,
           "base exp": 85,
           "growth rate": 50,
@@ -43405,9 +43401,7 @@
         "sp_defense": 75,
         "speed": 40
       },
-      "ev_yield": {
-        "defense": 2
-      },
+      "ev_yield": null,
       "catch_rate": 120,
       "base_exp": 126,
       "growth_rate": "medium_fast",
@@ -43534,7 +43528,6 @@
           "footprint",
           "height",
           "weight",
-          "EV yield",
           "catch rate",
           "base exp",
           "growth rate",
@@ -43553,7 +43546,6 @@
           "look": 80,
           "body color": 90,
           "footprint": 60,
-          "EV yield": 85,
           "catch rate": 60,
           "base exp": 85,
           "growth rate": 56,
@@ -50121,10 +50113,7 @@
         "sp_defense": 70,
         "speed": 115
       },
-      "ev_yield": {
-        "attack": 2,
-        "defense": 1
-      },
+      "ev_yield": null,
       "catch_rate": 3,
       "base_exp": 300,
       "growth_rate": "slow",
@@ -50265,7 +50254,6 @@
           "concept",
           "height",
           "weight",
-          "EV yield",
           "catch rate",
           "base exp",
           "growth rate",
@@ -50285,7 +50273,6 @@
           "description": 70,
           "look": 80,
           "concept": 75,
-          "EV yield": 85,
           "catch rate": 90,
           "base exp": 85,
           "growth rate": 90,
@@ -51868,9 +51855,7 @@
         "sp_defense": 60,
         "speed": 110
       },
-      "ev_yield": {
-        "sp_attack": 3
-      },
+      "ev_yield": null,
       "catch_rate": 3,
       "base_exp": 261,
       "growth_rate": "slow",
@@ -52003,7 +51988,6 @@
           "footprint",
           "height",
           "weight",
-          "EV yield",
           "catch rate",
           "base exp",
           "growth rate",
@@ -52020,7 +52004,6 @@
           "category": 70,
           "description": 70,
           "footprint": 60,
-          "EV yield": 85,
           "catch rate": 90,
           "base exp": 85,
           "growth rate": 90,

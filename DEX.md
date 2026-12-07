@@ -3,7 +3,7 @@
 
 # Council of the Sigmas Pokedex
 
-**224 / 254** slots have a Pokemon - **0** are fully complete - average completeness **79%**.
+**224 / 254** slots have a Pokemon - **0** are fully complete - average completeness **78%**.
 
 What is still missing for each one: [TODO.md](TODO.md)
 
@@ -155,7 +155,7 @@ What is still missing for each one: [TODO.md](TODO.md)
 | 144 | [Venofrib](data/species/venofrib.yaml) | Poison | Color Change, Poison Point, Protean (H) | 320 | Vendepiede (Lv 18) | 83% |
 | 145 | [Vendepiede](data/species/vendepiede.yaml) | Poison / Fire | Color Change, Spicy Spray, Protean (H) | 420 | Venorax (Lv 38) | 83% |
 | 146 | [Venorax](data/species/venorax.yaml) | Poison / Fire | Color Change, Spicy Spray, Protean (H) | 530 |  | 83% |
-| 147 | [Raymon](data/species/raymon.yaml) | Normal | Natural Cure, Bad Dreams | 540 |  | 79% |
+| 147 | [Raymon](data/species/raymon.yaml) | Normal | Natural Cure, Bad Dreams | 540 |  | 76% |
 | 148 | [Crysteel](data/species/crysteel.yaml) | Steel / Rock | Clear Body, Pickup, Sand Force (H) | 290 | Crystax (Lv 35) | 83% |
 | 149 | [Crystax](data/species/crystax.yaml) | Steel / Rock | Crystal Body, Tough Claws, Sand Force (H) | 510 |  | 83% |
 | 150 | [Whyrmshade](data/species/whyrmshade.yaml) | Ghost | Cursed Body, Levitate, Infiltrator (H) | 340 | Abysspero (Lv 45) | 79% |
@@ -172,7 +172,7 @@ What is still missing for each one: [TODO.md](TODO.md)
 | 161 | [Fleinar](data/species/fleinar.yaml) | Poison / Psychic | Curious Medicine, Effect Spore, Contrary (H) | 420 | Fleinmush (Other: level up with pokerus) | 76% |
 | 162 | [Fleinmush](data/species/fleinmuch.yaml) | Poison / Psychic | Curious Medicine, Effect Spore, Contrary (H) | 420 |  | 76% |
 | 163 | [Daytard](data/species/daytard.yaml) | Bug | Oblivious, Simple (H) | 195 | plumbuzzz (Lv 11) | 76% |
-| 164 | [plumbuzzz](data/species/plumbuzzz.yaml) | Bug | Swarm, Pure Power (H) | 360 | Demetiscet (Lv 18) | 76% |
+| 164 | [plumbuzzz](data/species/plumbuzzz.yaml) | Bug | Swarm, Pure Power (H) | 360 | Demetiscet (Lv 18) | 72% |
 | 165 | [Demetiscet](data/species/demetiscet.yaml) | Bug | Slow Start, Truant (H) | 395 |  | 76% |
 | 166 | [Racedent](data/species/racedent.yaml) | Dark | Speed Boost, Limber, Quick Feet (H) | 255 | Ratpid (Lv 20) | 76% |
 | 167 | [Ratpid](data/species/ratpid.yaml) | Dark | Speed Boost, Limber, Quick Feet (H) | 415 |  | 76% |
@@ -233,7 +233,7 @@ What is still missing for each one: [TODO.md](TODO.md)
 | 222 | [Custodix](data/species/custodix.yaml) | Fire / Rock | Fire Mane, Drought, Solar Power (H) | 600 |  | 79% |
 | 223 | [Wild Claws](data/species/wild-claws.yaml) | Fire / Fairy | Protosynthesis | 570 |  | 21% |
 | 224 | [Iron Bulb](data/species/iron-wire.yaml) | Electric | Quark Drive | 570 |  | 83% |
-| 225 | [Thooji](data/species/thooji.yaml) | Fighting | Heavenly Pact | 600 |  | 76% |
+| 225 | [Thooji](data/species/thooji.yaml) | Fighting | Heavenly Pact | 600 |  | 72% |
 | 226 | [Goatjo](data/species/goatjo.yaml) | Psychic / Dragon | Wonder Guard | 600 |  | 79% |
 | 227 | [Sukunomon](data/species/sukunomon.yaml) | Fire / Dark | MalevolentShrine | 600 |  | 79% |
 | 228 | [Entrigon](data/species/entrigon.yaml) | Electric / Fire | Galvanize, Motor Drive (H) | 600 |  | 83% |
@@ -241,7 +241,7 @@ What is still missing for each one: [TODO.md](TODO.md)
 | 230 | [Gravideity](data/species/gravideity.yaml) | Steel | Spinner, Stance Change (H) |  |  | 41% |
 | 231 | [Gingalaxy](data/species/pegalaxy.yaml) | Flying | Spinner, Chilling Neigh (H) | 580 |  | 79% |
 | 232 | [Helldes](data/species/helldes.yaml) | Fire | Spinner, Stamina (H) |  |  | 38% |
-| 233 | [Ledrake](data/species/ledrake.yaml) | Dragon | Spinner, Regenerator (H) | 580 |  | 79% |
+| 233 | [Ledrake](data/species/ledrake.yaml) | Dragon | Spinner, Regenerator (H) | 580 |  | 76% |
 | 234 | [Felk](data/species/felk.yaml) | Grass / Flying | Wind Master | 600 |  | 83% |
 | 235 | [Moosus](data/species/moosus.yaml) | Ice / Fairy | Aurora Dancer | 600 |  | 83% |
 | 236 | [Rockedeer](data/species/rockedeer.yaml) | Fire / Psychic | Rocket Science | 600 |  | 79% |
