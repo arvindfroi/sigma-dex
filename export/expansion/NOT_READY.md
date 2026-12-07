@@ -84,7 +84,7 @@ A Pokemon is exported once it has base stats, a valid type, an ability and a lev
 - Cabat: ability 'Heckler' is not in the game yet, left out
 - Chillalit: move 'Boiling Downpour' is not in the game yet, left out
 - Cloudgnome: evolution into Cloudjester left out until that Pokemon is ready
-- Clut: ability 'super simple' is not in the game yet, left out
+- Clut: ability 'Super Simple' is not in the game yet, left out
 - Clut: move 'Herald of the Apocalypse' is not in the game yet, left out
 - Cobramp: ability 'Heckler' is not in the game yet, left out
 - Crysteel: evolution into Crystax left out until that Pokemon is ready

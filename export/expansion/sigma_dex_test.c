@@ -3844,15 +3844,15 @@ SINGLE_BATTLE_TEST("Sigma dex: Big musi can use its first move in battle")
 TEST("Sigma dex: Clut has the data from its species file")
 {
     const struct SpeciesInfo *info = &gSpeciesInfo[SPECIES_CLUT];
-    EXPECT_EQ(info->baseHP, 5);
-    EXPECT_EQ(info->baseAttack, 1);
-    EXPECT_EQ(info->baseDefense, 2);
-    EXPECT_EQ(info->baseSpeed, 1);
-    EXPECT_EQ(info->baseSpAttack, 100);
-    EXPECT_EQ(info->baseSpDefense, 100);
+    EXPECT_EQ(info->baseHP, 50);
+    EXPECT_EQ(info->baseAttack, 10);
+    EXPECT_EQ(info->baseDefense, 40);
+    EXPECT_EQ(info->baseSpeed, 65);
+    EXPECT_EQ(info->baseSpAttack, 10);
+    EXPECT_EQ(info->baseSpDefense, 45);
     EXPECT_EQ(info->types[0], TYPE_GROUND);
     EXPECT_EQ(info->types[1], TYPE_POISON);
-    EXPECT_EQ(info->abilities[0], ABILITY_WATER_COMPACTION);
+    EXPECT_EQ(info->abilities[0], ABILITY_IMPOSTER);
     EXPECT_EQ(info->levelUpLearnset[0].move, MOVE_SAND_ATTACK);
     EXPECT_EQ(GetSpeciesName(SPECIES_CLUT)[0], CHAR_C);
 }

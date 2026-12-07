@@ -300,6 +300,15 @@ abilities:
   effect: Doubles the power of this Pokémon's sound-based moves.
   similar_to: Punk Rock
   designer: Emil
+- id: super-simple
+  name: Super Simple
+  effect: 'The Super Simple ability triples the number of stages of all stat changes. Stats can be raised
+    to a maximum of +6 stages each, or lowered to a minimum of -6 stages each.
+
+
+    For example, using Swords Dance would increase the Pokémon''s attack by 6 stages instead of the usual
+    2. If Tail Whip was targeted at a Pokémon with Simple, its Defense would drop 3 stages instead of
+    1.'
 - id: toxic-voice
   name: Toxic Voice
   description: Sound-based moves become Poison type. They may also badly poison the t
