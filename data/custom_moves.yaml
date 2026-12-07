@@ -73,6 +73,22 @@ moves:
   effect: A desperate last-ditch shot. Always lands a critical hit, but only usable once per battle and
     only when the user is at 50% HP or less.
   designer: Emil
+- id: hades-drive
+  name: Hades Drive
+  type: Fire
+  category: status
+  accuracy: 100
+  pp: 10
+  target: one opponent
+  effect: 'Hades Drive inflicts damage on the first turn then traps all opponents, causing them to lose
+    1⁄8 of their maximum HP after each turn, for 4-5 turns.
+
+
+    If the user holds a Grip Claw, the after-effects last for 7 turns. If a Binding Band is held, the
+    damage is 1⁄6 of the target''s maximum HP.
+
+
+    Also gets boosted by spinner'
 - id: hades-gate
   name: Hades Gate
   type: Fire
