@@ -38,6 +38,17 @@ moves:
     Special Attack falls by one stage.
   similar_to: King’s Shield
   designer: Emil
+- id: emperor-s-flight
+  name: Emperor's Flight
+  type: Dragon
+  category: physical
+  power: 150
+  accuracy: 100
+  pp: 5
+  target: one opponent
+  effect: A mix between water spout/ eruption and bide. The first turn the user prepares to attack. Any
+    contact taken between the first turn and the second actually heals the user and drains hp from the
+    opponent. The next round it attacks based on its HP.
 - id: flirt-punch
   name: Flirty Punch
   type: Fairy
