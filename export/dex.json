@@ -28794,6 +28794,312 @@
     },
     {
       "dex": 108,
+      "name": "Big musi",
+      "credits": {
+        "designer": "Arvind",
+        "artist": "Arvind"
+      },
+      "types": [
+        "Fighting"
+      ],
+      "category": "Big Fist",
+      "description": "Its fur is so thick that punches bounce\nright off it. It rarely moves, but when\nit does, its fists can flatten a house.\n",
+      "height_m": 1.9,
+      "weight_kg": 143.4,
+      "body_color": "green",
+      "abilities": {
+        "primary": "Fluffy",
+        "secondary": "Heckler",
+        "hidden": "Soundproof"
+      },
+      "base_stats": {
+        "hp": 120,
+        "attack": 125,
+        "defense": 97,
+        "sp_attack": 50,
+        "sp_defense": 118,
+        "speed": 35
+      },
+      "ev_yield": {
+        "hp": 1,
+        "attack": 1,
+        "sp_defense": 1
+      },
+      "catch_rate": 45,
+      "base_exp": 245,
+      "growth_rate": "medium_slow",
+      "base_friendship": 70,
+      "gender": 75,
+      "egg_groups": [
+        "human_like"
+      ],
+      "egg_cycles": 20,
+      "held_items": {
+        "common": null,
+        "rare": null
+      },
+      "evolutions": [],
+      "forms": [],
+      "learnset": {
+        "level_up": [
+          {
+            "level": 1,
+            "move": "Focus Energy"
+          },
+          {
+            "level": 1,
+            "move": "Leer"
+          },
+          {
+            "level": 1,
+            "move": "Low Kick"
+          },
+          {
+            "level": 1,
+            "move": "Rock Smash"
+          },
+          {
+            "level": 1,
+            "move": "Wide Guard"
+          },
+          {
+            "level": 1,
+            "move": "Tackle"
+          },
+          {
+            "level": 4,
+            "move": "Arm Thrust"
+          },
+          {
+            "level": 4,
+            "move": "Double Kick"
+          },
+          {
+            "level": 11,
+            "move": "Taunt"
+          },
+          {
+            "level": 12,
+            "move": "Circle Throw"
+          },
+          {
+            "level": 15,
+            "move": "Detect"
+          },
+          {
+            "level": 20,
+            "move": "Scary Face"
+          },
+          {
+            "level": 20,
+            "move": "Fake Out"
+          },
+          {
+            "level": 24,
+            "move": "Vital Throw"
+          },
+          {
+            "level": 25,
+            "move": "Bulk Up"
+          },
+          {
+            "level": 26,
+            "move": "Rage"
+          },
+          {
+            "level": 29,
+            "move": "Karate Chop"
+          },
+          {
+            "level": 30,
+            "move": "Brick Break"
+          },
+          {
+            "level": 39,
+            "move": "Rolling Kick"
+          },
+          {
+            "level": 42,
+            "move": "Endure"
+          },
+          {
+            "level": 44,
+            "move": "Focus Punch"
+          },
+          {
+            "level": 45,
+            "move": "Dynamic Punch"
+          },
+          {
+            "level": 48,
+            "move": "Seismic Toss"
+          },
+          {
+            "level": 48,
+            "move": "Mega Kick"
+          },
+          {
+            "level": 50,
+            "move": "Reversal"
+          },
+          {
+            "level": 50,
+            "move": "Parting Shot"
+          },
+          {
+            "level": 54,
+            "move": "Superpower"
+          },
+          {
+            "level": 55,
+            "move": "Close Combat"
+          },
+          {
+            "level": 59,
+            "move": "Hammer Arm"
+          },
+          {
+            "level": 66,
+            "move": "Double-Edge"
+          },
+          {
+            "level": 79,
+            "move": "Pain Split"
+          }
+        ],
+        "tm_hm": [
+          "Focus Punch",
+          "Toxic",
+          "Bulk Up",
+          "Hidden Power",
+          "Sunny Day",
+          "Taunt",
+          "Hyper Beam",
+          "Protect",
+          "Rain Dance",
+          "Frustration",
+          "Earthquake",
+          "Return",
+          "Dig",
+          "Brick Break",
+          "Double Team",
+          "Rock Tomb",
+          "Facade",
+          "Secret Power",
+          "Rest",
+          "Attract",
+          "Thief",
+          "Focus Blast",
+          "Fling",
+          "Endure",
+          "Drain Punch",
+          "Shadow Claw",
+          "Payback",
+          "Giga Impact",
+          "Stone Edge",
+          "Captivate",
+          "Rock Slide",
+          "Sleep Talk",
+          "Natural Gift",
+          "Poison Jab",
+          "Swagger",
+          "Substitute",
+          "Low Sweep",
+          "Bulldoze",
+          "High Horsepower",
+          "Coaching",
+          "Strength",
+          "Rock Smash"
+        ],
+        "tutor": [
+          "Body Slam",
+          "Close Combat",
+          "Counter",
+          "Endeavor",
+          "Fire Punch",
+          "Ice Punch",
+          "Iron Head",
+          "Power-Up Punch",
+          "Thunder Punch",
+          "Zen Headbutt",
+          "Curse",
+          "Flare Blitz"
+        ],
+        "egg": []
+      },
+      "encounters": [],
+      "design": {
+        "concept": "The final evolution of Limulk, a huge shaggy green fighter.",
+        "name_origin": null,
+        "notes": null,
+        "wishes": null,
+        "claude_fill": false,
+        "filled_by_claude": [
+          "level-up moves",
+          "TM/HM moves",
+          "tutor moves",
+          "height",
+          "weight",
+          "body color",
+          "catch rate",
+          "base exp",
+          "growth rate",
+          "base friendship",
+          "gender",
+          "egg groups",
+          "egg cycles",
+          "category",
+          "description",
+          "look",
+          "concept",
+          "footprint"
+        ],
+        "claude_sure": {
+          "level-up moves": 64,
+          "TM/HM moves": 69,
+          "tutor moves": 59,
+          "height": 55,
+          "weight": 45,
+          "body color": 90,
+          "catch rate": 60,
+          "base exp": 85,
+          "growth rate": 54,
+          "base friendship": 90,
+          "gender": 50,
+          "egg groups": 52,
+          "egg cycles": 65,
+          "category": 70,
+          "description": 70,
+          "look": 80,
+          "concept": 75,
+          "footprint": 60
+        },
+        "body_shape": "an upright body on two legs without a tail",
+        "movement": "It walks upright on two legs.",
+        "look": "It is a huge, shaggy green creature covered in long hanging fur, with an angry face, red eyes and two small red horns on its head. It has two big brown fists at the end of its furry arms."
+      },
+      "assets": {
+        "concept_art": "assets/concept-art/big-musi/6126.webp",
+        "front_sprite": null,
+        "front_anim": null,
+        "back_sprite": null,
+        "icon": null,
+        "footprint": "hgss:289",
+        "shiny_palette": null,
+        "cry": null
+      },
+      "engine": {
+        "no_flip": false,
+        "elevation": 0,
+        "front_y_offset": null,
+        "back_y_offset": null,
+        "icon_palette": null,
+        "safari_flee_rate": 0
+      },
+      "id": "big-musi"
+    },
+    {
+      "dex": 109,
       "name": "Phantomb",
       "credits": {
         "designer": "Ivar",
@@ -29041,7 +29347,7 @@
       "id": "phantomb"
     },
     {
-      "dex": 109,
+      "dex": 110,
       "name": "Phantail",
       "credits": {
         "designer": "Ivar",
@@ -29306,7 +29612,7 @@
       "id": "sjef"
     },
     {
-      "dex": 110,
+      "dex": 111,
       "name": "Oraclet",
       "credits": {
         "designer": "Johannes",
@@ -29552,7 +29858,7 @@
       "id": "oraclet"
     },
     {
-      "dex": 111,
+      "dex": 112,
       "name": "Oraclaw",
       "credits": {
         "designer": "Johannes",
@@ -29860,7 +30166,7 @@
       "id": "oraclaw"
     },
     {
-      "dex": 112,
+      "dex": 113,
       "name": "Minimonk",
       "credits": {
         "designer": "Emil Venge-Kvamme",
@@ -30135,7 +30441,7 @@
       "id": "alminimonk"
     },
     {
-      "dex": 113,
+      "dex": 114,
       "name": "Aminimonk",
       "credits": {
         "designer": "Emil Venge-Kvamme",
@@ -30459,7 +30765,7 @@
       "id": "alminimonk-utvikling"
     },
     {
-      "dex": 114,
+      "dex": 115,
       "name": "Sparktera",
       "credits": {
         "designer": "Ruben",
@@ -30697,7 +31003,7 @@
       "id": "zapitera-mindre-utv"
     },
     {
-      "dex": 115,
+      "dex": 116,
       "name": "Zapitera",
       "credits": {
         "designer": "Ruben & Emil",
@@ -30988,7 +31294,7 @@
       "id": "zapitera"
     },
     {
-      "dex": 116,
+      "dex": 117,
       "name": "Viridub",
       "credits": {
         "designer": "Rebekka",
@@ -31214,7 +31520,7 @@
       "id": "viridub"
     },
     {
-      "dex": 117,
+      "dex": 118,
       "name": "Viridub Utvikling",
       "credits": {
         "designer": null,
@@ -31460,7 +31766,7 @@
       "id": "viridub-utvikling"
     },
     {
-      "dex": 118,
+      "dex": 119,
       "name": "Shadeem",
       "credits": {
         "designer": "Michael",
@@ -31720,7 +32026,7 @@
       "id": "shadeem"
     },
     {
-      "dex": 119,
+      "dex": 120,
       "name": "Shadrove",
       "credits": {
         "designer": "Micheal",
@@ -31983,7 +32289,7 @@
       "id": "shadrove"
     },
     {
-      "dex": 120,
+      "dex": 121,
       "name": "Autuman",
       "credits": {
         "designer": "Arvind",
@@ -32255,7 +32561,7 @@
       "id": "autuman"
     },
     {
-      "dex": 121,
+      "dex": 122,
       "name": "Bugmight",
       "credits": {
         "designer": "Emil Venge-Kvamme",
@@ -32512,7 +32818,7 @@
       "id": "bugmight"
     },
     {
-      "dex": 122,
+      "dex": 123,
       "name": "Jawie",
       "credits": {
         "designer": "Ivar",
@@ -32777,7 +33083,7 @@
       "id": "jawie"
     },
     {
-      "dex": 123,
+      "dex": 124,
       "name": "Jawbreaker",
       "credits": {
         "designer": "Ivar",
@@ -33054,7 +33360,7 @@
       "id": "jawbreaker"
     },
     {
-      "dex": 124,
+      "dex": 125,
       "name": "Dreadipede",
       "credits": {
         "designer": "Ivar",
@@ -33304,7 +33610,7 @@
       "id": "dreadipede"
     },
     {
-      "dex": 125,
+      "dex": 126,
       "name": "Dreadfang",
       "credits": {
         "designer": "Ivar",
@@ -33558,7 +33864,7 @@
       "id": "dreadfang"
     },
     {
-      "dex": 126,
+      "dex": 127,
       "name": "Aquat",
       "credits": {
         "designer": "Ivar",
@@ -33799,7 +34105,7 @@
       "id": "surfer"
     },
     {
-      "dex": 127,
+      "dex": 128,
       "name": "Aquway",
       "credits": {
         "designer": "Ivar",
@@ -34085,7 +34391,7 @@
       "id": "subwaysurfer"
     },
     {
-      "dex": 128,
+      "dex": 129,
       "name": "Grincho",
       "credits": {
         "designer": "Michael",
@@ -34349,7 +34655,7 @@
       "id": "grincho"
     },
     {
-      "dex": 129,
+      "dex": 130,
       "name": "Charcadet",
       "credits": {
         "designer": "Emil",
@@ -34599,7 +34905,7 @@
       "id": "glac-pee-mindre-evo"
     },
     {
-      "dex": 130,
+      "dex": 131,
       "name": "Glacépée",
       "credits": {
         "designer": "Emil Venge-Kvamme",
@@ -34905,7 +35211,7 @@
       "id": "glac-p-e"
     },
     {
-      "dex": 131,
+      "dex": 132,
       "name": "Diedo",
       "credits": {
         "designer": "Magnus",
@@ -35143,7 +35449,7 @@
       "id": "diedo"
     },
     {
-      "dex": 132,
+      "dex": 133,
       "name": "Seraphinnen",
       "credits": {
         "designer": "Magnus",
@@ -35467,7 +35773,7 @@
       "id": "seraphinnen"
     },
     {
-      "dex": 133,
+      "dex": 134,
       "name": "Riftbloom",
       "credits": {
         "designer": "Michael",
@@ -35730,7 +36036,7 @@
       "id": "riftbloom"
     },
     {
-      "dex": 134,
+      "dex": 135,
       "name": "riftlees",
       "credits": {
         "designer": "Michael",
@@ -36014,7 +36320,7 @@
       "id": "riftlees"
     },
     {
-      "dex": 135,
+      "dex": 136,
       "name": "G-Circuit",
       "credits": {
         "designer": "Ruben",
@@ -36261,7 +36567,7 @@
       "id": "giga-circuit"
     },
     {
-      "dex": 136,
+      "dex": 137,
       "name": "Strawboo",
       "credits": {
         "designer": "Ruben",
@@ -36513,7 +36819,7 @@
       "id": "strawboo"
     },
     {
-      "dex": 137,
+      "dex": 138,
       "name": "Wreckingbo",
       "credits": {
         "designer": "Ruben",
@@ -36785,7 +37091,7 @@
       "id": "wreckingboo"
     },
     {
-      "dex": 138,
+      "dex": 139,
       "name": "Wreckdrake",
       "credits": {
         "designer": "Ruben",
@@ -37032,7 +37338,7 @@
       "id": "wreckingdrake"
     },
     {
-      "dex": 139,
+      "dex": 140,
       "name": "Rosie",
       "credits": {
         "designer": "Ivar",
@@ -37286,7 +37592,7 @@
       "id": "rosie"
     },
     {
-      "dex": 140,
+      "dex": 141,
       "name": "Rosievoir",
       "credits": {
         "designer": "Ivar",
@@ -37566,7 +37872,7 @@
       "id": "rosievoir"
     },
     {
-      "dex": 141,
+      "dex": 142,
       "name": "Sealma",
       "credits": {
         "designer": "Arvind",
@@ -37832,7 +38138,7 @@
       "id": "whaldrill0"
     },
     {
-      "dex": 142,
+      "dex": 143,
       "name": "Narburr",
       "credits": {
         "designer": "Emil",
@@ -38097,7 +38403,7 @@
       "id": "whaldrill"
     },
     {
-      "dex": 143,
+      "dex": 144,
       "name": "Whaldrill",
       "credits": {
         "designer": "Emil",
@@ -38384,7 +38690,7 @@
       "id": "whaldrill3"
     },
     {
-      "dex": 144,
+      "dex": 145,
       "name": "Venofrib",
       "credits": {
         "designer": "Michael",
@@ -38620,7 +38926,7 @@
       "id": "venofrib"
     },
     {
-      "dex": 145,
+      "dex": 146,
       "name": "Vendepiede",
       "credits": {
         "designer": "Michael",
@@ -38922,7 +39228,7 @@
       "id": "vendepiede"
     },
     {
-      "dex": 146,
+      "dex": 147,
       "name": "Venorax",
       "credits": {
         "designer": "Michael",
@@ -39257,7 +39563,7 @@
       "id": "venorax"
     },
     {
-      "dex": 147,
+      "dex": 148,
       "name": "Raymon",
       "credits": {
         "designer": "Ivar",
@@ -39459,7 +39765,7 @@
       "id": "raymon"
     },
     {
-      "dex": 148,
+      "dex": 149,
       "name": "Crysteel",
       "credits": {
         "designer": "Michael",
@@ -39702,7 +40008,7 @@
       "id": "crysteel"
     },
     {
-      "dex": 149,
+      "dex": 150,
       "name": "Crystax",
       "credits": {
         "designer": "michael",
@@ -39985,7 +40291,7 @@
       "id": "crystax"
     },
     {
-      "dex": 150,
+      "dex": 151,
       "name": "Whyrmshade",
       "credits": {
         "designer": "Michael",
@@ -40228,7 +40534,7 @@
       "id": "whyrmshade"
     },
     {
-      "dex": 151,
+      "dex": 152,
       "name": "Abysspero",
       "credits": {
         "designer": "Michael",
@@ -40525,7 +40831,7 @@
       "id": "abysspero"
     },
     {
-      "dex": 152,
+      "dex": 153,
       "name": "Aqualoom",
       "credits": {
         "designer": "Michael",
@@ -40766,7 +41072,7 @@
       "id": "aqualoom"
     },
     {
-      "dex": 153,
+      "dex": 154,
       "name": "Cabat",
       "credits": {
         "designer": "Ivar",
@@ -41012,7 +41318,7 @@
       "id": "catbat"
     },
     {
-      "dex": 154,
+      "dex": 155,
       "name": "Cobramp",
       "credits": {
         "designer": "Ivar",
@@ -41281,7 +41587,7 @@
       "id": "cobrabat"
     },
     {
-      "dex": 155,
+      "dex": 156,
       "name": "Horaxigon",
       "credits": {
         "designer": "Ivar",
@@ -41512,7 +41818,7 @@
       "id": "horaxigon"
     },
     {
-      "dex": 156,
+      "dex": 157,
       "name": "Horaxander",
       "credits": {
         "designer": "Ivar",
@@ -41773,7 +42079,7 @@
       "id": "horaxander"
     },
     {
-      "dex": 157,
+      "dex": 158,
       "name": "Dinoactyl",
       "credits": {
         "designer": "Arvind",
@@ -41985,7 +42291,7 @@
       "id": "dinoactyl"
     },
     {
-      "dex": 158,
+      "dex": 159,
       "name": "Wondertusk",
       "credits": {
         "designer": "Arvind",
@@ -42215,7 +42521,7 @@
       "id": "tusksir"
     },
     {
-      "dex": 159,
+      "dex": 160,
       "name": "Steinar",
       "credits": {
         "designer": "Arvind",
@@ -42463,7 +42769,7 @@
       "id": "steinar"
     },
     {
-      "dex": 160,
+      "dex": 161,
       "name": "Steinarur",
       "credits": {
         "designer": "Fridrik",
@@ -42694,7 +43000,7 @@
       "id": "steinarur"
     },
     {
-      "dex": 161,
+      "dex": 162,
       "name": "Fleinar",
       "credits": {
         "designer": "Arvind",
@@ -42952,7 +43258,7 @@
       "id": "fleinar"
     },
     {
-      "dex": 162,
+      "dex": 163,
       "name": "Fleinmush",
       "credits": {
         "designer": "fridrik",
@@ -43179,7 +43485,7 @@
       "id": "fleinmuch"
     },
     {
-      "dex": 163,
+      "dex": 164,
       "name": "Daytard",
       "credits": {
         "designer": "Arvind",
@@ -43378,7 +43684,7 @@
       "id": "daytard"
     },
     {
-      "dex": 164,
+      "dex": 165,
       "name": "plumbuzzz",
       "credits": {
         "designer": "Arvind",
@@ -43590,7 +43896,7 @@
       "id": "plumbuzzz"
     },
     {
-      "dex": 165,
+      "dex": 166,
       "name": "Demetiscet",
       "credits": {
         "designer": "Arvind",
@@ -43804,7 +44110,7 @@
       "id": "demetiscet"
     },
     {
-      "dex": 166,
+      "dex": 167,
       "name": "Racedent",
       "credits": {
         "designer": "Arvind",
@@ -44030,7 +44336,7 @@
       "id": "racedent"
     },
     {
-      "dex": 167,
+      "dex": 168,
       "name": "Ratpid",
       "credits": {
         "designer": "Arvind",
@@ -44277,7 +44583,7 @@
       "id": "ratpid"
     },
     {
-      "dex": 168,
+      "dex": 169,
       "name": "S.Rotom",
       "credits": {
         "designer": "Magnus",
@@ -44635,7 +44941,7 @@
       "id": "s-rotom"
     },
     {
-      "dex": 169,
+      "dex": 170,
       "name": "Eiv",
       "credits": {
         "designer": "Eiv",
@@ -44738,7 +45044,7 @@
       "id": "eiv"
     },
     {
-      "dex": 170,
+      "dex": 171,
       "name": "Eivind",
       "credits": {
         "designer": "Eiv",
@@ -44903,7 +45209,7 @@
       "id": "eivind"
     },
     {
-      "dex": 171,
+      "dex": 172,
       "name": "Subwooca",
       "credits": {
         "designer": "Emil",
@@ -45143,7 +45449,7 @@
       "id": "subwocada"
     },
     {
-      "dex": 172,
+      "dex": 173,
       "name": "Cicadj",
       "credits": {
         "designer": null,
@@ -45231,7 +45537,7 @@
       "id": "cicadj"
     },
     {
-      "dex": 173,
+      "dex": 174,
       "name": "Ibur",
       "credits": {
         "designer": "Ruben",
@@ -45329,7 +45635,7 @@
       "id": "ibur"
     },
     {
-      "dex": 174,
+      "dex": 175,
       "name": "Tbur",
       "credits": {
         "designer": "Ruben",
@@ -45431,7 +45737,7 @@
       "id": "tbur"
     },
     {
-      "dex": 175,
+      "dex": 176,
       "name": "Nebur",
       "credits": {
         "designer": "Ruben",
@@ -45539,7 +45845,7 @@
       "id": "nebur"
     },
     {
-      "dex": 176,
+      "dex": 177,
       "name": "Rhamp",
       "credits": {
         "designer": "Ruben",
@@ -45778,7 +46084,7 @@
       "id": "rhamp"
     },
     {
-      "dex": 177,
+      "dex": 178,
       "name": "Minant",
       "credits": {
         "designer": "Emil",
@@ -45864,7 +46170,7 @@
       "id": "minant"
     },
     {
-      "dex": 178,
+      "dex": 179,
       "name": "Leo",
       "credits": {
         "designer": "Ludvig",
@@ -46103,7 +46409,7 @@
       "id": "leo"
     },
     {
-      "dex": 179,
+      "dex": 180,
       "name": "Leorime",
       "credits": {
         "designer": "Ludvig",
@@ -46373,7 +46679,7 @@
       "id": "leorime"
     },
     {
-      "dex": 180,
+      "dex": 181,
       "name": "Leothrax",
       "credits": {
         "designer": "Ludvig",
@@ -46625,312 +46931,6 @@
         "anim_from": "Walrein"
       },
       "id": "leothrax"
-    },
-    {
-      "dex": 181,
-      "name": "Big musi",
-      "credits": {
-        "designer": "Arvind",
-        "artist": "Arvind"
-      },
-      "types": [
-        "Fighting"
-      ],
-      "category": "Big Fist",
-      "description": "Its fur is so thick that punches bounce\nright off it. It rarely moves, but when\nit does, its fists can flatten a house.\n",
-      "height_m": 1.9,
-      "weight_kg": 143.4,
-      "body_color": "green",
-      "abilities": {
-        "primary": "Fluffy",
-        "secondary": "Heckler",
-        "hidden": "Soundproof"
-      },
-      "base_stats": {
-        "hp": 120,
-        "attack": 125,
-        "defense": 97,
-        "sp_attack": 50,
-        "sp_defense": 118,
-        "speed": 35
-      },
-      "ev_yield": {
-        "hp": 1,
-        "attack": 1,
-        "sp_defense": 1
-      },
-      "catch_rate": 45,
-      "base_exp": 245,
-      "growth_rate": "medium_slow",
-      "base_friendship": 70,
-      "gender": 75,
-      "egg_groups": [
-        "human_like"
-      ],
-      "egg_cycles": 20,
-      "held_items": {
-        "common": null,
-        "rare": null
-      },
-      "evolutions": [],
-      "forms": [],
-      "learnset": {
-        "level_up": [
-          {
-            "level": 1,
-            "move": "Focus Energy"
-          },
-          {
-            "level": 1,
-            "move": "Leer"
-          },
-          {
-            "level": 1,
-            "move": "Low Kick"
-          },
-          {
-            "level": 1,
-            "move": "Rock Smash"
-          },
-          {
-            "level": 1,
-            "move": "Wide Guard"
-          },
-          {
-            "level": 1,
-            "move": "Tackle"
-          },
-          {
-            "level": 4,
-            "move": "Arm Thrust"
-          },
-          {
-            "level": 4,
-            "move": "Double Kick"
-          },
-          {
-            "level": 11,
-            "move": "Taunt"
-          },
-          {
-            "level": 12,
-            "move": "Circle Throw"
-          },
-          {
-            "level": 15,
-            "move": "Detect"
-          },
-          {
-            "level": 20,
-            "move": "Scary Face"
-          },
-          {
-            "level": 20,
-            "move": "Fake Out"
-          },
-          {
-            "level": 24,
-            "move": "Vital Throw"
-          },
-          {
-            "level": 25,
-            "move": "Bulk Up"
-          },
-          {
-            "level": 26,
-            "move": "Rage"
-          },
-          {
-            "level": 29,
-            "move": "Karate Chop"
-          },
-          {
-            "level": 30,
-            "move": "Brick Break"
-          },
-          {
-            "level": 39,
-            "move": "Rolling Kick"
-          },
-          {
-            "level": 42,
-            "move": "Endure"
-          },
-          {
-            "level": 44,
-            "move": "Focus Punch"
-          },
-          {
-            "level": 45,
-            "move": "Dynamic Punch"
-          },
-          {
-            "level": 48,
-            "move": "Seismic Toss"
-          },
-          {
-            "level": 48,
-            "move": "Mega Kick"
-          },
-          {
-            "level": 50,
-            "move": "Reversal"
-          },
-          {
-            "level": 50,
-            "move": "Parting Shot"
-          },
-          {
-            "level": 54,
-            "move": "Superpower"
-          },
-          {
-            "level": 55,
-            "move": "Close Combat"
-          },
-          {
-            "level": 59,
-            "move": "Hammer Arm"
-          },
-          {
-            "level": 66,
-            "move": "Double-Edge"
-          },
-          {
-            "level": 79,
-            "move": "Pain Split"
-          }
-        ],
-        "tm_hm": [
-          "Focus Punch",
-          "Toxic",
-          "Bulk Up",
-          "Hidden Power",
-          "Sunny Day",
-          "Taunt",
-          "Hyper Beam",
-          "Protect",
-          "Rain Dance",
-          "Frustration",
-          "Earthquake",
-          "Return",
-          "Dig",
-          "Brick Break",
-          "Double Team",
-          "Rock Tomb",
-          "Facade",
-          "Secret Power",
-          "Rest",
-          "Attract",
-          "Thief",
-          "Focus Blast",
-          "Fling",
-          "Endure",
-          "Drain Punch",
-          "Shadow Claw",
-          "Payback",
-          "Giga Impact",
-          "Stone Edge",
-          "Captivate",
-          "Rock Slide",
-          "Sleep Talk",
-          "Natural Gift",
-          "Poison Jab",
-          "Swagger",
-          "Substitute",
-          "Low Sweep",
-          "Bulldoze",
-          "High Horsepower",
-          "Coaching",
-          "Strength",
-          "Rock Smash"
-        ],
-        "tutor": [
-          "Body Slam",
-          "Close Combat",
-          "Counter",
-          "Endeavor",
-          "Fire Punch",
-          "Ice Punch",
-          "Iron Head",
-          "Power-Up Punch",
-          "Thunder Punch",
-          "Zen Headbutt",
-          "Curse",
-          "Flare Blitz"
-        ],
-        "egg": []
-      },
-      "encounters": [],
-      "design": {
-        "concept": "The final evolution of Limulk, a huge shaggy green fighter.",
-        "name_origin": null,
-        "notes": null,
-        "wishes": null,
-        "claude_fill": false,
-        "filled_by_claude": [
-          "level-up moves",
-          "TM/HM moves",
-          "tutor moves",
-          "height",
-          "weight",
-          "body color",
-          "catch rate",
-          "base exp",
-          "growth rate",
-          "base friendship",
-          "gender",
-          "egg groups",
-          "egg cycles",
-          "category",
-          "description",
-          "look",
-          "concept",
-          "footprint"
-        ],
-        "claude_sure": {
-          "level-up moves": 64,
-          "TM/HM moves": 69,
-          "tutor moves": 59,
-          "height": 55,
-          "weight": 45,
-          "body color": 90,
-          "catch rate": 60,
-          "base exp": 85,
-          "growth rate": 54,
-          "base friendship": 90,
-          "gender": 50,
-          "egg groups": 52,
-          "egg cycles": 65,
-          "category": 70,
-          "description": 70,
-          "look": 80,
-          "concept": 75,
-          "footprint": 60
-        },
-        "body_shape": "an upright body on two legs without a tail",
-        "movement": "It walks upright on two legs.",
-        "look": "It is a huge, shaggy green creature covered in long hanging fur, with an angry face, red eyes and two small red horns on its head. It has two big brown fists at the end of its furry arms."
-      },
-      "assets": {
-        "concept_art": "assets/concept-art/big-musi/6126.webp",
-        "front_sprite": null,
-        "front_anim": null,
-        "back_sprite": null,
-        "icon": null,
-        "footprint": "hgss:289",
-        "shiny_palette": null,
-        "cry": null
-      },
-      "engine": {
-        "no_flip": false,
-        "elevation": 0,
-        "front_y_offset": null,
-        "back_y_offset": null,
-        "icon_palette": null,
-        "safari_flee_rate": 0
-      },
-      "id": "big-musi"
     },
     {
       "dex": 182,
