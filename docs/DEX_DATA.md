@@ -797,7 +797,7 @@ or weight) until someone draws or describes them; only their footprints were fil
 **Core numbers and movesets (7 Dec 2026).** Arvind asked for a careful pass over category, entry, size, colour, the
 numbers, moves and concept. The website's own suggestions (`site/species_suggestions.json`, `site/moveset_suggestions.json`,
 made by the 15-minute sync, as PokeAPI/Showdown cannot be reached from Claude's cloud) filled the empty numbers Arvind asked for (catch rate, exp, growth, friendship, gender, egg groups, egg
-cycles; not EV yield or base stats) of 12 Pokemon and the empty or unfinished (under 4 moves) level-up and TM lists of 13. Claude then read each design and
+cycles, and EV yield for the 4 with base stats but none yet; never base stats) of 12 Pokemon and the empty or unfinished (under 4 moves) level-up and TM lists of 13. Claude then read each design and
 changed the move suggestions where they did not fit: no beak moves for the pegasus Gingalaxy (Gust, Stomp, Swift,
 Bounce instead), no Water moves for the fire meteor Ledrake (Ember, Draco Meteor, Meteor Beam), no Sacred Sword for
 Thooji (Smokescreen for its smoke tail), Horn Attack and Hypnosis for Wondertusk, and for Clut no Earthquake (Attack 1)

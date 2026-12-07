@@ -39284,7 +39284,9 @@
         "sp_defense": 135,
         "speed": 55
       },
-      "ev_yield": null,
+      "ev_yield": {
+        "hp": 2
+      },
       "catch_rate": 45,
       "base_exp": 190,
       "growth_rate": "fast",
@@ -39408,7 +39410,8 @@
           "gender",
           "egg groups",
           "egg cycles",
-          "TM/HM moves"
+          "TM/HM moves",
+          "EV yield"
         ],
         "claude_sure": {
           "height": 65,
@@ -39428,7 +39431,8 @@
           "gender": 52,
           "egg groups": 49,
           "egg cycles": 65,
-          "TM/HM moves": 65
+          "TM/HM moves": 65,
+          "EV yield": 85
         },
         "body_shape": "a head and arms",
         "movement": "It floats in the air.",
@@ -43401,7 +43405,9 @@
         "sp_defense": 75,
         "speed": 40
       },
-      "ev_yield": null,
+      "ev_yield": {
+        "defense": 2
+      },
       "catch_rate": 120,
       "base_exp": 126,
       "growth_rate": "medium_fast",
@@ -43536,7 +43542,8 @@
           "egg groups",
           "egg cycles",
           "level-up moves",
-          "TM/HM moves"
+          "TM/HM moves",
+          "EV yield"
         ],
         "claude_sure": {
           "height": 45,
@@ -43554,7 +43561,8 @@
           "egg groups": 75,
           "egg cycles": 65,
           "level-up moves": 60,
-          "TM/HM moves": 65
+          "TM/HM moves": 65,
+          "EV yield": 85
         },
         "body_shape": "an insect body with a hard shell",
         "movement": "It floats in the air.",
@@ -50113,7 +50121,10 @@
         "sp_defense": 70,
         "speed": 115
       },
-      "ev_yield": null,
+      "ev_yield": {
+        "attack": 2,
+        "defense": 1
+      },
       "catch_rate": 3,
       "base_exp": 300,
       "growth_rate": "slow",
@@ -50262,7 +50273,8 @@
           "egg groups",
           "egg cycles",
           "level-up moves",
-          "TM/HM moves"
+          "TM/HM moves",
+          "EV yield"
         ],
         "claude_sure": {
           "height": 45,
@@ -50281,7 +50293,8 @@
           "egg groups": 90,
           "egg cycles": 90,
           "level-up moves": 60,
-          "TM/HM moves": 65
+          "TM/HM moves": 65,
+          "EV yield": 85
         },
         "body_shape": "a quadruped body",
         "movement": "It walks on four legs.",
@@ -51855,7 +51868,9 @@
         "sp_defense": 60,
         "speed": 110
       },
-      "ev_yield": null,
+      "ev_yield": {
+        "sp_attack": 3
+      },
       "catch_rate": 3,
       "base_exp": 261,
       "growth_rate": "slow",
@@ -51996,7 +52011,8 @@
           "egg groups",
           "egg cycles",
           "level-up moves",
-          "TM/HM moves"
+          "TM/HM moves",
+          "EV yield"
         ],
         "claude_sure": {
           "height": 45,
@@ -52012,7 +52028,8 @@
           "egg groups": 90,
           "egg cycles": 90,
           "level-up moves": 60,
-          "TM/HM moves": 65
+          "TM/HM moves": 65,
+          "EV yield": 85
         },
         "body_shape": "a serpentine body",
         "movement": "It floats in the air.",

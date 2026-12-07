@@ -18,7 +18,7 @@ A Pokemon is complete when every item below is filled in. What each field means:
 | Dex page | body color | 221 / 224 |
 | Stats | base stats | 215 / 224 |
 | Stats | ability | 218 / 224 |
-| Stats | EV yield | 211 / 224 |
+| Stats | EV yield | 215 / 224 |
 | Stats | catch rate | 213 / 224 |
 | Stats | base exp | 212 / 224 |
 | Stats | growth rate | 213 / 224 |
@@ -785,9 +785,8 @@ DS sprites for Origin HeartGold (approved in the sprite studio, not counted in t
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #147 [Raymon](data/species/raymon.yaml) - 76%
+### #147 [Raymon](data/species/raymon.yaml) - 79%
 
-- **Stats:** EV yield
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon, shiny palette
 
@@ -871,9 +870,8 @@ DS sprites for Origin HeartGold (approved in the sprite studio, not counted in t
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon, shiny palette, cry
 
-### #164 [plumbuzzz](data/species/plumbuzzz.yaml) - 72%
+### #164 [plumbuzzz](data/species/plumbuzzz.yaml) - 76%
 
-- **Stats:** EV yield
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon, shiny palette, cry
 
@@ -1063,9 +1061,8 @@ DS sprites for Origin HeartGold (approved in the sprite studio, not counted in t
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #225 [Thooji](data/species/thooji.yaml) - 72%
+### #225 [Thooji](data/species/thooji.yaml) - 76%
 
-- **Stats:** EV yield
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon, shiny palette, cry
 
@@ -1110,9 +1107,8 @@ DS sprites for Origin HeartGold (approved in the sprite studio, not counted in t
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon, shiny palette, cry
 
-### #233 [Ledrake](data/species/ledrake.yaml) - 76%
+### #233 [Ledrake](data/species/ledrake.yaml) - 79%
 
-- **Stats:** EV yield
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon, cry
 
