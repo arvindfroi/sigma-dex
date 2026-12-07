@@ -682,8 +682,8 @@ TEST("Sigma dex: Bulbtoise has the data from its species file")
     const struct SpeciesInfo *info = &gSpeciesInfo[SPECIES_BULBTOISE];
     EXPECT_EQ(info->baseHP, 70);
     EXPECT_EQ(info->baseAttack, 67);
-    EXPECT_EQ(info->baseDefense, 88);
-    EXPECT_EQ(info->baseSpeed, 20);
+    EXPECT_EQ(info->baseDefense, 98);
+    EXPECT_EQ(info->baseSpeed, 25);
     EXPECT_EQ(info->baseSpAttack, 85);
     EXPECT_EQ(info->baseSpDefense, 140);
     EXPECT_EQ(info->types[0], TYPE_GROUND);

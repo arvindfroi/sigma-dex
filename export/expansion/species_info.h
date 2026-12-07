@@ -1257,8 +1257,8 @@
     {
         .baseHP = 70,
         .baseAttack = 67,
-        .baseDefense = 88,
-        .baseSpeed = 20,
+        .baseDefense = 98,
+        .baseSpeed = 25,
         .baseSpAttack = 85,
         .baseSpDefense = 140,
         .types = MON_TYPES(TYPE_GROUND, TYPE_ELECTRIC),
