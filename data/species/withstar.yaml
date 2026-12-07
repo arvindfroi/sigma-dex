@@ -58,13 +58,15 @@ evolutions: []
 #     note:              # anything else worth knowing
 
 # --- Forms: other forms of this Pokemon (only what differs from the normal form) ---
-forms: []
-# forms:
-#   - name: Winter form    # what the form is called
-#     changes: looks       # looks = only its pictures | battle = its type, stats or ability too
-#     how: It turns white when it snows.   # how and when it changes form
-#     types: [Ice]         # only if they differ
-#     look: It is white with ...           # what it looks like in this form
+forms:
+  - name: Wither Storm
+    changes: battle
+    how: "In battle, at half HP or less (once per battle) it changes into this form, heals to full HP and starts its Wither Storm. A hit that would knock it out before that leaves it at 1 HP, so it always changes. Both the boss and the player's own Withstar do this."
+    types: [Ghost, Dragon]
+    abilities: {primary: Wither Storm}
+    look: "Withstar grown into the huge Wither Storm: a dark purple body with three heads, writhing tentacles and a glowing command block in its middle. It floats inside a dark storm."
+    notes: "Stats not decided yet (empty = same as Withstar). The look text is Claude's draft: change it to match your sprites."
+    sid: withstar-form-wither-storm
 
 # --- Moves ---
 learnset:

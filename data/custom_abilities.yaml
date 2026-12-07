@@ -312,3 +312,28 @@ abilities:
   description: Draws in Flying type moves & raises its speed instead of hurting it
   effect: Draws in Flying-Type moves and raises user’s speed by 1 stages instead of hurting it
   designer: Emil
+- id: wither-storm
+  name: Wither Storm
+  description: At half HP it becomes the Wither Storm, heals fully and calls a storm.
+  effect: 'Once per battle, when this Pokémon is at half HP or less (after a hit or at the end of a turn),
+    it changes into its Wither Storm form, heals to full HP and starts the Wither Storm. Until it has
+    changed, a hit that would knock it out leaves it at 1 HP instead, so the change always happens. It
+    works the same for a boss and for a player''s own Pokémon.
+
+
+    The Wither Storm is a strong weather like Delta Stream: rain, sun, sandstorm and snow can''t replace
+    it ("The Wither Storm rages on regardless!"), and it ends when no Pokémon with this ability is on
+    the field. While it lasts:
+
+    - Ghost-type Pokémon lose their Ghost weaknesses: a Ghost or Dark move that would be super effective
+    because of the Ghost type does neutral damage instead ("The Wither Storm weakened the attack!").
+
+    - The Pokémon with the ability heals 1/16 of its max HP at the end of each turn.
+
+
+    If it switches out and comes back in its Wither Storm form, the storm starts again.'
+  similar_to: Delta Stream
+  notes: 'Version B (Arvind 7 Dec 2026). Built and tested in a test ROM on a stand-in Pokémon. Battle
+    texts: "A Wither Storm is protecting Ghost-type Pokémon!" when it starts, "The Wither Storm has died
+    down!" when it ends.'
+  designer: Arvind
