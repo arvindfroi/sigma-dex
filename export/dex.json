@@ -45172,20 +45172,16 @@
         "claude_fill": true,
         "filled_by_claude": [
           "description",
-          "body shape",
-          "movement",
           "body color",
           "footprint"
         ],
         "claude_sure": {
           "description": 70,
-          "body shape": 80,
-          "movement": 80,
           "body color": 90,
           "footprint": 60
         },
-        "body_shape": "an upright body on two legs with a tail",
-        "movement": "It walks upright on two legs.",
+        "body_shape": "a quadruped body",
+        "movement": "It walks on four legs.",
         "look": "A More human lucario"
       },
       "assets": {

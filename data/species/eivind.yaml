@@ -98,15 +98,13 @@ design:
   wishes: "Quick and tanky, but also fragile. Only physical moves, except elemental punches and kicks"
   claude_fill: true      # true = Claude may fill in what is missing
   # fields Claude filled in (people can change them)
-  filled_by_claude: [description, body shape, movement, body color, footprint]
+  filled_by_claude: [description, body color, footprint]
   claude_sure:             # how sure Claude is about each field it filled in, 0-100 (docs/DEX_DATA.md#letting-claude-fill-in-a-pokemon)
     description: 70
-    body shape: 80
-    movement: 80
     body color: 90
     footprint: 60
-  body_shape: an upright body on two legs with a tail
-  movement: It walks upright on two legs.
+  body_shape: a quadruped body # for the sprite studio, e.g. a quadruped body (docs/ART.md#the-sprite-studio)
+  movement: It walks on four legs. # e.g. It walks on four legs. / It floats in the air.
   look: A More human lucario # what it looks like, a few plain sentences: It is a ...
 
 # --- Assets (paths inside this repo, leave empty until the file exists) ---
