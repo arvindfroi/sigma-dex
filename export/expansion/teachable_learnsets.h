@@ -6668,11 +6668,6 @@ static const u16 sBigMusiTeachableLearnset[] = {
     MOVE_UNAVAILABLE,
 };
 
-static const u16 sClutTeachableLearnset[] = {
-    MOVE_REST,
-    MOVE_UNAVAILABLE,
-};
-
 static const u16 sSantrockTeachableLearnset[] = {
     MOVE_ROAR,
     MOVE_TOXIC,

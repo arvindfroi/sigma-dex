@@ -47788,9 +47788,9 @@
       "weight_kg": 4,
       "body_color": "brown",
       "abilities": {
-        "primary": "Imposter",
+        "primary": "Super Simple",
         "secondary": null,
-        "hidden": "Super Simple"
+        "hidden": null
       },
       "base_stats": {
         "hp": 50,
@@ -47831,6 +47831,14 @@
           {
             "level": 1,
             "move": "Tearful Look"
+          },
+          {
+            "level": 1,
+            "move": "Skill Swap"
+          },
+          {
+            "level": 1,
+            "move": "Entrainment"
           },
           {
             "level": 3,
@@ -47889,8 +47897,16 @@
             "move": "Sandstorm"
           },
           {
+            "level": 40,
+            "move": "Acupressure"
+          },
+          {
             "level": 45,
             "move": "Earth Power"
+          },
+          {
+            "level": 50,
+            "move": "No Retreat"
           }
         ],
         "tm_hm": [

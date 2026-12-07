@@ -17,9 +17,9 @@ body_color: brown        # red blue yellow green black brown purple gray white p
 
 # --- Battle data ---
 abilities:
-  primary: Imposter
+  primary: Super Simple
   secondary:             # optional
-  hidden: Super Simple   # optional
+  hidden:                # optional
 
 base_stats:              # each 1-255
   hp: 50
@@ -69,6 +69,8 @@ learnset:
     - {level: 1, move: Sand Attack}
     - {level: 1, move: Smog}
     - {level: 1, move: Tearful Look}
+    - {level: 1, move: Skill Swap}
+    - {level: 1, move: Entrainment}
     - {level: 3, move: Mud-Slap}
     - {level: 4, move: Tackle}
     - {level: 5, move: Lick}
@@ -83,7 +85,9 @@ learnset:
     - {level: 30, move: Stealth Rock}
     - {level: 31, move: Sludge Wave}
     - {level: 34, move: Sandstorm}
+    - {level: 40, move: Acupressure}
     - {level: 45, move: Earth Power}
+    - {level: 50, move: No Retreat}
   tm_hm: [Rest]          # e.g. [Cut, Solar Beam] - only the game's TMs and HMs
   tutor: []              # moves a move tutor can teach it
   egg: []                # only needed for the first stage of an evolution line
