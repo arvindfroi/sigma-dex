@@ -49042,6 +49042,18 @@
           "name": "stance change defence",
           "changes": "battle",
           "how": "Gravideity's normal form is offence: it starts every battle in offence (unlike Aegislash, which starts in its shield form), and with Spinner it stays in offence the whole battle. With Stance Change it switches like Aegislash: King's Shield turns it into this defence form, an attacking move turns it back. Its icon and walking sprite are drawn from this defence form.",
+          "abilities": {
+            "primary": "Spinner",
+            "hidden": "Stance Change"
+          },
+          "base_stats": {
+            "hp": 145,
+            "attack": 50,
+            "defense": 140,
+            "sp_attack": 50,
+            "sp_defense": 90,
+            "speed": 105
+          },
           "sid": "gravideity-form-stance-change-defence"
         }
       ],
