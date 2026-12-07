@@ -3,7 +3,7 @@ dex: 170
 name: Eivind
 
 credits:
-  designer: Eiv og Chat  # who came up with it (Discord name)
+  designer: Eiv          # who came up with it (Discord name)
   artist: Eiv            # who drew the concept art
 
 types: [Normal, Fighting] # 1 or 2 types, e.g. [Grass, Steel]
