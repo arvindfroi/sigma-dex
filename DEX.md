@@ -57,7 +57,7 @@ What is still missing for each one: [TODO.md](TODO.md)
 | 46 | [Chillalit](data/species/chillalit.yaml) | Fire / Water | Swift Swim, Solar Power, Battle Bond (H) | 495 |  | 83% |
 | 47 | [Zapana](data/species/zapana.yaml) | Water / Electric | Swift Swim, Static, Eelevate (H) | 287 | Ampeel (Lv 25) | 83% |
 | 48 | [Ampeel](data/species/ampeel.yaml) | Water / Electric | Swift Swim, Static, Eelevate (H) | 487 |  | 83% |
-| 49 | [Tomaternader](data/species/tomaterdander.yaml) | Poison / Grass | Pickle Armor, Chlorophyll, Defiant (H) | 350 | Crappy Meal (Other: Link found from the group's cards, art and names on 8 Nov 2026; how it evolves is not decided yet.) | 79% |
+| 49 | [Tomaternader](data/species/tomaterdander.yaml) | Poison / Grass | Pickle Armor, Chlorophyll, Defiant (H) | 350 | Crappy Meal (Lv 33) | 79% |
 | 50 | [Crappy Meal](data/species/crappy-meal.yaml) | Poison / Grass | Pickle Armor, Poison Point, Toxic Chain (H) | 500 |  | 83% |
 | 51 | [Beatld](data/species/beatld.yaml) | Bug / Psychic | Curious Medicine, Tangled Feet, Psychic Surge (H) | 420 |  | 83% |
 | 52 | [Fleuroom](data/species/fleuroom.yaml) | Grass / Fairy | Effect Spore, Aroma Veil, Magic Bounce (H) | 295 | Sporeshade (Shiny Stone) | 83% |
@@ -182,8 +182,8 @@ What is still missing for each one: [TODO.md](TODO.md)
 | 171 | [Eivind](data/species/eivind.yaml) | Normal / Fighting | Ball Knowledge | 470 |  | 66% |
 | 172 | [Subwooca](data/species/subwocada.yaml) | Bug / Electric | Swarm, Subwoofer, Compound Eyes (H) | 320 | Cicadj (Lv 28) | 76% |
 | 173 | [Cicadj](data/species/cicadj.yaml) | Bug / Electric | Swarm, Subwoofer, Compound Eyes (H) | 475 |  | 17% |
-| 174 | [Ibur](data/species/ibur.yaml) | Ice | Snow Cloak |  |  | 38% |
-| 175 | [Tbur](data/species/tbur.yaml) | Ice | Snow Cloak |  |  | 38% |
+| 174 | [Ibur](data/species/ibur.yaml) | Ice | Snow Cloak |  | Tbur (Lv 24) | 38% |
+| 175 | [Tbur](data/species/tbur.yaml) | Ice | Snow Cloak |  | Nebur (Lv 47) | 38% |
 | 176 | [Nebur](data/species/nebur.yaml) | Ice / Electric | As One |  |  | 38% |
 | 177 | [Rhamp](data/species/rhamp.yaml) | Psychic / Rock |  | 515 |  | 72% |
 | 178 | [Minant](data/species/minant.yaml) | Bug / Ground |  |  |  | 10% |

@@ -13120,8 +13120,8 @@
       "evolutions": [
         {
           "into": "crappy-meal",
-          "method": "other",
-          "note": "Link found from the group's cards, art and names on 8 Nov 2026; how it evolves is not decided yet."
+          "method": "level",
+          "level": 33
         }
       ],
       "forms": [],
@@ -45576,7 +45576,13 @@
         "common": null,
         "rare": null
       },
-      "evolutions": [],
+      "evolutions": [
+        {
+          "into": "tbur",
+          "method": "level",
+          "level": 24
+        }
+      ],
       "forms": [],
       "learnset": {
         "level_up": [],
@@ -45674,7 +45680,13 @@
         "common": null,
         "rare": null
       },
-      "evolutions": [],
+      "evolutions": [
+        {
+          "into": "nebur",
+          "method": "level",
+          "level": 47
+        }
+      ],
       "forms": [],
       "learnset": {
         "level_up": [],
