@@ -108,16 +108,17 @@ learnset:
     - {level: 75, move: Double-Edge}
   # e.g. [Cut, Solar Beam] - only the game's TMs and HMs
   tm_hm: [Dragon Claw, Roar, Toxic, Hidden Power, Sunny Day, Taunt, Hyper Beam,
-          Light Screen, Protect, Rain Dance, Frustration, Iron Tail, Earthquake, Return,
-          Dig, Brick Break, Double Team, Flamethrower, Fire Blast, Rock Tomb, Aerial Ace,
-          Facade, Secret Power, Rest, Attract, Thief, Steel Wing, Roost, Endure,
-          Dragon Pulse, Silver Wind, Shadow Claw, Giga Impact, Stone Edge, Swords Dance,
-          Captivate, Rock Slide, X-Scissor, Sleep Talk, Natural Gift, Poison Jab, Swagger,
-          U-turn, Substitute, Struggle Bug, Bulldoze, Lunge, Brutal Swing, Dual Wingbeat,
-          Cut, Fly, Strength, Rock Smash]
+          Light Screen, Protect, Rain Dance, Giga Drain, Safeguard, Frustration, Solar Beam,
+          Iron Tail, Earthquake, Return, Dig, Brick Break, Double Team, Flamethrower,
+          Fire Blast, Rock Tomb, Aerial Ace, Facade, Secret Power, Rest, Attract, Thief,
+          Steel Wing, Snatch, Roost, Endure, Dragon Pulse, Silver Wind, Shadow Claw,
+          Giga Impact, Stone Edge, Swords Dance, Captivate, Rock Slide, X-Scissor,
+          Sleep Talk, Natural Gift, Poison Jab, Grass Knot, Swagger, U-turn, Substitute,
+          Struggle Bug, Bulldoze, Electroweb, Lunge, Smart Strike, Brutal Swing,
+          Psychic Fangs, Dual Wingbeat, Cut, Fly, Strength, Rock Smash]
   # moves a move tutor can teach it
   tutor: [Air Slash, Body Slam, Bug Bite, Draco Meteor, Dragon Dance, Fire Fang, Iron Head,
-          Outrage, Thunder Fang, Zen Headbutt, Leech Life, Tailwind, Leech Life, Tailwind,
+          Outrage, Thunder Fang, Zen Headbutt, Leech Life, Tailwind, Leech Life,
           Earth Power]
   egg: []                # only needed for the first stage of an evolution line
 
