@@ -53720,7 +53720,8 @@
           },
           "look": "Withstar awakened as the Wither Storm: a big dark grey-blue body with three skull heads with glowing white eyes, ringed by many curved grey claws, and a large glowing white-lavender star crystal (the beacon) in its chest that shoots a cyan beam of light up and to the left.",
           "notes": "The look text follows Arvind's artwork (7 Dec 2026).",
-          "sid": "withstar-form-wither-storm"
+          "sid": "withstar-form-wither-storm",
+          "anim_from": "Suicune"
         }
       ],
       "learnset": {
