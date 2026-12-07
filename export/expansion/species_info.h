@@ -7119,6 +7119,57 @@
         FOOTPRINT(QuestionMark)
     },
 
+    [SPECIES_CLUT] =
+    {
+        .baseHP = 5,
+        .baseAttack = 1,
+        .baseDefense = 2,
+        .baseSpeed = 1,
+        .baseSpAttack = 100,
+        .baseSpDefense = 100,
+        .types = MON_TYPES(TYPE_GROUND, TYPE_POISON),
+        .catchRate = 255,
+        .expYield = 5,
+        .evYield_HP = 1,
+        .evYield_Defense = 1,
+        .genderRatio = PERCENT_FEMALE(12.5),
+        .eggCycles = 20,
+        .friendship = 10,
+        .growthRate = GROWTH_SLOW,
+        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_NO_EGGS_DISCOVERED),
+        .abilities = { ABILITY_WATER_COMPACTION, ABILITY_NONE, ABILITY_NONE },
+        .bodyColor = BODY_COLOR_BROWN,
+        .speciesName = _("Clut"),
+        .cryId = CRY_NONE,
+        .natDexNum = NATIONAL_DEX_CLUT,
+        .categoryName = _("Mud"),
+        .height = 2,
+        .weight = 40,
+        .description = COMPOUND_STRING(
+            "Wierd conscious ball of mud. Ultimately\n"
+            "useless and smells odd. But something\n"
+            "seems off about it..."),
+        .pokemonScale = 256,
+        .pokemonOffset = 0,
+        .trainerScale = 256,
+        .trainerOffset = 0,
+        .frontPic = gMonFrontPic_CircledQuestionMark,
+        .frontPicSize = MON_COORDS_SIZE(64, 64),
+        .frontPicYOffset = 0,
+        .frontAnimFrames = sAnims_SingleFramePlaceHolder,
+        .backPic = gMonBackPic_CircledQuestionMark,
+        .backPicSize = MON_COORDS_SIZE(64, 64),
+        .backPicYOffset = 7,
+        .backAnimId = BACK_ANIM_NONE,
+        .palette = gMonPalette_CircledQuestionMark,
+        .shinyPalette = gMonShinyPalette_CircledQuestionMark,
+        .iconSprite = gMonIcon_QuestionMark,
+        .iconPalIndex = 0,
+        .levelUpLearnset = sClutLevelUpLearnset,
+        .teachableLearnset = sClutTeachableLearnset,
+        FOOTPRINT(QuestionMark)
+    },
+
     [SPECIES_SANTROCK] =
     {
         .baseHP = 45,

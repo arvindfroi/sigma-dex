@@ -47788,9 +47788,9 @@
       "weight_kg": 4,
       "body_color": "brown",
       "abilities": {
-        "primary": "Roll",
-        "secondary": "Lick",
-        "hidden": "Herald of the Apocalypse"
+        "primary": "Water Compaction",
+        "secondary": null,
+        "hidden": "super simple"
       },
       "base_stats": {
         "hp": 5,
