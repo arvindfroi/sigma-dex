@@ -51803,7 +51803,16 @@
       "evolutions": [],
       "forms": [],
       "learnset": {
-        "level_up": [],
+        "level_up": [
+          {
+            "level": 1,
+            "move": "Hades Gate"
+          },
+          {
+            "level": 1,
+            "move": "Hades Drive"
+          }
+        ],
         "tm_hm": [],
         "tutor": [],
         "egg": []

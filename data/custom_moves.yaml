@@ -73,6 +73,31 @@ moves:
   effect: A desperate last-ditch shot. Always lands a critical hit, but only usable once per battle and
     only when the user is at 50% HP or less.
   designer: Emil
+- id: hades-gate
+  name: Hades Gate
+  type: Fire
+  category: status
+  accuracy: 80
+  pp: 5
+  target: one opponent
+  effect: 'Effects
+
+    Hades gate puts the target(s) to sleep. It can only be used by Helldes.
+
+
+    It targets all adjacent opponents i.e. the opposing Pokémon in a single battle, both opponents in
+    a double battle, three opponents if in the center of a triple battle, or two opponents if situated
+    at the side in a triple battle. Each target is counted as a separate attack so it may succeed for
+    all, any or none of the targets.
+
+
+    Sleeping Pokémon cannot move (with some exceptions such as Snore). Sleep lasts for 1-3 turns.
+
+
+    Pokémon with the abilities Insomnia or Vital Spirit, or those behind a Substitute cannot be put to
+    sleep.'
+  similar_to: Dark Void
+  designer: Arvind
 - id: heat-laser-gaze
   name: Heat Laser Gaze
   type: Steel
