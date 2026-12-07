@@ -48986,8 +48986,7 @@
       "base_friendship": 35,
       "gender": "genderless",
       "egg_groups": [
-        "mineral",
-        "undiscovered"
+        "mineral"
       ],
       "egg_cycles": 40,
       "held_items": {
@@ -49183,7 +49182,8 @@
           "base friendship": 55,
           "egg cycles": 90,
           "evolutions": 70,
-          "footprint": 60
+          "footprint": 60,
+          "egg groups": 85
         },
         "body_shape": "a head and legs",
         "movement": "It walks on four legs.",
@@ -49248,8 +49248,7 @@
       "base_friendship": 35,
       "gender": "genderless",
       "egg_groups": [
-        "mineral",
-        "undiscovered"
+        "mineral"
       ],
       "egg_cycles": 40,
       "held_items": {
@@ -49520,8 +49519,7 @@
       "base_friendship": 70,
       "gender": "genderless",
       "egg_groups": [
-        "mineral",
-        "undiscovered"
+        "mineral"
       ],
       "egg_cycles": 40,
       "held_items": {
@@ -49763,7 +49761,8 @@
           "growth rate": 90,
           "base friendship": 90,
           "egg cycles": 90,
-          "footprint": 60
+          "footprint": 60,
+          "egg groups": 85
         },
         "body_shape": "an upright body on two legs with a tail",
         "movement": "It walks on four legs.",
@@ -50361,15 +50360,15 @@
         "sp_attack": 1,
         "speed": 1
       },
-      "catch_rate": 45,
-      "base_exp": 152,
-      "growth_rate": "medium_fast",
-      "base_friendship": 70,
-      "gender": 50,
+      "catch_rate": 3,
+      "base_exp": 300,
+      "growth_rate": "slow",
+      "base_friendship": 0,
+      "gender": "genderless",
       "egg_groups": [
-        "field"
+        "undiscovered"
       ],
-      "egg_cycles": 20,
+      "egg_cycles": 120,
       "held_items": {
         "common": null,
         "rare": null
@@ -50551,13 +50550,13 @@
           "tutor moves": 47,
           "egg moves": 47,
           "body color": 80,
-          "catch rate": 60,
-          "base exp": 85,
-          "growth rate": 57,
+          "catch rate": 90,
+          "base exp": 90,
+          "growth rate": 90,
           "base friendship": 90,
-          "gender": 72,
-          "egg groups": 53,
-          "egg cycles": 65,
+          "gender": 90,
+          "egg groups": 90,
+          "egg cycles": 90,
           "height": 45,
           "weight": 45,
           "category": 70,

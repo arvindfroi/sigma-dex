@@ -41,7 +41,7 @@ base_friendship: 35      # 70 is the standard value
 
 # --- Breeding ---
 gender: genderless       # percent male: 0, 12.5, 25, 50, 75, 87.5, 100 - or genderless
-egg_groups: [mineral, undiscovered] # 1 or 2, e.g. [field, grass]
+egg_groups: [mineral]    # 1 or 2, e.g. [field, grass]
 egg_cycles: 40           # hatch time, 20 is typical
 
 held_items:              # items wild ones can hold (optional)
@@ -128,6 +128,7 @@ design:
     egg cycles: 90
     evolutions: 70
     footprint: 60
+    egg groups: 85
   body_shape: a head and legs # for the sprite studio, e.g. a quadruped body (docs/ART.md#the-sprite-studio)
   movement: It walks on four legs. # e.g. It walks on four legs. / It floats in the air.
   look: "Santrock is a small, sand-colored lion cub with bright eyes and a spiky red-orange mane. A single rounded rock covers each shoulder, and its long, slender tail ends in a lively flame. It has large paws and small, pointed fangs."

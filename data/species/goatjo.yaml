@@ -34,15 +34,15 @@ base_stats:              # each 1-255
   speed: 105
 
 ev_yield: {attack: 1, sp_attack: 1, speed: 1}
-catch_rate: 45           # 3 (legendary) to 255 (very easy)
-base_exp: 152            # exp yield when defeated, e.g. 64
-growth_rate: medium_fast # erratic fast medium_fast medium_slow slow fluctuating
-base_friendship: 70      # 70 is the standard value
+catch_rate: 3            # 3 (legendary) to 255 (very easy)
+base_exp: 300            # exp yield when defeated, e.g. 64
+growth_rate: slow        # erratic fast medium_fast medium_slow slow fluctuating
+base_friendship: 0       # 70 is the standard value
 
 # --- Breeding ---
-gender: 50               # percent male: 0, 12.5, 25, 50, 75, 87.5, 100 - or genderless
-egg_groups: [field]      # 1 or 2, e.g. [field, grass]
-egg_cycles: 20           # hatch time, 20 is typical
+gender: genderless       # percent male: 0, 12.5, 25, 50, 75, 87.5, 100 - or genderless
+egg_groups: [undiscovered] # 1 or 2, e.g. [field, grass]
+egg_cycles: 120          # hatch time, 20 is typical
 
 held_items:              # items wild ones can hold (optional)
   common:
@@ -126,13 +126,13 @@ design:
     tutor moves: 47
     egg moves: 47
     body color: 80
-    catch rate: 60
-    base exp: 85
-    growth rate: 57
+    catch rate: 90
+    base exp: 90
+    growth rate: 90
     base friendship: 90
-    gender: 72
-    egg groups: 53
-    egg cycles: 65
+    gender: 90
+    egg groups: 90
+    egg cycles: 90
     height: 45
     weight: 45
     category: 70
