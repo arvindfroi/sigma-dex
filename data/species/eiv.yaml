@@ -21,19 +21,19 @@ body_color: brown        # red blue yellow green black brown purple gray white p
 
 # --- Battle data ---
 abilities:
-  primary: Skill Link
+  primary: Ball Fetch
   secondary:             # optional
-  hidden:                # optional
+  hidden: Skill Link     # optional
 
 base_stats:              # each 1-255
-  hp: 67
-  attack: 80
+  hp: 48
+  attack: 70
   defense: 47
-  sp_attack: 50
-  sp_defense: 53
-  speed: 68
+  sp_attack: 60
+  sp_defense: 48
+  speed: 67
 
-ev_yield:                # EVs given when defeated, 1-3 points total, e.g. {speed: 1}
+ev_yield: {attack: 1}    # EVs given when defeated, 1-3 points total, e.g. {speed: 1}
 catch_rate:              # 3 (legendary) to 255 (very easy)
 base_exp:                # exp yield when defeated, e.g. 64
 growth_rate:             # erratic fast medium_fast medium_slow slow fluctuating

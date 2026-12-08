@@ -6550,11 +6550,11 @@
 
     [SPECIES_STEINAR] =
     {
-        .baseHP = 90,
+        .baseHP = 80,
         .baseAttack = 80,
-        .baseDefense = 100,
+        .baseDefense = 90,
         .baseSpeed = 30,
-        .baseSpAttack = 50,
+        .baseSpAttack = 70,
         .baseSpDefense = 70,
         .types = MON_TYPES(TYPE_ROCK, TYPE_POISON),
         .catchRate = 60,
@@ -6654,12 +6654,12 @@
 
     [SPECIES_FLEINAR] =
     {
-        .baseHP = 90,
-        .baseAttack = 50,
+        .baseHP = 80,
+        .baseAttack = 70,
         .baseDefense = 70,
         .baseSpeed = 30,
         .baseSpAttack = 80,
-        .baseSpDefense = 100,
+        .baseSpDefense = 90,
         .types = MON_TYPES(TYPE_POISON, TYPE_PSYCHIC),
         .catchRate = 60,
         .expYield = 147,

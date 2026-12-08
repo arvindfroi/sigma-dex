@@ -42542,10 +42542,10 @@
         "hidden": "Simple"
       },
       "base_stats": {
-        "hp": 90,
+        "hp": 80,
         "attack": 80,
-        "defense": 100,
-        "sp_attack": 50,
+        "defense": 90,
+        "sp_attack": 70,
         "sp_defense": 70,
         "speed": 30
       },
@@ -43021,11 +43021,11 @@
         "hidden": "Contrary"
       },
       "base_stats": {
-        "hp": 90,
-        "attack": 50,
+        "hp": 80,
+        "attack": 70,
         "defense": 70,
         "sp_attack": 80,
-        "sp_defense": 100,
+        "sp_defense": 90,
         "speed": 30
       },
       "ev_yield": {
@@ -44956,19 +44956,21 @@
       "weight_kg": 25,
       "body_color": "brown",
       "abilities": {
-        "primary": "Skill Link",
+        "primary": "Ball Fetch",
         "secondary": null,
-        "hidden": null
+        "hidden": "Skill Link"
       },
       "base_stats": {
-        "hp": 67,
-        "attack": 80,
+        "hp": 48,
+        "attack": 70,
         "defense": 47,
-        "sp_attack": 50,
-        "sp_defense": 53,
-        "speed": 68
+        "sp_attack": 60,
+        "sp_defense": 48,
+        "speed": 67
       },
-      "ev_yield": null,
+      "ev_yield": {
+        "attack": 1
+      },
       "catch_rate": null,
       "base_exp": null,
       "growth_rate": null,
@@ -45062,17 +45064,19 @@
       "abilities": {
         "primary": "Ball Knowledge",
         "secondary": null,
-        "hidden": null
+        "hidden": "Skill Link"
       },
       "base_stats": {
-        "hp": 68,
-        "attack": 100,
-        "defense": 66,
-        "sp_attack": 100,
-        "sp_defense": 60,
-        "speed": 96
+        "hp": 67,
+        "attack": 105,
+        "defense": 67,
+        "sp_attack": 90,
+        "sp_defense": 61,
+        "speed": 100
       },
-      "ev_yield": null,
+      "ev_yield": {
+        "attack": 2
+      },
       "catch_rate": 55,
       "base_exp": null,
       "growth_rate": "medium_fast",

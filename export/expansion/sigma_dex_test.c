@@ -3536,11 +3536,11 @@ SINGLE_BATTLE_TEST("Sigma dex: Dinoactyl can use its first move in battle")
 TEST("Sigma dex: Steinar has the data from its species file")
 {
     const struct SpeciesInfo *info = &gSpeciesInfo[SPECIES_STEINAR];
-    EXPECT_EQ(info->baseHP, 90);
+    EXPECT_EQ(info->baseHP, 80);
     EXPECT_EQ(info->baseAttack, 80);
-    EXPECT_EQ(info->baseDefense, 100);
+    EXPECT_EQ(info->baseDefense, 90);
     EXPECT_EQ(info->baseSpeed, 30);
-    EXPECT_EQ(info->baseSpAttack, 50);
+    EXPECT_EQ(info->baseSpAttack, 70);
     EXPECT_EQ(info->baseSpDefense, 70);
     EXPECT_EQ(info->types[0], TYPE_ROCK);
     EXPECT_EQ(info->types[1], TYPE_POISON);
@@ -3592,12 +3592,12 @@ SINGLE_BATTLE_TEST("Sigma dex: Steinarur can use its first move in battle")
 TEST("Sigma dex: Fleinar has the data from its species file")
 {
     const struct SpeciesInfo *info = &gSpeciesInfo[SPECIES_FLEINAR];
-    EXPECT_EQ(info->baseHP, 90);
-    EXPECT_EQ(info->baseAttack, 50);
+    EXPECT_EQ(info->baseHP, 80);
+    EXPECT_EQ(info->baseAttack, 70);
     EXPECT_EQ(info->baseDefense, 70);
     EXPECT_EQ(info->baseSpeed, 30);
     EXPECT_EQ(info->baseSpAttack, 80);
-    EXPECT_EQ(info->baseSpDefense, 100);
+    EXPECT_EQ(info->baseSpDefense, 90);
     EXPECT_EQ(info->types[0], TYPE_POISON);
     EXPECT_EQ(info->types[1], TYPE_PSYCHIC);
     EXPECT_EQ(info->abilities[0], ABILITY_CURIOUS_MEDICINE);
