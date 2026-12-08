@@ -45,7 +45,7 @@ A Pokemon is exported once it has base stats, a valid type, an ability and a lev
 - **Eivfield** needs: an ability that exists in the game
 - **Cicadj** needs: a level-up move that exists in the game
 - **Ibur** needs: base stats, a level-up move that exists in the game
-- **Tbur** needs: base stats, a level-up move that exists in the game
+- **Tbur** needs: a level-up move that exists in the game
 - **Nebur** needs: an ability that exists in the game, a level-up move that exists in the game
 - **Rhamp** needs: an ability that exists in the game
 - **Minant** needs: base stats, an ability that exists in the game, a level-up move that exists in the game

@@ -45669,12 +45669,12 @@
         "hidden": null
       },
       "base_stats": {
-        "hp": null,
-        "attack": null,
-        "defense": null,
-        "sp_attack": null,
-        "sp_defense": null,
-        "speed": null
+        "hp": 50,
+        "attack": 48,
+        "defense": 59,
+        "sp_attack": 75,
+        "sp_defense": 72,
+        "speed": 44
       },
       "ev_yield": null,
       "catch_rate": null,
@@ -45808,11 +45808,11 @@
           },
           "base_stats": {
             "hp": 67,
-            "attack": 58,
+            "attack": 63,
             "defense": 62,
-            "sp_attack": 75,
+            "sp_attack": 80,
             "sp_defense": 68,
-            "speed": 70
+            "speed": 85
           },
           "look": "A muscled Snowman with a hat and a blue scarf standing on skis",
           "body_shape": "a head and a base",
