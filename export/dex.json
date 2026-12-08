@@ -31952,11 +31952,7 @@
           "Uproar"
         ]
       },
-      "encounters": [
-        {
-          "location": "In the slums"
-        }
-      ],
+      "encounters": [],
       "design": {
         "concept": "A curious one-eyed creature in a beret with long black claws.",
         "name_origin": null,
@@ -47985,13 +47981,7 @@
         "tutor": [],
         "egg": []
       },
-      "encounters": [
-        {
-          "location": "Swamp",
-          "method": "Sits places",
-          "levels": 1
-        }
-      ],
+      "encounters": [],
       "design": {
         "concept": "Brown mud ball, looks wierd and helpless",
         "name_origin": null,

@@ -94,9 +94,7 @@ learnset:
   egg: []                # only needed for the first stage of an evolution line
 
 # --- Where it is found ---
-# e.g. [{location: Route 1, method: grass, levels: 2-4, rate: 20}]
-encounters:
-  - {location: Swamp, method: Sits places, levels: 1}
+encounters: []           # e.g. [{location: Route 1, method: grass, levels: 2-4, rate: 20}]
 
 # --- Design ---
 design:

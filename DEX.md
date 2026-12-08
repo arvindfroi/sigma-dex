@@ -127,7 +127,7 @@ What is still missing for each one: [TODO.md](TODO.md)
 | 116 | [Zapitera](data/species/zapitera.yaml) | Steel / Electric | Levitate, Magnet Pull, Stalwart (H) | 480 |  | 83% |
 | 117 | [Viridub](data/species/viridub.yaml) | Grass | Leaf Mane, Grass Pelt, Chlorophyll (H) | 369 | Viridub Utvikling (Leaf Stone) | 83% |
 | 118 | [Viridub Utvikling](data/species/viridub-utvikling.yaml) | Grass | Leaf Mane, Grass Pelt, Chlorophyll (H) | 510 |  | 59% |
-| 119 | [Shadeem](data/species/shadeem.yaml) | Dark | Illusion | 330 | Shadrove (Dusk Stone) | 86% |
+| 119 | [Shadeem](data/species/shadeem.yaml) | Dark | Illusion | 330 | Shadrove (Dusk Stone) | 83% |
 | 120 | [Shadrove](data/species/shadrove.yaml) | Dark | Illusion | 510 |  | 83% |
 | 121 | [Autuman](data/species/autuman.yaml) | Grass / Fighting | Justified, Guts, Wind Rider (H) | 500 |  | 79% |
 | 122 | [Bugmight](data/species/bugmight.yaml) | Bug / Fighting | Justified, Guts, Tinted Lens (H) | 500 |  | 79% |
@@ -193,7 +193,7 @@ What is still missing for each one: [TODO.md](TODO.md)
 | 182 | [Turtling](data/species/ghurtling.yaml) | Normal / Poison | Egg Armor, Run Away (H) | 245 | Ghurtle (Lv 30), Ghortoise (Lv 30) | 79% |
 | 183 | [Ghurtle](data/species/ghurtle.yaml) | Ghost / Poison | Anger Shell, Dry Skin (H) | 480 |  | 72% |
 | 184 | [Ghortoise](data/species/ghortoise.yaml) | Ghost / Poison | Anger Shell, Sand Rush (H) | 480 |  | 72% |
-| 185 | [Clut](data/species/clut.yaml) | Ground / Poison | Super Simple | 220 |  | 79% |
+| 185 | [Clut](data/species/clut.yaml) | Ground / Poison | Super Simple | 220 |  | 76% |
 | 186 | *open slot* | | | | | |
 | 187 | *open slot* | | | | | |
 | 188 | *open slot* | | | | | |

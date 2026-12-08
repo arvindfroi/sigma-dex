@@ -122,6 +122,9 @@ abilities:
   description: Heal 1/4 of its max HP when hit by Ice moves; Ice immunity.
   effect: This Pokemon heals 1/4 of its max HP when hit by Ice-type moves; Ice immunity.
   designer: Emil
+- id: gamble
+  name: Gamble
+  effect: Turn order of all pokemon are randomized (this includes priority)
 - id: heat-vocoder
   name: Heat Vocoder
   description: Sound based moves become Fire-Type
@@ -281,6 +284,11 @@ abilities:
     moves that can be used during sleep, such as Sleep Talk and Snore, or if the Pokémon is put to sleep
     by Rest, which guarantees a short nap.
   designer: Emil
+- id: smoked-up
+  name: Smoked Up
+  effect: Pokemon faints after 3 turns.
+  notes: this is meant to be a bad ability. since the theme of these smoking pokemon are to be a huge
+    threat, but only for a fixed period of time.
 - id: spinner
   name: Spinner
   description: Boosts the power of Spinning moves
