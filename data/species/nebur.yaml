@@ -21,7 +21,7 @@ body_color: yellow       # red blue yellow green black brown purple gray white p
 
 # --- Battle data ---
 abilities:
-  primary: As One
+  primary: "As One (Zapitera)"
   secondary:             # optional
   hidden:                # optional
 

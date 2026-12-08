@@ -7,6 +7,9 @@ abilities:
   description: Boosts Ice-type moves in rain and Water-type moves in Snowscape.
   effect: Boosts this Pokémons Ice-type moves by 1.5x in rain and Water-type moves by 1.5x in Snowscape.
   designer: Emil
+- id: as-one-zapitera
+  name: As One (Zapitera)
+  effect: Combines Sheer Force and Levitate
 - id: aurora-dancer
   name: Aurora Dancer
   description: Ice-type moves raises the user’s Speed. Ice immunity. Levitating
