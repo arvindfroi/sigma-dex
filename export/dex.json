@@ -45778,12 +45778,12 @@
         "hidden": null
       },
       "base_stats": {
-        "hp": null,
-        "attack": null,
-        "defense": null,
-        "sp_attack": null,
-        "sp_defense": null,
-        "speed": null
+        "hp": 67,
+        "attack": 93,
+        "defense": 82,
+        "sp_attack": 120,
+        "sp_defense": 88,
+        "speed": 130
       },
       "ev_yield": null,
       "catch_rate": null,
@@ -45803,6 +45803,17 @@
           "name": "Unfused",
           "changes": "battle",
           "how": "this is the base form",
+          "abilities": {
+            "primary": "Sheer Force"
+          },
+          "base_stats": {
+            "hp": 67,
+            "attack": 70,
+            "defense": 62,
+            "sp_attack": 70,
+            "sp_defense": 68,
+            "speed": 80
+          },
           "look": "A muscled Snowman with a hat and a blue scarf standing on skis",
           "body_shape": "a head and a base",
           "movement": "It slithers along the ground.",
