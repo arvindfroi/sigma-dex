@@ -25,11 +25,11 @@ abilities:
   hidden: Soundproof     # optional
 
 base_stats:              # each 1-255
-  hp: 120
+  hp: 115
   attack: 125
-  defense: 97
+  defense: 95
   sp_attack: 50
-  sp_defense: 118
+  sp_defense: 125
   speed: 35
 
 ev_yield: {hp: 1, attack: 1, sp_defense: 1}

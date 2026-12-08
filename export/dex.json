@@ -28817,11 +28817,11 @@
         "hidden": "Soundproof"
       },
       "base_stats": {
-        "hp": 120,
+        "hp": 115,
         "attack": 125,
-        "defense": 97,
+        "defense": 95,
         "sp_attack": 50,
-        "sp_defense": 118,
+        "sp_defense": 125,
         "speed": 35
       },
       "ev_yield": {

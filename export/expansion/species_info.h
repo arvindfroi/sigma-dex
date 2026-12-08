@@ -4157,12 +4157,12 @@
 
     [SPECIES_BIG_MUSI] =
     {
-        .baseHP = 120,
+        .baseHP = 115,
         .baseAttack = 125,
-        .baseDefense = 97,
+        .baseDefense = 95,
         .baseSpeed = 35,
         .baseSpAttack = 50,
-        .baseSpDefense = 118,
+        .baseSpDefense = 125,
         .types = MON_TYPES(TYPE_FIGHTING),
         .catchRate = 45,
         .expYield = 245,
