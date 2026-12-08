@@ -12878,5 +12878,33 @@
     "file": "assets/concept-art/eivind/7618.png",
     "caption": "[ds-back2] sprite #1380",
     "editor": "Arvind"
+  },
+  {
+    "id": 7619,
+    "species": "obsidog-utvikling",
+    "file": "assets/concept-art/obsidog-utvikling/7619.png",
+    "caption": "[ds-front] sprite #1381",
+    "editor": "Casper"
+  },
+  {
+    "id": 7620,
+    "species": "obsidog-utvikling",
+    "file": "assets/concept-art/obsidog-utvikling/7620.png",
+    "caption": "[ds-back] sprite #1381",
+    "editor": "Casper"
+  },
+  {
+    "id": 7621,
+    "species": "obsidog-utvikling",
+    "file": "assets/concept-art/obsidog-utvikling/7621.png",
+    "caption": "[ds-icon] sprite #1381",
+    "editor": "Casper"
+  },
+  {
+    "id": 7622,
+    "species": "obsidog-utvikling",
+    "file": "assets/concept-art/obsidog-utvikling/7622.png",
+    "caption": "[ds-follower] sprite #1381",
+    "editor": "Casper"
   }
 ]
