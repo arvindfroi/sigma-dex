@@ -45065,12 +45065,12 @@
         "hidden": null
       },
       "base_stats": {
-        "hp": 80,
-        "attack": 113,
-        "defense": 67,
-        "sp_attack": 80,
-        "sp_defense": 50,
-        "speed": 80
+        "hp": 68,
+        "attack": 100,
+        "defense": 66,
+        "sp_attack": 100,
+        "sp_defense": 60,
+        "speed": 96
       },
       "ev_yield": null,
       "catch_rate": 55,
@@ -45125,6 +45125,10 @@
           {
             "level": 36,
             "move": "Weather Ball"
+          },
+          {
+            "level": 40,
+            "move": "Focus Energy"
           }
         ],
         "tm_hm": [
@@ -47950,6 +47954,10 @@
           {
             "level": 50,
             "move": "No Retreat"
+          },
+          {
+            "level": 51,
+            "move": "Baton Pass"
           }
         ],
         "tm_hm": [

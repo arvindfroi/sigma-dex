@@ -26,12 +26,12 @@ abilities:
   hidden:                # optional
 
 base_stats:              # each 1-255
-  hp: 80
-  attack: 113
-  defense: 67
-  sp_attack: 80
-  sp_defense: 50
-  speed: 80
+  hp: 68
+  attack: 100
+  defense: 66
+  sp_attack: 100
+  sp_defense: 60
+  speed: 96
 
 ev_yield:                # EVs given when defeated, 1-3 points total, e.g. {speed: 1}
 catch_rate: 55           # 3 (legendary) to 255 (very easy)
@@ -79,6 +79,7 @@ learnset:
     - {level: 26, move: Pyro Ball}
     - {level: 31, move: Shadow Ball}
     - {level: 36, move: Weather Ball}
+    - {level: 40, move: Focus Energy}
   # e.g. [Cut, Solar Beam] - only the game's TMs and HMs
   tm_hm: [Focus Punch, Calm Mind, Bulk Up, Protect, Return, Brick Break, Torment, Facade,
           Rest, Attract, Thief, Snatch, False Swipe, Fling, Endure, Drain Punch, Flash,
