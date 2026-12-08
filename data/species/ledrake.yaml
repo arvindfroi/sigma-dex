@@ -73,7 +73,6 @@ learnset:
     - {level: 1, move: Focus Energy}
     - {level: 1, move: Growl}
     - {level: 1, move: Leer}
-    - {level: 1, move: Emperor's Flight}
     - {level: 6, move: Tackle}
     - {level: 7, move: Ember}
     - {level: 13, move: Bite}
@@ -84,7 +83,9 @@ learnset:
     - {level: 40, move: Crunch}
     - {level: 42, move: Dragon Pulse}
     - {level: 48, move: Flamethrower}
+    - {level: 50, move: Spin Steal}
     - {level: 56, move: Dragon Rush}
+    - {level: 60, move: Dragon Energy}
     - {level: 72, move: Draco Meteor}
     - {level: 77, move: Outrage}
   # e.g. [Cut, Solar Beam] - only the game's TMs and HMs

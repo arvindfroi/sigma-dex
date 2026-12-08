@@ -52006,10 +52006,6 @@
             "move": "Leer"
           },
           {
-            "level": 1,
-            "move": "Emperor's Flight"
-          },
-          {
             "level": 6,
             "move": "Tackle"
           },
@@ -52050,8 +52046,16 @@
             "move": "Flamethrower"
           },
           {
+            "level": 50,
+            "move": "Spin Steal"
+          },
+          {
             "level": 56,
             "move": "Dragon Rush"
+          },
+          {
+            "level": 60,
+            "move": "Dragon Energy"
           },
           {
             "level": 72,
