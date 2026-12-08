@@ -2447,8 +2447,8 @@ TEST("Sigma dex: Zapitera has the data from its species file")
     EXPECT_EQ(info->baseHP, 67);
     EXPECT_EQ(info->baseAttack, 55);
     EXPECT_EQ(info->baseDefense, 85);
-    EXPECT_EQ(info->baseSpeed, 118);
-    EXPECT_EQ(info->baseSpAttack, 110);
+    EXPECT_EQ(info->baseSpeed, 113);
+    EXPECT_EQ(info->baseSpAttack, 90);
     EXPECT_EQ(info->baseSpDefense, 70);
     EXPECT_EQ(info->types[0], TYPE_STEEL);
     EXPECT_EQ(info->types[1], TYPE_ELECTRIC);
