@@ -241,6 +241,17 @@ moves:
   notes: The point is that nothing on the oppentes side can negate any damage. It can still miss if accuracy
     is lowered
   designer: Arvind
+- id: nuke
+  name: Nuke
+  type: Poison
+  category: special
+  power: 200
+  accuracy: 100
+  pp: 5
+  target: everyone else
+  effect: Badly poisons targets. User faints
+  similar_to: Explosion
+  designer: Emil
 - id: poison-hug
   name: Poison Hug
   type: Poison
