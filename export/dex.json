@@ -45808,11 +45808,11 @@
           },
           "base_stats": {
             "hp": 67,
-            "attack": 70,
+            "attack": 58,
             "defense": 62,
-            "sp_attack": 70,
+            "sp_attack": 75,
             "sp_defense": 68,
-            "speed": 80
+            "speed": 70
           },
           "look": "A muscled Snowman with a hat and a blue scarf standing on skis",
           "body_shape": "a head and a base",

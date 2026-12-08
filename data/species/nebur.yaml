@@ -63,7 +63,7 @@ forms:
     changes: battle
     how: this is the base form
     abilities: {primary: Sheer Force}
-    base_stats: {hp: 67, attack: 70, defense: 62, sp_attack: 70, sp_defense: 68, speed: 80}
+    base_stats: {hp: 67, attack: 58, defense: 62, sp_attack: 75, sp_defense: 68, speed: 70}
     look: A muscled Snowman with a hat and a blue scarf standing on skis
     body_shape: a head and a base
     movement: It slithers along the ground.
