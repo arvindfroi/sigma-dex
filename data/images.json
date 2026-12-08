@@ -10962,48 +10962,6 @@
     "editor": "Arvind"
   },
   {
-    "id": 6092,
-    "species": "eivind",
-    "file": "assets/concept-art/eivind/6092.png",
-    "caption": "[ds-front] sprite #1128",
-    "editor": "Arvind"
-  },
-  {
-    "id": 6093,
-    "species": "eivind",
-    "file": "assets/concept-art/eivind/6093.png",
-    "caption": "[ds-back] sprite #1128",
-    "editor": "Arvind"
-  },
-  {
-    "id": 6094,
-    "species": "eivind",
-    "file": "assets/concept-art/eivind/6094.png",
-    "caption": "[ds-icon] sprite #1128",
-    "editor": "Arvind"
-  },
-  {
-    "id": 6095,
-    "species": "eivind",
-    "file": "assets/concept-art/eivind/6095.png",
-    "caption": "[ds-follower] sprite #1128",
-    "editor": "Arvind"
-  },
-  {
-    "id": 6096,
-    "species": "eivind",
-    "file": "assets/concept-art/eivind/6096.png",
-    "caption": "[ds-front2] sprite #1128",
-    "editor": "Arvind"
-  },
-  {
-    "id": 6097,
-    "species": "eivind",
-    "file": "assets/concept-art/eivind/6097.png",
-    "caption": "[ds-back2] sprite #1128",
-    "editor": "Arvind"
-  },
-  {
     "id": 6101,
     "species": "alminimonk-utvikling",
     "file": "assets/concept-art/alminimonk-utvikling/6101.png",
@@ -12877,6 +12835,48 @@
     "species": "eivind",
     "file": "assets/concept-art/eivind/7612.webp",
     "caption": "pasted",
+    "editor": "Arvind"
+  },
+  {
+    "id": 7613,
+    "species": "eivind",
+    "file": "assets/concept-art/eivind/7613.png",
+    "caption": "[ds-front] sprite #1380",
+    "editor": "Arvind"
+  },
+  {
+    "id": 7614,
+    "species": "eivind",
+    "file": "assets/concept-art/eivind/7614.png",
+    "caption": "[ds-back] sprite #1380",
+    "editor": "Arvind"
+  },
+  {
+    "id": 7615,
+    "species": "eivind",
+    "file": "assets/concept-art/eivind/7615.png",
+    "caption": "[ds-icon] sprite #1380",
+    "editor": "Arvind"
+  },
+  {
+    "id": 7616,
+    "species": "eivind",
+    "file": "assets/concept-art/eivind/7616.png",
+    "caption": "[ds-follower] sprite #1380",
+    "editor": "Arvind"
+  },
+  {
+    "id": 7617,
+    "species": "eivind",
+    "file": "assets/concept-art/eivind/7617.png",
+    "caption": "[ds-front2] sprite #1380",
+    "editor": "Arvind"
+  },
+  {
+    "id": 7618,
+    "species": "eivind",
+    "file": "assets/concept-art/eivind/7618.png",
+    "caption": "[ds-back2] sprite #1380",
     "editor": "Arvind"
   }
 ]
