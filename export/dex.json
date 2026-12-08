@@ -16547,11 +16547,15 @@
             "move": "Metal Sound"
           },
           {
-            "level": 46,
+            "level": 48,
             "move": "Gunk Shot"
           },
           {
             "level": 50,
+            "move": "Nuke"
+          },
+          {
+            "level": 53,
             "move": "Lock-On"
           },
           {

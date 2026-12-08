@@ -87,8 +87,9 @@ learnset:
     - {level: 42, move: Corrosive Gas}
     - {level: 44, move: Withdraw}
     - {level: 46, move: Metal Sound}
-    - {level: 46, move: Gunk Shot}
-    - {level: 50, move: Lock-On}
+    - {level: 48, move: Gunk Shot}
+    - {level: 50, move: Nuke}
+    - {level: 53, move: Lock-On}
     - {level: 56, move: Flash Cannon}
     - {level: 60, move: Steel Beam}
     - {level: 64, move: Belch}

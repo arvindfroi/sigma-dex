@@ -99,6 +99,7 @@ A Pokemon is exported once it has base stats, a valid type, an ability and a lev
 - Limulk: ability 'Heckler' is not in the game yet, left out
 - Monarkhan: move 'Siro Stream' is not in the game yet, left out
 - Mortbulk: ability 'Heckler' is not in the game yet, left out
+- Nuclobyl: move 'Nuke' is not in the game yet, left out
 - Nukfae: move 'Poison Hug' is not in the game yet, left out
 - Octopearl: move 'Cosmic Shield' is not in the game yet, left out
 - Pipwi: evolution into Tropistrich left out until that Pokemon is ready
