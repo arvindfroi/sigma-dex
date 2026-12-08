@@ -182,7 +182,7 @@ What is still missing for each one: [TODO.md](TODO.md)
 | 171 | [Eivfield](data/species/eivind.yaml) | Normal / Fighting | Ball Knowledge, Skill Link (H) | 490 |  | 69% |
 | 172 | [Subwooca](data/species/subwocada.yaml) | Bug / Electric | Swarm, Subwoofer, Compound Eyes (H) | 320 | Cicadj (Lv 28) | 76% |
 | 173 | [Cicadj](data/species/cicadj.yaml) | Bug / Electric | Swarm, Subwoofer, Compound Eyes (H) | 475 |  | 17% |
-| 174 | [Ibur](data/species/ibur.yaml) | Ice | Sheer Force |  | Tbur (Lv 24) | 38% |
+| 174 | [Ibur](data/species/ibur.yaml) | Ice | Sheer Force | 284 | Tbur (Lv 24) | 41% |
 | 175 | [Tbur](data/species/tbur.yaml) | Ice | Sheer Force | 348 | Nebur (Lv 47) | 41% |
 | 176 | [Nebur](data/species/nebur.yaml) | Ice / Electric | As One (Zapitera) | 580 |  | 41% |
 | 177 | [Rhamp](data/species/rhamp.yaml) | Psychic / Rock |  | 515 |  | 72% |
