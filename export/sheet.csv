@@ -690,12 +690,12 @@ its back. The bass can be felt from far
 away and makes the ground shake.
 ",A cicada with a subwoofer speaker on its back.,,,Emil,
 173,Cicadj,Bug,Electric,Swarm,Subwoofer,Compound Eyes,=SUM(I175:N175),55,60,90,85,105,80,Subwooca,Lv 28,,,,,2 sp_defense,,,,,,,,,,,,,,,,,,,,,
-174,Ibur,Ice,,Snow Cloak,,,=SUM(I176:N176),,,,,,,,,Snowman,1.1,40,white,,,,,,,,,,,,,,,,,"It walks around with its hands in its
+174,Ibur,Ice,,Sheer Force,,,=SUM(I176:N176),,,,,,,,,Snowman,1.1,40,white,,,,,,,,,,,,,,,,,"It walks around with its hands in its
 pockets and its scarf flapping in the
 wind. It is very cool and hardly ever
 shows any feelings.
 ",A snowman with a hat and scarf who keeps its hands in its pockets.,,,Ruben,Ruben
-175,Tbur,Ice,,Snow Cloak,,,=SUM(I177:N177),,,,,,,Ibur,Lv 24,Snowman,1.3,55,white,,,,,,,,,,,,,,,,,"It is very proud of its hair and checks
+175,Tbur,Ice,,Sheer Force,,,=SUM(I177:N177),,,,,,,Ibur,Lv 24,Snowman,1.3,55,white,,,,,,,,,,,,,,,,,"It is very proud of its hair and checks
 it in every icy puddle. It rolls around
 on its big snowball body and never lets
 its hood down.

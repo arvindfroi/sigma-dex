@@ -182,8 +182,8 @@ What is still missing for each one: [TODO.md](TODO.md)
 | 171 | [Eivfield](data/species/eivind.yaml) | Normal / Fighting | Ball Knowledge, Skill Link (H) | 490 |  | 69% |
 | 172 | [Subwooca](data/species/subwocada.yaml) | Bug / Electric | Swarm, Subwoofer, Compound Eyes (H) | 320 | Cicadj (Lv 28) | 76% |
 | 173 | [Cicadj](data/species/cicadj.yaml) | Bug / Electric | Swarm, Subwoofer, Compound Eyes (H) | 475 |  | 17% |
-| 174 | [Ibur](data/species/ibur.yaml) | Ice | Snow Cloak |  | Tbur (Lv 24) | 38% |
-| 175 | [Tbur](data/species/tbur.yaml) | Ice | Snow Cloak |  | Nebur (Lv 47) | 38% |
+| 174 | [Ibur](data/species/ibur.yaml) | Ice | Sheer Force |  | Tbur (Lv 24) | 38% |
+| 175 | [Tbur](data/species/tbur.yaml) | Ice | Sheer Force |  | Nebur (Lv 47) | 38% |
 | 176 | [Nebur](data/species/nebur.yaml) | Ice / Electric | As One |  |  | 38% |
 | 177 | [Rhamp](data/species/rhamp.yaml) | Psychic / Rock |  | 515 |  | 72% |
 | 178 | [Minant](data/species/minant.yaml) | Bug / Ground |  |  |  | 10% |

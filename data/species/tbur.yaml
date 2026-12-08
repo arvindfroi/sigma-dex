@@ -21,7 +21,7 @@ body_color: white        # red blue yellow green black brown purple gray white p
 
 # --- Battle data ---
 abilities:
-  primary: Snow Cloak
+  primary: Sheer Force
   secondary:             # optional
   hidden:                # optional
 
