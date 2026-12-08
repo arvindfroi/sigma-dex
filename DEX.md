@@ -43,7 +43,7 @@ What is still missing for each one: [TODO.md](TODO.md)
 | 32 | [Galfrogtom](data/species/galfrogtom.yaml) | Ghost / Electric | Cursed Body, Lightning Rod, Galvanize (H) | 504 |  | 83% |
 | 33 | [Cloudgnome](data/species/cloudgnome.yaml) | Fairy / Flying | Prankster | 278 | Cloudjester (Lv 25) | 83% |
 | 34 | [Cloudjester](data/species/cloudjester.yaml) | Fairy / Flying | Prankster | 478 |  | 83% |
-| 35 | [Sigmanian Eiscue](data/species/eiscue.yaml) | Ice | Moody | 462 |  | 79% |
+| 35 | [Sigmanian Eiscue](data/species/eiscue.yaml) | Ice | Moody, Gamble (H) | 462 |  | 79% |
 | 36 | [Rainbro](data/species/rainbro.yaml) | Normal | Punchable Face | 490 |  | 79% |
 | 37 | [Nukfae](data/species/nukfae.yaml) | Poison / Fairy | Liquid Ooze, Sticky Hold, Regenerator (H) | 325 | Toxiren (Lv 40) | 83% |
 | 38 | [Toxiren](data/species/toxiren.yaml) | Poison / Fairy | Liquid Ooze, Toxic Voice, Regenerator (H) | 518 |  | 83% |

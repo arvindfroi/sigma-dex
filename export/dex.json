@@ -9369,7 +9369,7 @@
       "abilities": {
         "primary": "Moody",
         "secondary": null,
-        "hidden": null
+        "hidden": "Gamble"
       },
       "base_stats": {
         "hp": 77,

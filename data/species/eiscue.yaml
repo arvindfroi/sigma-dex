@@ -23,7 +23,7 @@ body_color: black        # red blue yellow green black brown purple gray white p
 abilities:
   primary: Moody
   secondary:             # optional
-  hidden:                # optional
+  hidden: Gamble         # optional
 
 base_stats:              # each 1-255
   hp: 77
