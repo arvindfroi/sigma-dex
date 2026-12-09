@@ -51809,19 +51809,23 @@
           },
           {
             "level": 1,
-            "move": "King's Shield"
-          },
-          {
-            "level": 1,
-            "move": "Behemoth Blade"
+            "move": "Spin Out"
           },
           {
             "level": 23,
             "move": "Freezing Glare"
           },
           {
+            "level": 32,
+            "move": "King's Shield"
+          },
+          {
             "level": 45,
             "move": "Sacred Sword"
+          },
+          {
+            "level": 50,
+            "move": "Behemoth Blade"
           },
           {
             "level": 50,
