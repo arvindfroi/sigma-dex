@@ -149,7 +149,7 @@ What is still missing for each one: [TODO.md](TODO.md)
 | 138 | [Wreckingbo](data/species/wreckingboo.yaml) | Water | Lightning Rod, Enticing Lure, Marvel Scale (H) | 340 | Wreckdrake (Lv 48) | 79% |
 | 139 | [Wreckdrake](data/species/wreckingdrake.yaml) | Water / Dragon | Lightning Rod, Enticing Lure, Marvel Scale (H) | 540 |  | 79% |
 | 140 | [Rosie](data/species/rosie.yaml) | Grass / Fairy | Shadow Tag | 410 | Rosievoir (Lv 40) | 79% |
-| 141 | [Rosievoir](data/species/rosievoir.yaml) | Grass / Fairy | Shadow Tag | 505 |  | 79% |
+| 141 | [Rosievoir](data/species/rosievoir.yaml) | Grass / Fairy | Shadow Tag | 505 |  | 83% |
 | 142 | [Sealma](data/species/whaldrill0.yaml) | Ice / Ground | Slush Rush, Sand Rush, Thick Fat (H) | 280 | Narburr (Lv 25) | 83% |
 | 143 | [Narburr](data/species/whaldrill.yaml) | Ice / Ground | Comatose, Oblivious, Thick Fat (H) | 450 | Whaldrill (Lv 42) | 83% |
 | 144 | [Whaldrill](data/species/whaldrill3.yaml) | Ice / Ground | Slush Rush, Sand Rush, Thick Fat (H) | 530 |  | 83% |
@@ -196,7 +196,7 @@ What is still missing for each one: [TODO.md](TODO.md)
 | 185 | [Clut](data/species/clut.yaml) | Ground / Poison | Super Simple | 220 |  | 76% |
 | 186 | [Frankline](data/species/franklin.yaml) | Steel / Fairy | Hustle (H) | 327 |  | 28% |
 | 187 | [Franklion](data/species/franklion.yaml) | Steel / Fairy | Technician (H) |  |  | 24% |
-| 188 | [Primal Gem](data/species/primal-gem.yaml) | Rock / Fairy |  |  |  | 17% |
+| 188 | [Primal Gem](data/species/primal-gem.yaml) | Rock / Fairy |  |  |  | 21% |
 | 189 | *open slot* | | | | | |
 | 190 | *open slot* | | | | | |
 | 191 | *open slot* | | | | | |

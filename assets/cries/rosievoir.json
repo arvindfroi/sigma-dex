@@ -1,0 +1,35 @@
+{
+ "v": 1,
+ "seed": 31416184,
+ "layers": [
+  {
+   "dex": 36,
+   "semi": -0.43,
+   "gain": 1.0,
+   "at": 0.0,
+   "rev": false
+  },
+  {
+   "dex": 332,
+   "semi": -5.43,
+   "gain": 0.45,
+   "at": 0.03,
+   "rev": false
+  }
+ ],
+ "stretch": 1.0,
+ "sweep": 1.41,
+ "tone": 0.51,
+ "drive": 0.0,
+ "len": 1.6,
+ "vib": null,
+ "ring": null,
+ "echo": null,
+ "reasons": [
+  "Starts from Clefable's cry: also Fairy, same egg group",
+  "Mixed with a quieter Cacturne (also Grass, same egg group)",
+  "Its Grass/Fairy side gives a brighter sound, a rising pitch"
+ ],
+ "by": "Ivar",
+ "at": "2026-12-09T14:23:53.613Z"
+}

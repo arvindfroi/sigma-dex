@@ -37,7 +37,7 @@ A Pokemon is complete when every item below is filled in. What each field means:
 | Art | icon | 4 / 227 |
 | Art | footprint | 223 / 227 |
 | Art | shiny palette | 135 / 227 |
-| Art | cry | 178 / 227 |
+| Art | cry | 180 / 227 |
 
 DS sprites for Origin HeartGold (approved in the sprite studio, not counted in the percentages):
 
@@ -756,10 +756,10 @@ DS sprites for Origin HeartGold (approved in the sprite studio, not counted in t
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon, cry
 
-### #141 [Rosievoir](data/species/rosievoir.yaml) - 79%
+### #141 [Rosievoir](data/species/rosievoir.yaml) - 83%
 
 - **Location:** encounters
-- **Art:** front sprite, front animation frame, back sprite, icon, cry
+- **Art:** front sprite, front animation frame, back sprite, icon
 
 ### #142 [Sealma](data/species/whaldrill0.yaml) - 83%
 
@@ -1029,14 +1029,14 @@ DS sprites for Origin HeartGold (approved in the sprite studio, not counted in t
 - **Design:** concept
 - **Art:** front sprite, front animation frame, back sprite, icon, footprint, cry
 
-### #188 [Primal Gem](data/species/primal-gem.yaml) - 17%
+### #188 [Primal Gem](data/species/primal-gem.yaml) - 21%
 
 - **Dex page:** category, description, height, weight, body color
 - **Stats:** base stats, ability, EV yield, catch rate, base exp, growth rate, base friendship
 - **Breeding:** gender, egg groups, egg cycles
 - **Moves:** level-up moves, TM/HM moves
 - **Location:** encounters
-- **Art:** front sprite, front animation frame, back sprite, icon, footprint, cry
+- **Art:** front sprite, front animation frame, back sprite, icon, footprint
 
 ### #216 [Mantrage](data/species/kvartide.yaml) - 45%
 

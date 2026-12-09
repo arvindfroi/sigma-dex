@@ -37862,7 +37862,7 @@
         "icon": null,
         "footprint": "hgss:123",
         "shiny_palette": "assets/shiny/rosievoir.json",
-        "cry": null
+        "cry": "assets/cries/rosievoir.json"
       },
       "engine": {
         "no_flip": false,
@@ -48252,7 +48252,7 @@
         "icon": null,
         "footprint": null,
         "shiny_palette": "assets/shiny/primal-gem.json",
-        "cry": null
+        "cry": "assets/cries/primal-gem.json"
       },
       "engine": {
         "no_flip": false,

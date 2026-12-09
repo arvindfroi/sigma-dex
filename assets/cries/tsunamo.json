@@ -1,39 +1,32 @@
 {
  "v": 1,
- "seed": 2731249818,
+ "seed": 345122981,
  "layers": [
   {
-   "dex": 131,
-   "semi": 2.89,
+   "dex": 91,
+   "semi": 2.11,
    "gain": 1.0,
    "at": 0.0,
-   "rev": false
-  },
-  {
-   "dex": 91,
-   "semi": -2.01,
-   "gain": 0.55,
-   "at": 0.08,
    "rev": false
   }
  ],
  "stretch": 1.0,
  "sweep": 0.0,
- "tone": 0.67,
+ "tone": 0.4,
  "drive": 0.0,
  "len": 1.6,
- "vib": {
-  "rate": 8.32,
-  "depth": 0.46
- },
+ "vib": null,
  "ring": null,
- "echo": null,
+ "echo": {
+  "ms": 149.0,
+  "gain": 0.33
+ },
  "reasons": [
-  "Starts from Lapras's cry: both types",
-  "Higher by 3 steps, it is smaller than Lapras",
-  "Mixed with a quieter Cloyster (both types)",
-  "Its Ice/Water side gives a brighter sound, a wobble in the voice"
+  "Starts from Cloyster's cry: both types",
+  "Higher by 2 steps, it is taller than Cloyster",
+  "Its Ice/Water side gives a brighter sound, an echo",
+  "Bent higher so it is its own cry, not Cloyster's"
  ],
- "by": "Claude (automatic cry)",
- "at": "2026-11-23T08:24:02.000Z"
+ "by": "Ivar",
+ "at": "2026-12-09T14:27:20.677Z"
 }
