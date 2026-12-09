@@ -19,7 +19,7 @@ body_color: white        # red blue yellow green black brown purple gray white p
 abilities:
   primary: Full Metal Body
   secondary: Unburden    # optional
-  hidden: Technician     # optional
+  hidden: Prideful       # optional
 
 base_stats:              # each 1-255
   hp:
