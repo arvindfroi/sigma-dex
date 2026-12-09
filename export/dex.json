@@ -48037,8 +48037,8 @@
       "weight_kg": 7,
       "body_color": "gray",
       "abilities": {
-        "primary": null,
-        "secondary": null,
+        "primary": "Cute Charm",
+        "secondary": "Unburden",
         "hidden": "Hustle"
       },
       "base_stats": {
@@ -48118,8 +48118,8 @@
       "weight_kg": 260,
       "body_color": "white",
       "abilities": {
-        "primary": null,
-        "secondary": null,
+        "primary": "Full Metal Body",
+        "secondary": "Unburden",
         "hidden": "Technician"
       },
       "base_stats": {
