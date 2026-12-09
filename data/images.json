@@ -12920,5 +12920,19 @@
     "file": "assets/concept-art/franklion/7624.jpg",
     "caption": null,
     "editor": "Arvind"
+  },
+  {
+    "id": 7625,
+    "species": "franklin",
+    "file": "assets/concept-art/franklin/7625.png",
+    "caption": "pasted",
+    "editor": "Arvind"
+  },
+  {
+    "id": 7626,
+    "species": "franklion",
+    "file": "assets/concept-art/franklion/7626.webp",
+    "caption": "pasted",
+    "editor": "Arvind"
   }
 ]
