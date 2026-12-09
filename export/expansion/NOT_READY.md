@@ -75,7 +75,7 @@ A Pokemon is exported once it has base stats, a valid type, an ability and a lev
 - **Withstar** needs: an ability that exists in the game
 - **Maagamad** needs: an ability that exists in the game
 - **Gravriel** needs: an ability that exists in the game
-- **Voraxia** needs: base stats, a level-up move that exists in the game
+- **Voraxia** needs: a level-up move that exists in the game
 - **Malenio** needs: an ability that exists in the game
 - **Sandrema** needs: an ability that exists in the game
 - **Meowthscot** needs: an ability that exists in the game
