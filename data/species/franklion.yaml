@@ -17,9 +17,9 @@ body_color: white        # red blue yellow green black brown purple gray white p
 
 # --- Battle data ---
 abilities:
-  primary: Full Metal Body
+  primary: Cute Charm
   secondary: Unburden    # optional
-  hidden: Prideful       # optional
+  hidden: Maneo el maneo # optional
 
 base_stats:              # each 1-255
   hp:

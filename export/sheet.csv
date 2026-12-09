@@ -743,7 +743,7 @@ wither where it walks.
 ",A purple ghostly tortoise with a tail.,,,Noora,Noora
 185,Clut,Ground,Poison,Super Simple,,,=SUM(I187:N187),50,10,40,10,45,65,,,Mud,0.2,4,brown,1 hp,255,5,slow,10,87.5,undiscovered,,20,,,"Sand Attack (1), Smog (1), Tearful Look (1), Skill Swap (1), Entrainment (1), Mud-Slap (3), Tackle (4), Lick (5), Acid (6), Mud Shot (9), Rollout (12), Hypnosis (14), Acid Spray (16), Ancient Power (21), Venoshock (24), Stealth Rock (30), Sludge Wave (31), Sandstorm (34), Acupressure (40), Earth Power (45), No Retreat (50), Baton Pass (51)",Rest,,,,Wierd conscious ball of mud. Ultimately useless and smells odd. But something seems off about it…,"Brown mud ball, looks wierd and helpless",,,Frøkk,
 186,Frankline,Steel,Fairy,Cute Charm,Unburden,Hustle,=SUM(I188:N188),50,85,40,25,50,77,,,,0.4,7,gray,,,,,,,,,,,,,,,,,,,,,Morten,Morten
-187,Franklion,Steel,Fairy,Full Metal Body,Unburden,Prideful,=SUM(I189:N189),,,,,,,,,,1.2,260,white,,,,,,,,,,,,,,,,,,,,,Morten,Morten
+187,Franklion,Steel,Fairy,Cute Charm,Unburden,Maneo el maneo,=SUM(I189:N189),,,,,,,,,,1.2,260,white,,,,,,,,,,,,,,,,,,,,,Morten,Morten
 188,Primal Gem,Rock,Fairy,Protosynthesis,,,=SUM(I190:N190),110,70,126,150,105,9,,,,,,,,,,,,,,,,,,"Trick Room (1), Power Gem (1), Infinity beam (1)",,,,,,"Primal Geode is said to be composed of six ancient minerals, each containing a mysterious energy that predates the creation of the world. When these energies converge within its iridescent horn, it is believed to gain the power to distort the very fabric of reality.",,,Joar,Joar
 189,,,,,,,=SUM(I191:N191),,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 190,,,,,,,=SUM(I192:N192),,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
