@@ -36,16 +36,16 @@ A Pokemon is complete when every item below is filled in. What each field means:
 | Art | back sprite | 4 / 227 |
 | Art | icon | 4 / 227 |
 | Art | footprint | 223 / 227 |
-| Art | shiny palette | 134 / 227 |
+| Art | shiny palette | 135 / 227 |
 | Art | cry | 178 / 227 |
 
 DS sprites for Origin HeartGold (approved in the sprite studio, not counted in the percentages):
 
 | Item | Approved |
 |------|---------:|
-| DS front sprite 80x80 | 219 / 227 |
-| DS back sprite 80x80 | 219 / 227 |
-| DS icon 32x32 | 219 / 227 |
+| DS front sprite 80x80 | 220 / 227 |
+| DS back sprite 80x80 | 220 / 227 |
+| DS icon 32x32 | 220 / 227 |
 
 ## Open dex slots (27)
 
@@ -1029,14 +1029,14 @@ DS sprites for Origin HeartGold (approved in the sprite studio, not counted in t
 - **Design:** concept
 - **Art:** front sprite, front animation frame, back sprite, icon, footprint, cry
 
-### #188 [Primal Gem](data/species/primal-gem.yaml) - 14%
+### #188 [Primal Gem](data/species/primal-gem.yaml) - 17%
 
 - **Dex page:** category, description, height, weight, body color
 - **Stats:** base stats, ability, EV yield, catch rate, base exp, growth rate, base friendship
 - **Breeding:** gender, egg groups, egg cycles
 - **Moves:** level-up moves, TM/HM moves
 - **Location:** encounters
-- **Art:** front sprite, front animation frame, back sprite, icon, footprint, shiny palette, cry
+- **Art:** front sprite, front animation frame, back sprite, icon, footprint, cry
 
 ### #216 [Mantrage](data/species/kvartide.yaml) - 45%
 

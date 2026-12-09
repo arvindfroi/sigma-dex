@@ -13109,5 +13109,47 @@
     "file": "assets/concept-art/primal-gem/7658.webp",
     "caption": "pasted",
     "editor": "Joar"
+  },
+  {
+    "id": 7659,
+    "species": "primal-gem",
+    "file": "assets/concept-art/primal-gem/7659.png",
+    "caption": "[ds-front] sprite #1386",
+    "editor": "Joar"
+  },
+  {
+    "id": 7660,
+    "species": "primal-gem",
+    "file": "assets/concept-art/primal-gem/7660.png",
+    "caption": "[ds-back] sprite #1386",
+    "editor": "Joar"
+  },
+  {
+    "id": 7661,
+    "species": "primal-gem",
+    "file": "assets/concept-art/primal-gem/7661.png",
+    "caption": "[ds-icon] sprite #1386",
+    "editor": "Joar"
+  },
+  {
+    "id": 7662,
+    "species": "primal-gem",
+    "file": "assets/concept-art/primal-gem/7662.png",
+    "caption": "[ds-follower] sprite #1386",
+    "editor": "Joar"
+  },
+  {
+    "id": 7663,
+    "species": "primal-gem",
+    "file": "assets/concept-art/primal-gem/7663.png",
+    "caption": "[ds-front2] sprite #1386",
+    "editor": "Joar"
+  },
+  {
+    "id": 7664,
+    "species": "primal-gem",
+    "file": "assets/concept-art/primal-gem/7664.png",
+    "caption": "[ds-back2] sprite #1386",
+    "editor": "Joar"
   }
 ]
