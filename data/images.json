@@ -12906,5 +12906,12 @@
     "file": "assets/concept-art/obsidog-utvikling/7622.png",
     "caption": "[ds-follower] sprite #1381",
     "editor": "Casper"
+  },
+  {
+    "id": 7623,
+    "species": "franklin",
+    "file": "assets/concept-art/franklin/7623.jpg",
+    "caption": null,
+    "editor": "Arvind"
   }
 ]
