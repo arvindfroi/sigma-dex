@@ -327,6 +327,16 @@ moves:
     \ those with the ability Oblivious."
   similar_to: Attract
   designer: Emil & Arvind
+- id: type-beam
+  name: Type beam
+  type: Normal
+  category: special
+  power: 60
+  accuracy: 100
+  pp: 10
+  target: one opponent
+  effect: A move that deals damage and switches the type advantages of the affected pokemon. So for example
+    if a fire type gets hit by this move it becomes weak to grass and resists water types
 - id: wither-shot
   name: Wither Shot
   type: Ghost
