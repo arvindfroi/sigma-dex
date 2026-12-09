@@ -7119,13 +7119,6 @@
     "editor": null
   },
   {
-    "id": 2803,
-    "species": "rhamp",
-    "file": "assets/concept-art/rhamp/2803.png",
-    "caption": "[ds-front] sprite #548",
-    "editor": null
-  },
-  {
     "id": 2804,
     "species": "rhamp",
     "file": "assets/concept-art/rhamp/2804.png",
@@ -9020,13 +9013,6 @@
     "species": "nebur",
     "file": "assets/concept-art/nebur/4492.png",
     "caption": "[ds-back2] sprite #873",
-    "editor": "Arvind"
-  },
-  {
-    "id": 4497,
-    "species": "rhamp",
-    "file": "assets/concept-art/rhamp/4497.png",
-    "caption": "[ds-front2] sprite #857",
     "editor": "Arvind"
   },
   {
@@ -13003,6 +12989,20 @@
     "species": "franklion",
     "file": "assets/concept-art/franklion/7636.webp",
     "caption": "pasted",
+    "editor": "Arvind"
+  },
+  {
+    "id": 7637,
+    "species": "rhamp",
+    "file": "assets/concept-art/rhamp/7637.png",
+    "caption": "[ds-front] sprite #1383",
+    "editor": "Arvind"
+  },
+  {
+    "id": 7641,
+    "species": "rhamp",
+    "file": "assets/concept-art/rhamp/7641.png",
+    "caption": "[ds-front2] sprite #1383",
     "editor": "Arvind"
   }
 ]
