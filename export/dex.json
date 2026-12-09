@@ -48123,12 +48123,12 @@
         "hidden": "Maneo el maneo"
       },
       "base_stats": {
-        "hp": null,
-        "attack": null,
-        "defense": null,
-        "sp_attack": null,
-        "sp_defense": null,
-        "speed": null
+        "hp": 80,
+        "attack": 115,
+        "defense": 95,
+        "sp_attack": 30,
+        "sp_defense": 70,
+        "speed": 75
       },
       "ev_yield": null,
       "catch_rate": null,

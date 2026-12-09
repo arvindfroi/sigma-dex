@@ -57,7 +57,7 @@ A Pokemon is exported once it has base stats, a valid type, an ability and a lev
 - **Ghortoise** needs: an ability that exists in the game
 - **Clut** needs: an ability that exists in the game
 - **Frankline** needs: a level-up move that exists in the game
-- **Franklion** needs: base stats, a level-up move that exists in the game
+- **Franklion** needs: a level-up move that exists in the game
 - **Balleisk** needs: an ability that exists in the game
 - **Greation** needs: an ability that exists in the game
 - **Ultragon** needs: an ability that exists in the game
