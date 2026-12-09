@@ -48124,11 +48124,11 @@
       },
       "base_stats": {
         "hp": 80,
-        "attack": 115,
-        "defense": 95,
+        "attack": 90,
+        "defense": 110,
         "sp_attack": 30,
-        "sp_defense": 70,
-        "speed": 75
+        "sp_defense": 87,
+        "speed": 88
       },
       "ev_yield": null,
       "catch_rate": null,
