@@ -48033,21 +48033,21 @@
       ],
       "category": null,
       "description": null,
-      "height_m": null,
-      "weight_kg": null,
-      "body_color": null,
+      "height_m": 0.4,
+      "weight_kg": 7,
+      "body_color": "gray",
       "abilities": {
         "primary": null,
         "secondary": null,
         "hidden": null
       },
       "base_stats": {
-        "hp": null,
-        "attack": null,
-        "defense": null,
-        "sp_attack": null,
-        "sp_defense": null,
-        "speed": null
+        "hp": 50,
+        "attack": 85,
+        "defense": 40,
+        "sp_attack": 25,
+        "sp_defense": 50,
+        "speed": 77
       },
       "ev_yield": null,
       "catch_rate": null,
@@ -48079,7 +48079,7 @@
         "filled_by_claude": [],
         "body_shape": "a quadruped body",
         "movement": "It walks on four legs.",
-        "look": "A cute chubby cat"
+        "look": "A small, cute feline Pokémon with smooth white fur, silver and bronze markings, a striped tail, and large yellow eyes featuring white star-like sparkles in place of pupils.\n\nVibe & Traits: Even with piercing yellow eyes, its bright white sparkles give it an innocent, curious, and endearing expression. The silver and bronze patterns blend naturally into its soft fur rather than looking like heavy armor, giving it a su"
       },
       "assets": {
         "concept_art": "assets/concept-art/franklin/7623.jpg",
