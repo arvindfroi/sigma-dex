@@ -13088,5 +13088,12 @@
     "file": "assets/concept-art/franklion/7654.png",
     "caption": "[ds-back2] sprite #1385",
     "editor": "Arvind"
+  },
+  {
+    "id": 7655,
+    "species": "primal-gem",
+    "file": "assets/concept-art/primal-gem/7655.webp",
+    "caption": null,
+    "editor": "Michael"
   }
 ]

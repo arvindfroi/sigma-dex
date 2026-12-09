@@ -3,7 +3,7 @@
 
 # Council of the Sigmas Pokedex
 
-**226 / 254** slots have a Pokemon - **0** are fully complete - average completeness **78%**.
+**227 / 254** slots have a Pokemon - **0** are fully complete - average completeness **78%**.
 
 What is still missing for each one: [TODO.md](TODO.md)
 
@@ -196,7 +196,7 @@ What is still missing for each one: [TODO.md](TODO.md)
 | 185 | [Clut](data/species/clut.yaml) | Ground / Poison | Super Simple | 220 |  | 76% |
 | 186 | [Frankline](data/species/franklin.yaml) | Steel / Fairy | Hustle (H) | 327 |  | 28% |
 | 187 | [Franklion](data/species/franklion.yaml) | Steel / Fairy | Technician (H) |  |  | 24% |
-| 188 | *open slot* | | | | | |
+| 188 | [Primal Gem](data/species/primal-gem.yaml) | Rock / Fairy |  |  |  | 14% |
 | 189 | *open slot* | | | | | |
 | 190 | *open slot* | | | | | |
 | 191 | *open slot* | | | | | |
