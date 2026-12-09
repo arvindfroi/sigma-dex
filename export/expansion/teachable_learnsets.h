@@ -6668,10 +6668,6 @@ static const u16 sSubwoocaTeachableLearnset[] = {
     MOVE_UNAVAILABLE,
 };
 
-static const u16 sPrimalGemTeachableLearnset[] = {
-    MOVE_UNAVAILABLE,
-};
-
 static const u16 sMantrageTeachableLearnset[] = {
     MOVE_UNAVAILABLE,
 };
@@ -6845,6 +6841,10 @@ static const u16 sCustodixTeachableLearnset[] = {
     MOVE_POWER_GEM,
     MOVE_CURSE,
     MOVE_ENDEAVOR,
+    MOVE_UNAVAILABLE,
+};
+
+static const u16 sPrimalGemTeachableLearnset[] = {
     MOVE_UNAVAILABLE,
 };
 

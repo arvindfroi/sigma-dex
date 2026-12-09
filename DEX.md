@@ -106,86 +106,86 @@ What is still missing for each one: [TODO.md](TODO.md)
 | 95 | [McSkiirtle](data/species/mcskiirtle.yaml) | Fire / Electric | Better Late, Reckless (H) | 485 |  | 83% |
 | 96 | [ambuger](data/species/ambuger.yaml) | Rock / Bug | Shell Armor, Overcoat, Infiltrator (H) | 350 | Ambrr (Lv 40) | 83% |
 | 97 | [Ambrr](data/species/ambcoptr.yaml) | Rock / Bug | Stealth Chopper, Overcoat, Infiltrator (H) | 495 |  | 83% |
-| 98 | [Tortoplasm](data/species/tortoplasm.yaml) | Rock / Ghost | Cursed Body, Weak Armor, Perish Body (H) | 350 | Fossitoise (Lv 40) | 83% |
-| 99 | [Fossitoise](data/species/tortoplasm-utviklet.yaml) | Rock / Ghost | Fossil Armor, Weak Armor, Perish Body (H) | 495 |  | 83% |
-| 100 | [Slothbaby](data/species/slothbaby.yaml) | Fire | Truant | 420 | Slothku (Lv 40) | 83% |
-| 101 | [Slothku](data/species/slothbaby-utviklet.yaml) | Fire / Fighting | Sloth Combat, Flame Body (H) | 540 |  | 83% |
-| 102 | [Terratyson](data/species/gaiafinn.yaml) | Ground / Fighting | Iron Fist, Sand Force, Sand Rush (H) | 508 |  | 83% |
-| 103 | [Obsidog](data/species/obsidog.yaml) | Dark / Rock | Guard Dog, Intimidate, Rough Skin (H) | 340 | Geronimok (Dusk Stone) | 83% |
-| 104 | [Geronimok](data/species/obsidog-utvikling.yaml) | Dark / Rock | Guard Dog, Intimidate, Rough Skin (H) | 555 |  | 76% |
-| 105 | [Slamquake](data/species/slamquake.yaml) | Steel / Ground | Flash Fire, Steam Engine, Sand Force (H) | 500 |  | 83% |
-| 106 | [Limulk](data/species/limulk.yaml) | Fighting | Anger Point, Heckler, Soundproof (H) | 369 | Mortbulk (Lv 35) | 83% |
-| 107 | [Mortbulk](data/species/mortbulk.yaml) | Fighting | Anger Point, Heckler, Soundproof (H) | 490 | Big musi (Lv 55) | 79% |
-| 108 | [Big musi](data/species/big-musi.yaml) | Fighting | Fluffy, Heckler, Soundproof (H) | 545 |  | 76% |
-| 109 | [Phantomb](data/species/phantomb.yaml) | Ghost / Flying | Disguise | 280 | Phantail (Lv 40) | 83% |
-| 110 | [Phantail](data/species/sjef.yaml) | Ghost / Flying | Disguise | 480 |  | 83% |
-| 111 | [Oraclet](data/species/oraclet.yaml) | Psychic | Egg Armor, Magic Guard (H) | 300 | Oraclaw (Lv 38) | 83% |
-| 112 | [Oraclaw](data/species/oraclaw.yaml) | Psychic / Flying | Anticipation, Forewarn, Magic Guard (H) | 525 |  | 83% |
-| 113 | [Minimonk](data/species/alminimonk.yaml) | Psychic | Shields Down | 300 | Aminimonk (Lv 32) | 83% |
-| 114 | [Aminimonk](data/species/alminimonk-utvikling.yaml) | Psychic / Fighting | Shields Down | 440 |  | 76% |
-| 115 | [Sparktera](data/species/zapitera-mindre-utv.yaml) | Steel / Electric | Volt Absorb, Magnet Pull, Steely Spirit (H) | 305 | Zapitera (Lv 35) | 79% |
-| 116 | [Zapitera](data/species/zapitera.yaml) | Steel / Electric | Levitate, Magnet Pull, Stalwart (H) | 480 |  | 83% |
-| 117 | [Viridub](data/species/viridub.yaml) | Grass | Leaf Mane, Grass Pelt, Chlorophyll (H) | 369 | Viridub Utvikling (Leaf Stone) | 83% |
-| 118 | [Viridub Utvikling](data/species/viridub-utvikling.yaml) | Grass | Leaf Mane, Grass Pelt, Chlorophyll (H) | 510 |  | 59% |
-| 119 | [Shadeem](data/species/shadeem.yaml) | Dark | Illusion | 330 | Shadrove (Dusk Stone) | 83% |
-| 120 | [Shadrove](data/species/shadrove.yaml) | Dark | Illusion | 510 |  | 83% |
-| 121 | [Autuman](data/species/autuman.yaml) | Grass / Fighting | Justified, Guts, Wind Rider (H) | 500 |  | 79% |
-| 122 | [Bugmight](data/species/bugmight.yaml) | Bug / Fighting | Justified, Guts, Tinted Lens (H) | 500 |  | 79% |
-| 123 | [Jawie](data/species/jawie.yaml) | Fire / Dragon | Strong Jaw, Intimidate, Dragonize (H) | 350 | Jawbreaker (Lv 42) | 83% |
-| 124 | [Jawbreaker](data/species/jawbreaker.yaml) | Fire / Dragon | Strong Jaw, Intimidate, Dragonize (H) | 515 |  | 83% |
-| 125 | [Dreadipede](data/species/dreadipede.yaml) | Bug / Flying | Mold Breaker, Battle Armor, Strong Jaw (H) | 360 | Dreadfang (Lv 59) | 79% |
-| 126 | [Dreadfang](data/species/dreadfang.yaml) | Bug / Flying | Mold Breaker, Moxie, Strong Jaw (H) | 550 |  | 83% |
-| 127 | [Aquat](data/species/surfer.yaml) | Water | Swift Swim, Water Absorb, Adaptability (H) | 330 | Aquway (Lv 25) | 83% |
-| 128 | [Aquway](data/species/subwaysurfer.yaml) | Water / Ground | Swift Swim, Storm Drain, Adaptability (H) | 495 |  | 83% |
-| 129 | [Grincho](data/species/grincho.yaml) | Normal / Ghost | Unnerve, Prankster, Shadow Tag (H) | 415 |  | 83% |
-| 130 | [Charcadet](data/species/glac-pee-mindre-evo.yaml) | Ice | Snow Cloak, Weak Armor, Ice Body (H) | 255 | Glacépée (Lv 30) | 79% |
-| 131 | [Glacépée](data/species/glac-p-e.yaml) | Ice / Fighting | Long Reach, Weak Armor, Sniper (H) | 525 |  | 83% |
-| 132 | [Diedo](data/species/diedo.yaml) | Flying | Mind's Eye | 200 | Seraphinnen (Lv 20) | 83% |
-| 133 | [Seraphinnen](data/species/seraphinnen.yaml) | Flying | Soul-Heart, Mind's Eye, Aerilate (H) | 540 |  | 83% |
-| 134 | [Riftbloom](data/species/riftbloom.yaml) | Ghost / Psychic | Prankster, Shadow Tag (H) | 265 | riftlees (Lv 26) | 83% |
-| 135 | [riftlees](data/species/riftlees.yaml) | Ghost / Psychic | Prankster, Shadow Tag (H) | 425 |  | 83% |
-| 136 | [G-Circuit](data/species/giga-circuit.yaml) | Electric | Motor Drive, Flare Boost, Transistor (H) | 500 |  | 83% |
-| 137 | [Strawboo](data/species/strawboo.yaml) | Water | Lightning Rod, Enticing Lure, Marvel Scale (H) | 240 | Wreckingbo (Lv 30) | 83% |
-| 138 | [Wreckingbo](data/species/wreckingboo.yaml) | Water | Lightning Rod, Enticing Lure, Marvel Scale (H) | 340 | Wreckdrake (Lv 48) | 79% |
-| 139 | [Wreckdrake](data/species/wreckingdrake.yaml) | Water / Dragon | Lightning Rod, Enticing Lure, Marvel Scale (H) | 540 |  | 79% |
-| 140 | [Rosie](data/species/rosie.yaml) | Grass / Fairy | Shadow Tag | 410 | Rosievoir (Lv 40) | 79% |
-| 141 | [Rosievoir](data/species/rosievoir.yaml) | Grass / Fairy | Shadow Tag | 505 |  | 83% |
-| 142 | [Sealma](data/species/whaldrill0.yaml) | Ice / Ground | Slush Rush, Sand Rush, Thick Fat (H) | 280 | Narburr (Lv 25) | 83% |
-| 143 | [Narburr](data/species/whaldrill.yaml) | Ice / Ground | Comatose, Oblivious, Thick Fat (H) | 450 | Whaldrill (Lv 42) | 83% |
-| 144 | [Whaldrill](data/species/whaldrill3.yaml) | Ice / Ground | Slush Rush, Sand Rush, Thick Fat (H) | 530 |  | 83% |
-| 145 | [Venofrib](data/species/venofrib.yaml) | Poison | Color Change, Poison Point, Protean (H) | 320 | Vendepiede (Lv 18) | 83% |
-| 146 | [Vendepiede](data/species/vendepiede.yaml) | Poison / Fire | Color Change, Spicy Spray, Protean (H) | 420 | Venorax (Lv 38) | 83% |
-| 147 | [Venorax](data/species/venorax.yaml) | Poison / Fire | Color Change, Spicy Spray, Protean (H) | 530 |  | 83% |
-| 148 | [Raymon](data/species/raymon.yaml) | Normal | Natural Cure, Bad Dreams | 540 |  | 79% |
-| 149 | [Crysteel](data/species/crysteel.yaml) | Steel / Rock | Clear Body, Pickup, Sand Force (H) | 290 | Crystax (Lv 35) | 83% |
-| 150 | [Crystax](data/species/crystax.yaml) | Steel / Rock | Crystal Body, Tough Claws, Sand Force (H) | 510 |  | 83% |
-| 151 | [Whyrmshade](data/species/whyrmshade.yaml) | Ghost | Cursed Body, Levitate, Infiltrator (H) | 340 | Abysspero (Lv 45) | 79% |
-| 152 | [Abysspero](data/species/abysspero.yaml) | Dragon / Ghost | Cursed Body, Berserk, Infiltrator (H) | 540 |  | 79% |
-| 153 | [Aqualoom](data/species/aqualoom.yaml) | Water / Steel | Rain Dish, Water Absorb, Unaware (H) | 450 |  | 83% |
-| 154 | [Cabat](data/species/catbat.yaml) | Dark / Flying | Unnerve, Frisk, Heckler (H) | 255 | Cobramp (Lv 22) | 83% |
-| 155 | [Cobramp](data/species/cobrabat.yaml) | Dark / Flying | Unnerve, Frisk, Heckler (H) | 455 |  | 83% |
-| 156 | [Horaxigon](data/species/horaxigon.yaml) | Steel / Dragon | Bulletproof, Download, Sheer Force (H) | 340 | Horaxander (Lv 45) | 83% |
-| 157 | [Horaxander](data/species/horaxander.yaml) | Steel / Dragon | Bulletproof, Download, Sheer Force (H) | 540 |  | 83% |
-| 158 | [Dinoactyl](data/species/dinoactyl.yaml) | Dragon / Ground | Rough Skin, Compound Eyes | 515 |  | 76% |
-| 159 | [Wondertusk](data/species/tusksir.yaml) | Normal / Fire | Heat Vocoder | 580 |  | 76% |
-| 160 | [Steinar](data/species/steinar.yaml) | Rock / Poison | Sturdy, Rock Head, Simple (H) | 420 | Steinarur (Other: Levled up with pokerus) | 76% |
-| 161 | [Steinarur](data/species/steinarur.yaml) | Rock / Poison | Sturdy, Rock Head, Simple (H) | 420 |  | 76% |
-| 162 | [Fleinar](data/species/fleinar.yaml) | Poison / Psychic | Curious Medicine, Effect Spore, Contrary (H) | 420 | Fleinmush (Other: level up with pokerus) | 76% |
-| 163 | [Fleinmush](data/species/fleinmuch.yaml) | Poison / Psychic | Curious Medicine, Effect Spore, Contrary (H) | 420 |  | 76% |
-| 164 | [Daytard](data/species/daytard.yaml) | Bug | Oblivious, Simple (H) | 195 | plumbuzzz (Lv 11) | 76% |
-| 165 | [plumbuzzz](data/species/plumbuzzz.yaml) | Bug | Swarm, Pure Power (H) | 360 | Demetiscet (Lv 18) | 76% |
-| 166 | [Demetiscet](data/species/demetiscet.yaml) | Bug | Slow Start, Truant (H) | 395 |  | 76% |
-| 167 | [Racedent](data/species/racedent.yaml) | Dark | Speed Boost, Limber, Quick Feet (H) | 255 | Ratpid (Lv 20) | 76% |
-| 168 | [Ratpid](data/species/ratpid.yaml) | Dark | Speed Boost, Limber, Quick Feet (H) | 415 |  | 76% |
-| 169 | [S.Rotom](data/species/s-rotom.yaml) | Electric | Levitate | 440 |  | 76% |
-| 170 | [Eiv](data/species/eiv.yaml) | Normal | Ball Fetch, Skill Link (H) | 340 | Eivfield (Friendship) | 48% |
-| 171 | [Eivfield](data/species/eivind.yaml) | Normal / Fighting | Ball Knowledge, Skill Link (H) | 490 |  | 69% |
-| 172 | [Subwooca](data/species/subwocada.yaml) | Bug / Electric | Swarm, Subwoofer, Compound Eyes (H) | 320 | Cicadj (Lv 28) | 76% |
-| 173 | [Cicadj](data/species/cicadj.yaml) | Bug / Electric | Swarm, Subwoofer, Compound Eyes (H) | 475 |  | 17% |
-| 174 | [Ibur](data/species/ibur.yaml) | Ice | Sheer Force | 284 | Tbur (Lv 24) | 41% |
-| 175 | [Tbur](data/species/tbur.yaml) | Ice | Sheer Force | 348 | Nebur (Lv 47) | 41% |
-| 176 | [Nebur](data/species/nebur.yaml) | Ice / Electric | As One (Zapitera) | 580 |  | 41% |
-| 177 | [Rhamp](data/species/rhamp.yaml) | Psychic / Rock |  | 515 |  | 72% |
+| 98 | [Rhamp](data/species/rhamp.yaml) | Psychic / Rock |  | 515 |  | 72% |
+| 99 | [Tortoplasm](data/species/tortoplasm.yaml) | Rock / Ghost | Cursed Body, Weak Armor, Perish Body (H) | 350 | Fossitoise (Lv 40) | 83% |
+| 100 | [Fossitoise](data/species/tortoplasm-utviklet.yaml) | Rock / Ghost | Fossil Armor, Weak Armor, Perish Body (H) | 495 |  | 83% |
+| 101 | [Slothbaby](data/species/slothbaby.yaml) | Fire | Truant | 420 | Slothku (Lv 40) | 83% |
+| 102 | [Slothku](data/species/slothbaby-utviklet.yaml) | Fire / Fighting | Sloth Combat, Flame Body (H) | 540 |  | 83% |
+| 103 | [Terratyson](data/species/gaiafinn.yaml) | Ground / Fighting | Iron Fist, Sand Force, Sand Rush (H) | 508 |  | 83% |
+| 104 | [Obsidog](data/species/obsidog.yaml) | Dark / Rock | Guard Dog, Intimidate, Rough Skin (H) | 340 | Geronimok (Dusk Stone) | 83% |
+| 105 | [Geronimok](data/species/obsidog-utvikling.yaml) | Dark / Rock | Guard Dog, Intimidate, Rough Skin (H) | 555 |  | 76% |
+| 106 | [Slamquake](data/species/slamquake.yaml) | Steel / Ground | Flash Fire, Steam Engine, Sand Force (H) | 500 |  | 83% |
+| 107 | [Limulk](data/species/limulk.yaml) | Fighting | Anger Point, Heckler, Soundproof (H) | 369 | Mortbulk (Lv 35) | 83% |
+| 108 | [Mortbulk](data/species/mortbulk.yaml) | Fighting | Anger Point, Heckler, Soundproof (H) | 490 | Big musi (Lv 55) | 79% |
+| 109 | [Big musi](data/species/big-musi.yaml) | Fighting | Fluffy, Heckler, Soundproof (H) | 545 |  | 76% |
+| 110 | [Phantomb](data/species/phantomb.yaml) | Ghost / Flying | Disguise | 280 | Phantail (Lv 40) | 83% |
+| 111 | [Phantail](data/species/sjef.yaml) | Ghost / Flying | Disguise | 480 |  | 83% |
+| 112 | [Oraclet](data/species/oraclet.yaml) | Psychic | Egg Armor, Magic Guard (H) | 300 | Oraclaw (Lv 38) | 83% |
+| 113 | [Oraclaw](data/species/oraclaw.yaml) | Psychic / Flying | Anticipation, Forewarn, Magic Guard (H) | 525 |  | 83% |
+| 114 | [Minimonk](data/species/alminimonk.yaml) | Psychic | Shields Down | 300 | Aminimonk (Lv 32) | 83% |
+| 115 | [Aminimonk](data/species/alminimonk-utvikling.yaml) | Psychic / Fighting | Shields Down | 440 |  | 76% |
+| 116 | [Sparktera](data/species/zapitera-mindre-utv.yaml) | Steel / Electric | Volt Absorb, Magnet Pull, Steely Spirit (H) | 305 | Zapitera (Lv 35) | 79% |
+| 117 | [Zapitera](data/species/zapitera.yaml) | Steel / Electric | Levitate, Magnet Pull, Stalwart (H) | 480 |  | 83% |
+| 118 | [Viridub](data/species/viridub.yaml) | Grass | Leaf Mane, Grass Pelt, Chlorophyll (H) | 369 | Viridub Utvikling (Leaf Stone) | 83% |
+| 119 | [Viridub Utvikling](data/species/viridub-utvikling.yaml) | Grass | Leaf Mane, Grass Pelt, Chlorophyll (H) | 510 |  | 59% |
+| 120 | [Shadeem](data/species/shadeem.yaml) | Dark | Illusion | 330 | Shadrove (Dusk Stone) | 83% |
+| 121 | [Shadrove](data/species/shadrove.yaml) | Dark | Illusion | 510 |  | 83% |
+| 122 | [Autuman](data/species/autuman.yaml) | Grass / Fighting | Justified, Guts, Wind Rider (H) | 500 |  | 79% |
+| 123 | [Bugmight](data/species/bugmight.yaml) | Bug / Fighting | Justified, Guts, Tinted Lens (H) | 500 |  | 79% |
+| 124 | [Jawie](data/species/jawie.yaml) | Fire / Dragon | Strong Jaw, Intimidate, Dragonize (H) | 350 | Jawbreaker (Lv 42) | 83% |
+| 125 | [Jawbreaker](data/species/jawbreaker.yaml) | Fire / Dragon | Strong Jaw, Intimidate, Dragonize (H) | 515 |  | 83% |
+| 126 | [Dreadipede](data/species/dreadipede.yaml) | Bug / Flying | Mold Breaker, Battle Armor, Strong Jaw (H) | 360 | Dreadfang (Lv 59) | 79% |
+| 127 | [Dreadfang](data/species/dreadfang.yaml) | Bug / Flying | Mold Breaker, Moxie, Strong Jaw (H) | 550 |  | 83% |
+| 128 | [Aquat](data/species/surfer.yaml) | Water | Swift Swim, Water Absorb, Adaptability (H) | 330 | Aquway (Lv 25) | 83% |
+| 129 | [Aquway](data/species/subwaysurfer.yaml) | Water / Ground | Swift Swim, Storm Drain, Adaptability (H) | 495 |  | 83% |
+| 130 | [Grincho](data/species/grincho.yaml) | Normal / Ghost | Unnerve, Prankster, Shadow Tag (H) | 415 |  | 83% |
+| 131 | [Charcadet](data/species/glac-pee-mindre-evo.yaml) | Ice | Snow Cloak, Weak Armor, Ice Body (H) | 255 | Glacépée (Lv 30) | 79% |
+| 132 | [Glacépée](data/species/glac-p-e.yaml) | Ice / Fighting | Long Reach, Weak Armor, Sniper (H) | 525 |  | 83% |
+| 133 | [Diedo](data/species/diedo.yaml) | Flying | Mind's Eye | 200 | Seraphinnen (Lv 20) | 83% |
+| 134 | [Seraphinnen](data/species/seraphinnen.yaml) | Flying | Soul-Heart, Mind's Eye, Aerilate (H) | 540 |  | 83% |
+| 135 | [Riftbloom](data/species/riftbloom.yaml) | Ghost / Psychic | Prankster, Shadow Tag (H) | 265 | riftlees (Lv 26) | 83% |
+| 136 | [riftlees](data/species/riftlees.yaml) | Ghost / Psychic | Prankster, Shadow Tag (H) | 425 |  | 83% |
+| 137 | [G-Circuit](data/species/giga-circuit.yaml) | Electric | Motor Drive, Flare Boost, Transistor (H) | 500 |  | 83% |
+| 138 | [Strawboo](data/species/strawboo.yaml) | Water | Lightning Rod, Enticing Lure, Marvel Scale (H) | 240 | Wreckingbo (Lv 30) | 83% |
+| 139 | [Wreckingbo](data/species/wreckingboo.yaml) | Water | Lightning Rod, Enticing Lure, Marvel Scale (H) | 340 | Wreckdrake (Lv 48) | 79% |
+| 140 | [Wreckdrake](data/species/wreckingdrake.yaml) | Water / Dragon | Lightning Rod, Enticing Lure, Marvel Scale (H) | 540 |  | 79% |
+| 141 | [Rosie](data/species/rosie.yaml) | Grass / Fairy | Shadow Tag | 410 | Rosievoir (Lv 40) | 79% |
+| 142 | [Rosievoir](data/species/rosievoir.yaml) | Grass / Fairy | Shadow Tag | 505 |  | 83% |
+| 143 | [Sealma](data/species/whaldrill0.yaml) | Ice / Ground | Slush Rush, Sand Rush, Thick Fat (H) | 280 | Narburr (Lv 25) | 83% |
+| 144 | [Narburr](data/species/whaldrill.yaml) | Ice / Ground | Comatose, Oblivious, Thick Fat (H) | 450 | Whaldrill (Lv 42) | 83% |
+| 145 | [Whaldrill](data/species/whaldrill3.yaml) | Ice / Ground | Slush Rush, Sand Rush, Thick Fat (H) | 530 |  | 83% |
+| 146 | [Venofrib](data/species/venofrib.yaml) | Poison | Color Change, Poison Point, Protean (H) | 320 | Vendepiede (Lv 18) | 83% |
+| 147 | [Vendepiede](data/species/vendepiede.yaml) | Poison / Fire | Color Change, Spicy Spray, Protean (H) | 420 | Venorax (Lv 38) | 83% |
+| 148 | [Venorax](data/species/venorax.yaml) | Poison / Fire | Color Change, Spicy Spray, Protean (H) | 530 |  | 83% |
+| 149 | [Raymon](data/species/raymon.yaml) | Normal | Natural Cure, Bad Dreams | 540 |  | 79% |
+| 150 | [Crysteel](data/species/crysteel.yaml) | Steel / Rock | Clear Body, Pickup, Sand Force (H) | 290 | Crystax (Lv 35) | 83% |
+| 151 | [Crystax](data/species/crystax.yaml) | Steel / Rock | Crystal Body, Tough Claws, Sand Force (H) | 510 |  | 83% |
+| 152 | [Whyrmshade](data/species/whyrmshade.yaml) | Ghost | Cursed Body, Levitate, Infiltrator (H) | 340 | Abysspero (Lv 45) | 79% |
+| 153 | [Abysspero](data/species/abysspero.yaml) | Dragon / Ghost | Cursed Body, Berserk, Infiltrator (H) | 540 |  | 79% |
+| 154 | [Aqualoom](data/species/aqualoom.yaml) | Water / Steel | Rain Dish, Water Absorb, Unaware (H) | 450 |  | 83% |
+| 155 | [Cabat](data/species/catbat.yaml) | Dark / Flying | Unnerve, Frisk, Heckler (H) | 255 | Cobramp (Lv 22) | 83% |
+| 156 | [Cobramp](data/species/cobrabat.yaml) | Dark / Flying | Unnerve, Frisk, Heckler (H) | 455 |  | 83% |
+| 157 | [Horaxigon](data/species/horaxigon.yaml) | Steel / Dragon | Bulletproof, Download, Sheer Force (H) | 340 | Horaxander (Lv 45) | 83% |
+| 158 | [Horaxander](data/species/horaxander.yaml) | Steel / Dragon | Bulletproof, Download, Sheer Force (H) | 540 |  | 83% |
+| 159 | [Dinoactyl](data/species/dinoactyl.yaml) | Dragon / Ground | Rough Skin, Compound Eyes | 515 |  | 76% |
+| 160 | [Wondertusk](data/species/tusksir.yaml) | Normal / Fire | Heat Vocoder | 580 |  | 76% |
+| 161 | [Steinar](data/species/steinar.yaml) | Rock / Poison | Sturdy, Rock Head, Simple (H) | 420 | Steinarur (Other: Levled up with pokerus) | 76% |
+| 162 | [Steinarur](data/species/steinarur.yaml) | Rock / Poison | Sturdy, Rock Head, Simple (H) | 420 |  | 76% |
+| 163 | [Fleinar](data/species/fleinar.yaml) | Poison / Psychic | Curious Medicine, Effect Spore, Contrary (H) | 420 | Fleinmush (Other: level up with pokerus) | 76% |
+| 164 | [Fleinmush](data/species/fleinmuch.yaml) | Poison / Psychic | Curious Medicine, Effect Spore, Contrary (H) | 420 |  | 76% |
+| 165 | [Daytard](data/species/daytard.yaml) | Bug | Oblivious, Simple (H) | 195 | plumbuzzz (Lv 11) | 76% |
+| 166 | [plumbuzzz](data/species/plumbuzzz.yaml) | Bug | Swarm, Pure Power (H) | 360 | Demetiscet (Lv 18) | 76% |
+| 167 | [Demetiscet](data/species/demetiscet.yaml) | Bug | Slow Start, Truant (H) | 395 |  | 76% |
+| 168 | [Racedent](data/species/racedent.yaml) | Dark | Speed Boost, Limber, Quick Feet (H) | 255 | Ratpid (Lv 20) | 76% |
+| 169 | [Ratpid](data/species/ratpid.yaml) | Dark | Speed Boost, Limber, Quick Feet (H) | 415 |  | 76% |
+| 170 | [S.Rotom](data/species/s-rotom.yaml) | Electric | Levitate | 440 |  | 76% |
+| 171 | [Eiv](data/species/eiv.yaml) | Normal | Ball Fetch, Skill Link (H) | 340 | Eivfield (Friendship) | 48% |
+| 172 | [Eivfield](data/species/eivind.yaml) | Normal / Fighting | Ball Knowledge, Skill Link (H) | 490 |  | 69% |
+| 173 | [Subwooca](data/species/subwocada.yaml) | Bug / Electric | Swarm, Subwoofer, Compound Eyes (H) | 320 | Cicadj (Lv 28) | 76% |
+| 174 | [Cicadj](data/species/cicadj.yaml) | Bug / Electric | Swarm, Subwoofer, Compound Eyes (H) | 475 |  | 17% |
+| 175 | [Ibur](data/species/ibur.yaml) | Ice | Sheer Force | 284 | Tbur (Lv 24) | 41% |
+| 176 | [Tbur](data/species/tbur.yaml) | Ice | Sheer Force | 348 | Nebur (Lv 47) | 41% |
+| 177 | [Nebur](data/species/nebur.yaml) | Ice / Electric | As One (Zapitera) | 580 |  | 41% |
 | 178 | [Minant](data/species/minant.yaml) | Bug / Ground |  |  |  | 10% |
 | 179 | [Leo](data/species/leo.yaml) | Ice / Water | Arctic Swimmer, Oblivious, Thick Fat (H) | 280 | Leorime (Lv 25) | 79% |
 | 180 | [Leorime](data/species/leorime.yaml) | Ice / Water | Arctic Swimmer, Oblivious, Thick Fat (H) | 450 | Leothrax (Lv 42) | 79% |
@@ -196,7 +196,7 @@ What is still missing for each one: [TODO.md](TODO.md)
 | 185 | [Clut](data/species/clut.yaml) | Ground / Poison | Super Simple | 220 |  | 76% |
 | 186 | [Frankline](data/species/franklin.yaml) | Steel / Fairy | Cute Charm, Unburden, Hustle (H) | 327 |  | 31% |
 | 187 | [Franklion](data/species/franklion.yaml) | Steel / Fairy | Cute Charm, Unburden, Maneo el maneo (H) | 485 |  | 31% |
-| 188 | [Primal Gem](data/species/primal-gem.yaml) | Rock / Fairy | Protosynthesis | 570 |  | 31% |
+| 188 | *open slot* | | | | | |
 | 189 | *open slot* | | | | | |
 | 190 | *open slot* | | | | | |
 | 191 | *open slot* | | | | | |
@@ -223,16 +223,16 @@ What is still missing for each one: [TODO.md](TODO.md)
 | 212 | *open slot* | | | | | |
 | 213 | *open slot* | | | | | |
 | 214 | *open slot* | | | | | |
-| 215 | *open slot* | | | | | |
-| 216 | [Mantrage](data/species/kvartide.yaml) | Water / Ghost | Wandering Spirit, Water Absorb, Insomnia (H) | 485 |  | 45% |
-| 217 | [Balleisk](data/species/balleisk.yaml) | Dragon / Bug | Catch Master, Shield Dust (H) | 300 | Greation (Lv 30) | 83% |
-| 218 | [Greation](data/species/greation.yaml) | Dragon / Bug | Catch Master, Shield Dust (H) | 420 | Ultragon (Lv 55) | 83% |
-| 219 | [Ultragon](data/species/ultragon.yaml) | Dragon / Bug | Catch Master, Shield Dust (H) | 600 |  | 83% |
-| 220 | [Santrock](data/species/santrock.yaml) | Fire / Rock | Fire Mane, Flame Body, Solar Power (H) | 300 | Cindreon (Lv 30) | 79% |
-| 221 | [Cindreon](data/species/cindreon.yaml) | Fire / Rock | Fire Mane, Flame Body, Solar Power (H) | 420 | Custodix (Lv 55) | 79% |
-| 222 | [Custodix](data/species/custodix.yaml) | Fire / Rock | Fire Mane, Drought, Solar Power (H) | 600 |  | 79% |
-| 223 | [Wild Claws](data/species/wild-claws.yaml) | Fire / Fairy | Protosynthesis | 570 |  | 21% |
-| 224 | [Iron Bulb](data/species/iron-wire.yaml) | Electric | Quark Drive | 570 |  | 83% |
+| 215 | [Mantrage](data/species/kvartide.yaml) | Water / Ghost | Wandering Spirit, Water Absorb, Insomnia (H) | 485 |  | 45% |
+| 216 | [Balleisk](data/species/balleisk.yaml) | Dragon / Bug | Catch Master, Shield Dust (H) | 300 | Greation (Lv 30) | 83% |
+| 217 | [Greation](data/species/greation.yaml) | Dragon / Bug | Catch Master, Shield Dust (H) | 420 | Ultragon (Lv 55) | 83% |
+| 218 | [Ultragon](data/species/ultragon.yaml) | Dragon / Bug | Catch Master, Shield Dust (H) | 600 |  | 83% |
+| 219 | [Santrock](data/species/santrock.yaml) | Fire / Rock | Fire Mane, Flame Body, Solar Power (H) | 300 | Cindreon (Lv 30) | 79% |
+| 220 | [Cindreon](data/species/cindreon.yaml) | Fire / Rock | Fire Mane, Flame Body, Solar Power (H) | 420 | Custodix (Lv 55) | 79% |
+| 221 | [Custodix](data/species/custodix.yaml) | Fire / Rock | Fire Mane, Drought, Solar Power (H) | 600 |  | 79% |
+| 222 | [Primal Gem](data/species/primal-gem.yaml) | Rock / Fairy | Protosynthesis | 570 |  | 31% |
+| 223 | [Iron Bulb](data/species/iron-wire.yaml) | Electric | Quark Drive | 570 |  | 83% |
+| 224 | [Wild Claws](data/species/wild-claws.yaml) | Fire / Fairy | Protosynthesis | 570 |  | 21% |
 | 225 | [Thooji](data/species/thooji.yaml) | Fighting | Heavenly Pact | 600 |  | 76% |
 | 226 | [Goatjo](data/species/goatjo.yaml) | Psychic / Dragon | Wonder Guard | 600 |  | 79% |
 | 227 | [Sukunomon](data/species/sukunomon.yaml) | Fire / Dark | MalevolentShrine | 600 |  | 79% |

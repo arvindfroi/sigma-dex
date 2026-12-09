@@ -26084,6 +26084,245 @@
     },
     {
       "dex": 98,
+      "name": "Rhamp",
+      "credits": {
+        "designer": "Ruben",
+        "artist": "Ruben"
+      },
+      "types": [
+        "Psychic",
+        "Rock"
+      ],
+      "category": "Spark Rock",
+      "description": "It strikes rocks together with its\npsychic power. The sparks form the shape\nof a huge electric shark that circles\nover its head.\n",
+      "height_m": 1.3,
+      "weight_kg": 91.3,
+      "body_color": "yellow",
+      "abilities": {
+        "primary": null,
+        "secondary": null,
+        "hidden": null
+      },
+      "base_stats": {
+        "hp": 60,
+        "attack": 65,
+        "defense": 120,
+        "sp_attack": 130,
+        "sp_defense": 120,
+        "speed": 20
+      },
+      "ev_yield": {
+        "sp_attack": 3
+      },
+      "catch_rate": 45,
+      "base_exp": 181,
+      "growth_rate": "medium_fast",
+      "base_friendship": 70,
+      "gender": 50,
+      "egg_groups": [
+        "mineral"
+      ],
+      "egg_cycles": 20,
+      "held_items": {
+        "common": null,
+        "rare": null
+      },
+      "evolutions": [],
+      "forms": [],
+      "learnset": {
+        "level_up": [
+          {
+            "level": 1,
+            "move": "Confusion"
+          },
+          {
+            "level": 1,
+            "move": "Growl"
+          },
+          {
+            "level": 1,
+            "move": "Harden"
+          },
+          {
+            "level": 1,
+            "move": "Protect"
+          },
+          {
+            "level": 10,
+            "move": "Hypnosis"
+          },
+          {
+            "level": 18,
+            "move": "Ancient Power"
+          },
+          {
+            "level": 18,
+            "move": "Psybeam"
+          },
+          {
+            "level": 20,
+            "move": "Psyshock"
+          },
+          {
+            "level": 20,
+            "move": "Safeguard"
+          },
+          {
+            "level": 25,
+            "move": "Extrasensory"
+          },
+          {
+            "level": 30,
+            "move": "Power Gem"
+          },
+          {
+            "level": 35,
+            "move": "Expanding Force"
+          },
+          {
+            "level": 37,
+            "move": "Calm Mind"
+          },
+          {
+            "level": 40,
+            "move": "Psychic"
+          },
+          {
+            "level": 45,
+            "move": "Recover"
+          },
+          {
+            "level": 50,
+            "move": "Future Sight"
+          }
+        ],
+        "tm_hm": [
+          "Calm Mind",
+          "Toxic",
+          "Hidden Power",
+          "Sunny Day",
+          "Hyper Beam",
+          "Light Screen",
+          "Protect",
+          "Rain Dance",
+          "Safeguard",
+          "Frustration",
+          "Earthquake",
+          "Return",
+          "Psychic",
+          "Shadow Ball",
+          "Double Team",
+          "Reflect",
+          "Sandstorm",
+          "Rock Tomb",
+          "Facade",
+          "Secret Power",
+          "Rest",
+          "Attract",
+          "Skill Swap",
+          "Focus Blast",
+          "Energy Ball",
+          "Endure",
+          "Giga Impact",
+          "Rock Polish",
+          "Flash",
+          "Stone Edge",
+          "Thunder Wave",
+          "Stealth Rock",
+          "Psych Up",
+          "Rock Slide",
+          "Sleep Talk",
+          "Natural Gift",
+          "Grass Knot",
+          "Swagger",
+          "Substitute",
+          "Trick Room",
+          "Psyshock",
+          "Bulldoze",
+          "Psychic Terrain",
+          "Expanding Force"
+        ],
+        "tutor": [
+          "Ancient Power",
+          "Body Slam",
+          "Earth Power",
+          "Power Gem",
+          "Zen Headbutt"
+        ],
+        "egg": []
+      },
+      "encounters": [],
+      "design": {
+        "concept": "A rock that makes a giant shark out of electric sparks above itself.",
+        "name_origin": null,
+        "notes": null,
+        "wishes": null,
+        "claude_fill": false,
+        "filled_by_claude": [
+          "level-up moves",
+          "TM/HM moves",
+          "tutor moves",
+          "height",
+          "weight",
+          "body color",
+          "catch rate",
+          "base exp",
+          "growth rate",
+          "base friendship",
+          "gender",
+          "egg groups",
+          "egg cycles",
+          "category",
+          "description",
+          "concept",
+          "footprint"
+        ],
+        "claude_sure": {
+          "level-up moves": 53,
+          "TM/HM moves": 58,
+          "tutor moves": 48,
+          "height": 55,
+          "weight": 35,
+          "body color": 90,
+          "catch rate": 60,
+          "base exp": 85,
+          "growth rate": 47,
+          "base friendship": 90,
+          "gender": 60,
+          "egg groups": 45,
+          "egg cycles": 65,
+          "category": 70,
+          "description": 70,
+          "concept": 75,
+          "footprint": 60
+        },
+        "body_shape": "a body with fins",
+        "movement": "It floats in the air, swimming with its fins.",
+        "look": "Its a rock pokemon using its psycic powers to make sparks with rocks, wich project an electric shark over itself."
+      },
+      "assets": {
+        "concept_art": "assets/concept-art/rhamp/2784.webp",
+        "front_sprite": null,
+        "front_anim": null,
+        "back_sprite": null,
+        "icon": null,
+        "footprint": "hgss:337",
+        "shiny_palette": null,
+        "cry": null
+      },
+      "engine": {
+        "no_flip": false,
+        "elevation": 0,
+        "front_y_offset": null,
+        "back_y_offset": null,
+        "icon_palette": null,
+        "safari_flee_rate": 0,
+        "anim_from": "Spiritomb"
+      },
+      "id": "rhamp"
+    },
+    {
+      "dex": 99,
       "name": "Tortoplasm",
       "credits": {
         "designer": "Arvind",
@@ -26332,7 +26571,7 @@
       "id": "tortoplasm"
     },
     {
-      "dex": 99,
+      "dex": 100,
       "name": "Fossitoise",
       "credits": {
         "designer": "Arvind",
@@ -26581,7 +26820,7 @@
       "id": "tortoplasm-utviklet"
     },
     {
-      "dex": 100,
+      "dex": 101,
       "name": "Slothbaby",
       "credits": {
         "designer": "Emil Venge-Kvamme",
@@ -26817,7 +27056,7 @@
       "id": "slothbaby"
     },
     {
-      "dex": 101,
+      "dex": 102,
       "name": "Slothku",
       "credits": {
         "designer": "Emil Venge-Kvamme",
@@ -27136,7 +27375,7 @@
       "id": "slothbaby-utviklet"
     },
     {
-      "dex": 102,
+      "dex": 103,
       "name": "Terratyson",
       "credits": {
         "designer": "Emil Venge-Kvamme",
@@ -27396,7 +27635,7 @@
       "id": "gaiafinn"
     },
     {
-      "dex": 103,
+      "dex": 104,
       "name": "Obsidog",
       "credits": {
         "designer": "Emil Venge-Kvamme",
@@ -27660,7 +27899,7 @@
       "id": "obsidog"
     },
     {
-      "dex": 104,
+      "dex": 105,
       "name": "Geronimok",
       "credits": {
         "designer": "Casper",
@@ -27938,7 +28177,7 @@
       "id": "obsidog-utvikling"
     },
     {
-      "dex": 105,
+      "dex": 106,
       "name": "Slamquake",
       "credits": {
         "designer": "Ivar",
@@ -28250,7 +28489,7 @@
       "id": "slamquake"
     },
     {
-      "dex": 106,
+      "dex": 107,
       "name": "Limulk",
       "credits": {
         "designer": "Arvind",
@@ -28522,7 +28761,7 @@
       "id": "limulk"
     },
     {
-      "dex": 107,
+      "dex": 108,
       "name": "Mortbulk",
       "credits": {
         "designer": "Arvind",
@@ -28801,7 +29040,7 @@
       "id": "mortbulk"
     },
     {
-      "dex": 108,
+      "dex": 109,
       "name": "Big musi",
       "credits": {
         "designer": "Arvind",
@@ -29107,7 +29346,7 @@
       "id": "big-musi"
     },
     {
-      "dex": 109,
+      "dex": 110,
       "name": "Phantomb",
       "credits": {
         "designer": "Ivar",
@@ -29355,7 +29594,7 @@
       "id": "phantomb"
     },
     {
-      "dex": 110,
+      "dex": 111,
       "name": "Phantail",
       "credits": {
         "designer": "Ivar",
@@ -29620,7 +29859,7 @@
       "id": "sjef"
     },
     {
-      "dex": 111,
+      "dex": 112,
       "name": "Oraclet",
       "credits": {
         "designer": "Johannes",
@@ -29866,7 +30105,7 @@
       "id": "oraclet"
     },
     {
-      "dex": 112,
+      "dex": 113,
       "name": "Oraclaw",
       "credits": {
         "designer": "Johannes",
@@ -30174,7 +30413,7 @@
       "id": "oraclaw"
     },
     {
-      "dex": 113,
+      "dex": 114,
       "name": "Minimonk",
       "credits": {
         "designer": "Emil Venge-Kvamme",
@@ -30449,7 +30688,7 @@
       "id": "alminimonk"
     },
     {
-      "dex": 114,
+      "dex": 115,
       "name": "Aminimonk",
       "credits": {
         "designer": "Emil Venge-Kvamme",
@@ -30773,7 +31012,7 @@
       "id": "alminimonk-utvikling"
     },
     {
-      "dex": 115,
+      "dex": 116,
       "name": "Sparktera",
       "credits": {
         "designer": "Ruben",
@@ -31011,7 +31250,7 @@
       "id": "zapitera-mindre-utv"
     },
     {
-      "dex": 116,
+      "dex": 117,
       "name": "Zapitera",
       "credits": {
         "designer": "Ruben & Emil",
@@ -31302,7 +31541,7 @@
       "id": "zapitera"
     },
     {
-      "dex": 117,
+      "dex": 118,
       "name": "Viridub",
       "credits": {
         "designer": "Rebekka",
@@ -31528,7 +31767,7 @@
       "id": "viridub"
     },
     {
-      "dex": 118,
+      "dex": 119,
       "name": "Viridub Utvikling",
       "credits": {
         "designer": null,
@@ -31774,7 +32013,7 @@
       "id": "viridub-utvikling"
     },
     {
-      "dex": 119,
+      "dex": 120,
       "name": "Shadeem",
       "credits": {
         "designer": "Michael",
@@ -32030,7 +32269,7 @@
       "id": "shadeem"
     },
     {
-      "dex": 120,
+      "dex": 121,
       "name": "Shadrove",
       "credits": {
         "designer": "Micheal",
@@ -32293,7 +32532,7 @@
       "id": "shadrove"
     },
     {
-      "dex": 121,
+      "dex": 122,
       "name": "Autuman",
       "credits": {
         "designer": "Arvind",
@@ -32565,7 +32804,7 @@
       "id": "autuman"
     },
     {
-      "dex": 122,
+      "dex": 123,
       "name": "Bugmight",
       "credits": {
         "designer": "Emil Venge-Kvamme",
@@ -32822,7 +33061,7 @@
       "id": "bugmight"
     },
     {
-      "dex": 123,
+      "dex": 124,
       "name": "Jawie",
       "credits": {
         "designer": "Ivar",
@@ -33087,7 +33326,7 @@
       "id": "jawie"
     },
     {
-      "dex": 124,
+      "dex": 125,
       "name": "Jawbreaker",
       "credits": {
         "designer": "Ivar",
@@ -33364,7 +33603,7 @@
       "id": "jawbreaker"
     },
     {
-      "dex": 125,
+      "dex": 126,
       "name": "Dreadipede",
       "credits": {
         "designer": "Ivar",
@@ -33614,7 +33853,7 @@
       "id": "dreadipede"
     },
     {
-      "dex": 126,
+      "dex": 127,
       "name": "Dreadfang",
       "credits": {
         "designer": "Ivar",
@@ -33868,7 +34107,7 @@
       "id": "dreadfang"
     },
     {
-      "dex": 127,
+      "dex": 128,
       "name": "Aquat",
       "credits": {
         "designer": "Ivar",
@@ -34109,7 +34348,7 @@
       "id": "surfer"
     },
     {
-      "dex": 128,
+      "dex": 129,
       "name": "Aquway",
       "credits": {
         "designer": "Ivar",
@@ -34395,7 +34634,7 @@
       "id": "subwaysurfer"
     },
     {
-      "dex": 129,
+      "dex": 130,
       "name": "Grincho",
       "credits": {
         "designer": "Michael",
@@ -34659,7 +34898,7 @@
       "id": "grincho"
     },
     {
-      "dex": 130,
+      "dex": 131,
       "name": "Charcadet",
       "credits": {
         "designer": "Emil",
@@ -34909,7 +35148,7 @@
       "id": "glac-pee-mindre-evo"
     },
     {
-      "dex": 131,
+      "dex": 132,
       "name": "Glacépée",
       "credits": {
         "designer": "Emil Venge-Kvamme",
@@ -35215,7 +35454,7 @@
       "id": "glac-p-e"
     },
     {
-      "dex": 132,
+      "dex": 133,
       "name": "Diedo",
       "credits": {
         "designer": "Magnus",
@@ -35453,7 +35692,7 @@
       "id": "diedo"
     },
     {
-      "dex": 133,
+      "dex": 134,
       "name": "Seraphinnen",
       "credits": {
         "designer": "Magnus",
@@ -35777,7 +36016,7 @@
       "id": "seraphinnen"
     },
     {
-      "dex": 134,
+      "dex": 135,
       "name": "Riftbloom",
       "credits": {
         "designer": "Michael",
@@ -36040,7 +36279,7 @@
       "id": "riftbloom"
     },
     {
-      "dex": 135,
+      "dex": 136,
       "name": "riftlees",
       "credits": {
         "designer": "Michael",
@@ -36324,7 +36563,7 @@
       "id": "riftlees"
     },
     {
-      "dex": 136,
+      "dex": 137,
       "name": "G-Circuit",
       "credits": {
         "designer": "Ruben",
@@ -36571,7 +36810,7 @@
       "id": "giga-circuit"
     },
     {
-      "dex": 137,
+      "dex": 138,
       "name": "Strawboo",
       "credits": {
         "designer": "Ruben",
@@ -36823,7 +37062,7 @@
       "id": "strawboo"
     },
     {
-      "dex": 138,
+      "dex": 139,
       "name": "Wreckingbo",
       "credits": {
         "designer": "Ruben",
@@ -37095,7 +37334,7 @@
       "id": "wreckingboo"
     },
     {
-      "dex": 139,
+      "dex": 140,
       "name": "Wreckdrake",
       "credits": {
         "designer": "Ruben",
@@ -37342,7 +37581,7 @@
       "id": "wreckingdrake"
     },
     {
-      "dex": 140,
+      "dex": 141,
       "name": "Rosie",
       "credits": {
         "designer": "Ivar",
@@ -37596,7 +37835,7 @@
       "id": "rosie"
     },
     {
-      "dex": 141,
+      "dex": 142,
       "name": "Rosievoir",
       "credits": {
         "designer": "Ivar",
@@ -37876,7 +38115,7 @@
       "id": "rosievoir"
     },
     {
-      "dex": 142,
+      "dex": 143,
       "name": "Sealma",
       "credits": {
         "designer": "Arvind",
@@ -38142,7 +38381,7 @@
       "id": "whaldrill0"
     },
     {
-      "dex": 143,
+      "dex": 144,
       "name": "Narburr",
       "credits": {
         "designer": "Emil",
@@ -38407,7 +38646,7 @@
       "id": "whaldrill"
     },
     {
-      "dex": 144,
+      "dex": 145,
       "name": "Whaldrill",
       "credits": {
         "designer": "Emil",
@@ -38694,7 +38933,7 @@
       "id": "whaldrill3"
     },
     {
-      "dex": 145,
+      "dex": 146,
       "name": "Venofrib",
       "credits": {
         "designer": "Michael",
@@ -38930,7 +39169,7 @@
       "id": "venofrib"
     },
     {
-      "dex": 146,
+      "dex": 147,
       "name": "Vendepiede",
       "credits": {
         "designer": "Michael",
@@ -39232,7 +39471,7 @@
       "id": "vendepiede"
     },
     {
-      "dex": 147,
+      "dex": 148,
       "name": "Venorax",
       "credits": {
         "designer": "Michael",
@@ -39567,7 +39806,7 @@
       "id": "venorax"
     },
     {
-      "dex": 148,
+      "dex": 149,
       "name": "Raymon",
       "credits": {
         "designer": "Ivar",
@@ -39769,7 +40008,7 @@
       "id": "raymon"
     },
     {
-      "dex": 149,
+      "dex": 150,
       "name": "Crysteel",
       "credits": {
         "designer": "Michael",
@@ -40012,7 +40251,7 @@
       "id": "crysteel"
     },
     {
-      "dex": 150,
+      "dex": 151,
       "name": "Crystax",
       "credits": {
         "designer": "michael",
@@ -40295,7 +40534,7 @@
       "id": "crystax"
     },
     {
-      "dex": 151,
+      "dex": 152,
       "name": "Whyrmshade",
       "credits": {
         "designer": "Michael",
@@ -40538,7 +40777,7 @@
       "id": "whyrmshade"
     },
     {
-      "dex": 152,
+      "dex": 153,
       "name": "Abysspero",
       "credits": {
         "designer": "Michael",
@@ -40835,7 +41074,7 @@
       "id": "abysspero"
     },
     {
-      "dex": 153,
+      "dex": 154,
       "name": "Aqualoom",
       "credits": {
         "designer": "Michael",
@@ -41076,7 +41315,7 @@
       "id": "aqualoom"
     },
     {
-      "dex": 154,
+      "dex": 155,
       "name": "Cabat",
       "credits": {
         "designer": "Ivar",
@@ -41322,7 +41561,7 @@
       "id": "catbat"
     },
     {
-      "dex": 155,
+      "dex": 156,
       "name": "Cobramp",
       "credits": {
         "designer": "Ivar",
@@ -41591,7 +41830,7 @@
       "id": "cobrabat"
     },
     {
-      "dex": 156,
+      "dex": 157,
       "name": "Horaxigon",
       "credits": {
         "designer": "Ivar",
@@ -41822,7 +42061,7 @@
       "id": "horaxigon"
     },
     {
-      "dex": 157,
+      "dex": 158,
       "name": "Horaxander",
       "credits": {
         "designer": "Ivar",
@@ -42083,7 +42322,7 @@
       "id": "horaxander"
     },
     {
-      "dex": 158,
+      "dex": 159,
       "name": "Dinoactyl",
       "credits": {
         "designer": "Arvind",
@@ -42295,7 +42534,7 @@
       "id": "dinoactyl"
     },
     {
-      "dex": 159,
+      "dex": 160,
       "name": "Wondertusk",
       "credits": {
         "designer": "Arvind",
@@ -42525,7 +42764,7 @@
       "id": "tusksir"
     },
     {
-      "dex": 160,
+      "dex": 161,
       "name": "Steinar",
       "credits": {
         "designer": "Arvind",
@@ -42773,7 +43012,7 @@
       "id": "steinar"
     },
     {
-      "dex": 161,
+      "dex": 162,
       "name": "Steinarur",
       "credits": {
         "designer": "Fridrik",
@@ -43004,7 +43243,7 @@
       "id": "steinarur"
     },
     {
-      "dex": 162,
+      "dex": 163,
       "name": "Fleinar",
       "credits": {
         "designer": "Arvind",
@@ -43262,7 +43501,7 @@
       "id": "fleinar"
     },
     {
-      "dex": 163,
+      "dex": 164,
       "name": "Fleinmush",
       "credits": {
         "designer": "fridrik",
@@ -43489,7 +43728,7 @@
       "id": "fleinmuch"
     },
     {
-      "dex": 164,
+      "dex": 165,
       "name": "Daytard",
       "credits": {
         "designer": "Arvind",
@@ -43688,7 +43927,7 @@
       "id": "daytard"
     },
     {
-      "dex": 165,
+      "dex": 166,
       "name": "plumbuzzz",
       "credits": {
         "designer": "Arvind",
@@ -43900,7 +44139,7 @@
       "id": "plumbuzzz"
     },
     {
-      "dex": 166,
+      "dex": 167,
       "name": "Demetiscet",
       "credits": {
         "designer": "Arvind",
@@ -44114,7 +44353,7 @@
       "id": "demetiscet"
     },
     {
-      "dex": 167,
+      "dex": 168,
       "name": "Racedent",
       "credits": {
         "designer": "Arvind",
@@ -44340,7 +44579,7 @@
       "id": "racedent"
     },
     {
-      "dex": 168,
+      "dex": 169,
       "name": "Ratpid",
       "credits": {
         "designer": "Arvind",
@@ -44587,7 +44826,7 @@
       "id": "ratpid"
     },
     {
-      "dex": 169,
+      "dex": 170,
       "name": "S.Rotom",
       "credits": {
         "designer": "Magnus",
@@ -44945,7 +45184,7 @@
       "id": "s-rotom"
     },
     {
-      "dex": 170,
+      "dex": 171,
       "name": "Eiv",
       "credits": {
         "designer": "Eiv",
@@ -45050,7 +45289,7 @@
       "id": "eiv"
     },
     {
-      "dex": 171,
+      "dex": 172,
       "name": "Eivfield",
       "credits": {
         "designer": "Eiv",
@@ -45217,7 +45456,7 @@
       "id": "eivind"
     },
     {
-      "dex": 172,
+      "dex": 173,
       "name": "Subwooca",
       "credits": {
         "designer": "Emil",
@@ -45457,7 +45696,7 @@
       "id": "subwocada"
     },
     {
-      "dex": 173,
+      "dex": 174,
       "name": "Cicadj",
       "credits": {
         "designer": null,
@@ -45545,7 +45784,7 @@
       "id": "cicadj"
     },
     {
-      "dex": 174,
+      "dex": 175,
       "name": "Ibur",
       "credits": {
         "designer": "Ruben",
@@ -45649,7 +45888,7 @@
       "id": "ibur"
     },
     {
-      "dex": 175,
+      "dex": 176,
       "name": "Tbur",
       "credits": {
         "designer": "Ruben",
@@ -45757,7 +45996,7 @@
       "id": "tbur"
     },
     {
-      "dex": 176,
+      "dex": 177,
       "name": "Nebur",
       "credits": {
         "designer": "Ruben",
@@ -45874,245 +46113,6 @@
         "anim_from": "Electivire"
       },
       "id": "nebur"
-    },
-    {
-      "dex": 177,
-      "name": "Rhamp",
-      "credits": {
-        "designer": "Ruben",
-        "artist": "Ruben"
-      },
-      "types": [
-        "Psychic",
-        "Rock"
-      ],
-      "category": "Spark Rock",
-      "description": "It strikes rocks together with its\npsychic power. The sparks form the shape\nof a huge electric shark that circles\nover its head.\n",
-      "height_m": 1.3,
-      "weight_kg": 91.3,
-      "body_color": "yellow",
-      "abilities": {
-        "primary": null,
-        "secondary": null,
-        "hidden": null
-      },
-      "base_stats": {
-        "hp": 60,
-        "attack": 65,
-        "defense": 120,
-        "sp_attack": 130,
-        "sp_defense": 120,
-        "speed": 20
-      },
-      "ev_yield": {
-        "sp_attack": 3
-      },
-      "catch_rate": 45,
-      "base_exp": 181,
-      "growth_rate": "medium_fast",
-      "base_friendship": 70,
-      "gender": 50,
-      "egg_groups": [
-        "mineral"
-      ],
-      "egg_cycles": 20,
-      "held_items": {
-        "common": null,
-        "rare": null
-      },
-      "evolutions": [],
-      "forms": [],
-      "learnset": {
-        "level_up": [
-          {
-            "level": 1,
-            "move": "Confusion"
-          },
-          {
-            "level": 1,
-            "move": "Growl"
-          },
-          {
-            "level": 1,
-            "move": "Harden"
-          },
-          {
-            "level": 1,
-            "move": "Protect"
-          },
-          {
-            "level": 10,
-            "move": "Hypnosis"
-          },
-          {
-            "level": 18,
-            "move": "Ancient Power"
-          },
-          {
-            "level": 18,
-            "move": "Psybeam"
-          },
-          {
-            "level": 20,
-            "move": "Psyshock"
-          },
-          {
-            "level": 20,
-            "move": "Safeguard"
-          },
-          {
-            "level": 25,
-            "move": "Extrasensory"
-          },
-          {
-            "level": 30,
-            "move": "Power Gem"
-          },
-          {
-            "level": 35,
-            "move": "Expanding Force"
-          },
-          {
-            "level": 37,
-            "move": "Calm Mind"
-          },
-          {
-            "level": 40,
-            "move": "Psychic"
-          },
-          {
-            "level": 45,
-            "move": "Recover"
-          },
-          {
-            "level": 50,
-            "move": "Future Sight"
-          }
-        ],
-        "tm_hm": [
-          "Calm Mind",
-          "Toxic",
-          "Hidden Power",
-          "Sunny Day",
-          "Hyper Beam",
-          "Light Screen",
-          "Protect",
-          "Rain Dance",
-          "Safeguard",
-          "Frustration",
-          "Earthquake",
-          "Return",
-          "Psychic",
-          "Shadow Ball",
-          "Double Team",
-          "Reflect",
-          "Sandstorm",
-          "Rock Tomb",
-          "Facade",
-          "Secret Power",
-          "Rest",
-          "Attract",
-          "Skill Swap",
-          "Focus Blast",
-          "Energy Ball",
-          "Endure",
-          "Giga Impact",
-          "Rock Polish",
-          "Flash",
-          "Stone Edge",
-          "Thunder Wave",
-          "Stealth Rock",
-          "Psych Up",
-          "Rock Slide",
-          "Sleep Talk",
-          "Natural Gift",
-          "Grass Knot",
-          "Swagger",
-          "Substitute",
-          "Trick Room",
-          "Psyshock",
-          "Bulldoze",
-          "Psychic Terrain",
-          "Expanding Force"
-        ],
-        "tutor": [
-          "Ancient Power",
-          "Body Slam",
-          "Earth Power",
-          "Power Gem",
-          "Zen Headbutt"
-        ],
-        "egg": []
-      },
-      "encounters": [],
-      "design": {
-        "concept": "A rock that makes a giant shark out of electric sparks above itself.",
-        "name_origin": null,
-        "notes": null,
-        "wishes": null,
-        "claude_fill": false,
-        "filled_by_claude": [
-          "level-up moves",
-          "TM/HM moves",
-          "tutor moves",
-          "height",
-          "weight",
-          "body color",
-          "catch rate",
-          "base exp",
-          "growth rate",
-          "base friendship",
-          "gender",
-          "egg groups",
-          "egg cycles",
-          "category",
-          "description",
-          "concept",
-          "footprint"
-        ],
-        "claude_sure": {
-          "level-up moves": 53,
-          "TM/HM moves": 58,
-          "tutor moves": 48,
-          "height": 55,
-          "weight": 35,
-          "body color": 90,
-          "catch rate": 60,
-          "base exp": 85,
-          "growth rate": 47,
-          "base friendship": 90,
-          "gender": 60,
-          "egg groups": 45,
-          "egg cycles": 65,
-          "category": 70,
-          "description": 70,
-          "concept": 75,
-          "footprint": 60
-        },
-        "body_shape": "a body with fins",
-        "movement": "It floats in the air, swimming with its fins.",
-        "look": "Its a rock pokemon using its psycic powers to make sparks with rocks, wich project an electric shark over itself."
-      },
-      "assets": {
-        "concept_art": "assets/concept-art/rhamp/2784.webp",
-        "front_sprite": null,
-        "front_anim": null,
-        "back_sprite": null,
-        "icon": null,
-        "footprint": "hgss:337",
-        "shiny_palette": null,
-        "cry": null
-      },
-      "engine": {
-        "no_flip": false,
-        "elevation": 0,
-        "front_y_offset": null,
-        "back_y_offset": null,
-        "icon_palette": null,
-        "safari_flee_rate": 0,
-        "anim_from": "Spiritomb"
-      },
-      "id": "rhamp"
     },
     {
       "dex": 178,
@@ -48184,102 +48184,7 @@
       "id": "franklion"
     },
     {
-      "dex": 188,
-      "name": "Primal Gem",
-      "credits": {
-        "designer": "Joar",
-        "artist": "Joar"
-      },
-      "types": [
-        "Rock",
-        "Fairy"
-      ],
-      "category": null,
-      "description": null,
-      "height_m": null,
-      "weight_kg": null,
-      "body_color": null,
-      "abilities": {
-        "primary": "Protosynthesis",
-        "secondary": null,
-        "hidden": null
-      },
-      "base_stats": {
-        "hp": 110,
-        "attack": 70,
-        "defense": 126,
-        "sp_attack": 150,
-        "sp_defense": 105,
-        "speed": 9
-      },
-      "ev_yield": null,
-      "catch_rate": null,
-      "base_exp": null,
-      "growth_rate": null,
-      "base_friendship": null,
-      "gender": null,
-      "egg_groups": [],
-      "egg_cycles": null,
-      "held_items": {
-        "common": null,
-        "rare": null
-      },
-      "evolutions": [],
-      "forms": [],
-      "learnset": {
-        "level_up": [
-          {
-            "level": 1,
-            "move": "Trick Room"
-          },
-          {
-            "level": 1,
-            "move": "Power Gem"
-          },
-          {
-            "level": 1,
-            "move": "Infinity beam"
-          }
-        ],
-        "tm_hm": [],
-        "tutor": [],
-        "egg": []
-      },
-      "encounters": [],
-      "design": {
-        "concept": "Primal Geode is said to be composed of six ancient minerals, each containing a mysterious energy that predates the creation of the world. When these energies converge within its iridescent horn, it is believed to gain the power to distort the very fabric of reality.",
-        "name_origin": null,
-        "notes": null,
-        "wishes": "bulky special attacker.",
-        "claude_fill": true,
-        "filled_by_claude": [],
-        "body_shape": "a serpentine body",
-        "movement": "It slithers along the ground.",
-        "look": "it's body is made of gemstones"
-      },
-      "assets": {
-        "concept_art": "assets/concept-art/primal-gem/7656.webp",
-        "front_sprite": null,
-        "front_anim": null,
-        "back_sprite": null,
-        "icon": null,
-        "footprint": null,
-        "shiny_palette": "assets/shiny/primal-gem.json",
-        "cry": "assets/cries/primal-gem.json"
-      },
-      "engine": {
-        "no_flip": false,
-        "elevation": 0,
-        "front_y_offset": null,
-        "back_y_offset": null,
-        "icon_palette": null,
-        "safari_flee_rate": 0,
-        "anim_from": "Onix"
-      },
-      "id": "primal-gem"
-    },
-    {
-      "dex": 216,
+      "dex": 215,
       "name": "Mantrage",
       "credits": {
         "designer": "Casper",
@@ -48412,7 +48317,7 @@
       "id": "kvartide"
     },
     {
-      "dex": 217,
+      "dex": 216,
       "name": "Balleisk",
       "credits": {
         "designer": "Arvind",
@@ -48667,7 +48572,7 @@
       "id": "balleisk"
     },
     {
-      "dex": 218,
+      "dex": 217,
       "name": "Greation",
       "credits": {
         "designer": "Arvind",
@@ -48940,7 +48845,7 @@
       "id": "greation"
     },
     {
-      "dex": 219,
+      "dex": 218,
       "name": "Ultragon",
       "credits": {
         "designer": "Arvind",
@@ -49287,7 +49192,7 @@
       "id": "ultragon"
     },
     {
-      "dex": 220,
+      "dex": 219,
       "name": "Santrock",
       "credits": {
         "designer": "Casper",
@@ -49549,7 +49454,7 @@
       "id": "santrock"
     },
     {
-      "dex": 221,
+      "dex": 220,
       "name": "Cindreon",
       "credits": {
         "designer": "Casper",
@@ -49820,7 +49725,7 @@
       "id": "cindreon"
     },
     {
-      "dex": 222,
+      "dex": 221,
       "name": "Custodix",
       "credits": {
         "designer": "Casper",
@@ -50128,14 +50033,14 @@
       "id": "custodix"
     },
     {
-      "dex": 223,
-      "name": "Wild Claws",
+      "dex": 222,
+      "name": "Primal Gem",
       "credits": {
-        "designer": "Emil",
-        "artist": null
+        "designer": "Joar",
+        "artist": "Joar"
       },
       "types": [
-        "Fire",
+        "Rock",
         "Fairy"
       ],
       "category": null,
@@ -50149,16 +50054,14 @@
         "hidden": null
       },
       "base_stats": {
-        "hp": 80,
-        "attack": 136,
-        "defense": 84,
-        "sp_attack": 58,
-        "sp_defense": 84,
-        "speed": 128
+        "hp": 110,
+        "attack": 70,
+        "defense": 126,
+        "sp_attack": 150,
+        "sp_defense": 105,
+        "speed": 9
       },
-      "ev_yield": {
-        "attack": 3
-      },
+      "ev_yield": null,
       "catch_rate": null,
       "base_exp": null,
       "growth_rate": null,
@@ -50173,37 +50076,45 @@
       "evolutions": [],
       "forms": [],
       "learnset": {
-        "level_up": [],
+        "level_up": [
+          {
+            "level": 1,
+            "move": "Trick Room"
+          },
+          {
+            "level": 1,
+            "move": "Power Gem"
+          },
+          {
+            "level": 1,
+            "move": "Infinity beam"
+          }
+        ],
         "tm_hm": [],
         "tutor": [],
         "egg": []
       },
       "encounters": [],
       "design": {
-        "concept": null,
+        "concept": "Primal Geode is said to be composed of six ancient minerals, each containing a mysterious energy that predates the creation of the world. When these energies converge within its iridescent horn, it is believed to gain the power to distort the very fabric of reality.",
         "name_origin": null,
         "notes": null,
-        "wishes": null,
-        "claude_fill": false,
-        "filled_by_claude": [
-          "footprint"
-        ],
-        "claude_sure": {
-          "footprint": 60
-        },
-        "body_shape": null,
-        "movement": null,
-        "look": null
+        "wishes": "bulky special attacker.",
+        "claude_fill": true,
+        "filled_by_claude": [],
+        "body_shape": "a serpentine body",
+        "movement": "It slithers along the ground.",
+        "look": "it's body is made of gemstones"
       },
       "assets": {
-        "concept_art": null,
+        "concept_art": "assets/concept-art/primal-gem/7656.webp",
         "front_sprite": null,
         "front_anim": null,
         "back_sprite": null,
         "icon": null,
-        "footprint": "hgss:136",
-        "shiny_palette": null,
-        "cry": null
+        "footprint": null,
+        "shiny_palette": "assets/shiny/primal-gem.json",
+        "cry": "assets/cries/primal-gem.json"
       },
       "engine": {
         "no_flip": false,
@@ -50211,12 +50122,13 @@
         "front_y_offset": null,
         "back_y_offset": null,
         "icon_palette": null,
-        "safari_flee_rate": 0
+        "safari_flee_rate": 0,
+        "anim_from": "Onix"
       },
-      "id": "wild-claws"
+      "id": "primal-gem"
     },
     {
-      "dex": 224,
+      "dex": 223,
       "name": "Iron Bulb",
       "credits": {
         "designer": "Arvind",
@@ -50436,6 +50348,94 @@
         "anim_from": "Elekid"
       },
       "id": "iron-wire"
+    },
+    {
+      "dex": 224,
+      "name": "Wild Claws",
+      "credits": {
+        "designer": "Emil",
+        "artist": null
+      },
+      "types": [
+        "Fire",
+        "Fairy"
+      ],
+      "category": null,
+      "description": null,
+      "height_m": null,
+      "weight_kg": null,
+      "body_color": null,
+      "abilities": {
+        "primary": "Protosynthesis",
+        "secondary": null,
+        "hidden": null
+      },
+      "base_stats": {
+        "hp": 80,
+        "attack": 136,
+        "defense": 84,
+        "sp_attack": 58,
+        "sp_defense": 84,
+        "speed": 128
+      },
+      "ev_yield": {
+        "attack": 3
+      },
+      "catch_rate": null,
+      "base_exp": null,
+      "growth_rate": null,
+      "base_friendship": null,
+      "gender": null,
+      "egg_groups": [],
+      "egg_cycles": null,
+      "held_items": {
+        "common": null,
+        "rare": null
+      },
+      "evolutions": [],
+      "forms": [],
+      "learnset": {
+        "level_up": [],
+        "tm_hm": [],
+        "tutor": [],
+        "egg": []
+      },
+      "encounters": [],
+      "design": {
+        "concept": null,
+        "name_origin": null,
+        "notes": null,
+        "wishes": null,
+        "claude_fill": false,
+        "filled_by_claude": [
+          "footprint"
+        ],
+        "claude_sure": {
+          "footprint": 60
+        },
+        "body_shape": null,
+        "movement": null,
+        "look": null
+      },
+      "assets": {
+        "concept_art": null,
+        "front_sprite": null,
+        "front_anim": null,
+        "back_sprite": null,
+        "icon": null,
+        "footprint": "hgss:136",
+        "shiny_palette": null,
+        "cry": null
+      },
+      "engine": {
+        "no_flip": false,
+        "elevation": 0,
+        "front_y_offset": null,
+        "back_y_offset": null,
+        "icon_palette": null,
+        "safari_flee_rate": 0
+      },
+      "id": "wild-claws"
     },
     {
       "dex": 225,

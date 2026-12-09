@@ -3841,34 +3841,6 @@ SINGLE_BATTLE_TEST("Sigma dex: Subwooca can use its first move in battle")
     }
 }
 
-TEST("Sigma dex: Primal Gem has the data from its species file")
-{
-    const struct SpeciesInfo *info = &gSpeciesInfo[SPECIES_PRIMAL_GEM];
-    EXPECT_EQ(info->baseHP, 110);
-    EXPECT_EQ(info->baseAttack, 70);
-    EXPECT_EQ(info->baseDefense, 126);
-    EXPECT_EQ(info->baseSpeed, 9);
-    EXPECT_EQ(info->baseSpAttack, 150);
-    EXPECT_EQ(info->baseSpDefense, 105);
-    EXPECT_EQ(info->types[0], TYPE_ROCK);
-    EXPECT_EQ(info->types[1], TYPE_FAIRY);
-    EXPECT_EQ(info->abilities[0], ABILITY_PROTOSYNTHESIS);
-    EXPECT_EQ(info->levelUpLearnset[0].move, MOVE_TRICK_ROOM);
-    EXPECT_EQ(GetSpeciesName(SPECIES_PRIMAL_GEM)[0], CHAR_P);
-}
-
-SINGLE_BATTLE_TEST("Sigma dex: Primal Gem can use its first move in battle")
-{
-    GIVEN {
-        PLAYER(SPECIES_PRIMAL_GEM) { Moves(MOVE_TRICK_ROOM); }
-        OPPONENT(SPECIES_WOBBUFFET);
-    } WHEN {
-        TURN { MOVE(player, MOVE_TRICK_ROOM); }
-    } SCENE {
-        ANIMATION(ANIM_TYPE_MOVE, MOVE_TRICK_ROOM, player);
-    }
-}
-
 TEST("Sigma dex: Mantrage has the data from its species file")
 {
     const struct SpeciesInfo *info = &gSpeciesInfo[SPECIES_MANTRAGE];
@@ -3978,6 +3950,34 @@ SINGLE_BATTLE_TEST("Sigma dex: Custodix can use its first move in battle")
         TURN { MOVE(player, MOVE_EMBER); }
     } SCENE {
         ANIMATION(ANIM_TYPE_MOVE, MOVE_EMBER, player);
+    }
+}
+
+TEST("Sigma dex: Primal Gem has the data from its species file")
+{
+    const struct SpeciesInfo *info = &gSpeciesInfo[SPECIES_PRIMAL_GEM];
+    EXPECT_EQ(info->baseHP, 110);
+    EXPECT_EQ(info->baseAttack, 70);
+    EXPECT_EQ(info->baseDefense, 126);
+    EXPECT_EQ(info->baseSpeed, 9);
+    EXPECT_EQ(info->baseSpAttack, 150);
+    EXPECT_EQ(info->baseSpDefense, 105);
+    EXPECT_EQ(info->types[0], TYPE_ROCK);
+    EXPECT_EQ(info->types[1], TYPE_FAIRY);
+    EXPECT_EQ(info->abilities[0], ABILITY_PROTOSYNTHESIS);
+    EXPECT_EQ(info->levelUpLearnset[0].move, MOVE_TRICK_ROOM);
+    EXPECT_EQ(GetSpeciesName(SPECIES_PRIMAL_GEM)[0], CHAR_P);
+}
+
+SINGLE_BATTLE_TEST("Sigma dex: Primal Gem can use its first move in battle")
+{
+    GIVEN {
+        PLAYER(SPECIES_PRIMAL_GEM) { Moves(MOVE_TRICK_ROOM); }
+        OPPONENT(SPECIES_WOBBUFFET);
+    } WHEN {
+        TURN { MOVE(player, MOVE_TRICK_ROOM); }
+    } SCENE {
+        ANIMATION(ANIM_TYPE_MOVE, MOVE_TRICK_ROOM, player);
     }
 }
 

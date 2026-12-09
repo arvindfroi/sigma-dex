@@ -3451,12 +3451,6 @@ static const struct LevelUpMove sSubwoocaLevelUpLearnset[] = {
     LEVEL_UP_END
 };
 
-static const struct LevelUpMove sPrimalGemLevelUpLearnset[] = {
-    LEVEL_UP_MOVE( 1, MOVE_TRICK_ROOM),
-    LEVEL_UP_MOVE( 1, MOVE_POWER_GEM),
-    LEVEL_UP_END
-};
-
 static const struct LevelUpMove sMantrageLevelUpLearnset[] = {
     LEVEL_UP_MOVE( 1, MOVE_ASTONISH),
     LEVEL_UP_MOVE( 1, MOVE_WITHDRAW),
@@ -3563,6 +3557,12 @@ static const struct LevelUpMove sCustodixLevelUpLearnset[] = {
     LEVEL_UP_MOVE(64, MOVE_FIRE_BLAST),
     LEVEL_UP_MOVE(66, MOVE_POWER_GEM),
     LEVEL_UP_MOVE(84, MOVE_OVERHEAT),
+    LEVEL_UP_END
+};
+
+static const struct LevelUpMove sPrimalGemLevelUpLearnset[] = {
+    LEVEL_UP_MOVE( 1, MOVE_TRICK_ROOM),
+    LEVEL_UP_MOVE( 1, MOVE_POWER_GEM),
     LEVEL_UP_END
 };
 

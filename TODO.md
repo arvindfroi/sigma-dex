@@ -49,7 +49,7 @@ DS sprites for Origin HeartGold (approved in the sprite studio, not counted in t
 
 ## Open dex slots (27)
 
-#189, #190, #191, #192, #193, #194, #195, #196, #197, #198, #199, #200, #201, #202, #203, #204, #205, #206, #207, #208, #209, #210, #211, #212, #213, #214, #215
+#188, #189, #190, #191, #192, #193, #194, #195, #196, #197, #198, #199, #200, #201, #202, #203, #204, #205, #206, #207, #208, #209, #210, #211, #212, #213, #214
 
 ## Missing per Pokemon
 
@@ -538,107 +538,113 @@ DS sprites for Origin HeartGold (approved in the sprite studio, not counted in t
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #98 [Tortoplasm](data/species/tortoplasm.yaml) - 83%
+### #98 [Rhamp](data/species/rhamp.yaml) - 72%
+
+- **Stats:** ability
+- **Location:** encounters
+- **Art:** front sprite, front animation frame, back sprite, icon, shiny palette, cry
+
+### #99 [Tortoplasm](data/species/tortoplasm.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #99 [Fossitoise](data/species/tortoplasm-utviklet.yaml) - 83%
+### #100 [Fossitoise](data/species/tortoplasm-utviklet.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #100 [Slothbaby](data/species/slothbaby.yaml) - 83%
+### #101 [Slothbaby](data/species/slothbaby.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #101 [Slothku](data/species/slothbaby-utviklet.yaml) - 83%
+### #102 [Slothku](data/species/slothbaby-utviklet.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #102 [Terratyson](data/species/gaiafinn.yaml) - 83%
+### #103 [Terratyson](data/species/gaiafinn.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #103 [Obsidog](data/species/obsidog.yaml) - 83%
+### #104 [Obsidog](data/species/obsidog.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #104 [Geronimok](data/species/obsidog-utvikling.yaml) - 76%
+### #105 [Geronimok](data/species/obsidog-utvikling.yaml) - 76%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon, shiny palette, cry
 
-### #105 [Slamquake](data/species/slamquake.yaml) - 83%
+### #106 [Slamquake](data/species/slamquake.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #106 [Limulk](data/species/limulk.yaml) - 83%
+### #107 [Limulk](data/species/limulk.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #107 [Mortbulk](data/species/mortbulk.yaml) - 79%
+### #108 [Mortbulk](data/species/mortbulk.yaml) - 79%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon, shiny palette
 
-### #108 [Big musi](data/species/big-musi.yaml) - 76%
+### #109 [Big musi](data/species/big-musi.yaml) - 76%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon, shiny palette, cry
 
-### #109 [Phantomb](data/species/phantomb.yaml) - 83%
+### #110 [Phantomb](data/species/phantomb.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #110 [Phantail](data/species/sjef.yaml) - 83%
+### #111 [Phantail](data/species/sjef.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #111 [Oraclet](data/species/oraclet.yaml) - 83%
+### #112 [Oraclet](data/species/oraclet.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #112 [Oraclaw](data/species/oraclaw.yaml) - 83%
+### #113 [Oraclaw](data/species/oraclaw.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #113 [Minimonk](data/species/alminimonk.yaml) - 83%
+### #114 [Minimonk](data/species/alminimonk.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #114 [Aminimonk](data/species/alminimonk-utvikling.yaml) - 76%
+### #115 [Aminimonk](data/species/alminimonk-utvikling.yaml) - 76%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon, shiny palette, cry
 
-### #115 [Sparktera](data/species/zapitera-mindre-utv.yaml) - 79%
+### #116 [Sparktera](data/species/zapitera-mindre-utv.yaml) - 79%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon, shiny palette
 
-### #116 [Zapitera](data/species/zapitera.yaml) - 83%
+### #117 [Zapitera](data/species/zapitera.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #117 [Viridub](data/species/viridub.yaml) - 83%
+### #118 [Viridub](data/species/viridub.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #118 [Viridub Utvikling](data/species/viridub-utvikling.yaml) - 59%
+### #119 [Viridub Utvikling](data/species/viridub-utvikling.yaml) - 59%
 
 - **Identity:** designer credit
 - **Dex page:** category, description
@@ -646,262 +652,262 @@ DS sprites for Origin HeartGold (approved in the sprite studio, not counted in t
 - **Design:** concept
 - **Art:** concept art, front sprite, front animation frame, back sprite, icon, shiny palette, cry
 
-### #119 [Shadeem](data/species/shadeem.yaml) - 83%
+### #120 [Shadeem](data/species/shadeem.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #120 [Shadrove](data/species/shadrove.yaml) - 83%
+### #121 [Shadrove](data/species/shadrove.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #121 [Autuman](data/species/autuman.yaml) - 79%
+### #122 [Autuman](data/species/autuman.yaml) - 79%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon, shiny palette
 
-### #122 [Bugmight](data/species/bugmight.yaml) - 79%
+### #123 [Bugmight](data/species/bugmight.yaml) - 79%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon, shiny palette
 
-### #123 [Jawie](data/species/jawie.yaml) - 83%
+### #124 [Jawie](data/species/jawie.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #124 [Jawbreaker](data/species/jawbreaker.yaml) - 83%
+### #125 [Jawbreaker](data/species/jawbreaker.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #125 [Dreadipede](data/species/dreadipede.yaml) - 79%
+### #126 [Dreadipede](data/species/dreadipede.yaml) - 79%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon, shiny palette
 
-### #126 [Dreadfang](data/species/dreadfang.yaml) - 83%
+### #127 [Dreadfang](data/species/dreadfang.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #127 [Aquat](data/species/surfer.yaml) - 83%
+### #128 [Aquat](data/species/surfer.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #128 [Aquway](data/species/subwaysurfer.yaml) - 83%
+### #129 [Aquway](data/species/subwaysurfer.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #129 [Grincho](data/species/grincho.yaml) - 83%
+### #130 [Grincho](data/species/grincho.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #130 [Charcadet](data/species/glac-pee-mindre-evo.yaml) - 79%
+### #131 [Charcadet](data/species/glac-pee-mindre-evo.yaml) - 79%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon, cry
 
-### #131 [Glacépée](data/species/glac-p-e.yaml) - 83%
+### #132 [Glacépée](data/species/glac-p-e.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #132 [Diedo](data/species/diedo.yaml) - 83%
+### #133 [Diedo](data/species/diedo.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #133 [Seraphinnen](data/species/seraphinnen.yaml) - 83%
+### #134 [Seraphinnen](data/species/seraphinnen.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #134 [Riftbloom](data/species/riftbloom.yaml) - 83%
+### #135 [Riftbloom](data/species/riftbloom.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #135 [riftlees](data/species/riftlees.yaml) - 83%
+### #136 [riftlees](data/species/riftlees.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #136 [G-Circuit](data/species/giga-circuit.yaml) - 83%
+### #137 [G-Circuit](data/species/giga-circuit.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #137 [Strawboo](data/species/strawboo.yaml) - 83%
+### #138 [Strawboo](data/species/strawboo.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #138 [Wreckingbo](data/species/wreckingboo.yaml) - 79%
+### #139 [Wreckingbo](data/species/wreckingboo.yaml) - 79%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon, shiny palette
 
-### #139 [Wreckdrake](data/species/wreckingdrake.yaml) - 79%
+### #140 [Wreckdrake](data/species/wreckingdrake.yaml) - 79%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon, shiny palette
 
-### #140 [Rosie](data/species/rosie.yaml) - 79%
+### #141 [Rosie](data/species/rosie.yaml) - 79%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon, cry
 
-### #141 [Rosievoir](data/species/rosievoir.yaml) - 83%
+### #142 [Rosievoir](data/species/rosievoir.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #142 [Sealma](data/species/whaldrill0.yaml) - 83%
+### #143 [Sealma](data/species/whaldrill0.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #143 [Narburr](data/species/whaldrill.yaml) - 83%
+### #144 [Narburr](data/species/whaldrill.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #144 [Whaldrill](data/species/whaldrill3.yaml) - 83%
+### #145 [Whaldrill](data/species/whaldrill3.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #145 [Venofrib](data/species/venofrib.yaml) - 83%
+### #146 [Venofrib](data/species/venofrib.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #146 [Vendepiede](data/species/vendepiede.yaml) - 83%
+### #147 [Vendepiede](data/species/vendepiede.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #147 [Venorax](data/species/venorax.yaml) - 83%
+### #148 [Venorax](data/species/venorax.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #148 [Raymon](data/species/raymon.yaml) - 79%
+### #149 [Raymon](data/species/raymon.yaml) - 79%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon, shiny palette
 
-### #149 [Crysteel](data/species/crysteel.yaml) - 83%
+### #150 [Crysteel](data/species/crysteel.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #150 [Crystax](data/species/crystax.yaml) - 83%
+### #151 [Crystax](data/species/crystax.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #151 [Whyrmshade](data/species/whyrmshade.yaml) - 79%
+### #152 [Whyrmshade](data/species/whyrmshade.yaml) - 79%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon, shiny palette
 
-### #152 [Abysspero](data/species/abysspero.yaml) - 79%
+### #153 [Abysspero](data/species/abysspero.yaml) - 79%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon, shiny palette
 
-### #153 [Aqualoom](data/species/aqualoom.yaml) - 83%
+### #154 [Aqualoom](data/species/aqualoom.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #154 [Cabat](data/species/catbat.yaml) - 83%
+### #155 [Cabat](data/species/catbat.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #155 [Cobramp](data/species/cobrabat.yaml) - 83%
+### #156 [Cobramp](data/species/cobrabat.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #156 [Horaxigon](data/species/horaxigon.yaml) - 83%
+### #157 [Horaxigon](data/species/horaxigon.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #157 [Horaxander](data/species/horaxander.yaml) - 83%
+### #158 [Horaxander](data/species/horaxander.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #158 [Dinoactyl](data/species/dinoactyl.yaml) - 76%
+### #159 [Dinoactyl](data/species/dinoactyl.yaml) - 76%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon, shiny palette, cry
 
-### #159 [Wondertusk](data/species/tusksir.yaml) - 76%
+### #160 [Wondertusk](data/species/tusksir.yaml) - 76%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon, shiny palette, cry
 
-### #160 [Steinar](data/species/steinar.yaml) - 76%
+### #161 [Steinar](data/species/steinar.yaml) - 76%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon, shiny palette, cry
 
-### #161 [Steinarur](data/species/steinarur.yaml) - 76%
+### #162 [Steinarur](data/species/steinarur.yaml) - 76%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon, shiny palette, cry
 
-### #162 [Fleinar](data/species/fleinar.yaml) - 76%
+### #163 [Fleinar](data/species/fleinar.yaml) - 76%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon, shiny palette, cry
 
-### #163 [Fleinmush](data/species/fleinmuch.yaml) - 76%
+### #164 [Fleinmush](data/species/fleinmuch.yaml) - 76%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon, shiny palette, cry
 
-### #164 [Daytard](data/species/daytard.yaml) - 76%
+### #165 [Daytard](data/species/daytard.yaml) - 76%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon, shiny palette, cry
 
-### #165 [plumbuzzz](data/species/plumbuzzz.yaml) - 76%
+### #166 [plumbuzzz](data/species/plumbuzzz.yaml) - 76%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon, shiny palette, cry
 
-### #166 [Demetiscet](data/species/demetiscet.yaml) - 76%
+### #167 [Demetiscet](data/species/demetiscet.yaml) - 76%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon, shiny palette, cry
 
-### #167 [Racedent](data/species/racedent.yaml) - 76%
+### #168 [Racedent](data/species/racedent.yaml) - 76%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon, shiny palette, cry
 
-### #168 [Ratpid](data/species/ratpid.yaml) - 76%
+### #169 [Ratpid](data/species/ratpid.yaml) - 76%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon, shiny palette, cry
 
-### #169 [S.Rotom](data/species/s-rotom.yaml) - 76%
+### #170 [S.Rotom](data/species/s-rotom.yaml) - 76%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon, shiny palette, cry
 
-### #170 [Eiv](data/species/eiv.yaml) - 48%
+### #171 [Eiv](data/species/eiv.yaml) - 48%
 
 - **Stats:** catch rate, base exp, growth rate, base friendship
 - **Breeding:** gender, egg groups, egg cycles
@@ -909,19 +915,19 @@ DS sprites for Origin HeartGold (approved in the sprite studio, not counted in t
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon, shiny palette
 
-### #171 [Eivfield](data/species/eivind.yaml) - 69%
+### #172 [Eivfield](data/species/eivind.yaml) - 69%
 
 - **Stats:** base exp, base friendship
 - **Breeding:** egg cycles
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon, shiny palette
 
-### #172 [Subwooca](data/species/subwocada.yaml) - 76%
+### #173 [Subwooca](data/species/subwocada.yaml) - 76%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon, shiny palette, cry
 
-### #173 [Cicadj](data/species/cicadj.yaml) - 17%
+### #174 [Cicadj](data/species/cicadj.yaml) - 17%
 
 - **Identity:** designer credit
 - **Dex page:** category, description, height, weight, body color
@@ -932,7 +938,7 @@ DS sprites for Origin HeartGold (approved in the sprite studio, not counted in t
 - **Design:** concept
 - **Art:** concept art, front sprite, front animation frame, back sprite, icon, shiny palette, cry
 
-### #174 [Ibur](data/species/ibur.yaml) - 41%
+### #175 [Ibur](data/species/ibur.yaml) - 41%
 
 - **Stats:** EV yield, catch rate, base exp, growth rate, base friendship
 - **Breeding:** gender, egg groups, egg cycles
@@ -940,7 +946,7 @@ DS sprites for Origin HeartGold (approved in the sprite studio, not counted in t
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon, shiny palette, cry
 
-### #175 [Tbur](data/species/tbur.yaml) - 41%
+### #176 [Tbur](data/species/tbur.yaml) - 41%
 
 - **Stats:** EV yield, catch rate, base exp, growth rate, base friendship
 - **Breeding:** gender, egg groups, egg cycles
@@ -948,17 +954,11 @@ DS sprites for Origin HeartGold (approved in the sprite studio, not counted in t
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon, shiny palette, cry
 
-### #176 [Nebur](data/species/nebur.yaml) - 41%
+### #177 [Nebur](data/species/nebur.yaml) - 41%
 
 - **Stats:** EV yield, catch rate, base exp, growth rate, base friendship
 - **Breeding:** gender, egg groups, egg cycles
 - **Moves:** level-up moves, TM/HM moves
-- **Location:** encounters
-- **Art:** front sprite, front animation frame, back sprite, icon, shiny palette, cry
-
-### #177 [Rhamp](data/species/rhamp.yaml) - 72%
-
-- **Stats:** ability
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon, shiny palette, cry
 
@@ -1029,7 +1029,45 @@ DS sprites for Origin HeartGold (approved in the sprite studio, not counted in t
 - **Design:** concept
 - **Art:** front sprite, front animation frame, back sprite, icon, footprint, cry
 
-### #188 [Primal Gem](data/species/primal-gem.yaml) - 31%
+### #215 [Mantrage](data/species/kvartide.yaml) - 45%
+
+- **Stats:** catch rate, base exp, growth rate, base friendship
+- **Breeding:** gender, egg groups, egg cycles
+- **Moves:** TM/HM moves
+- **Location:** encounters
+- **Art:** front sprite, front animation frame, back sprite, icon, footprint, shiny palette, cry
+
+### #216 [Balleisk](data/species/balleisk.yaml) - 83%
+
+- **Location:** encounters
+- **Art:** front sprite, front animation frame, back sprite, icon
+
+### #217 [Greation](data/species/greation.yaml) - 83%
+
+- **Location:** encounters
+- **Art:** front sprite, front animation frame, back sprite, icon
+
+### #218 [Ultragon](data/species/ultragon.yaml) - 83%
+
+- **Location:** encounters
+- **Art:** front sprite, front animation frame, back sprite, icon
+
+### #219 [Santrock](data/species/santrock.yaml) - 79%
+
+- **Location:** encounters
+- **Art:** front sprite, front animation frame, back sprite, icon, shiny palette
+
+### #220 [Cindreon](data/species/cindreon.yaml) - 79%
+
+- **Location:** encounters
+- **Art:** front sprite, front animation frame, back sprite, icon, shiny palette
+
+### #221 [Custodix](data/species/custodix.yaml) - 79%
+
+- **Location:** encounters
+- **Art:** front sprite, front animation frame, back sprite, icon, shiny palette
+
+### #222 [Primal Gem](data/species/primal-gem.yaml) - 31%
 
 - **Dex page:** category, description, height, weight, body color
 - **Stats:** EV yield, catch rate, base exp, growth rate, base friendship
@@ -1038,45 +1076,12 @@ DS sprites for Origin HeartGold (approved in the sprite studio, not counted in t
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon, footprint
 
-### #216 [Mantrage](data/species/kvartide.yaml) - 45%
-
-- **Stats:** catch rate, base exp, growth rate, base friendship
-- **Breeding:** gender, egg groups, egg cycles
-- **Moves:** TM/HM moves
-- **Location:** encounters
-- **Art:** front sprite, front animation frame, back sprite, icon, footprint, shiny palette, cry
-
-### #217 [Balleisk](data/species/balleisk.yaml) - 83%
+### #223 [Iron Bulb](data/species/iron-wire.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #218 [Greation](data/species/greation.yaml) - 83%
-
-- **Location:** encounters
-- **Art:** front sprite, front animation frame, back sprite, icon
-
-### #219 [Ultragon](data/species/ultragon.yaml) - 83%
-
-- **Location:** encounters
-- **Art:** front sprite, front animation frame, back sprite, icon
-
-### #220 [Santrock](data/species/santrock.yaml) - 79%
-
-- **Location:** encounters
-- **Art:** front sprite, front animation frame, back sprite, icon, shiny palette
-
-### #221 [Cindreon](data/species/cindreon.yaml) - 79%
-
-- **Location:** encounters
-- **Art:** front sprite, front animation frame, back sprite, icon, shiny palette
-
-### #222 [Custodix](data/species/custodix.yaml) - 79%
-
-- **Location:** encounters
-- **Art:** front sprite, front animation frame, back sprite, icon, shiny palette
-
-### #223 [Wild Claws](data/species/wild-claws.yaml) - 21%
+### #224 [Wild Claws](data/species/wild-claws.yaml) - 21%
 
 - **Dex page:** category, description, height, weight, body color
 - **Stats:** catch rate, base exp, growth rate, base friendship
@@ -1085,11 +1090,6 @@ DS sprites for Origin HeartGold (approved in the sprite studio, not counted in t
 - **Location:** encounters
 - **Design:** concept
 - **Art:** concept art, front sprite, front animation frame, back sprite, icon, shiny palette, cry
-
-### #224 [Iron Bulb](data/species/iron-wire.yaml) - 83%
-
-- **Location:** encounters
-- **Art:** front sprite, front animation frame, back sprite, icon
 
 ### #225 [Thooji](data/species/thooji.yaml) - 76%
 
