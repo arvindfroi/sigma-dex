@@ -13090,10 +13090,17 @@
     "editor": "Arvind"
   },
   {
-    "id": 7655,
+    "id": 7656,
     "species": "primal-gem",
-    "file": "assets/concept-art/primal-gem/7655.webp",
-    "caption": null,
-    "editor": "Michael"
+    "file": "assets/concept-art/primal-gem/7656.webp",
+    "caption": "pasted",
+    "editor": "Joar"
+  },
+  {
+    "id": 7657,
+    "species": "primal-gem",
+    "file": "assets/concept-art/primal-gem/7657.webp",
+    "caption": "pasted",
+    "editor": "Joar"
   }
 ]
