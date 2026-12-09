@@ -12934,5 +12934,61 @@
     "file": "assets/concept-art/franklion/7626.webp",
     "caption": "pasted",
     "editor": "Arvind"
+  },
+  {
+    "id": 7627,
+    "species": "kvartide",
+    "file": "assets/concept-art/kvartide/7627.png",
+    "caption": "[ds-front] sprite #1382",
+    "editor": "Arvind"
+  },
+  {
+    "id": 7628,
+    "species": "kvartide",
+    "file": "assets/concept-art/kvartide/7628.png",
+    "caption": "[ds-back] sprite #1382",
+    "editor": "Arvind"
+  },
+  {
+    "id": 7629,
+    "species": "kvartide",
+    "file": "assets/concept-art/kvartide/7629.png",
+    "caption": "[ds-icon] sprite #1382",
+    "editor": "Arvind"
+  },
+  {
+    "id": 7630,
+    "species": "kvartide",
+    "file": "assets/concept-art/kvartide/7630.png",
+    "caption": "[ds-follower] sprite #1382",
+    "editor": "Arvind"
+  },
+  {
+    "id": 7631,
+    "species": "kvartide",
+    "file": "assets/concept-art/kvartide/7631.png",
+    "caption": "[ds-front2] sprite #1382",
+    "editor": "Arvind"
+  },
+  {
+    "id": 7632,
+    "species": "kvartide",
+    "file": "assets/concept-art/kvartide/7632.png",
+    "caption": "[ds-back2] sprite #1382",
+    "editor": "Arvind"
+  },
+  {
+    "id": 7633,
+    "species": "franklion",
+    "file": "assets/concept-art/franklion/7633.png",
+    "caption": null,
+    "editor": "Arvind"
+  },
+  {
+    "id": 7634,
+    "species": "franklin",
+    "file": "assets/concept-art/franklin/7634.png",
+    "caption": null,
+    "editor": "Arvind"
   }
 ]
