@@ -36,16 +36,16 @@ A Pokemon is complete when every item below is filled in. What each field means:
 | Art | back sprite | 4 / 226 |
 | Art | icon | 4 / 226 |
 | Art | footprint | 223 / 226 |
-| Art | shiny palette | 132 / 226 |
+| Art | shiny palette | 133 / 226 |
 | Art | cry | 178 / 226 |
 
 DS sprites for Origin HeartGold (approved in the sprite studio, not counted in the percentages):
 
 | Item | Approved |
 |------|---------:|
-| DS front sprite 80x80 | 217 / 226 |
-| DS back sprite 80x80 | 217 / 226 |
-| DS icon 32x32 | 217 / 226 |
+| DS front sprite 80x80 | 218 / 226 |
+| DS back sprite 80x80 | 218 / 226 |
+| DS icon 32x32 | 218 / 226 |
 
 ## Open dex slots (28)
 
@@ -1009,7 +1009,7 @@ DS sprites for Origin HeartGold (approved in the sprite studio, not counted in t
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon, shiny palette, cry
 
-### #186 [Frankline](data/species/franklin.yaml) - 24%
+### #186 [Frankline](data/species/franklin.yaml) - 28%
 
 - **Dex page:** category, description
 - **Stats:** ability, EV yield, catch rate, base exp, growth rate, base friendship
@@ -1017,7 +1017,7 @@ DS sprites for Origin HeartGold (approved in the sprite studio, not counted in t
 - **Moves:** level-up moves, TM/HM moves
 - **Location:** encounters
 - **Design:** concept
-- **Art:** front sprite, front animation frame, back sprite, icon, footprint, shiny palette, cry
+- **Art:** front sprite, front animation frame, back sprite, icon, footprint, cry
 
 ### #187 [Franklion](data/species/franklion.yaml) - 21%
 

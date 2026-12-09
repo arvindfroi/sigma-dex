@@ -13004,5 +13004,47 @@
     "file": "assets/concept-art/rhamp/7641.png",
     "caption": "[ds-front2] sprite #1383",
     "editor": "Arvind"
+  },
+  {
+    "id": 7643,
+    "species": "franklin",
+    "file": "assets/concept-art/franklin/7643.png",
+    "caption": "[ds-front] sprite #1384",
+    "editor": "Arvind"
+  },
+  {
+    "id": 7644,
+    "species": "franklin",
+    "file": "assets/concept-art/franklin/7644.png",
+    "caption": "[ds-back] sprite #1384",
+    "editor": "Arvind"
+  },
+  {
+    "id": 7645,
+    "species": "franklin",
+    "file": "assets/concept-art/franklin/7645.png",
+    "caption": "[ds-icon] sprite #1384",
+    "editor": "Arvind"
+  },
+  {
+    "id": 7646,
+    "species": "franklin",
+    "file": "assets/concept-art/franklin/7646.png",
+    "caption": "[ds-follower] sprite #1384",
+    "editor": "Arvind"
+  },
+  {
+    "id": 7647,
+    "species": "franklin",
+    "file": "assets/concept-art/franklin/7647.png",
+    "caption": "[ds-front2] sprite #1384",
+    "editor": "Arvind"
+  },
+  {
+    "id": 7648,
+    "species": "franklin",
+    "file": "assets/concept-art/franklin/7648.png",
+    "caption": "[ds-back2] sprite #1384",
+    "editor": "Arvind"
   }
 ]
