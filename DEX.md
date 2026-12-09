@@ -253,7 +253,7 @@ What is still missing for each one: [TODO.md](TODO.md)
 | 242 | [Bergflabb](data/species/bergflabbser.yaml) | Water / Ground | Primordial Sea | 680 |  | 97% |
 | 243 | [Gravriel](data/species/gravriel.yaml) | Ghost / Grass | Sea Ghost Emperor | 700 |  | 83% |
 | 244 | [Sabertann](data/species/sabertann.yaml) | Dark / Water | Good as Gold, Supreme Overlord (H) | 700 |  | 83% |
-| 245 | [Voraxia](data/species/voraxia.yaml) | Ghost / Flying | Shadow Shield | 600 |  | 48% |
+| 245 | [Voraxia](data/species/voraxia.yaml) | Ghost / Flying | Shadow Shield | 600 |  | 52% |
 | 246 | [Tenebravis](data/species/tenebravis.yaml) | Dark | Grim Neigh | 600 |  | 79% |
 | 247 | [Solidedge](data/species/solidedge.yaml) | Bug / Psychic | Beast Boost | 600 |  | 83% |
 | 248 | [Everdark](data/species/everdark.yaml) | Dark / Psychic | Armor Tail, Dark Aura (H) | 680 |  | 83% |

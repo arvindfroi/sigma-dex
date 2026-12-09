@@ -18,7 +18,7 @@ A Pokemon is complete when every item below is filled in. What each field means:
 | Dex page | body color | 223 / 227 |
 | Stats | base stats | 225 / 227 |
 | Stats | ability | 221 / 227 |
-| Stats | EV yield | 217 / 227 |
+| Stats | EV yield | 218 / 227 |
 | Stats | catch rate | 213 / 227 |
 | Stats | base exp | 212 / 227 |
 | Stats | growth rate | 213 / 227 |
@@ -1197,9 +1197,9 @@ DS sprites for Origin HeartGold (approved in the sprite studio, not counted in t
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #245 [Voraxia](data/species/voraxia.yaml) - 48%
+### #245 [Voraxia](data/species/voraxia.yaml) - 52%
 
-- **Stats:** EV yield, catch rate, base exp, growth rate, base friendship
+- **Stats:** catch rate, base exp, growth rate, base friendship
 - **Breeding:** gender, egg groups, egg cycles
 - **Moves:** level-up moves, TM/HM moves
 - **Location:** encounters
