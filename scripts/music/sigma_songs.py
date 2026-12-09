@@ -63,6 +63,8 @@ def main():
             if not p.exists():
                 sys.exit("%s: missing %s" % (s["id"], p))
         s.update(facts(midi))
+        if s.get("loop") is not None:  # a hand-set loop start (seconds), for a MIDI without a "loop start" marker
+            s["loop_from"] = s["loop"]
         if s.get("tempo"):             # a hand-set main tempo (the Winter tribute's intro is slower than its loop)
             s["bpm"] = s["tempo"]
         mp3 = work / "sigma" / (s["id"] + ".mp3")

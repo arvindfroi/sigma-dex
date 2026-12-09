@@ -139,8 +139,8 @@
   ],
   "replaces": {
    "1118": {
-    "who": "The Elite Four (Lorelei, Lance, Agatha, Bruno). The Johto gym leaders hear the soul and yacht rock theme instead.",
-    "who_nospoil": "The Elite Four. The Johto gym leaders hear a Sigma song instead."
+    "who": "Not heard in Sigma: the Johto gym leaders hear the soul and yacht rock theme, the Elite Four the Smash tribute.",
+    "who_nospoil": "Not heard in Sigma: Sigma songs play instead."
    }
   },
   "src": {
@@ -155,5 +155,119 @@
   "preview": "music/sigma/johto_gym_battle.mp3",
   "midi": "music/sigma/johto_gym_battle.mid",
   "preview_seconds": 169.2
+ },
+ {
+  "id": "elite_four_smash",
+  "title": "Elite Four battle (Smash tribute)",
+  "from": "Lifelight, the Melee opening and Final Destination (Super Smash Bros.)",
+  "where": "Every Elite Four battle, first round and rematches.",
+  "instruments": [
+   "Violins",
+   "Viola",
+   "Strings",
+   "Cellos and bass",
+   "Harp",
+   "Flute",
+   "Clarinet",
+   "French horn",
+   "Trumpet",
+   "Trombone",
+   "Tuba",
+   "Choir",
+   "Electric guitar",
+   "Tubular bells",
+   "Orchestra hit",
+   "Timpani",
+   "Taiko",
+   "Drums"
+  ],
+  "replaces": {},
+  "src": {
+   "audio": "~/Sigma pokemon pc port attempt/musikk_kit/smash_hyllest/Smash-hyllest v7 (FD, Lifelight og Melee) (med loop).m4a",
+   "midi": "~/Sigma pokemon pc port attempt/musikk_kit/smash_hyllest/Smash-hyllest v7 (FD, Lifelight og Melee).mid"
+  },
+  "seconds": 122.0,
+  "loop_from": 20.7,
+  "bpm": 140,
+  "tracks": 20,
+  "notes": 3666,
+  "preview": "music/sigma/elite_four_smash.mp3",
+  "midi": "music/sigma/elite_four_smash.mid",
+  "preview_seconds": 133.5
+ },
+ {
+  "id": "swagness",
+  "title": "Swagness (character theme)",
+  "from": "Swagness by fss, read from the score",
+  "where": "Ryuga's room in the Elite Four: his character theme. Piccolo, Michael Jackson and Tobias get it when they get a role.",
+  "where_nospoil": "A character's room late in the game.",
+  "instruments": [
+   "Synth brass",
+   "Synth bass",
+   "Strings",
+   "Square lead",
+   "Drums",
+   "Hand clap",
+   "Triangle"
+  ],
+  "replaces": {
+   "1085": {
+    "who": "Ryuga's room in the Elite Four plays Swagness instead.",
+    "who_nospoil": "One room late in the game plays a Sigma song instead."
+   }
+  },
+  "src": {
+   "audio": "~/Sigma pokemon pc port attempt/musikk_kit/swagness/Swagness karaktertema (med loop).m4a",
+   "midi": "~/Sigma pokemon pc port attempt/musikk_kit/swagness/Swagness karaktertema.mid"
+  },
+  "seconds": 20.2,
+  "loop_from": 0.0,
+  "bpm": 95,
+  "tracks": 6,
+  "notes": 568,
+  "preview": "music/sigma/swagness.mp3",
+  "midi": "music/sigma/swagness.mid",
+  "preview_seconds": 40.2
+ },
+ {
+  "id": "champion_manger",
+  "title": "Champion battle (Manger theme by Emil)",
+  "from": "Emil's own song, uploaded on this page",
+  "where": "The champion battle against Blue (first round and rematch) and Gold at the Mt. Silver summit.",
+  "where_nospoil": "The champion fights.",
+  "instruments": [
+   "Strings",
+   "French horn",
+   "Trombone",
+   "Trumpet",
+   "Piano",
+   "Tuba",
+   "Bass",
+   "Music box",
+   "Drums"
+  ],
+  "replaces": {
+   "1124": {
+    "who": "Giovanni (Hall of Fame, Victory Road, Mt. Silver). Gold and Blue in the Champion's room hear Emil's Manger theme instead.",
+    "who_nospoil": "A few late-game fights (Mt. Silver and others). The champion fights play a Sigma song instead."
+   },
+   "1127": {
+    "who": "The Kanto gym leaders, Misty, and Blue in his rival battles. In the Champion's room Blue has Emil's Manger theme.",
+    "who_nospoil": "The Kanto gym leaders and the main rival in his rival battles. The champion fight plays a Sigma song instead."
+   }
+  },
+  "src": {
+   "audio": "~/Sigma pokemon pc port attempt/musikk_kit/site_sigma/Manger theme (Emil) - spillversjon.m4a",
+   "midi": "~/sigma-origin/.claude/worktrees/encounters/engine/site_music/manger_theme.mid"
+  },
+  "seconds": 158.1,
+  "loop_from": 0.0,
+  "bpm": 85,
+  "tracks": 9,
+  "notes": 2230,
+  "preview": "music/sigma/champion_manger.mp3",
+  "midi": "music/sigma/champion_manger.mid",
+  "preview_seconds": 170.0,
+  "loop": 0.0
  }
 ]
