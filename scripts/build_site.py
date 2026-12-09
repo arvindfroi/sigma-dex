@@ -123,7 +123,22 @@ def main():
             f = line.split("\t")
             if len(f) > 4 and f[0].isdigit() and f[3].isdigit() and f[4].isdigit():
                 pcmap.append("%s:%s=%s:%s" % (f[3], f[4], f[0], f[1]))
-    music = {"pcmap": pcmap, "songs": json.loads(songs_path.read_text(encoding="utf-8")) if songs_path.exists() else [],
+    songs = json.loads(songs_path.read_text(encoding="utf-8")) if songs_path.exists() else []
+    # Sigma's own locked songs (data/music/sigma_songs.json, scripts/music/sigma_songs.py) go first, numbered S01..;
+    # the game songs they take over get new "In Sigma" lines
+    sigma_path = ROOT / "data" / "music" / "sigma_songs.json"
+    sigma = json.loads(sigma_path.read_text(encoding="utf-8")) if sigma_path.exists() else []
+    by_seq = {s["seq"]: s for s in songs}
+    for s in sigma:
+        for seq, lines in (s.get("replaces") or {}).items():
+            if int(seq) in by_seq:
+                by_seq[int(seq)].update(lines)
+    sigma = [{"sigma": i + 1, "seq": None, "name": "SIGMA_" + s["id"].upper(), "title": s["title"], "group": "Sigma songs",
+              "bank": "", "from": s.get("from", ""), "locked": s.get("locked", ""), "instruments": s.get("instruments", []),
+              "who": s["where"], "who_nospoil": s.get("where_nospoil", s["where"]),
+              **{k: s.get(k) for k in ("seconds", "loop_from", "tracks", "notes", "bpm", "midi", "preview", "preview_seconds")}}
+             for i, s in enumerate(sigma) if s.get("preview")]
+    music = {"pcmap": pcmap, "songs": sigma + songs,
              "plugin": {os_: "%s/%s" % (release, music_cfg[os_]) for os_ in ("windows", "mac") if release and music_cfg.get(os_)}}
 
     cursor_path = ROOT / "data" / "web_edits_cursor.txt"

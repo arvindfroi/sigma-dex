@@ -107,6 +107,10 @@ jobs:
           else
             echo "No music release yet: the MUSIC tab lists the songs without previews."
           fi
+          # Sigma's own locked songs (scripts/music/sigma_songs.py): music/sigma/<id>.mp3 and .mid
+          if gh release download music-v1 --repo "$GITHUB_REPOSITORY" --pattern sigma_songs.zip --dir "$RUNNER_TEMP"; then
+            mkdir -p site/music && unzip -q -o "$RUNNER_TEMP/sigma_songs.zip" -d site/music
+          fi
       - name: Package the website
         if: github.event_name != 'pull_request' && steps.save.outputs.superseded != 'true'
         uses: actions/upload-pages-artifact@v3

@@ -1,0 +1,159 @@
+[
+ {
+  "id": "withstar_film",
+  "title": "Withstar's film (Viva la Vida x Dreiton)",
+  "from": "Viva la Vida (as Fallen Kingdom) and Dreiton (C418)",
+  "where": "The film at the Sinjoh Ruins, where Arceus' film plays in HeartGold.",
+  "where_nospoil": "A story film late in the game.",
+  "locked": "2026-12-02",
+  "instruments": [
+   "French horn",
+   "Piano",
+   "Music box",
+   "Choir pad",
+   "Men's choir",
+   "Harp",
+   "Viola",
+   "Violin",
+   "Low strings",
+   "Trumpet",
+   "Tuba",
+   "Tubular bells",
+   "Timpani",
+   "Drums"
+  ],
+  "replaces": {
+   "1176": {
+    "who": "Not heard in Sigma: the film plays Withstar's film music.",
+    "who_nospoil": "Not heard in Sigma: a Sigma song plays here."
+   }
+  },
+  "src": {
+   "audio": "~/Sigma pokemon pc port attempt/musikk_kit/arceus_episk/Arceus mashup v4.2 (VLV x Dreiton).m4a",
+   "midi": "~/sigma-origin/title3d/legend/arceus/locked_arceus_music_v2/arceus_mashup_v42_full.mid"
+  },
+  "seconds": 40.8,
+  "loop_from": null,
+  "bpm": 150,
+  "tracks": 16,
+  "notes": 988,
+  "preview": "music/sigma/withstar_film.mp3",
+  "midi": "music/sigma/withstar_film.mid",
+  "preview_seconds": 42.0
+ },
+ {
+  "id": "sinjoh_minecraft",
+  "title": "Sinjoh Ruins (Minecraft tribute)",
+  "from": "Sweden, Wet Hands, Aria Math and Dreiton (C418)",
+  "where": "The Sinjoh Ruins and both Azure Flute moments.",
+  "locked": "2026-12-02",
+  "instruments": [
+   "Flute",
+   "Clarinet",
+   "Viola",
+   "Harp",
+   "Organ",
+   "Strings"
+  ],
+  "replaces": {
+   "1168": {
+    "who": "Not heard in Sigma: the Sinjoh Ruins play the Minecraft tribute.",
+    "who_nospoil": "Not heard in Sigma: a Sigma song plays here."
+   }
+  },
+  "src": {
+   "audio": "~/Sigma pokemon pc port attempt/musikk_kit/minecraft_hyllest/Minecraft-hyllest (kanon over Sweden).m4a",
+   "midi": "~/sigma-origin/title3d/legend/arceus/locked_sinjoh_music_v1/minecraft_tribute_v1.mid"
+  },
+  "seconds": 88.4,
+  "loop_from": 0.0,
+  "bpm": 76,
+  "tracks": 6,
+  "notes": 546,
+  "preview": "music/sigma/sinjoh_minecraft.mp3",
+  "midi": "music/sigma/sinjoh_minecraft.mid",
+  "preview_seconds": 88.4
+ },
+ {
+  "id": "winter_tribute",
+  "title": "Winter tribute",
+  "from": "All I Want for Christmas Is You, O Holy Night, Home Alone, The Polar Express and Walking in the Air",
+  "where": "Ice Path, all four floors.",
+  "locked": "2026-12-03",
+  "instruments": [
+   "Flute",
+   "Violin",
+   "French horn",
+   "Clarinet",
+   "Music box",
+   "Glockenspiel",
+   "Harp",
+   "Organ",
+   "Strings",
+   "Pizzicato",
+   "Double bass",
+   "Timpani",
+   "Sleigh bells"
+  ],
+  "replaces": {
+   "1080": {
+    "who": "Seafoam Islands and Dark Cave. Ice Path plays the Winter tribute instead.",
+    "who_nospoil": "Two caves. Ice Path plays the Winter tribute instead."
+   }
+  },
+  "src": {
+   "audio": "~/Sigma pokemon pc port attempt/musikk_kit/vinter_hyllest/Vinter-hyllest v9 (energi) (med loop).m4a",
+   "midi": "~/sigma-origin/title3d/legend/winter/locked_winter_music_v1/vinter_hyllest_v9_full.mid"
+  },
+  "seconds": 263.4,
+  "loop_from": 83.6,
+  "bpm": 90,
+  "tracks": 16,
+  "notes": 3254,
+  "preview": "music/sigma/winter_tribute.mp3",
+  "midi": "music/sigma/winter_tribute.mid",
+  "preview_seconds": 308.4,
+  "tempo": 90
+ },
+ {
+  "id": "johto_gym_battle",
+  "title": "Gym Leader battle (soul and yacht rock)",
+  "from": "Isn't She Lovely, What a Fool Believes, Love's in Need of Love Today and Don't Stop 'Til You Get Enough",
+  "where": "Every Johto gym leader battle, first battles and rematches.",
+  "locked": "2026-12-10",
+  "instruments": [
+   "Synth brass",
+   "Harmonica",
+   "Flute",
+   "French horn",
+   "Trumpet",
+   "Rhodes",
+   "Piano",
+   "Vibraphone",
+   "Strings",
+   "Violins",
+   "Choir",
+   "Slap bass",
+   "Timpani",
+   "Drums"
+  ],
+  "replaces": {
+   "1118": {
+    "who": "The Elite Four (Lorelei, Lance, Agatha, Bruno). The Johto gym leaders hear the soul and yacht rock theme instead.",
+    "who_nospoil": "The Elite Four. The Johto gym leaders hear a Sigma song instead."
+   }
+  },
+  "src": {
+   "audio": "~/Sigma pokemon pc port attempt/musikk_kit/soul_yacht_kamp/Soul-yacht kamptema v9 (med loop).m4a",
+   "midi": "~/sigma-origin/music/soul_yacht/locked_soul_yacht_battle_v1/soul_yacht_v9_full.mid"
+  },
+  "seconds": 139.2,
+  "loop_from": 8.0,
+  "bpm": 150,
+  "tracks": 15,
+  "notes": 5567,
+  "preview": "music/sigma/johto_gym_battle.mp3",
+  "midi": "music/sigma/johto_gym_battle.mid",
+  "preview_seconds": 169.2
+ }
+]

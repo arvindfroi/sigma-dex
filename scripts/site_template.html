@@ -263,6 +263,7 @@ img[src$="ds-icon.png"] { aspect-ratio: 1 / 1; object-fit: cover !important; obj
   .dexlist.songs th:nth-child(2), .dexlist.songs tr.mon td:nth-child(2), .dexlist.songs tr.ver td:nth-child(2) { display: none; } }
 .dexlist.songs tr.ver td { background: var(--soft); border-top: 0; }
 .dexlist.songs .nm small.who { margin-top: 2px; font-style: italic; }
+.dexlist.songs tr.sig td.sub { color: var(--warn); font-weight: 700; }
 .dexlist.songs tr.ver td.nm { padding-left: 18px; font-size: 14px; }
 .dexlist.songs tr.ver td.nm::before { content: "\21b3  "; color: var(--muted); }
 .dexlist.songs tr.ver .pl { width: 30px; height: 26px; font-size: 12px; }
@@ -10866,7 +10867,7 @@ async function identifySong(bytes) {
 // Upload a version: from the big button above the list (start = null) or a song's own ⬆ (start = that song). The song it
 // goes under is found from the file when it is built on the game song; a song of one's own asks which song it replaces.
 function uploadVersion(start) {
-  const songs = DEX.music.songs.slice().sort((a, b) => a.title.localeCompare(b.title));
+  const songs = DEX.music.songs.filter(z => !z.sigma).sort((a, b) => a.title.localeCompare(b.title));
   const file = h("input", {type: "file", multiple: true, accept: ".mid,.midi,audio/midi,.flp"});
   const pick = h("select", {}, h("option", {value: ""}, "Pick the song it replaces"),
     songs.map(z => h("option", {value: z.name}, z.title + " · " + z.group)));
@@ -10962,7 +10963,10 @@ function playSong(s) {
   else { musicAudio.src = s.preview; musicAudio.play().catch(() => { musicPlaying = null; drawTop(); drawSongRows(); }); musicPlaying = s; }
   musicShown = s; drawTop(); drawSongRows();
 }
-const songNo = s => pad(DEX.music.songs.indexOf(s) + 1);
+// Sigma's own songs (data/music/sigma_songs.json) come first as S01, S02 ...; the game's songs keep their numbers
+let songNos = null;
+const songNo = s => { songNos ||= new Map(DEX.music.songs.filter(z => !z.sigma).map((z, i) => [z, pad(i + 1)]));
+  return s.sigma ? "S" + String(s.sigma).padStart(2, "0") : songNos.get(s); };
 function drawMusicTop(screen) {
   const songs = DEX.music.songs;
   screen.replaceChildren(
@@ -10978,18 +10982,18 @@ function drawSongTop(screen, s) {
   screen.replaceChildren(...[
     h("div", {class: "namebar"}, h("div", {class: "frame no"}, "No." + songNo(s)), h("div", {class: "frame"}, h("h3", {style: "font-size:20px"}, (v ? v.title || "Version" : s.title).toUpperCase()))),
     v ? h("div", {class: "preview-types songfacts"}, h("span", {}, "Version"), h("span", {}, v.editor || "Someone"), h("span", {}, ago(v.created_at)))
-      : h("div", {class: "preview-types songfacts"}, h("span", {}, s.group), h("span", {}, mmss(s.seconds)), h("span", {}, s.bpm + " BPM"), h("span", {}, s.tracks + " tracks")),
+      : h("div", {class: "preview-types songfacts"}, h("span", {}, s.sigma ? "Sigma song" : s.group), h("span", {}, mmss(s.seconds)), h("span", {}, s.bpm + " BPM"), h("span", {}, s.tracks + " tracks")),
     h("div", {class: "stage"}, h("div", {class: "noart songnote" + (playing ? " on" : "")}, "♪")),
     playing ? h("div", {class: "exp"}, h("span", {id: "songtime"}, mmss(v ? 0 : musicAudio.currentTime || 0)),
       seekBar(), h("span", {}, mmss(v ? v.audio.buf.duration : s.preview_seconds || 40))) : null,
     h("div", {class: "dlg"}, v ? "Of " + s.title + "\n" + versionInfo(v)
-      : (s.instruments.length ? s.instruments.slice(0, 5).join(", ") + more : "—") + "\n" + (s.loop_from !== null ? "Loops at " + mmss(s.loop_from) + "." : "Plays once.")),
+      : (s.sigma && s.from ? "From " + s.from + "." : s.instruments.length ? s.instruments.slice(0, 5).join(", ") + more : "—") + "\n" + (s.loop_from !== null ? "Loops at " + mmss(s.loop_from) + "." : "Plays once.")),
     h("button", {type: "button", class: "primary open-mon", onclick: () => v ? playVersion(v, s) : playSong(s)}, playing ? "❚❚ STOP" : v ? "\u2026" : "▶ LISTEN")].filter(Boolean));
 }
 function songList() {
   const q = musicQuery.trim().toLowerCase();
   return DEX.music.songs.filter(s => (!musicGroup || s.group === musicGroup)
-    && (!q || (s.title + " " + s.name + " " + s.group + " " + s.instruments.join(" ")).toLowerCase().includes(q)));
+    && (!q || (s.title + " " + s.name + " " + s.group + " " + (s.from || "") + " " + s.instruments.join(" ")).toLowerCase().includes(q)));
 }
 // Who hears a battle theme in OUR game (rc8 tables, 2026-12-02); NO SPOILERS shows the line without trainer names.
 const songWho = s => { const w = NOSPOIL.names ? s.who_nospoil : s.who; return w ? h("small", {class: "who"}, "In Sigma: " + w) : null; };
@@ -10997,16 +11001,16 @@ function drawSongRows() {
   const body = document.getElementById("songrows");
   if (!body) return;
   const list = songList();
-  body.replaceChildren(...list.flatMap(s => [h("tr", {class: "mon" + (musicPlaying === s ? " on" : ""), tabindex: "0",
+  body.replaceChildren(...list.flatMap(s => [h("tr", {class: "mon" + (s.sigma ? " sig" : "") + (musicPlaying === s ? " on" : ""), tabindex: "0",
       onmouseenter: () => { if (!musicPlaying && musicShown !== s) { musicShown = s; drawTop(); } }, onfocus: () => { if (!musicPlaying) { musicShown = s; drawTop(); } },
       onclick: ev => { if (!ev.target.closest("a")) playSong(s); }, onkeydown: ev => ev.key === "Enter" && playSong(s)},
     h("td", {}, h("button", {type: "button", class: "small pl", "aria-label": (musicPlaying === s ? "Stop " : "Listen to ") + s.title,
       onclick: ev => { ev.stopPropagation(); playSong(s); }}, musicPlaying === s ? "\u275a\u275a" : "\u25b6")),
     h("td", {class: "sub"}, songNo(s)),
-    h("td", {class: "nm"}, s.title, h("small", {}, s.group), songWho(s)),
+    h("td", {class: "nm"}, s.title, h("small", {}, s.sigma ? "Sigma song" : s.group), songWho(s)),
     h("td", {class: "num"}, mmss(s.seconds)),
     h("td", {class: "dl"}, h("a", {href: s.midi, title: "Download the MIDI", download: s.title.replace(/[\\/:*?"<>|]/g, "") + ".mid"}, "\u2b07", h("span", {class: "w"}, " MIDI")),
-      DEX.web.url ? h("button", {type: "button", class: "small up", title: "Upload your version of " + s.title, "aria-label": "Upload your version of " + s.title,
+      DEX.web.url && !s.sigma ? h("button", {type: "button", class: "small up", title: "Upload your version of " + s.title, "aria-label": "Upload your version of " + s.title,
         onclick: ev => { ev.stopPropagation(); uploadVersion(s); }}, "\u2b06") : null)), ...versionRows(s)]));
   const n = document.getElementById("songcount");
   if (n) n.textContent = list.length + (list.length === DEX.music.songs.length ? " songs" : " / " + DEX.music.songs.length);
@@ -11047,7 +11051,7 @@ function macInstall() {
 }
 function renderMusic() {
   const M = DEX.music || {songs: [], plugin: {}};
-  const groups = [...new Set(M.songs.map(s => s.group))].sort();
+  const groups = [...new Set(M.songs.map(s => s.group))].sort((a, b) => (b === "Sigma songs") - (a === "Sigma songs") || a.localeCompare(b));
   const dl = (label, href) => href ? h("a", {href}, h("button", {type: "button", class: "primary"}, "\u2b07 " + label)) : null;
   const code = text => h("code", {}, text);
   document.getElementById("grid").replaceChildren(h("div", {style: "grid-column:1/-1"},
