@@ -19,7 +19,9 @@ abilities:
   designer: Emil
 - id: ball-knowledge
   name: Ball Knowledge
-  effect: Increases critical hit ratio of ball type moves by one stage
+  description: Increases critical hit ratio of ball type moves
+  effect: Increases critical hit ratio of ball type moves by two stages
+  designer: Arvind
 - id: better-late
   name: Better Late
   description: Has gotten ready
