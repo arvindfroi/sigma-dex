@@ -19,7 +19,7 @@ body_color: gray         # red blue yellow green black brown purple gray white p
 abilities:
   primary:
   secondary:             # optional
-  hidden:                # optional
+  hidden: Technician     # optional
 
 base_stats:              # each 1-255
   hp: 50

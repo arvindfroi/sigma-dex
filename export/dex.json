@@ -48039,7 +48039,7 @@
       "abilities": {
         "primary": null,
         "secondary": null,
-        "hidden": null
+        "hidden": "Technician"
       },
       "base_stats": {
         "hp": 50,
@@ -48114,13 +48114,13 @@
       ],
       "category": null,
       "description": null,
-      "height_m": null,
-      "weight_kg": null,
-      "body_color": null,
+      "height_m": 1.2,
+      "weight_kg": 260,
+      "body_color": "white",
       "abilities": {
         "primary": null,
         "secondary": null,
-        "hidden": null
+        "hidden": "Technician"
       },
       "base_stats": {
         "hp": null,
@@ -48158,9 +48158,9 @@
         "wishes": null,
         "claude_fill": false,
         "filled_by_claude": [],
-        "body_shape": null,
-        "movement": null,
-        "look": null
+        "body_shape": "a quadruped body",
+        "movement": "It walks on four legs.",
+        "look": "A sleek, commanding lion-like evolution with smooth white fur, flowing silver and bronze fur accents across its mane, face, flanks, and curled tail, and piercing yellow eyes with white sparkle pupils. The reflective silver and bronze fur looks distinctly metallic while moving fluidly like fur rather than rigid armor."
       },
       "assets": {
         "concept_art": "assets/concept-art/franklion/7624.jpg",

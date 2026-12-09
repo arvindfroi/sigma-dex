@@ -194,8 +194,8 @@ What is still missing for each one: [TODO.md](TODO.md)
 | 183 | [Ghurtle](data/species/ghurtle.yaml) | Ghost / Poison | Anger Shell, Dry Skin (H) | 480 |  | 72% |
 | 184 | [Ghortoise](data/species/ghortoise.yaml) | Ghost / Poison | Anger Shell, Sand Rush (H) | 480 |  | 72% |
 | 185 | [Clut](data/species/clut.yaml) | Ground / Poison | Super Simple | 220 |  | 76% |
-| 186 | [Frankline](data/species/franklin.yaml) | Steel / Fairy |  | 327 |  | 24% |
-| 187 | [Franklion](data/species/franklion.yaml) | Steel / Fairy |  |  |  | 10% |
+| 186 | [Frankline](data/species/franklin.yaml) | Steel / Fairy | Technician (H) | 327 |  | 24% |
+| 187 | [Franklion](data/species/franklion.yaml) | Steel / Fairy | Technician (H) |  |  | 21% |
 | 188 | *open slot* | | | | | |
 | 189 | *open slot* | | | | | |
 | 190 | *open slot* | | | | | |
