@@ -1,6 +1,6 @@
 # Sigma Dex species file. What every field means: docs/DEX_DATA.md#field-guide
 dex: 165
-name: Daytard
+name: duntoday
 
 credits:
   designer: Arvind       # who came up with it (Discord name)
@@ -83,8 +83,8 @@ learnset:
     - {level: 45, move: Bug Buzz}
     - {level: 46, move: Double-Edge}
   # e.g. [Cut, Solar Beam] - only the game's TMs and HMs
-  tm_hm: [Sleep Talk, Protect, Endure, Facade, Rest, Substitute, Hidden Power, Attract,
-          Swagger, Return, Toxic, Frustration]
+  tm_hm: [Toxic, Hidden Power, Protect, Frustration, Return, Facade, Rest, Attract, Endure,
+          Sleep Talk, Swagger, Substitute]
   tutor: []              # moves a move tutor can teach it
   egg: []                # only needed for the first stage of an evolution line
 

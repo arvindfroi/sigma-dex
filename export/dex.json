@@ -43729,7 +43729,7 @@
     },
     {
       "dex": 165,
-      "name": "Daytard",
+      "name": "duntoday",
       "credits": {
         "designer": "Arvind",
         "artist": "Arvind"
@@ -43843,18 +43843,18 @@
           }
         ],
         "tm_hm": [
-          "Sleep Talk",
+          "Toxic",
+          "Hidden Power",
           "Protect",
-          "Endure",
+          "Frustration",
+          "Return",
           "Facade",
           "Rest",
-          "Substitute",
-          "Hidden Power",
           "Attract",
+          "Endure",
+          "Sleep Talk",
           "Swagger",
-          "Return",
-          "Toxic",
-          "Frustration"
+          "Substitute"
         ],
         "tutor": [],
         "egg": []
@@ -48043,8 +48043,8 @@
       },
       "base_stats": {
         "hp": 50,
-        "attack": 85,
-        "defense": 40,
+        "attack": 65,
+        "defense": 60,
         "sp_attack": 25,
         "sp_defense": 50,
         "speed": 77

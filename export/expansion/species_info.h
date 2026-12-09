@@ -6754,7 +6754,7 @@
         FOOTPRINT(QuestionMark)
     },
 
-    [SPECIES_DAYTARD] =
+    [SPECIES_DUNTODAY] =
     {
         .baseHP = 20,
         .baseAttack = 30,
@@ -6773,9 +6773,9 @@
         .eggGroups = MON_EGG_GROUPS(EGG_GROUP_BUG),
         .abilities = { ABILITY_OBLIVIOUS, ABILITY_NONE, ABILITY_SIMPLE },
         .bodyColor = BODY_COLOR_WHITE,
-        .speciesName = _("Daytard"),
+        .speciesName = _("duntoday"),
         .cryId = CRY_NONE,
-        .natDexNum = NATIONAL_DEX_DAYTARD,
+        .natDexNum = NATIONAL_DEX_DUNTODAY,
         .categoryName = _("Fat Fly"),
         .height = 4,
         .weight = 60,
@@ -6800,8 +6800,8 @@
         .shinyPalette = gMonShinyPalette_CircledQuestionMark,
         .iconSprite = gMonIcon_QuestionMark,
         .iconPalIndex = 0,
-        .levelUpLearnset = sDaytardLevelUpLearnset,
-        .teachableLearnset = sDaytardTeachableLearnset,
+        .levelUpLearnset = sDuntodayLevelUpLearnset,
+        .teachableLearnset = sDuntodayTeachableLearnset,
         .evolutions = EVOLUTION({EVO_LEVEL, 11, SPECIES_PLUMBUZZZ}),
         FOOTPRINT(QuestionMark)
     },

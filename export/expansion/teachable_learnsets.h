@@ -6430,19 +6430,19 @@ static const u16 sFleinmushTeachableLearnset[] = {
     MOVE_UNAVAILABLE,
 };
 
-static const u16 sDaytardTeachableLearnset[] = {
-    MOVE_SLEEP_TALK,
+static const u16 sDuntodayTeachableLearnset[] = {
+    MOVE_TOXIC,
+    MOVE_HIDDEN_POWER,
     MOVE_PROTECT,
-    MOVE_ENDURE,
+    MOVE_FRUSTRATION,
+    MOVE_RETURN,
     MOVE_FACADE,
     MOVE_REST,
-    MOVE_SUBSTITUTE,
-    MOVE_HIDDEN_POWER,
     MOVE_ATTRACT,
+    MOVE_ENDURE,
+    MOVE_SLEEP_TALK,
     MOVE_SWAGGER,
-    MOVE_RETURN,
-    MOVE_TOXIC,
-    MOVE_FRUSTRATION,
+    MOVE_SUBSTITUTE,
     MOVE_UNAVAILABLE,
 };
 

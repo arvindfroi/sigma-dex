@@ -3645,9 +3645,9 @@ SINGLE_BATTLE_TEST("Sigma dex: Fleinmush can use its first move in battle")
     }
 }
 
-TEST("Sigma dex: Daytard has the data from its species file")
+TEST("Sigma dex: duntoday has the data from its species file")
 {
-    const struct SpeciesInfo *info = &gSpeciesInfo[SPECIES_DAYTARD];
+    const struct SpeciesInfo *info = &gSpeciesInfo[SPECIES_DUNTODAY];
     EXPECT_EQ(info->baseHP, 20);
     EXPECT_EQ(info->baseAttack, 30);
     EXPECT_EQ(info->baseDefense, 30);
@@ -3658,13 +3658,13 @@ TEST("Sigma dex: Daytard has the data from its species file")
     EXPECT_EQ(info->types[1], TYPE_BUG);
     EXPECT_EQ(info->abilities[0], ABILITY_OBLIVIOUS);
     EXPECT_EQ(info->levelUpLearnset[0].move, MOVE_GROWL);
-    EXPECT_EQ(GetSpeciesName(SPECIES_DAYTARD)[0], CHAR_D);
+    EXPECT_EQ(GetSpeciesName(SPECIES_DUNTODAY)[0], CHAR_D);
 }
 
-SINGLE_BATTLE_TEST("Sigma dex: Daytard can use its first move in battle")
+SINGLE_BATTLE_TEST("Sigma dex: duntoday can use its first move in battle")
 {
     GIVEN {
-        PLAYER(SPECIES_DAYTARD) { Moves(MOVE_GROWL); }
+        PLAYER(SPECIES_DUNTODAY) { Moves(MOVE_GROWL); }
         OPPONENT(SPECIES_WOBBUFFET);
     } WHEN {
         TURN { MOVE(player, MOVE_GROWL); }

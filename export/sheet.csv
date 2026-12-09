@@ -650,12 +650,12 @@ Its psychic waves make those around it
 dizzy, and they wander in circles for
 hours.
 ","The evolution of Fleinar, a blue-capped mushroom wrapped in psychic swirls.",,,fridrik,fridrik
-165,Daytard,Bug,,Oblivious,,Simple,=SUM(I167:N167),20,30,30,30,30,55,,,Fat Fly,0.4,6,white,1 speed,190,39,medium_fast,70,50,bug,,15,,,"Growl (1), String Shot (1), Struggle Bug (9), Tackle (10), Fell Stinger (11), Supersonic (12), Bug Bite (15), Headbutt (20), Pin Missile (25), Take Down (28), Giga Drain (32), First Impression (41), Leech Life (44), Bug Buzz (45), Double-Edge (46)","Sleep Talk, Protect, Endure, Facade, Rest, Substitute, Hidden Power, Attract, Swagger, Return, Toxic, Frustration",,,,"It is too fat to fly well and bumps into
+165,duntoday,Bug,,Oblivious,,Simple,=SUM(I167:N167),20,30,30,30,30,55,,,Fat Fly,0.4,6,white,1 speed,190,39,medium_fast,70,50,bug,,15,,,"Growl (1), String Shot (1), Struggle Bug (9), Tackle (10), Fell Stinger (11), Supersonic (12), Bug Bite (15), Headbutt (20), Pin Missile (25), Take Down (28), Giga Drain (32), First Impression (41), Leech Life (44), Bug Buzz (45), Double-Edge (46)","Toxic, Hidden Power, Protect, Frustration, Return, Facade, Rest, Attract, Endure, Sleep Talk, Swagger, Substitute",,,,"It is too fat to fly well and bumps into
 walls all day. It eats anything left
 lying around and is always grinning with
 its mouth open.
 ",Stupid fat fly,,,Arvind,Arvind
-166,plumbuzzz,Bug,,Swarm,,Pure Power,=SUM(I168:N168),60,55,85,45,75,40,Daytard,Lv 11,Lazy Fly,0.7,18,white,2 defense,120,126,medium_fast,70,50,bug,,15,,,"Rest (evo), Sleep Talk (evo), Fury Cutter (1), Leer (1), Tackle (1), Quick Attack (3), Sweet Scent (5), Silver Wind (10), Withdraw (15), Bug Bite (20), Struggle Bug (22), Sucker Punch (28), Bug Buzz (32), X-Scissor (36), First Impression (42)","Thief, U-turn, Protect, Substitute, Facade, Endure, Swagger, Return, Frustration, Attract, Hidden Power, Toxic, Secret Power, Lunge, Sunny Day, Aerial Ace, Rain Dance, Rock Smash, Giga Drain, Brick Break, Flash, Solar Beam",,,,"It is too lazy to move and lies on its
+166,plumbuzzz,Bug,,Swarm,,Pure Power,=SUM(I168:N168),60,55,85,45,75,40,duntoday,Lv 11,Lazy Fly,0.7,18,white,2 defense,120,126,medium_fast,70,50,bug,,15,,,"Rest (evo), Sleep Talk (evo), Fury Cutter (1), Leer (1), Tackle (1), Quick Attack (3), Sweet Scent (5), Silver Wind (10), Withdraw (15), Bug Bite (20), Struggle Bug (22), Sucker Punch (28), Bug Buzz (32), X-Scissor (36), First Impression (42)","Thief, U-turn, Protect, Substitute, Facade, Endure, Swagger, Return, Frustration, Attract, Hidden Power, Toxic, Secret Power, Lunge, Sunny Day, Aerial Ace, Rain Dance, Rock Smash, Giga Drain, Brick Break, Flash, Solar Beam",,,,"It is too lazy to move and lies on its
 back all day. Leaves sprout from its
 body, and it is often mistaken for a
 turnip in the field.
@@ -742,7 +742,7 @@ seeps from its shell and makes plants
 wither where it walks.
 ",A purple ghostly tortoise with a tail.,,,Noora,Noora
 185,Clut,Ground,Poison,Super Simple,,,=SUM(I187:N187),50,10,40,10,45,65,,,Mud,0.2,4,brown,1 hp,255,5,slow,10,87.5,undiscovered,,20,,,"Sand Attack (1), Smog (1), Tearful Look (1), Skill Swap (1), Entrainment (1), Mud-Slap (3), Tackle (4), Lick (5), Acid (6), Mud Shot (9), Rollout (12), Hypnosis (14), Acid Spray (16), Ancient Power (21), Venoshock (24), Stealth Rock (30), Sludge Wave (31), Sandstorm (34), Acupressure (40), Earth Power (45), No Retreat (50), Baton Pass (51)",Rest,,,,Wierd conscious ball of mud. Ultimately useless and smells odd. But something seems off about it…,"Brown mud ball, looks wierd and helpless",,,Frøkk,
-186,Frankline,Steel,Fairy,Cute Charm,Unburden,Hustle,=SUM(I188:N188),50,85,40,25,50,77,,,,0.4,7,gray,,,,,,,,,,,,,,,,,,,,,Morten,Morten
+186,Frankline,Steel,Fairy,Cute Charm,Unburden,Hustle,=SUM(I188:N188),50,65,60,25,50,77,,,,0.4,7,gray,,,,,,,,,,,,,,,,,,,,,Morten,Morten
 187,Franklion,Steel,Fairy,Cute Charm,Unburden,Maneo el maneo,=SUM(I189:N189),80,90,110,30,87,88,,,,1.2,260,white,,,,,,,,,,,,,,,,,,,,,Morten,Morten
 188,,,,,,,=SUM(I190:N190),,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 189,,,,,,,=SUM(I191:N191),,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,

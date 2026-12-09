@@ -3312,7 +3312,7 @@ static const struct LevelUpMove sFleinmushLevelUpLearnset[] = {
     LEVEL_UP_END
 };
 
-static const struct LevelUpMove sDaytardLevelUpLearnset[] = {
+static const struct LevelUpMove sDuntodayLevelUpLearnset[] = {
     LEVEL_UP_MOVE( 1, MOVE_GROWL),
     LEVEL_UP_MOVE( 1, MOVE_STRING_SHOT),
     LEVEL_UP_MOVE( 9, MOVE_STRUGGLE_BUG),
