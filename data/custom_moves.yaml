@@ -209,6 +209,17 @@ moves:
     ratio.
   similar_to: Snipe Shot
   designer: Emil
+- id: infinity-beam
+  name: Infinity beam
+  type: Fairy
+  category: special
+  power: 85
+  accuracy: 100
+  pp: 10
+  target: one opponent
+  effect: Critical hit if move is used last in the turn order
+  similar_to: Moonblast
+  designer: Joar
 - id: inverted-bite-of-heaven
   name: Inverted Bite of Heaven
   type: Fighting
