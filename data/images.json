@@ -13046,5 +13046,47 @@
     "file": "assets/concept-art/franklin/7648.png",
     "caption": "[ds-back2] sprite #1384",
     "editor": "Arvind"
+  },
+  {
+    "id": 7649,
+    "species": "franklion",
+    "file": "assets/concept-art/franklion/7649.png",
+    "caption": "[ds-front] sprite #1385",
+    "editor": "Arvind"
+  },
+  {
+    "id": 7650,
+    "species": "franklion",
+    "file": "assets/concept-art/franklion/7650.png",
+    "caption": "[ds-back] sprite #1385",
+    "editor": "Arvind"
+  },
+  {
+    "id": 7651,
+    "species": "franklion",
+    "file": "assets/concept-art/franklion/7651.png",
+    "caption": "[ds-icon] sprite #1385",
+    "editor": "Arvind"
+  },
+  {
+    "id": 7652,
+    "species": "franklion",
+    "file": "assets/concept-art/franklion/7652.png",
+    "caption": "[ds-follower] sprite #1385",
+    "editor": "Arvind"
+  },
+  {
+    "id": 7653,
+    "species": "franklion",
+    "file": "assets/concept-art/franklion/7653.png",
+    "caption": "[ds-front2] sprite #1385",
+    "editor": "Arvind"
+  },
+  {
+    "id": 7654,
+    "species": "franklion",
+    "file": "assets/concept-art/franklion/7654.png",
+    "caption": "[ds-back2] sprite #1385",
+    "editor": "Arvind"
   }
 ]
