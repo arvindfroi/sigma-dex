@@ -14222,6 +14222,10 @@
             "move": "Energy Ball"
           },
           {
+            "level": 44,
+            "move": "Type beam"
+          },
+          {
             "level": 48,
             "move": "Solar Beam"
           },
