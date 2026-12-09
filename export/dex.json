@@ -56949,18 +56949,23 @@
       "evolutions": [],
       "forms": [
         {
-          "name": "Origin forme",
+          "name": "Scarlet Bloom Forme",
           "changes": "battle",
-          "how": "It holds a Origin forme item.",
+          "how": "Like Shaymin's Sky Forme: use a Gracidea-like flower on it outside battle during the day. It turns back into Malenio at night, when it is frozen, or when it is put in the PC.",
+          "types": [
+            "Fire",
+            "Flying"
+          ],
           "base_stats": {
             "hp": 80,
             "attack": 120,
-            "defense": 65,
-            "sp_attack": 120,
-            "sp_defense": 65,
-            "speed": 130
+            "defense": 75,
+            "sp_attack": 95,
+            "sp_defense": 75,
+            "speed": 135
           },
-          "look": "has wings and has more brutal attacks and speed.",
+          "look": "Malenio in full bloom: its petal gown opens into wings and it has more brutal attacks and speed.",
+          "notes": "Arvind 9 Dec 2026: Malenio = Shaymin's role; this form mirrors Shaymin's Land -> Sky Forme (same total 580, offence and speed up, gains Flying).",
           "sid": "malenio-form-mega"
         }
       ],
