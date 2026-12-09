@@ -194,6 +194,16 @@ abilities:
     but this can only occur once in a match on one of the opponents pokemon so it can't be repeated.
   similar_to: Shadow Tag
   designer: Ivar
+- id: maneo-el-maneo
+  name: Maneo el maneo
+  effect: Types this Pokémon normally resists or is immune to become 2× weaknesses instead. In return,
+    moves of each of its types become super effective against types that its corresponding typing normally
+    resists or is immune to. The offensive effect is calculated separately for each typing and does not
+    carry over between them.
+  notes: 'Example (Steel/Fairy): Steel-type moves gain super effectiveness against types normally resisted
+    by Steel, while Fairy-type moves gain super effectiveness against types normally resisted by Fairy.
+    In return the pokemon loses these resistances and immunities and they become 2x weaknesses (for each
+    type)'
 - id: ol-no-reliable
   name: Ol' No Reliable
   description: Changes form when HP is above 25%
