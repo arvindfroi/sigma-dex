@@ -7169,10 +7169,10 @@
     [SPECIES_MANTRAGE] =
     {
         .baseHP = 99,
-        .baseAttack = 59,
-        .baseDefense = 69,
+        .baseAttack = 39,
+        .baseDefense = 74,
         .baseSpeed = 112,
-        .baseSpAttack = 81,
+        .baseSpAttack = 92,
         .baseSpDefense = 69,
         .types = MON_TYPES(TYPE_WATER, TYPE_GHOST),
         .catchRate = 45,
