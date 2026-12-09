@@ -196,7 +196,7 @@ What is still missing for each one: [TODO.md](TODO.md)
 | 185 | [Clut](data/species/clut.yaml) | Ground / Poison | Super Simple | 220 |  | 76% |
 | 186 | [Frankline](data/species/franklin.yaml) | Steel / Fairy | Hustle (H) | 327 |  | 28% |
 | 187 | [Franklion](data/species/franklion.yaml) | Steel / Fairy | Technician (H) |  |  | 24% |
-| 188 | [Primal Gem](data/species/primal-gem.yaml) | Rock / Fairy |  |  |  | 21% |
+| 188 | [Primal Gem](data/species/primal-gem.yaml) | Rock / Fairy | Protosynthesis | 570 |  | 31% |
 | 189 | *open slot* | | | | | |
 | 190 | *open slot* | | | | | |
 | 191 | *open slot* | | | | | |

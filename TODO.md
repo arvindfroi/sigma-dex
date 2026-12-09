@@ -16,8 +16,8 @@ A Pokemon is complete when every item below is filled in. What each field means:
 | Dex page | height | 223 / 227 |
 | Dex page | weight | 223 / 227 |
 | Dex page | body color | 223 / 227 |
-| Stats | base stats | 224 / 227 |
-| Stats | ability | 218 / 227 |
+| Stats | base stats | 225 / 227 |
+| Stats | ability | 219 / 227 |
 | Stats | EV yield | 217 / 227 |
 | Stats | catch rate | 213 / 227 |
 | Stats | base exp | 212 / 227 |
@@ -26,7 +26,7 @@ A Pokemon is complete when every item below is filled in. What each field means:
 | Breeding | gender | 213 / 227 |
 | Breeding | egg groups | 213 / 227 |
 | Breeding | egg cycles | 212 / 227 |
-| Moves | level-up moves | 216 / 227 |
+| Moves | level-up moves | 217 / 227 |
 | Moves | TM/HM moves | 213 / 227 |
 | Location | encounters | 1 / 227 |
 | Design | concept | 220 / 227 |
@@ -1029,12 +1029,12 @@ DS sprites for Origin HeartGold (approved in the sprite studio, not counted in t
 - **Design:** concept
 - **Art:** front sprite, front animation frame, back sprite, icon, footprint, cry
 
-### #188 [Primal Gem](data/species/primal-gem.yaml) - 21%
+### #188 [Primal Gem](data/species/primal-gem.yaml) - 31%
 
 - **Dex page:** category, description, height, weight, body color
-- **Stats:** base stats, ability, EV yield, catch rate, base exp, growth rate, base friendship
+- **Stats:** EV yield, catch rate, base exp, growth rate, base friendship
 - **Breeding:** gender, egg groups, egg cycles
-- **Moves:** level-up moves, TM/HM moves
+- **Moves:** TM/HM moves
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon, footprint
 

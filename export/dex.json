@@ -48200,17 +48200,17 @@
       "weight_kg": null,
       "body_color": null,
       "abilities": {
-        "primary": null,
+        "primary": "Protosynthesis",
         "secondary": null,
         "hidden": null
       },
       "base_stats": {
-        "hp": null,
-        "attack": null,
-        "defense": null,
-        "sp_attack": null,
-        "sp_defense": null,
-        "speed": null
+        "hp": 110,
+        "attack": 70,
+        "defense": 126,
+        "sp_attack": 150,
+        "sp_defense": 105,
+        "speed": 9
       },
       "ev_yield": null,
       "catch_rate": null,
@@ -48227,7 +48227,20 @@
       "evolutions": [],
       "forms": [],
       "learnset": {
-        "level_up": [],
+        "level_up": [
+          {
+            "level": 1,
+            "move": "Trick Room"
+          },
+          {
+            "level": 1,
+            "move": "Power Gem"
+          },
+          {
+            "level": 1,
+            "move": "Infinity beam"
+          }
+        ],
         "tm_hm": [],
         "tutor": [],
         "egg": []
