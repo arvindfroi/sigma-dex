@@ -48240,8 +48240,8 @@
         "wishes": "bulky special attacker.",
         "claude_fill": true,
         "filled_by_claude": [],
-        "body_shape": null,
-        "movement": null,
+        "body_shape": "a serpentine body",
+        "movement": "It slithers along the ground.",
         "look": null
       },
       "assets": {
