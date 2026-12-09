@@ -7119,6 +7119,59 @@
         FOOTPRINT(QuestionMark)
     },
 
+    [SPECIES_MANTRAGE] =
+    {
+        .baseHP = 50,
+        .baseAttack = 79,
+        .baseDefense = 55,
+        .baseSpeed = 112,
+        .baseSpAttack = 99,
+        .baseSpDefense = 55,
+        .types = MON_TYPES(TYPE_WATER, TYPE_GHOST),
+        .catchRate = 45,
+        .expYield = 64,
+        .evYield_Attack = 1,
+        .evYield_Speed = 1,
+        .evYield_SpAttack = 1,
+        .genderRatio = PERCENT_FEMALE(50),
+        .eggCycles = 20,
+        .friendship = STANDARD_FRIENDSHIP,
+        .growthRate = GROWTH_MEDIUM_FAST,
+        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_NO_EGGS_DISCOVERED),
+        .abilities = { ABILITY_WANDERING_SPIRIT, ABILITY_NONE, ABILITY_NONE },
+        .bodyColor = BODY_COLOR_BLACK,
+        .speciesName = _("Mantrage"),
+        .cryId = CRY_NONE,
+        .natDexNum = NATIONAL_DEX_MANTRAGE,
+        .categoryName = _("Phantom ray"),
+        .height = 24,
+        .weight = 1800,
+        .description = COMPOUND_STRING(
+            "It guards the waters off Kristiansand.\n"
+            "Its glowing fins guide lost sailors\n"
+            "home. Beneath its jaws, tiny limbs grasp\n"
+            "prey and a ghastly horror is unveiled.\n"),
+        .pokemonScale = 256,
+        .pokemonOffset = 0,
+        .trainerScale = 256,
+        .trainerOffset = 0,
+        .frontPic = gMonFrontPic_CircledQuestionMark,
+        .frontPicSize = MON_COORDS_SIZE(64, 64),
+        .frontPicYOffset = 0,
+        .frontAnimFrames = sAnims_SingleFramePlaceHolder,
+        .backPic = gMonBackPic_CircledQuestionMark,
+        .backPicSize = MON_COORDS_SIZE(64, 64),
+        .backPicYOffset = 7,
+        .backAnimId = BACK_ANIM_NONE,
+        .palette = gMonPalette_CircledQuestionMark,
+        .shinyPalette = gMonShinyPalette_CircledQuestionMark,
+        .iconSprite = gMonIcon_QuestionMark,
+        .iconPalIndex = 0,
+        .levelUpLearnset = sMantrageLevelUpLearnset,
+        .teachableLearnset = sMantrageTeachableLearnset,
+        FOOTPRINT(QuestionMark)
+    },
+
     [SPECIES_SANTROCK] =
     {
         .baseHP = 45,

@@ -17,17 +17,17 @@ body_color: black        # red blue yellow green black brown purple gray white p
 
 # --- Battle data ---
 abilities:
-  primary: Sea Ghost Emperor
+  primary: Wandering Spirit
   secondary:             # optional
   hidden:                # optional
 
 base_stats:              # each 1-255
   hp: 50
-  attack: 80
+  attack: 79
   defense: 55
-  sp_attack: 80
+  sp_attack: 99
   sp_defense: 55
-  speed: 101
+  speed: 112
 
 ev_yield: {attack: 1, sp_attack: 1, speed: 1}
 catch_rate:              # 3 (legendary) to 255 (very easy)

@@ -48200,17 +48200,17 @@
       "weight_kg": 180,
       "body_color": "black",
       "abilities": {
-        "primary": "Sea Ghost Emperor",
+        "primary": "Wandering Spirit",
         "secondary": null,
         "hidden": null
       },
       "base_stats": {
         "hp": 50,
-        "attack": 80,
+        "attack": 79,
         "defense": 55,
-        "sp_attack": 80,
+        "sp_attack": 99,
         "sp_defense": 55,
-        "speed": 101
+        "speed": 112
       },
       "ev_yield": {
         "attack": 1,

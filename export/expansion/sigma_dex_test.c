@@ -3841,6 +3841,34 @@ SINGLE_BATTLE_TEST("Sigma dex: Subwooca can use its first move in battle")
     }
 }
 
+TEST("Sigma dex: Mantrage has the data from its species file")
+{
+    const struct SpeciesInfo *info = &gSpeciesInfo[SPECIES_MANTRAGE];
+    EXPECT_EQ(info->baseHP, 50);
+    EXPECT_EQ(info->baseAttack, 79);
+    EXPECT_EQ(info->baseDefense, 55);
+    EXPECT_EQ(info->baseSpeed, 112);
+    EXPECT_EQ(info->baseSpAttack, 99);
+    EXPECT_EQ(info->baseSpDefense, 55);
+    EXPECT_EQ(info->types[0], TYPE_WATER);
+    EXPECT_EQ(info->types[1], TYPE_GHOST);
+    EXPECT_EQ(info->abilities[0], ABILITY_WANDERING_SPIRIT);
+    EXPECT_EQ(info->levelUpLearnset[0].move, MOVE_ASTONISH);
+    EXPECT_EQ(GetSpeciesName(SPECIES_MANTRAGE)[0], CHAR_M);
+}
+
+SINGLE_BATTLE_TEST("Sigma dex: Mantrage can use its first move in battle")
+{
+    GIVEN {
+        PLAYER(SPECIES_MANTRAGE) { Moves(MOVE_ASTONISH); }
+        OPPONENT(SPECIES_WOBBUFFET);
+    } WHEN {
+        TURN { MOVE(player, MOVE_ASTONISH); }
+    } SCENE {
+        ANIMATION(ANIM_TYPE_MOVE, MOVE_ASTONISH, player);
+    }
+}
+
 TEST("Sigma dex: Santrock has the data from its species file")
 {
     const struct SpeciesInfo *info = &gSpeciesInfo[SPECIES_SANTROCK];

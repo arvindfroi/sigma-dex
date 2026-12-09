@@ -3451,6 +3451,22 @@ static const struct LevelUpMove sSubwoocaLevelUpLearnset[] = {
     LEVEL_UP_END
 };
 
+static const struct LevelUpMove sMantrageLevelUpLearnset[] = {
+    LEVEL_UP_MOVE( 1, MOVE_ASTONISH),
+    LEVEL_UP_MOVE( 1, MOVE_WITHDRAW),
+    LEVEL_UP_MOVE( 1, MOVE_WATER_GUN),
+    LEVEL_UP_MOVE( 1, MOVE_CONFUSE_RAY),
+    LEVEL_UP_MOVE( 8, MOVE_AQUA_JET),
+    LEVEL_UP_MOVE(14, MOVE_WATER_PULSE),
+    LEVEL_UP_MOVE(20, MOVE_SPIKE_CANNON),
+    LEVEL_UP_MOVE(26, MOVE_SHADOW_SNEAK),
+    LEVEL_UP_MOVE(32, MOVE_BRINE),
+    LEVEL_UP_MOVE(40, MOVE_SHADOW_BALL),
+    LEVEL_UP_MOVE(50, MOVE_HYDRO_PUMP),
+    LEVEL_UP_MOVE(60, MOVE_DESTINY_BOND),
+    LEVEL_UP_END
+};
+
 static const struct LevelUpMove sSantrockLevelUpLearnset[] = {
     LEVEL_UP_MOVE( 0, MOVE_ROCK_POLISH),
     LEVEL_UP_MOVE( 0, MOVE_SCRATCH),
