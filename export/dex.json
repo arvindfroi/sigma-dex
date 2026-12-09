@@ -48200,19 +48200,21 @@
       "body_color": "black",
       "abilities": {
         "primary": "Sea Ghost Emperor",
-        "secondary": "Cursed Body",
+        "secondary": null,
         "hidden": null
       },
       "base_stats": {
-        "hp": 110,
-        "attack": 90,
-        "defense": 105,
-        "sp_attack": 135,
-        "sp_defense": 105,
-        "speed": 75
+        "hp": 50,
+        "attack": 80,
+        "defense": 55,
+        "sp_attack": 80,
+        "sp_defense": 55,
+        "speed": 101
       },
       "ev_yield": {
-        "sp_attack": 3
+        "attack": 1,
+        "sp_attack": 1,
+        "speed": 1
       },
       "catch_rate": null,
       "base_exp": null,
