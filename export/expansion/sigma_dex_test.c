@@ -3872,12 +3872,12 @@ SINGLE_BATTLE_TEST("Sigma dex: Primal Gem can use its first move in battle")
 TEST("Sigma dex: Mantrage has the data from its species file")
 {
     const struct SpeciesInfo *info = &gSpeciesInfo[SPECIES_MANTRAGE];
-    EXPECT_EQ(info->baseHP, 50);
-    EXPECT_EQ(info->baseAttack, 79);
-    EXPECT_EQ(info->baseDefense, 55);
+    EXPECT_EQ(info->baseHP, 99);
+    EXPECT_EQ(info->baseAttack, 59);
+    EXPECT_EQ(info->baseDefense, 69);
     EXPECT_EQ(info->baseSpeed, 112);
-    EXPECT_EQ(info->baseSpAttack, 99);
-    EXPECT_EQ(info->baseSpDefense, 55);
+    EXPECT_EQ(info->baseSpAttack, 81);
+    EXPECT_EQ(info->baseSpDefense, 69);
     EXPECT_EQ(info->types[0], TYPE_WATER);
     EXPECT_EQ(info->types[1], TYPE_GHOST);
     EXPECT_EQ(info->abilities[0], ABILITY_WANDERING_SPIRIT);

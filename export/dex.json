@@ -48296,21 +48296,19 @@
       "body_color": "black",
       "abilities": {
         "primary": "Wandering Spirit",
-        "secondary": null,
-        "hidden": null
+        "secondary": "Water Absorb",
+        "hidden": "Insomnia"
       },
       "base_stats": {
-        "hp": 50,
-        "attack": 79,
-        "defense": 55,
-        "sp_attack": 99,
-        "sp_defense": 55,
+        "hp": 99,
+        "attack": 59,
+        "defense": 69,
+        "sp_attack": 81,
+        "sp_defense": 69,
         "speed": 112
       },
       "ev_yield": {
-        "attack": 1,
-        "sp_attack": 1,
-        "speed": 1
+        "speed": 2
       },
       "catch_rate": null,
       "base_exp": null,
