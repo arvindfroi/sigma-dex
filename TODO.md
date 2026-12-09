@@ -36,7 +36,7 @@ A Pokemon is complete when every item below is filled in. What each field means:
 | Art | back sprite | 4 / 226 |
 | Art | icon | 4 / 226 |
 | Art | footprint | 223 / 226 |
-| Art | shiny palette | 133 / 226 |
+| Art | shiny palette | 134 / 226 |
 | Art | cry | 178 / 226 |
 
 DS sprites for Origin HeartGold (approved in the sprite studio, not counted in the percentages):
@@ -1019,7 +1019,7 @@ DS sprites for Origin HeartGold (approved in the sprite studio, not counted in t
 - **Design:** concept
 - **Art:** front sprite, front animation frame, back sprite, icon, footprint, cry
 
-### #187 [Franklion](data/species/franklion.yaml) - 21%
+### #187 [Franklion](data/species/franklion.yaml) - 24%
 
 - **Dex page:** category, description
 - **Stats:** base stats, ability, EV yield, catch rate, base exp, growth rate, base friendship
@@ -1027,7 +1027,7 @@ DS sprites for Origin HeartGold (approved in the sprite studio, not counted in t
 - **Moves:** level-up moves, TM/HM moves
 - **Location:** encounters
 - **Design:** concept
-- **Art:** front sprite, front animation frame, back sprite, icon, footprint, shiny palette, cry
+- **Art:** front sprite, front animation frame, back sprite, icon, footprint, cry
 
 ### #216 [Mantrage](data/species/kvartide.yaml) - 45%
 
