@@ -7996,10 +7996,10 @@
     {
         .baseHP = 80,
         .baseAttack = 125,
-        .baseDefense = 80,
-        .baseSpeed = 120,
+        .baseDefense = 85,
+        .baseSpeed = 110,
         .baseSpAttack = 115,
-        .baseSpDefense = 80,
+        .baseSpDefense = 85,
         .types = MON_TYPES(TYPE_ELECTRIC, TYPE_FIGHTING),
         .catchRate = 45,
         .expYield = 184,

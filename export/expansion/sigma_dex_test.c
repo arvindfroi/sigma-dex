@@ -4322,10 +4322,10 @@ TEST("Sigma dex: Zyzzfu has the data from its species file")
     const struct SpeciesInfo *info = &gSpeciesInfo[SPECIES_ZYZZFU];
     EXPECT_EQ(info->baseHP, 80);
     EXPECT_EQ(info->baseAttack, 125);
-    EXPECT_EQ(info->baseDefense, 80);
-    EXPECT_EQ(info->baseSpeed, 120);
+    EXPECT_EQ(info->baseDefense, 85);
+    EXPECT_EQ(info->baseSpeed, 110);
     EXPECT_EQ(info->baseSpAttack, 115);
-    EXPECT_EQ(info->baseSpDefense, 80);
+    EXPECT_EQ(info->baseSpDefense, 85);
     EXPECT_EQ(info->types[0], TYPE_ELECTRIC);
     EXPECT_EQ(info->types[1], TYPE_FIGHTING);
     EXPECT_EQ(info->abilities[0], ABILITY_UNSEEN_FIST);
