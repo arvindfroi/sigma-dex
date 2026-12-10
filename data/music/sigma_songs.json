@@ -314,5 +314,40 @@
   "preview": "music/sigma/oak_lab.mp3",
   "midi": "music/sigma/oak_lab.mid",
   "preview_seconds": 135.0
+ },
+ {
+  "id": "opening_film",
+  "title": "Opening film",
+  "where": "The opening film, from power-on until the title screen.",
+  "over": 1004,
+  "locked": "2026-12-11",
+  "instruments": [
+   "Electric guitar",
+   "Square lead",
+   "Trumpet",
+   "French horn",
+   "Harmonica",
+   "Synth brass",
+   "Strings",
+   "Synth pad",
+   "Electric piano",
+   "Marimba",
+   "Tubular bells",
+   "Slap bass",
+   "Orchestra hit",
+   "Timpani",
+   "Drums"
+  ],
+  "replaces": {
+   "1004": "Not heard in Sigma: a Sigma song plays here."
+  },
+  "seconds": 66.3,
+  "loop_from": null,
+  "bpm": 112,
+  "tracks": 16,
+  "notes": 2866,
+  "preview": "music/sigma/opening_film.mp3",
+  "midi": "music/sigma/opening_film.mid",
+  "preview_seconds": 67.9
  }
 ]
