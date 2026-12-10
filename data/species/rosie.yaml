@@ -21,7 +21,7 @@ body_color: green        # red blue yellow green black brown purple gray white p
 
 # --- Battle data ---
 abilities:
-  primary: Shadow Tag
+  primary: Serene Grace
   secondary:             # optional
   hidden:                # optional
 

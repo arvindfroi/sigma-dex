@@ -37597,7 +37597,7 @@
       "weight_kg": 10.1,
       "body_color": "green",
       "abilities": {
-        "primary": "Shadow Tag",
+        "primary": "Serene Grace",
         "secondary": null,
         "hidden": null
       },
@@ -37851,7 +37851,7 @@
       "weight_kg": 46,
       "body_color": "white",
       "abilities": {
-        "primary": "Shadow Tag",
+        "primary": "Serene Grace",
         "secondary": null,
         "hidden": null
       },
@@ -38014,16 +38014,16 @@
           "Giga Impact",
           "Flash",
           "Psych Up",
+          "Captivate",
           "Sleep Talk",
+          "Natural Gift",
           "Grass Knot",
           "Swagger",
+          "U-turn",
           "Substitute",
           "Draining Kiss",
           "Grassy Terrain",
-          "Play Rough",
-          "Captivate",
-          "Natural Gift",
-          "U-turn"
+          "Play Rough"
         ],
         "tutor": [
           "Body Slam",
@@ -51953,6 +51953,10 @@
             "move": "Gust"
           },
           {
+            "level": 1,
+            "move": "stardust drive"
+          },
+          {
             "level": 6,
             "move": "Tackle"
           },
@@ -52010,32 +52014,32 @@
           }
         ],
         "tm_hm": [
-          "Protect",
-          "Sleep Talk",
-          "Substitute",
-          "Rest",
-          "Endure",
-          "Facade",
-          "Aerial Ace",
-          "Giga Impact",
-          "Swagger",
-          "Attract",
-          "Hyper Beam",
-          "Rain Dance",
-          "Hidden Power",
-          "Frustration",
-          "Sunny Day",
-          "Fly",
           "Toxic",
-          "Dual Wingbeat",
+          "Hidden Power",
+          "Sunny Day",
+          "Taunt",
+          "Hyper Beam",
+          "Protect",
+          "Rain Dance",
+          "Frustration",
           "Return",
+          "Aerial Ace",
+          "Facade",
+          "Secret Power",
+          "Rest",
+          "Attract",
           "Thief",
           "Steel Wing",
-          "Taunt",
-          "U-turn",
-          "Secret Power",
+          "Endure",
+          "Giga Impact",
           "Swords Dance",
-          "Captivate"
+          "Captivate",
+          "Sleep Talk",
+          "Swagger",
+          "U-turn",
+          "Substitute",
+          "Dual Wingbeat",
+          "Fly"
         ],
         "tutor": [],
         "egg": []

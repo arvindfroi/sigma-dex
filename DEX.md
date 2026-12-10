@@ -149,8 +149,8 @@ What is still missing for each one: [TODO.md](TODO.md)
 | 138 | [Strawboo](data/species/strawboo.yaml) | Water | Lightning Rod, Enticing Lure, Marvel Scale (H) | 240 | Wreckingbo (Lv 30) | 83% |
 | 139 | [Wreckingbo](data/species/wreckingboo.yaml) | Water | Lightning Rod, Enticing Lure, Marvel Scale (H) | 340 | Wreckdrake (Lv 48) | 79% |
 | 140 | [Wreckdrake](data/species/wreckingdrake.yaml) | Water / Dragon | Lightning Rod, Enticing Lure, Marvel Scale (H) | 540 |  | 79% |
-| 141 | [Rosie](data/species/rosie.yaml) | Grass / Fairy | Shadow Tag | 410 | Rosievoir (Lv 40) | 79% |
-| 142 | [Rosievoir](data/species/rosievoir.yaml) | Grass / Fairy | Shadow Tag | 505 |  | 83% |
+| 141 | [Rosie](data/species/rosie.yaml) | Grass / Fairy | Serene Grace | 410 | Rosievoir (Lv 40) | 79% |
+| 142 | [Rosievoir](data/species/rosievoir.yaml) | Grass / Fairy | Serene Grace | 505 |  | 83% |
 | 143 | [Sealma](data/species/whaldrill0.yaml) | Ice / Ground | Slush Rush, Sand Rush, Thick Fat (H) | 280 | Narburr (Lv 25) | 83% |
 | 144 | [Narburr](data/species/whaldrill.yaml) | Ice / Ground | Comatose, Oblivious, Thick Fat (H) | 450 | Whaldrill (Lv 42) | 83% |
 | 145 | [Whaldrill](data/species/whaldrill3.yaml) | Ice / Ground | Slush Rush, Sand Rush, Thick Fat (H) | 530 |  | 83% |

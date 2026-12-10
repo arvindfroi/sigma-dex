@@ -73,6 +73,7 @@ learnset:
     - {level: 1, move: Growl}
     - {level: 1, move: Leer}
     - {level: 1, move: Gust}
+    - {level: 1, move: stardust drive}
     - {level: 6, move: Tackle}
     - {level: 9, move: Quick Attack}
     - {level: 13, move: Bite}
@@ -88,10 +89,10 @@ learnset:
     - {level: 65, move: Brave Bird}
     - {level: 67, move: Hurricane}
   # e.g. [Cut, Solar Beam] - only the game's TMs and HMs
-  tm_hm: [Protect, Sleep Talk, Substitute, Rest, Endure, Facade, Aerial Ace, Giga Impact,
-          Swagger, Attract, Hyper Beam, Rain Dance, Hidden Power, Frustration, Sunny Day,
-          Fly, Toxic, Dual Wingbeat, Return, Thief, Steel Wing, Taunt, U-turn, Secret Power,
-          Swords Dance, Captivate]
+  tm_hm: [Toxic, Hidden Power, Sunny Day, Taunt, Hyper Beam, Protect, Rain Dance,
+          Frustration, Return, Aerial Ace, Facade, Secret Power, Rest, Attract, Thief,
+          Steel Wing, Endure, Giga Impact, Swords Dance, Captivate, Sleep Talk, Swagger,
+          U-turn, Substitute, Dual Wingbeat, Fly]
   tutor: []              # moves a move tutor can teach it
   egg: []                # only needed for the first stage of an evolution line
 

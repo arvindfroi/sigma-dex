@@ -21,7 +21,7 @@ body_color: white        # red blue yellow green black brown purple gray white p
 
 # --- Battle data ---
 abilities:
-  primary: Shadow Tag
+  primary: Serene Grace
   secondary:             # optional
   hidden:                # optional
 
@@ -99,9 +99,9 @@ learnset:
   tm_hm: [Toxic, Bullet Seed, Hidden Power, Sunny Day, Hyper Beam, Light Screen, Protect,
           Rain Dance, Giga Drain, Frustration, Solar Beam, Return, Dig, Psychic,
           Brick Break, Double Team, Facade, Secret Power, Rest, Attract, Thief, Focus Blast,
-          Energy Ball, Fling, Endure, Giga Impact, Flash, Psych Up, Sleep Talk, Grass Knot,
-          Swagger, Substitute, Draining Kiss, Grassy Terrain, Play Rough, Captivate,
-          Natural Gift, U-turn]
+          Energy Ball, Fling, Endure, Giga Impact, Flash, Psych Up, Captivate, Sleep Talk,
+          Natural Gift, Grass Knot, Swagger, U-turn, Substitute, Draining Kiss,
+          Grassy Terrain, Play Rough]
   # moves a move tutor can teach it
   tutor: [Body Slam, Charm, Dazzling Gleam, Endeavor, Leaf Storm, Magical Leaf, Seed Bomb,
           Synthesis, Zen Headbutt]
