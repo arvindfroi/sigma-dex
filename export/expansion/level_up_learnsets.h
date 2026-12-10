@@ -3562,7 +3562,7 @@ static const struct LevelUpMove sCustodixLevelUpLearnset[] = {
 
 static const struct LevelUpMove sPrimalGemLevelUpLearnset[] = {
     LEVEL_UP_MOVE( 1, MOVE_TRICK_ROOM),
-    LEVEL_UP_MOVE( 1, MOVE_POWER_GEM),
+    LEVEL_UP_MOVE(30, MOVE_POWER_GEM),
     LEVEL_UP_END
 };
 

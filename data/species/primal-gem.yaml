@@ -67,8 +67,8 @@ learnset:
   # e.g. [{level: 1, move: Tackle}, {level: 7, move: Vine Whip}]; level 0 = learned when evolving into this Pokemon
   level_up:
     - {level: 1, move: Trick Room}
-    - {level: 1, move: Power Gem}
-    - {level: 1, move: Infinity beam}
+    - {level: 30, move: Power Gem}
+    - {level: 45, move: Infinity beam}
   tm_hm: []              # e.g. [Cut, Solar Beam] - only the game's TMs and HMs
   tutor: []              # moves a move tutor can teach it
   egg: []                # only needed for the first stage of an evolution line
