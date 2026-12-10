@@ -50420,7 +50420,7 @@
           "footprint": 60
         },
         "body_shape": null,
-        "movement": null,
+        "movement": "It walks upright on two legs.",
         "look": null
       },
       "assets": {
