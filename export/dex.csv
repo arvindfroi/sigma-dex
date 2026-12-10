@@ -742,7 +742,7 @@ wither where it walks.
 ",A purple ghostly tortoise with a tail.,,,Noora,Noora,72
 185,clut,Clut,Ground,Poison,Super Simple,,,220,50,10,40,10,45,65,,,Mud,0.2,4,brown,1 hp,255,5,slow,10,87.5,undiscovered,,20,,,"Sand Attack (1), Smog (1), Tearful Look (1), Skill Swap (1), Entrainment (1), Mud-Slap (3), Tackle (4), Lick (5), Acid (6), Mud Shot (9), Rollout (12), Hypnosis (14), Acid Spray (16), Ancient Power (21), Venoshock (24), Stealth Rock (30), Sludge Wave (31), Sandstorm (34), Acupressure (40), Earth Power (45), No Retreat (50), Baton Pass (51)",Rest,,,,Wierd conscious ball of mud. Ultimately useless and smells odd. But something seems off about it…,"Brown mud ball, looks wierd and helpless",,,Frøkk,,76
 186,franklin,Frankline,Steel,Fairy,Cute Charm,Unburden,Hustle,327,50,65,60,25,50,77,,,,0.4,7,gray,,,,,,,,,,,,,,,,,,,,,Morten,Morten,31
-187,franklion,Franklion,Steel,Fairy,Cute Charm,Unburden,Maneo el maneo,485,80,90,110,30,87,88,,,,1.2,260,white,,,,,,,,,,,,,,,,,,,,,Morten,Morten,31
+187,franklion,Franklion,Steel,Fairy,Cute Charm,Unburden,Maneo el maneo,485,80,90,110,30,87,88,Frankline,Lv 30,,1.2,260,white,,,,,,,,,,,,,,,,,,,,,Morten,Morten,31
 188,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 189,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 190,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,

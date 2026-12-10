@@ -48061,7 +48061,13 @@
         "common": null,
         "rare": null
       },
-      "evolutions": [],
+      "evolutions": [
+        {
+          "into": "franklion",
+          "method": "level",
+          "level": 30
+        }
+      ],
       "forms": [],
       "learnset": {
         "level_up": [],
