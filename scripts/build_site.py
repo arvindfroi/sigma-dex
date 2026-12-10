@@ -133,8 +133,13 @@ def main():
     by_seq = {s["seq"]: s for s in songs}
     for s in sigma:
         for seq, line in (s.get("replaces") or {}).items():
+            if isinstance(line, dict):     # an entry in the old shape ({"who", "who_nospoil"}): only the spoiler-free line
+                line = line.get("who_nospoil") or line.get("who")
             if int(seq) in by_seq:
                 by_seq[int(seq)]["who_nospoil"] = line
+        s.setdefault("over", int(next(iter(s.get("replaces") or {0: 0}))))   # old shape: the first song it replaces
+        if s.get("where_nospoil"):
+            s["where"] = s["where_nospoil"]
     for s in songs:
         s["who"] = s.pop("who_nospoil", None) or s.get("who")
     sigma = [{"sigma": i + 1, "seq": None, "over": s["over"], "name": "SIGMA_" + s["id"].upper(), "title": s["title"],
