@@ -50363,8 +50363,8 @@
         "artist": null
       },
       "types": [
-        "Fire",
-        "Fairy"
+        "Ice",
+        "Fire"
       ],
       "category": null,
       "description": null,
@@ -50377,11 +50377,11 @@
         "hidden": null
       },
       "base_stats": {
-        "hp": 80,
+        "hp": 81,
         "attack": 136,
-        "defense": 84,
+        "defense": 100,
         "sp_attack": 58,
-        "sp_defense": 84,
+        "sp_defense": 67,
         "speed": 128
       },
       "ev_yield": {
@@ -50424,7 +50424,7 @@
         "look": null
       },
       "assets": {
-        "concept_art": null,
+        "concept_art": "assets/concept-art/wild-claws/7665.webp",
         "front_sprite": null,
         "front_anim": null,
         "back_sprite": null,

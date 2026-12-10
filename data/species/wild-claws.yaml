@@ -6,7 +6,7 @@ credits:
   designer: Emil         # who came up with it (Discord name)
   artist:                # who drew the concept art
 
-types: [Fire, Fairy]     # 1 or 2 types, e.g. [Grass, Steel]
+types: [Ice, Fire]       # 1 or 2 types, e.g. [Grass, Steel]
 
 # --- Pokedex page ---
 category:                # e.g. Seed  (shown in game as "Seed Pokemon"), max 12 characters
@@ -22,11 +22,11 @@ abilities:
   hidden:                # optional
 
 base_stats:              # each 1-255
-  hp: 80
+  hp: 81
   attack: 136
-  defense: 84
+  defense: 100
   sp_attack: 58
-  sp_defense: 84
+  sp_defense: 67
   speed: 128
 
 ev_yield: {attack: 3}    # EVs given when defeated, 1-3 points total, e.g. {speed: 1}
@@ -88,7 +88,7 @@ design:
 
 # --- Assets (paths inside this repo, leave empty until the file exists) ---
 assets:
-  concept_art:           # e.g. assets/concept-art/wild-claws.png
+  concept_art: "assets/concept-art/wild-claws/7665.webp"
   front_sprite:          # front.png      64x64, 16 colors
   front_anim:            # anim_front.png 64x128, two frames stacked
   back_sprite:           # back.png       64x64, same 16 colors as the front

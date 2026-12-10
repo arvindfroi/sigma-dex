@@ -13151,5 +13151,12 @@
     "file": "assets/concept-art/primal-gem/7664.png",
     "caption": "[ds-back2] sprite #1386",
     "editor": "Joar"
+  },
+  {
+    "id": 7665,
+    "species": "wild-claws",
+    "file": "assets/concept-art/wild-claws/7665.webp",
+    "caption": "pasted",
+    "editor": "Emil"
   }
 ]

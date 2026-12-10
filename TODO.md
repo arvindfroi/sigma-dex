@@ -30,7 +30,7 @@ A Pokemon is complete when every item below is filled in. What each field means:
 | Moves | TM/HM moves | 213 / 227 |
 | Location | encounters | 1 / 227 |
 | Design | concept | 220 / 227 |
-| Art | concept art | 222 / 227 |
+| Art | concept art | 223 / 227 |
 | Art | front sprite | 4 / 227 |
 | Art | front animation frame | 4 / 227 |
 | Art | back sprite | 4 / 227 |
@@ -1081,7 +1081,7 @@ DS sprites for Origin HeartGold (approved in the sprite studio, not counted in t
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #224 [Wild Claws](data/species/wild-claws.yaml) - 21%
+### #224 [Wild Claws](data/species/wild-claws.yaml) - 24%
 
 - **Dex page:** category, description, height, weight, body color
 - **Stats:** catch rate, base exp, growth rate, base friendship
@@ -1089,7 +1089,7 @@ DS sprites for Origin HeartGold (approved in the sprite studio, not counted in t
 - **Moves:** level-up moves, TM/HM moves
 - **Location:** encounters
 - **Design:** concept
-- **Art:** concept art, front sprite, front animation frame, back sprite, icon, shiny palette, cry
+- **Art:** front sprite, front animation frame, back sprite, icon, shiny palette, cry
 
 ### #225 [Thooji](data/species/thooji.yaml) - 76%
 
