@@ -50366,10 +50366,10 @@
         "Ice",
         "Fire"
       ],
-      "category": null,
-      "description": null,
-      "height_m": null,
-      "weight_kg": null,
+      "category": "Berserker",
+      "description": "Legends tell of Wild Claws roaming frozen wastelands alongside ancient tribes of warriors. The flames burning atop its head never go out. Its enormous claws and armor are made from a mysterious ice that never melts. Victims of its claws describe the wounds as an unbearable sensation of burning frostbite, as if their flesh were being frozen and scorched at the same time",
+      "height_m": 1.3,
+      "weight_kg": 50,
       "body_color": null,
       "abilities": {
         "primary": "Protosynthesis",
@@ -50424,7 +50424,7 @@
         "look": null
       },
       "assets": {
-        "concept_art": "assets/concept-art/wild-claws/7665.webp",
+        "concept_art": "assets/concept-art/wild-claws/7667.webp",
         "front_sprite": null,
         "front_anim": null,
         "back_sprite": null,
