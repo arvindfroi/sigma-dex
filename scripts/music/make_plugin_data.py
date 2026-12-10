@@ -28,9 +28,11 @@ from make_soundfont import regions, swar_timers, load_names, DATA
 from sseq_to_midi import interpret, midi_channels, drum_tracks_of, tidy
 
 # Song titles: the Japanese sequence names in plain words (best effort; place names as in the English games).
+# Where a name misleads, the title says where the song plays (decomp): TITLE plays under the opening film (intro_movie.c),
+# POKEMON_THEME on the title screen (title_screen.c), STARTING / STARTING2 in Prof. Oak's new-game intro (oaks_speech.c).
 WORDS = {
-    'TITLE': 'Title screen', 'TITLE01': 'Title screen (loop)', 'OPENING_TITLE_G': 'Title (Gold)', 'OPENING_TITLE_S': 'Title (Silver)',
-    'POKEMON_THEME': 'Pokemon theme', 'STARTING': 'Opening', 'STARTING2': 'Opening 2', 'SHINKA': 'Evolution', 'KOUKAN': 'Trade',
+    'TITLE': 'Opening film', 'TITLE01': 'Unused (TITLE01)', 'OPENING_TITLE_G': 'Title (Gold)', 'OPENING_TITLE_S': 'Title (Silver)',
+    'POKEMON_THEME': 'Title screen (Pokemon theme)', 'STARTING': "Prof. Oak's intro", 'STARTING2': "Prof. Oak's intro 2", 'SHINKA': 'Evolution', 'KOUKAN': 'Trade',
     'BICYCLE': 'Bicycle', 'NAMINORI': 'Surf', 'E_DENDOUIRI': 'Hall of Fame', 'ENDING': 'Ending', 'ENDING2': 'Ending 2',
     'T_WAKABA': 'New Bark Town', 'C_YOSHINO': 'Cherrygrove City', 'C_KIKYOU': 'Violet City', 'T_HIWADA': 'Azalea Town',
     'C_KOGANE': 'Goldenrod City', 'C_ENJU': 'Ecruteak City', 'C_ASAGI': 'Olivine City', 'C_TANBA': 'Cianwood City',
