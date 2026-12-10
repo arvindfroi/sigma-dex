@@ -24,16 +24,6 @@
   "replaces": {
    "1176": "Not heard in Sigma: a Sigma song plays here."
   },
-  "private": {
-   "old_id": "withstar_film",
-   "old_title": "Withstar's film (Viva la Vida x Dreiton)",
-   "from": "Viva la Vida (as Fallen Kingdom) and Dreiton (C418)",
-   "placement": "The film at the Sinjoh Ruins, where Arceus' film plays in HeartGold."
-  },
-  "src": {
-   "audio": "~/Sigma pokemon pc port attempt/musikk_kit/arceus_episk/Arceus mashup v4.2 (VLV x Dreiton).m4a",
-   "midi": "~/sigma-origin/title3d/legend/arceus/locked_arceus_music_v2/arceus_mashup_v42_full.mid"
-  },
   "seconds": 40.8,
   "loop_from": null,
   "bpm": 150,
@@ -59,16 +49,6 @@
   ],
   "replaces": {
    "1168": "Not heard in Sigma: a Sigma song plays here."
-  },
-  "private": {
-   "old_id": "sinjoh_minecraft",
-   "old_title": "Sinjoh Ruins (Minecraft tribute)",
-   "from": "Sweden, Wet Hands, Aria Math and Dreiton (C418)",
-   "placement": "The Sinjoh Ruins and both Azure Flute moments."
-  },
-  "src": {
-   "audio": "~/Sigma pokemon pc port attempt/musikk_kit/minecraft_hyllest/Minecraft-hyllest (kanon over Sweden).m4a",
-   "midi": "~/sigma-origin/title3d/legend/arceus/locked_sinjoh_music_v1/minecraft_tribute_v1.mid"
   },
   "seconds": 88.4,
   "loop_from": 0.0,
@@ -104,16 +84,6 @@
   "replaces": {
    "1080": "Two caves. Ice Path plays a Sigma song instead."
   },
-  "private": {
-   "old_id": "winter_tribute",
-   "old_title": "Winter tribute",
-   "from": "All I Want for Christmas Is You, O Holy Night, Home Alone, The Polar Express and Walking in the Air",
-   "placement": "Ice Path, all four floors."
-  },
-  "src": {
-   "audio": "~/Sigma pokemon pc port attempt/musikk_kit/vinter_hyllest/Vinter-hyllest v9 (energi) (med loop).m4a",
-   "midi": "~/sigma-origin/title3d/legend/winter/locked_winter_music_v1/vinter_hyllest_v9_full.mid"
-  },
   "seconds": 263.4,
   "loop_from": 83.6,
   "bpm": 90,
@@ -147,16 +117,6 @@
   ],
   "replaces": {
    "1118": "Not heard in Sigma: Sigma songs play instead."
-  },
-  "private": {
-   "old_id": "johto_gym_battle",
-   "old_title": "Gym Leader battle (soul and yacht rock)",
-   "from": "Isn't She Lovely, What a Fool Believes, Love's in Need of Love Today and Don't Stop 'Til You Get Enough",
-   "placement": "Every Johto gym leader battle, first battles and rematches."
-  },
-  "src": {
-   "audio": "~/Sigma pokemon pc port attempt/musikk_kit/soul_yacht_kamp/Soul-yacht kamptema v9 (med loop).m4a",
-   "midi": "~/sigma-origin/music/soul_yacht/locked_soul_yacht_battle_v1/soul_yacht_v9_full.mid"
   },
   "seconds": 139.2,
   "loop_from": 8.0,
@@ -193,16 +153,6 @@
    "Drums"
   ],
   "replaces": {},
-  "private": {
-   "old_id": "elite_four_smash",
-   "old_title": "Elite Four battle (Smash tribute)",
-   "from": "Lifelight, the Melee opening and Final Destination (Super Smash Bros.)",
-   "placement": "Every Elite Four battle, first round and rematches."
-  },
-  "src": {
-   "audio": "~/Sigma pokemon pc port attempt/musikk_kit/smash_hyllest/Smash-hyllest v7 (FD, Lifelight og Melee) (med loop).m4a",
-   "midi": "~/Sigma pokemon pc port attempt/musikk_kit/smash_hyllest/Smash-hyllest v7 (FD, Lifelight og Melee).mid"
-  },
   "seconds": 122.0,
   "loop_from": 20.7,
   "bpm": 140,
@@ -228,16 +178,6 @@
   ],
   "replaces": {
    "1085": "One room late in the game plays a Sigma song instead."
-  },
-  "private": {
-   "old_id": "swagness",
-   "old_title": "Swagness (character theme)",
-   "from": "Swagness by fss, read from the score",
-   "placement": "Ryuga's room in the Elite Four: his character theme. Piccolo, Michael Jackson and Tobias get it when they get a role."
-  },
-  "src": {
-   "audio": "~/Sigma pokemon pc port attempt/musikk_kit/swagness/Swagness karaktertema (med loop).m4a",
-   "midi": "~/Sigma pokemon pc port attempt/musikk_kit/swagness/Swagness karaktertema.mid"
   },
   "seconds": 20.2,
   "loop_from": 0.0,
@@ -270,16 +210,6 @@
    "1124": "A few late-game fights. The champion battle plays a Sigma song instead.",
    "1127": "The Kanto gym leaders, and the main rival in his rival battles."
   },
-  "private": {
-   "old_id": "champion_manger",
-   "old_title": "Champion battle (Manger theme by Emil)",
-   "from": "Emil's own song, uploaded on this page",
-   "placement": "The champion battle against Blue (first round and rematch) and Gold at the Mt. Silver summit."
-  },
-  "src": {
-   "audio": "~/Sigma pokemon pc port attempt/musikk_kit/site_sigma/Manger theme (Emil) - spillversjon.m4a",
-   "midi": "~/sigma-origin/.claude/worktrees/encounters/engine/site_music/manger_theme.mid"
-  },
   "seconds": 158.1,
   "loop_from": 0.0,
   "bpm": 85,
@@ -309,16 +239,6 @@
   ],
   "replaces": {
    "1009": "Not heard in Sigma: a Sigma song plays here."
-  },
-  "private": {
-   "old_id": "oak_intro_waiting",
-   "old_title": "Prof. Oak's intro, part 1 (waiting)",
-   "from": "Glory of Love (Peter Cetera), only hints: its intro figure and the first notes of the hook, over a held G that waits for Oak",
-   "placement": "The start of a new game: from the first tutorial words until Prof. Oak fades in."
-  },
-  "src": {
-   "audio": "~/Sigma pokemon pc port attempt/musikk_kit/oak_intro/Oak-intro v1 - del 1 venter (med loop).m4a",
-   "midi": "~/sigma-origin/music/oak/locked_oak_glory_of_love_v1/ref/venter_full.mid"
   },
   "seconds": 67.6,
   "loop_from": 13.5,
@@ -358,16 +278,6 @@
   "replaces": {
    "1010": "Not heard in Sigma: a Sigma song plays here."
   },
-  "private": {
-   "old_id": "oak_intro_glory",
-   "old_title": "Prof. Oak's intro, part 2 (Glory of Love)",
-   "from": "Glory of Love (Peter Cetera): every note of the record's own parts, with an orchestra on top",
-   "placement": "The start of a new game: from the moment Prof. Oak fades in, through choosing who you are and your name."
-  },
-  "src": {
-   "audio": "~/Sigma pokemon pc port attempt/musikk_kit/oak_intro/Oak-intro v4 - del 2 Glory of Love (med loop).m4a",
-   "midi": "~/sigma-origin/music/oak/locked_oak_glory_of_love_v1/ref/gol_full.mid"
-  },
   "seconds": 99.7,
   "loop_from": 13.5,
   "bpm": 71,
@@ -395,16 +305,6 @@
   ],
   "replaces": {
    "1067": "Not heard in Sigma: a Sigma song plays here."
-  },
-  "private": {
-   "old_id": "oak_lab_glory",
-   "old_title": "Prof. Oak's theme (Glory of Love, lab style)",
-   "from": "Glory of Love (Peter Cetera), played in the style of Prof. Oak's own HeartGold theme",
-   "placement": "Prof. Oak's scenes in his lab in Pallet Town."
-  },
-  "src": {
-   "audio": "~/Sigma pokemon pc port attempt/musikk_kit/oak_intro/Glory of Love-variasjon v4 - Oaks lab-stil (med loop).m4a",
-   "midi": "~/sigma-origin/music/oak/locked_oak_glory_of_love_v1/ref/var_oaklab_full.mid"
   },
   "seconds": 90.0,
   "loop_from": 13.5,

@@ -10,7 +10,8 @@ sanger som ble brukt i våres versjoner", and of "the champion battle against Bl
   - "where" says where it plays without naming who you fight or what happens there;
   - "replaces": seq -> the new "In Sigma" line for that game song, again without names;
   - "private" (what it is made from, exactly who hears it) and "src" (the locked MIDI and the render Arvind approved)
-    stay in this file and never reach the site.
+    live in PRIVATE, a file on Arvind's Mac outside git (the repo is public; Arvind 2026-12-10 "går fint" to taking
+    the list of songs we used out of it). An entry may still be added with them; this script moves them there.
 
 This script fills in the facts (length, loop, tempo, tracks, notes) from the MIDI, writes music/sigma/<id>.mp3 and a clean
 copy of the MIDI (track names without their notes in brackets, only the loop markers, the song named by its title) as
@@ -35,6 +36,8 @@ import mido
 
 ROOT = Path(__file__).resolve().parents[2]
 LIST = ROOT / "data" / "music" / "sigma_songs.json"
+PRIVATE = Path(os.environ.get("SIGMA_SONGS_PRIVATE",
+                              "~/Sigma pokemon pc port attempt/musikk_kit/site_sigma/sigma_songs_private.json")).expanduser()
 ZIP = ROOT / "music_sigma" / "sigma_songs.zip"
 
 
@@ -88,10 +91,20 @@ def seconds_of(audio):
 
 def main():
     songs = json.loads(LIST.read_text(encoding="utf-8"))
+    private = json.loads(PRIVATE.read_text(encoding="utf-8")) if PRIVATE.exists() else {}
+    for s in songs:                    # "private" and "src" never stay in the public list
+        mine = private.setdefault(s["id"], {})
+        for k in ("private", "src"):
+            if k in s:
+                mine[k] = s.pop(k)
+        if "src" not in mine:
+            sys.exit("%s: no src (audio + midi) in %s" % (s["id"], PRIVATE))
+    PRIVATE.parent.mkdir(parents=True, exist_ok=True)
+    PRIVATE.write_text(json.dumps(private, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     work = Path(tempfile.mkdtemp())
     (work / "sigma").mkdir()
     for s in songs:
-        audio, midi = (Path(os.path.expanduser(s["src"][k])) for k in ("audio", "midi"))
+        audio, midi = (Path(os.path.expanduser(private[s["id"]]["src"][k])) for k in ("audio", "midi"))
         for p in (audio, midi):
             if not p.exists():
                 sys.exit("%s: missing %s" % (s["id"], p))
