@@ -13158,5 +13158,33 @@
     "file": "assets/concept-art/wild-claws/7667.webp",
     "caption": "pasted",
     "editor": "Emil"
+  },
+  {
+    "id": 7669,
+    "species": "wild-claws",
+    "file": "assets/concept-art/wild-claws/7669.png",
+    "caption": "[ds-back] sprite #1389",
+    "editor": "Emil"
+  },
+  {
+    "id": 7670,
+    "species": "wild-claws",
+    "file": "assets/concept-art/wild-claws/7670.png",
+    "caption": "[ds-icon] sprite #1389",
+    "editor": "Emil"
+  },
+  {
+    "id": 7671,
+    "species": "wild-claws",
+    "file": "assets/concept-art/wild-claws/7671.png",
+    "caption": "[ds-follower] sprite #1389",
+    "editor": "Emil"
+  },
+  {
+    "id": 7672,
+    "species": "wild-claws",
+    "file": "assets/concept-art/wild-claws/7672.png",
+    "caption": "[ds-front] sprite #1389",
+    "editor": "Emil"
   }
 ]

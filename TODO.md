@@ -36,16 +36,16 @@ A Pokemon is complete when every item below is filled in. What each field means:
 | Art | back sprite | 4 / 227 |
 | Art | icon | 4 / 227 |
 | Art | footprint | 223 / 227 |
-| Art | shiny palette | 135 / 227 |
+| Art | shiny palette | 136 / 227 |
 | Art | cry | 180 / 227 |
 
 DS sprites for Origin HeartGold (approved in the sprite studio, not counted in the percentages):
 
 | Item | Approved |
 |------|---------:|
-| DS front sprite 80x80 | 220 / 227 |
-| DS back sprite 80x80 | 220 / 227 |
-| DS icon 32x32 | 220 / 227 |
+| DS front sprite 80x80 | 221 / 227 |
+| DS back sprite 80x80 | 221 / 227 |
+| DS icon 32x32 | 221 / 227 |
 
 ## Open dex slots (27)
 
@@ -1081,7 +1081,7 @@ DS sprites for Origin HeartGold (approved in the sprite studio, not counted in t
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #224 [Wild Claws](data/species/wild-claws.yaml) - 38%
+### #224 [Wild Claws](data/species/wild-claws.yaml) - 41%
 
 - **Dex page:** body color
 - **Stats:** catch rate, base exp, growth rate, base friendship
@@ -1089,7 +1089,7 @@ DS sprites for Origin HeartGold (approved in the sprite studio, not counted in t
 - **Moves:** level-up moves, TM/HM moves
 - **Location:** encounters
 - **Design:** concept
-- **Art:** front sprite, front animation frame, back sprite, icon, shiny palette, cry
+- **Art:** front sprite, front animation frame, back sprite, icon, cry
 
 ### #225 [Thooji](data/species/thooji.yaml) - 76%
 
