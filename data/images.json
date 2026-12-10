@@ -13186,5 +13186,19 @@
     "file": "assets/concept-art/wild-claws/7672.png",
     "caption": "[ds-front] sprite #1389",
     "editor": "Emil"
+  },
+  {
+    "id": 7684,
+    "species": "wild-claws",
+    "file": "assets/concept-art/wild-claws/7684.png",
+    "caption": "[ds-back2] sprite #1393",
+    "editor": "Emil Venge-Kvamme"
+  },
+  {
+    "id": 7699,
+    "species": "wild-claws",
+    "file": "assets/concept-art/wild-claws/7699.png",
+    "caption": "[ds-front2] sprite #1393",
+    "editor": "Emil Venge-Kvamme"
   }
 ]
