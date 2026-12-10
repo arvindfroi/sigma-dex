@@ -93,8 +93,7 @@ moves:
   accuracy: 90
   pp: 1
   target: one opponent
-  effect: A desperate last-ditch shot. Always lands a critical hit, but only usable once per battle and
-    only when the user is at 50% HP or less.
+  effect: A desperate last-ditch shot. Always lands a critical hit, needs to be in second amendment form
   designer: Emil
 - id: hades-drive
   name: Hades Drive
@@ -325,6 +324,19 @@ moves:
 
 
     Like protect it has a higher chance of failing the more it gets uses consecutively.'
+- id: stardust-drive
+  name: stardust drive
+  type: Flying
+  category: physical
+  power: 70
+  accuracy: 100
+  pp: 10
+  target: one opponent
+  effect: 'Spinner move.
+
+
+    Sets up tailwind effect for 2 turns if landed successfully.'
+  notes: so the turn it is used and the next one
 - id: toxic-love
   name: Toxic Love
   type: Poison
