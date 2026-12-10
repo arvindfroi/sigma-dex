@@ -269,5 +269,122 @@
   "midi": "music/sigma/champion_manger.mid",
   "preview_seconds": 170.0,
   "loop": 0.0
+ },
+ {
+  "id": "oak_intro_waiting",
+  "title": "Prof. Oak's intro, part 1 (waiting)",
+  "from": "Glory of Love (Peter Cetera), only hints: its intro figure and the first notes of the hook, over a held G that waits for Oak",
+  "where": "The start of a new game: from the first tutorial words until Prof. Oak fades in.",
+  "locked": "2026-12-10",
+  "instruments": [
+   "Strings",
+   "French horn",
+   "Electric piano",
+   "Glockenspiel",
+   "Vibraphone",
+   "Piano",
+   "Fretless bass",
+   "Timpani",
+   "Reverse cymbal",
+   "Shaker"
+  ],
+  "replaces": {
+   "1009": {
+    "who": "Not heard in Sigma: Prof. Oak's intro part 1 plays wherever this played.",
+    "who_nospoil": "Not heard in Sigma: a Sigma song plays here."
+   }
+  },
+  "src": {
+   "audio": "~/Sigma pokemon pc port attempt/musikk_kit/oak_intro/Oak-intro v1 - del 1 venter (med loop).m4a",
+   "midi": "~/sigma-origin/music/oak/locked_oak_glory_of_love_v1/ref/venter_full.mid"
+  },
+  "seconds": 67.6,
+  "loop_from": 13.5,
+  "bpm": 71,
+  "tracks": 10,
+  "notes": 772,
+  "preview": "music/sigma/oak_intro_waiting.mp3",
+  "midi": "music/sigma/oak_intro_waiting.mid",
+  "preview_seconds": 87.6
+ },
+ {
+  "id": "oak_intro_glory",
+  "title": "Prof. Oak's intro, part 2 (Glory of Love)",
+  "from": "Glory of Love (Peter Cetera): every note of the record's own parts, with an orchestra on top",
+  "where": "The start of a new game: from the moment Prof. Oak fades in, through choosing who you are and your name.",
+  "locked": "2026-12-10",
+  "instruments": [
+   "Flute",
+   "Clarinet",
+   "Strings",
+   "French horn",
+   "Trumpet",
+   "Trombone",
+   "Piano",
+   "Electric piano",
+   "Glockenspiel",
+   "Vibraphone",
+   "Synth brass",
+   "Jazz guitar",
+   "Overdrive guitar",
+   "Harp",
+   "Timpani",
+   "Reverse cymbal",
+   "Fretless bass",
+   "Drums"
+  ],
+  "replaces": {
+   "1010": {
+    "who": "Not heard in Sigma: Prof. Oak's intro part 2 (Glory of Love) plays wherever this played.",
+    "who_nospoil": "Not heard in Sigma: a Sigma song plays here."
+   }
+  },
+  "src": {
+   "audio": "~/Sigma pokemon pc port attempt/musikk_kit/oak_intro/Oak-intro v4 - del 2 Glory of Love (med loop).m4a",
+   "midi": "~/sigma-origin/music/oak/locked_oak_glory_of_love_v1/ref/gol_full.mid"
+  },
+  "seconds": 99.7,
+  "loop_from": 13.5,
+  "bpm": 71,
+  "tracks": 20,
+  "notes": 1897,
+  "preview": "music/sigma/oak_intro_glory.mp3",
+  "midi": "music/sigma/oak_intro_glory.mid",
+  "preview_seconds": 144.7
+ },
+ {
+  "id": "oak_lab_glory",
+  "title": "Prof. Oak's theme (Glory of Love, lab style)",
+  "from": "Glory of Love (Peter Cetera), played in the style of Prof. Oak's own HeartGold theme",
+  "where": "Prof. Oak's scenes in his lab in Pallet Town.",
+  "locked": "2026-12-10",
+  "instruments": [
+   "Flute",
+   "Clarinet",
+   "Xylophone",
+   "Marimba",
+   "Steel guitar",
+   "Strings",
+   "Acoustic bass",
+   "Drums"
+  ],
+  "replaces": {
+   "1067": {
+    "who": "Not heard in Sigma: Prof. Oak's lab plays Glory of Love in this style instead.",
+    "who_nospoil": "Not heard in Sigma: a Sigma song plays here."
+   }
+  },
+  "src": {
+   "audio": "~/Sigma pokemon pc port attempt/musikk_kit/oak_intro/Glory of Love-variasjon v4 - Oaks lab-stil (med loop).m4a",
+   "midi": "~/sigma-origin/music/oak/locked_oak_glory_of_love_v1/ref/var_oaklab_full.mid"
+  },
+  "seconds": 90.0,
+  "loop_from": 13.5,
+  "bpm": 160,
+  "tracks": 12,
+  "notes": 3468,
+  "preview": "music/sigma/oak_lab_glory.mp3",
+  "midi": "music/sigma/oak_lab_glory.mid",
+  "preview_seconds": 135.0
  }
 ]
