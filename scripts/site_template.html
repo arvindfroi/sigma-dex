@@ -263,7 +263,9 @@ img[src$="ds-icon.png"] { aspect-ratio: 1 / 1; object-fit: cover !important; obj
   .dexlist.songs th:nth-child(2), .dexlist.songs tr.mon td:nth-child(2), .dexlist.songs tr.ver td:nth-child(2) { display: none; } }
 .dexlist.songs tr.ver td { background: var(--soft); border-top: 0; }
 .dexlist.songs .nm small.who { margin-top: 2px; font-style: italic; }
-.dexlist.songs tr.sig td.sub { color: var(--warn); font-weight: 700; }
+.dexlist.songs .sigtag { font-family: var(--display); font-size: 12px; color: var(--warn); }
+.dexlist.songs .nm .spoiltap { font-family: var(--display); font-size: 12px; font-weight: bold; color: var(--pri); }
+#songspoil:empty { display: none; }
 .dexlist.songs tr.ver td.nm { padding-left: 18px; font-size: 14px; }
 .dexlist.songs tr.ver td.nm::before { content: "\21b3  "; color: var(--muted); }
 .dexlist.songs tr.ver .pl { width: 30px; height: 26px; font-size: 12px; }
@@ -10963,57 +10965,100 @@ function playSong(s) {
   else { musicAudio.src = s.preview; musicAudio.play().catch(() => { musicPlaying = null; drawTop(); drawSongRows(); }); musicPlaying = s; }
   musicShown = s; drawTop(); drawSongRows();
 }
-// Sigma's own songs (data/music/sigma_songs.json) come first as S01, S02 ...; the game's songs keep their numbers
+// Sigma's own songs (data/music/sigma_songs.json) sit on the game song each one takes over, above people's own versions
+// (2026-12-10, Arvind: "det burde jo være over sangene som de ersatter slik som emil har gjort"). The site never says what
+// they are made from ("det burde ikke vise hva sanger som ble brukt i våres versjoner") or whom you fight where ("slike ting er
+// også en gigantisk spoiler!"): build_site.py sends only spoiler-free lines.
 let songNos = null;
-const songNo = s => { songNos ||= new Map(DEX.music.songs.filter(z => !z.sigma).map((z, i) => [z, pad(i + 1)]));
-  return s.sigma ? "S" + String(s.sigma).padStart(2, "0") : songNos.get(s); };
+const gameSongs = () => DEX.music.songs.filter(z => !z.sigma);
+const sigmaOn = s => DEX.music.songs.filter(z => z.sigma && z.over === s.seq);
+const overOf = s => s.sigma ? DEX.music.songs.find(z => !z.sigma && z.seq === s.over) || s : s;
+const songNo = s => { songNos ||= new Map(gameSongs().map((z, i) => [z, pad(i + 1)])); return songNos.get(overOf(s)) || ""; };
+// The spoiler warning hides Sigma's own songs too (2026-12-10, Arvind: "man blir spoilet med musikken på nettsiden"): with
+// NAMES ONLY or NO SPOILERS on, a Sigma song is "???" until it is tapped (title, where it plays, sound and MIDI hidden).
+// A tap adds "song-<name>" to the shown set; HIDE THEM ALL AGAIN takes them away.
+const songSecret = s => !!(s.sigma && NOSPOIL.on && !NOSPOIL.shown.has("song-" + s.name));
+function showSong(s) { showSecret(["song-" + s.name]); musicShown = s; drawTop(); drawSongRows(); }
 function drawMusicTop(screen) {
-  const songs = DEX.music.songs;
+  const songs = gameSongs();
   screen.replaceChildren(
     h("div", {}, h("div", {class: "screen-title"}, h("div", {class: "frame"}, "MUSIC")),
       h("div", {class: "ctr"}, [["SONGS", songs.length], ["KINDS", new Set(songs.map(s => s.group)).size], ["MIDI", songs.length]].map(([label, n]) =>
         h("div", {class: "frame"}, h("b", {}, String(n)), h("span", {}, label))))),
-    h("div", {class: "dlg"}, "Point at a song to see it here.\n\u25b6 listens, \u2b07 takes the MIDI."));
+    h("div", {class: "dlg"}, "Point at a song to see it here.\n▶ listens, ⬇ takes the MIDI."));
 }
 function drawSongTop(screen, s) {
+  if (songSecret(s)) return screen.replaceChildren(
+    h("div", {class: "namebar"}, h("div", {class: "frame no"}, "No." + songNo(s)), h("div", {class: "frame"}, h("h3", {style: "font-size:20px"}, "???"))),
+    h("div", {class: "preview-types songfacts"}, h("span", {}, "Sigma"), h("span", {}, mmss(s.seconds))),
+    h("div", {class: "stage"}, h("div", {class: "noart songnote"}, "?")),
+    h("div", {class: "dlg"}, "Spoiler warning: Sigma's own song here.\nIt stays hidden until you show it."),
+    h("button", {type: "button", class: "primary open-mon", onclick: () => showSong(s)}, "SHOW IT"));
   const more = s.instruments.length > 5 ? " +" + (s.instruments.length - 5) : "";
   const v = isVersion(musicPlaying) && musicPlaying.song === s.name ? musicPlaying : null;     // someone's version of it plays
   const playing = musicPlaying === s || (v && !v.loading);
   screen.replaceChildren(...[
     h("div", {class: "namebar"}, h("div", {class: "frame no"}, "No." + songNo(s)), h("div", {class: "frame"}, h("h3", {style: "font-size:20px"}, (v ? v.title || "Version" : s.title).toUpperCase()))),
     v ? h("div", {class: "preview-types songfacts"}, h("span", {}, "Version"), h("span", {}, v.editor || "Someone"), h("span", {}, ago(v.created_at)))
-      : h("div", {class: "preview-types songfacts"}, h("span", {}, s.sigma ? "Sigma song" : s.group), h("span", {}, mmss(s.seconds)), h("span", {}, s.bpm + " BPM"), h("span", {}, s.tracks + " tracks")),
+      : h("div", {class: "preview-types songfacts"}, h("span", {}, s.sigma ? "Sigma" + (s.by ? " · " + s.by : "") : s.group), h("span", {}, mmss(s.seconds)), h("span", {}, s.bpm + " BPM"), h("span", {}, s.tracks + " tracks")),
     h("div", {class: "stage"}, h("div", {class: "noart songnote" + (playing ? " on" : "")}, "♪")),
     playing ? h("div", {class: "exp"}, h("span", {id: "songtime"}, mmss(v ? 0 : musicAudio.currentTime || 0)),
       seekBar(), h("span", {}, mmss(v ? v.audio.buf.duration : s.preview_seconds || 40))) : null,
     h("div", {class: "dlg"}, v ? "Of " + s.title + "\n" + versionInfo(v)
-      : (s.sigma && s.from ? "From " + s.from + "." : s.instruments.length ? s.instruments.slice(0, 5).join(", ") + more : "—") + "\n" + (s.loop_from !== null ? "Loops at " + mmss(s.loop_from) + "." : "Plays once.")),
-    h("button", {type: "button", class: "primary open-mon", onclick: () => v ? playVersion(v, s) : playSong(s)}, playing ? "❚❚ STOP" : v ? "\u2026" : "▶ LISTEN")].filter(Boolean));
+      : (s.instruments.length ? s.instruments.slice(0, 5).join(", ") + more : "—") + "\n" + (s.loop_from !== null ? "Loops at " + mmss(s.loop_from) + "." : "Plays once.")),
+    h("button", {type: "button", class: "primary open-mon", onclick: () => v ? playVersion(v, s) : playSong(s)}, playing ? "❚❚ STOP" : v ? "…" : "▶ LISTEN")].filter(Boolean));
 }
+// A game song shows when it (or a Sigma song on it that is not hidden) matches the search
+const songText = s => s.title + " " + s.name + " " + s.group + " " + s.instruments.join(" ");
 function songList() {
   const q = musicQuery.trim().toLowerCase();
-  return DEX.music.songs.filter(s => (!musicGroup || s.group === musicGroup)
-    && (!q || (s.title + " " + s.name + " " + s.group + " " + (s.from || "") + " " + s.instruments.join(" ")).toLowerCase().includes(q)));
+  return gameSongs().filter(s => (!musicGroup || s.group === musicGroup)
+    && (!q || [s, ...sigmaOn(s).filter(z => !songSecret(z))].some(z => songText(z).toLowerCase().includes(q))));
 }
-// Who hears a battle theme in OUR game (rc8 tables, 2026-12-02); NO SPOILERS shows the line without trainer names.
-const songWho = s => { const w = NOSPOIL.names ? s.who_nospoil : s.who; return w ? h("small", {class: "who"}, "In Sigma: " + w) : null; };
+// Who hears it in OUR game (rc8 tables, 2026-12-02): one spoiler-free line, the same for everyone.
+const songWho = s => s.who ? h("small", {class: "who"}, s.sigma || /^Not heard in Sigma/.test(s.who) ? s.who : "In Sigma: " + s.who) : null;
+const hover = s => ({onmouseenter: () => { if (!musicPlaying && musicShown !== s) { musicShown = s; drawTop(); } }, onfocus: () => { if (!musicPlaying) { musicShown = s; drawTop(); } }});
+const midiLink = s => h("a", {href: s.midi, title: "Download the MIDI", download: s.title.replace(/[\\/:*?"<>|]/g, "") + ".mid"}, "⬇", h("span", {class: "w"}, " MIDI"));
+// Sigma's own song on a game song: like a version row, marked SIGMA, or "???" behind the spoiler warning
+function sigmaRows(s) {
+  return sigmaOn(s).map(z => songSecret(z)
+    ? h("tr", {class: "ver sig secret", tabindex: "0", ...hover(z), onclick: () => showSong(z), onkeydown: ev => ev.key === "Enter" && showSong(z)},
+      h("td", {}, h("button", {type: "button", class: "small pl", "aria-label": "Show Sigma's song here", onclick: ev => { ev.stopPropagation(); showSong(z); }}, "?")),
+      h("td", {}, ""),
+      h("td", {class: "nm"}, "???", h("small", {}, h("b", {class: "sigtag"}, "SIGMA"), " ", h("span", {class: "spoiltap"}, "TAP TO SHOW"))),
+      h("td", {class: "num"}, mmss(z.seconds)),
+      h("td", {class: "dl"}))
+    : h("tr", {class: "ver sig" + (musicPlaying === z ? " on" : ""), tabindex: "0", ...hover(z),
+        onclick: ev => { if (!ev.target.closest("a")) playSong(z); }, onkeydown: ev => ev.key === "Enter" && playSong(z)},
+      h("td", {}, h("button", {type: "button", class: "small pl", "aria-label": (musicPlaying === z ? "Stop " : "Listen to ") + z.title,
+        onclick: ev => { ev.stopPropagation(); playSong(z); }}, musicPlaying === z ? "❚❚" : "▶")),
+      h("td", {}, ""),
+      h("td", {class: "nm"}, z.title, h("small", {}, h("b", {class: "sigtag"}, "SIGMA"), z.by ? " · by " + z.by : "", " · in the game"), songWho(z)),
+      h("td", {class: "num"}, mmss(z.seconds)),
+      h("td", {class: "dl"}, midiLink(z))));
+}
 function drawSongRows() {
   const body = document.getElementById("songrows");
   if (!body) return;
-  const list = songList();
-  body.replaceChildren(...list.flatMap(s => [h("tr", {class: "mon" + (s.sigma ? " sig" : "") + (musicPlaying === s ? " on" : ""), tabindex: "0",
-      onmouseenter: () => { if (!musicPlaying && musicShown !== s) { musicShown = s; drawTop(); } }, onfocus: () => { if (!musicPlaying) { musicShown = s; drawTop(); } },
+  const list = songList(), sig = DEX.music.songs.filter(z => z.sigma);
+  const spoil = document.getElementById("songspoil");
+  if (spoil) spoil.replaceChildren(...(NOSPOIL.on && sig.length ? [h("span", {class: "sub"}, "Spoiler warning: Sigma's own songs are hidden. Tap one to show it."),
+    sig.some(z => NOSPOIL.shown.has("song-" + z.name)) ? h("button", {type: "button", onclick: () => {
+      hideSecret(sig.map(z => "song-" + z.name));
+      if (musicPlaying && musicPlaying.sigma) { musicAudio.pause(); musicPlaying = null; }
+      musicShown = null; drawTop(); drawSongRows(); }}, "HIDE THEM ALL AGAIN") : null].filter(Boolean) : []));
+  body.replaceChildren(...list.flatMap(s => [h("tr", {class: "mon" + (musicPlaying === s ? " on" : ""), tabindex: "0", ...hover(s),
       onclick: ev => { if (!ev.target.closest("a")) playSong(s); }, onkeydown: ev => ev.key === "Enter" && playSong(s)},
     h("td", {}, h("button", {type: "button", class: "small pl", "aria-label": (musicPlaying === s ? "Stop " : "Listen to ") + s.title,
-      onclick: ev => { ev.stopPropagation(); playSong(s); }}, musicPlaying === s ? "\u275a\u275a" : "\u25b6")),
+      onclick: ev => { ev.stopPropagation(); playSong(s); }}, musicPlaying === s ? "❚❚" : "▶")),
     h("td", {class: "sub"}, songNo(s)),
-    h("td", {class: "nm"}, s.title, h("small", {}, s.sigma ? "Sigma song" : s.group), songWho(s)),
+    h("td", {class: "nm"}, s.title, h("small", {}, s.group), songWho(s)),
     h("td", {class: "num"}, mmss(s.seconds)),
-    h("td", {class: "dl"}, h("a", {href: s.midi, title: "Download the MIDI", download: s.title.replace(/[\\/:*?"<>|]/g, "") + ".mid"}, "\u2b07", h("span", {class: "w"}, " MIDI")),
-      DEX.web.url && !s.sigma ? h("button", {type: "button", class: "small up", title: "Upload your version of " + s.title, "aria-label": "Upload your version of " + s.title,
-        onclick: ev => { ev.stopPropagation(); uploadVersion(s); }}, "\u2b06") : null)), ...versionRows(s)]));
-  const n = document.getElementById("songcount");
-  if (n) n.textContent = list.length + (list.length === DEX.music.songs.length ? " songs" : " / " + DEX.music.songs.length);
+    h("td", {class: "dl"}, midiLink(s),
+      DEX.web.url ? h("button", {type: "button", class: "small up", title: "Upload your version of " + s.title, "aria-label": "Upload your version of " + s.title,
+        onclick: ev => { ev.stopPropagation(); uploadVersion(s); }}, "⬆") : null)), ...sigmaRows(s), ...versionRows(s)]));
+  const n = document.getElementById("songcount"), all = gameSongs().length;
+  if (n) n.textContent = list.length + (list.length === all ? " songs" : " / " + all);
 }
 function versionRows(s) {
   const all = (musicVersions || {})[s.name] || [], open = versionsOpen.has(s.name), shown = open ? all : all.slice(0, 2);
@@ -11051,7 +11096,7 @@ function macInstall() {
 }
 function renderMusic() {
   const M = DEX.music || {songs: [], plugin: {}};
-  const groups = [...new Set(M.songs.map(s => s.group))].sort((a, b) => (b === "Sigma songs") - (a === "Sigma songs") || a.localeCompare(b));
+  const groups = [...new Set(M.songs.filter(s => !s.sigma).map(s => s.group))].sort((a, b) => a.localeCompare(b));
   const dl = (label, href) => href ? h("a", {href}, h("button", {type: "button", class: "primary"}, "\u2b07 " + label)) : null;
   const code = text => h("code", {}, text);
   document.getElementById("grid").replaceChildren(h("div", {style: "grid-column:1/-1"},
@@ -11084,8 +11129,9 @@ function renderMusic() {
         oninput: ev => { musicQuery = ev.target.value; drawSongRows(); }}),
       h("select", {"aria-label": "Kind of song", onchange: ev => { musicGroup = ev.target.value; drawSongRows(); }},
         h("option", {value: ""}, "All kinds"),
-        groups.map(g => { const o = h("option", {value: g}, g + " (" + M.songs.filter(s => s.group === g).length + ")"); if (g === musicGroup) o.selected = true; return o; })),
+        groups.map(g => { const o = h("option", {value: g}, g + " (" + M.songs.filter(s => !s.sigma && s.group === g).length + ")"); if (g === musicGroup) o.selected = true; return o; })),
       h("span", {class: "n", id: "songcount"})),
+    h("div", {class: "spoilrow", id: "songspoil"}),
     M.songs.length ? h("div", {class: "scroll"}, h("table", {class: "dexlist songs"},
       h("thead", {}, h("tr", {}, h("th", {}, ""), h("th", {}, "No."), h("th", {}, "Song"), h("th", {class: "num"}, "Time"), h("th", {}, ""))),
       h("tbody", {id: "songrows"}))) : h("div", {class: "empty"}, "No songs yet.")));

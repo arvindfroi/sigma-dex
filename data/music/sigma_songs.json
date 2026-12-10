@@ -1,10 +1,9 @@
 [
  {
-  "id": "withstar_film",
-  "title": "Withstar's film (Viva la Vida x Dreiton)",
-  "from": "Viva la Vida (as Fallen Kingdom) and Dreiton (C418)",
-  "where": "The film at the Sinjoh Ruins, where Arceus' film plays in HeartGold.",
-  "where_nospoil": "A story film late in the game.",
+  "id": "legend_film",
+  "title": "Story film",
+  "where": "A story film late in the game.",
+  "over": 1176,
   "locked": "2026-12-02",
   "instruments": [
    "French horn",
@@ -23,10 +22,13 @@
    "Drums"
   ],
   "replaces": {
-   "1176": {
-    "who": "Not heard in Sigma: the film plays Withstar's film music.",
-    "who_nospoil": "Not heard in Sigma: a Sigma song plays here."
-   }
+   "1176": "Not heard in Sigma: a Sigma song plays here."
+  },
+  "private": {
+   "old_id": "withstar_film",
+   "old_title": "Withstar's film (Viva la Vida x Dreiton)",
+   "from": "Viva la Vida (as Fallen Kingdom) and Dreiton (C418)",
+   "placement": "The film at the Sinjoh Ruins, where Arceus' film plays in HeartGold."
   },
   "src": {
    "audio": "~/Sigma pokemon pc port attempt/musikk_kit/arceus_episk/Arceus mashup v4.2 (VLV x Dreiton).m4a",
@@ -37,15 +39,15 @@
   "bpm": 150,
   "tracks": 16,
   "notes": 988,
-  "preview": "music/sigma/withstar_film.mp3",
-  "midi": "music/sigma/withstar_film.mid",
+  "preview": "music/sigma/legend_film.mp3",
+  "midi": "music/sigma/legend_film.mid",
   "preview_seconds": 42.0
  },
  {
-  "id": "sinjoh_minecraft",
-  "title": "Sinjoh Ruins (Minecraft tribute)",
-  "from": "Sweden, Wet Hands, Aria Math and Dreiton (C418)",
-  "where": "The Sinjoh Ruins and both Azure Flute moments.",
+  "id": "sinjoh_ruins",
+  "title": "Sinjoh Ruins",
+  "where": "The Sinjoh Ruins.",
+  "over": 1168,
   "locked": "2026-12-02",
   "instruments": [
    "Flute",
@@ -56,10 +58,13 @@
    "Strings"
   ],
   "replaces": {
-   "1168": {
-    "who": "Not heard in Sigma: the Sinjoh Ruins play the Minecraft tribute.",
-    "who_nospoil": "Not heard in Sigma: a Sigma song plays here."
-   }
+   "1168": "Not heard in Sigma: a Sigma song plays here."
+  },
+  "private": {
+   "old_id": "sinjoh_minecraft",
+   "old_title": "Sinjoh Ruins (Minecraft tribute)",
+   "from": "Sweden, Wet Hands, Aria Math and Dreiton (C418)",
+   "placement": "The Sinjoh Ruins and both Azure Flute moments."
   },
   "src": {
    "audio": "~/Sigma pokemon pc port attempt/musikk_kit/minecraft_hyllest/Minecraft-hyllest (kanon over Sweden).m4a",
@@ -70,16 +75,17 @@
   "bpm": 76,
   "tracks": 6,
   "notes": 546,
-  "preview": "music/sigma/sinjoh_minecraft.mp3",
-  "midi": "music/sigma/sinjoh_minecraft.mid",
+  "preview": "music/sigma/sinjoh_ruins.mp3",
+  "midi": "music/sigma/sinjoh_ruins.mid",
   "preview_seconds": 88.4
  },
  {
-  "id": "winter_tribute",
-  "title": "Winter tribute",
-  "from": "All I Want for Christmas Is You, O Holy Night, Home Alone, The Polar Express and Walking in the Air",
+  "id": "ice_path",
+  "title": "Ice Path",
   "where": "Ice Path, all four floors.",
+  "over": 1080,
   "locked": "2026-12-03",
+  "tempo": 90,
   "instruments": [
    "Flute",
    "Violin",
@@ -96,10 +102,13 @@
    "Sleigh bells"
   ],
   "replaces": {
-   "1080": {
-    "who": "Seafoam Islands and Dark Cave. Ice Path plays the Winter tribute instead.",
-    "who_nospoil": "Two caves. Ice Path plays the Winter tribute instead."
-   }
+   "1080": "Two caves. Ice Path plays a Sigma song instead."
+  },
+  "private": {
+   "old_id": "winter_tribute",
+   "old_title": "Winter tribute",
+   "from": "All I Want for Christmas Is You, O Holy Night, Home Alone, The Polar Express and Walking in the Air",
+   "placement": "Ice Path, all four floors."
   },
   "src": {
    "audio": "~/Sigma pokemon pc port attempt/musikk_kit/vinter_hyllest/Vinter-hyllest v9 (energi) (med loop).m4a",
@@ -110,16 +119,15 @@
   "bpm": 90,
   "tracks": 16,
   "notes": 3254,
-  "preview": "music/sigma/winter_tribute.mp3",
-  "midi": "music/sigma/winter_tribute.mid",
-  "preview_seconds": 308.4,
-  "tempo": 90
+  "preview": "music/sigma/ice_path.mp3",
+  "midi": "music/sigma/ice_path.mid",
+  "preview_seconds": 308.4
  },
  {
   "id": "johto_gym_battle",
-  "title": "Gym Leader battle (soul and yacht rock)",
-  "from": "Isn't She Lovely, What a Fool Believes, Love's in Need of Love Today and Don't Stop 'Til You Get Enough",
+  "title": "Johto Gym Leader battle",
   "where": "Every Johto gym leader battle, first battles and rematches.",
+  "over": 1118,
   "locked": "2026-12-10",
   "instruments": [
    "Synth brass",
@@ -138,10 +146,13 @@
    "Drums"
   ],
   "replaces": {
-   "1118": {
-    "who": "Not heard in Sigma: the Johto gym leaders hear the soul and yacht rock theme, the Elite Four the Smash tribute.",
-    "who_nospoil": "Not heard in Sigma: Sigma songs play instead."
-   }
+   "1118": "Not heard in Sigma: Sigma songs play instead."
+  },
+  "private": {
+   "old_id": "johto_gym_battle",
+   "old_title": "Gym Leader battle (soul and yacht rock)",
+   "from": "Isn't She Lovely, What a Fool Believes, Love's in Need of Love Today and Don't Stop 'Til You Get Enough",
+   "placement": "Every Johto gym leader battle, first battles and rematches."
   },
   "src": {
    "audio": "~/Sigma pokemon pc port attempt/musikk_kit/soul_yacht_kamp/Soul-yacht kamptema v9 (med loop).m4a",
@@ -157,10 +168,10 @@
   "preview_seconds": 169.2
  },
  {
-  "id": "elite_four_smash",
-  "title": "Elite Four battle (Smash tribute)",
-  "from": "Lifelight, the Melee opening and Final Destination (Super Smash Bros.)",
+  "id": "elite_four_battle",
+  "title": "Elite Four battle",
   "where": "Every Elite Four battle, first round and rematches.",
+  "over": 1118,
   "instruments": [
    "Violins",
    "Viola",
@@ -182,6 +193,12 @@
    "Drums"
   ],
   "replaces": {},
+  "private": {
+   "old_id": "elite_four_smash",
+   "old_title": "Elite Four battle (Smash tribute)",
+   "from": "Lifelight, the Melee opening and Final Destination (Super Smash Bros.)",
+   "placement": "Every Elite Four battle, first round and rematches."
+  },
   "src": {
    "audio": "~/Sigma pokemon pc port attempt/musikk_kit/smash_hyllest/Smash-hyllest v7 (FD, Lifelight og Melee) (med loop).m4a",
    "midi": "~/Sigma pokemon pc port attempt/musikk_kit/smash_hyllest/Smash-hyllest v7 (FD, Lifelight og Melee).mid"
@@ -191,16 +208,15 @@
   "bpm": 140,
   "tracks": 20,
   "notes": 3666,
-  "preview": "music/sigma/elite_four_smash.mp3",
-  "midi": "music/sigma/elite_four_smash.mid",
+  "preview": "music/sigma/elite_four_battle.mp3",
+  "midi": "music/sigma/elite_four_battle.mid",
   "preview_seconds": 133.5
  },
  {
-  "id": "swagness",
-  "title": "Swagness (character theme)",
-  "from": "Swagness by fss, read from the score",
-  "where": "Ryuga's room in the Elite Four: his character theme. Piccolo, Michael Jackson and Tobias get it when they get a role.",
-  "where_nospoil": "A character's room late in the game.",
+  "id": "character_theme",
+  "title": "Character theme",
+  "where": "A character's room late in the game.",
+  "over": 1085,
   "instruments": [
    "Synth brass",
    "Synth bass",
@@ -211,10 +227,13 @@
    "Triangle"
   ],
   "replaces": {
-   "1085": {
-    "who": "Ryuga's room in the Elite Four plays Swagness instead.",
-    "who_nospoil": "One room late in the game plays a Sigma song instead."
-   }
+   "1085": "One room late in the game plays a Sigma song instead."
+  },
+  "private": {
+   "old_id": "swagness",
+   "old_title": "Swagness (character theme)",
+   "from": "Swagness by fss, read from the score",
+   "placement": "Ryuga's room in the Elite Four: his character theme. Piccolo, Michael Jackson and Tobias get it when they get a role."
   },
   "src": {
    "audio": "~/Sigma pokemon pc port attempt/musikk_kit/swagness/Swagness karaktertema (med loop).m4a",
@@ -225,16 +244,17 @@
   "bpm": 95,
   "tracks": 6,
   "notes": 568,
-  "preview": "music/sigma/swagness.mp3",
-  "midi": "music/sigma/swagness.mid",
+  "preview": "music/sigma/character_theme.mp3",
+  "midi": "music/sigma/character_theme.mid",
   "preview_seconds": 40.2
  },
  {
-  "id": "champion_manger",
-  "title": "Champion battle (Manger theme by Emil)",
-  "from": "Emil's own song, uploaded on this page",
-  "where": "The champion battle against Blue (first round and rematch) and Gold at the Mt. Silver summit.",
-  "where_nospoil": "The champion fights.",
+  "id": "champion_battle",
+  "title": "Champion battle",
+  "where": "The champion battle.",
+  "over": 1124,
+  "by": "Emil",
+  "loop": 0.0,
   "instruments": [
    "Strings",
    "French horn",
@@ -247,14 +267,14 @@
    "Drums"
   ],
   "replaces": {
-   "1124": {
-    "who": "Giovanni (Hall of Fame, Victory Road, Mt. Silver). Gold and Blue in the Champion's room hear Emil's Manger theme instead.",
-    "who_nospoil": "A few late-game fights (Mt. Silver and others). The champion fights play a Sigma song instead."
-   },
-   "1127": {
-    "who": "The Kanto gym leaders, Misty, and Blue in his rival battles. In the Champion's room Blue has Emil's Manger theme.",
-    "who_nospoil": "The Kanto gym leaders and the main rival in his rival battles. The champion fight plays a Sigma song instead."
-   }
+   "1124": "A few late-game fights. The champion battle plays a Sigma song instead.",
+   "1127": "The Kanto gym leaders, and the main rival in his rival battles."
+  },
+  "private": {
+   "old_id": "champion_manger",
+   "old_title": "Champion battle (Manger theme by Emil)",
+   "from": "Emil's own song, uploaded on this page",
+   "placement": "The champion battle against Blue (first round and rematch) and Gold at the Mt. Silver summit."
   },
   "src": {
    "audio": "~/Sigma pokemon pc port attempt/musikk_kit/site_sigma/Manger theme (Emil) - spillversjon.m4a",
@@ -265,16 +285,15 @@
   "bpm": 85,
   "tracks": 9,
   "notes": 2230,
-  "preview": "music/sigma/champion_manger.mp3",
-  "midi": "music/sigma/champion_manger.mid",
-  "preview_seconds": 170.0,
-  "loop": 0.0
+  "preview": "music/sigma/champion_battle.mp3",
+  "midi": "music/sigma/champion_battle.mid",
+  "preview_seconds": 170.0
  },
  {
-  "id": "oak_intro_waiting",
-  "title": "Prof. Oak's intro, part 1 (waiting)",
-  "from": "Glory of Love (Peter Cetera), only hints: its intro figure and the first notes of the hook, over a held G that waits for Oak",
+  "id": "oak_intro_1",
+  "title": "Prof. Oak's intro, part 1",
   "where": "The start of a new game: from the first tutorial words until Prof. Oak fades in.",
+  "over": 1009,
   "locked": "2026-12-10",
   "instruments": [
    "Strings",
@@ -289,10 +308,13 @@
    "Shaker"
   ],
   "replaces": {
-   "1009": {
-    "who": "Not heard in Sigma: Prof. Oak's intro part 1 plays wherever this played.",
-    "who_nospoil": "Not heard in Sigma: a Sigma song plays here."
-   }
+   "1009": "Not heard in Sigma: a Sigma song plays here."
+  },
+  "private": {
+   "old_id": "oak_intro_waiting",
+   "old_title": "Prof. Oak's intro, part 1 (waiting)",
+   "from": "Glory of Love (Peter Cetera), only hints: its intro figure and the first notes of the hook, over a held G that waits for Oak",
+   "placement": "The start of a new game: from the first tutorial words until Prof. Oak fades in."
   },
   "src": {
    "audio": "~/Sigma pokemon pc port attempt/musikk_kit/oak_intro/Oak-intro v1 - del 1 venter (med loop).m4a",
@@ -303,15 +325,15 @@
   "bpm": 71,
   "tracks": 10,
   "notes": 772,
-  "preview": "music/sigma/oak_intro_waiting.mp3",
-  "midi": "music/sigma/oak_intro_waiting.mid",
+  "preview": "music/sigma/oak_intro_1.mp3",
+  "midi": "music/sigma/oak_intro_1.mid",
   "preview_seconds": 87.6
  },
  {
-  "id": "oak_intro_glory",
-  "title": "Prof. Oak's intro, part 2 (Glory of Love)",
-  "from": "Glory of Love (Peter Cetera): every note of the record's own parts, with an orchestra on top",
+  "id": "oak_intro_2",
+  "title": "Prof. Oak's intro, part 2",
   "where": "The start of a new game: from the moment Prof. Oak fades in, through choosing who you are and your name.",
+  "over": 1010,
   "locked": "2026-12-10",
   "instruments": [
    "Flute",
@@ -334,10 +356,13 @@
    "Drums"
   ],
   "replaces": {
-   "1010": {
-    "who": "Not heard in Sigma: Prof. Oak's intro part 2 (Glory of Love) plays wherever this played.",
-    "who_nospoil": "Not heard in Sigma: a Sigma song plays here."
-   }
+   "1010": "Not heard in Sigma: a Sigma song plays here."
+  },
+  "private": {
+   "old_id": "oak_intro_glory",
+   "old_title": "Prof. Oak's intro, part 2 (Glory of Love)",
+   "from": "Glory of Love (Peter Cetera): every note of the record's own parts, with an orchestra on top",
+   "placement": "The start of a new game: from the moment Prof. Oak fades in, through choosing who you are and your name."
   },
   "src": {
    "audio": "~/Sigma pokemon pc port attempt/musikk_kit/oak_intro/Oak-intro v4 - del 2 Glory of Love (med loop).m4a",
@@ -348,15 +373,15 @@
   "bpm": 71,
   "tracks": 20,
   "notes": 1897,
-  "preview": "music/sigma/oak_intro_glory.mp3",
-  "midi": "music/sigma/oak_intro_glory.mid",
+  "preview": "music/sigma/oak_intro_2.mp3",
+  "midi": "music/sigma/oak_intro_2.mid",
   "preview_seconds": 144.7
  },
  {
-  "id": "oak_lab_glory",
-  "title": "Prof. Oak's theme (Glory of Love, lab style)",
-  "from": "Glory of Love (Peter Cetera), played in the style of Prof. Oak's own HeartGold theme",
+  "id": "oak_lab",
+  "title": "Prof. Oak's lab",
   "where": "Prof. Oak's scenes in his lab in Pallet Town.",
+  "over": 1067,
   "locked": "2026-12-10",
   "instruments": [
    "Flute",
@@ -369,10 +394,13 @@
    "Drums"
   ],
   "replaces": {
-   "1067": {
-    "who": "Not heard in Sigma: Prof. Oak's lab plays Glory of Love in this style instead.",
-    "who_nospoil": "Not heard in Sigma: a Sigma song plays here."
-   }
+   "1067": "Not heard in Sigma: a Sigma song plays here."
+  },
+  "private": {
+   "old_id": "oak_lab_glory",
+   "old_title": "Prof. Oak's theme (Glory of Love, lab style)",
+   "from": "Glory of Love (Peter Cetera), played in the style of Prof. Oak's own HeartGold theme",
+   "placement": "Prof. Oak's scenes in his lab in Pallet Town."
   },
   "src": {
    "audio": "~/Sigma pokemon pc port attempt/musikk_kit/oak_intro/Glory of Love-variasjon v4 - Oaks lab-stil (med loop).m4a",
@@ -383,8 +411,8 @@
   "bpm": 160,
   "tracks": 12,
   "notes": 3468,
-  "preview": "music/sigma/oak_lab_glory.mp3",
-  "midi": "music/sigma/oak_lab_glory.mid",
+  "preview": "music/sigma/oak_lab.mp3",
+  "midi": "music/sigma/oak_lab.mid",
   "preview_seconds": 135.0
  }
 ]
