@@ -207,7 +207,7 @@
    "Drums"
   ],
   "replaces": {
-   "1124": "A few late-game fights. The champion battle plays a Sigma song instead.",
+   "1124": "A few late-game fights. The champion battle and the last battles of the story play Sigma songs instead.",
    "1127": "The Kanto gym leaders, and the main rival in his rival battles."
   },
   "seconds": 158.1,
@@ -349,5 +349,40 @@
   "preview": "music/sigma/opening_film.mp3",
   "midi": "music/sigma/opening_film.mid",
   "preview_seconds": 67.9
+ },
+ {
+  "id": "final_battle",
+  "title": "Final battle",
+  "where": "The last battles of the story.",
+  "over": 1124,
+  "locked": "2026-12-11",
+  "instruments": [
+   "Trumpet",
+   "Synth brass",
+   "Clarinet",
+   "Electric piano",
+   "Electric guitar",
+   "Synth",
+   "Rhodes",
+   "French horn",
+   "Strings",
+   "Piano",
+   "Harp",
+   "Synth bass",
+   "Timpani",
+   "Drums"
+  ],
+  "replaces": {
+   "1124": "A few late-game fights. The champion battle and the last battles of the story play Sigma songs instead.",
+   "1120": "Team Rocket and its leaders. A few of their battles play a Sigma song instead."
+  },
+  "seconds": 238.7,
+  "loop_from": 12.2,
+  "bpm": 158,
+  "tracks": 57,
+  "notes": 18075,
+  "preview": "music/sigma/final_battle.mp3",
+  "midi": "music/sigma/final_battle.mid",
+  "preview_seconds": 268.7
  }
 ]
