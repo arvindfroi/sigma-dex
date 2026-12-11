@@ -78,13 +78,24 @@ learnset:
     - {level: 24, move: Ice Fang}
     - {level: 35, move: Slash}
     - {level: 39, move: Crunch}
+    - {level: 42, move: Sucker Punch}
+    - {level: 45, move: Night Slash}
+    - {level: 48, move: Temper Flare}
+    - {level: 52, move: Icicle Crash}
     - {level: 55, move: Frostfire Slash}
     - {level: 60, move: Flare Blitz}
-    - {level: 70, move: Icicle Crash}
+    - {level: 63, move: Outrage}
+    - {level: 67, move: Raging Fury}
+    - {level: 70, move: Mountain Gale}
+    - {level: 73, move: Ice Burn}
   # e.g. [Cut, Solar Beam] - only the game's TMs and HMs
-  tm_hm: [Hail, Sunny Day, Taunt, Ice Beam, Blizzard, Hyper Beam, Protect, Earthquake,
-          Flamethrower, Fire Blast, Rock Tomb, Facade, Rest, Overheat, Endure, Will-O-Wisp,
-          Giga Impact, Avalanche, Rock Slide, Sleep Talk, Substitute, Triple Axel]
+  tm_hm: [Dragon Claw, Roar, Hail, Bulk Up, Sunny Day, Taunt, Ice Beam, Blizzard,
+          Hyper Beam, Protect, Earthquake, Dig, Shadow Ball, Flamethrower, Fire Blast,
+          Rock Tomb, Torment, Facade, Rest, Thief, Overheat, False Swipe, Fling, Endure,
+          Will-O-Wisp, Embargo, Shadow Claw, Payback, Giga Impact, Stone Edge, Avalanche,
+          Swords Dance, Rock Slide, X-Scissor, Sleep Talk, Poison Jab, U-turn, Substitute,
+          Flame Charge, Low Sweep, Foul Play, Scald, Play Rough, Mystical Fire, Lunge,
+          Triple Axel, Scorching Sands, Cut, Strength, Rock Smash]
   # moves a move tutor can teach it
   tutor: [Heat Wave, Icy Wind, Body Slam, Icicle Spear, Flare Blitz, Ice Shard,
           Close Combat]
@@ -98,7 +109,7 @@ design:
   concept:               # what is it? one or two sentences
   name_origin:
   notes:
-  wishes:                # for Claude: how it should play, move ideas
+  wishes: "Make it learn all moves Weavile can learn, with added fire type moves"
   claude_fill: false     # true = Claude may fill in what is missing
   filled_by_claude: [footprint] # fields Claude filled in (people can change them)
   claude_sure:             # how sure Claude is about each field it filled in, 0-100 (docs/DEX_DATA.md#letting-claude-fill-in-a-pokemon)

@@ -50451,6 +50451,22 @@
             "move": "Crunch"
           },
           {
+            "level": 42,
+            "move": "Sucker Punch"
+          },
+          {
+            "level": 45,
+            "move": "Night Slash"
+          },
+          {
+            "level": 48,
+            "move": "Temper Flare"
+          },
+          {
+            "level": 52,
+            "move": "Icicle Crash"
+          },
+          {
             "level": 55,
             "move": "Frostfire Slash"
           },
@@ -50459,12 +50475,27 @@
             "move": "Flare Blitz"
           },
           {
+            "level": 63,
+            "move": "Outrage"
+          },
+          {
+            "level": 67,
+            "move": "Raging Fury"
+          },
+          {
             "level": 70,
-            "move": "Icicle Crash"
+            "move": "Mountain Gale"
+          },
+          {
+            "level": 73,
+            "move": "Ice Burn"
           }
         ],
         "tm_hm": [
+          "Dragon Claw",
+          "Roar",
           "Hail",
+          "Bulk Up",
           "Sunny Day",
           "Taunt",
           "Ice Beam",
@@ -50472,20 +50503,45 @@
           "Hyper Beam",
           "Protect",
           "Earthquake",
+          "Dig",
+          "Shadow Ball",
           "Flamethrower",
           "Fire Blast",
           "Rock Tomb",
+          "Torment",
           "Facade",
           "Rest",
+          "Thief",
           "Overheat",
+          "False Swipe",
+          "Fling",
           "Endure",
           "Will-O-Wisp",
+          "Embargo",
+          "Shadow Claw",
+          "Payback",
           "Giga Impact",
+          "Stone Edge",
           "Avalanche",
+          "Swords Dance",
           "Rock Slide",
+          "X-Scissor",
           "Sleep Talk",
+          "Poison Jab",
+          "U-turn",
           "Substitute",
-          "Triple Axel"
+          "Flame Charge",
+          "Low Sweep",
+          "Foul Play",
+          "Scald",
+          "Play Rough",
+          "Mystical Fire",
+          "Lunge",
+          "Triple Axel",
+          "Scorching Sands",
+          "Cut",
+          "Strength",
+          "Rock Smash"
         ],
         "tutor": [
           "Heat Wave",
@@ -50503,7 +50559,7 @@
         "concept": null,
         "name_origin": null,
         "notes": null,
-        "wishes": null,
+        "wishes": "Make it learn all moves Weavile can learn, with added fire type moves",
         "claude_fill": false,
         "filled_by_claude": [
           "footprint"
