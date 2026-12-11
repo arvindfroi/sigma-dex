@@ -50274,6 +50274,10 @@
             "move": "Wrap"
           },
           {
+            "level": 1,
+            "move": "Sproutage"
+          },
+          {
             "level": 5,
             "move": "Charge"
           },
@@ -50320,6 +50324,10 @@
           {
             "level": 60,
             "move": "Rain Dance"
+          },
+          {
+            "level": 62,
+            "move": "Electro Shot"
           },
           {
             "level": 65,
