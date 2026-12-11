@@ -56,9 +56,10 @@ moves:
   name: Flirty Punch
   type: Fairy
   category: physical
-  power: 75
+  power: 40
   accuracy: 100
   pp: 10
+  priority: 1
   target: one opponent
   contact: true
   effect: A charming punch that has a chance to infatuate the target, regardless of gender excluding genderless
@@ -69,7 +70,7 @@ moves:
   name: Foot Ball
   type: Fighting
   category: physical
-  power: 100
+  power: 120
   accuracy: 90
   pp: 5
   target: one opponent
@@ -83,8 +84,11 @@ moves:
   pp: 10
   target: one opponent
   contact: true
-  effect: Wild Claws lunges at its opponent and delivers a savage cross-slash with its never-melting ice
-    claws, leaving behind scorching forstbite wounds. 30% chance to either burn or freeze the target
+  effect: 'Wild Claws lunges at its opponent and delivers a savage cross-slash with its never-melting
+    ice claws, leaving behind scorching forstbite wounds. 30% chance to either burn or freeze the target.
+
+
+    Slicing Move'
   effect_chance: 30
   designer: Emil
 - id: gravirel-s-curse
@@ -180,7 +184,7 @@ moves:
   category: physical
   power: 100
   accuracy: 100
-  pp: 5
+  pp: 10
   target: one opponent
   contact: true
   effect: 'Dersom Sabeltann ikke holder en item, stjeler han motstanderens item.
