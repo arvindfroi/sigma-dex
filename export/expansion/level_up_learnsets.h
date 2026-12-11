@@ -3588,6 +3588,24 @@ static const struct LevelUpMove sIronBulbLevelUpLearnset[] = {
     LEVEL_UP_END
 };
 
+static const struct LevelUpMove sWildClawsLevelUpLearnset[] = {
+    LEVEL_UP_MOVE( 1, MOVE_EMBER),
+    LEVEL_UP_MOVE( 1, MOVE_LEER),
+    LEVEL_UP_MOVE( 4, MOVE_TACKLE),
+    LEVEL_UP_MOVE(12, MOVE_QUICK_ATTACK),
+    LEVEL_UP_MOVE(16, MOVE_BITE),
+    LEVEL_UP_MOVE(17, MOVE_FLAME_CHARGE),
+    LEVEL_UP_MOVE(20, MOVE_ICE_SHARD),
+    LEVEL_UP_MOVE(21, MOVE_FLAME_WHEEL),
+    LEVEL_UP_MOVE(23, MOVE_FIRE_FANG),
+    LEVEL_UP_MOVE(24, MOVE_ICE_FANG),
+    LEVEL_UP_MOVE(35, MOVE_SLASH),
+    LEVEL_UP_MOVE(39, MOVE_CRUNCH),
+    LEVEL_UP_MOVE(60, MOVE_FLARE_BLITZ),
+    LEVEL_UP_MOVE(70, MOVE_ICICLE_CRASH),
+    LEVEL_UP_END
+};
+
 static const struct LevelUpMove sGoatjoLevelUpLearnset[] = {
     LEVEL_UP_MOVE( 1, MOVE_CONFUSION),
     LEVEL_UP_MOVE( 1, MOVE_LEER),

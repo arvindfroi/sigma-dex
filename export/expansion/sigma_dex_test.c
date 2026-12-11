@@ -4009,6 +4009,34 @@ SINGLE_BATTLE_TEST("Sigma dex: Iron Bulb can use its first move in battle")
     }
 }
 
+TEST("Sigma dex: Wild Claws has the data from its species file")
+{
+    const struct SpeciesInfo *info = &gSpeciesInfo[SPECIES_WILD_CLAWS];
+    EXPECT_EQ(info->baseHP, 81);
+    EXPECT_EQ(info->baseAttack, 136);
+    EXPECT_EQ(info->baseDefense, 100);
+    EXPECT_EQ(info->baseSpeed, 128);
+    EXPECT_EQ(info->baseSpAttack, 58);
+    EXPECT_EQ(info->baseSpDefense, 67);
+    EXPECT_EQ(info->types[0], TYPE_ICE);
+    EXPECT_EQ(info->types[1], TYPE_FIRE);
+    EXPECT_EQ(info->abilities[0], ABILITY_PROTOSYNTHESIS);
+    EXPECT_EQ(info->levelUpLearnset[0].move, MOVE_EMBER);
+    EXPECT_EQ(GetSpeciesName(SPECIES_WILD_CLAWS)[0], CHAR_W);
+}
+
+SINGLE_BATTLE_TEST("Sigma dex: Wild Claws can use its first move in battle")
+{
+    GIVEN {
+        PLAYER(SPECIES_WILD_CLAWS) { Moves(MOVE_EMBER); }
+        OPPONENT(SPECIES_WOBBUFFET);
+    } WHEN {
+        TURN { MOVE(player, MOVE_EMBER); }
+    } SCENE {
+        ANIMATION(ANIM_TYPE_MOVE, MOVE_EMBER, player);
+    }
+}
+
 TEST("Sigma dex: Goatjo has the data from its species file")
 {
     const struct SpeciesInfo *info = &gSpeciesInfo[SPECIES_GOATJO];

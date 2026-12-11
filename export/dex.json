@@ -50403,12 +50403,99 @@
       "learnset": {
         "level_up": [
           {
+            "level": 1,
+            "move": "Ember"
+          },
+          {
+            "level": 1,
+            "move": "Leer"
+          },
+          {
+            "level": 4,
+            "move": "Tackle"
+          },
+          {
+            "level": 12,
+            "move": "Quick Attack"
+          },
+          {
+            "level": 16,
+            "move": "Bite"
+          },
+          {
+            "level": 17,
+            "move": "Flame Charge"
+          },
+          {
+            "level": 20,
+            "move": "Ice Shard"
+          },
+          {
+            "level": 21,
+            "move": "Flame Wheel"
+          },
+          {
+            "level": 23,
+            "move": "Fire Fang"
+          },
+          {
+            "level": 24,
+            "move": "Ice Fang"
+          },
+          {
+            "level": 35,
+            "move": "Slash"
+          },
+          {
+            "level": 39,
+            "move": "Crunch"
+          },
+          {
             "level": 55,
             "move": "Frostfire Slash"
+          },
+          {
+            "level": 60,
+            "move": "Flare Blitz"
+          },
+          {
+            "level": 70,
+            "move": "Icicle Crash"
           }
         ],
-        "tm_hm": [],
-        "tutor": [],
+        "tm_hm": [
+          "Hail",
+          "Sunny Day",
+          "Taunt",
+          "Ice Beam",
+          "Blizzard",
+          "Hyper Beam",
+          "Protect",
+          "Earthquake",
+          "Flamethrower",
+          "Fire Blast",
+          "Rock Tomb",
+          "Facade",
+          "Rest",
+          "Overheat",
+          "Endure",
+          "Will-O-Wisp",
+          "Giga Impact",
+          "Avalanche",
+          "Rock Slide",
+          "Sleep Talk",
+          "Substitute",
+          "Triple Axel"
+        ],
+        "tutor": [
+          "Heat Wave",
+          "Icy Wind",
+          "Body Slam",
+          "Icicle Spear",
+          "Flare Blitz",
+          "Ice Shard",
+          "Close Combat"
+        ],
         "egg": []
       },
       "encounters": [],

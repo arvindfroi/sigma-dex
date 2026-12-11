@@ -7423,6 +7423,57 @@
         FOOTPRINT(QuestionMark)
     },
 
+    [SPECIES_WILD_CLAWS] =
+    {
+        .baseHP = 81,
+        .baseAttack = 136,
+        .baseDefense = 100,
+        .baseSpeed = 128,
+        .baseSpAttack = 58,
+        .baseSpDefense = 67,
+        .types = MON_TYPES(TYPE_ICE, TYPE_FIRE),
+        .catchRate = 45,
+        .expYield = 64,
+        .evYield_Attack = 3,
+        .genderRatio = PERCENT_FEMALE(50),
+        .eggCycles = 20,
+        .friendship = STANDARD_FRIENDSHIP,
+        .growthRate = GROWTH_MEDIUM_FAST,
+        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_NO_EGGS_DISCOVERED),
+        .abilities = { ABILITY_PROTOSYNTHESIS, ABILITY_NONE, ABILITY_NONE },
+        .bodyColor = BODY_COLOR_GRAY,
+        .speciesName = _("Wild Claws"),
+        .cryId = CRY_NONE,
+        .natDexNum = NATIONAL_DEX_WILD_CLAWS,
+        .categoryName = _("Berserker"),
+        .height = 13,
+        .weight = 500,
+        .description = COMPOUND_STRING(
+            "Legends tell of Wild Claws roaming\n"
+            "frozen wastelands alongside ancient\n"
+            "tribes of warriors. The flames burning\n"
+            "atop its head never go out. Its enormous\n"),
+        .pokemonScale = 256,
+        .pokemonOffset = 0,
+        .trainerScale = 256,
+        .trainerOffset = 0,
+        .frontPic = gMonFrontPic_CircledQuestionMark,
+        .frontPicSize = MON_COORDS_SIZE(64, 64),
+        .frontPicYOffset = 0,
+        .frontAnimFrames = sAnims_SingleFramePlaceHolder,
+        .backPic = gMonBackPic_CircledQuestionMark,
+        .backPicSize = MON_COORDS_SIZE(64, 64),
+        .backPicYOffset = 7,
+        .backAnimId = BACK_ANIM_NONE,
+        .palette = gMonPalette_CircledQuestionMark,
+        .shinyPalette = gMonShinyPalette_CircledQuestionMark,
+        .iconSprite = gMonIcon_QuestionMark,
+        .iconPalIndex = 0,
+        .levelUpLearnset = sWildClawsLevelUpLearnset,
+        .teachableLearnset = sWildClawsTeachableLearnset,
+        FOOTPRINT(QuestionMark)
+    },
+
     [SPECIES_GOATJO] =
     {
         .baseHP = 1,
