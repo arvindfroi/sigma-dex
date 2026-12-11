@@ -21,8 +21,8 @@ body_color: black        # red blue yellow green black brown purple gray white p
 
 # --- Battle data ---
 abilities:
-  primary: Good as Gold
-  secondary:             # optional
+  primary: King of the Sea
+  secondary: Good as Gold # optional
   hidden: Supreme Overlord # optional
 
 base_stats:              # each 1-255

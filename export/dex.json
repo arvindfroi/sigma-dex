@@ -55154,8 +55154,8 @@
       "weight_kg": 410,
       "body_color": "black",
       "abilities": {
-        "primary": "Good as Gold",
-        "secondary": null,
+        "primary": "King of the Sea",
+        "secondary": "Good as Gold",
         "hidden": "Supreme Overlord"
       },
       "base_stats": {

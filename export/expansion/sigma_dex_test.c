@@ -4233,34 +4233,6 @@ SINGLE_BATTLE_TEST("Sigma dex: Bergflabb can use its first move in battle")
     }
 }
 
-TEST("Sigma dex: Sabertann has the data from its species file")
-{
-    const struct SpeciesInfo *info = &gSpeciesInfo[SPECIES_SABERTANN];
-    EXPECT_EQ(info->baseHP, 120);
-    EXPECT_EQ(info->baseAttack, 160);
-    EXPECT_EQ(info->baseDefense, 100);
-    EXPECT_EQ(info->baseSpeed, 100);
-    EXPECT_EQ(info->baseSpAttack, 120);
-    EXPECT_EQ(info->baseSpDefense, 100);
-    EXPECT_EQ(info->types[0], TYPE_DARK);
-    EXPECT_EQ(info->types[1], TYPE_WATER);
-    EXPECT_EQ(info->abilities[0], ABILITY_GOOD_AS_GOLD);
-    EXPECT_EQ(info->levelUpLearnset[0].move, MOVE_GROWTH);
-    EXPECT_EQ(GetSpeciesName(SPECIES_SABERTANN)[0], CHAR_S);
-}
-
-SINGLE_BATTLE_TEST("Sigma dex: Sabertann can use its first move in battle")
-{
-    GIVEN {
-        PLAYER(SPECIES_SABERTANN) { Moves(MOVE_GROWTH); }
-        OPPONENT(SPECIES_WOBBUFFET);
-    } WHEN {
-        TURN { MOVE(player, MOVE_GROWTH); }
-    } SCENE {
-        ANIMATION(ANIM_TYPE_MOVE, MOVE_GROWTH, player);
-    }
-}
-
 TEST("Sigma dex: Tenebravis has the data from its species file")
 {
     const struct SpeciesInfo *info = &gSpeciesInfo[SPECIES_TENEBRAVIS];

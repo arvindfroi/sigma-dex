@@ -7836,57 +7836,6 @@
         FOOTPRINT(QuestionMark)
     },
 
-    [SPECIES_SABERTANN] =
-    {
-        .baseHP = 120,
-        .baseAttack = 160,
-        .baseDefense = 100,
-        .baseSpeed = 100,
-        .baseSpAttack = 120,
-        .baseSpDefense = 100,
-        .types = MON_TYPES(TYPE_DARK, TYPE_WATER),
-        .catchRate = 3,
-        .expYield = 262,
-        .evYield_Attack = 3,
-        .genderRatio = MON_GENDERLESS,
-        .eggCycles = 120,
-        .friendship = 0,
-        .growthRate = GROWTH_SLOW,
-        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_NO_EGGS_DISCOVERED),
-        .abilities = { ABILITY_GOOD_AS_GOLD, ABILITY_NONE, ABILITY_SUPREME_OVERLORD },
-        .bodyColor = BODY_COLOR_BLACK,
-        .speciesName = _("Sabertann"),
-        .cryId = CRY_NONE,
-        .natDexNum = NATIONAL_DEX_SABERTANN,
-        .categoryName = _("Pirate"),
-        .height = 30,
-        .weight = 4100,
-        .description = COMPOUND_STRING(
-            "It roams the seven seas with a ship on\n"
-            "its back. It raids other ships with its\n"
-            "long tusks, and it is said to hide its\n"
-            "treasure on lonely islands."),
-        .pokemonScale = 256,
-        .pokemonOffset = 0,
-        .trainerScale = 256,
-        .trainerOffset = 0,
-        .frontPic = gMonFrontPic_CircledQuestionMark,
-        .frontPicSize = MON_COORDS_SIZE(64, 64),
-        .frontPicYOffset = 0,
-        .frontAnimFrames = sAnims_SingleFramePlaceHolder,
-        .backPic = gMonBackPic_CircledQuestionMark,
-        .backPicSize = MON_COORDS_SIZE(64, 64),
-        .backPicYOffset = 7,
-        .backAnimId = BACK_ANIM_NONE,
-        .palette = gMonPalette_CircledQuestionMark,
-        .shinyPalette = gMonShinyPalette_CircledQuestionMark,
-        .iconSprite = gMonIcon_QuestionMark,
-        .iconPalIndex = 0,
-        .levelUpLearnset = sSabertannLevelUpLearnset,
-        .teachableLearnset = sSabertannTeachableLearnset,
-        FOOTPRINT(QuestionMark)
-    },
-
     [SPECIES_TENEBRAVIS] =
     {
         .baseHP = 85,
