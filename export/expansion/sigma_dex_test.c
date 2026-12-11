@@ -605,19 +605,19 @@ TEST("Sigma dex: Brawleo has the data from its species file")
     EXPECT_EQ(info->types[0], TYPE_NORMAL);
     EXPECT_EQ(info->types[1], TYPE_FIGHTING);
     EXPECT_EQ(info->abilities[0], ABILITY_SCRAPPY);
-    EXPECT_EQ(info->levelUpLearnset[0].move, MOVE_MACH_PUNCH);
+    EXPECT_EQ(info->levelUpLearnset[0].move, MOVE_BABY_DOLL_EYES);
     EXPECT_EQ(GetSpeciesName(SPECIES_BRAWLEO)[0], CHAR_B);
 }
 
 SINGLE_BATTLE_TEST("Sigma dex: Brawleo can use its first move in battle")
 {
     GIVEN {
-        PLAYER(SPECIES_BRAWLEO) { Moves(MOVE_MACH_PUNCH); }
+        PLAYER(SPECIES_BRAWLEO) { Moves(MOVE_BABY_DOLL_EYES); }
         OPPONENT(SPECIES_WOBBUFFET);
     } WHEN {
-        TURN { MOVE(player, MOVE_MACH_PUNCH); }
+        TURN { MOVE(player, MOVE_BABY_DOLL_EYES); }
     } SCENE {
-        ANIMATION(ANIM_TYPE_MOVE, MOVE_MACH_PUNCH, player);
+        ANIMATION(ANIM_TYPE_MOVE, MOVE_BABY_DOLL_EYES, player);
     }
 }
 

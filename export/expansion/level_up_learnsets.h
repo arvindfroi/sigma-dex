@@ -558,7 +558,6 @@ static const struct LevelUpMove sLapperLevelUpLearnset[] = {
 };
 
 static const struct LevelUpMove sBrawleoLevelUpLearnset[] = {
-    LEVEL_UP_MOVE( 0, MOVE_MACH_PUNCH),
     LEVEL_UP_MOVE( 1, MOVE_BABY_DOLL_EYES),
     LEVEL_UP_MOVE( 1, MOVE_FEINT),
     LEVEL_UP_MOVE( 1, MOVE_FOCUS_ENERGY),
@@ -577,7 +576,7 @@ static const struct LevelUpMove sBrawleoLevelUpLearnset[] = {
     LEVEL_UP_MOVE(20, MOVE_DOUBLE_KICK),
     LEVEL_UP_MOVE(22, MOVE_WAKE_UP_SLAP),
     LEVEL_UP_MOVE(24, MOVE_CHARM),
-    LEVEL_UP_MOVE(26, MOVE_HEADBUTT),
+    LEVEL_UP_MOVE(26, MOVE_MACH_PUNCH),
     LEVEL_UP_MOVE(28, MOVE_CRUNCH),
     LEVEL_UP_MOVE(30, MOVE_TAKE_DOWN),
     LEVEL_UP_MOVE(33, MOVE_POWER_UP_PUNCH),

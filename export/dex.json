@@ -6477,7 +6477,7 @@
         "level_up": [
           {
             "level": 0,
-            "move": "Mach Punch"
+            "move": "South Paw"
           },
           {
             "level": 1,
@@ -6553,7 +6553,7 @@
           },
           {
             "level": 26,
-            "move": "Headbutt"
+            "move": "Mach Punch"
           },
           {
             "level": 28,
@@ -45460,7 +45460,7 @@
         "back_sprite": null,
         "icon": null,
         "footprint": "hgss:107",
-        "shiny_palette": null,
+        "shiny_palette": "assets/shiny/eivind.json",
         "cry": "assets/cries/eivind.json"
       },
       "engine": {

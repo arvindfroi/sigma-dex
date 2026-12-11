@@ -36,7 +36,7 @@ A Pokemon is complete when every item below is filled in. What each field means:
 | Art | back sprite | 4 / 227 |
 | Art | icon | 4 / 227 |
 | Art | footprint | 223 / 227 |
-| Art | shiny palette | 137 / 227 |
+| Art | shiny palette | 138 / 227 |
 | Art | cry | 180 / 227 |
 
 DS sprites for Origin HeartGold (approved in the sprite studio, not counted in the percentages):
@@ -915,12 +915,12 @@ DS sprites for Origin HeartGold (approved in the sprite studio, not counted in t
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon, shiny palette
 
-### #172 [Eivfield](data/species/eivind.yaml) - 69%
+### #172 [Eivfield](data/species/eivind.yaml) - 72%
 
 - **Stats:** base exp, base friendship
 - **Breeding:** egg cycles
 - **Location:** encounters
-- **Art:** front sprite, front animation frame, back sprite, icon, shiny palette
+- **Art:** front sprite, front animation frame, back sprite, icon
 
 ### #173 [Subwooca](data/species/subwocada.yaml) - 76%
 
