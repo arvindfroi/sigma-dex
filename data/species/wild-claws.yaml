@@ -22,11 +22,11 @@ abilities:
   hidden:                # optional
 
 base_stats:              # each 1-255
-  hp: 81
+  hp: 83
   attack: 136
-  defense: 100
+  defense: 80
   sp_attack: 58
-  sp_defense: 67
+  sp_defense: 85
   speed: 128
 
 ev_yield: {attack: 3}    # EVs given when defeated, 1-3 points total, e.g. {speed: 1}
@@ -98,7 +98,7 @@ learnset:
           Triple Axel, Scorching Sands, Cut, Strength, Rock Smash]
   # moves a move tutor can teach it
   tutor: [Heat Wave, Icy Wind, Body Slam, Icicle Spear, Flare Blitz, Ice Shard,
-          Close Combat]
+          Close Combat, Knock Off, Beat Up, Parting Shot]
   egg: []                # only needed for the first stage of an evolution line
 
 # --- Where it is found ---

@@ -4012,12 +4012,12 @@ SINGLE_BATTLE_TEST("Sigma dex: Iron Bulb can use its first move in battle")
 TEST("Sigma dex: Wild Claws has the data from its species file")
 {
     const struct SpeciesInfo *info = &gSpeciesInfo[SPECIES_WILD_CLAWS];
-    EXPECT_EQ(info->baseHP, 81);
+    EXPECT_EQ(info->baseHP, 83);
     EXPECT_EQ(info->baseAttack, 136);
-    EXPECT_EQ(info->baseDefense, 100);
+    EXPECT_EQ(info->baseDefense, 80);
     EXPECT_EQ(info->baseSpeed, 128);
     EXPECT_EQ(info->baseSpAttack, 58);
-    EXPECT_EQ(info->baseSpDefense, 67);
+    EXPECT_EQ(info->baseSpDefense, 85);
     EXPECT_EQ(info->types[0], TYPE_ICE);
     EXPECT_EQ(info->types[1], TYPE_FIRE);
     EXPECT_EQ(info->abilities[0], ABILITY_PROTOSYNTHESIS);
@@ -4125,9 +4125,9 @@ TEST("Sigma dex: Endermon has the data from its species file")
 {
     const struct SpeciesInfo *info = &gSpeciesInfo[SPECIES_ENDERMON];
     EXPECT_EQ(info->baseHP, 125);
-    EXPECT_EQ(info->baseAttack, 135);
+    EXPECT_EQ(info->baseAttack, 140);
     EXPECT_EQ(info->baseDefense, 80);
-    EXPECT_EQ(info->baseSpeed, 140);
+    EXPECT_EQ(info->baseSpeed, 135);
     EXPECT_EQ(info->baseSpAttack, 120);
     EXPECT_EQ(info->baseSpDefense, 80);
     EXPECT_EQ(info->types[0], TYPE_PSYCHIC);

@@ -6943,6 +6943,9 @@ static const u16 sWildClawsTeachableLearnset[] = {
     MOVE_FLARE_BLITZ,
     MOVE_ICE_SHARD,
     MOVE_CLOSE_COMBAT,
+    MOVE_KNOCK_OFF,
+    MOVE_BEAT_UP,
+    MOVE_PARTING_SHOT,
     MOVE_UNAVAILABLE,
 };
 

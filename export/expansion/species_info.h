@@ -7425,12 +7425,12 @@
 
     [SPECIES_WILD_CLAWS] =
     {
-        .baseHP = 81,
+        .baseHP = 83,
         .baseAttack = 136,
-        .baseDefense = 100,
+        .baseDefense = 80,
         .baseSpeed = 128,
         .baseSpAttack = 58,
-        .baseSpDefense = 67,
+        .baseSpDefense = 85,
         .types = MON_TYPES(TYPE_ICE, TYPE_FIRE),
         .catchRate = 45,
         .expYield = 64,
@@ -7634,15 +7634,15 @@
     [SPECIES_ENDERMON] =
     {
         .baseHP = 125,
-        .baseAttack = 135,
+        .baseAttack = 140,
         .baseDefense = 80,
-        .baseSpeed = 140,
+        .baseSpeed = 135,
         .baseSpAttack = 120,
         .baseSpDefense = 80,
         .types = MON_TYPES(TYPE_PSYCHIC),
         .catchRate = 3,
         .expYield = 306,
-        .evYield_Speed = 3,
+        .evYield_Attack = 3,
         .genderRatio = MON_GENDERLESS,
         .eggCycles = 120,
         .friendship = 0,

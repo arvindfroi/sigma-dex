@@ -26,12 +26,12 @@ abilities:
   hidden: Chilling Neigh # optional
 
 base_stats:              # each 1-255
-  hp: 80
+  hp: 82
   attack: 150
   defense: 50
   sp_attack: 110
   sp_defense: 50
-  speed: 140
+  speed: 138
 
 ev_yield: {attack: 1, sp_attack: 1, speed: 1}
 catch_rate: 3            # 3 (legendary) to 255 (very easy)
