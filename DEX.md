@@ -89,8 +89,8 @@ What is still missing for each one: [TODO.md](TODO.md)
 | 78 | [Iglomodo](data/species/iglomodo.yaml) | Ice / Poison | Ice Body, Merciless, Ice Scales (H) | 520 |  | 83% |
 | 79 | [Furamire](data/species/furamire.yaml) | Normal / Fairy | Cute Charm, Competitive, Serene Grace (H) | 480 |  | 83% |
 | 80 | [Ciggiti](data/species/ciggiti.yaml) | Ghost | Smoked Up | 310 | Chuchar (Other: Link found from the group's cards, art and names on 8 Nov 2026; how it evolves is not decided yet.), Parahaunt (Other: Link found from the group's cards, art and names on 8 Nov 2026; how it evolves is not decided yet.) | 79% |
-| 81 | [Chuchar](data/species/chuchar.yaml) | Ghost | Smoked Up | 574 |  | 79% |
-| 82 | [Parahaunt](data/species/parahaunt.yaml) | Ghost | Smoked Up | 556 |  | 79% |
+| 81 | [Chuchar](data/species/chuchar.yaml) | Ghost | Smoked Up | 567 |  | 79% |
+| 82 | [Parahaunt](data/species/parahaunt.yaml) | Ghost | Smoked Up | 557 |  | 79% |
 | 83 | [Puptive](data/species/darkgonark.yaml) | Normal | Pickup, Keen Eye, Download (H) | 317 | Detepup (Lv 20) | 76% |
 | 84 | [Detepup](data/species/detecup.yaml) | Normal | Pickup, Keen Eye, Download (H) | 462 |  | 79% |
 | 85 | [Snownin](data/species/snownin.yaml) | Ice | Snow Warning, Snow Cloak, Levitate (H) | 475 |  | 79% |
@@ -252,7 +252,7 @@ What is still missing for each one: [TODO.md](TODO.md)
 | 241 | [Maagamad](data/species/maagamad.yaml) | Flying / Poison | Climate change | 680 |  | 83% |
 | 242 | [Bergflabb](data/species/bergflabbser.yaml) | Water / Ground | Primordial Sea | 680 |  | 97% |
 | 243 | [Gravriel](data/species/gravriel.yaml) | Ghost / Grass | Sea Ghost Emperor | 700 |  | 83% |
-| 244 | [Sabertann](data/species/sabertann.yaml) | Dark / Water | King of the Sea, Good as Gold, Supreme Overlord (H) | 700 |  | 83% |
+| 244 | [Sabertann](data/species/sabertann.yaml) | Dark / Water | King of the Sea | 700 |  | 83% |
 | 245 | [Voraxia](data/species/voraxia.yaml) | Ghost / Flying | Shadow Shield | 600 |  | 52% |
 | 246 | [Tenebravis](data/species/tenebravis.yaml) | Dark | Grim Neigh | 600 |  | 79% |
 | 247 | [Solidedge](data/species/solidedge.yaml) | Bug / Psychic | Beast Boost | 600 |  | 83% |

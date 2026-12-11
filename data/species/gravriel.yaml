@@ -90,16 +90,16 @@ learnset:
     - {level: 72, move: Poltergeist}
     - {level: 85, move: Hex}
   # e.g. [Cut, Solar Beam] - only the game's TMs and HMs
-  tm_hm: [Calm Mind, Toxic, Bullet Seed, Hidden Power, Sunny Day, Hyper Beam, Light Screen,
-          Protect, Rain Dance, Giga Drain, Safeguard, Frustration, Solar Beam, Return,
-          Psychic, Shadow Ball, Brick Break, Double Team, Aerial Ace, Facade, Secret Power,
-          Rest, Thief, Energy Ball, Fling, Endure, Shadow Claw, Giga Impact, Swords Dance,
-          Psych Up, Rock Slide, Sleep Talk, Grass Knot, Swagger, Substitute, Grassy Terrain,
-          Flip Turn, Cut, Surf, Waterfall]
+  tm_hm: [Calm Mind, Toxic, Bullet Seed, Hidden Power, Sunny Day, Taunt, Hyper Beam,
+          Light Screen, Protect, Rain Dance, Giga Drain, Safeguard, Frustration, Solar Beam,
+          Return, Psychic, Shadow Ball, Brick Break, Double Team, Aerial Ace, Facade,
+          Secret Power, Rest, Thief, Energy Ball, Fling, Endure, Will-O-Wisp, Shadow Claw,
+          Giga Impact, Swords Dance, Psych Up, Rock Slide, Sleep Talk, Grass Knot, Swagger,
+          Substitute, Trick Room, Grassy Terrain, Flip Turn, Cut, Surf, Waterfall]
   # moves a move tutor can teach it
   tutor: [Body Slam, Curse, Leaf Storm, Magical Leaf, Nasty Plot, Poltergeist, Seed Bomb,
           Solar Blade, Synthesis, Zen Headbutt, Night Slash, Liquidation, Aqua Cutter,
-          Last Respects, Fishious Rend, Wave Crash]
+          Last Respects, Fishious Rend, Wave Crash, Pain Split]
   egg: []                # only needed for the first stage of an evolution line
 
 # --- Where it is found ---

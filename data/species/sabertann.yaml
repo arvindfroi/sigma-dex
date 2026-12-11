@@ -22,8 +22,8 @@ body_color: black        # red blue yellow green black brown purple gray white p
 # --- Battle data ---
 abilities:
   primary: King of the Sea
-  secondary: Good as Gold # optional
-  hidden: Supreme Overlord # optional
+  secondary:             # optional
+  hidden:                # optional
 
 base_stats:              # each 1-255
   hp: 120
@@ -105,7 +105,8 @@ learnset:
           Substitute, Foul Play, Play Rough, Psychic Fangs, Liquidation, Body Press,
           Flip Turn, Surf, Whirlpool, Waterfall]
   # moves a move tutor can teach it
-  tutor: [Aqua Tail, Body Slam, Snarl, Zen Headbutt, Ice Fang, Thunder Fang, Fire Fang]
+  tutor: [Aqua Tail, Body Slam, Snarl, Zen Headbutt, Ice Fang, Thunder Fang, Fire Fang,
+          Close Combat]
   egg: []                # only needed for the first stage of an evolution line
 
 # --- Where it is found ---

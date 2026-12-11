@@ -173,6 +173,12 @@ abilities:
   effect: On switch-in, raises an ally's Attack and Special Attack by one stage. If there is no ally,
     nothing happens.
   designer: Emil
+- id: king-of-the-sea
+  name: King of the Sea
+  description: Unaffected by other Pokémon's status moves. Water-type moves heal it
+  effect: This Pokémon is unaffected by other Pokémon's status moves. When hit by a Water-type move, it
+    takes no damage and recovers 1/4 of its max HP
+  designer: Emil
 - id: leaf-mane
   name: Leaf Mane
   description: Raises the user’s Attack by one stage when harsh sunlight is active
