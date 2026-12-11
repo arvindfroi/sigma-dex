@@ -6477,7 +6477,7 @@
         "level_up": [
           {
             "level": 0,
-            "move": "South Paw"
+            "move": "Southpaw"
           },
           {
             "level": 1,
@@ -6553,7 +6553,7 @@
           },
           {
             "level": 26,
-            "move": "Mach Punch"
+            "move": "Headbutt"
           },
           {
             "level": 28,
@@ -6570,6 +6570,10 @@
           {
             "level": 36,
             "move": "Agility"
+          },
+          {
+            "level": 38,
+            "move": "Mach Punch"
           },
           {
             "level": 40,

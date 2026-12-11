@@ -66,7 +66,7 @@ forms: []
 learnset:
   # e.g. [{level: 1, move: Tackle}, {level: 7, move: Vine Whip}]; level 0 = learned when evolving into this Pokemon
   level_up:
-    - {level: 0, move: South Paw}
+    - {level: 0, move: Southpaw}
     - {level: 1, move: Baby-Doll Eyes}
     - {level: 1, move: Feint}
     - {level: 1, move: Focus Energy}
@@ -85,11 +85,12 @@ learnset:
     - {level: 20, move: Double Kick}
     - {level: 22, move: Wake-Up Slap}
     - {level: 24, move: Charm}
-    - {level: 26, move: Mach Punch}
+    - {level: 26, move: Headbutt}
     - {level: 28, move: Crunch}
     - {level: 30, move: Take Down}
     - {level: 33, move: Power-Up Punch}
     - {level: 36, move: Agility}
+    - {level: 38, move: Mach Punch}
     - {level: 40, move: Storm Throw}
     - {level: 43, move: Drain Punch}
     - {level: 45, move: Dizzy Punch}
