@@ -340,6 +340,21 @@ moves:
   effect: A sword strike that cuts into the soul. Heals the user for 50% of the damage dealt.
   similar_to: Bitter Blade
   designer: Emil
+- id: southpaw
+  name: Southpaw
+  type: Fighting
+  category: physical
+  power: 40
+  pp: 10
+  priority: 1
+  target: one opponent
+  contact: true
+  effect: 'Hits twice. Fails if the target has not selected a physical damaging move or has already moved
+    this turn.
+
+
+    basically like sucker punch but it hits twice and only works when opponent selected a physical move'
+  similar_to: Sucker Punch
 - id: spin-steal
   name: Spin Steal
   type: Dragon
