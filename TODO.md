@@ -26,7 +26,7 @@ A Pokemon is complete when every item below is filled in. What each field means:
 | Breeding | gender | 213 / 227 |
 | Breeding | egg groups | 213 / 227 |
 | Breeding | egg cycles | 212 / 227 |
-| Moves | level-up moves | 217 / 227 |
+| Moves | level-up moves | 218 / 227 |
 | Moves | TM/HM moves | 213 / 227 |
 | Location | encounters | 1 / 227 |
 | Design | concept | 220 / 227 |
@@ -1081,12 +1081,12 @@ DS sprites for Origin HeartGold (approved in the sprite studio, not counted in t
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #224 [Wild Claws](data/species/wild-claws.yaml) - 41%
+### #224 [Wild Claws](data/species/wild-claws.yaml) - 45%
 
 - **Dex page:** body color
 - **Stats:** catch rate, base exp, growth rate, base friendship
 - **Breeding:** gender, egg groups, egg cycles
-- **Moves:** level-up moves, TM/HM moves
+- **Moves:** TM/HM moves
 - **Location:** encounters
 - **Design:** concept
 - **Art:** front sprite, front animation frame, back sprite, icon, cry

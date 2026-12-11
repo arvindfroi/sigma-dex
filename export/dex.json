@@ -50401,7 +50401,12 @@
       "evolutions": [],
       "forms": [],
       "learnset": {
-        "level_up": [],
+        "level_up": [
+          {
+            "level": 55,
+            "move": "Frostfire Slash"
+          }
+        ],
         "tm_hm": [],
         "tutor": [],
         "egg": []
