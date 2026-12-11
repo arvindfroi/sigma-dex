@@ -74,6 +74,19 @@ moves:
   pp: 5
   target: one opponent
   effect: High crit ratio
+- id: frostfire-slash
+  name: Frostfire Slash
+  type: Ice
+  category: physical
+  power: 80
+  accuracy: 100
+  pp: 10
+  target: one opponent
+  contact: true
+  effect: Wild Claws lunges at its opponent and delivers a savage cross-slash with its never-melting ice
+    claws, leaving behind scorching forstbite wounds. 30% chance to either burn or freeze the target
+  effect_chance: 30
+  designer: Emil
 - id: gravirel-s-curse
   name: Gravirel’s Curse
   type: Ghost
