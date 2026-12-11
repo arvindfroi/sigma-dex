@@ -3039,7 +3039,7 @@ TEST("Sigma dex: Rosie has the data from its species file")
     EXPECT_EQ(info->baseSpAttack, 70);
     EXPECT_EQ(info->baseSpDefense, 55);
     EXPECT_EQ(info->types[0], TYPE_GRASS);
-    EXPECT_EQ(info->types[1], TYPE_FAIRY);
+    EXPECT_EQ(info->types[1], TYPE_PSYCHIC);
     EXPECT_EQ(info->abilities[0], ABILITY_SERENE_GRACE);
     EXPECT_EQ(info->levelUpLearnset[0].move, MOVE_ABSORB);
     EXPECT_EQ(GetSpeciesName(SPECIES_ROSIE)[0], CHAR_R);
@@ -3067,7 +3067,7 @@ TEST("Sigma dex: Rosievoir has the data from its species file")
     EXPECT_EQ(info->baseSpAttack, 85);
     EXPECT_EQ(info->baseSpDefense, 65);
     EXPECT_EQ(info->types[0], TYPE_GRASS);
-    EXPECT_EQ(info->types[1], TYPE_FAIRY);
+    EXPECT_EQ(info->types[1], TYPE_PSYCHIC);
     EXPECT_EQ(info->abilities[0], ABILITY_SERENE_GRACE);
     EXPECT_EQ(info->levelUpLearnset[0].move, MOVE_ABSORB);
     EXPECT_EQ(GetSpeciesName(SPECIES_ROSIEVOIR)[0], CHAR_R);
