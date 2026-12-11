@@ -361,6 +361,18 @@ moves:
 
 
     Like protect it has a higher chance of failing the more it gets uses consecutively.'
+- id: sproutage
+  name: Sproutage
+  type: Electric
+  category: special
+  power: 50
+  accuracy: 100
+  pp: 5
+  target: one opponent
+  effect: 'Sproutage: The move''s power increases by 15 for each remaining turn of Electric Terrain, up
+    to a maximum of 150 BP. After dealing damage, it ends Electric Terrain.
+
+    If uses outside of terrain it only hit 1 opponent (like expanding force)'
 - id: stardust-drive
   name: stardust drive
   type: Flying
