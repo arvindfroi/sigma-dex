@@ -34,7 +34,7 @@ What is still missing for each one: [TODO.md](TODO.md)
 | 23 | [Lapper](data/species/lapper.yaml) | Normal / Fighting | Scrappy, Fur Coat, Hustle (H) | 327 | Brawleo (Lv 30) | 83% |
 | 24 | [Brawleo](data/species/brawleo.yaml) | Normal / Fighting | Scrappy, Fur Coat, Technician (H) | 485 |  | 83% |
 | 25 | [Sigmanian Sudowoodo](data/species/sigmanian-sudowoodo.yaml) | Rock / Ground | Iron Barbs, Sand Veil, Sand Force (H) | 410 |  | 79% |
-| 26 | [Snobbit](data/species/icy-freeze.yaml) | Ice | Ice Body, Slush Rush, Oblivious (H) | 280 | Freezrick (Lv 28) | 83% |
+| 26 | [Snobbit](data/species/icy-freeze.yaml) | Ice | Ice Body, Slush Rush, Oblivious (H) | 280 | Freezrick (Lv 23) | 83% |
 | 27 | [Freezrick](data/species/freezrick.yaml) | Ice | Hypeman, Slush Rush, Oblivious (H) | 420 |  | 83% |
 | 28 | [Bulbtle](data/species/bulbtle.yaml) | Ground / Electric | Shell Armor, Earth Eater, Electric Surge (H) | 280 | Bulbtoise (Lv 30) | 83% |
 | 29 | [Bulbtoise](data/species/bulbtoise.yaml) | Ground / Electric | Shell Armor, Earth Eater, Electric Surge (H) | 485 |  | 83% |
@@ -116,7 +116,7 @@ What is still missing for each one: [TODO.md](TODO.md)
 | 105 | [Geronimok](data/species/obsidog-utvikling.yaml) | Dark / Rock | Guard Dog, Intimidate, Rough Skin (H) | 555 |  | 76% |
 | 106 | [Slamquake](data/species/slamquake.yaml) | Steel / Ground | Flash Fire, Steam Engine, Sand Force (H) | 500 |  | 83% |
 | 107 | [Limulk](data/species/limulk.yaml) | Fighting | Anger Point, Heckler, Soundproof (H) | 369 | Mortbulk (Lv 35) | 83% |
-| 108 | [Mortbulk](data/species/mortbulk.yaml) | Fighting | Anger Point, Heckler, Soundproof (H) | 490 | Big musi (Lv 55) | 79% |
+| 108 | [Mortbulk](data/species/mortbulk.yaml) | Fighting | Anger Point, Heckler, Soundproof (H) | 485 | Big musi (Lv 55) | 79% |
 | 109 | [Big musi](data/species/big-musi.yaml) | Fighting | Fluffy, Heckler, Soundproof (H) | 545 |  | 76% |
 | 110 | [Phantomb](data/species/phantomb.yaml) | Ghost / Flying | Disguise | 280 | Phantail (Lv 40) | 83% |
 | 111 | [Phantail](data/species/sjef.yaml) | Ghost / Flying | Disguise | 480 |  | 83% |

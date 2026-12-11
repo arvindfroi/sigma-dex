@@ -7031,12 +7031,12 @@
         "hidden": "Oblivious"
       },
       "base_stats": {
-        "hp": 60,
+        "hp": 53,
         "attack": 65,
         "defense": 40,
         "sp_attack": 15,
         "sp_defense": 40,
-        "speed": 60
+        "speed": 67
       },
       "ev_yield": {
         "attack": 1
@@ -7058,7 +7058,7 @@
         {
           "into": "freezrick",
           "method": "level",
-          "level": 28
+          "level": 23
         }
       ],
       "forms": [],
@@ -7348,19 +7348,27 @@
             "move": "Bite"
           },
           {
-            "level": 23,
+            "level": 21,
             "move": "Snowscape"
           },
           {
-            "level": 25,
+            "level": 23,
             "move": "Flail"
           },
           {
             "level": 25,
+            "move": "Poison Gas"
+          },
+          {
+            "level": 28,
+            "move": "Smokescreen"
+          },
+          {
+            "level": 30,
             "move": "Take Down"
           },
           {
-            "level": 27,
+            "level": 32,
             "move": "Avalanche"
           },
           {
@@ -7370,6 +7378,10 @@
           {
             "level": 40,
             "move": "Amnesia"
+          },
+          {
+            "level": 42,
+            "move": "Haze"
           },
           {
             "level": 44,
@@ -7441,7 +7453,10 @@
           "Icicle Spear",
           "Icy Wind",
           "Iron Head",
-          "Zen Headbutt"
+          "Zen Headbutt",
+          "Follow Me",
+          "Coaching",
+          "Encore"
         ],
         "egg": []
       },
@@ -28777,11 +28792,11 @@
         "hidden": "Soundproof"
       },
       "base_stats": {
-        "hp": 92,
-        "attack": 110,
+        "hp": 95,
+        "attack": 108,
         "defense": 80,
         "sp_attack": 40,
-        "sp_defense": 118,
+        "sp_defense": 112,
         "speed": 50
       },
       "ev_yield": {

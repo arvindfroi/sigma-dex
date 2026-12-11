@@ -1150,10 +1150,10 @@
 
     [SPECIES_SNOBBIT] =
     {
-        .baseHP = 60,
+        .baseHP = 53,
         .baseAttack = 65,
         .baseDefense = 40,
-        .baseSpeed = 60,
+        .baseSpeed = 67,
         .baseSpAttack = 15,
         .baseSpDefense = 40,
         .types = MON_TYPES(TYPE_ICE),
@@ -4105,12 +4105,12 @@
 
     [SPECIES_MORTBULK] =
     {
-        .baseHP = 92,
-        .baseAttack = 110,
+        .baseHP = 95,
+        .baseAttack = 108,
         .baseDefense = 80,
         .baseSpeed = 50,
         .baseSpAttack = 40,
-        .baseSpDefense = 118,
+        .baseSpDefense = 112,
         .types = MON_TYPES(TYPE_FIGHTING),
         .catchRate = 45,
         .expYield = 172,

@@ -22,12 +22,12 @@ abilities:
   hidden: Oblivious      # optional
 
 base_stats:              # each 1-255
-  hp: 60
+  hp: 53
   attack: 65
   defense: 40
   sp_attack: 15
   sp_defense: 40
-  speed: 60
+  speed: 67
 
 ev_yield: {attack: 1}    # EVs given when defeated, 1-3 points total, e.g. {speed: 1}
 catch_rate: 190          # 3 (legendary) to 255 (very easy)
@@ -48,7 +48,7 @@ held_items:              # items wild ones can hold (optional)
 evolutions:
   - into: freezrick
     method: level
-    level: 28
+    level: 23
 
 # --- Forms: other forms of this Pokemon (only what differs from the normal form) ---
 forms: []

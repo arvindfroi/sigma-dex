@@ -79,12 +79,15 @@ learnset:
     - {level: 15, move: Rest}
     - {level: 16, move: Slash}
     - {level: 19, move: Bite}
-    - {level: 23, move: Snowscape}
-    - {level: 25, move: Flail}
-    - {level: 25, move: Take Down}
-    - {level: 27, move: Avalanche}
+    - {level: 21, move: Snowscape}
+    - {level: 23, move: Flail}
+    - {level: 25, move: Poison Gas}
+    - {level: 28, move: Smokescreen}
+    - {level: 30, move: Take Down}
+    - {level: 32, move: Avalanche}
     - {level: 36, move: Body Slam}
     - {level: 40, move: Amnesia}
+    - {level: 42, move: Haze}
     - {level: 44, move: Icicle Crash}
     - {level: 48, move: Blizzard}
     - {level: 49, move: Double-Edge}
@@ -98,7 +101,7 @@ learnset:
           Liquidation, Body Press, Triple Axel, Strength, Rock Smash]
   # moves a move tutor can teach it
   tutor: [Body Slam, Charm, Close Combat, Curse, Ice Fang, Ice Punch, Icicle Spear,
-          Icy Wind, Iron Head, Zen Headbutt]
+          Icy Wind, Iron Head, Zen Headbutt, Follow Me, Coaching, Encore]
   egg: []                # only needed for the first stage of an evolution line
 
 # --- Where it is found ---

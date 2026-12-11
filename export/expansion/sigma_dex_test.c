@@ -624,10 +624,10 @@ SINGLE_BATTLE_TEST("Sigma dex: Brawleo can use its first move in battle")
 TEST("Sigma dex: Snobbit has the data from its species file")
 {
     const struct SpeciesInfo *info = &gSpeciesInfo[SPECIES_SNOBBIT];
-    EXPECT_EQ(info->baseHP, 60);
+    EXPECT_EQ(info->baseHP, 53);
     EXPECT_EQ(info->baseAttack, 65);
     EXPECT_EQ(info->baseDefense, 40);
-    EXPECT_EQ(info->baseSpeed, 60);
+    EXPECT_EQ(info->baseSpeed, 67);
     EXPECT_EQ(info->baseSpAttack, 15);
     EXPECT_EQ(info->baseSpDefense, 40);
     EXPECT_EQ(info->types[0], TYPE_ICE);
@@ -2220,12 +2220,12 @@ SINGLE_BATTLE_TEST("Sigma dex: Limulk can use its first move in battle")
 TEST("Sigma dex: Mortbulk has the data from its species file")
 {
     const struct SpeciesInfo *info = &gSpeciesInfo[SPECIES_MORTBULK];
-    EXPECT_EQ(info->baseHP, 92);
-    EXPECT_EQ(info->baseAttack, 110);
+    EXPECT_EQ(info->baseHP, 95);
+    EXPECT_EQ(info->baseAttack, 108);
     EXPECT_EQ(info->baseDefense, 80);
     EXPECT_EQ(info->baseSpeed, 50);
     EXPECT_EQ(info->baseSpAttack, 40);
-    EXPECT_EQ(info->baseSpDefense, 118);
+    EXPECT_EQ(info->baseSpDefense, 112);
     EXPECT_EQ(info->types[0], TYPE_FIGHTING);
     EXPECT_EQ(info->types[1], TYPE_FIGHTING);
     EXPECT_EQ(info->abilities[0], ABILITY_ANGER_POINT);
