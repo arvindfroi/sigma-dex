@@ -185,7 +185,7 @@ What is still missing for each one: [TODO.md](TODO.md)
 | 174 | [Cicadj](data/species/cicadj.yaml) | Bug / Electric | Swarm, Subwoofer, Compound Eyes (H) | 475 |  | 17% |
 | 175 | [Ibur](data/species/ibur.yaml) | Ice | Sheer Force | 284 | Tbur (Lv 24) | 41% |
 | 176 | [Tbur](data/species/tbur.yaml) | Ice | Sheer Force | 348 | Nebur (Lv 47) | 41% |
-| 177 | [Nebur](data/species/nebur.yaml) | Ice / Electric | As One (Zapitera) | 580 |  | 41% |
+| 177 | [Nebur](data/species/nebur.yaml) | Ice / Electric | As One (Zapitera) | 580 |  | 45% |
 | 178 | [Minant](data/species/minant.yaml) | Bug / Ground |  |  |  | 10% |
 | 179 | [Leo](data/species/leo.yaml) | Ice / Water | Arctic Swimmer, Oblivious, Thick Fat (H) | 280 | Leorime (Lv 25) | 79% |
 | 180 | [Leorime](data/species/leorime.yaml) | Ice / Water | Arctic Swimmer, Oblivious, Thick Fat (H) | 450 | Leothrax (Lv 42) | 79% |
@@ -194,8 +194,8 @@ What is still missing for each one: [TODO.md](TODO.md)
 | 183 | [Ghurtle](data/species/ghurtle.yaml) | Ghost / Poison | Anger Shell, Dry Skin (H) | 480 |  | 72% |
 | 184 | [Ghortoise](data/species/ghortoise.yaml) | Ghost / Poison | Anger Shell, Sand Rush (H) | 480 |  | 72% |
 | 185 | [Clut](data/species/clut.yaml) | Ground / Poison | Super Simple | 220 |  | 76% |
-| 186 | [Frankline](data/species/franklin.yaml) | Steel / Fairy | Cute Charm, Unburden, Hustle (H) | 327 | Franklion (Lv 30) | 31% |
-| 187 | [Franklion](data/species/franklion.yaml) | Steel / Fairy | Cute Charm, Unburden, Maneo el maneo (H) | 485 |  | 31% |
+| 186 | [Frankline](data/species/franklin.yaml) | Steel / Fairy | Cute Charm, Unburden, Hustle (H) | 327 | Franklion (Lv 30) | 34% |
+| 187 | [Franklion](data/species/franklion.yaml) | Steel / Fairy | Cute Charm, Unburden, Maneo el maneo (H) | 485 |  | 34% |
 | 188 | *open slot* | | | | | |
 | 189 | *open slot* | | | | | |
 | 190 | *open slot* | | | | | |
@@ -223,7 +223,7 @@ What is still missing for each one: [TODO.md](TODO.md)
 | 212 | *open slot* | | | | | |
 | 213 | *open slot* | | | | | |
 | 214 | *open slot* | | | | | |
-| 215 | [Mantrage](data/species/kvartide.yaml) | Water / Ghost | Wandering Spirit, Water Absorb, Insomnia (H) | 485 |  | 48% |
+| 215 | [Mantrage](data/species/kvartide.yaml) | Water / Ghost | Wandering Spirit, Water Absorb, Insomnia (H) | 489 |  | 52% |
 | 216 | [Balleisk](data/species/balleisk.yaml) | Dragon / Bug | Catch Master, Shield Dust (H) | 300 | Greation (Lv 30) | 83% |
 | 217 | [Greation](data/species/greation.yaml) | Dragon / Bug | Catch Master, Shield Dust (H) | 420 | Ultragon (Lv 55) | 83% |
 | 218 | [Ultragon](data/species/ultragon.yaml) | Dragon / Bug | Catch Master, Shield Dust (H) | 600 |  | 83% |

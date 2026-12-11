@@ -3846,9 +3846,9 @@ TEST("Sigma dex: Mantrage has the data from its species file")
     const struct SpeciesInfo *info = &gSpeciesInfo[SPECIES_MANTRAGE];
     EXPECT_EQ(info->baseHP, 99);
     EXPECT_EQ(info->baseAttack, 39);
-    EXPECT_EQ(info->baseDefense, 74);
+    EXPECT_EQ(info->baseDefense, 76);
     EXPECT_EQ(info->baseSpeed, 112);
-    EXPECT_EQ(info->baseSpAttack, 92);
+    EXPECT_EQ(info->baseSpAttack, 94);
     EXPECT_EQ(info->baseSpDefense, 69);
     EXPECT_EQ(info->types[0], TYPE_WATER);
     EXPECT_EQ(info->types[1], TYPE_GHOST);

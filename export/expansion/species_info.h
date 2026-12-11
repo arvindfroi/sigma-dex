@@ -7123,9 +7123,9 @@
     {
         .baseHP = 99,
         .baseAttack = 39,
-        .baseDefense = 74,
+        .baseDefense = 76,
         .baseSpeed = 112,
-        .baseSpAttack = 92,
+        .baseSpAttack = 94,
         .baseSpDefense = 69,
         .types = MON_TYPES(TYPE_WATER, TYPE_GHOST),
         .catchRate = 45,

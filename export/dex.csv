@@ -704,11 +704,11 @@ it in every icy puddle. It rolls around
 on its big snowball body and never lets
 its hood down.
 ",A snowman with nice hair in a black hoodie.,,,Ruben,Ruben,41
-177,nebur,Nebur,Ice,Electric,As One (Zapitera),,,580,67,93,82,120,88,130,Tbur,Lv 47,Storm Rider,2.4,75,yellow,,,,,,,,,,,,,,,,,"It rides an eagle made of pure
+177,nebur,Nebur,Ice,Electric,As One (Zapitera),,,580,67,95,88,120,88,122,Tbur,Lv 47,Storm Rider,2.4,75,yellow,"1 sp_attack, 2 speed",,,,,,,,,,,,,,,,"It rides an eagle made of pure
 electricity. It is said to be born when
 a Tbur jumped on a Zapitera during a
 great storm.
-",A Tbur that jumped on a zapitera using a chaos gem causing the zapiteras armore to rupture and become pure energy.,,,Ruben,Ruben,41
+",A Tbur that jumped on a zapitera using a chaos gem causing the zapiteras armore to rupture and become pure energy.,,,Ruben,Ruben,45
 178,minant,Minant,Bug,Ground,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,Emil,,10
 179,leo,Leo,Ice,Water,Arctic Swimmer,Oblivious,Thick Fat,280,60,35,30,45,40,70,,,Ice Seal,0.5,8.6,white,1 speed,200,56,medium_slow,70,50,water_1,field,20,,,"Growl (1), Water Gun (1), Supersonic (8), Mud Shot (12), Rest (13), Bubble Beam (19), Water Pulse (19), Flail (24), Mist (28), Body Slam (30), Aqua Ring (32), Surf (40), Hydro Pump (44), Rain Dance (44)","Water Pulse, Toxic, Hail, Hidden Power, Ice Beam, Blizzard, Protect, Rain Dance, Frustration, Return, Double Team, Facade, Secret Power, Rest, Attract, Brine, Endure, Avalanche, Captivate, Sleep Talk, Natural Gift, Swagger, Substitute, Scald, Liquidation, Surf, Whirlpool, Waterfall","Aqua Tail, Body Slam, Ice Fang, Icicle Spear, Icy Wind","Icicle Crash, Aqua Jet, Icicle Spear, Aqua Tail, Mud Sport, Ice Ball",,"It slides happily across the ice on its
 belly. The ice crystals on its flippers
@@ -741,8 +741,8 @@ seeps from its shell and makes plants
 wither where it walks.
 ",A purple ghostly tortoise with a tail.,,,Noora,Noora,72
 185,clut,Clut,Ground,Poison,Super Simple,,,220,50,10,40,10,45,65,,,Mud,0.2,4,brown,1 hp,255,5,slow,10,87.5,undiscovered,,20,,,"Sand Attack (1), Smog (1), Tearful Look (1), Skill Swap (1), Entrainment (1), Mud-Slap (3), Tackle (4), Lick (5), Acid (6), Mud Shot (9), Rollout (12), Hypnosis (14), Acid Spray (16), Ancient Power (21), Venoshock (24), Stealth Rock (30), Sludge Wave (31), Sandstorm (34), Acupressure (40), Earth Power (45), No Retreat (50), Baton Pass (51)",Rest,,,,Wierd conscious ball of mud. Ultimately useless and smells odd. But something seems off about it…,"Brown mud ball, looks wierd and helpless",,,Frøkk,,76
-186,franklin,Frankline,Steel,Fairy,Cute Charm,Unburden,Hustle,327,50,65,60,25,50,77,,,,0.4,7,gray,,,,,,,,,,,,,,,,,,,,,Morten,Morten,31
-187,franklion,Franklion,Steel,Fairy,Cute Charm,Unburden,Maneo el maneo,485,80,90,110,30,87,88,Frankline,Lv 30,,1.2,260,white,,,,,,,,,,,,,,,,,,,,,Morten,Morten,31
+186,franklin,Frankline,Steel,Fairy,Cute Charm,Unburden,Hustle,327,50,65,60,25,50,77,,,,0.4,7,gray,1 speed,,,,,,,,,,,,,,,,,,,,Morten,Morten,34
+187,franklion,Franklion,Steel,Fairy,Cute Charm,Unburden,Maneo el maneo,485,80,90,110,30,87,88,Frankline,Lv 30,,1.2,260,white,2 defense,,,,,,,,,,,,,,,,,,,,Morten,Morten,34
 188,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 189,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 190,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
@@ -770,7 +770,7 @@ wither where it walks.
 212,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 213,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 214,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-215,kvartide,Mantrage,Water,Ghost,Wandering Spirit,Water Absorb,Insomnia,485,99,39,74,92,69,112,,,Phantom ray,2.4,180,black,2 speed,,,,,,,,,,,"Astonish (1), Withdraw (1), Water Gun (1), Confuse Ray (1), Aqua Jet (8), Water Pulse (14), Spike Cannon (20), Shadow Sneak (26), Brine (32), Shadow Ball (40), Hydro Pump (50), Destiny Bond (60)",,,,,"It guards the waters off Kristiansand. Its glowing fins guide lost sailors home. Beneath its jaws, tiny limbs grasp prey and a ghastly horror is unveiled. Locals insist it only visits in fine weather.","Manta like ghost and water pokemon. Navigates but not limited to the ocean, and packs a punch.",,,Casper,Casper,48
+215,kvartide,Mantrage,Water,Ghost,Wandering Spirit,Water Absorb,Insomnia,489,99,39,76,94,69,112,,,Phantom ray,2.4,180,black,2 speed,,,,,,,,,,,"Astonish (1), Withdraw (1), Water Gun (1), Confuse Ray (1), Aqua Jet (8), Water Pulse (14), Spike Cannon (20), Bubble Beam (25), Shadow Sneak (26), Hex (27), Brine (32), Psychic (37), Shadow Ball (40), Hydro Pump (50), Perish Song (56), Destiny Bond (60)","Toxic, Hidden Power, Sunny Day, Taunt, Ice Beam, Blizzard, Hyper Beam, Protect, Rain Dance, Frustration, Return, Psychic, Facade, Secret Power, Rest, Attract, Thief, Endure, Giga Impact, Sleep Talk, Swagger, Substitute, Trick Room, Scald, Liquidation, Flip Turn, Surf, Whirlpool, Waterfall","Icy Wind, Curse, Poltergeist, Body Slam",,,"It guards the waters off Kristiansand. Its glowing fins guide lost sailors home. Beneath its jaws, tiny limbs grasp prey and a ghastly horror is unveiled. Locals insist it only visits in fine weather.","Manta like ghost and water pokemon. Navigates but not limited to the ocean, and packs a punch.",,,Casper,Casper,52
 216,balleisk,Balleisk,Dragon,Bug,Catch Master,,Shield Dust,300,45,70,40,55,40,50,,,Ball Drake,0.4,6.3,red,1 attack,45,60,slow,70,50,dragon,bug,40,,,"Leer (1), Scratch (1), Tackle (1), Dragon Tail (5), Fury Cutter (10), Bite (12), Bug Bite (15), Scary Face (20), X-Scissor (24), Focus Energy (26), Dragon Claw (28), Aqua Tail (31), Dragon Rush (35), Crunch (38), Take Down (40), First Impression (41), Outrage (50)","Dragon Claw, Roar, Toxic, Hidden Power, Sunny Day, Protect, Rain Dance, Frustration, Iron Tail, Return, Dig, Brick Break, Double Team, Flamethrower, Fire Blast, Rock Tomb, Facade, Secret Power, Rest, Attract, Endure, Dragon Pulse, Captivate, X-Scissor, Sleep Talk, Natural Gift, Poison Jab, Swagger, Substitute, Struggle Bug, Lunge","Aqua Tail, Body Slam, Bug Bite, Draco Meteor, Fire Fang, Iron Head, Outrage","Dragon Breath, Twister, Fire Fang, Counter, Signal Beam, Thunder Fang, Silver Wind, Dragon Rage, Twineedle, Pin Missile",,"It drags a ball around on a cord tied to
 its tail and never lets go of it. It
 shouts loudly at anything that tries to

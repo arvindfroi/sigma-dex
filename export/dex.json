@@ -46029,13 +46029,16 @@
       },
       "base_stats": {
         "hp": 67,
-        "attack": 93,
-        "defense": 82,
+        "attack": 95,
+        "defense": 88,
         "sp_attack": 120,
         "sp_defense": 88,
-        "speed": 130
+        "speed": 122
       },
-      "ev_yield": null,
+      "ev_yield": {
+        "sp_attack": 1,
+        "speed": 2
+      },
       "catch_rate": null,
       "base_exp": null,
       "growth_rate": null,
@@ -48060,7 +48063,9 @@
         "sp_defense": 50,
         "speed": 77
       },
-      "ev_yield": null,
+      "ev_yield": {
+        "speed": 1
+      },
       "catch_rate": null,
       "base_exp": null,
       "growth_rate": null,
@@ -48147,7 +48152,9 @@
         "sp_defense": 87,
         "speed": 88
       },
-      "ev_yield": null,
+      "ev_yield": {
+        "defense": 2
+      },
       "catch_rate": null,
       "base_exp": null,
       "growth_rate": null,
@@ -48224,8 +48231,8 @@
       "base_stats": {
         "hp": 99,
         "attack": 39,
-        "defense": 74,
-        "sp_attack": 92,
+        "defense": 76,
+        "sp_attack": 94,
         "sp_defense": 69,
         "speed": 112
       },
@@ -48276,12 +48283,24 @@
             "move": "Spike Cannon"
           },
           {
+            "level": 25,
+            "move": "Bubble Beam"
+          },
+          {
             "level": 26,
             "move": "Shadow Sneak"
           },
           {
+            "level": 27,
+            "move": "Hex"
+          },
+          {
             "level": 32,
             "move": "Brine"
+          },
+          {
+            "level": 37,
+            "move": "Psychic"
           },
           {
             "level": 40,
@@ -48292,12 +48311,51 @@
             "move": "Hydro Pump"
           },
           {
+            "level": 56,
+            "move": "Perish Song"
+          },
+          {
             "level": 60,
             "move": "Destiny Bond"
           }
         ],
-        "tm_hm": [],
-        "tutor": [],
+        "tm_hm": [
+          "Toxic",
+          "Hidden Power",
+          "Sunny Day",
+          "Taunt",
+          "Ice Beam",
+          "Blizzard",
+          "Hyper Beam",
+          "Protect",
+          "Rain Dance",
+          "Frustration",
+          "Return",
+          "Psychic",
+          "Facade",
+          "Secret Power",
+          "Rest",
+          "Attract",
+          "Thief",
+          "Endure",
+          "Giga Impact",
+          "Sleep Talk",
+          "Swagger",
+          "Substitute",
+          "Trick Room",
+          "Scald",
+          "Liquidation",
+          "Flip Turn",
+          "Surf",
+          "Whirlpool",
+          "Waterfall"
+        ],
+        "tutor": [
+          "Icy Wind",
+          "Curse",
+          "Poltergeist",
+          "Body Slam"
+        ],
         "egg": []
       },
       "encounters": [],

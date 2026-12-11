@@ -18,7 +18,7 @@ A Pokemon is complete when every item below is filled in. What each field means:
 | Dex page | body color | 223 / 227 |
 | Stats | base stats | 226 / 227 |
 | Stats | ability | 221 / 227 |
-| Stats | EV yield | 218 / 227 |
+| Stats | EV yield | 221 / 227 |
 | Stats | catch rate | 213 / 227 |
 | Stats | base exp | 212 / 227 |
 | Stats | growth rate | 213 / 227 |
@@ -27,7 +27,7 @@ A Pokemon is complete when every item below is filled in. What each field means:
 | Breeding | egg groups | 213 / 227 |
 | Breeding | egg cycles | 212 / 227 |
 | Moves | level-up moves | 218 / 227 |
-| Moves | TM/HM moves | 214 / 227 |
+| Moves | TM/HM moves | 215 / 227 |
 | Location | encounters | 1 / 227 |
 | Design | concept | 220 / 227 |
 | Art | concept art | 223 / 227 |
@@ -954,9 +954,9 @@ DS sprites for Origin HeartGold (approved in the sprite studio, not counted in t
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon, shiny palette, cry
 
-### #177 [Nebur](data/species/nebur.yaml) - 41%
+### #177 [Nebur](data/species/nebur.yaml) - 45%
 
-- **Stats:** EV yield, catch rate, base exp, growth rate, base friendship
+- **Stats:** catch rate, base exp, growth rate, base friendship
 - **Breeding:** gender, egg groups, egg cycles
 - **Moves:** level-up moves, TM/HM moves
 - **Location:** encounters
@@ -1009,31 +1009,30 @@ DS sprites for Origin HeartGold (approved in the sprite studio, not counted in t
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon, shiny palette, cry
 
-### #186 [Frankline](data/species/franklin.yaml) - 31%
+### #186 [Frankline](data/species/franklin.yaml) - 34%
 
 - **Dex page:** category, description
-- **Stats:** EV yield, catch rate, base exp, growth rate, base friendship
+- **Stats:** catch rate, base exp, growth rate, base friendship
 - **Breeding:** gender, egg groups, egg cycles
 - **Moves:** level-up moves, TM/HM moves
 - **Location:** encounters
 - **Design:** concept
 - **Art:** front sprite, front animation frame, back sprite, icon, footprint, cry
 
-### #187 [Franklion](data/species/franklion.yaml) - 31%
+### #187 [Franklion](data/species/franklion.yaml) - 34%
 
 - **Dex page:** category, description
-- **Stats:** EV yield, catch rate, base exp, growth rate, base friendship
+- **Stats:** catch rate, base exp, growth rate, base friendship
 - **Breeding:** gender, egg groups, egg cycles
 - **Moves:** level-up moves, TM/HM moves
 - **Location:** encounters
 - **Design:** concept
 - **Art:** front sprite, front animation frame, back sprite, icon, footprint, cry
 
-### #215 [Mantrage](data/species/kvartide.yaml) - 48%
+### #215 [Mantrage](data/species/kvartide.yaml) - 52%
 
 - **Stats:** catch rate, base exp, growth rate, base friendship
 - **Breeding:** gender, egg groups, egg cycles
-- **Moves:** TM/HM moves
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon, footprint, cry
 
