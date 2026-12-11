@@ -365,6 +365,14 @@ moves:
 
     Sets up tailwind effect for 2 turns if landed successfully.'
   notes: so the turn it is used and the next one
+- id: sun-kissed-technique
+  name: Sun kissed technique
+  type: Grass
+  category: status
+  pp: 5
+  target: one opponent
+  effect: Work like synthesis, but if full HP works like victory dance
+  similar_to: Synthesis
 - id: toxic-love
   name: Toxic Love
   type: Poison

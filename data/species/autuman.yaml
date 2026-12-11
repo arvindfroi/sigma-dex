@@ -74,6 +74,7 @@ learnset:
     - {level: 1, move: Leer}
     - {level: 1, move: Razor Leaf}
     - {level: 1, move: Tackle}
+    - {level: 1, move: Sun kissed technique}
     - {level: 5, move: Double Kick}
     - {level: 5, move: Rock Smash}
     - {level: 9, move: Detect}

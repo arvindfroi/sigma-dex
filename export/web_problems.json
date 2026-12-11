@@ -34,5 +34,11 @@
     "species": "ability:as-one-zapitera",
     "row": "new ability as-one-zapitera (saved by Arvind)",
     "problem": "the name 'As One (Zapitera)' is 17 characters, the game fits at most 16 (saved anyway; the game will show a shorter name)"
+  },
+  {
+    "id": 4413,
+    "species": "move:sun-kissed-technique",
+    "row": "new move sun-kissed-technique (saved by Arvind)",
+    "problem": "the name 'Sun kissed technique' is 20 characters, the game fits at most 16 (saved anyway; the game will show a shorter name)"
   }
 ]

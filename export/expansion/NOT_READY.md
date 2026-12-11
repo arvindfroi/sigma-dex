@@ -81,6 +81,7 @@ A Pokemon is exported once it has base stats, a valid type, an ability and a lev
 
 ## Left out of exported Pokemon
 
+- Autuman: move 'Sun kissed technique' is not in the game yet, left out
 - Big musi: ability 'Heckler' is not in the game yet, left out
 - Blylem: ability 'Radiation Eater' is not in the game yet, left out
 - Bugmight: move 'Bugs Ultra' is not in the game yet, left out
