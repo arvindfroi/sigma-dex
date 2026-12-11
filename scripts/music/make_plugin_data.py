@@ -17,7 +17,7 @@ Binary, little-endian (read by plugin/sigma-ds/src/data.rs):
   str = u8 length + UTF-8
 Ticks are the SSEQ's: 48 per quarter note. The sounds are Nintendo's: this file is for our group only, never public.
 """
-import os, re, struct, sys
+import json, os, re, struct, sys
 import numpy as np
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -70,7 +70,26 @@ WORDS = {
 }
 
 
+_FACT_TITLES = None
+
+
+def _fact_titles():
+    """SEQ name -> title from data/music/song_facts.json (where each song really plays, 2026-12-11), via songs.json's seq ids."""
+    global _FACT_TITLES
+    if _FACT_TITLES is None:
+        _FACT_TITLES = {}
+        root = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '../..'))
+        try:
+            facts = json.load(open(os.path.join(root, 'data/music/song_facts.json')))
+            for s in json.load(open(os.path.join(root, 'data/music/songs.json'))):
+                if str(s['seq']) in facts: _FACT_TITLES[s['name']] = facts[str(s['seq'])]['title']
+        except (OSError, ValueError):
+            pass
+    return _FACT_TITLES
+
+
 def title_of(name):
+    if name in _fact_titles(): return _fact_titles()[name]
     n = re.sub(r'^SEQ_', '', name)
     if n.startswith('ME_'): return 'Jingle: ' + n[3:].replace('_', ' ').lower()
     if n.startswith('PL_'): n = n[3:]

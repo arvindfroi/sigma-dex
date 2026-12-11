@@ -1,0 +1,867 @@
+{
+ "_about": "Writes data/music/song_facts.json: title, group and the spoiler-free \"In Sigma\" line of every game song on the MUSIC tab. Evidence (2026-12-11): song_scan.py on rc8 (map headers day/night, every script's PlayBGM/TempBGM/PlayFanfare, std scripts traced to the maps that call them), rc8's arm9 tables (trainer-class encounter music 0x020F9434, map music overrides 0x020FB268, battle tables per origin-battle-music) and the pokeheartgold decomp for what code plays.",
+ "1004": {
+  "title": "Opening film",
+  "where": "The opening film, from power-on until the title screen."
+ },
+ "1005": {
+  "title": "Unused (TITLE01)",
+  "where": "No map, scene or screen plays it."
+ },
+ "1006": {
+  "title": "Old title theme (Gold)",
+  "where": "No map, scene or screen plays it."
+ },
+ "1007": {
+  "title": "Old title theme (Silver)",
+  "where": "No map, scene or screen plays it."
+ },
+ "1008": {
+  "title": "Title screen (Pokémon theme)",
+  "where": "The title screen, after the opening film. A singer on Route 22 also plays it."
+ },
+ "1009": {
+  "title": "Prof. Oak's intro",
+  "where": "A new game, from the first tutorial words until Prof. Oak appears."
+ },
+ "1010": {
+  "title": "Prof. Oak's intro 2",
+  "where": "A new game, from when Prof. Oak appears until you set off."
+ },
+ "1011": {
+  "title": "Evolution",
+  "where": "When a Pokémon evolves. Also in a scene at the Dragon’s Den shrine."
+ },
+ "1012": {
+  "title": "Trade",
+  "where": "Trading Pokémon."
+ },
+ "1013": {
+  "title": "Bicycle",
+  "where": "Riding the Bicycle, everywhere but Cycling Road."
+ },
+ "1014": {
+  "title": "Surfing",
+  "where": "Surfing on water."
+ },
+ "1015": {
+  "title": "Hall of Fame",
+  "where": "The Hall of Fame, after the last League battle."
+ },
+ "1016": {
+  "title": "Ending (credits)",
+  "where": "The end credits."
+ },
+ "1017": {
+  "title": "After the credits (music box)",
+  "where": "The music box after the credits, and a scene at the Indigo Conference."
+ },
+ "1018": {
+  "title": "New Bark Town",
+  "where": "New Bark Town."
+ },
+ "1019": {
+  "title": "Cherrygrove City",
+  "where": "Cherrygrove City, and a house in Jubilife City."
+ },
+ "1020": {
+  "title": "Violet City",
+  "where": "Violet City."
+ },
+ "1021": {
+  "title": "Azalea Town",
+  "where": "Azalea Town."
+ },
+ "1022": {
+  "title": "Goldenrod City",
+  "where": "Goldenrod City, the Radio Tower, the Goldenrod Tunnel and the Magnet Train."
+ },
+ "1023": {
+  "title": "Ecruteak City",
+  "where": "Ecruteak City and Jubilife City."
+ },
+ "1024": {
+  "title": "Olivine City",
+  "where": "Olivine City."
+ },
+ "1025": {
+  "title": "Cianwood City",
+  "where": "Cianwood City, the Sevii Islands (One to Seven Island), Mt. Moon Square, the Secret Forest, the Shipyard Ruins and the library in Alto Mare."
+ },
+ "1026": {
+  "title": "Mahogany Town",
+  "where": "Mahogany Town."
+ },
+ "1027": {
+  "title": "Blackthorn City",
+  "where": "Blackthorn City."
+ },
+ "1028": {
+  "title": "Route 29",
+  "where": "Route 29."
+ },
+ "1029": {
+  "title": "Routes 30 and 31",
+  "where": "Routes 30 and 31."
+ },
+ "1030": {
+  "title": "Route 32",
+  "where": "Route 32 (the Route 30 tune)."
+ },
+ "1031": {
+  "title": "Route 33",
+  "where": "Route 33 (the Route 30 tune)."
+ },
+ "1032": {
+  "title": "Route 34",
+  "where": "Route 34."
+ },
+ "1033": {
+  "title": "Routes 35 to 37",
+  "where": "Routes 35, 36 and 37, Cianwood Cave and the Pokéathlon Dome (the Route 34 tune)."
+ },
+ "1034": {
+  "title": "Routes 40 and 41",
+  "where": "Routes 40 and 41, and the Safari Zone’s areas (the Route 34 tune)."
+ },
+ "1035": {
+  "title": "Routes 45 and 46",
+  "where": "Routes 45 and 46 (the Route 34 tune)."
+ },
+ "1036": {
+  "title": "Routes 38 and 39",
+  "where": "Routes 38 and 39."
+ },
+ "1037": {
+  "title": "Routes 42 to 44",
+  "where": "Routes 42, 43 and 44, and the Lake of Rage."
+ },
+ "1038": {
+  "title": "Vermilion City",
+  "where": "Vermilion City and its harbor."
+ },
+ "1039": {
+  "title": "Saffron City",
+  "where": "Saffron City, Silph Co. and the Magnet Train."
+ },
+ "1040": {
+  "title": "Cerulean City",
+  "where": "Cerulean City."
+ },
+ "1041": {
+  "title": "Lavender Town",
+  "where": "Lavender Town, the Pokémon Tower and the Dream World."
+ },
+ "1042": {
+  "title": "Celadon City",
+  "where": "Celadon City."
+ },
+ "1043": {
+  "title": "Fuchsia City",
+  "where": "Fuchsia City, and Koga’s forest preserve by day."
+ },
+ "1044": {
+  "title": "Pewter City",
+  "where": "Pewter City and the Power Plant."
+ },
+ "1045": {
+  "title": "Viridian City",
+  "where": "Viridian City."
+ },
+ "1046": {
+  "title": "Pallet Town",
+  "where": "Pallet Town: outside, your house, and the lab outside its own scenes. Also the hot-spring lodge on Mt. Silver."
+ },
+ "1047": {
+  "title": "Cinnabar Island",
+  "where": "Cinnabar Island."
+ },
+ "1048": {
+  "title": "Route 1 (scene copy)",
+  "where": "Only a scene on Route 1. The route itself plays the Route 1 song."
+ },
+ "1049": {
+  "title": "Route 1 (unused copy)",
+  "where": "No map or scene plays it."
+ },
+ "1050": {
+  "title": "Route 1",
+  "where": "Route 1."
+ },
+ "1051": {
+  "title": "Routes 2 and 22",
+  "where": "Route 22 and Route 2 (the Route 3 tune)."
+ },
+ "1052": {
+  "title": "Route 6",
+  "where": "Route 6 (the Route 3 tune)."
+ },
+ "1053": {
+  "title": "Routes 4, 5, 9 and 10",
+  "where": "Routes 4, 5 and 9, and the north of Route 10 (the Route 3 tune)."
+ },
+ "1054": {
+  "title": "Route 8",
+  "where": "Route 8 and the south of Route 10 (the Route 3 tune)."
+ },
+ "1055": {
+  "title": "Route 7",
+  "where": "Route 7 and the east of Route 16 (the Route 3 tune)."
+ },
+ "1056": {
+  "title": "Routes 16 to 20",
+  "where": "Routes 16, 18, 19 and 20 (the Route 3 tune)."
+ },
+ "1057": {
+  "title": "Route 3",
+  "where": "Route 3 and the east of Route 2."
+ },
+ "1058": {
+  "title": "Route 21",
+  "where": "Route 21 and part of Route 20 (the Route 3 tune)."
+ },
+ "1059": {
+  "title": "Route 11",
+  "where": "Route 11."
+ },
+ "1060": {
+  "title": "Routes 12 to 15",
+  "where": "Routes 12, 13, 14 and 15 (the Route 11 tune)."
+ },
+ "1061": {
+  "title": "Routes 24 and 25",
+  "where": "Routes 24 and 25."
+ },
+ "1062": {
+  "title": "Routes 26 and 27",
+  "where": "Routes 26 and 27 and the Victory Road gate. Also scenes at the Indigo Conference."
+ },
+ "1063": {
+  "title": "Pokémon Center",
+  "where": "Every Pokémon Center."
+ },
+ "1064": {
+  "title": "Poké Mart",
+  "where": "Every Poké Mart and department store."
+ },
+ "1065": {
+  "title": "Gym",
+  "where": "Inside every gym."
+ },
+ "1066": {
+  "title": "Prof. Elm's Lab",
+  "where": "Prof. Elm's lab in New Bark Town.",
+  "group": "Towns and cities"
+ },
+ "1067": {
+  "title": "Prof. Oak's theme",
+  "where": "Prof. Oak's scenes in his lab in Pallet Town.",
+  "group": "Story events"
+ },
+ "1068": {
+  "title": "Dance Theater",
+  "where": "The Dance Theater in Ecruteak City. Also scenes in Ilex Forest and the Azalea gatehouse."
+ },
+ "1069": {
+  "title": "Game Corner",
+  "where": "The Game Corners in Goldenrod and Celadon."
+ },
+ "1070": {
+  "title": "Battle Frontier",
+  "where": "The Battle Frontier outside, Frontier Access, the Fight Area and the Battle Park.",
+  "group": "Battle Frontier"
+ },
+ "1071": {
+  "title": "Battle Tower",
+  "where": "Inside the Battle Tower.",
+  "group": "Battle Frontier"
+ },
+ "1072": {
+  "title": "Sprout Tower",
+  "where": "Sprout Tower."
+ },
+ "1073": {
+  "title": "Caves and forests",
+  "where": "Union Cave, Mt. Moon, Slowpoke Well, Ilex Forest, Mt. Mortar, the Whirl Islands, Tohjo Falls, the Ruins of Alph’s rooms, the Goldenrod Tunnel’s lower floor, Koga’s forest preserve at night, the Forest of Time, the Island Forest and Reversal Cave."
+ },
+ "1074": {
+  "title": "Ruins of Alph",
+  "where": "Outside the Ruins of Alph, and its underground hall."
+ },
+ "1075": {
+  "title": "National Park",
+  "where": "The National Park."
+ },
+ "1076": {
+  "title": "Burned Tower",
+  "where": "The Burned Tower."
+ },
+ "1077": {
+  "title": "Bell Tower",
+  "where": "The Bell Tower."
+ },
+ "1078": {
+  "title": "Lighthouse and Mt. Silver",
+  "where": "The Olivine Lighthouse, Mt. Silver’s cave and its mountainside."
+ },
+ "1079": {
+  "title": "Team Rocket hideout",
+  "where": "The Team Rocket HQ, the Boot Camp Ruins and a few Rocket rooms. Also many Rocket scenes: Mt. Moon Square, the Pokémon Tower, Routes 39, 46 and 47, and Viridian Gym."
+ },
+ "1080": {
+  "title": "Ice Path",
+  "where": "Ice Path, Dark Cave and the Seafoam Islands."
+ },
+ "1081": {
+  "title": "Dragon's Den",
+  "where": "The Dragon’s Den."
+ },
+ "1082": {
+  "title": "Rock Tunnel",
+  "where": "Rock Tunnel, Diglett’s Cave, Cerulean Cave, the Underground Path, Island Cave and the Ritual Shrine."
+ },
+ "1083": {
+  "title": "Viridian Forest",
+  "where": "Viridian Forest."
+ },
+ "1084": {
+  "title": "Victory Road",
+  "where": "Inside Victory Road."
+ },
+ "1085": {
+  "title": "Indigo Plateau",
+  "where": "Route 28, the Indigo Plateau, the Pokémon League (the Elite Four rooms too) and Mt. Silver.",
+  "group": "Towns and cities"
+ },
+ "1086": {
+  "title": "Follow me",
+  "where": "When someone leads you somewhere: scenes in your house in Pallet Town and at the Pokéathlon Dome."
+ },
+ "1087": {
+  "title": "Follow me 2",
+  "where": "When someone leads you through Cherrygrove City."
+ },
+ "1088": {
+  "title": "Rival appears",
+  "where": "Walk-up music, not battle music: it plays when a rival walks up to you, before the battle or talk. About 50 scenes, the first in Oak’s lab."
+ },
+ "1089": {
+  "title": "Rival appears 2",
+  "where": "The same kind of walk-up music for a few later meetings: Cherrygrove City, Route 22, Pewter City, Cerulean City, Victory Road and the Pokémon League."
+ },
+ "1090": {
+  "title": "Bug-Catching Contest day",
+  "where": "The gatehouses to the National Park on contest days."
+ },
+ "1091": {
+  "title": "Bug-Catching Contest day 2",
+  "where": "The National Park on contest days, before you sign up."
+ },
+ "1092": {
+  "title": "Bug-Catching Contest",
+  "where": "During the Bug-Catching Contest."
+ },
+ "1093": {
+  "title": "Radio: strange signal",
+  "where": "The strange signal on the Pokégear radio near Mahogany Town.",
+  "group": "Radio"
+ },
+ "1094": {
+  "title": "Team Rocket takeover",
+  "where": "The Radio Tower while Team Rocket holds it, and the TV scene in your house in Pallet Town. Also a scene at Tohjo Falls.",
+  "group": "Story events"
+ },
+ "1095": {
+  "title": "Magnet Train",
+  "where": "No map or scene plays it."
+ },
+ "1096": {
+  "title": "S.S. Anne",
+  "where": "On board the S.S. Anne."
+ },
+ "1097": {
+  "title": "Clefairy dance",
+  "where": "Mt. Moon Square on the night the Clefairy dance."
+ },
+ "1098": {
+  "title": "Radio jingle",
+  "where": "The Pokégear radio, between shows."
+ },
+ "1099": {
+  "title": "Radio: Pokémon Lullaby",
+  "where": "The Pokémon Music channel on the Pokégear radio. Also Jigglypuff’s song in a scene at Mt. Moon Square."
+ },
+ "1100": {
+  "title": "Radio: Pokémon March",
+  "where": "The Pokémon Music channel on the Pokégear radio."
+ },
+ "1101": {
+  "title": "Radio: Unown signal",
+  "where": "The Pokégear radio at the Ruins of Alph."
+ },
+ "1102": {
+  "title": "Poké Flute",
+  "where": "The Poké Flute channel on the radio, and waking the Snorlax on Route 12."
+ },
+ "1103": {
+  "title": "Radio: Prof. Oak's Pokémon Talk",
+  "where": "Prof. Oak's talk show on the Pokégear radio. Also a scene on Route 22.",
+  "group": "Radio"
+ },
+ "1104": {
+  "title": "Radio: Buena's Password",
+  "where": "Buena's Password show on the Pokégear radio.",
+  "group": "Radio"
+ },
+ "1105": {
+  "title": "Eusine's theme",
+  "where": "Scenes with this character: Ice Path, Route 27, Cherrygrove City and Cianwood City."
+ },
+ "1106": {
+  "title": "Clair's theme",
+  "where": "A scene at the Dragon’s Den shrine."
+ },
+ "1107": {
+  "title": "Trainer spotted (Beauty)",
+  "where": "When these trainers spot you: Beauties, Ace Trainers♀, Pokéfans♀, Swimmers♀, Skiers, Young Couples and One-Ball Men."
+ },
+ "1108": {
+  "title": "Trainer spotted (Youngster)",
+  "where": "When these trainers spot you: Youngsters, Campers, Bug Catchers, Psychics, School Kids and Rocket Elites, and every class that has no encounter music of its own."
+ },
+ "1109": {
+  "title": "Trainer spotted (Super Nerd)",
+  "where": "When these trainers spot you: Super Nerds, Magicians, Shady Guys and one Ace Trainer class. Scientists too, in one case."
+ },
+ "1110": {
+  "title": "Trainer spotted (Sage)",
+  "where": "When Sages and Mediums spot you."
+ },
+ "1111": {
+  "title": "Trainer spotted (Kimono Girl)",
+  "where": "When a Kimono Girl spots you."
+ },
+ "1112": {
+  "title": "Trainer spotted (Team Rocket)",
+  "where": "When Team Rocket spots you: grunts, Scientists and the executives. Also Cerulean Gym and Route 24 while Team Rocket is there."
+ },
+ "1113": {
+  "title": "Trainer spotted (Lass)",
+  "where": "When Lasses, Picnickers and Twins spot you."
+ },
+ "1114": {
+  "title": "Trainer spotted (Officer)",
+  "where": "When Officers and Double Teams spot you."
+ },
+ "1115": {
+  "title": "Trainer spotted (Hiker)",
+  "where": "When these trainers spot you: Hikers, Fishermen, Black Belts, Gentlemen, Sailors, Guitarists, Firebreathers, Bikers, Pokéfans♂, Ace Trainers♂ and Swimmers♂."
+ },
+ "1116": {
+  "title": "Wild battle",
+  "where": "Wild Pokémon (Kanto: the Kanto version)."
+ },
+ "1117": {
+  "title": "Trainer battle",
+  "where": "Almost every trainer, and every double or multi battle, even gym leaders."
+ },
+ "1118": {
+  "title": "Gym Leader battle",
+  "where": "The Johto gym leaders and the Elite Four."
+ },
+ "1119": {
+  "title": "Rival battle",
+  "where": "One rival only, not the main one."
+ },
+ "1120": {
+  "title": "Team Rocket battle",
+  "where": "Team Rocket and its leaders."
+ },
+ "1121": {
+  "title": "Suicune battle",
+  "where": "Suicune."
+ },
+ "1122": {
+  "title": "Entei battle",
+  "where": "Entei."
+ },
+ "1123": {
+  "title": "Raikou battle",
+  "where": "Raikou."
+ },
+ "1124": {
+  "title": "Champion battle",
+  "where": "A few late-game fights (Mt. Silver and others). Not the League champion."
+ },
+ "1125": {
+  "title": "Wild battle (Kanto)",
+  "where": "Wild Pokémon in Kanto after a flag, and a few legendaries."
+ },
+ "1126": {
+  "title": "Trainer battle (Kanto)",
+  "where": "The Kanto version of the trainer battle."
+ },
+ "1127": {
+  "title": "Gym Leader battle (Kanto)",
+  "where": "The Kanto gym leaders and the main rival in all his own battles."
+ },
+ "1128": {
+  "title": "Victory over a trainer",
+  "where": "After you beat a trainer."
+ },
+ "1129": {
+  "title": "Victory over a wild Pokémon",
+  "where": "After you beat a wild Pokémon."
+ },
+ "1130": {
+  "title": "Victory over a wild Pokémon (short)",
+  "where": "No map or scene plays it; battles use the normal version."
+ },
+ "1131": {
+  "title": "Victory over a Gym Leader",
+  "where": "After you beat a gym leader or another big trainer."
+ },
+ "1132": {
+  "title": "Ho-Oh battle",
+  "where": "Ho-Oh, by species."
+ },
+ "1133": {
+  "title": "Lugia battle",
+  "where": "Lugia, by species."
+ },
+ "1134": {
+  "title": "Pokéathlon Dome",
+  "where": "The Pokéathlon Dome’s halls."
+ },
+ "1135": {
+  "title": "Pokéathlon: opening",
+  "where": "Before a Pokéathlon course starts."
+ },
+ "1136": {
+  "title": "Pokéathlon: event intro",
+  "where": "When a Pokéathlon event is introduced. Also a scene on Route 22."
+ },
+ "1137": {
+  "title": "Pokéathlon: event",
+  "where": "During a Pokéathlon event."
+ },
+ "1138": {
+  "title": "Pokéathlon: event 2",
+  "where": "During a Pokéathlon event (the second version)."
+ },
+ "1139": {
+  "title": "Pokéathlon: results",
+  "where": "The results after a Pokéathlon event."
+ },
+ "1140": {
+  "title": "Pokéathlon: closing",
+  "where": "After a Pokéathlon course."
+ },
+ "1141": {
+  "title": "Pokéathlon Dome back room",
+  "where": "A room under the Pokéathlon Dome."
+ },
+ "1142": {
+  "title": "Pokéathlon: victory",
+  "where": "Winning a Pokéathlon course."
+ },
+ "1143": {
+  "title": "Battle Factory",
+  "where": "The Battle Factory."
+ },
+ "1144": {
+  "title": "Battle Hall",
+  "where": "The Battle Hall."
+ },
+ "1145": {
+  "title": "Battle Arcade",
+  "where": "The Battle Arcade."
+ },
+ "1146": {
+  "title": "Battle Castle",
+  "where": "The Battle Castle."
+ },
+ "1147": {
+  "title": "Frontier Brain battle",
+  "where": "Not used in Sigma (a free slot)."
+ },
+ "1148": {
+  "title": "Victory over a Frontier Brain",
+  "where": "After you beat a Frontier Brain. Also a scene in Cerulean Gym."
+ },
+ "1149": {
+  "title": "Wi-Fi connection",
+  "where": "The Wi-Fi menus."
+ },
+ "1150": {
+  "title": "Mystery Gift",
+  "where": "The Mystery Gift screens."
+ },
+ "1151": {
+  "title": "Union Room",
+  "where": "The wireless Union Room."
+ },
+ "1152": {
+  "title": "Wi-Fi game",
+  "where": "A Wi-Fi game screen."
+ },
+ "1153": {
+  "title": "Wi-Fi parade",
+  "where": "A Wi-Fi screen."
+ },
+ "1154": {
+  "title": "Global Terminal",
+  "where": "The Global Terminal building."
+ },
+ "1155": {
+  "title": "Spin Trade",
+  "where": "Spin Trade. Also scenes in the Pokémon Tower."
+ },
+ "1156": {
+  "title": "Global Trade Center (unused)",
+  "where": "No map or scene plays it."
+ },
+ "1157": {
+  "title": "Routes 47 and 48",
+  "where": "Routes 47 and 48 and Cliff Cave.",
+  "group": "Routes"
+ },
+ "1158": {
+  "title": "Safari Zone Gate",
+  "where": "The Safari Zone Gate, the Resort Zone and the Safari Zone entrance in Fuchsia City."
+ },
+ "1159": {
+  "title": "Safari Zone",
+  "where": "The Safari Zone and Pal Park. Also a scene on Route 34."
+ },
+ "1160": {
+  "title": "Ethan's theme",
+  "where": "Scenes with your friend on Route 1 and in Cherrygrove City, when the friend is the boy."
+ },
+ "1161": {
+  "title": "Lyra's theme",
+  "where": "Scenes with your friend on Route 1 and in Cherrygrove City, when the friend is the girl."
+ },
+ "1162": {
+  "title": "Game Corner jackpot",
+  "where": "No map or scene plays it."
+ },
+ "1163": {
+  "title": "Kimono Girls’ dance",
+  "where": "The dance scenes: the Dance Theater, the Bell Tower roof, the Whirl Islands, and a scene on Route 34."
+ },
+ "1164": {
+  "title": "Kimono Girl theme",
+  "where": "A scene in the Goldenrod Tunnel."
+ },
+ "1165": {
+  "title": "Ho-Oh appears",
+  "where": "A scene on Route 27."
+ },
+ "1166": {
+  "title": "Lugia appears",
+  "where": "A scene at the Whirl Islands."
+ },
+ "1167": {
+  "title": "Spiky-eared Pichu",
+  "where": "No map calls it in Sigma (an event-only scene)."
+ },
+ "1168": {
+  "title": "Sinjoh Ruins",
+  "where": "The Sinjoh Ruins, and a scene in the Ruins of Alph."
+ },
+ "1169": {
+  "title": "Radio: Hoenn Sound",
+  "where": "The Pokémon Music channel on the Pokégear radio (Hoenn Sound)."
+ },
+ "1170": {
+  "title": "Radio: Sinnoh Sound",
+  "where": "The Pokémon Music channel on the Pokégear radio (Sinnoh Sound)."
+ },
+ "1171": {
+  "title": "Radio: Trainer Profiles",
+  "where": "The Trainer Profiles show on the Pokégear radio."
+ },
+ "1172": {
+  "title": "Radio: That Town, These People",
+  "where": "The That Town, These People show on the Pokégear radio."
+ },
+ "1173": {
+  "title": "Radio: variety shows",
+  "where": "The Pokémon Search Party and the serial radio drama on the Pokégear radio."
+ },
+ "1174": {
+  "title": "Legendary battle (Groudon, Kyogre, Rayquaza)",
+  "where": "Groudon, Kyogre and Rayquaza. Arceus has no battle theme."
+ },
+ "1175": {
+  "title": "Pokéwalker",
+  "where": "Connecting to the Pokéwalker."
+ },
+ "1176": {
+  "title": "Arceus",
+  "where": "The Arceus scene."
+ },
+ "1177": {
+  "title": "Route 29 (Pokéwalker)",
+  "where": "A Pokéwalker copy: no map or scene plays it."
+ },
+ "1178": {
+  "title": "Routes 38 and 39 (Pokéwalker)",
+  "where": "A Pokéwalker copy: no map or scene plays it."
+ },
+ "1179": {
+  "title": "Routes 42 to 44 (Pokéwalker)",
+  "where": "A Pokéwalker copy: no map or scene plays it."
+ },
+ "1180": {
+  "title": "Surfing (Pokéwalker)",
+  "where": "A Pokéwalker copy: no map or scene plays it."
+ },
+ "1181": {
+  "title": "Caves and forests (Pokéwalker)",
+  "where": "A Pokéwalker copy: no map or scene plays it."
+ },
+ "1182": {
+  "title": "Radio: Team Rocket broadcast",
+  "where": "The Pokégear radio while Team Rocket holds the Radio Tower.",
+  "group": "Radio"
+ },
+ "1183": {
+  "title": "Jingle: rest and heal",
+  "where": "When you rest, or someone heals your team outside a Pokémon Center."
+ },
+ "1184": {
+  "title": "Jingle: level up",
+  "where": "When a Pokémon levels up."
+ },
+ "1185": {
+  "title": "Jingle: item",
+  "where": "When you get an item."
+ },
+ "1186": {
+  "title": "Jingle: key item",
+  "where": "When you get a key item."
+ },
+ "1187": {
+  "title": "Jingle: Pokémon",
+  "where": "When you catch or are given a Pokémon."
+ },
+ "1188": {
+  "title": "Jingle: evolved",
+  "where": "After a Pokémon evolves."
+ },
+ "1189": {
+  "title": "Jingle: badge",
+  "where": "When you get a badge."
+ },
+ "1190": {
+  "title": "Jingle: TM or HM",
+  "where": "When you get a TM or an HM."
+ },
+ "1191": {
+  "title": "Jingle: accessory",
+  "where": "When you get an accessory."
+ },
+ "1192": {
+  "title": "Jingle: move forgotten",
+  "where": "When a Pokémon forgets a move to learn a new one."
+ },
+ "1193": {
+  "title": "Jingle: berries",
+  "where": "When you take berries from the Berry Pots."
+ },
+ "1194": {
+  "title": "Jingle: Pokédex rating 1",
+  "where": "Prof. Oak's Pokédex rating."
+ },
+ "1195": {
+  "title": "Jingle: Pokédex rating 2",
+  "where": "Prof. Oak's Pokédex rating."
+ },
+ "1196": {
+  "title": "Jingle: Pokédex rating 3",
+  "where": "Prof. Oak's Pokédex rating."
+ },
+ "1197": {
+  "title": "Jingle: Pokédex rating 4",
+  "where": "Prof. Oak's Pokédex rating."
+ },
+ "1198": {
+  "title": "Jingle: Pokédex rating 5",
+  "where": "Prof. Oak's Pokédex rating."
+ },
+ "1199": {
+  "title": "Jingle: Pokédex rating 6",
+  "where": "Prof. Oak's Pokédex rating."
+ },
+ "1200": {
+  "title": "Jingle: egg",
+  "where": "When you get an Egg."
+ },
+ "1201": {
+  "title": "Jingle: contest, 1st place",
+  "where": "Bug-Catching Contest results."
+ },
+ "1202": {
+  "title": "Jingle: contest, 2nd place",
+  "where": "Bug-Catching Contest results."
+ },
+ "1203": {
+  "title": "Jingle: contest, 3rd place",
+  "where": "Bug-Catching Contest results, and Voltorb Flip."
+ },
+ "1204": {
+  "title": "Jingle: Voltorb Flip 1",
+  "where": "Voltorb Flip."
+ },
+ "1205": {
+  "title": "Jingle: Voltorb Flip 2",
+  "where": "Voltorb Flip."
+ },
+ "1206": {
+  "title": "Jingle: phone number",
+  "where": "When you register a phone number in the Pokégear."
+ },
+ "1207": {
+  "title": "Jingle: gonin (unknown)",
+  "where": "No map or scene plays it."
+ },
+ "1208": {
+  "title": "Jingle: Pokéathlon record",
+  "where": "A new Pokéathlon record."
+ },
+ "1209": {
+  "title": "Jingle: Pokéathlon result",
+  "where": "Pokéathlon results."
+ },
+ "1210": {
+  "title": "Jingle: Pokéathlon special",
+  "where": "Pokéathlon; Sigma also plays it in scenes in Viridian Forest and the Celadon gatehouse."
+ },
+ "1211": {
+  "title": "Jingle: Pokéathlon victory",
+  "where": "Winning a Pokéathlon course."
+ },
+ "1212": {
+  "title": "Jingle: Battle Arcade",
+  "where": "The Battle Arcade’s board."
+ },
+ "1213": {
+  "title": "Jingle: Battle Castle",
+  "where": "The Battle Castle."
+ },
+ "1214": {
+  "title": "Jingle: BP",
+  "where": "When you get Battle Points."
+ },
+ "1215": {
+  "title": "Jingle: minigame",
+  "where": "A minigame."
+ },
+ "1216": {
+  "title": "Cycling Road",
+  "where": "Route 17, Cycling Road (the Sinnoh bike theme).",
+  "group": "Routes"
+ }
+}

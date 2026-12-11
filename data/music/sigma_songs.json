@@ -82,7 +82,7 @@
    "Sleigh bells"
   ],
   "replaces": {
-   "1080": "Two caves. Ice Path plays a Sigma song instead."
+   "1080": "Dark Cave and the Seafoam Islands. Ice Path plays a Sigma song instead."
   },
   "seconds": 263.4,
   "loop_from": 83.6,
@@ -116,7 +116,7 @@
    "Drums"
   ],
   "replaces": {
-   "1118": "Not heard in Sigma: Sigma songs play instead."
+   "1118": "The Elite Four, and scenes on Route 34, in Cerulean Gym and at the Indigo Conference. The Johto gym leaders play a Sigma song instead."
   },
   "seconds": 139.2,
   "loop_from": 8.0,
@@ -177,7 +177,7 @@
    "Triangle"
   ],
   "replaces": {
-   "1085": "One room late in the game plays a Sigma song instead."
+   "1085": "Route 28, the Indigo Plateau, the Pokémon League and Mt. Silver. One room late in the game plays a Sigma song instead."
   },
   "seconds": 20.2,
   "loop_from": 0.0,

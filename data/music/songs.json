@@ -43,7 +43,8 @@
   ],
   "midi": "music/midi/SEQ_GS_TITLE.mid",
   "preview": "music/preview/SEQ_GS_TITLE.mp3",
-  "preview_seconds": 40.0
+  "preview_seconds": 40.0,
+  "who": "The opening film, from power-on until the title screen."
  },
  {
   "seq": 1005,
@@ -76,12 +77,13 @@
   ],
   "midi": "music/midi/SEQ_GS_TITLE01.mid",
   "preview": "music/preview/SEQ_GS_TITLE01.mp3",
-  "preview_seconds": 40.0
+  "preview_seconds": 40.0,
+  "who": "No map, scene or screen plays it."
  },
  {
   "seq": 1006,
   "name": "SEQ_GS_OPENING_TITLE_G",
-  "title": "Title (Gold)",
+  "title": "Old title theme (Gold)",
   "group": "Title and story",
   "bank": "BGM_OPEND",
   "seconds": 58.3,
@@ -109,12 +111,13 @@
   ],
   "midi": "music/midi/SEQ_GS_OPENING_TITLE_G.mid",
   "preview": "music/preview/SEQ_GS_OPENING_TITLE_G.mp3",
-  "preview_seconds": 40.0
+  "preview_seconds": 40.0,
+  "who": "No map, scene or screen plays it."
  },
  {
   "seq": 1007,
   "name": "SEQ_GS_OPENING_TITLE_S",
-  "title": "Title (Silver)",
+  "title": "Old title theme (Silver)",
   "group": "Title and story",
   "bank": "BGM_OPEND",
   "seconds": 58.3,
@@ -142,12 +145,13 @@
   ],
   "midi": "music/midi/SEQ_GS_OPENING_TITLE_S.mid",
   "preview": "music/preview/SEQ_GS_OPENING_TITLE_S.mp3",
-  "preview_seconds": 40.0
+  "preview_seconds": 40.0,
+  "who": "No map, scene or screen plays it."
  },
  {
   "seq": 1008,
   "name": "SEQ_GS_POKEMON_THEME",
-  "title": "Title screen (Pokemon theme)",
+  "title": "Title screen (Pokémon theme)",
   "group": "Title and story",
   "bank": "BGM_OPEND",
   "seconds": 75.4,
@@ -173,7 +177,8 @@
   ],
   "midi": "music/midi/SEQ_GS_POKEMON_THEME.mid",
   "preview": "music/preview/SEQ_GS_POKEMON_THEME.mp3",
-  "preview_seconds": 40.0
+  "preview_seconds": 40.0,
+  "who": "The title screen, after the opening film. A singer on Route 22 also plays it."
  },
  {
   "seq": 1009,
@@ -195,7 +200,8 @@
   ],
   "midi": "music/midi/SEQ_GS_STARTING.mid",
   "preview": "music/preview/SEQ_GS_STARTING.mp3",
-  "preview_seconds": 40.0
+  "preview_seconds": 40.0,
+  "who": "A new game, from the first tutorial words until Prof. Oak appears."
  },
  {
   "seq": 1010,
@@ -221,7 +227,8 @@
   ],
   "midi": "music/midi/SEQ_GS_STARTING2.mid",
   "preview": "music/preview/SEQ_GS_STARTING2.mp3",
-  "preview_seconds": 40.0
+  "preview_seconds": 40.0,
+  "who": "A new game, from when Prof. Oak appears until you set off."
  },
  {
   "seq": 1011,
@@ -246,7 +253,8 @@
   ],
   "midi": "music/midi/SEQ_GS_SHINKA.mid",
   "preview": "music/preview/SEQ_GS_SHINKA.mp3",
-  "preview_seconds": 40.0
+  "preview_seconds": 40.0,
+  "who": "When a Pokémon evolves. Also in a scene at the Dragon’s Den shrine."
  },
  {
   "seq": 1012,
@@ -269,7 +277,8 @@
   ],
   "midi": "music/midi/SEQ_GS_KOUKAN.mid",
   "preview": "music/preview/SEQ_GS_KOUKAN.mp3",
-  "preview_seconds": 40.0
+  "preview_seconds": 40.0,
+  "who": "Trading Pokémon."
  },
  {
   "seq": 1013,
@@ -292,12 +301,13 @@
   ],
   "midi": "music/midi/SEQ_GS_BICYCLE.mid",
   "preview": "music/preview/SEQ_GS_BICYCLE.mp3",
-  "preview_seconds": 40.0
+  "preview_seconds": 40.0,
+  "who": "Riding the Bicycle, everywhere but Cycling Road."
  },
  {
   "seq": 1014,
   "name": "SEQ_GS_NAMINORI",
-  "title": "Surf",
+  "title": "Surfing",
   "group": "Everyday",
   "bank": "BASIC",
   "seconds": 71.9,
@@ -324,7 +334,8 @@
   ],
   "midi": "music/midi/SEQ_GS_NAMINORI.mid",
   "preview": "music/preview/SEQ_GS_NAMINORI.mp3",
-  "preview_seconds": 40.0
+  "preview_seconds": 40.0,
+  "who": "Surfing on water."
  },
  {
   "seq": 1015,
@@ -348,12 +359,13 @@
   ],
   "midi": "music/midi/SEQ_GS_E_DENDOUIRI.mid",
   "preview": "music/preview/SEQ_GS_E_DENDOUIRI.mp3",
-  "preview_seconds": 40.0
+  "preview_seconds": 40.0,
+  "who": "The Hall of Fame, after the last League battle."
  },
  {
   "seq": 1016,
   "name": "SEQ_GS_ENDING",
-  "title": "Ending",
+  "title": "Ending (credits)",
   "group": "Title and story",
   "bank": "BGM_OPEND",
   "seconds": 174.4,
@@ -395,12 +407,13 @@
   ],
   "midi": "music/midi/SEQ_GS_ENDING.mid",
   "preview": "music/preview/SEQ_GS_ENDING.mp3",
-  "preview_seconds": 40.0
+  "preview_seconds": 40.0,
+  "who": "The end credits."
  },
  {
   "seq": 1017,
   "name": "SEQ_GS_ENDING2",
-  "title": "Ending 2",
+  "title": "After the credits (music box)",
   "group": "Title and story",
   "bank": "BGM_OPEND",
   "seconds": 29.1,
@@ -413,7 +426,8 @@
   ],
   "midi": "music/midi/SEQ_GS_ENDING2.mid",
   "preview": "music/preview/SEQ_GS_ENDING2.mp3",
-  "preview_seconds": 40.0
+  "preview_seconds": 40.0,
+  "who": "The music box after the credits, and a scene at the Indigo Conference."
  },
  {
   "seq": 1018,
@@ -440,7 +454,8 @@
   ],
   "midi": "music/midi/SEQ_GS_T_WAKABA.mid",
   "preview": "music/preview/SEQ_GS_T_WAKABA.mp3",
-  "preview_seconds": 40.0
+  "preview_seconds": 40.0,
+  "who": "New Bark Town."
  },
  {
   "seq": 1019,
@@ -469,7 +484,8 @@
   ],
   "midi": "music/midi/SEQ_GS_C_YOSHINO.mid",
   "preview": "music/preview/SEQ_GS_C_YOSHINO.mp3",
-  "preview_seconds": 40.0
+  "preview_seconds": 40.0,
+  "who": "Cherrygrove City, and a house in Jubilife City."
  },
  {
   "seq": 1020,
@@ -506,7 +522,8 @@
   ],
   "midi": "music/midi/SEQ_GS_C_KIKYOU.mid",
   "preview": "music/preview/SEQ_GS_C_KIKYOU.mp3",
-  "preview_seconds": 40.0
+  "preview_seconds": 40.0,
+  "who": "Violet City."
  },
  {
   "seq": 1021,
@@ -532,7 +549,8 @@
   ],
   "midi": "music/midi/SEQ_GS_T_HIWADA.mid",
   "preview": "music/preview/SEQ_GS_T_HIWADA.mp3",
-  "preview_seconds": 40.0
+  "preview_seconds": 40.0,
+  "who": "Azalea Town."
  },
  {
   "seq": 1022,
@@ -558,7 +576,8 @@
   ],
   "midi": "music/midi/SEQ_GS_C_KOGANE.mid",
   "preview": "music/preview/SEQ_GS_C_KOGANE.mp3",
-  "preview_seconds": 40.0
+  "preview_seconds": 40.0,
+  "who": "Goldenrod City, the Radio Tower, the Goldenrod Tunnel and the Magnet Train."
  },
  {
   "seq": 1023,
@@ -590,7 +609,8 @@
   ],
   "midi": "music/midi/SEQ_GS_C_ENJU.mid",
   "preview": "music/preview/SEQ_GS_C_ENJU.mp3",
-  "preview_seconds": 40.0
+  "preview_seconds": 40.0,
+  "who": "Ecruteak City and Jubilife City."
  },
  {
   "seq": 1024,
@@ -627,7 +647,8 @@
   ],
   "midi": "music/midi/SEQ_GS_C_ASAGI.mid",
   "preview": "music/preview/SEQ_GS_C_ASAGI.mp3",
-  "preview_seconds": 40.0
+  "preview_seconds": 40.0,
+  "who": "Olivine City."
  },
  {
   "seq": 1025,
@@ -649,7 +670,8 @@
   ],
   "midi": "music/midi/SEQ_GS_C_TANBA.mid",
   "preview": "music/preview/SEQ_GS_C_TANBA.mp3",
-  "preview_seconds": 40.0
+  "preview_seconds": 40.0,
+  "who": "Cianwood City, the Sevii Islands (One to Seven Island), Mt. Moon Square, the Secret Forest, the Shipyard Ruins and the library in Alto Mare."
  },
  {
   "seq": 1026,
@@ -678,7 +700,8 @@
   ],
   "midi": "music/midi/SEQ_GS_T_CHOUJI.mid",
   "preview": "music/preview/SEQ_GS_T_CHOUJI.mp3",
-  "preview_seconds": 40.0
+  "preview_seconds": 40.0,
+  "who": "Mahogany Town."
  },
  {
   "seq": 1027,
@@ -704,7 +727,8 @@
   ],
   "midi": "music/midi/SEQ_GS_C_FUSUBE.mid",
   "preview": "music/preview/SEQ_GS_C_FUSUBE.mp3",
-  "preview_seconds": 40.0
+  "preview_seconds": 40.0,
+  "who": "Blackthorn City."
  },
  {
   "seq": 1028,
@@ -737,12 +761,13 @@
   ],
   "midi": "music/midi/SEQ_GS_R_1_29.mid",
   "preview": "music/preview/SEQ_GS_R_1_29.mp3",
-  "preview_seconds": 40.0
+  "preview_seconds": 40.0,
+  "who": "Route 29."
  },
  {
   "seq": 1029,
   "name": "SEQ_GS_R_1_30",
-  "title": "Route 30",
+  "title": "Routes 30 and 31",
   "group": "Routes",
   "bank": "BGM_FIELD1",
   "seconds": 37.7,
@@ -763,12 +788,13 @@
   ],
   "midi": "music/midi/SEQ_GS_R_1_30.mid",
   "preview": "music/preview/SEQ_GS_R_1_30.mp3",
-  "preview_seconds": 40.0
+  "preview_seconds": 40.0,
+  "who": "Routes 30 and 31."
  },
  {
   "seq": 1030,
   "name": "SEQ_GS_R_2_30",
-  "title": "Route 30",
+  "title": "Route 32",
   "group": "Routes",
   "bank": "BGM_FIELD2",
   "seconds": 37.7,
@@ -789,12 +815,13 @@
   ],
   "midi": "music/midi/SEQ_GS_R_2_30.mid",
   "preview": "music/preview/SEQ_GS_R_2_30.mp3",
-  "preview_seconds": 40.0
+  "preview_seconds": 40.0,
+  "who": "Route 32 (the Route 30 tune)."
  },
  {
   "seq": 1031,
   "name": "SEQ_GS_R_3_30",
-  "title": "Route 30",
+  "title": "Route 33",
   "group": "Routes",
   "bank": "BGM_FIELD3",
   "seconds": 37.7,
@@ -815,7 +842,8 @@
   ],
   "midi": "music/midi/SEQ_GS_R_3_30.mid",
   "preview": "music/preview/SEQ_GS_R_3_30.mp3",
-  "preview_seconds": 40.0
+  "preview_seconds": 40.0,
+  "who": "Route 33 (the Route 30 tune)."
  },
  {
   "seq": 1032,
@@ -840,12 +868,13 @@
   ],
   "midi": "music/midi/SEQ_GS_R_4_34.mid",
   "preview": "music/preview/SEQ_GS_R_4_34.mp3",
-  "preview_seconds": 40.0
+  "preview_seconds": 40.0,
+  "who": "Route 34."
  },
  {
   "seq": 1033,
   "name": "SEQ_GS_R_5_34",
-  "title": "Route 34",
+  "title": "Routes 35 to 37",
   "group": "Routes",
   "bank": "BGM_FIELD5",
   "seconds": 54.2,
@@ -865,12 +894,13 @@
   ],
   "midi": "music/midi/SEQ_GS_R_5_34.mid",
   "preview": "music/preview/SEQ_GS_R_5_34.mp3",
-  "preview_seconds": 40.0
+  "preview_seconds": 40.0,
+  "who": "Routes 35, 36 and 37, Cianwood Cave and the Pokéathlon Dome (the Route 34 tune)."
  },
  {
   "seq": 1034,
   "name": "SEQ_GS_R_6_34",
-  "title": "Route 34",
+  "title": "Routes 40 and 41",
   "group": "Routes",
   "bank": "BGM_FIELD6",
   "seconds": 54.2,
@@ -890,12 +920,13 @@
   ],
   "midi": "music/midi/SEQ_GS_R_6_34.mid",
   "preview": "music/preview/SEQ_GS_R_6_34.mp3",
-  "preview_seconds": 40.0
+  "preview_seconds": 40.0,
+  "who": "Routes 40 and 41, and the Safari Zone’s areas (the Route 34 tune)."
  },
  {
   "seq": 1035,
   "name": "SEQ_GS_R_8_34",
-  "title": "Route 34",
+  "title": "Routes 45 and 46",
   "group": "Routes",
   "bank": "BGM_FIELD8",
   "seconds": 54.2,
@@ -915,12 +946,13 @@
   ],
   "midi": "music/midi/SEQ_GS_R_8_34.mid",
   "preview": "music/preview/SEQ_GS_R_8_34.mp3",
-  "preview_seconds": 40.0
+  "preview_seconds": 40.0,
+  "who": "Routes 45 and 46 (the Route 34 tune)."
  },
  {
   "seq": 1036,
   "name": "SEQ_GS_R_6_38",
-  "title": "Route 38",
+  "title": "Routes 38 and 39",
   "group": "Routes",
   "bank": "BGM_FIELD6",
   "seconds": 53.5,
@@ -943,12 +975,13 @@
   ],
   "midi": "music/midi/SEQ_GS_R_6_38.mid",
   "preview": "music/preview/SEQ_GS_R_6_38.mp3",
-  "preview_seconds": 40.0
+  "preview_seconds": 40.0,
+  "who": "Routes 38 and 39."
  },
  {
   "seq": 1037,
   "name": "SEQ_GS_R_7_42",
-  "title": "Route 42",
+  "title": "Routes 42 to 44",
   "group": "Routes",
   "bank": "BGM_FIELD7",
   "seconds": 43.4,
@@ -968,7 +1001,8 @@
   ],
   "midi": "music/midi/SEQ_GS_R_7_42.mid",
   "preview": "music/preview/SEQ_GS_R_7_42.mp3",
-  "preview_seconds": 40.0
+  "preview_seconds": 40.0,
+  "who": "Routes 42, 43 and 44, and the Lake of Rage."
  },
  {
   "seq": 1038,
@@ -992,7 +1026,8 @@
   ],
   "midi": "music/midi/SEQ_GS_C_KUCHIBA.mid",
   "preview": "music/preview/SEQ_GS_C_KUCHIBA.mp3",
-  "preview_seconds": 40.0
+  "preview_seconds": 40.0,
+  "who": "Vermilion City and its harbor."
  },
  {
   "seq": 1039,
@@ -1015,7 +1050,8 @@
   ],
   "midi": "music/midi/SEQ_GS_C_YAMABUKI.mid",
   "preview": "music/preview/SEQ_GS_C_YAMABUKI.mp3",
-  "preview_seconds": 40.0
+  "preview_seconds": 40.0,
+  "who": "Saffron City, Silph Co. and the Magnet Train."
  },
  {
   "seq": 1040,
@@ -1041,7 +1077,8 @@
   ],
   "midi": "music/midi/SEQ_GS_C_HANADA.mid",
   "preview": "music/preview/SEQ_GS_C_HANADA.mp3",
-  "preview_seconds": 40.0
+  "preview_seconds": 40.0,
+  "who": "Cerulean City."
  },
  {
   "seq": 1041,
@@ -1069,7 +1106,8 @@
   ],
   "midi": "music/midi/SEQ_GS_T_CHION.mid",
   "preview": "music/preview/SEQ_GS_T_CHION.mp3",
-  "preview_seconds": 40.0
+  "preview_seconds": 40.0,
+  "who": "Lavender Town, the Pokémon Tower and the Dream World."
  },
  {
   "seq": 1042,
@@ -1100,7 +1138,8 @@
   ],
   "midi": "music/midi/SEQ_GS_C_TAMAMUSHI.mid",
   "preview": "music/preview/SEQ_GS_C_TAMAMUSHI.mp3",
-  "preview_seconds": 40.0
+  "preview_seconds": 40.0,
+  "who": "Celadon City."
  },
  {
   "seq": 1043,
@@ -1126,7 +1165,8 @@
   ],
   "midi": "music/midi/SEQ_GS_C_SEKICHIKU.mid",
   "preview": "music/preview/SEQ_GS_C_SEKICHIKU.mp3",
-  "preview_seconds": 40.0
+  "preview_seconds": 40.0,
+  "who": "Fuchsia City, and Koga’s forest preserve by day."
  },
  {
   "seq": 1044,
@@ -1149,7 +1189,8 @@
   ],
   "midi": "music/midi/SEQ_GS_C_NIBI.mid",
   "preview": "music/preview/SEQ_GS_C_NIBI.mp3",
-  "preview_seconds": 40.0
+  "preview_seconds": 40.0,
+  "who": "Pewter City and the Power Plant."
  },
  {
   "seq": 1045,
@@ -1172,7 +1213,8 @@
   ],
   "midi": "music/midi/SEQ_GS_C_TOKIWA.mid",
   "preview": "music/preview/SEQ_GS_C_TOKIWA.mp3",
-  "preview_seconds": 40.0
+  "preview_seconds": 40.0,
+  "who": "Viridian City."
  },
  {
   "seq": 1046,
@@ -1198,7 +1240,8 @@
   ],
   "midi": "music/midi/SEQ_GS_T_MASARA.mid",
   "preview": "music/preview/SEQ_GS_T_MASARA.mp3",
-  "preview_seconds": 40.0
+  "preview_seconds": 40.0,
+  "who": "Pallet Town: outside, your house, and the lab outside its own scenes. Also the hot-spring lodge on Mt. Silver."
  },
  {
   "seq": 1047,
@@ -1217,12 +1260,13 @@
   ],
   "midi": "music/midi/SEQ_GS_T_GUREN.mid",
   "preview": "music/preview/SEQ_GS_T_GUREN.mp3",
-  "preview_seconds": 40.0
+  "preview_seconds": 40.0,
+  "who": "Cinnabar Island."
  },
  {
   "seq": 1048,
   "name": "SEQ_GS_R_9_01",
-  "title": "Route 1",
+  "title": "Route 1 (scene copy)",
   "group": "Routes",
   "bank": "BGM_FIELD9",
   "seconds": 37.2,
@@ -1241,12 +1285,13 @@
   ],
   "midi": "music/midi/SEQ_GS_R_9_01.mid",
   "preview": "music/preview/SEQ_GS_R_9_01.mp3",
-  "preview_seconds": 40.0
+  "preview_seconds": 40.0,
+  "who": "Only a scene on Route 1. The route itself plays the Route 1 song."
  },
  {
   "seq": 1049,
   "name": "SEQ_GS_R_16_01",
-  "title": "Route 1",
+  "title": "Route 1 (unused copy)",
   "group": "Routes",
   "bank": "BGM_FIELD16",
   "seconds": 37.2,
@@ -1265,7 +1310,8 @@
   ],
   "midi": "music/midi/SEQ_GS_R_16_01.mid",
   "preview": "music/preview/SEQ_GS_R_16_01.mp3",
-  "preview_seconds": 40.0
+  "preview_seconds": 40.0,
+  "who": "No map or scene plays it."
  },
  {
   "seq": 1050,
@@ -1289,12 +1335,13 @@
   ],
   "midi": "music/midi/SEQ_GS_R_17_01.mid",
   "preview": "music/preview/SEQ_GS_R_17_01.mp3",
-  "preview_seconds": 40.0
+  "preview_seconds": 40.0,
+  "who": "Route 1."
  },
  {
   "seq": 1051,
   "name": "SEQ_GS_R_9_03",
-  "title": "Route 3",
+  "title": "Routes 2 and 22",
   "group": "Routes",
   "bank": "BGM_FIELD9",
   "seconds": 40.6,
@@ -1317,12 +1364,13 @@
   ],
   "midi": "music/midi/SEQ_GS_R_9_03.mid",
   "preview": "music/preview/SEQ_GS_R_9_03.mp3",
-  "preview_seconds": 40.0
+  "preview_seconds": 40.0,
+  "who": "Route 22 and Route 2 (the Route 3 tune)."
  },
  {
   "seq": 1052,
   "name": "SEQ_GS_R_10_03",
-  "title": "Route 3",
+  "title": "Route 6",
   "group": "Routes",
   "bank": "BGM_FIELD10",
   "seconds": 40.6,
@@ -1345,12 +1393,13 @@
   ],
   "midi": "music/midi/SEQ_GS_R_10_03.mid",
   "preview": "music/preview/SEQ_GS_R_10_03.mp3",
-  "preview_seconds": 40.0
+  "preview_seconds": 40.0,
+  "who": "Route 6 (the Route 3 tune)."
  },
  {
   "seq": 1053,
   "name": "SEQ_GS_R_12_03",
-  "title": "Route 3",
+  "title": "Routes 4, 5, 9 and 10",
   "group": "Routes",
   "bank": "BGM_FIELD12",
   "seconds": 40.6,
@@ -1373,12 +1422,13 @@
   ],
   "midi": "music/midi/SEQ_GS_R_12_03.mid",
   "preview": "music/preview/SEQ_GS_R_12_03.mp3",
-  "preview_seconds": 40.0
+  "preview_seconds": 40.0,
+  "who": "Routes 4, 5 and 9, and the north of Route 10 (the Route 3 tune)."
  },
  {
   "seq": 1054,
   "name": "SEQ_GS_R_13_03",
-  "title": "Route 3",
+  "title": "Route 8",
   "group": "Routes",
   "bank": "BGM_FIELD13",
   "seconds": 40.6,
@@ -1401,12 +1451,13 @@
   ],
   "midi": "music/midi/SEQ_GS_R_13_03.mid",
   "preview": "music/preview/SEQ_GS_R_13_03.mp3",
-  "preview_seconds": 40.0
+  "preview_seconds": 40.0,
+  "who": "Route 8 and the south of Route 10 (the Route 3 tune)."
  },
  {
   "seq": 1055,
   "name": "SEQ_GS_R_14_03",
-  "title": "Route 3",
+  "title": "Route 7",
   "group": "Routes",
   "bank": "BGM_FIELD14",
   "seconds": 40.6,
@@ -1429,12 +1480,13 @@
   ],
   "midi": "music/midi/SEQ_GS_R_14_03.mid",
   "preview": "music/preview/SEQ_GS_R_14_03.mp3",
-  "preview_seconds": 40.0
+  "preview_seconds": 40.0,
+  "who": "Route 7 and the east of Route 16 (the Route 3 tune)."
  },
  {
   "seq": 1056,
   "name": "SEQ_GS_R_15_03",
-  "title": "Route 3",
+  "title": "Routes 16 to 20",
   "group": "Routes",
   "bank": "BGM_FIELD15",
   "seconds": 40.6,
@@ -1457,7 +1509,8 @@
   ],
   "midi": "music/midi/SEQ_GS_R_15_03.mid",
   "preview": "music/preview/SEQ_GS_R_15_03.mp3",
-  "preview_seconds": 40.0
+  "preview_seconds": 40.0,
+  "who": "Routes 16, 18, 19 and 20 (the Route 3 tune)."
  },
  {
   "seq": 1057,
@@ -1485,12 +1538,13 @@
   ],
   "midi": "music/midi/SEQ_GS_R_16_03.mid",
   "preview": "music/preview/SEQ_GS_R_16_03.mp3",
-  "preview_seconds": 40.0
+  "preview_seconds": 40.0,
+  "who": "Route 3 and the east of Route 2."
  },
  {
   "seq": 1058,
   "name": "SEQ_GS_R_17_03",
-  "title": "Route 3",
+  "title": "Route 21",
   "group": "Routes",
   "bank": "BGM_FIELD17",
   "seconds": 40.6,
@@ -1513,7 +1567,8 @@
   ],
   "midi": "music/midi/SEQ_GS_R_17_03.mid",
   "preview": "music/preview/SEQ_GS_R_17_03.mp3",
-  "preview_seconds": 40.0
+  "preview_seconds": 40.0,
+  "who": "Route 21 and part of Route 20 (the Route 3 tune)."
  },
  {
   "seq": 1059,
@@ -1544,12 +1599,13 @@
   ],
   "midi": "music/midi/SEQ_GS_R_10_11.mid",
   "preview": "music/preview/SEQ_GS_R_10_11.mp3",
-  "preview_seconds": 40.0
+  "preview_seconds": 40.0,
+  "who": "Route 11."
  },
  {
   "seq": 1060,
   "name": "SEQ_GS_R_13_11",
-  "title": "Route 11",
+  "title": "Routes 12 to 15",
   "group": "Routes",
   "bank": "BGM_FIELD13",
   "seconds": 39.4,
@@ -1575,12 +1631,13 @@
   ],
   "midi": "music/midi/SEQ_GS_R_13_11.mid",
   "preview": "music/preview/SEQ_GS_R_13_11.mp3",
-  "preview_seconds": 40.0
+  "preview_seconds": 40.0,
+  "who": "Routes 12, 13, 14 and 15 (the Route 11 tune)."
  },
  {
   "seq": 1061,
   "name": "SEQ_GS_R_12_24",
-  "title": "Route 24",
+  "title": "Routes 24 and 25",
   "group": "Routes",
   "bank": "BGM_FIELD12",
   "seconds": 34.0,
@@ -1605,12 +1662,13 @@
   ],
   "midi": "music/midi/SEQ_GS_R_12_24.mid",
   "preview": "music/preview/SEQ_GS_R_12_24.mp3",
-  "preview_seconds": 40.0
+  "preview_seconds": 40.0,
+  "who": "Routes 24 and 25."
  },
  {
   "seq": 1062,
   "name": "SEQ_GS_R_1_26",
-  "title": "Route 26",
+  "title": "Routes 26 and 27",
   "group": "Routes",
   "bank": "BGM_FIELD1",
   "seconds": 34.7,
@@ -1630,12 +1688,13 @@
   ],
   "midi": "music/midi/SEQ_GS_R_1_26.mid",
   "preview": "music/preview/SEQ_GS_R_1_26.mp3",
-  "preview_seconds": 40.0
+  "preview_seconds": 40.0,
+  "who": "Routes 26 and 27 and the Victory Road gate. Also scenes at the Indigo Conference."
  },
  {
   "seq": 1063,
   "name": "SEQ_GS_POKESEN",
-  "title": "Pokemon Center",
+  "title": "Pokémon Center",
   "group": "Everyday",
   "bank": "BGM_FIELD1",
   "seconds": 33.7,
@@ -1653,12 +1712,13 @@
   ],
   "midi": "music/midi/SEQ_GS_POKESEN.mid",
   "preview": "music/preview/SEQ_GS_POKESEN.mp3",
-  "preview_seconds": 40.0
+  "preview_seconds": 40.0,
+  "who": "Every Pokémon Center."
  },
  {
   "seq": 1064,
   "name": "SEQ_GS_FS",
-  "title": "Poke Mart",
+  "title": "Poké Mart",
   "group": "Everyday",
   "bank": "BGM_FIELD1",
   "seconds": 52.4,
@@ -1678,7 +1738,8 @@
   ],
   "midi": "music/midi/SEQ_GS_FS.mid",
   "preview": "music/preview/SEQ_GS_FS.mp3",
-  "preview_seconds": 40.0
+  "preview_seconds": 40.0,
+  "who": "Every Poké Mart and department store."
  },
  {
   "seq": 1065,
@@ -1704,13 +1765,14 @@
   ],
   "midi": "music/midi/SEQ_GS_GYM.mid",
   "preview": "music/preview/SEQ_GS_GYM.mp3",
-  "preview_seconds": 40.0
+  "preview_seconds": 40.0,
+  "who": "Inside every gym."
  },
  {
   "seq": 1066,
   "name": "SEQ_GS_UTSUGI_RABO",
   "title": "Prof. Elm's Lab",
-  "group": "Other",
+  "group": "Towns and cities",
   "bank": "BGM_FIELD1",
   "seconds": 39.2,
   "loop_from": 6.2,
@@ -1732,13 +1794,14 @@
   ],
   "midi": "music/midi/SEQ_GS_UTSUGI_RABO.mid",
   "preview": "music/preview/SEQ_GS_UTSUGI_RABO.mp3",
-  "preview_seconds": 40.0
+  "preview_seconds": 40.0,
+  "who": "Prof. Elm's lab in New Bark Town."
  },
  {
   "seq": 1067,
   "name": "SEQ_GS_OHKIDO",
-  "title": "Prof. Oak",
-  "group": "Other",
+  "title": "Prof. Oak's theme",
+  "group": "Story events",
   "bank": "BASIC",
   "seconds": 47.8,
   "loop_from": 9.2,
@@ -1757,7 +1820,8 @@
   ],
   "midi": "music/midi/SEQ_GS_OHKIDO.mid",
   "preview": "music/preview/SEQ_GS_OHKIDO.mp3",
-  "preview_seconds": 40.0
+  "preview_seconds": 40.0,
+  "who": "Prof. Oak's scenes in his lab in Pallet Town."
  },
  {
   "seq": 1068,
@@ -1780,7 +1844,8 @@
   ],
   "midi": "music/midi/SEQ_GS_KABURENJOU.mid",
   "preview": "music/preview/SEQ_GS_KABURENJOU.mp3",
-  "preview_seconds": 40.0
+  "preview_seconds": 40.0,
+  "who": "The Dance Theater in Ecruteak City. Also scenes in Ilex Forest and the Azalea gatehouse."
  },
  {
   "seq": 1069,
@@ -1805,13 +1870,14 @@
   ],
   "midi": "music/midi/SEQ_GS_GAME.mid",
   "preview": "music/preview/SEQ_GS_GAME.mp3",
-  "preview_seconds": 40.0
+  "preview_seconds": 40.0,
+  "who": "The Game Corners in Goldenrod and Celadon."
  },
  {
   "seq": 1070,
   "name": "SEQ_GS_BATTLETOWER",
-  "title": "Battle Tower",
-  "group": "Other",
+  "title": "Battle Frontier",
+  "group": "Battle Frontier",
   "bank": "BGM_FIELD1",
   "seconds": 72.0,
   "loop_from": 0.0,
@@ -1830,13 +1896,14 @@
   ],
   "midi": "music/midi/SEQ_GS_BATTLETOWER.mid",
   "preview": "music/preview/SEQ_GS_BATTLETOWER.mp3",
-  "preview_seconds": 40.0
+  "preview_seconds": 40.0,
+  "who": "The Battle Frontier outside, Frontier Access, the Fight Area and the Battle Park."
  },
  {
   "seq": 1071,
   "name": "SEQ_GS_BATTLETOWER2",
-  "title": "Battle Tower 2",
-  "group": "Other",
+  "title": "Battle Tower",
+  "group": "Battle Frontier",
   "bank": "BGM_FIELD1",
   "seconds": 32.4,
   "loop_from": 1.9,
@@ -1855,7 +1922,8 @@
   ],
   "midi": "music/midi/SEQ_GS_BATTLETOWER2.mid",
   "preview": "music/preview/SEQ_GS_BATTLETOWER2.mp3",
-  "preview_seconds": 40.0
+  "preview_seconds": 40.0,
+  "who": "Inside the Battle Tower."
  },
  {
   "seq": 1072,
@@ -1882,12 +1950,13 @@
   ],
   "midi": "music/midi/SEQ_GS_TO_MADATSUBOMI1.mid",
   "preview": "music/preview/SEQ_GS_TO_MADATSUBOMI1.mp3",
-  "preview_seconds": 40.0
+  "preview_seconds": 40.0,
+  "who": "Sprout Tower."
  },
  {
   "seq": 1073,
   "name": "SEQ_GS_D_CHIKATSUURO",
-  "title": "Underground",
+  "title": "Caves and forests",
   "group": "Caves and towers",
   "bank": "BGM_DUNGEON1",
   "seconds": 63.8,
@@ -1908,7 +1977,8 @@
   ],
   "midi": "music/midi/SEQ_GS_D_CHIKATSUURO.mid",
   "preview": "music/preview/SEQ_GS_D_CHIKATSUURO.mp3",
-  "preview_seconds": 40.0
+  "preview_seconds": 40.0,
+  "who": "Union Cave, Mt. Moon, Slowpoke Well, Ilex Forest, Mt. Mortar, the Whirl Islands, Tohjo Falls, the Ruins of Alph’s rooms, the Goldenrod Tunnel’s lower floor, Koga’s forest preserve at night, the Forest of Time, the Island Forest and Reversal Cave."
  },
  {
   "seq": 1074,
@@ -1932,7 +2002,8 @@
   ],
   "midi": "music/midi/SEQ_GS_D_UNKNOWN_ISEKI.mid",
   "preview": "music/preview/SEQ_GS_D_UNKNOWN_ISEKI.mp3",
-  "preview_seconds": 40.0
+  "preview_seconds": 40.0,
+  "who": "Outside the Ruins of Alph, and its underground hall."
  },
  {
   "seq": 1075,
@@ -1958,7 +2029,8 @@
   ],
   "midi": "music/midi/SEQ_GS_D_KOUEN.mid",
   "preview": "music/preview/SEQ_GS_D_KOUEN.mp3",
-  "preview_seconds": 40.0
+  "preview_seconds": 40.0,
+  "who": "The National Park."
  },
  {
   "seq": 1076,
@@ -1982,7 +2054,8 @@
   ],
   "midi": "music/midi/SEQ_GS_TO_YAKETA.mid",
   "preview": "music/preview/SEQ_GS_TO_YAKETA.mp3",
-  "preview_seconds": 40.0
+  "preview_seconds": 40.0,
+  "who": "The Burned Tower."
  },
  {
   "seq": 1077,
@@ -2010,12 +2083,13 @@
   ],
   "midi": "music/midi/SEQ_GS_TO_SUZU.mid",
   "preview": "music/preview/SEQ_GS_TO_SUZU.mp3",
-  "preview_seconds": 40.0
+  "preview_seconds": 40.0,
+  "who": "The Bell Tower."
  },
  {
   "seq": 1078,
   "name": "SEQ_GS_TO_TOUDAI",
-  "title": "Lighthouse",
+  "title": "Lighthouse and Mt. Silver",
   "group": "Caves and towers",
   "bank": "BGM_DUNGEON6",
   "seconds": 36.1,
@@ -2046,12 +2120,13 @@
   ],
   "midi": "music/midi/SEQ_GS_TO_TOUDAI.mid",
   "preview": "music/preview/SEQ_GS_TO_TOUDAI.mp3",
-  "preview_seconds": 40.0
+  "preview_seconds": 40.0,
+  "who": "The Olivine Lighthouse, Mt. Silver’s cave and its mountainside."
  },
  {
   "seq": 1079,
   "name": "SEQ_GS_D_AJITO",
-  "title": "Rocket Hideout",
+  "title": "Team Rocket hideout",
   "group": "Caves and towers",
   "bank": "BGM_DUNGEON9",
   "seconds": 47.7,
@@ -2070,7 +2145,8 @@
   ],
   "midi": "music/midi/SEQ_GS_D_AJITO.mid",
   "preview": "music/preview/SEQ_GS_D_AJITO.mp3",
-  "preview_seconds": 40.0
+  "preview_seconds": 40.0,
+  "who": "The Team Rocket HQ, the Boot Camp Ruins and a few Rocket rooms. Also many Rocket scenes: Mt. Moon Square, the Pokémon Tower, Routes 39, 46 and 47, and Viridian Gym."
  },
  {
   "seq": 1080,
@@ -2100,7 +2176,8 @@
   ],
   "midi": "music/midi/SEQ_GS_D_KOORINONUKE.mid",
   "preview": "music/preview/SEQ_GS_D_KOORINONUKE.mp3",
-  "preview_seconds": 40.0
+  "preview_seconds": 40.0,
+  "who": "Ice Path, Dark Cave and the Seafoam Islands."
  },
  {
   "seq": 1081,
@@ -2128,7 +2205,8 @@
   ],
   "midi": "music/midi/SEQ_GS_RYUUNOANA.mid",
   "preview": "music/preview/SEQ_GS_RYUUNOANA.mp3",
-  "preview_seconds": 40.0
+  "preview_seconds": 40.0,
+  "who": "The Dragon’s Den."
  },
  {
   "seq": 1082,
@@ -2159,7 +2237,8 @@
   ],
   "midi": "music/midi/SEQ_GS_D_IWAYAMA.mid",
   "preview": "music/preview/SEQ_GS_D_IWAYAMA.mp3",
-  "preview_seconds": 40.0
+  "preview_seconds": 40.0,
+  "who": "Rock Tunnel, Diglett’s Cave, Cerulean Cave, the Underground Path, Island Cave and the Ritual Shrine."
  },
  {
   "seq": 1083,
@@ -2188,7 +2267,8 @@
   ],
   "midi": "music/midi/SEQ_GS_D_TOKIWANOMORI3.mid",
   "preview": "music/preview/SEQ_GS_D_TOKIWANOMORI3.mp3",
-  "preview_seconds": 40.0
+  "preview_seconds": 40.0,
+  "who": "Viridian Forest."
  },
  {
   "seq": 1084,
@@ -2213,13 +2293,14 @@
   ],
   "midi": "music/midi/SEQ_GS_D_CHAMPROAD.mid",
   "preview": "music/preview/SEQ_GS_D_CHAMPROAD.mp3",
-  "preview_seconds": 40.0
+  "preview_seconds": 40.0,
+  "who": "Inside Victory Road."
  },
  {
   "seq": 1085,
   "name": "SEQ_GS_CHAMPROAD",
-  "title": "Victory Road (gate)",
-  "group": "Caves and towers",
+  "title": "Indigo Plateau",
+  "group": "Towns and cities",
   "bank": "BGM_FIELD9",
   "seconds": 46.7,
   "loop_from": 13.1,
@@ -2240,12 +2321,13 @@
   ],
   "midi": "music/midi/SEQ_GS_CHAMPROAD.mid",
   "preview": "music/preview/SEQ_GS_CHAMPROAD.mp3",
-  "preview_seconds": 40.0
+  "preview_seconds": 40.0,
+  "who": "Route 28, the Indigo Plateau, the Pokémon League (the Elite Four rooms too) and Mt. Silver."
  },
  {
   "seq": 1086,
   "name": "SEQ_GS_E_TSURETEKE1",
-  "title": "Follow me 1",
+  "title": "Follow me",
   "group": "Story events",
   "bank": "BASIC",
   "seconds": 15.7,
@@ -2261,7 +2343,8 @@
   ],
   "midi": "music/midi/SEQ_GS_E_TSURETEKE1.mid",
   "preview": "music/preview/SEQ_GS_E_TSURETEKE1.mp3",
-  "preview_seconds": 40.0
+  "preview_seconds": 40.0,
+  "who": "When someone leads you somewhere: scenes in your house in Pallet Town and at the Pokéathlon Dome."
  },
  {
   "seq": 1087,
@@ -2286,7 +2369,8 @@
   ],
   "midi": "music/midi/SEQ_GS_E_TSURETEKE2.mid",
   "preview": "music/preview/SEQ_GS_E_TSURETEKE2.mp3",
-  "preview_seconds": 40.0
+  "preview_seconds": 40.0,
+  "who": "When someone leads you through Cherrygrove City."
  },
  {
   "seq": 1088,
@@ -2309,7 +2393,8 @@
   ],
   "midi": "music/midi/SEQ_GS_E_RIVAL1.mid",
   "preview": "music/preview/SEQ_GS_E_RIVAL1.mp3",
-  "preview_seconds": 40.0
+  "preview_seconds": 40.0,
+  "who": "Walk-up music, not battle music: it plays when a rival walks up to you, before the battle or talk. About 50 scenes, the first in Oak’s lab."
  },
  {
   "seq": 1089,
@@ -2331,12 +2416,13 @@
   ],
   "midi": "music/midi/SEQ_GS_E_RIVAL2.mid",
   "preview": "music/preview/SEQ_GS_E_RIVAL2.mp3",
-  "preview_seconds": 40.0
+  "preview_seconds": 40.0,
+  "who": "The same kind of walk-up music for a few later meetings: Cherrygrove City, Route 22, Pewter City, Cerulean City, Victory Road and the Pokémon League."
  },
  {
   "seq": 1090,
   "name": "SEQ_GS_TAIKAIMAE",
-  "title": "Before the contest",
+  "title": "Bug-Catching Contest day",
   "group": "Other",
   "bank": "BGM_FIELD5",
   "seconds": 7.2,
@@ -2355,12 +2441,13 @@
   ],
   "midi": "music/midi/SEQ_GS_TAIKAIMAE.mid",
   "preview": "music/preview/SEQ_GS_TAIKAIMAE.mp3",
-  "preview_seconds": 40.0
+  "preview_seconds": 40.0,
+  "who": "The gatehouses to the National Park on contest days."
  },
  {
   "seq": 1091,
   "name": "SEQ_GS_TAIKAIMAE_D5",
-  "title": "Before the contest 2",
+  "title": "Bug-Catching Contest day 2",
   "group": "Other",
   "bank": "BGM_DUNGEON5",
   "seconds": 7.2,
@@ -2379,7 +2466,8 @@
   ],
   "midi": "music/midi/SEQ_GS_TAIKAIMAE_D5.mid",
   "preview": "music/preview/SEQ_GS_TAIKAIMAE_D5.mp3",
-  "preview_seconds": 40.0
+  "preview_seconds": 40.0,
+  "who": "The National Park on contest days, before you sign up."
  },
  {
   "seq": 1092,
@@ -2403,13 +2491,14 @@
   ],
   "midi": "music/midi/SEQ_GS_TAIKAI.mid",
   "preview": "music/preview/SEQ_GS_TAIKAI.mp3",
-  "preview_seconds": 40.0
+  "preview_seconds": 40.0,
+  "who": "During the Bug-Catching Contest."
  },
  {
   "seq": 1093,
   "name": "SEQ_GS_KAIDENPA",
-  "title": "Rocket radio signal",
-  "group": "Story events",
+  "title": "Radio: strange signal",
+  "group": "Radio",
   "bank": "BASIC",
   "seconds": 4.0,
   "loop_from": 0.0,
@@ -2422,13 +2511,14 @@
   ],
   "midi": "music/midi/SEQ_GS_KAIDENPA.mid",
   "preview": "music/preview/SEQ_GS_KAIDENPA.mp3",
-  "preview_seconds": 40.0
+  "preview_seconds": 40.0,
+  "who": "The strange signal on the Pokégear radio near Mahogany Town."
  },
  {
   "seq": 1094,
   "name": "SEQ_GS_SENKYO",
-  "title": "Ruins / Sinjoh",
-  "group": "Other",
+  "title": "Team Rocket takeover",
+  "group": "Story events",
   "bank": "BGM_FIELD4",
   "seconds": 37.7,
   "loop_from": 0.2,
@@ -2444,7 +2534,8 @@
   ],
   "midi": "music/midi/SEQ_GS_SENKYO.mid",
   "preview": "music/preview/SEQ_GS_SENKYO.mp3",
-  "preview_seconds": 40.0
+  "preview_seconds": 40.0,
+  "who": "The Radio Tower while Team Rocket holds it, and the TV scene in your house in Pallet Town. Also a scene at Tohjo Falls."
  },
  {
   "seq": 1095,
@@ -2467,12 +2558,13 @@
   ],
   "midi": "music/midi/SEQ_GS_E_LINEAR.mid",
   "preview": "music/preview/SEQ_GS_E_LINEAR.mp3",
-  "preview_seconds": 9.4
+  "preview_seconds": 9.4,
+  "who": "No map or scene plays it."
  },
  {
   "seq": 1096,
   "name": "SEQ_GS_KOUSOKUSEN",
-  "title": "S.S. Aqua",
+  "title": "S.S. Anne",
   "group": "Other",
   "bank": "BGM_DUNGEON8",
   "seconds": 57.8,
@@ -2495,12 +2587,13 @@
   ],
   "midi": "music/midi/SEQ_GS_KOUSOKUSEN.mid",
   "preview": "music/preview/SEQ_GS_KOUSOKUSEN.mp3",
-  "preview_seconds": 40.0
+  "preview_seconds": 40.0,
+  "who": "On board the S.S. Anne."
  },
  {
   "seq": 1097,
   "name": "SEQ_GS_OTSUKIMI_EVENT",
-  "title": "Mt. Moon Square",
+  "title": "Clefairy dance",
   "group": "Story events",
   "bank": "BGM_FIELD1",
   "seconds": 11.6,
@@ -2514,7 +2607,8 @@
   ],
   "midi": "music/midi/SEQ_GS_OTSUKIMI_EVENT.mid",
   "preview": "music/preview/SEQ_GS_OTSUKIMI_EVENT.mp3",
-  "preview_seconds": 40.0
+  "preview_seconds": 40.0,
+  "who": "Mt. Moon Square on the night the Clefairy dance."
  },
  {
   "seq": 1098,
@@ -2536,12 +2630,13 @@
   ],
   "midi": "music/midi/SEQ_GS_RADIO_JINGLE.mid",
   "preview": "music/preview/SEQ_GS_RADIO_JINGLE.mp3",
-  "preview_seconds": 8.5
+  "preview_seconds": 8.5,
+  "who": "The Pokégear radio, between shows."
  },
  {
   "seq": 1099,
   "name": "SEQ_GS_RADIO_KOMORIUTA",
-  "title": "Radio lullaby",
+  "title": "Radio: Pokémon Lullaby",
   "group": "Radio",
   "bank": "BASIC",
   "seconds": 32.4,
@@ -2554,12 +2649,13 @@
   ],
   "midi": "music/midi/SEQ_GS_RADIO_KOMORIUTA.mid",
   "preview": "music/preview/SEQ_GS_RADIO_KOMORIUTA.mp3",
-  "preview_seconds": 40.0
+  "preview_seconds": 40.0,
+  "who": "The Pokémon Music channel on the Pokégear radio. Also Jigglypuff’s song in a scene at Mt. Moon Square."
  },
  {
   "seq": 1100,
   "name": "SEQ_GS_RADIO_MARCH",
-  "title": "Pokemon March",
+  "title": "Radio: Pokémon March",
   "group": "Radio",
   "bank": "BASIC",
   "seconds": 23.5,
@@ -2578,12 +2674,13 @@
   ],
   "midi": "music/midi/SEQ_GS_RADIO_MARCH.mid",
   "preview": "music/preview/SEQ_GS_RADIO_MARCH.mp3",
-  "preview_seconds": 40.0
+  "preview_seconds": 40.0,
+  "who": "The Pokémon Music channel on the Pokégear radio."
  },
  {
   "seq": 1101,
   "name": "SEQ_GS_RADIO_UNKNOWN",
-  "title": "Unown radio",
+  "title": "Radio: Unown signal",
   "group": "Radio",
   "bank": "BASIC",
   "seconds": 18.0,
@@ -2597,12 +2694,13 @@
   ],
   "midi": "music/midi/SEQ_GS_RADIO_UNKNOWN.mid",
   "preview": "music/preview/SEQ_GS_RADIO_UNKNOWN.mp3",
-  "preview_seconds": 40.0
+  "preview_seconds": 40.0,
+  "who": "The Pokégear radio at the Ruins of Alph."
  },
  {
   "seq": 1102,
   "name": "SEQ_GS_HUE",
-  "title": "Poke Flute",
+  "title": "Poké Flute",
   "group": "Everyday",
   "bank": "BASIC",
   "seconds": 31.7,
@@ -2616,13 +2714,14 @@
   ],
   "midi": "music/midi/SEQ_GS_HUE.mid",
   "preview": "music/preview/SEQ_GS_HUE.mp3",
-  "preview_seconds": 40.0
+  "preview_seconds": 40.0,
+  "who": "The Poké Flute channel on the radio, and waking the Snorlax on Route 12."
  },
  {
   "seq": 1103,
   "name": "SEQ_GS_OHKIDO_RABO",
-  "title": "Prof. Oak's Lab",
-  "group": "Other",
+  "title": "Radio: Prof. Oak's Pokémon Talk",
+  "group": "Radio",
   "bank": "BASIC",
   "seconds": 41.0,
   "loop_from": 8.2,
@@ -2642,13 +2741,14 @@
   ],
   "midi": "music/midi/SEQ_GS_OHKIDO_RABO.mid",
   "preview": "music/preview/SEQ_GS_OHKIDO_RABO.mp3",
-  "preview_seconds": 40.0
+  "preview_seconds": 40.0,
+  "who": "Prof. Oak's talk show on the Pokégear radio. Also a scene on Route 22."
  },
  {
   "seq": 1104,
   "name": "SEQ_GS_AIKOTOBA",
-  "title": "Password",
-  "group": "Story events",
+  "title": "Radio: Buena's Password",
+  "group": "Radio",
   "bank": "BASIC",
   "seconds": 47.3,
   "loop_from": 6.8,
@@ -2667,12 +2767,13 @@
   ],
   "midi": "music/midi/SEQ_GS_AIKOTOBA.mid",
   "preview": "music/preview/SEQ_GS_AIKOTOBA.mp3",
-  "preview_seconds": 40.0
+  "preview_seconds": 40.0,
+  "who": "Buena's Password show on the Pokégear radio."
  },
  {
   "seq": 1105,
   "name": "SEQ_GS_E_MINAKI",
-  "title": "Eusine",
+  "title": "Eusine's theme",
   "group": "Story events",
   "bank": "BASIC",
   "seconds": 27.3,
@@ -2694,12 +2795,13 @@
   ],
   "midi": "music/midi/SEQ_GS_E_MINAKI.mid",
   "preview": "music/preview/SEQ_GS_E_MINAKI.mp3",
-  "preview_seconds": 40.0
+  "preview_seconds": 40.0,
+  "who": "Scenes with this character: Ice Path, Route 27, Cherrygrove City and Cianwood City."
  },
  {
   "seq": 1106,
   "name": "SEQ_GS_IBUKI",
-  "title": "Clair",
+  "title": "Clair's theme",
   "group": "Story events",
   "bank": "BASIC",
   "seconds": 17.1,
@@ -2718,12 +2820,13 @@
   ],
   "midi": "music/midi/SEQ_GS_IBUKI.mid",
   "preview": "music/preview/SEQ_GS_IBUKI.mp3",
-  "preview_seconds": 40.0
+  "preview_seconds": 40.0,
+  "who": "A scene at the Dragon’s Den shrine."
  },
  {
   "seq": 1107,
   "name": "SEQ_GS_EYE_J_SHOUJO",
-  "title": "Trainer spotted (girl)",
+  "title": "Trainer spotted (Beauty)",
   "group": "Trainer encounters",
   "bank": "BASIC",
   "seconds": 16.1,
@@ -2742,12 +2845,13 @@
   ],
   "midi": "music/midi/SEQ_GS_EYE_J_SHOUJO.mid",
   "preview": "music/preview/SEQ_GS_EYE_J_SHOUJO.mp3",
-  "preview_seconds": 40.0
+  "preview_seconds": 40.0,
+  "who": "When these trainers spot you: Beauties, Ace Trainers♀, Pokéfans♀, Swimmers♀, Skiers, Young Couples and One-Ball Men."
  },
  {
   "seq": 1108,
   "name": "SEQ_GS_EYE_J_SHOUNEN",
-  "title": "Trainer spotted (boy)",
+  "title": "Trainer spotted (Youngster)",
   "group": "Trainer encounters",
   "bank": "BASIC",
   "seconds": 15.4,
@@ -2767,12 +2871,13 @@
   ],
   "midi": "music/midi/SEQ_GS_EYE_J_SHOUNEN.mid",
   "preview": "music/preview/SEQ_GS_EYE_J_SHOUNEN.mp3",
-  "preview_seconds": 40.0
+  "preview_seconds": 40.0,
+  "who": "When these trainers spot you: Youngsters, Campers, Bug Catchers, Psychics, School Kids and Rocket Elites, and every class that has no encounter music of its own."
  },
  {
   "seq": 1109,
   "name": "SEQ_GS_EYE_J_AYASHII",
-  "title": "Trainer spotted (suspicious)",
+  "title": "Trainer spotted (Super Nerd)",
   "group": "Trainer encounters",
   "bank": "BASIC",
   "seconds": 24.1,
@@ -2793,7 +2898,8 @@
   ],
   "midi": "music/midi/SEQ_GS_EYE_J_AYASHII.mid",
   "preview": "music/preview/SEQ_GS_EYE_J_AYASHII.mp3",
-  "preview_seconds": 40.0
+  "preview_seconds": 40.0,
+  "who": "When these trainers spot you: Super Nerds, Magicians, Shady Guys and one Ace Trainer class. Scientists too, in one case."
  },
  {
   "seq": 1110,
@@ -2815,7 +2921,8 @@
   ],
   "midi": "music/midi/SEQ_GS_EYE_BOUZU.mid",
   "preview": "music/preview/SEQ_GS_EYE_BOUZU.mp3",
-  "preview_seconds": 40.0
+  "preview_seconds": 40.0,
+  "who": "When Sages and Mediums spot you."
  },
  {
   "seq": 1111,
@@ -2839,12 +2946,13 @@
   ],
   "midi": "music/midi/SEQ_GS_EYE_MAIKO.mid",
   "preview": "music/preview/SEQ_GS_EYE_MAIKO.mp3",
-  "preview_seconds": 40.0
+  "preview_seconds": 40.0,
+  "who": "When a Kimono Girl spots you."
  },
  {
   "seq": 1112,
   "name": "SEQ_GS_EYE_ROCKET",
-  "title": "Trainer spotted (Rocket)",
+  "title": "Trainer spotted (Team Rocket)",
   "group": "Trainer encounters",
   "bank": "BASIC",
   "seconds": 13.7,
@@ -2861,12 +2969,13 @@
   ],
   "midi": "music/midi/SEQ_GS_EYE_ROCKET.mid",
   "preview": "music/preview/SEQ_GS_EYE_ROCKET.mp3",
-  "preview_seconds": 40.0
+  "preview_seconds": 40.0,
+  "who": "When Team Rocket spots you: grunts, Scientists and the executives. Also Cerulean Gym and Route 24 while Team Rocket is there."
  },
  {
   "seq": 1113,
   "name": "SEQ_GS_EYE_K_SHOUJO",
-  "title": "Trainer spotted, Kanto (girl)",
+  "title": "Trainer spotted (Lass)",
   "group": "Trainer encounters",
   "bank": "BASIC",
   "seconds": 15.0,
@@ -2885,12 +2994,13 @@
   ],
   "midi": "music/midi/SEQ_GS_EYE_K_SHOUJO.mid",
   "preview": "music/preview/SEQ_GS_EYE_K_SHOUJO.mp3",
-  "preview_seconds": 40.0
+  "preview_seconds": 40.0,
+  "who": "When Lasses, Picnickers and Twins spot you."
  },
  {
   "seq": 1114,
   "name": "SEQ_GS_EYE_K_SHOUNEN",
-  "title": "Trainer spotted, Kanto (boy)",
+  "title": "Trainer spotted (Officer)",
   "group": "Trainer encounters",
   "bank": "BASIC",
   "seconds": 14.5,
@@ -2911,12 +3021,13 @@
   ],
   "midi": "music/midi/SEQ_GS_EYE_K_SHOUNEN.mid",
   "preview": "music/preview/SEQ_GS_EYE_K_SHOUNEN.mp3",
-  "preview_seconds": 40.0
+  "preview_seconds": 40.0,
+  "who": "When Officers and Double Teams spot you."
  },
  {
   "seq": 1115,
   "name": "SEQ_GS_EYE_K_AYASHII",
-  "title": "Trainer spotted, Kanto (suspicious)",
+  "title": "Trainer spotted (Hiker)",
   "group": "Trainer encounters",
   "bank": "BASIC",
   "seconds": 21.9,
@@ -2932,7 +3043,8 @@
   ],
   "midi": "music/midi/SEQ_GS_EYE_K_AYASHII.mid",
   "preview": "music/preview/SEQ_GS_EYE_K_AYASHII.mp3",
-  "preview_seconds": 40.0
+  "preview_seconds": 40.0,
+  "who": "When these trainers spot you: Hikers, Fishermen, Black Belts, Gentlemen, Sailors, Guitarists, Firebreathers, Bikers, Pokéfans♂, Ace Trainers♂ and Swimmers♂."
  },
  {
   "seq": 1116,
@@ -2962,8 +3074,7 @@
   "midi": "music/midi/SEQ_GS_VS_NORAPOKE.mid",
   "preview": "music/preview/SEQ_GS_VS_NORAPOKE.mp3",
   "preview_seconds": 40.0,
-  "who": "Wild Pokémon (Kanto: the Kanto version).",
-  "who_nospoil": "Wild Pokémon (Kanto: the Kanto version)."
+  "who": "Wild Pokémon (Kanto: the Kanto version)."
  },
  {
   "seq": 1117,
@@ -3003,8 +3114,7 @@
   "midi": "music/midi/SEQ_GS_VS_TRAINER.mid",
   "preview": "music/preview/SEQ_GS_VS_TRAINER.mp3",
   "preview_seconds": 40.0,
-  "who": "Almost every trainer (also Red, Green, Gold, Crystal, Steven, Cynthia, Goh, Norman, Janine, Archie, Maxie, Cyrus, Karen, Will, the Kimono Girls), Blue as your partner, and every double or multi battle, even gym leaders.",
-  "who_nospoil": "Almost every trainer, and every double or multi battle, even gym leaders."
+  "who": "Almost every trainer, and every double or multi battle, even gym leaders."
  },
  {
   "seq": 1118,
@@ -3031,8 +3141,7 @@
   "midi": "music/midi/SEQ_GS_VS_GYMREADER.mid",
   "preview": "music/preview/SEQ_GS_VS_GYMREADER.mp3",
   "preview_seconds": 40.0,
-  "who": "The Johto gym leaders and the Elite Four (Lorelei, Lance, Agatha, Bruno).",
-  "who_nospoil": "The Johto gym leaders and the Elite Four."
+  "who": "The Johto gym leaders and the Elite Four."
  },
  {
   "seq": 1119,
@@ -3067,8 +3176,7 @@
   "midi": "music/midi/SEQ_GS_VS_RIVAL.mid",
   "preview": "music/preview/SEQ_GS_VS_RIVAL.mp3",
   "preview_seconds": 40.0,
-  "who": "Silver only. The main rival Blue never gets it.",
-  "who_nospoil": "One rival only, not the main one."
+  "who": "One rival only, not the main one."
  },
  {
   "seq": 1120,
@@ -3093,8 +3201,7 @@
   "midi": "music/midi/SEQ_GS_VS_ROCKET.mid",
   "preview": "music/preview/SEQ_GS_VS_ROCKET.mp3",
   "preview_seconds": 40.0,
-  "who": "Team Rocket: grunts, Archer, Ariana, Proton, Petrel and Giovanni as Rocket Boss.",
-  "who_nospoil": "Team Rocket and its leaders."
+  "who": "Team Rocket and its leaders."
  },
  {
   "seq": 1121,
@@ -3124,8 +3231,7 @@
   "midi": "music/midi/SEQ_GS_VS_SUICUNE.mid",
   "preview": "music/preview/SEQ_GS_VS_SUICUNE.mp3",
   "preview_seconds": 40.0,
-  "who": "Suicune.",
-  "who_nospoil": "Suicune."
+  "who": "Suicune."
  },
  {
   "seq": 1122,
@@ -3153,8 +3259,7 @@
   "midi": "music/midi/SEQ_GS_VS_ENTEI.mid",
   "preview": "music/preview/SEQ_GS_VS_ENTEI.mp3",
   "preview_seconds": 40.0,
-  "who": "Entei.",
-  "who_nospoil": "Entei."
+  "who": "Entei."
  },
  {
   "seq": 1123,
@@ -3182,8 +3287,7 @@
   "midi": "music/midi/SEQ_GS_VS_RAIKOU.mid",
   "preview": "music/preview/SEQ_GS_VS_RAIKOU.mp3",
   "preview_seconds": 40.0,
-  "who": "Raikou.",
-  "who_nospoil": "Raikou."
+  "who": "Raikou."
  },
  {
   "seq": 1124,
@@ -3213,8 +3317,7 @@
   "midi": "music/midi/SEQ_GS_VS_CHAMP.mid",
   "preview": "music/preview/SEQ_GS_VS_CHAMP.mp3",
   "preview_seconds": 40.0,
-  "who": "Giovanni (Hall of Fame, Victory Road, Mt. Silver) and Gold at the Mt. Silver summit. Not the League champion.",
-  "who_nospoil": "A few late-game fights (Mt. Silver and others). Not the League champion."
+  "who": "A few late-game fights (Mt. Silver and others). Not the League champion."
  },
  {
   "seq": 1125,
@@ -3242,8 +3345,7 @@
   "midi": "music/midi/SEQ_GS_VS_NORAPOKE_KANTO.mid",
   "preview": "music/preview/SEQ_GS_VS_NORAPOKE_KANTO.mp3",
   "preview_seconds": 40.0,
-  "who": "Wild Pokémon in Kanto after a flag, and Mewtwo, Latios and Latias.",
-  "who_nospoil": "Wild Pokémon in Kanto after a flag, and a few legendaries."
+  "who": "Wild Pokémon in Kanto after a flag, and a few legendaries."
  },
  {
   "seq": 1126,
@@ -3277,8 +3379,7 @@
   "midi": "music/midi/SEQ_GS_VS_TRAINER_KANTO.mid",
   "preview": "music/preview/SEQ_GS_VS_TRAINER_KANTO.mp3",
   "preview_seconds": 40.0,
-  "who": "The Kanto version of the trainer battle.",
-  "who_nospoil": "The Kanto version of the trainer battle."
+  "who": "The Kanto version of the trainer battle."
  },
  {
   "seq": 1127,
@@ -3324,13 +3425,12 @@
   "midi": "music/midi/SEQ_GS_VS_GYMREADER_KANTO.mid",
   "preview": "music/preview/SEQ_GS_VS_GYMREADER_KANTO.mp3",
   "preview_seconds": 40.0,
-  "who": "The Kanto gym leaders, Misty, and Blue in all his own battles: his rival battles and the Champion’s room.",
-  "who_nospoil": "The Kanto gym leaders and the main rival in all his own battles."
+  "who": "The Kanto gym leaders and the main rival in all his own battles."
  },
  {
   "seq": 1128,
   "name": "SEQ_GS_WIN1",
-  "title": "Victory (trainer)",
+  "title": "Victory over a trainer",
   "group": "Battles",
   "bank": "BASIC",
   "seconds": 19.5,
@@ -3348,12 +3448,13 @@
   ],
   "midi": "music/midi/SEQ_GS_WIN1.mid",
   "preview": "music/preview/SEQ_GS_WIN1.mp3",
-  "preview_seconds": 40.0
+  "preview_seconds": 40.0,
+  "who": "After you beat a trainer."
  },
  {
   "seq": 1129,
   "name": "SEQ_GS_WIN2",
-  "title": "Victory (wild)",
+  "title": "Victory over a wild Pokémon",
   "group": "Battles",
   "bank": "BASIC",
   "seconds": 14.2,
@@ -3372,12 +3473,13 @@
   ],
   "midi": "music/midi/SEQ_GS_WIN2.mid",
   "preview": "music/preview/SEQ_GS_WIN2.mp3",
-  "preview_seconds": 40.0
+  "preview_seconds": 40.0,
+  "who": "After you beat a wild Pokémon."
  },
  {
   "seq": 1130,
   "name": "SEQ_GS_WIN2_NOT_FAN",
-  "title": "Victory (wild, no fanfare)",
+  "title": "Victory over a wild Pokémon (short)",
   "group": "Battles",
   "bank": "BASIC",
   "seconds": 12.6,
@@ -3395,12 +3497,13 @@
   ],
   "midi": "music/midi/SEQ_GS_WIN2_NOT_FAN.mid",
   "preview": "music/preview/SEQ_GS_WIN2_NOT_FAN.mp3",
-  "preview_seconds": 40.0
+  "preview_seconds": 40.0,
+  "who": "No map or scene plays it; battles use the normal version."
  },
  {
   "seq": 1131,
   "name": "SEQ_GS_WIN3",
-  "title": "Victory (Gym Leader)",
+  "title": "Victory over a Gym Leader",
   "group": "Battles",
   "bank": "BASIC",
   "seconds": 37.8,
@@ -3419,7 +3522,8 @@
   ],
   "midi": "music/midi/SEQ_GS_WIN3.mid",
   "preview": "music/preview/SEQ_GS_WIN3.mp3",
-  "preview_seconds": 40.0
+  "preview_seconds": 40.0,
+  "who": "After you beat a gym leader or another big trainer."
  },
  {
   "seq": 1132,
@@ -3466,8 +3570,7 @@
   "midi": "music/midi/SEQ_GS_VS_HOUOU.mid",
   "preview": "music/preview/SEQ_GS_VS_HOUOU.mp3",
   "preview_seconds": 40.0,
-  "who": "Ho-Oh, by species.",
-  "who_nospoil": "Ho-Oh, by species."
+  "who": "Ho-Oh, by species."
  },
  {
   "seq": 1133,
@@ -3506,13 +3609,12 @@
   "midi": "music/midi/SEQ_GS_VS_LUGIA.mid",
   "preview": "music/preview/SEQ_GS_VS_LUGIA.mp3",
   "preview_seconds": 40.0,
-  "who": "Lugia, by species.",
-  "who_nospoil": "Lugia, by species."
+  "who": "Lugia, by species."
  },
  {
   "seq": 1134,
   "name": "SEQ_GS_PT_ENTR",
-  "title": "Pokeathlon: entr",
+  "title": "Pokéathlon Dome",
   "group": "Pokeathlon",
   "bank": "BGM_FIELD1",
   "seconds": 37.6,
@@ -3531,12 +3633,13 @@
   ],
   "midi": "music/midi/SEQ_GS_PT_ENTR.mid",
   "preview": "music/preview/SEQ_GS_PT_ENTR.mp3",
-  "preview_seconds": 40.0
+  "preview_seconds": 40.0,
+  "who": "The Pokéathlon Dome’s halls."
  },
  {
   "seq": 1135,
   "name": "SEQ_GS_PT_OPEN",
-  "title": "Pokeathlon: open",
+  "title": "Pokéathlon: opening",
   "group": "Pokeathlon",
   "bank": "BGM_FIELD1",
   "seconds": 14.4,
@@ -3556,12 +3659,13 @@
   ],
   "midi": "music/midi/SEQ_GS_PT_OPEN.mid",
   "preview": "music/preview/SEQ_GS_PT_OPEN.mp3",
-  "preview_seconds": 40.0
+  "preview_seconds": 40.0,
+  "who": "Before a Pokéathlon course starts."
  },
  {
   "seq": 1136,
   "name": "SEQ_GS_PT_TITLE",
-  "title": "Pokeathlon: title",
+  "title": "Pokéathlon: event intro",
   "group": "Pokeathlon",
   "bank": "BGM_FIELD1",
   "seconds": 19.4,
@@ -3580,12 +3684,13 @@
   ],
   "midi": "music/midi/SEQ_GS_PT_TITLE.mid",
   "preview": "music/preview/SEQ_GS_PT_TITLE.mp3",
-  "preview_seconds": 40.0
+  "preview_seconds": 40.0,
+  "who": "When a Pokéathlon event is introduced. Also a scene on Route 22."
  },
  {
   "seq": 1137,
   "name": "SEQ_GS_PT_GAME",
-  "title": "Pokeathlon: game",
+  "title": "Pokéathlon: event",
   "group": "Pokeathlon",
   "bank": "BGM_FIELD1",
   "seconds": 47.7,
@@ -3608,12 +3713,13 @@
   ],
   "midi": "music/midi/SEQ_GS_PT_GAME.mid",
   "preview": "music/preview/SEQ_GS_PT_GAME.mp3",
-  "preview_seconds": 40.0
+  "preview_seconds": 40.0,
+  "who": "During a Pokéathlon event."
  },
  {
   "seq": 1138,
   "name": "SEQ_GS_PT_GAMEF",
-  "title": "Pokeathlon: gamef",
+  "title": "Pokéathlon: event 2",
   "group": "Pokeathlon",
   "bank": "BGM_FIELD1",
   "seconds": 66.4,
@@ -3634,12 +3740,13 @@
   ],
   "midi": "music/midi/SEQ_GS_PT_GAMEF.mid",
   "preview": "music/preview/SEQ_GS_PT_GAMEF.mp3",
-  "preview_seconds": 40.0
+  "preview_seconds": 40.0,
+  "who": "During a Pokéathlon event (the second version)."
  },
  {
   "seq": 1139,
   "name": "SEQ_GS_PT_RESULT",
-  "title": "Pokeathlon: result",
+  "title": "Pokéathlon: results",
   "group": "Pokeathlon",
   "bank": "BGM_FIELD1",
   "seconds": 24.0,
@@ -3656,12 +3763,13 @@
   ],
   "midi": "music/midi/SEQ_GS_PT_RESULT.mid",
   "preview": "music/preview/SEQ_GS_PT_RESULT.mp3",
-  "preview_seconds": 40.0
+  "preview_seconds": 40.0,
+  "who": "The results after a Pokéathlon event."
  },
  {
   "seq": 1140,
   "name": "SEQ_GS_PT_END",
-  "title": "Pokeathlon: end",
+  "title": "Pokéathlon: closing",
   "group": "Pokeathlon",
   "bank": "BGM_FIELD1",
   "seconds": 46.6,
@@ -3681,12 +3789,13 @@
   ],
   "midi": "music/midi/SEQ_GS_PT_END.mid",
   "preview": "music/preview/SEQ_GS_PT_END.mp3",
-  "preview_seconds": 40.0
+  "preview_seconds": 40.0,
+  "who": "After a Pokéathlon course."
  },
  {
   "seq": 1141,
   "name": "SEQ_GS_PT_END_FIELD",
-  "title": "Pokeathlon: end field",
+  "title": "Pokéathlon Dome back room",
   "group": "Pokeathlon",
   "bank": "BGM_FIELD1",
   "seconds": 46.6,
@@ -3706,12 +3815,13 @@
   ],
   "midi": "music/midi/SEQ_GS_PT_END_FIELD.mid",
   "preview": "music/preview/SEQ_GS_PT_END_FIELD.mp3",
-  "preview_seconds": 40.0
+  "preview_seconds": 40.0,
+  "who": "A room under the Pokéathlon Dome."
  },
  {
   "seq": 1142,
   "name": "SEQ_GS_PT_VICTORY",
-  "title": "Pokeathlon: victory",
+  "title": "Pokéathlon: victory",
   "group": "Pokeathlon",
   "bank": "BGM_FIELD1",
   "seconds": 13.8,
@@ -3731,7 +3841,8 @@
   ],
   "midi": "music/midi/SEQ_GS_PT_VICTORY.mid",
   "preview": "music/preview/SEQ_GS_PT_VICTORY.mp3",
-  "preview_seconds": 40.0
+  "preview_seconds": 40.0,
+  "who": "Winning a Pokéathlon course."
  },
  {
   "seq": 1143,
@@ -3759,12 +3870,13 @@
   ],
   "midi": "music/midi/SEQ_GS_BF_FACTORY.mid",
   "preview": "music/preview/SEQ_GS_BF_FACTORY.mp3",
-  "preview_seconds": 40.0
+  "preview_seconds": 40.0,
+  "who": "The Battle Factory."
  },
  {
   "seq": 1144,
   "name": "SEQ_GS_BF_STAGE",
-  "title": "Battle Arcade",
+  "title": "Battle Hall",
   "group": "Battle Frontier",
   "bank": "BGM_DUNGEON4",
   "seconds": 86.6,
@@ -3787,12 +3899,13 @@
   ],
   "midi": "music/midi/SEQ_GS_BF_STAGE.mid",
   "preview": "music/preview/SEQ_GS_BF_STAGE.mp3",
-  "preview_seconds": 40.0
+  "preview_seconds": 40.0,
+  "who": "The Battle Hall."
  },
  {
   "seq": 1145,
   "name": "SEQ_GS_BF_ROULETTE",
-  "title": "Battle Hall",
+  "title": "Battle Arcade",
   "group": "Battle Frontier",
   "bank": "BGM_DUNGEON4",
   "seconds": 89.3,
@@ -3818,7 +3931,8 @@
   ],
   "midi": "music/midi/SEQ_GS_BF_ROULETTE.mid",
   "preview": "music/preview/SEQ_GS_BF_ROULETTE.mp3",
-  "preview_seconds": 40.0
+  "preview_seconds": 40.0,
+  "who": "The Battle Arcade."
  },
  {
   "seq": 1146,
@@ -3842,7 +3956,8 @@
   ],
   "midi": "music/midi/SEQ_GS_BF_CASTLE.mid",
   "preview": "music/preview/SEQ_GS_BF_CASTLE.mp3",
-  "preview_seconds": 40.0
+  "preview_seconds": 40.0,
+  "who": "The Battle Castle."
  },
  {
   "seq": 1147,
@@ -3876,13 +3991,12 @@
   "midi": "music/midi/SEQ_GS_BA_BRAIN.mid",
   "preview": "music/preview/SEQ_GS_BA_BRAIN.mp3",
   "preview_seconds": 40.0,
-  "who": "Not used in Sigma (a free slot).",
-  "who_nospoil": "Not used in Sigma (a free slot)."
+  "who": "Not used in Sigma (a free slot)."
  },
  {
   "seq": 1148,
   "name": "SEQ_GS_WINBRAIN",
-  "title": "Victory (Frontier Brain)",
+  "title": "Victory over a Frontier Brain",
   "group": "Battles",
   "bank": "BASIC",
   "seconds": 15.5,
@@ -3902,12 +4016,13 @@
   ],
   "midi": "music/midi/SEQ_GS_WINBRAIN.mid",
   "preview": "music/preview/SEQ_GS_WINBRAIN.mp3",
-  "preview_seconds": 40.0
+  "preview_seconds": 40.0,
+  "who": "After you beat a Frontier Brain. Also a scene in Cerulean Gym."
  },
  {
   "seq": 1149,
   "name": "SEQ_GS_WIFI_ACCESS",
-  "title": "Wi-Fi",
+  "title": "Wi-Fi connection",
   "group": "Wi-Fi",
   "bank": "BASIC",
   "seconds": 14.0,
@@ -3924,12 +4039,13 @@
   ],
   "midi": "music/midi/SEQ_GS_WIFI_ACCESS.mid",
   "preview": "music/preview/SEQ_GS_WIFI_ACCESS.mp3",
-  "preview_seconds": 40.0
+  "preview_seconds": 40.0,
+  "who": "The Wi-Fi menus."
  },
  {
   "seq": 1150,
   "name": "SEQ_GS_WIFI_PRESENT",
-  "title": "Wi-Fi gift",
+  "title": "Mystery Gift",
   "group": "Wi-Fi",
   "bank": "BASIC",
   "seconds": 26.7,
@@ -3947,7 +4063,8 @@
   ],
   "midi": "music/midi/SEQ_GS_WIFI_PRESENT.mid",
   "preview": "music/preview/SEQ_GS_WIFI_PRESENT.mp3",
-  "preview_seconds": 40.0
+  "preview_seconds": 40.0,
+  "who": "The Mystery Gift screens."
  },
  {
   "seq": 1151,
@@ -3974,7 +4091,8 @@
   ],
   "midi": "music/midi/SEQ_GS_WIFIUNION.mid",
   "preview": "music/preview/SEQ_GS_WIFIUNION.mp3",
-  "preview_seconds": 40.0
+  "preview_seconds": 40.0,
+  "who": "The wireless Union Room."
  },
  {
   "seq": 1152,
@@ -4000,7 +4118,8 @@
   ],
   "midi": "music/midi/SEQ_GS_WIFIGAME.mid",
   "preview": "music/preview/SEQ_GS_WIFIGAME.mp3",
-  "preview_seconds": 40.0
+  "preview_seconds": 40.0,
+  "who": "A Wi-Fi game screen."
  },
  {
   "seq": 1153,
@@ -4024,12 +4143,13 @@
   ],
   "midi": "music/midi/SEQ_GS_WIFIPARADE.mid",
   "preview": "music/preview/SEQ_GS_WIFIPARADE.mp3",
-  "preview_seconds": 40.0
+  "preview_seconds": 40.0,
+  "who": "A Wi-Fi screen."
  },
  {
   "seq": 1154,
   "name": "SEQ_GS_WIFITOWER",
-  "title": "Wi-Fi tower",
+  "title": "Global Terminal",
   "group": "Wi-Fi",
   "bank": "BGM_DUNGEON4",
   "seconds": 78.0,
@@ -4053,12 +4173,13 @@
   ],
   "midi": "music/midi/SEQ_GS_WIFITOWER.mid",
   "preview": "music/preview/SEQ_GS_WIFITOWER.mp3",
-  "preview_seconds": 40.0
+  "preview_seconds": 40.0,
+  "who": "The Global Terminal building."
  },
  {
   "seq": 1155,
   "name": "SEQ_GS_GURUGURU",
-  "title": "Spin trade",
+  "title": "Spin Trade",
   "group": "Wi-Fi",
   "bank": "BGM_FIELD1",
   "seconds": 18.9,
@@ -4075,12 +4196,13 @@
   ],
   "midi": "music/midi/SEQ_GS_GURUGURU.mid",
   "preview": "music/preview/SEQ_GS_GURUGURU.mp3",
-  "preview_seconds": 40.0
+  "preview_seconds": 40.0,
+  "who": "Spin Trade. Also scenes in the Pokémon Tower."
  },
  {
   "seq": 1156,
   "name": "SEQ_GS_BLD_GTC",
-  "title": "Global Terminal",
+  "title": "Global Trade Center (unused)",
   "group": "Wi-Fi",
   "bank": "BGM_FIELD1",
   "seconds": 42.0,
@@ -4101,13 +4223,14 @@
   ],
   "midi": "music/midi/SEQ_GS_BLD_GTC.mid",
   "preview": "music/preview/SEQ_GS_BLD_GTC.mp3",
-  "preview_seconds": 40.0
+  "preview_seconds": 40.0,
+  "who": "No map or scene plays it."
  },
  {
   "seq": 1157,
   "name": "SEQ_GS_SAFARI_ROAD",
-  "title": "Safari Zone gate",
-  "group": "Other",
+  "title": "Routes 47 and 48",
+  "group": "Routes",
   "bank": "BGM_FIELD18",
   "seconds": 70.8,
   "loop_from": 3.6,
@@ -4130,12 +4253,13 @@
   ],
   "midi": "music/midi/SEQ_GS_SAFARI_ROAD.mid",
   "preview": "music/preview/SEQ_GS_SAFARI_ROAD.mp3",
-  "preview_seconds": 40.0
+  "preview_seconds": 40.0,
+  "who": "Routes 47 and 48 and Cliff Cave."
  },
  {
   "seq": 1158,
   "name": "SEQ_GS_SAFARI_HOUSE",
-  "title": "Safari Zone house",
+  "title": "Safari Zone Gate",
   "group": "Other",
   "bank": "BGM_FIELD18",
   "seconds": 56.0,
@@ -4153,7 +4277,8 @@
   ],
   "midi": "music/midi/SEQ_GS_SAFARI_HOUSE.mid",
   "preview": "music/preview/SEQ_GS_SAFARI_HOUSE.mp3",
-  "preview_seconds": 40.0
+  "preview_seconds": 40.0,
+  "who": "The Safari Zone Gate, the Resort Zone and the Safari Zone entrance in Fuchsia City."
  },
  {
   "seq": 1159,
@@ -4178,12 +4303,13 @@
   ],
   "midi": "music/midi/SEQ_GS_SAFARI_FIELD.mid",
   "preview": "music/preview/SEQ_GS_SAFARI_FIELD.mp3",
-  "preview_seconds": 40.0
+  "preview_seconds": 40.0,
+  "who": "The Safari Zone and Pal Park. Also a scene on Route 34."
  },
  {
   "seq": 1160,
   "name": "SEQ_GS_E_SUPPORT_M",
-  "title": "Ethan",
+  "title": "Ethan's theme",
   "group": "Story events",
   "bank": "BASIC",
   "seconds": 29.3,
@@ -4202,12 +4328,13 @@
   ],
   "midi": "music/midi/SEQ_GS_E_SUPPORT_M.mid",
   "preview": "music/preview/SEQ_GS_E_SUPPORT_M.mp3",
-  "preview_seconds": 40.0
+  "preview_seconds": 40.0,
+  "who": "Scenes with your friend on Route 1 and in Cherrygrove City, when the friend is the boy."
  },
  {
   "seq": 1161,
   "name": "SEQ_GS_E_SUPPORT_F",
-  "title": "Lyra",
+  "title": "Lyra's theme",
   "group": "Story events",
   "bank": "BASIC",
   "seconds": 29.2,
@@ -4226,12 +4353,13 @@
   ],
   "midi": "music/midi/SEQ_GS_E_SUPPORT_F.mid",
   "preview": "music/preview/SEQ_GS_E_SUPPORT_F.mp3",
-  "preview_seconds": 40.0
+  "preview_seconds": 40.0,
+  "who": "Scenes with your friend on Route 1 and in Cherrygrove City, when the friend is the girl."
  },
  {
   "seq": 1162,
   "name": "SEQ_GS_GAMEATARI",
-  "title": "Game Corner win",
+  "title": "Game Corner jackpot",
   "group": "Everyday",
   "bank": "BASIC",
   "seconds": 13.0,
@@ -4250,12 +4378,13 @@
   ],
   "midi": "music/midi/SEQ_GS_GAMEATARI.mid",
   "preview": "music/preview/SEQ_GS_GAMEATARI.mp3",
-  "preview_seconds": 40.0
+  "preview_seconds": 40.0,
+  "who": "No map or scene plays it."
  },
  {
   "seq": 1163,
   "name": "SEQ_GS_E_MAIKO_MAI",
-  "title": "Kimono Girls dance",
+  "title": "Kimono Girls’ dance",
   "group": "Story events",
   "bank": "BASIC",
   "seconds": 24.8,
@@ -4272,12 +4401,13 @@
   ],
   "midi": "music/midi/SEQ_GS_E_MAIKO_MAI.mid",
   "preview": "music/preview/SEQ_GS_E_MAIKO_MAI.mp3",
-  "preview_seconds": 40.0
+  "preview_seconds": 40.0,
+  "who": "The dance scenes: the Dance Theater, the Bell Tower roof, the Whirl Islands, and a scene on Route 34."
  },
  {
   "seq": 1164,
   "name": "SEQ_GS_E_MAIKO_THEME",
-  "title": "Kimono Girls",
+  "title": "Kimono Girl theme",
   "group": "Story events",
   "bank": "BASIC",
   "seconds": 26.3,
@@ -4294,7 +4424,8 @@
   ],
   "midi": "music/midi/SEQ_GS_E_MAIKO_THEME.mid",
   "preview": "music/preview/SEQ_GS_E_MAIKO_THEME.mp3",
-  "preview_seconds": 40.0
+  "preview_seconds": 40.0,
+  "who": "A scene in the Goldenrod Tunnel."
  },
  {
   "seq": 1165,
@@ -4315,7 +4446,8 @@
   ],
   "midi": "music/midi/SEQ_GS_E_HOUOU.mid",
   "preview": "music/preview/SEQ_GS_E_HOUOU.mp3",
-  "preview_seconds": 20.9
+  "preview_seconds": 20.9,
+  "who": "A scene on Route 27."
  },
  {
   "seq": 1166,
@@ -4338,7 +4470,8 @@
   ],
   "midi": "music/midi/SEQ_GS_E_LUGIA.mid",
   "preview": "music/preview/SEQ_GS_E_LUGIA.mp3",
-  "preview_seconds": 32.4
+  "preview_seconds": 32.4,
+  "who": "A scene at the Whirl Islands."
  },
  {
   "seq": 1167,
@@ -4364,7 +4497,8 @@
   ],
   "midi": "music/midi/SEQ_GS_E_G_PICHU.mid",
   "preview": "music/preview/SEQ_GS_E_G_PICHU.mp3",
-  "preview_seconds": 40.0
+  "preview_seconds": 40.0,
+  "who": "No map calls it in Sigma (an event-only scene)."
  },
  {
   "seq": 1168,
@@ -4394,12 +4528,13 @@
   ],
   "midi": "music/midi/SEQ_GS_D_SHINTO.mid",
   "preview": "music/preview/SEQ_GS_D_SHINTO.mp3",
-  "preview_seconds": 40.0
+  "preview_seconds": 40.0,
+  "who": "The Sinjoh Ruins, and a scene in the Ruins of Alph."
  },
  {
   "seq": 1169,
   "name": "SEQ_GS_RADIO_R_101",
-  "title": "Radio show",
+  "title": "Radio: Hoenn Sound",
   "group": "Radio",
   "bank": "BASIC",
   "seconds": 33.9,
@@ -4419,12 +4554,13 @@
   ],
   "midi": "music/midi/SEQ_GS_RADIO_R_101.mid",
   "preview": "music/preview/SEQ_GS_RADIO_R_101.mp3",
-  "preview_seconds": 40.0
+  "preview_seconds": 40.0,
+  "who": "The Pokémon Music channel on the Pokégear radio (Hoenn Sound)."
  },
  {
   "seq": 1170,
   "name": "SEQ_GS_RADIO_R_201",
-  "title": "Radio show 2",
+  "title": "Radio: Sinnoh Sound",
   "group": "Radio",
   "bank": "BASIC",
   "seconds": 30.0,
@@ -4443,12 +4579,13 @@
   ],
   "midi": "music/midi/SEQ_GS_RADIO_R_201.mid",
   "preview": "music/preview/SEQ_GS_RADIO_R_201.mp3",
-  "preview_seconds": 40.0
+  "preview_seconds": 40.0,
+  "who": "The Pokémon Music channel on the Pokégear radio (Sinnoh Sound)."
  },
  {
   "seq": 1171,
   "name": "SEQ_GS_RADIO_TRAINER",
-  "title": "Radio: trainer",
+  "title": "Radio: Trainer Profiles",
   "group": "Radio",
   "bank": "BASIC",
   "seconds": 42.2,
@@ -4468,12 +4605,13 @@
   ],
   "midi": "music/midi/SEQ_GS_RADIO_TRAINER.mid",
   "preview": "music/preview/SEQ_GS_RADIO_TRAINER.mp3",
-  "preview_seconds": 40.0
+  "preview_seconds": 40.0,
+  "who": "The Trainer Profiles show on the Pokégear radio."
  },
  {
   "seq": 1172,
   "name": "SEQ_GS_RADIO_PT",
-  "title": "Radio: Pokeathlon",
+  "title": "Radio: That Town, These People",
   "group": "Radio",
   "bank": "BASIC",
   "seconds": 68.3,
@@ -4494,12 +4632,13 @@
   ],
   "midi": "music/midi/SEQ_GS_RADIO_PT.mid",
   "preview": "music/preview/SEQ_GS_RADIO_PT.mp3",
-  "preview_seconds": 40.0
+  "preview_seconds": 40.0,
+  "who": "The That Town, These People show on the Pokégear radio."
  },
  {
   "seq": 1173,
   "name": "SEQ_GS_RADIO_VARIETY",
-  "title": "Radio: variety",
+  "title": "Radio: variety shows",
   "group": "Radio",
   "bank": "BASIC",
   "seconds": 38.8,
@@ -4516,7 +4655,8 @@
   ],
   "midi": "music/midi/SEQ_GS_RADIO_VARIETY.mid",
   "preview": "music/preview/SEQ_GS_RADIO_VARIETY.mp3",
-  "preview_seconds": 40.0
+  "preview_seconds": 40.0,
+  "who": "The Pokémon Search Party and the serial radio drama on the Pokégear radio."
  },
  {
   "seq": 1174,
@@ -4543,13 +4683,12 @@
   "midi": "music/midi/SEQ_GS_VS_KODAI.mid",
   "preview": "music/preview/SEQ_GS_VS_KODAI.mp3",
   "preview_seconds": 40.0,
-  "who": "Groudon, Kyogre and Rayquaza. Arceus has no battle theme.",
-  "who_nospoil": "Groudon, Kyogre and Rayquaza. Arceus has no battle theme."
+  "who": "Groudon, Kyogre and Rayquaza. Arceus has no battle theme."
  },
  {
   "seq": 1175,
   "name": "SEQ_GS_PHC",
-  "title": "Pokewalker",
+  "title": "Pokéwalker",
   "group": "Other",
   "bank": "BASIC",
   "seconds": 38.4,
@@ -4567,7 +4706,8 @@
   ],
   "midi": "music/midi/SEQ_GS_PHC.mid",
   "preview": "music/preview/SEQ_GS_PHC.mp3",
-  "preview_seconds": 40.0
+  "preview_seconds": 40.0,
+  "who": "Connecting to the Pokéwalker."
  },
  {
   "seq": 1176,
@@ -4589,12 +4729,13 @@
   ],
   "midi": "music/midi/SEQ_GS_E_ARCEUS.mid",
   "preview": "music/preview/SEQ_GS_E_ARCEUS.mp3",
-  "preview_seconds": 40.0
+  "preview_seconds": 40.0,
+  "who": "The Arceus scene."
  },
  {
   "seq": 1177,
   "name": "SEQ_GS_R_1_29_PHC",
-  "title": "Route 29 (Pokewalker)",
+  "title": "Route 29 (Pokéwalker)",
   "group": "Routes",
   "bank": "BASIC",
   "seconds": 58.3,
@@ -4622,12 +4763,13 @@
   ],
   "midi": "music/midi/SEQ_GS_R_1_29_PHC.mid",
   "preview": "music/preview/SEQ_GS_R_1_29_PHC.mp3",
-  "preview_seconds": 40.0
+  "preview_seconds": 40.0,
+  "who": "A Pokéwalker copy: no map or scene plays it."
  },
  {
   "seq": 1178,
   "name": "SEQ_GS_R_6_38_PHC",
-  "title": "Route 38 (Pokewalker)",
+  "title": "Routes 38 and 39 (Pokéwalker)",
   "group": "Routes",
   "bank": "BASIC",
   "seconds": 53.5,
@@ -4650,12 +4792,13 @@
   ],
   "midi": "music/midi/SEQ_GS_R_6_38_PHC.mid",
   "preview": "music/preview/SEQ_GS_R_6_38_PHC.mp3",
-  "preview_seconds": 40.0
+  "preview_seconds": 40.0,
+  "who": "A Pokéwalker copy: no map or scene plays it."
  },
  {
   "seq": 1179,
   "name": "SEQ_GS_R_7_42_PHC",
-  "title": "Route 42 (Pokewalker)",
+  "title": "Routes 42 to 44 (Pokéwalker)",
   "group": "Routes",
   "bank": "BASIC",
   "seconds": 43.4,
@@ -4675,12 +4818,13 @@
   ],
   "midi": "music/midi/SEQ_GS_R_7_42_PHC.mid",
   "preview": "music/preview/SEQ_GS_R_7_42_PHC.mp3",
-  "preview_seconds": 40.0
+  "preview_seconds": 40.0,
+  "who": "A Pokéwalker copy: no map or scene plays it."
  },
  {
   "seq": 1180,
   "name": "SEQ_GS_NAMINORI_PHC",
-  "title": "Surf (Pokewalker)",
+  "title": "Surfing (Pokéwalker)",
   "group": "Everyday",
   "bank": "BASIC",
   "seconds": 71.9,
@@ -4707,12 +4851,13 @@
   ],
   "midi": "music/midi/SEQ_GS_NAMINORI_PHC.mid",
   "preview": "music/preview/SEQ_GS_NAMINORI_PHC.mp3",
-  "preview_seconds": 40.0
+  "preview_seconds": 40.0,
+  "who": "A Pokéwalker copy: no map or scene plays it."
  },
  {
   "seq": 1181,
   "name": "SEQ_GS_D_CHIKATSUURO_PHC",
-  "title": "Underground (Pokewalker)",
+  "title": "Caves and forests (Pokéwalker)",
   "group": "Caves and towers",
   "bank": "BASIC",
   "seconds": 63.8,
@@ -4732,13 +4877,14 @@
   ],
   "midi": "music/midi/SEQ_GS_D_CHIKATSUURO_PHC.mid",
   "preview": "music/preview/SEQ_GS_D_CHIKATSUURO_PHC.mp3",
-  "preview_seconds": 40.0
+  "preview_seconds": 40.0,
+  "who": "A Pokéwalker copy: no map or scene plays it."
  },
  {
   "seq": 1182,
   "name": "SEQ_GS_SENKYO_R",
-  "title": "Ruins / Sinjoh 2",
-  "group": "Other",
+  "title": "Radio: Team Rocket broadcast",
+  "group": "Radio",
   "bank": "BASIC",
   "seconds": 37.7,
   "loop_from": 0.2,
@@ -4754,12 +4900,13 @@
   ],
   "midi": "music/midi/SEQ_GS_SENKYO_R.mid",
   "preview": "music/preview/SEQ_GS_SENKYO_R.mp3",
-  "preview_seconds": 40.0
+  "preview_seconds": 40.0,
+  "who": "The Pokégear radio while Team Rocket holds the Radio Tower."
  },
  {
   "seq": 1183,
   "name": "SEQ_ME_ASA",
-  "title": "Jingle: asa",
+  "title": "Jingle: rest and heal",
   "group": "Jingles",
   "bank": "BASIC",
   "seconds": 2.1,
@@ -4777,12 +4924,13 @@
   ],
   "midi": "music/midi/SEQ_ME_ASA.mid",
   "preview": "music/preview/SEQ_ME_ASA.mp3",
-  "preview_seconds": 3.6
+  "preview_seconds": 3.6,
+  "who": "When you rest, or someone heals your team outside a Pokémon Center."
  },
  {
   "seq": 1184,
   "name": "SEQ_ME_LVUP",
-  "title": "Jingle: lvup",
+  "title": "Jingle: level up",
   "group": "Jingles",
   "bank": "BASIC",
   "seconds": 0.7,
@@ -4797,7 +4945,8 @@
   ],
   "midi": "music/midi/SEQ_ME_LVUP.mid",
   "preview": "music/preview/SEQ_ME_LVUP.mp3",
-  "preview_seconds": 2.2
+  "preview_seconds": 2.2,
+  "who": "When a Pokémon levels up."
  },
  {
   "seq": 1185,
@@ -4819,12 +4968,13 @@
   ],
   "midi": "music/midi/SEQ_ME_ITEM.mid",
   "preview": "music/preview/SEQ_ME_ITEM.mp3",
-  "preview_seconds": 3.4
+  "preview_seconds": 3.4,
+  "who": "When you get an item."
  },
  {
   "seq": 1186,
   "name": "SEQ_ME_KEYITEM",
-  "title": "Jingle: keyitem",
+  "title": "Jingle: key item",
   "group": "Jingles",
   "bank": "BASIC",
   "seconds": 2.1,
@@ -4840,12 +4990,13 @@
   ],
   "midi": "music/midi/SEQ_ME_KEYITEM.mid",
   "preview": "music/preview/SEQ_ME_KEYITEM.mp3",
-  "preview_seconds": 3.6
+  "preview_seconds": 3.6,
+  "who": "When you get a key item."
  },
  {
   "seq": 1187,
   "name": "SEQ_ME_POKEGET",
-  "title": "Jingle: pokeget",
+  "title": "Jingle: Pokémon",
   "group": "Jingles",
   "bank": "BASIC",
   "seconds": 3.8,
@@ -4865,12 +5016,13 @@
   ],
   "midi": "music/midi/SEQ_ME_POKEGET.mid",
   "preview": "music/preview/SEQ_ME_POKEGET.mp3",
-  "preview_seconds": 5.3
+  "preview_seconds": 5.3,
+  "who": "When you catch or are given a Pokémon."
  },
  {
   "seq": 1188,
   "name": "SEQ_ME_SHINKAOME",
-  "title": "Jingle: shinkaome",
+  "title": "Jingle: evolved",
   "group": "Jingles",
   "bank": "BASIC",
   "seconds": 3.8,
@@ -4890,7 +5042,8 @@
   ],
   "midi": "music/midi/SEQ_ME_SHINKAOME.mid",
   "preview": "music/preview/SEQ_ME_SHINKAOME.mp3",
-  "preview_seconds": 5.3
+  "preview_seconds": 5.3,
+  "who": "After a Pokémon evolves."
  },
  {
   "seq": 1189,
@@ -4914,12 +5067,13 @@
   ],
   "midi": "music/midi/SEQ_ME_BADGE.mid",
   "preview": "music/preview/SEQ_ME_BADGE.mp3",
-  "preview_seconds": 6.1
+  "preview_seconds": 6.1,
+  "who": "When you get a badge."
  },
  {
   "seq": 1190,
   "name": "SEQ_ME_WAZA",
-  "title": "Jingle: waza",
+  "title": "Jingle: TM or HM",
   "group": "Jingles",
   "bank": "BASIC",
   "seconds": 2.9,
@@ -4938,12 +5092,13 @@
   ],
   "midi": "music/midi/SEQ_ME_WAZA.mid",
   "preview": "music/preview/SEQ_ME_WAZA.mp3",
-  "preview_seconds": 4.4
+  "preview_seconds": 4.4,
+  "who": "When you get a TM or an HM."
  },
  {
   "seq": 1191,
   "name": "SEQ_ME_ACCE",
-  "title": "Jingle: acce",
+  "title": "Jingle: accessory",
   "group": "Jingles",
   "bank": "BASIC",
   "seconds": 2.5,
@@ -4960,12 +5115,13 @@
   ],
   "midi": "music/midi/SEQ_ME_ACCE.mid",
   "preview": "music/preview/SEQ_ME_ACCE.mp3",
-  "preview_seconds": 4.0
+  "preview_seconds": 4.0,
+  "who": "When you get an accessory."
  },
  {
   "seq": 1192,
   "name": "SEQ_ME_WASURE",
-  "title": "Jingle: wasure",
+  "title": "Jingle: move forgotten",
   "group": "Jingles",
   "bank": "BASIC",
   "seconds": 1.9,
@@ -4980,12 +5136,13 @@
   ],
   "midi": "music/midi/SEQ_ME_WASURE.mid",
   "preview": "music/preview/SEQ_ME_WASURE.mp3",
-  "preview_seconds": 3.4
+  "preview_seconds": 3.4,
+  "who": "When a Pokémon forgets a move to learn a new one."
  },
  {
   "seq": 1193,
   "name": "SEQ_ME_KINOMI",
-  "title": "Jingle: kinomi",
+  "title": "Jingle: berries",
   "group": "Jingles",
   "bank": "BASIC",
   "seconds": 1.2,
@@ -5001,12 +5158,13 @@
   ],
   "midi": "music/midi/SEQ_ME_KINOMI.mid",
   "preview": "music/preview/SEQ_ME_KINOMI.mp3",
-  "preview_seconds": 2.7
+  "preview_seconds": 2.7,
+  "who": "When you take berries from the Berry Pots."
  },
  {
   "seq": 1194,
   "name": "SEQ_ME_HYOUKA1",
-  "title": "Jingle: hyouka1",
+  "title": "Jingle: Pokédex rating 1",
   "group": "Jingles",
   "bank": "BASIC",
   "seconds": 2.9,
@@ -5025,12 +5183,13 @@
   ],
   "midi": "music/midi/SEQ_ME_HYOUKA1.mid",
   "preview": "music/preview/SEQ_ME_HYOUKA1.mp3",
-  "preview_seconds": 4.4
+  "preview_seconds": 4.4,
+  "who": "Prof. Oak's Pokédex rating."
  },
  {
   "seq": 1195,
   "name": "SEQ_ME_HYOUKA2",
-  "title": "Jingle: hyouka2",
+  "title": "Jingle: Pokédex rating 2",
   "group": "Jingles",
   "bank": "BASIC",
   "seconds": 2.5,
@@ -5046,12 +5205,13 @@
   ],
   "midi": "music/midi/SEQ_ME_HYOUKA2.mid",
   "preview": "music/preview/SEQ_ME_HYOUKA2.mp3",
-  "preview_seconds": 4.0
+  "preview_seconds": 4.0,
+  "who": "Prof. Oak's Pokédex rating."
  },
  {
   "seq": 1196,
   "name": "SEQ_ME_HYOUKA3",
-  "title": "Jingle: hyouka3",
+  "title": "Jingle: Pokédex rating 3",
   "group": "Jingles",
   "bank": "BASIC",
   "seconds": 3.8,
@@ -5070,12 +5230,13 @@
   ],
   "midi": "music/midi/SEQ_ME_HYOUKA3.mid",
   "preview": "music/preview/SEQ_ME_HYOUKA3.mp3",
-  "preview_seconds": 5.3
+  "preview_seconds": 5.3,
+  "who": "Prof. Oak's Pokédex rating."
  },
  {
   "seq": 1197,
   "name": "SEQ_ME_HYOUKA4",
-  "title": "Jingle: hyouka4",
+  "title": "Jingle: Pokédex rating 4",
   "group": "Jingles",
   "bank": "BASIC",
   "seconds": 3.0,
@@ -5093,12 +5254,13 @@
   ],
   "midi": "music/midi/SEQ_ME_HYOUKA4.mid",
   "preview": "music/preview/SEQ_ME_HYOUKA4.mp3",
-  "preview_seconds": 4.5
+  "preview_seconds": 4.5,
+  "who": "Prof. Oak's Pokédex rating."
  },
  {
   "seq": 1198,
   "name": "SEQ_ME_HYOUKA5",
-  "title": "Jingle: hyouka5",
+  "title": "Jingle: Pokédex rating 5",
   "group": "Jingles",
   "bank": "BASIC",
   "seconds": 2.8,
@@ -5117,12 +5279,13 @@
   ],
   "midi": "music/midi/SEQ_ME_HYOUKA5.mid",
   "preview": "music/preview/SEQ_ME_HYOUKA5.mp3",
-  "preview_seconds": 4.3
+  "preview_seconds": 4.3,
+  "who": "Prof. Oak's Pokédex rating."
  },
  {
   "seq": 1199,
   "name": "SEQ_ME_HYOUKA6",
-  "title": "Jingle: hyouka6",
+  "title": "Jingle: Pokédex rating 6",
   "group": "Jingles",
   "bank": "BASIC",
   "seconds": 5.7,
@@ -5141,12 +5304,13 @@
   ],
   "midi": "music/midi/SEQ_ME_HYOUKA6.mid",
   "preview": "music/preview/SEQ_ME_HYOUKA6.mp3",
-  "preview_seconds": 7.2
+  "preview_seconds": 7.2,
+  "who": "Prof. Oak's Pokédex rating."
  },
  {
   "seq": 1200,
   "name": "SEQ_ME_TAMAGO_GET",
-  "title": "Jingle: tamago get",
+  "title": "Jingle: egg",
   "group": "Jingles",
   "bank": "BASIC",
   "seconds": 2.1,
@@ -5162,12 +5326,13 @@
   ],
   "midi": "music/midi/SEQ_ME_TAMAGO_GET.mid",
   "preview": "music/preview/SEQ_ME_TAMAGO_GET.mp3",
-  "preview_seconds": 3.6
+  "preview_seconds": 3.6,
+  "who": "When you get an Egg."
  },
  {
   "seq": 1201,
   "name": "SEQ_ME_MUSHITORI1",
-  "title": "Jingle: mushitori1",
+  "title": "Jingle: contest, 1st place",
   "group": "Jingles",
   "bank": "BASIC",
   "seconds": 3.4,
@@ -5186,12 +5351,13 @@
   ],
   "midi": "music/midi/SEQ_ME_MUSHITORI1.mid",
   "preview": "music/preview/SEQ_ME_MUSHITORI1.mp3",
-  "preview_seconds": 4.9
+  "preview_seconds": 4.9,
+  "who": "Bug-Catching Contest results."
  },
  {
   "seq": 1202,
   "name": "SEQ_ME_MUSHITORI2",
-  "title": "Jingle: mushitori2",
+  "title": "Jingle: contest, 2nd place",
   "group": "Jingles",
   "bank": "BASIC",
   "seconds": 3.1,
@@ -5209,12 +5375,13 @@
   ],
   "midi": "music/midi/SEQ_ME_MUSHITORI2.mid",
   "preview": "music/preview/SEQ_ME_MUSHITORI2.mp3",
-  "preview_seconds": 4.6
+  "preview_seconds": 4.6,
+  "who": "Bug-Catching Contest results."
  },
  {
   "seq": 1203,
   "name": "SEQ_ME_MUSHITORI3",
-  "title": "Jingle: mushitori3",
+  "title": "Jingle: contest, 3rd place",
   "group": "Jingles",
   "bank": "BASIC",
   "seconds": 1.4,
@@ -5230,12 +5397,13 @@
   ],
   "midi": "music/midi/SEQ_ME_MUSHITORI3.mid",
   "preview": "music/preview/SEQ_ME_MUSHITORI3.mp3",
-  "preview_seconds": 2.9
+  "preview_seconds": 2.9,
+  "who": "Bug-Catching Contest results, and Voltorb Flip."
  },
  {
   "seq": 1204,
   "name": "SEQ_ME_CARDGAME1",
-  "title": "Jingle: cardgame1",
+  "title": "Jingle: Voltorb Flip 1",
   "group": "Jingles",
   "bank": "BASIC",
   "seconds": 2.6,
@@ -5254,12 +5422,13 @@
   ],
   "midi": "music/midi/SEQ_ME_CARDGAME1.mid",
   "preview": "music/preview/SEQ_ME_CARDGAME1.mp3",
-  "preview_seconds": 4.1
+  "preview_seconds": 4.1,
+  "who": "Voltorb Flip."
  },
  {
   "seq": 1205,
   "name": "SEQ_ME_CARDGAME2",
-  "title": "Jingle: cardgame2",
+  "title": "Jingle: Voltorb Flip 2",
   "group": "Jingles",
   "bank": "BASIC",
   "seconds": 3.5,
@@ -5277,12 +5446,13 @@
   ],
   "midi": "music/midi/SEQ_ME_CARDGAME2.mid",
   "preview": "music/preview/SEQ_ME_CARDGAME2.mp3",
-  "preview_seconds": 5.0
+  "preview_seconds": 5.0,
+  "who": "Voltorb Flip."
  },
  {
   "seq": 1206,
   "name": "SEQ_ME_POKEGEAR_REGIST",
-  "title": "Jingle: pokegear regist",
+  "title": "Jingle: phone number",
   "group": "Jingles",
   "bank": "BASIC",
   "seconds": 2.5,
@@ -5300,12 +5470,13 @@
   ],
   "midi": "music/midi/SEQ_ME_POKEGEAR_REGIST.mid",
   "preview": "music/preview/SEQ_ME_POKEGEAR_REGIST.mp3",
-  "preview_seconds": 4.0
+  "preview_seconds": 4.0,
+  "who": "When you register a phone number in the Pokégear."
  },
  {
   "seq": 1207,
   "name": "SEQ_ME_GONIN",
-  "title": "Jingle: gonin",
+  "title": "Jingle: gonin (unknown)",
   "group": "Jingles",
   "bank": "BASIC",
   "seconds": 3.0,
@@ -5322,12 +5493,13 @@
   ],
   "midi": "music/midi/SEQ_ME_GONIN.mid",
   "preview": "music/preview/SEQ_ME_GONIN.mp3",
-  "preview_seconds": 4.5
+  "preview_seconds": 4.5,
+  "who": "No map or scene plays it."
  },
  {
   "seq": 1208,
   "name": "SEQ_ME_PT_NEW",
-  "title": "Jingle: pt new",
+  "title": "Jingle: Pokéathlon record",
   "group": "Jingles",
   "bank": "BASIC",
   "seconds": 0.9,
@@ -5346,12 +5518,13 @@
   ],
   "midi": "music/midi/SEQ_ME_PT_NEW.mid",
   "preview": "music/preview/SEQ_ME_PT_NEW.mp3",
-  "preview_seconds": 2.4
+  "preview_seconds": 2.4,
+  "who": "A new Pokéathlon record."
  },
  {
   "seq": 1209,
   "name": "SEQ_ME_PT_RESULTG",
-  "title": "Jingle: pt resultg",
+  "title": "Jingle: Pokéathlon result",
   "group": "Jingles",
   "bank": "BASIC",
   "seconds": 1.7,
@@ -5370,12 +5543,13 @@
   ],
   "midi": "music/midi/SEQ_ME_PT_RESULTG.mid",
   "preview": "music/preview/SEQ_ME_PT_RESULTG.mp3",
-  "preview_seconds": 3.2
+  "preview_seconds": 3.2,
+  "who": "Pokéathlon results."
  },
  {
   "seq": 1210,
   "name": "SEQ_ME_PT_SPECIAL",
-  "title": "Jingle: pt special",
+  "title": "Jingle: Pokéathlon special",
   "group": "Jingles",
   "bank": "BASIC",
   "seconds": 2.1,
@@ -5394,12 +5568,13 @@
   ],
   "midi": "music/midi/SEQ_ME_PT_SPECIAL.mid",
   "preview": "music/preview/SEQ_ME_PT_SPECIAL.mp3",
-  "preview_seconds": 3.6
+  "preview_seconds": 3.6,
+  "who": "Pokéathlon; Sigma also plays it in scenes in Viridian Forest and the Celadon gatehouse."
  },
  {
   "seq": 1211,
   "name": "SEQ_ME_PT_VICTORY",
-  "title": "Jingle: pt victory",
+  "title": "Jingle: Pokéathlon victory",
   "group": "Jingles",
   "bank": "BASIC",
   "seconds": 13.8,
@@ -5419,12 +5594,13 @@
   ],
   "midi": "music/midi/SEQ_ME_PT_VICTORY.mid",
   "preview": "music/preview/SEQ_ME_PT_VICTORY.mp3",
-  "preview_seconds": 40.0
+  "preview_seconds": 40.0,
+  "who": "Winning a Pokéathlon course."
  },
  {
   "seq": 1212,
   "name": "SEQ_ME_ROULETTE",
-  "title": "Jingle: roulette",
+  "title": "Jingle: Battle Arcade",
   "group": "Jingles",
   "bank": "BASIC",
   "seconds": 2.4,
@@ -5444,12 +5620,13 @@
   ],
   "midi": "music/midi/SEQ_ME_ROULETTE.mid",
   "preview": "music/preview/SEQ_ME_ROULETTE.mp3",
-  "preview_seconds": 3.9
+  "preview_seconds": 3.9,
+  "who": "The Battle Arcade’s board."
  },
  {
   "seq": 1213,
   "name": "SEQ_ME_CASTLE",
-  "title": "Jingle: castle",
+  "title": "Jingle: Battle Castle",
   "group": "Jingles",
   "bank": "BASIC",
   "seconds": 2.7,
@@ -5467,12 +5644,13 @@
   ],
   "midi": "music/midi/SEQ_ME_CASTLE.mid",
   "preview": "music/preview/SEQ_ME_CASTLE.mp3",
-  "preview_seconds": 4.2
+  "preview_seconds": 4.2,
+  "who": "The Battle Castle."
  },
  {
   "seq": 1214,
   "name": "SEQ_ME_BPGET",
-  "title": "Jingle: bpget",
+  "title": "Jingle: BP",
   "group": "Jingles",
   "bank": "BASIC",
   "seconds": 3.7,
@@ -5491,7 +5669,8 @@
   ],
   "midi": "music/midi/SEQ_ME_BPGET.mid",
   "preview": "music/preview/SEQ_ME_BPGET.mp3",
-  "preview_seconds": 5.2
+  "preview_seconds": 5.2,
+  "who": "When you get Battle Points."
  },
  {
   "seq": 1215,
@@ -5513,13 +5692,14 @@
   ],
   "midi": "music/midi/SEQ_ME_MINIGAME.mid",
   "preview": "music/preview/SEQ_ME_MINIGAME.mp3",
-  "preview_seconds": 5.1
+  "preview_seconds": 5.1,
+  "who": "A minigame."
  },
  {
   "seq": 1216,
   "name": "SEQ_PL_BICYCLE",
-  "title": "Bicycle",
-  "group": "Everyday",
+  "title": "Cycling Road",
+  "group": "Routes",
   "bank": "BGM_FIELD15",
   "seconds": 38.5,
   "loop_from": 10.5,
@@ -5536,6 +5716,7 @@
   ],
   "midi": "music/midi/SEQ_PL_BICYCLE.mid",
   "preview": "music/preview/SEQ_PL_BICYCLE.mp3",
-  "preview_seconds": 40.0
+  "preview_seconds": 40.0,
+  "who": "Route 17, Cycling Road (the Sinnoh bike theme)."
  }
 ]

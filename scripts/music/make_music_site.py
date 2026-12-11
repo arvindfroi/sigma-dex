@@ -6,6 +6,10 @@ plays it (Creature Maker's DS player, the one that matches the game note for not
 OUT_DIR gets midi/<SEQ>.mid, preview/<SEQ>.mp3 and music_site.zip (both folders + engine/: the wasm player and the
 plugin's data file, for the GitHub release the website build downloads). The list goes to data/music/songs.json (titles and facts only, no game data: that one is in git).
 The MIDI and previews are Nintendo's music: published only as release files, never committed.
+
+Titles, groups and the "In Sigma" line come from data/music/song_facts.json (where each song really plays in rc8: map
+headers, scripts, code tables; written 2026-12-11 from scripts/music/song_scan.py's evidence). After editing it:
+    python3 make_music_site.py --facts-only      (rewrites data/music/songs.json's titles and lines, no ROM needed)
 """
 import argparse, json, os, re, shutil, subprocess, sys, zipfile
 
@@ -60,6 +64,18 @@ def group_of(name):
     return 'Other'
 
 
+def apply_facts(songs):
+    """Title, group and the spoiler-free "In Sigma" line of every song from data/music/song_facts.json."""
+    facts = json.load(open(os.path.join(ROOT, 'data/music/song_facts.json')))
+    for s in songs:
+        f = facts.get(str(s['seq']))
+        if not f: continue
+        s['title'] = f['title']
+        if f.get('group'): s['group'] = f['group']
+        s['who'] = f['where']; s.pop('who_nospoil', None)
+    return songs
+
+
 def seconds_of(tempo, tick):
     s, pt, pb = 0.0, 0, 120
     for t, b in sorted(tempo.items()):
@@ -69,6 +85,12 @@ def seconds_of(tempo, tick):
 
 
 def main():
+    if sys.argv[1:] == ['--facts-only']:
+        path = os.path.join(ROOT, 'data/music/songs.json')
+        songs = apply_facts(json.load(open(path)))
+        with open(path, 'w') as f:
+            json.dump(songs, f, ensure_ascii=False, indent=1)
+        print('wrote data/music/songs.json (%d songs) from song_facts.json' % len(songs)); return
     ap = argparse.ArgumentParser()
     ap.add_argument('rom'); ap.add_argument('out')
     ap.add_argument('--only', nargs='*'); ap.add_argument('--seconds', type=float, default=40.0)
@@ -134,6 +156,7 @@ def main():
     if not a.only:
         for s in songs:
             if s['seq'] in WHO: s['who'], s['who_nospoil'] = WHO[s['seq']]
+        apply_facts(songs)
         with open(os.path.join(ROOT, 'data/music/songs.json'), 'w') as f:
             json.dump(songs, f, ensure_ascii=False, indent=1)
         # the website's player for uploaded versions: Sigma DS's engine (plugin/sigma-web, built with
