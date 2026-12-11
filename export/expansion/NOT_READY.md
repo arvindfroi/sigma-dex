@@ -83,6 +83,7 @@ A Pokemon is exported once it has base stats, a valid type, an ability and a lev
 
 - Big musi: ability 'Heckler' is not in the game yet, left out
 - Blylem: ability 'Radiation Eater' is not in the game yet, left out
+- Bugmight: move 'Bugs Ultra' is not in the game yet, left out
 - Cabat: ability 'Heckler' is not in the game yet, left out
 - Chillalit: move 'Boiling Downpour' is not in the game yet, left out
 - Cloudgnome: evolution into Cloudjester left out until that Pokemon is ready

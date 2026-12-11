@@ -85,14 +85,15 @@ learnset:
     - {level: 55, move: Hammer Arm}
     - {level: 60, move: Megahorn}
     - {level: 64, move: Close Combat}
+    - {level: 67, move: Bugs Ultra}
   # e.g. [Cut, Solar Beam] - only the game's TMs and HMs
-  tm_hm: [Focus Punch, Bulk Up, Hidden Power, Sunny Day, Taunt, Hyper Beam, Protect,
-          Rain Dance, Earthquake, Return, Dig, Brick Break, Double Team, Rock Tomb,
-          Aerial Ace, Facade, Rest, Attract, Thief, Steel Wing, Focus Blast, Fling, Endure,
-          Drain Punch, Silver Wind, Payback, Giga Impact, Stone Edge, Swords Dance,
-          Rock Slide, X-Scissor, Sleep Talk, Poison Jab, Swagger, U-turn, Substitute,
-          Heavy Slam, Low Sweep, Struggle Bug, Bulldoze, Lunge, Brutal Swing, Body Press,
-          Coaching, Dual Wingbeat, Strength, Rock Smash]
+  tm_hm: [Focus Punch, Bulk Up, Hidden Power, Sunny Day, Hyper Beam, Protect, Rain Dance,
+          Earthquake, Return, Dig, Brick Break, Double Team, Rock Tomb, Aerial Ace, Facade,
+          Rest, Attract, Thief, Steel Wing, Focus Blast, Fling, Endure, Drain Punch,
+          Silver Wind, Payback, Giga Impact, Stone Edge, Swords Dance, Rock Slide,
+          X-Scissor, Sleep Talk, Poison Jab, Swagger, U-turn, Substitute, Heavy Slam,
+          Low Sweep, Struggle Bug, Bulldoze, Lunge, Brutal Swing, Body Press, Coaching,
+          Dual Wingbeat, Strength, Rock Smash]
   # moves a move tutor can teach it
   tutor: [Bug Bite, Bulk Up, Knock Off, Leech Life, First Impression]
   # only needed for the first stage of an evolution line

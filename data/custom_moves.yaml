@@ -26,6 +26,17 @@ moves:
   effect: Rain boosts its power instead of weakening it. Chance to Burn the target
   effect_chance: 10
   designer: Emil
+- id: bugs-ultra
+  name: Bugs Ultra
+  type: Bug
+  category: physical
+  power: 120
+  accuracy: 100
+  pp: 5
+  target: one opponent
+  effect: Lowers the user's Defense stat and Special Defense stat by one stage each.
+  similar_to: Close Combat
+  designer: Emil
 - id: cosmic-shield
   name: Cosmic Shield
   type: Psychic

@@ -32938,6 +32938,10 @@
           {
             "level": 64,
             "move": "Close Combat"
+          },
+          {
+            "level": 67,
+            "move": "Bugs Ultra"
           }
         ],
         "tm_hm": [
@@ -32945,7 +32949,6 @@
           "Bulk Up",
           "Hidden Power",
           "Sunny Day",
-          "Taunt",
           "Hyper Beam",
           "Protect",
           "Rain Dance",

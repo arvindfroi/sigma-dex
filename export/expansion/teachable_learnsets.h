@@ -4600,7 +4600,6 @@ static const u16 sBugmightTeachableLearnset[] = {
     MOVE_BULK_UP,
     MOVE_HIDDEN_POWER,
     MOVE_SUNNY_DAY,
-    MOVE_TAUNT,
     MOVE_HYPER_BEAM,
     MOVE_PROTECT,
     MOVE_RAIN_DANCE,
