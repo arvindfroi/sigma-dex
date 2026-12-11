@@ -74,7 +74,7 @@ moves:
   target: one opponent
   contact: true
   effect: A charming punch that has a chance to infatuate the target, regardless of gender excluding genderless
-    Pokémon
+    Pokémon. Usually goes first
   effect_chance: 50
   designer: Emil
 - id: foot-ball
@@ -394,6 +394,7 @@ moves:
   target: one opponent
   effect: Work like synthesis, but if full HP works like victory dance
   similar_to: Synthesis
+  designer: Emil & Arvind
 - id: toxic-love
   name: Toxic Love
   type: Poison
