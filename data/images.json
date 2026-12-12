@@ -13200,5 +13200,12 @@
     "file": "assets/concept-art/wild-claws/7717.png",
     "caption": "[ds-front2] sprite #1397",
     "editor": "Emil"
+  },
+  {
+    "id": 7725,
+    "species": "razershell",
+    "file": "assets/concept-art/razershell/7725.webp",
+    "caption": null,
+    "editor": "Ludvig"
   }
 ]
