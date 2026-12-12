@@ -1,0 +1,31 @@
+{
+ "v": 1,
+ "seed": 0,
+ "layers": [
+  {
+   "own": true,
+   "semi": 0.0,
+   "gain": 1.0,
+   "at": 0.0,
+   "rev": false
+  }
+ ],
+ "stretch": 1.0,
+ "sweep": -1.5,
+ "tone": 0.0,
+ "drive": 0.0,
+ "len": 1.6,
+ "vib": null,
+ "ring": {
+  "hz": 70.0,
+  "mix": 0.42
+ },
+ "echo": null,
+ "reasons": [
+  "Its own sound",
+  "Changed by hand: glide -1.5, buzz 0.42"
+ ],
+ "by": "Noora",
+ "at": "2026-12-12T22:30:39.493Z",
+ "audio": "assets/cries/ghurtling.wav"
+}

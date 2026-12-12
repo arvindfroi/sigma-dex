@@ -47224,7 +47224,7 @@
         "icon": null,
         "footprint": "hgss:175",
         "shiny_palette": "assets/shiny/ghurtling.json",
-        "cry": null
+        "cry": "assets/cries/ghurtling.json"
       },
       "engine": {
         "no_flip": false,
