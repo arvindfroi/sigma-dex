@@ -47248,7 +47248,7 @@
         "Ghost"
       ],
       "category": "Ghost Turtle",
-      "description": "The back half of its shell has turned\ninto a poisonous, floating gas. It drifts\nslowly through the sea and poisons fish\nthat swim too close.\n",
+      "description": "The back half of this turtle's shell has turned\ninto a poisonous, floating gas. It drifts\nslowly through the sea and poisons fish\nthat swim too close.\n",
       "height_m": 1.4,
       "weight_kg": 51.9,
       "body_color": "purple",
@@ -47626,7 +47626,8 @@
             "sp_attack": 95,
             "sp_defense": 136,
             "speed": 42
-          }
+          },
+          "look": "The back half of this sea turtle's shell has turned\ninto a poisonous, floating gas. It drifts\nslowly through the sea and poisons fish\nthat swim too close."
         }
       ],
       "learnset": {
