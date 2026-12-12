@@ -46990,7 +46990,7 @@
     },
     {
       "dex": 182,
-      "name": "Turtling",
+      "name": "Ghurtling",
       "credits": {
         "designer": "Noora",
         "artist": "Noora"
@@ -47000,10 +47000,10 @@
         "Poison"
       ],
       "category": "Hatchling",
-      "description": "It has just hatched and still hides in\nits eggshell. It is weak and timid, and\nit pulls in its head at the slightest\nsound.\n",
+      "description": "It has just hatched and still partially hides in\nits eggshell, careful about stepping into the world. It is curious, yet timid, and it pulls in its head at the slightest\nsound.\n",
       "height_m": 0.4,
-      "weight_kg": 4.7,
-      "body_color": "yellow",
+      "weight_kg": 6.7,
+      "body_color": "purple",
       "abilities": {
         "primary": "Egg Armor",
         "secondary": null,
@@ -47181,15 +47181,13 @@
       },
       "encounters": [],
       "design": {
-        "concept": "A baby turtle in a broken eggshell.",
+        "concept": "A baby turtle in a somewhat broken eggshell.",
         "name_origin": null,
         "notes": null,
         "wishes": null,
-        "claude_fill": false,
+        "claude_fill": true,
         "filled_by_claude": [
           "height",
-          "weight",
-          "body color",
           "catch rate",
           "base exp",
           "growth rate",
@@ -47198,16 +47196,11 @@
           "egg groups",
           "egg cycles",
           "category",
-          "description",
           "body shape",
-          "movement",
-          "concept",
           "footprint"
         ],
         "claude_sure": {
           "height": 45,
-          "weight": 35,
-          "body color": 90,
           "catch rate": 60,
           "base exp": 85,
           "growth rate": 62,
@@ -47216,14 +47209,11 @@
           "egg groups": 43,
           "egg cycles": 65,
           "category": 70,
-          "description": 70,
           "body shape": 80,
-          "movement": 80,
-          "concept": 75,
           "footprint": 60
         },
         "body_shape": "a head and a base",
-        "movement": "It walks on four legs.",
+        "movement": "It's shell slithers along the ground.",
         "look": "Baby turtle inside of an hatched egg"
       },
       "assets": {

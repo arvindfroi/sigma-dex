@@ -987,7 +987,7 @@ DS sprites for Origin HeartGold (approved in the sprite studio, not counted in t
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon, shiny palette
 
-### #182 [Turtling](data/species/ghurtling.yaml) - 79%
+### #182 [Ghurtling](data/species/ghurtling.yaml) - 79%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon, cry
