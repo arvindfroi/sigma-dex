@@ -196,7 +196,7 @@ What is still missing for each one: [TODO.md](TODO.md)
 | 185 | [Clut](data/species/clut.yaml) | Ground / Poison | Super Simple | 220 |  | 76% |
 | 186 | [Frankline](data/species/franklin.yaml) | Steel / Fairy | Cute Charm, Unburden, Hustle (H) | 327 | Franklion (Lv 30) | 34% |
 | 187 | [Franklion](data/species/franklion.yaml) | Steel / Fairy | Cute Charm, Unburden, Maneo el maneo (H) | 485 |  | 34% |
-| 188 | [razershell](data/species/razershell.yaml) |  |  |  |  | 7% |
+| 188 | [razershell](data/species/razershell.yaml) | Water / Bug |  |  |  | 10% |
 | 189 | *open slot* | | | | | |
 | 190 | *open slot* | | | | | |
 | 191 | *open slot* | | | | | |

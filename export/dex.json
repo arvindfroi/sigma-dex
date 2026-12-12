@@ -48225,7 +48225,10 @@
         "designer": "Ludvig",
         "artist": "Ludvig"
       },
-      "types": [],
+      "types": [
+        "Water",
+        "Bug"
+      ],
       "category": null,
       "description": null,
       "height_m": null,

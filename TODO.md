@@ -9,7 +9,7 @@ A Pokemon is complete when every item below is filled in. What each field means:
 
 | Area | Item | Filled in |
 |------|------|----------:|
-| Identity | types | 227 / 228 |
+| Identity | types | 228 / 228 |
 | Identity | designer credit | 225 / 228 |
 | Dex page | category | 220 / 228 |
 | Dex page | description | 220 / 228 |
@@ -1029,9 +1029,8 @@ DS sprites for Origin HeartGold (approved in the sprite studio, not counted in t
 - **Design:** concept
 - **Art:** front sprite, front animation frame, back sprite, icon, footprint, cry
 
-### #188 [razershell](data/species/razershell.yaml) - 7%
+### #188 [razershell](data/species/razershell.yaml) - 10%
 
-- **Identity:** types
 - **Dex page:** category, description, height, weight, body color
 - **Stats:** base stats, ability, EV yield, catch rate, base exp, growth rate, base friendship
 - **Breeding:** gender, egg groups, egg cycles
