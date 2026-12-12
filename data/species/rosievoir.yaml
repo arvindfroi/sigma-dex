@@ -22,7 +22,7 @@ body_color: white        # red blue yellow green black brown purple gray white p
 # --- Battle data ---
 abilities:
   primary: Serene Grace
-  secondary:             # optional
+  secondary: Trace       # optional
   hidden:                # optional
 
 base_stats:              # each 1-255

@@ -37874,7 +37874,7 @@
       "body_color": "white",
       "abilities": {
         "primary": "Serene Grace",
-        "secondary": null,
+        "secondary": "Trace",
         "hidden": null
       },
       "base_stats": {
