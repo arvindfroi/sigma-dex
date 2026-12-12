@@ -6,7 +6,7 @@ credits:
   designer: Noora        # who came up with it (Discord name)
   artist: Noora          # who drew the concept art
 
-types: [Ghost, Poison]   # 1 or 2 types, e.g. [Grass, Steel]
+types: [Poison, Ghost]   # 1 or 2 types, e.g. [Grass, Steel]
 
 # --- Pokedex page ---
 category: Ghost Turtle   # e.g. Seed  (shown in game as "Seed Pokemon"), max 12 characters
@@ -58,13 +58,10 @@ evolutions: []
 #     note:              # anything else worth knowing
 
 # --- Forms: other forms of this Pokemon (only what differs from the normal form) ---
-forms: []
-# forms:
-#   - name: Winter form    # what the form is called
-#     changes: looks       # looks = only its pictures | battle = its type, stats or ability too
-#     how: It turns white when it snows.   # how and when it changes form
-#     types: [Ice]         # only if they differ
-#     look: It is white with ...           # what it looks like in this form
+forms:
+  - name: Ghurtoise
+    changes: battle
+    types: [Ghost, Poison]
 
 # --- Moves ---
 learnset:
@@ -120,16 +117,15 @@ encounters: []           # e.g. [{location: Route 1, method: grass, levels: 2-4,
 
 # --- Design ---
 design:
-  concept: A sea turtle whose shell is melting into a floating ghostly substance.
+  concept: A sea turtle whose shell is melting into a floating poisonous substance.
   name_origin:
   notes:
   wishes:                # for Claude: how it should play, move ideas
-  claude_fill: false     # true = Claude may fill in what is missing
+  claude_fill: true      # true = Claude may fill in what is missing
   # fields Claude filled in (people can change them)
   filled_by_claude: [level-up moves, "TM/HM moves", tutor moves, height, weight, body color,
                      catch rate, base exp, growth rate, base friendship, gender, egg groups,
-                     egg cycles, category, description, body shape, movement, concept,
-                     footprint]
+                     egg cycles, category, description, body shape, movement, footprint]
   claude_sure:             # how sure Claude is about each field it filled in, 0-100 (docs/DEX_DATA.md#letting-claude-fill-in-a-pokemon)
     level-up moves: 55
     "TM/HM moves": 60
@@ -148,11 +144,10 @@ design:
     description: 70
     body shape: 80
     movement: 80
-    concept: 75
     footprint: 60
   body_shape: a body with fins # for the sprite studio, e.g. a quadruped body (docs/ART.md#the-sprite-studio)
   movement: "It floats in the air, swimming with its fins."
-  look: "sea turtle, shell mostly normal but bottom half as a floating substance"
+  look: "sea turtle, shell mostly normal but bottom half as a floating substance."
 
 # --- Assets (paths inside this repo, leave empty until the file exists) ---
 assets:

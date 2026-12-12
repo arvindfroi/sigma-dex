@@ -47244,8 +47244,8 @@
         "artist": "Noora"
       },
       "types": [
-        "Ghost",
-        "Poison"
+        "Poison",
+        "Ghost"
       ],
       "category": "Ghost Turtle",
       "description": "The lower half of its shell has turned\ninto a ghostly, floating gas. It drifts\nslowly through the sea and poisons fish\nthat swim too close.\n",
@@ -47282,7 +47282,16 @@
         "rare": null
       },
       "evolutions": [],
-      "forms": [],
+      "forms": [
+        {
+          "name": "Ghurtoise",
+          "changes": "battle",
+          "types": [
+            "Ghost",
+            "Poison"
+          ]
+        }
+      ],
       "learnset": {
         "level_up": [
           {
@@ -47476,11 +47485,11 @@
       },
       "encounters": [],
       "design": {
-        "concept": "A sea turtle whose shell is melting into a floating ghostly substance.",
+        "concept": "A sea turtle whose shell is melting into a floating poisonous substance.",
         "name_origin": null,
         "notes": null,
         "wishes": null,
-        "claude_fill": false,
+        "claude_fill": true,
         "filled_by_claude": [
           "level-up moves",
           "TM/HM moves",
@@ -47499,7 +47508,6 @@
           "description",
           "body shape",
           "movement",
-          "concept",
           "footprint"
         ],
         "claude_sure": {
@@ -47520,12 +47528,11 @@
           "description": 70,
           "body shape": 80,
           "movement": 80,
-          "concept": 75,
           "footprint": 60
         },
         "body_shape": "a body with fins",
         "movement": "It floats in the air, swimming with its fins.",
-        "look": "sea turtle, shell mostly normal but bottom half as a floating substance"
+        "look": "sea turtle, shell mostly normal but bottom half as a floating substance."
       },
       "assets": {
         "concept_art": "assets/concept-art/ghurtle/6145.webp",
@@ -47593,7 +47600,16 @@
         "rare": null
       },
       "evolutions": [],
-      "forms": [],
+      "forms": [
+        {
+          "name": "Ghurtle",
+          "changes": "battle",
+          "abilities": {
+            "secondary": "Anger Shell",
+            "hidden": "Dry Skin"
+          }
+        }
+      ],
       "learnset": {
         "level_up": [
           {
