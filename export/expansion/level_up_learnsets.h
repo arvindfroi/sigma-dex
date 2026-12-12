@@ -3451,6 +3451,11 @@ static const struct LevelUpMove sSubwoocaLevelUpLearnset[] = {
     LEVEL_UP_END
 };
 
+static const struct LevelUpMove sRazershellLevelUpLearnset[] = {
+    LEVEL_UP_MOVE( 1, MOVE_CRABHAMMER),
+    LEVEL_UP_END
+};
+
 static const struct LevelUpMove sMantrageLevelUpLearnset[] = {
     LEVEL_UP_MOVE( 1, MOVE_ASTONISH),
     LEVEL_UP_MOVE( 1, MOVE_WITHDRAW),
