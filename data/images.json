@@ -11074,13 +11074,6 @@
     "editor": "BUST"
   },
   {
-    "id": 6246,
-    "species": "ghurtling",
-    "file": "assets/concept-art/ghurtling/6246.png",
-    "caption": "[ds-front] sprite #1155",
-    "editor": "Emil Venge-Kvamme"
-  },
-  {
     "id": 6247,
     "species": "ghurtling",
     "file": "assets/concept-art/ghurtling/6247.png",
@@ -11099,13 +11092,6 @@
     "species": "ghurtling",
     "file": "assets/concept-art/ghurtling/6250.png",
     "caption": "[ds-front2] sprite #1155",
-    "editor": "Emil Venge-Kvamme"
-  },
-  {
-    "id": 6251,
-    "species": "ghurtling",
-    "file": "assets/concept-art/ghurtling/6251.png",
-    "caption": "[ds-back2] sprite #1155",
     "editor": "Emil Venge-Kvamme"
   },
   {
@@ -12313,13 +12299,6 @@
     "editor": "Arvind"
   },
   {
-    "id": 7401,
-    "species": "ghurtling",
-    "file": "assets/concept-art/ghurtling/7401.png",
-    "caption": "[ds-icon] sprite #1346",
-    "editor": "Arvind"
-  },
-  {
     "id": 7407,
     "species": "iron-wire",
     "file": "assets/concept-art/iron-wire/7407.png",
@@ -13214,5 +13193,26 @@
     "file": "assets/concept-art/razershell/7726.webp",
     "caption": "pasted",
     "editor": "Ludvig"
+  },
+  {
+    "id": 7727,
+    "species": "ghurtling",
+    "file": "assets/concept-art/ghurtling/7727.png",
+    "caption": "[ds-front] sprite #1398",
+    "editor": "Noora"
+  },
+  {
+    "id": 7729,
+    "species": "ghurtling",
+    "file": "assets/concept-art/ghurtling/7729.png",
+    "caption": "[ds-icon] sprite #1398",
+    "editor": "Noora"
+  },
+  {
+    "id": 7732,
+    "species": "ghurtling",
+    "file": "assets/concept-art/ghurtling/7732.png",
+    "caption": "[ds-back2] sprite #1398",
+    "editor": "Noora"
   }
 ]

@@ -47248,7 +47248,7 @@
         "Ghost"
       ],
       "category": "Ghost Turtle",
-      "description": "The lower half of its shell has turned\ninto a ghostly, floating gas. It drifts\nslowly through the sea and poisons fish\nthat swim too close.\n",
+      "description": "The back half of its shell has turned\ninto a poisonous, floating gas. It drifts\nslowly through the sea and poisons fish\nthat swim too close.\n",
       "height_m": 1.4,
       "weight_kg": 51.9,
       "body_color": "purple",
@@ -47293,7 +47293,16 @@
           "abilities": {
             "secondary": "Anger Shell",
             "hidden": "Sand Rush"
-          }
+          },
+          "base_stats": {
+            "hp": 67,
+            "attack": 95,
+            "defense": 136,
+            "sp_attack": 45,
+            "sp_defense": 95,
+            "speed": 42
+          },
+          "look": "The Ghost Turtle Pokemon It wanders through old swamps on its strong legs. A poisonous purple mist seeps from its shell and makes plants wither where it walks."
         }
       ],
       "learnset": {
@@ -47509,7 +47518,6 @@
           "egg groups",
           "egg cycles",
           "category",
-          "description",
           "body shape",
           "movement",
           "footprint"
@@ -47529,7 +47537,6 @@
           "egg groups": 43,
           "egg cycles": 65,
           "category": 70,
-          "description": 70,
           "body shape": 80,
           "movement": 80,
           "footprint": 60
@@ -47545,7 +47552,7 @@
         "back_sprite": null,
         "icon": null,
         "footprint": "hgss:8",
-        "shiny_palette": null,
+        "shiny_palette": "assets/shiny/ghurtle.json",
         "cry": "assets/cries/ghurtle.json"
       },
       "engine": {

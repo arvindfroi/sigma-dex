@@ -11,8 +11,8 @@ types: [Poison, Ghost]   # 1 or 2 types, e.g. [Grass, Steel]
 # --- Pokedex page ---
 category: Ghost Turtle   # e.g. Seed  (shown in game as "Seed Pokemon"), max 12 characters
 description: |           # the Pokedex entry text: max 4 lines of about 40 characters
-  The lower half of its shell has turned
-  into a ghostly, floating gas. It drifts
+  The back half of its shell has turned
+  into a poisonous, floating gas. It drifts
   slowly through the sea and poisons fish
   that swim too close.
 height_m: 1.4            # e.g. 0.7
@@ -63,6 +63,8 @@ forms:
     changes: battle
     types: [Ghost, Poison]
     abilities: {secondary: Anger Shell, hidden: Sand Rush}
+    base_stats: {hp: 67, attack: 95, defense: 136, sp_attack: 45, sp_defense: 95, speed: 42}
+    look: The Ghost Turtle Pokemon It wanders through old swamps on its strong legs. A poisonous purple mist seeps from its shell and makes plants wither where it walks.
 
 # --- Moves ---
 learnset:
@@ -126,7 +128,7 @@ design:
   # fields Claude filled in (people can change them)
   filled_by_claude: [level-up moves, "TM/HM moves", tutor moves, height, weight, body color,
                      catch rate, base exp, growth rate, base friendship, gender, egg groups,
-                     egg cycles, category, description, body shape, movement, footprint]
+                     egg cycles, category, body shape, movement, footprint]
   claude_sure:             # how sure Claude is about each field it filled in, 0-100 (docs/DEX_DATA.md#letting-claude-fill-in-a-pokemon)
     level-up moves: 55
     "TM/HM moves": 60
@@ -142,7 +144,6 @@ design:
     egg groups: 43
     egg cycles: 65
     category: 70
-    description: 70
     body shape: 80
     movement: 80
     footprint: 60
@@ -158,7 +159,7 @@ assets:
   back_sprite:           # back.png       64x64, same 16 colors as the front
   icon:                  # icon.png       32x64, two frames stacked
   footprint: "hgss:8"    # footprint.png  16x16, black and white
-  shiny_palette:         # shiny.pal      the 16 colors of the shiny version
+  shiny_palette: "assets/shiny/ghurtle.json"
   cry: "assets/cries/ghurtle.json" # sound file
 
 # --- Game engine details (only matter once sprites exist, see docs/GAME_TECH.md#the-game-we-build-on) ---
