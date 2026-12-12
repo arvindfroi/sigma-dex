@@ -62,6 +62,7 @@ forms:
   - name: Ghurtle
     changes: battle
     abilities: {secondary: Anger Shell, hidden: Dry Skin}
+    base_stats: {hp: 67, attack: 45, defense: 95, sp_attack: 95, sp_defense: 136, speed: 42}
 
 # --- Moves ---
 learnset:
@@ -158,8 +159,8 @@ assets:
   back_sprite:           # back.png       64x64, same 16 colors as the front
   icon:                  # icon.png       32x64, two frames stacked
   footprint: "hgss:389"  # footprint.png  16x16, black and white
-  shiny_palette:         # shiny.pal      the 16 colors of the shiny version
-  cry:                   # sound file
+  shiny_palette: "assets/shiny/ghortoise.json"
+  cry: "assets/cries/ghortoise.json" # sound file
 
 # --- Game engine details (only matter once sprites exist, see docs/GAME_TECH.md#the-game-we-build-on) ---
 engine:

@@ -1,0 +1,31 @@
+{
+ "v": 1,
+ "seed": 0,
+ "layers": [
+  {
+   "own": true,
+   "semi": -2.5,
+   "gain": 1.0,
+   "at": 0.0,
+   "rev": false
+  }
+ ],
+ "stretch": 0.8,
+ "sweep": 0.0,
+ "tone": -0.45,
+ "drive": 0.0,
+ "len": 1.6,
+ "vib": null,
+ "ring": null,
+ "echo": {
+  "ms": 100.0,
+  "gain": 0.34
+ },
+ "reasons": [
+  "Its own sound",
+  "Changed by hand: pitch -2.5, length 0.8, brightness -0.45, echo 0.34"
+ ],
+ "by": "Noora",
+ "at": "2026-12-12T22:54:13.808Z",
+ "audio": "assets/cries/ghortoise.wav"
+}

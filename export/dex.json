@@ -47289,7 +47289,11 @@
           "types": [
             "Ghost",
             "Poison"
-          ]
+          ],
+          "abilities": {
+            "secondary": "Anger Shell",
+            "hidden": "Sand Rush"
+          }
         }
       ],
       "learnset": {
@@ -47542,7 +47546,7 @@
         "icon": null,
         "footprint": "hgss:8",
         "shiny_palette": null,
-        "cry": null
+        "cry": "assets/cries/ghurtle.json"
       },
       "engine": {
         "no_flip": false,
@@ -47607,6 +47611,14 @@
           "abilities": {
             "secondary": "Anger Shell",
             "hidden": "Dry Skin"
+          },
+          "base_stats": {
+            "hp": 67,
+            "attack": 45,
+            "defense": 95,
+            "sp_attack": 95,
+            "sp_defense": 136,
+            "speed": 42
           }
         }
       ],
@@ -47855,8 +47867,8 @@
         "back_sprite": null,
         "icon": null,
         "footprint": "hgss:389",
-        "shiny_palette": null,
-        "cry": null
+        "shiny_palette": "assets/shiny/ghortoise.json",
+        "cry": "assets/cries/ghortoise.json"
       },
       "engine": {
         "no_flip": false,
