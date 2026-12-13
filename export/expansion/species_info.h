@@ -6029,56 +6029,6 @@
         FOOTPRINT(QuestionMark)
     },
 
-    [SPECIES_RAYMON] =
-    {
-        .baseHP = 255,
-        .baseAttack = 10,
-        .baseDefense = 10,
-        .baseSpeed = 55,
-        .baseSpAttack = 75,
-        .baseSpDefense = 135,
-        .types = MON_TYPES(TYPE_NORMAL),
-        .catchRate = 45,
-        .expYield = 190,
-        .evYield_HP = 2,
-        .genderRatio = PERCENT_FEMALE(50),
-        .eggCycles = 20,
-        .friendship = STANDARD_FRIENDSHIP,
-        .growthRate = GROWTH_FAST,
-        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FAIRY),
-        .abilities = { ABILITY_NATURAL_CURE, ABILITY_BAD_DREAMS, ABILITY_NONE },
-        .bodyColor = BODY_COLOR_YELLOW,
-        .speciesName = _("Raymon"),
-        .cryId = CRY_NONE,
-        .natDexNum = NATIONAL_DEX_RAYMON,
-        .categoryName = _("Limbless"),
-        .height = 10,
-        .weight = 180,
-        .description = COMPOUND_STRING(
-            "Its hands and feet float freely around\n"
-            "its body. It can throw its fist like a\n"
-            "ball and it always comes back to it."),
-        .pokemonScale = 256,
-        .pokemonOffset = 0,
-        .trainerScale = 256,
-        .trainerOffset = 0,
-        .frontPic = gMonFrontPic_CircledQuestionMark,
-        .frontPicSize = MON_COORDS_SIZE(64, 64),
-        .frontPicYOffset = 0,
-        .frontAnimFrames = sAnims_SingleFramePlaceHolder,
-        .backPic = gMonBackPic_CircledQuestionMark,
-        .backPicSize = MON_COORDS_SIZE(64, 64),
-        .backPicYOffset = 7,
-        .backAnimId = BACK_ANIM_NONE,
-        .palette = gMonPalette_CircledQuestionMark,
-        .shinyPalette = gMonShinyPalette_CircledQuestionMark,
-        .iconSprite = gMonIcon_QuestionMark,
-        .iconPalIndex = 0,
-        .levelUpLearnset = sRaymonLevelUpLearnset,
-        .teachableLearnset = sRaymonTeachableLearnset,
-        FOOTPRINT(QuestionMark)
-    },
-
     [SPECIES_CRYSTEEL] =
     {
         .baseHP = 40,

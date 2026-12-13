@@ -3016,16 +3016,6 @@ static const struct LevelUpMove sVenoraxLevelUpLearnset[] = {
     LEVEL_UP_END
 };
 
-static const struct LevelUpMove sRaymonLevelUpLearnset[] = {
-    LEVEL_UP_MOVE( 5, MOVE_SELF_DESTRUCT),
-    LEVEL_UP_MOVE(15, MOVE_WILL_O_WISP),
-    LEVEL_UP_MOVE(22, MOVE_STUN_SPORE),
-    LEVEL_UP_MOVE(32, MOVE_TOXIC),
-    LEVEL_UP_MOVE(33, MOVE_SPORE),
-    LEVEL_UP_MOVE(66, MOVE_ABSORB),
-    LEVEL_UP_END
-};
-
 static const struct LevelUpMove sCrysteelLevelUpLearnset[] = {
     LEVEL_UP_MOVE( 1, MOVE_LEER),
     LEVEL_UP_MOVE( 1, MOVE_TACKLE),

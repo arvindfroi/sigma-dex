@@ -4298,20 +4298,6 @@
     "editor": null
   },
   {
-    "id": 1573,
-    "species": "raymon",
-    "file": "assets/concept-art/raymon/1573.webp",
-    "caption": null,
-    "editor": null
-  },
-  {
-    "id": 1574,
-    "species": "raymon",
-    "file": "assets/concept-art/raymon/1574.png",
-    "caption": null,
-    "editor": null
-  },
-  {
     "id": 1579,
     "species": "meowthwo",
     "file": "assets/concept-art/meowthwo/1579.webp",
@@ -13216,13 +13202,6 @@
     "editor": "Noora"
   },
   {
-    "id": 7733,
-    "species": "razershell",
-    "file": "assets/concept-art/razershell/7733.png",
-    "caption": "[ds-front] sprite #1402",
-    "editor": "Emil Venge-Kvamme"
-  },
-  {
     "id": 7734,
     "species": "razershell",
     "file": "assets/concept-art/razershell/7734.png",
@@ -13248,6 +13227,13 @@
     "species": "razershell",
     "file": "assets/concept-art/razershell/7751.png",
     "caption": "[ds-front2] sprite #1403",
+    "editor": "Emil Venge-Kvamme"
+  },
+  {
+    "id": 7763,
+    "species": "razershell",
+    "file": "assets/concept-art/razershell/7763.png",
+    "caption": "[ds-front] sprite #1406",
     "editor": "Emil Venge-Kvamme"
   }
 ]

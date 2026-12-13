@@ -3253,34 +3253,6 @@ SINGLE_BATTLE_TEST("Sigma dex: Venorax can use its first move in battle")
     }
 }
 
-TEST("Sigma dex: Raymon has the data from its species file")
-{
-    const struct SpeciesInfo *info = &gSpeciesInfo[SPECIES_RAYMON];
-    EXPECT_EQ(info->baseHP, 255);
-    EXPECT_EQ(info->baseAttack, 10);
-    EXPECT_EQ(info->baseDefense, 10);
-    EXPECT_EQ(info->baseSpeed, 55);
-    EXPECT_EQ(info->baseSpAttack, 75);
-    EXPECT_EQ(info->baseSpDefense, 135);
-    EXPECT_EQ(info->types[0], TYPE_NORMAL);
-    EXPECT_EQ(info->types[1], TYPE_NORMAL);
-    EXPECT_EQ(info->abilities[0], ABILITY_NATURAL_CURE);
-    EXPECT_EQ(info->levelUpLearnset[0].move, MOVE_SELF_DESTRUCT);
-    EXPECT_EQ(GetSpeciesName(SPECIES_RAYMON)[0], CHAR_R);
-}
-
-SINGLE_BATTLE_TEST("Sigma dex: Raymon can use its first move in battle")
-{
-    GIVEN {
-        PLAYER(SPECIES_RAYMON) { Moves(MOVE_SELF_DESTRUCT); }
-        OPPONENT(SPECIES_WOBBUFFET);
-    } WHEN {
-        TURN { MOVE(player, MOVE_SELF_DESTRUCT); }
-    } SCENE {
-        ANIMATION(ANIM_TYPE_MOVE, MOVE_SELF_DESTRUCT, player);
-    }
-}
-
 TEST("Sigma dex: Crysteel has the data from its species file")
 {
     const struct SpeciesInfo *info = &gSpeciesInfo[SPECIES_CRYSTEEL];
