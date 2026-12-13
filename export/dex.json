@@ -46620,12 +46620,12 @@
         "hidden": "Thick Fat"
       },
       "base_stats": {
-        "hp": 95,
-        "attack": 70,
+        "hp": 90,
+        "attack": 65,
         "defense": 72,
         "sp_attack": 125,
         "sp_defense": 88,
-        "speed": 80
+        "speed": 90
       },
       "ev_yield": {
         "sp_attack": 3
