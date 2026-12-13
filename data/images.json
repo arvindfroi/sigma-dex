@@ -13249,5 +13249,19 @@
     "file": "assets/concept-art/paradoxia/7774.png",
     "caption": null,
     "editor": "Ivar"
+  },
+  {
+    "id": 7787,
+    "species": "paradoxia",
+    "file": "assets/concept-art/paradoxia/7787.png",
+    "caption": "[ds-front] sprite #1409",
+    "editor": "Ivar"
+  },
+  {
+    "id": 7788,
+    "species": "paradoxia",
+    "file": "assets/concept-art/paradoxia/7788.png",
+    "caption": "[ds-back] sprite #1409",
+    "editor": "Ivar"
   }
 ]
