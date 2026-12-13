@@ -3850,8 +3850,8 @@ TEST("Sigma dex: razershell has the data from its species file")
     EXPECT_EQ(info->baseSpeed, 40);
     EXPECT_EQ(info->baseSpAttack, 55);
     EXPECT_EQ(info->baseSpDefense, 105);
-    EXPECT_EQ(info->types[0], TYPE_WATER);
-    EXPECT_EQ(info->types[1], TYPE_BUG);
+    EXPECT_EQ(info->types[0], TYPE_BUG);
+    EXPECT_EQ(info->types[1], TYPE_WATER);
     EXPECT_EQ(info->abilities[0], ABILITY_HYPER_CUTTER);
     EXPECT_EQ(info->levelUpLearnset[0].move, MOVE_CRABHAMMER);
     EXPECT_EQ(GetSpeciesName(SPECIES_RAZERSHELL)[0], CHAR_R);

@@ -13242,5 +13242,12 @@
     "file": "assets/concept-art/razershell/7739.png",
     "caption": "[ds-back2] sprite #1402",
     "editor": "Emil Venge-Kvamme"
+  },
+  {
+    "id": 7751,
+    "species": "razershell",
+    "file": "assets/concept-art/razershell/7751.png",
+    "caption": "[ds-front2] sprite #1403",
+    "editor": "Emil Venge-Kvamme"
   }
 ]
