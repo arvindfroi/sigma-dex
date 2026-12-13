@@ -24786,14 +24786,15 @@
       },
       "base_stats": {
         "hp": 100,
-        "attack": 100,
-        "defense": 90,
+        "attack": 110,
+        "defense": 95,
         "sp_attack": 75,
-        "sp_defense": 130,
+        "sp_defense": 115,
         "speed": 35
       },
       "ev_yield": {
-        "sp_defense": 3
+        "attack": 1,
+        "sp_defense": 2
       },
       "catch_rate": 75,
       "base_exp": 186,

@@ -1941,11 +1941,11 @@ TEST("Sigma dex: ROKU has the data from its species file")
 {
     const struct SpeciesInfo *info = &gSpeciesInfo[SPECIES_ROKU];
     EXPECT_EQ(info->baseHP, 100);
-    EXPECT_EQ(info->baseAttack, 100);
-    EXPECT_EQ(info->baseDefense, 90);
+    EXPECT_EQ(info->baseAttack, 110);
+    EXPECT_EQ(info->baseDefense, 95);
     EXPECT_EQ(info->baseSpeed, 35);
     EXPECT_EQ(info->baseSpAttack, 75);
-    EXPECT_EQ(info->baseSpDefense, 130);
+    EXPECT_EQ(info->baseSpDefense, 115);
     EXPECT_EQ(info->types[0], TYPE_GROUND);
     EXPECT_EQ(info->types[1], TYPE_PSYCHIC);
     EXPECT_EQ(info->abilities[0], ABILITY_MAGICIAN);
