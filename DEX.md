@@ -149,7 +149,7 @@ What is still missing for each one: [TODO.md](TODO.md)
 | 138 | [Strawboo](data/species/strawboo.yaml) | Water | Lightning Rod, Enticing Lure, Marvel Scale (H) | 240 | Wreckingbo (Lv 30) | 83% |
 | 139 | [Wreckingbo](data/species/wreckingboo.yaml) | Water | Lightning Rod, Enticing Lure, Marvel Scale (H) | 340 | Wreckdrake (Lv 48) | 79% |
 | 140 | [Wreckdrake](data/species/wreckingdrake.yaml) | Water / Dragon | Lightning Rod, Enticing Lure, Marvel Scale (H) | 540 |  | 79% |
-| 141 | [Rosie](data/species/rosie.yaml) | Grass / Psychic | Serene Grace | 410 | Rosievoir (Lv 40) | 79% |
+| 141 | [Rosie](data/species/rosie.yaml) | Grass / Psychic | Serene Grace, Trace | 410 | Rosievoir (Lv 40) | 79% |
 | 142 | [Rosievoir](data/species/rosievoir.yaml) | Grass / Psychic | Serene Grace, Trace | 505 |  | 83% |
 | 143 | [Sealma](data/species/whaldrill0.yaml) | Ice / Ground | Slush Rush, Sand Rush, Thick Fat (H) | 280 | Narburr (Lv 25) | 83% |
 | 144 | [Narburr](data/species/whaldrill.yaml) | Ice / Ground | Comatose, Oblivious, Thick Fat (H) | 450 | Whaldrill (Lv 42) | 83% |
@@ -157,7 +157,7 @@ What is still missing for each one: [TODO.md](TODO.md)
 | 146 | [Venofrib](data/species/venofrib.yaml) | Poison | Color Change, Poison Point, Protean (H) | 320 | Vendepiede (Lv 18) | 83% |
 | 147 | [Vendepiede](data/species/vendepiede.yaml) | Poison / Fire | Color Change, Spicy Spray, Protean (H) | 420 | Venorax (Lv 38) | 83% |
 | 148 | [Venorax](data/species/venorax.yaml) | Poison / Fire | Color Change, Spicy Spray, Protean (H) | 530 |  | 83% |
-| 149 | [Paradoxia](data/species/paradoxia.yaml) | Psychic / Steel | Bad Dreams, Huge Power | 580 |  | 28% |
+| 149 | [Paradoxia](data/species/paradoxia.yaml) | Psychic / Steel | Bad Dreams | 515 |  | 31% |
 | 150 | [Crysteel](data/species/crysteel.yaml) | Steel / Rock | Clear Body, Pickup, Sand Force (H) | 290 | Crystax (Lv 35) | 83% |
 | 151 | [Crystax](data/species/crystax.yaml) | Steel / Rock | Crystal Body, Tough Claws, Sand Force (H) | 510 |  | 83% |
 | 152 | [Whyrmshade](data/species/whyrmshade.yaml) | Ghost | Cursed Body, Levitate, Infiltrator (H) | 340 | Abysspero (Lv 45) | 83% |

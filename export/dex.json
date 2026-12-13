@@ -37596,7 +37596,7 @@
       "body_color": "green",
       "abilities": {
         "primary": "Serene Grace",
-        "secondary": null,
+        "secondary": "Trace",
         "hidden": null
       },
       "base_stats": {
@@ -39821,18 +39821,21 @@
       "body_color": null,
       "abilities": {
         "primary": "Bad Dreams",
-        "secondary": "Huge Power",
+        "secondary": null,
         "hidden": null
       },
       "base_stats": {
-        "hp": 80,
-        "attack": 75,
-        "defense": 80,
-        "sp_attack": 130,
-        "sp_defense": 90,
-        "speed": 125
+        "hp": 70,
+        "attack": 65,
+        "defense": 65,
+        "sp_attack": 120,
+        "sp_defense": 80,
+        "speed": 115
       },
-      "ev_yield": null,
+      "ev_yield": {
+        "sp_attack": 2,
+        "speed": 1
+      },
       "catch_rate": null,
       "base_exp": null,
       "growth_rate": null,
