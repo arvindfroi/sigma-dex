@@ -3903,8 +3903,8 @@ TEST("Sigma dex: Razershell has the data from its species file")
     EXPECT_EQ(info->baseHP, 67);
     EXPECT_EQ(info->baseAttack, 132);
     EXPECT_EQ(info->baseDefense, 108);
-    EXPECT_EQ(info->baseSpeed, 40);
-    EXPECT_EQ(info->baseSpAttack, 48);
+    EXPECT_EQ(info->baseSpeed, 43);
+    EXPECT_EQ(info->baseSpAttack, 45);
     EXPECT_EQ(info->baseSpDefense, 100);
     EXPECT_EQ(info->types[0], TYPE_BUG);
     EXPECT_EQ(info->types[1], TYPE_WATER);

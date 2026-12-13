@@ -48136,9 +48136,9 @@
         "hp": 67,
         "attack": 132,
         "defense": 108,
-        "sp_attack": 48,
+        "sp_attack": 45,
         "sp_defense": 100,
-        "speed": 40
+        "speed": 43
       },
       "ev_yield": {
         "attack": 3
