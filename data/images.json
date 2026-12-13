@@ -11179,13 +11179,6 @@
     "editor": null
   },
   {
-    "id": 6476,
-    "species": "big-musi",
-    "file": "assets/concept-art/big-musi/6476.png",
-    "caption": "[ds-front] sprite #1193",
-    "editor": "Arvind"
-  },
-  {
     "id": 6477,
     "species": "big-musi",
     "file": "assets/concept-art/big-musi/6477.png",
@@ -13263,5 +13256,12 @@
     "file": "assets/concept-art/paradoxia/7788.png",
     "caption": "[ds-back] sprite #1409",
     "editor": "Ivar"
+  },
+  {
+    "id": 7790,
+    "species": "big-musi",
+    "file": "assets/concept-art/big-musi/7790.png",
+    "caption": "[ds-front] sprite #1410",
+    "editor": "Emil Venge-Kvamme"
   }
 ]
