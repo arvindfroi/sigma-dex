@@ -7230,7 +7230,7 @@
         .baseDefense = 95,
         .baseSpeed = 30,
         .baseSpAttack = 38,
-        .baseSpDefense = 80,
+        .baseSpDefense = 70,
         .types = MON_TYPES(TYPE_BUG, TYPE_WATER),
         .catchRate = 45,
         .expYield = 64,
