@@ -48306,8 +48306,8 @@
         "wishes": null,
         "claude_fill": false,
         "filled_by_claude": [],
-        "body_shape": null,
-        "movement": null,
+        "body_shape": "an insect body with a hard shell",
+        "movement": "It crawls along the ground on its many legs.",
         "look": null
       },
       "assets": {
