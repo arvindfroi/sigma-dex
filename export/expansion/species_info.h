@@ -6136,11 +6136,11 @@
 
     [SPECIES_PARADOXIA] =
     {
-        .baseHP = 65,
-        .baseAttack = 65,
-        .baseDefense = 65,
+        .baseHP = 67,
+        .baseAttack = 67,
+        .baseDefense = 67,
         .baseSpeed = 100,
-        .baseSpAttack = 120,
+        .baseSpAttack = 119,
         .baseSpDefense = 100,
         .types = MON_TYPES(TYPE_PSYCHIC, TYPE_STEEL),
         .catchRate = 45,

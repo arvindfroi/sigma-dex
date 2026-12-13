@@ -157,7 +157,7 @@ What is still missing for each one: [TODO.md](TODO.md)
 | 146 | [Venofrib](data/species/venofrib.yaml) | Poison | Color Change, Poison Point, Protean (H) | 320 | Vendepiede (Lv 18) | 83% |
 | 147 | [Vendepiede](data/species/vendepiede.yaml) | Poison / Fire | Color Change, Spicy Spray, Protean (H) | 420 | Venorax (Lv 38) | 83% |
 | 148 | [Venorax](data/species/venorax.yaml) | Poison / Fire | Color Change, Spicy Spray, Protean (H) | 530 |  | 83% |
-| 149 | [Paradoxia](data/species/paradoxia.yaml) | Psychic / Steel | Bad Dreams | 515 |  | 31% |
+| 149 | [Paradoxia](data/species/paradoxia.yaml) | Psychic / Steel | Bad Dreams | 520 |  | 31% |
 | 150 | [Crysteel](data/species/crysteel.yaml) | Steel / Rock | Clear Body, Pickup, Sand Force (H) | 290 | Crystax (Lv 35) | 83% |
 | 151 | [Crystax](data/species/crystax.yaml) | Steel / Rock | Crystal Body, Tough Claws, Sand Force (H) | 510 |  | 83% |
 | 152 | [Whyrmshade](data/species/whyrmshade.yaml) | Ghost | Cursed Body, Levitate, Infiltrator (H) | 340 | Abysspero (Lv 45) | 83% |
@@ -194,7 +194,7 @@ What is still missing for each one: [TODO.md](TODO.md)
 | 183 | [Ghurtle](data/species/ghurtle.yaml) | Poison / Ghost | Anger Shell, Dry Skin (H) | 480 |  | 79% |
 | 184 | [Ghortoise](data/species/ghortoise.yaml) | Ghost / Poison | Anger Shell, Sand Rush (H) | 480 |  | 79% |
 | 185 | [Clut](data/species/clut.yaml) | Ground / Poison | Super Simple | 220 |  | 76% |
-| 186 | [Frankline](data/species/franklin.yaml) | Steel / Fairy | Cute Charm, Unburden, Hustle (H) | 327 | Franklion (Lv 30) | 34% |
+| 186 | [Frankline](data/species/franklin.yaml) | Steel / Fairy | Cute Charm, Unburden, Hustle (H) | 327 | Franklion (Lv 28) | 34% |
 | 187 | [Franklion](data/species/franklion.yaml) | Steel / Fairy | Cute Charm, Unburden, Maneo el maneo (H) | 485 |  | 34% |
 | 188 | [Razershell](data/species/razershell.yaml) | Bug / Water | Hyper Cutter, Tera Shell, Sheer Force (H) | 430 | Crabatoa (Shiny Stone) | 31% |
 | 189 | [Crabatoa](data/species/crabatoa.yaml) | Bug / Water | Good as Gold, Tera Shell, Sheer Force (H) | 530 |  | 17% |

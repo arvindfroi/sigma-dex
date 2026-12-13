@@ -3312,11 +3312,11 @@ SINGLE_BATTLE_TEST("Sigma dex: Venorax can use its first move in battle")
 TEST("Sigma dex: Paradoxia has the data from its species file")
 {
     const struct SpeciesInfo *info = &gSpeciesInfo[SPECIES_PARADOXIA];
-    EXPECT_EQ(info->baseHP, 65);
-    EXPECT_EQ(info->baseAttack, 65);
-    EXPECT_EQ(info->baseDefense, 65);
+    EXPECT_EQ(info->baseHP, 67);
+    EXPECT_EQ(info->baseAttack, 67);
+    EXPECT_EQ(info->baseDefense, 67);
     EXPECT_EQ(info->baseSpeed, 100);
-    EXPECT_EQ(info->baseSpAttack, 120);
+    EXPECT_EQ(info->baseSpAttack, 119);
     EXPECT_EQ(info->baseSpDefense, 100);
     EXPECT_EQ(info->types[0], TYPE_PSYCHIC);
     EXPECT_EQ(info->types[1], TYPE_STEEL);

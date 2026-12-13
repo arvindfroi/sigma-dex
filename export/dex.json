@@ -39826,10 +39826,10 @@
         "hidden": null
       },
       "base_stats": {
-        "hp": 65,
-        "attack": 65,
-        "defense": 65,
-        "sp_attack": 120,
+        "hp": 67,
+        "attack": 67,
+        "defense": 67,
+        "sp_attack": 119,
         "sp_defense": 100,
         "speed": 100
       },
@@ -39869,9 +39869,9 @@
         "wishes": null,
         "claude_fill": true,
         "filled_by_claude": [],
-        "body_shape": null,
-        "movement": null,
-        "look": null
+        "body_shape": "a head and arms",
+        "movement": "It floats in the air.",
+        "look": "A ghost with heart on chest"
       },
       "assets": {
         "concept_art": "assets/concept-art/paradoxia/7773.webp",
@@ -47986,7 +47986,7 @@
         {
           "into": "franklion",
           "method": "level",
-          "level": 30
+          "level": 28
         }
       ],
       "forms": [],

@@ -48,7 +48,7 @@ held_items:              # items wild ones can hold (optional)
 evolutions:
   - into: franklion
     method: level
-    level: 30
+    level: 28
 
 # --- Forms: other forms of this Pokemon (only what differs from the normal form) ---
 forms: []
