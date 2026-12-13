@@ -13237,13 +13237,6 @@
     "editor": "Ivar"
   },
   {
-    "id": 7788,
-    "species": "paradoxia",
-    "file": "assets/concept-art/paradoxia/7788.png",
-    "caption": "[ds-back] sprite #1409",
-    "editor": "Ivar"
-  },
-  {
     "id": 7790,
     "species": "big-musi",
     "file": "assets/concept-art/big-musi/7790.png",
@@ -13317,6 +13310,20 @@
     "id": 7911,
     "species": "mossodon",
     "file": "assets/concept-art/mossodon/7911.webp",
+    "caption": null,
+    "editor": "Ludvig"
+  },
+  {
+    "id": 7913,
+    "species": "paradoxia",
+    "file": "assets/concept-art/paradoxia/7913.png",
+    "caption": "[ds-back] sprite #1435",
+    "editor": "Ivar"
+  },
+  {
+    "id": 7916,
+    "species": "brambrodon",
+    "file": "assets/concept-art/brambrodon/7916.webp",
     "caption": null,
     "editor": "Ludvig"
   }
