@@ -893,10 +893,10 @@
     [SPECIES_COATAIL] =
     {
         .baseHP = 76,
-        .baseAttack = 82,
+        .baseAttack = 87,
         .baseDefense = 61,
         .baseSpeed = 115,
-        .baseSpAttack = 45,
+        .baseSpAttack = 40,
         .baseSpDefense = 67,
         .types = MON_TYPES(TYPE_NORMAL),
         .catchRate = 90,

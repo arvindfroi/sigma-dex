@@ -5319,9 +5319,9 @@
       },
       "base_stats": {
         "hp": 76,
-        "attack": 82,
+        "attack": 87,
         "defense": 61,
-        "sp_attack": 45,
+        "sp_attack": 40,
         "sp_defense": 67,
         "speed": 115
       },
