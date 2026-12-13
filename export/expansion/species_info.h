@@ -3950,8 +3950,8 @@
 
     [SPECIES_GERONIMOK] =
     {
-        .baseHP = 92,
-        .baseAttack = 132,
+        .baseHP = 94,
+        .baseAttack = 130,
         .baseDefense = 106,
         .baseSpeed = 70,
         .baseSpAttack = 65,
@@ -7122,10 +7122,10 @@
     [SPECIES_RAZERSHELL] =
     {
         .baseHP = 67,
-        .baseAttack = 130,
+        .baseAttack = 132,
         .baseDefense = 108,
         .baseSpeed = 40,
-        .baseSpAttack = 50,
+        .baseSpAttack = 48,
         .baseSpDefense = 100,
         .types = MON_TYPES(TYPE_BUG, TYPE_WATER),
         .catchRate = 45,

@@ -22,8 +22,8 @@ abilities:
   hidden: Rough Skin     # optional
 
 base_stats:              # each 1-255
-  hp: 92
-  attack: 132
+  hp: 94
+  attack: 130
   defense: 106
   sp_attack: 65
   sp_defense: 90

@@ -27935,8 +27935,8 @@
         "hidden": "Rough Skin"
       },
       "base_stats": {
-        "hp": 92,
-        "attack": 132,
+        "hp": 94,
+        "attack": 130,
         "defense": 106,
         "sp_attack": 65,
         "sp_defense": 90,
@@ -48267,9 +48267,9 @@
       },
       "base_stats": {
         "hp": 67,
-        "attack": 130,
+        "attack": 132,
         "defense": 108,
-        "sp_attack": 50,
+        "sp_attack": 48,
         "sp_defense": 100,
         "speed": 40
       },
@@ -48336,16 +48336,20 @@
             "move": "Razor Shell"
           },
           {
-            "level": 32,
+            "level": 31,
             "move": "X-Scissor"
           },
           {
-            "level": 35,
-            "move": "First Impression"
+            "level": 33,
+            "move": "Iron Defense"
           },
           {
-            "level": 38,
-            "move": "Iron Defense"
+            "level": 35,
+            "move": "Liquidation"
+          },
+          {
+            "level": 39,
+            "move": "First Impression"
           },
           {
             "level": 42,

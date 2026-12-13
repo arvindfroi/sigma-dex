@@ -2136,8 +2136,8 @@ SINGLE_BATTLE_TEST("Sigma dex: Obsidog can use its first move in battle")
 TEST("Sigma dex: Geronimok has the data from its species file")
 {
     const struct SpeciesInfo *info = &gSpeciesInfo[SPECIES_GERONIMOK];
-    EXPECT_EQ(info->baseHP, 92);
-    EXPECT_EQ(info->baseAttack, 132);
+    EXPECT_EQ(info->baseHP, 94);
+    EXPECT_EQ(info->baseAttack, 130);
     EXPECT_EQ(info->baseDefense, 106);
     EXPECT_EQ(info->baseSpeed, 70);
     EXPECT_EQ(info->baseSpAttack, 65);
@@ -3845,10 +3845,10 @@ TEST("Sigma dex: razershell has the data from its species file")
 {
     const struct SpeciesInfo *info = &gSpeciesInfo[SPECIES_RAZERSHELL];
     EXPECT_EQ(info->baseHP, 67);
-    EXPECT_EQ(info->baseAttack, 130);
+    EXPECT_EQ(info->baseAttack, 132);
     EXPECT_EQ(info->baseDefense, 108);
     EXPECT_EQ(info->baseSpeed, 40);
-    EXPECT_EQ(info->baseSpAttack, 50);
+    EXPECT_EQ(info->baseSpAttack, 48);
     EXPECT_EQ(info->baseSpDefense, 100);
     EXPECT_EQ(info->types[0], TYPE_BUG);
     EXPECT_EQ(info->types[1], TYPE_WATER);

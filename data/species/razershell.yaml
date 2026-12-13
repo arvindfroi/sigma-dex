@@ -23,9 +23,9 @@ abilities:
 
 base_stats:              # each 1-255
   hp: 67
-  attack: 130
+  attack: 132
   defense: 108
-  sp_attack: 50
+  sp_attack: 48
   sp_defense: 100
   speed: 40
 
@@ -77,9 +77,10 @@ learnset:
     - {level: 25, move: Flail}
     - {level: 26, move: Slash}
     - {level: 29, move: Razor Shell}
-    - {level: 32, move: X-Scissor}
-    - {level: 35, move: First Impression}
-    - {level: 38, move: Iron Defense}
+    - {level: 31, move: X-Scissor}
+    - {level: 33, move: Iron Defense}
+    - {level: 35, move: Liquidation}
+    - {level: 39, move: First Impression}
     - {level: 42, move: Crabhammer}
     - {level: 44, move: Crush Claw}
     - {level: 48, move: Hydro Pump}
