@@ -48422,7 +48422,9 @@
         "designer": "Ludvig",
         "artist": "Ludvig"
       },
-      "types": [],
+      "types": [
+        "Grass"
+      ],
       "category": null,
       "description": null,
       "height_m": null,
@@ -48453,7 +48455,13 @@
         "common": null,
         "rare": null
       },
-      "evolutions": [],
+      "evolutions": [
+        {
+          "into": "brambrodon",
+          "method": "level",
+          "level": 37
+        }
+      ],
       "forms": [],
       "learnset": {
         "level_up": [],
