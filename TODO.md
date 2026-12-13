@@ -37,7 +37,7 @@ A Pokemon is complete when every item below is filled in. What each field means:
 | Art | icon | 4 / 228 |
 | Art | footprint | 222 / 228 |
 | Art | shiny palette | 141 / 228 |
-| Art | cry | 182 / 228 |
+| Art | cry | 183 / 228 |
 
 DS sprites for Origin HeartGold (approved in the sprite studio, not counted in the percentages):
 
@@ -797,14 +797,14 @@ DS sprites for Origin HeartGold (approved in the sprite studio, not counted in t
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #149 [Paradoxia](data/species/paradoxia.yaml) - 24%
+### #149 [Paradoxia](data/species/paradoxia.yaml) - 28%
 
 - **Dex page:** category, description, height, weight, body color
 - **Stats:** EV yield, catch rate, base exp, growth rate, base friendship
 - **Breeding:** gender, egg groups, egg cycles
 - **Moves:** TM/HM moves
 - **Location:** encounters
-- **Art:** front sprite, front animation frame, back sprite, icon, footprint, shiny palette, cry
+- **Art:** front sprite, front animation frame, back sprite, icon, footprint, shiny palette
 
 ### #150 [Crysteel](data/species/crysteel.yaml) - 83%
 
@@ -1033,7 +1033,7 @@ DS sprites for Origin HeartGold (approved in the sprite studio, not counted in t
 - **Design:** concept
 - **Art:** front sprite, front animation frame, back sprite, icon, footprint, cry
 
-### #188 [razershell](data/species/razershell.yaml) - 31%
+### #188 [Razershell](data/species/razershell.yaml) - 31%
 
 - **Dex page:** category, description, height, weight, body color
 - **Stats:** catch rate, base exp, growth rate, base friendship

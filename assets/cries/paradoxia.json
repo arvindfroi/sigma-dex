@@ -1,0 +1,45 @@
+{
+ "v": 1,
+ "seed": 136576737,
+ "layers": [
+  {
+   "dex": 227,
+   "semi": 2.14,
+   "gain": 1.0,
+   "at": 0.0,
+   "rev": false
+  },
+  {
+   "dex": 375,
+   "semi": -2.34,
+   "gain": 0.47,
+   "at": 0.1,
+   "rev": false
+  }
+ ],
+ "stretch": 1.0,
+ "sweep": 0.0,
+ "tone": 0.0,
+ "drive": 0.0,
+ "len": 1.6,
+ "vib": {
+  "rate": 7.16,
+  "depth": 0.24
+ },
+ "ring": {
+  "hz": 42.57,
+  "mix": 0.31
+ },
+ "echo": {
+  "ms": 103.0,
+  "gain": 0.25
+ },
+ "reasons": [
+  "Starts from Skarmory's cry: also Steel",
+  "Higher by 2 steps",
+  "Mixed with a quieter Metang (both types)",
+  "Its Psychic/Steel side gives a wobble in the voice, a metallic buzz, an echo"
+ ],
+ "by": "Ivar",
+ "at": "2026-12-13T02:39:33.362Z"
+}

@@ -39802,14 +39802,14 @@
         "look": null
       },
       "assets": {
-        "concept_art": "assets/concept-art/paradoxia/7771.webp",
+        "concept_art": "assets/concept-art/paradoxia/7773.webp",
         "front_sprite": null,
         "front_anim": null,
         "back_sprite": null,
         "icon": null,
         "footprint": null,
         "shiny_palette": null,
-        "cry": null
+        "cry": "assets/cries/paradoxia.json"
       },
       "engine": {
         "no_flip": false,
@@ -48038,7 +48038,7 @@
     },
     {
       "dex": 188,
-      "name": "razershell",
+      "name": "Razershell",
       "credits": {
         "designer": "Ludvig",
         "artist": "Ludvig"

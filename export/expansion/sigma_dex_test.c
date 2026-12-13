@@ -3841,7 +3841,7 @@ SINGLE_BATTLE_TEST("Sigma dex: Subwooca can use its first move in battle")
     }
 }
 
-TEST("Sigma dex: razershell has the data from its species file")
+TEST("Sigma dex: Razershell has the data from its species file")
 {
     const struct SpeciesInfo *info = &gSpeciesInfo[SPECIES_RAZERSHELL];
     EXPECT_EQ(info->baseHP, 67);
@@ -3857,7 +3857,7 @@ TEST("Sigma dex: razershell has the data from its species file")
     EXPECT_EQ(GetSpeciesName(SPECIES_RAZERSHELL)[0], CHAR_R);
 }
 
-SINGLE_BATTLE_TEST("Sigma dex: razershell can use its first move in battle")
+SINGLE_BATTLE_TEST("Sigma dex: Razershell can use its first move in battle")
 {
     GIVEN {
         PLAYER(SPECIES_RAZERSHELL) { Moves(MOVE_CRABHAMMER); }

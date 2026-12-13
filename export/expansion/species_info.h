@@ -7135,7 +7135,7 @@
         .eggGroups = MON_EGG_GROUPS(EGG_GROUP_NO_EGGS_DISCOVERED),
         .abilities = { ABILITY_HYPER_CUTTER, ABILITY_TERA_SHELL, ABILITY_SHEER_FORCE },
         .bodyColor = BODY_COLOR_GRAY,
-        .speciesName = _("razershell"),
+        .speciesName = _("Razershell"),
         .cryId = CRY_NONE,
         .natDexNum = NATIONAL_DEX_RAZERSHELL,
         .categoryName = _("Unknown"),
