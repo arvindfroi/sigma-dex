@@ -22,12 +22,12 @@ abilities:
   hidden:                # optional
 
 base_stats:              # each 1-255
-  hp: 70
+  hp: 65
   attack: 65
   defense: 65
   sp_attack: 120
-  sp_defense: 80
-  speed: 115
+  sp_defense: 100
+  speed: 100
 
 ev_yield: {sp_attack: 2, speed: 1} # EVs given when defeated, 1-3 points total, e.g. {speed: 1}
 catch_rate:              # 3 (legendary) to 255 (very easy)

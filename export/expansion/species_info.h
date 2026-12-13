@@ -684,10 +684,10 @@
     {
         .baseHP = 45,
         .baseAttack = 80,
-        .baseDefense = 101,
+        .baseDefense = 106,
         .baseSpeed = 8,
-        .baseSpAttack = 45,
-        .baseSpDefense = 101,
+        .baseSpAttack = 35,
+        .baseSpDefense = 106,
         .types = MON_TYPES(TYPE_BUG, TYPE_GRASS),
         .catchRate = 120,
         .expYield = 133,
@@ -6136,12 +6136,12 @@
 
     [SPECIES_PARADOXIA] =
     {
-        .baseHP = 70,
+        .baseHP = 65,
         .baseAttack = 65,
         .baseDefense = 65,
-        .baseSpeed = 115,
+        .baseSpeed = 100,
         .baseSpAttack = 120,
-        .baseSpDefense = 80,
+        .baseSpDefense = 100,
         .types = MON_TYPES(TYPE_PSYCHIC, TYPE_STEEL),
         .catchRate = 45,
         .expYield = 64,

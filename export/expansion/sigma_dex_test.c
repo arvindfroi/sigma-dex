@@ -374,10 +374,10 @@ TEST("Sigma dex: Twemp has the data from its species file")
     const struct SpeciesInfo *info = &gSpeciesInfo[SPECIES_TWEMP];
     EXPECT_EQ(info->baseHP, 45);
     EXPECT_EQ(info->baseAttack, 80);
-    EXPECT_EQ(info->baseDefense, 101);
+    EXPECT_EQ(info->baseDefense, 106);
     EXPECT_EQ(info->baseSpeed, 8);
-    EXPECT_EQ(info->baseSpAttack, 45);
-    EXPECT_EQ(info->baseSpDefense, 101);
+    EXPECT_EQ(info->baseSpAttack, 35);
+    EXPECT_EQ(info->baseSpDefense, 106);
     EXPECT_EQ(info->types[0], TYPE_BUG);
     EXPECT_EQ(info->types[1], TYPE_GRASS);
     EXPECT_EQ(info->abilities[0], ABILITY_SWARM);
@@ -3312,12 +3312,12 @@ SINGLE_BATTLE_TEST("Sigma dex: Venorax can use its first move in battle")
 TEST("Sigma dex: Paradoxia has the data from its species file")
 {
     const struct SpeciesInfo *info = &gSpeciesInfo[SPECIES_PARADOXIA];
-    EXPECT_EQ(info->baseHP, 70);
+    EXPECT_EQ(info->baseHP, 65);
     EXPECT_EQ(info->baseAttack, 65);
     EXPECT_EQ(info->baseDefense, 65);
-    EXPECT_EQ(info->baseSpeed, 115);
+    EXPECT_EQ(info->baseSpeed, 100);
     EXPECT_EQ(info->baseSpAttack, 120);
-    EXPECT_EQ(info->baseSpDefense, 80);
+    EXPECT_EQ(info->baseSpDefense, 100);
     EXPECT_EQ(info->types[0], TYPE_PSYCHIC);
     EXPECT_EQ(info->types[1], TYPE_STEEL);
     EXPECT_EQ(info->abilities[0], ABILITY_BAD_DREAMS);

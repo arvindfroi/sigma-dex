@@ -3961,9 +3961,9 @@
       "base_stats": {
         "hp": 45,
         "attack": 80,
-        "defense": 101,
-        "sp_attack": 45,
-        "sp_defense": 101,
+        "defense": 106,
+        "sp_attack": 35,
+        "sp_defense": 106,
         "speed": 8
       },
       "ev_yield": {
@@ -39826,12 +39826,12 @@
         "hidden": null
       },
       "base_stats": {
-        "hp": 70,
+        "hp": 65,
         "attack": 65,
         "defense": 65,
         "sp_attack": 120,
-        "sp_defense": 80,
-        "speed": 115
+        "sp_defense": 100,
+        "speed": 100
       },
       "ev_yield": {
         "sp_attack": 2,
