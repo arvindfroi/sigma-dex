@@ -3399,9 +3399,9 @@ TEST("Sigma dex: Abysspero has the data from its species file")
     EXPECT_EQ(info->baseHP, 70);
     EXPECT_EQ(info->baseAttack, 72);
     EXPECT_EQ(info->baseDefense, 70);
-    EXPECT_EQ(info->baseSpeed, 108);
+    EXPECT_EQ(info->baseSpeed, 103);
     EXPECT_EQ(info->baseSpAttack, 130);
-    EXPECT_EQ(info->baseSpDefense, 90);
+    EXPECT_EQ(info->baseSpDefense, 95);
     EXPECT_EQ(info->types[0], TYPE_DRAGON);
     EXPECT_EQ(info->types[1], TYPE_GHOST);
     EXPECT_EQ(info->abilities[0], ABILITY_CURSED_BODY);
