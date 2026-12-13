@@ -13235,5 +13235,19 @@
     "file": "assets/concept-art/razershell/7763.png",
     "caption": "[ds-front] sprite #1406",
     "editor": "Emil Venge-Kvamme"
+  },
+  {
+    "id": 7769,
+    "species": "paradoxia",
+    "file": "assets/concept-art/paradoxia/7769.webp",
+    "caption": null,
+    "editor": "Ivar"
+  },
+  {
+    "id": 7770,
+    "species": "paradoxia",
+    "file": "assets/concept-art/paradoxia/7770.png",
+    "caption": null,
+    "editor": "Ivar"
   }
 ]
