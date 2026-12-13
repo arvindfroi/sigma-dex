@@ -30,7 +30,7 @@ A Pokemon is complete when every item below is filled in. What each field means:
 | Moves | TM/HM moves | 215 / 229 |
 | Location | encounters | 1 / 229 |
 | Design | concept | 220 / 229 |
-| Art | concept art | 224 / 229 |
+| Art | concept art | 225 / 229 |
 | Art | front sprite | 4 / 229 |
 | Art | front animation frame | 4 / 229 |
 | Art | back sprite | 4 / 229 |
@@ -641,13 +641,13 @@ DS sprites for Origin HeartGold (approved in the sprite studio, not counted in t
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #119 [Viridub Utvikling](data/species/viridub-utvikling.yaml) - 59%
+### #119 [Viridub Utvikling](data/species/viridub-utvikling.yaml) - 62%
 
 - **Identity:** designer credit
 - **Dex page:** category, description
 - **Location:** encounters
 - **Design:** concept
-- **Art:** concept art, front sprite, front animation frame, back sprite, icon, shiny palette, cry
+- **Art:** front sprite, front animation frame, back sprite, icon, shiny palette, cry
 
 ### #120 [Shadeem](data/species/shadeem.yaml) - 83%
 

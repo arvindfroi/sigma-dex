@@ -6,7 +6,7 @@ credits:
   designer:              # who came up with it (Discord name)
   artist:                # who drew the concept art
 
-types: [Grass]           # 1 or 2 types, e.g. [Grass, Steel]
+types: [Grass, Dark]     # 1 or 2 types, e.g. [Grass, Steel]
 
 # --- Pokedex page ---
 category:                # e.g. Seed  (shown in game as "Seed Pokemon"), max 12 characters
@@ -133,7 +133,7 @@ design:
 
 # --- Assets (paths inside this repo, leave empty until the file exists) ---
 assets:
-  concept_art:           # e.g. assets/concept-art/viridub-utvikling.png
+  concept_art: "assets/concept-art/viridub-utvikling/7902.webp"
   front_sprite:          # front.png      64x64, 16 colors
   front_anim:            # anim_front.png 64x128, two frames stacked
   back_sprite:           # back.png       64x64, same 16 colors as the front
