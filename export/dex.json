@@ -26181,7 +26181,7 @@
           },
           {
             "level": 20,
-            "move": "Safeguard"
+            "move": "Psychic Fangs"
           },
           {
             "level": 25,
@@ -26190,6 +26190,10 @@
           {
             "level": 30,
             "move": "Power Gem"
+          },
+          {
+            "level": 32,
+            "move": "Rock Slide"
           },
           {
             "level": 35,
@@ -26204,12 +26208,24 @@
             "move": "Psychic"
           },
           {
-            "level": 45,
+            "level": 43,
             "move": "Recover"
+          },
+          {
+            "level": 47,
+            "move": "Stone Edge"
           },
           {
             "level": 50,
             "move": "Future Sight"
+          },
+          {
+            "level": 54,
+            "move": "Meteor Beam"
+          },
+          {
+            "level": 58,
+            "move": "Head Smash"
           }
         ],
         "tm_hm": [
@@ -26223,6 +26239,8 @@
           "Rain Dance",
           "Safeguard",
           "Frustration",
+          "Thunderbolt",
+          "Thunder",
           "Earthquake",
           "Return",
           "Psychic",
@@ -26238,7 +26256,9 @@
           "Skill Swap",
           "Focus Blast",
           "Energy Ball",
+          "Charge Beam",
           "Endure",
+          "Explosion",
           "Giga Impact",
           "Rock Polish",
           "Flash",
@@ -26252,18 +26272,29 @@
           "Grass Knot",
           "Swagger",
           "Substitute",
+          "Flash Cannon",
           "Trick Room",
           "Psyshock",
+          "Heavy Slam",
           "Bulldoze",
+          "Electroweb",
+          "Play Rough",
+          "Mystical Fire",
           "Psychic Terrain",
-          "Expanding Force"
+          "Smart Strike",
+          "Psychic Fangs",
+          "Expanding Force",
+          "Meteor Beam",
+          "Rock Smash"
         ],
         "tutor": [
           "Ancient Power",
           "Body Slam",
           "Earth Power",
           "Power Gem",
-          "Zen Headbutt"
+          "Zen Headbutt",
+          "Teleport",
+          "Curse"
         ],
         "egg": []
       },
