@@ -108,6 +108,7 @@ A Pokemon is exported once it has base stats, a valid type, an ability and a lev
 - Octopearl: move 'Cosmic Shield' is not in the game yet, left out
 - Pipwi: evolution into Tropistrich left out until that Pokemon is ready
 - Primal Gem: move 'Infinity beam' is not in the game yet, left out
+- Razershell: evolution into Crabatoa left out until that Pokemon is ready
 - Sigmauler: move 'Rock Hammer' is not in the game yet, left out
 - Skiirtle: evolution into McSkiirtle left out until that Pokemon is ready
 - Slothbaby: evolution into Slothku left out until that Pokemon is ready

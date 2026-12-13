@@ -48154,7 +48154,13 @@
         "common": null,
         "rare": null
       },
-      "evolutions": [],
+      "evolutions": [
+        {
+          "into": "crabatoa",
+          "method": "item",
+          "item": "Shiny Stone"
+        }
+      ],
       "forms": [],
       "learnset": {
         "level_up": [
