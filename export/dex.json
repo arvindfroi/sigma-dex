@@ -40685,11 +40685,11 @@
       },
       "base_stats": {
         "hp": 70,
-        "attack": 72,
+        "attack": 75,
         "defense": 70,
         "sp_attack": 130,
         "sp_defense": 95,
-        "speed": 103
+        "speed": 100
       },
       "ev_yield": {
         "sp_attack": 3
@@ -46874,7 +46874,7 @@
         "hidden": "Run Away"
       },
       "base_stats": {
-        "hp": 40,
+        "hp": 35,
         "attack": 30,
         "defense": 56,
         "sp_attack": 30,

@@ -25,7 +25,7 @@ abilities:
   hidden: Run Away       # optional
 
 base_stats:              # each 1-255
-  hp: 40
+  hp: 35
   attack: 30
   defense: 56
   sp_attack: 30

@@ -6291,9 +6291,9 @@
     [SPECIES_ABYSSPERO] =
     {
         .baseHP = 70,
-        .baseAttack = 72,
+        .baseAttack = 75,
         .baseDefense = 70,
-        .baseSpeed = 103,
+        .baseSpeed = 100,
         .baseSpAttack = 130,
         .baseSpDefense = 95,
         .types = MON_TYPES(TYPE_DRAGON, TYPE_GHOST),

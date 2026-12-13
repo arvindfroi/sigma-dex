@@ -3397,9 +3397,9 @@ TEST("Sigma dex: Abysspero has the data from its species file")
 {
     const struct SpeciesInfo *info = &gSpeciesInfo[SPECIES_ABYSSPERO];
     EXPECT_EQ(info->baseHP, 70);
-    EXPECT_EQ(info->baseAttack, 72);
+    EXPECT_EQ(info->baseAttack, 75);
     EXPECT_EQ(info->baseDefense, 70);
-    EXPECT_EQ(info->baseSpeed, 103);
+    EXPECT_EQ(info->baseSpeed, 100);
     EXPECT_EQ(info->baseSpAttack, 130);
     EXPECT_EQ(info->baseSpDefense, 95);
     EXPECT_EQ(info->types[0], TYPE_DRAGON);
