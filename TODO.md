@@ -9,47 +9,47 @@ A Pokemon is complete when every item below is filled in. What each field means:
 
 | Area | Item | Filled in |
 |------|------|----------:|
-| Identity | types | 228 / 228 |
-| Identity | designer credit | 225 / 228 |
-| Dex page | category | 219 / 228 |
-| Dex page | description | 219 / 228 |
-| Dex page | height | 223 / 228 |
-| Dex page | weight | 223 / 228 |
-| Dex page | body color | 222 / 228 |
-| Stats | base stats | 227 / 228 |
-| Stats | ability | 225 / 228 |
-| Stats | EV yield | 222 / 228 |
-| Stats | catch rate | 212 / 228 |
-| Stats | base exp | 211 / 228 |
-| Stats | growth rate | 212 / 228 |
-| Stats | base friendship | 211 / 228 |
-| Breeding | gender | 212 / 228 |
-| Breeding | egg groups | 212 / 228 |
-| Breeding | egg cycles | 211 / 228 |
-| Moves | level-up moves | 219 / 228 |
-| Moves | TM/HM moves | 215 / 228 |
-| Location | encounters | 1 / 228 |
-| Design | concept | 220 / 228 |
-| Art | concept art | 224 / 228 |
-| Art | front sprite | 4 / 228 |
-| Art | front animation frame | 4 / 228 |
-| Art | back sprite | 4 / 228 |
-| Art | icon | 4 / 228 |
-| Art | footprint | 222 / 228 |
-| Art | shiny palette | 149 / 228 |
-| Art | cry | 183 / 228 |
+| Identity | types | 229 / 229 |
+| Identity | designer credit | 226 / 229 |
+| Dex page | category | 219 / 229 |
+| Dex page | description | 219 / 229 |
+| Dex page | height | 223 / 229 |
+| Dex page | weight | 223 / 229 |
+| Dex page | body color | 222 / 229 |
+| Stats | base stats | 227 / 229 |
+| Stats | ability | 225 / 229 |
+| Stats | EV yield | 222 / 229 |
+| Stats | catch rate | 212 / 229 |
+| Stats | base exp | 211 / 229 |
+| Stats | growth rate | 212 / 229 |
+| Stats | base friendship | 211 / 229 |
+| Breeding | gender | 212 / 229 |
+| Breeding | egg groups | 212 / 229 |
+| Breeding | egg cycles | 211 / 229 |
+| Moves | level-up moves | 219 / 229 |
+| Moves | TM/HM moves | 215 / 229 |
+| Location | encounters | 1 / 229 |
+| Design | concept | 220 / 229 |
+| Art | concept art | 224 / 229 |
+| Art | front sprite | 4 / 229 |
+| Art | front animation frame | 4 / 229 |
+| Art | back sprite | 4 / 229 |
+| Art | icon | 4 / 229 |
+| Art | footprint | 222 / 229 |
+| Art | shiny palette | 149 / 229 |
+| Art | cry | 183 / 229 |
 
 DS sprites for Origin HeartGold (approved in the sprite studio, not counted in the percentages):
 
 | Item | Approved |
 |------|---------:|
-| DS front sprite 80x80 | 223 / 228 |
-| DS back sprite 80x80 | 223 / 228 |
-| DS icon 32x32 | 222 / 228 |
+| DS front sprite 80x80 | 223 / 229 |
+| DS back sprite 80x80 | 223 / 229 |
+| DS icon 32x32 | 222 / 229 |
 
-## Open dex slots (26)
+## Open dex slots (25)
 
-#189, #190, #191, #192, #193, #194, #195, #196, #197, #198, #199, #200, #201, #202, #203, #204, #205, #206, #207, #208, #209, #210, #211, #212, #213, #214
+#190, #191, #192, #193, #194, #195, #196, #197, #198, #199, #200, #201, #202, #203, #204, #205, #206, #207, #208, #209, #210, #211, #212, #213, #214
 
 ## Missing per Pokemon
 
@@ -1038,6 +1038,16 @@ DS sprites for Origin HeartGold (approved in the sprite studio, not counted in t
 - **Location:** encounters
 - **Design:** concept
 - **Art:** front sprite, front animation frame, back sprite, icon, footprint, cry
+
+### #189 [Crabatoa](data/species/crabatoa.yaml) - 7%
+
+- **Dex page:** category, description, height, weight, body color
+- **Stats:** base stats, ability, EV yield, catch rate, base exp, growth rate, base friendship
+- **Breeding:** gender, egg groups, egg cycles
+- **Moves:** level-up moves, TM/HM moves
+- **Location:** encounters
+- **Design:** concept
+- **Art:** concept art, front sprite, front animation frame, back sprite, icon, footprint, shiny palette, cry
 
 ### #215 [Mantrage](data/species/kvartide.yaml) - 52%
 
