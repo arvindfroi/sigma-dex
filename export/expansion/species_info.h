@@ -6029,6 +6029,53 @@
         FOOTPRINT(QuestionMark)
     },
 
+    [SPECIES_PARADOXIA] =
+    {
+        .baseHP = 80,
+        .baseAttack = 75,
+        .baseDefense = 80,
+        .baseSpeed = 125,
+        .baseSpAttack = 130,
+        .baseSpDefense = 90,
+        .types = MON_TYPES(TYPE_DARK, TYPE_PSYCHIC),
+        .catchRate = 45,
+        .expYield = 64,
+        .genderRatio = PERCENT_FEMALE(50),
+        .eggCycles = 20,
+        .friendship = STANDARD_FRIENDSHIP,
+        .growthRate = GROWTH_MEDIUM_FAST,
+        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_NO_EGGS_DISCOVERED),
+        .abilities = { ABILITY_BAD_DREAMS, ABILITY_HUGE_POWER, ABILITY_NONE },
+        .bodyColor = BODY_COLOR_GRAY,
+        .speciesName = _("Paradoxia"),
+        .cryId = CRY_NONE,
+        .natDexNum = NATIONAL_DEX_PARADOXIA,
+        .categoryName = _("Unknown"),
+        .height = 0,
+        .weight = 0,
+        .description = COMPOUND_STRING(
+            "This Pokemon has no Pokedex entry yet."),
+        .pokemonScale = 256,
+        .pokemonOffset = 0,
+        .trainerScale = 256,
+        .trainerOffset = 0,
+        .frontPic = gMonFrontPic_CircledQuestionMark,
+        .frontPicSize = MON_COORDS_SIZE(64, 64),
+        .frontPicYOffset = 0,
+        .frontAnimFrames = sAnims_SingleFramePlaceHolder,
+        .backPic = gMonBackPic_CircledQuestionMark,
+        .backPicSize = MON_COORDS_SIZE(64, 64),
+        .backPicYOffset = 7,
+        .backAnimId = BACK_ANIM_NONE,
+        .palette = gMonPalette_CircledQuestionMark,
+        .shinyPalette = gMonShinyPalette_CircledQuestionMark,
+        .iconSprite = gMonIcon_QuestionMark,
+        .iconPalIndex = 0,
+        .levelUpLearnset = sParadoxiaLevelUpLearnset,
+        .teachableLearnset = sParadoxiaTeachableLearnset,
+        FOOTPRINT(QuestionMark)
+    },
+
     [SPECIES_CRYSTEEL] =
     {
         .baseHP = 40,

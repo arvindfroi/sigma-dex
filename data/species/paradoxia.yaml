@@ -17,8 +17,8 @@ body_color:              # red blue yellow green black brown purple gray white p
 
 # --- Battle data ---
 abilities:
-  primary:
-  secondary:             # optional
+  primary: Bad Dreams
+  secondary: Huge Power  # optional
   hidden:                # optional
 
 base_stats:              # each 1-255
@@ -64,7 +64,9 @@ forms: []
 
 # --- Moves ---
 learnset:
-  level_up: []           # e.g. [{level: 1, move: Tackle}, {level: 7, move: Vine Whip}]; level 0 = learned when evolving into this Pokemon
+  # e.g. [{level: 1, move: Tackle}, {level: 7, move: Vine Whip}]; level 0 = learned when evolving into this Pokemon
+  level_up:
+    - {level: 1, move: Dark Void}
   tm_hm: []              # e.g. [Cut, Solar Beam] - only the game's TMs and HMs
   tutor: []              # moves a move tutor can teach it
   egg: []                # only needed for the first stage of an evolution line
@@ -74,7 +76,7 @@ encounters: []           # e.g. [{location: Route 1, method: grass, levels: 2-4,
 
 # --- Design ---
 design:
-  concept:               # what is it? one or two sentences
+  concept: Paradoxia pokemon about controlling for bad and good causes. having control of both bad dreams and good ones aswell as it will put anyone in enternal slumber.
   name_origin:
   notes:
   wishes:                # for Claude: how it should play, move ideas

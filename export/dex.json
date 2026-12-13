@@ -39844,8 +39844,8 @@
       "weight_kg": null,
       "body_color": null,
       "abilities": {
-        "primary": null,
-        "secondary": null,
+        "primary": "Bad Dreams",
+        "secondary": "Huge Power",
         "hidden": null
       },
       "base_stats": {
@@ -39871,14 +39871,19 @@
       "evolutions": [],
       "forms": [],
       "learnset": {
-        "level_up": [],
+        "level_up": [
+          {
+            "level": 1,
+            "move": "Dark Void"
+          }
+        ],
         "tm_hm": [],
         "tutor": [],
         "egg": []
       },
       "encounters": [],
       "design": {
-        "concept": null,
+        "concept": "Paradoxia pokemon about controlling for bad and good causes. having control of both bad dreams and good ones aswell as it will put anyone in enternal slumber.",
         "name_origin": null,
         "notes": null,
         "wishes": null,

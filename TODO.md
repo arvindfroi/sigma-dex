@@ -17,7 +17,7 @@ A Pokemon is complete when every item below is filled in. What each field means:
 | Dex page | weight | 223 / 228 |
 | Dex page | body color | 222 / 228 |
 | Stats | base stats | 227 / 228 |
-| Stats | ability | 221 / 228 |
+| Stats | ability | 222 / 228 |
 | Stats | EV yield | 221 / 228 |
 | Stats | catch rate | 212 / 228 |
 | Stats | base exp | 211 / 228 |
@@ -26,10 +26,10 @@ A Pokemon is complete when every item below is filled in. What each field means:
 | Breeding | gender | 212 / 228 |
 | Breeding | egg groups | 212 / 228 |
 | Breeding | egg cycles | 211 / 228 |
-| Moves | level-up moves | 218 / 228 |
+| Moves | level-up moves | 219 / 228 |
 | Moves | TM/HM moves | 215 / 228 |
 | Location | encounters | 1 / 228 |
-| Design | concept | 219 / 228 |
+| Design | concept | 220 / 228 |
 | Art | concept art | 224 / 228 |
 | Art | front sprite | 4 / 228 |
 | Art | front animation frame | 4 / 228 |
@@ -797,14 +797,13 @@ DS sprites for Origin HeartGold (approved in the sprite studio, not counted in t
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #149 [Paradoxia](data/species/paradoxia.yaml) - 14%
+### #149 [Paradoxia](data/species/paradoxia.yaml) - 24%
 
 - **Dex page:** category, description, height, weight, body color
-- **Stats:** ability, EV yield, catch rate, base exp, growth rate, base friendship
+- **Stats:** EV yield, catch rate, base exp, growth rate, base friendship
 - **Breeding:** gender, egg groups, egg cycles
-- **Moves:** level-up moves, TM/HM moves
+- **Moves:** TM/HM moves
 - **Location:** encounters
-- **Design:** concept
 - **Art:** front sprite, front animation frame, back sprite, icon, footprint, shiny palette, cry
 
 ### #150 [Crysteel](data/species/crysteel.yaml) - 83%

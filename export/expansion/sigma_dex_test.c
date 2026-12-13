@@ -3253,6 +3253,34 @@ SINGLE_BATTLE_TEST("Sigma dex: Venorax can use its first move in battle")
     }
 }
 
+TEST("Sigma dex: Paradoxia has the data from its species file")
+{
+    const struct SpeciesInfo *info = &gSpeciesInfo[SPECIES_PARADOXIA];
+    EXPECT_EQ(info->baseHP, 80);
+    EXPECT_EQ(info->baseAttack, 75);
+    EXPECT_EQ(info->baseDefense, 80);
+    EXPECT_EQ(info->baseSpeed, 125);
+    EXPECT_EQ(info->baseSpAttack, 130);
+    EXPECT_EQ(info->baseSpDefense, 90);
+    EXPECT_EQ(info->types[0], TYPE_DARK);
+    EXPECT_EQ(info->types[1], TYPE_PSYCHIC);
+    EXPECT_EQ(info->abilities[0], ABILITY_BAD_DREAMS);
+    EXPECT_EQ(info->levelUpLearnset[0].move, MOVE_DARK_VOID);
+    EXPECT_EQ(GetSpeciesName(SPECIES_PARADOXIA)[0], CHAR_P);
+}
+
+SINGLE_BATTLE_TEST("Sigma dex: Paradoxia can use its first move in battle")
+{
+    GIVEN {
+        PLAYER(SPECIES_PARADOXIA) { Moves(MOVE_DARK_VOID); }
+        OPPONENT(SPECIES_WOBBUFFET);
+    } WHEN {
+        TURN { MOVE(player, MOVE_DARK_VOID); }
+    } SCENE {
+        ANIMATION(ANIM_TYPE_MOVE, MOVE_DARK_VOID, player);
+    }
+}
+
 TEST("Sigma dex: Crysteel has the data from its species file")
 {
     const struct SpeciesInfo *info = &gSpeciesInfo[SPECIES_CRYSTEEL];

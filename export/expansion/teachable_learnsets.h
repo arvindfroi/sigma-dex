@@ -5796,6 +5796,10 @@ static const u16 sVenoraxTeachableLearnset[] = {
     MOVE_UNAVAILABLE,
 };
 
+static const u16 sParadoxiaTeachableLearnset[] = {
+    MOVE_UNAVAILABLE,
+};
+
 static const u16 sCrysteelTeachableLearnset[] = {
     MOVE_TOXIC,
     MOVE_HIDDEN_POWER,
