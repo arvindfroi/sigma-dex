@@ -36,7 +36,7 @@ A Pokemon is complete when every item below is filled in. What each field means:
 | Art | back sprite | 4 / 229 |
 | Art | icon | 4 / 229 |
 | Art | footprint | 222 / 229 |
-| Art | shiny palette | 149 / 229 |
+| Art | shiny palette | 150 / 229 |
 | Art | cry | 183 / 229 |
 
 DS sprites for Origin HeartGold (approved in the sprite studio, not counted in the percentages):
@@ -1039,7 +1039,7 @@ DS sprites for Origin HeartGold (approved in the sprite studio, not counted in t
 - **Design:** concept
 - **Art:** front sprite, front animation frame, back sprite, icon, footprint, cry
 
-### #189 [Crabatoa](data/species/crabatoa.yaml) - 21%
+### #189 [Crabatoa](data/species/crabatoa.yaml) - 24%
 
 - **Dex page:** category, description, height, weight, body color
 - **Stats:** catch rate, base exp, growth rate, base friendship
@@ -1047,7 +1047,7 @@ DS sprites for Origin HeartGold (approved in the sprite studio, not counted in t
 - **Moves:** level-up moves, TM/HM moves
 - **Location:** encounters
 - **Design:** concept
-- **Art:** front sprite, front animation frame, back sprite, icon, footprint, shiny palette, cry
+- **Art:** front sprite, front animation frame, back sprite, icon, footprint, cry
 
 ### #215 [Mantrage](data/species/kvartide.yaml) - 52%
 

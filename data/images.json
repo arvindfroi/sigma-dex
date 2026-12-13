@@ -13300,17 +13300,17 @@
     "editor": "Emil Venge-Kvamme"
   },
   {
-    "id": 7906,
-    "species": "crabatoa",
-    "file": "assets/concept-art/crabatoa/7906.png",
-    "caption": "[ds-back] sprite #1432",
-    "editor": "Emil Venge-Kvamme"
-  },
-  {
     "id": 7907,
     "species": "crabatoa",
     "file": "assets/concept-art/crabatoa/7907.png",
     "caption": "[ds-icon] sprite #1432",
+    "editor": "Emil Venge-Kvamme"
+  },
+  {
+    "id": 7909,
+    "species": "crabatoa",
+    "file": "assets/concept-art/crabatoa/7909.png",
+    "caption": "[ds-back] sprite #1433",
     "editor": "Emil Venge-Kvamme"
   }
 ]
