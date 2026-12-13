@@ -118,6 +118,7 @@ A Pokemon is exported once it has base stats, a valid type, an ability and a lev
 - Strawboo: ability 'Enticing Lure' is not in the game yet, left out
 - Subwooca: ability 'Subwoofer' is not in the game yet, left out
 - Subwooca: evolution into Cicadj left out until that Pokemon is ready
+- Terratyson: move 'Emerging Uppercut' is not in the game yet, left out
 - Tortoplasm: evolution into Fossitoise left out until that Pokemon is ready
 - Toxiren: ability 'Toxic Voice' is not in the game yet, left out
 - Toxiren: move 'Poison Hug' is not in the game yet, left out

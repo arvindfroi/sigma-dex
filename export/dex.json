@@ -27479,6 +27479,10 @@
             "move": "Crunch"
           },
           {
+            "level": 36,
+            "move": "Emerging Uppercut"
+          },
+          {
             "level": 42,
             "move": "Hammer Arm"
           },
@@ -27523,6 +27527,7 @@
           "Dig",
           "Brick Break",
           "Double Team",
+          "Sandstorm",
           "Rock Tomb",
           "Facade",
           "Secret Power",
@@ -27548,8 +27553,7 @@
           "Body Press",
           "Coaching",
           "Strength",
-          "Rock Smash",
-          "Sandstorm"
+          "Rock Smash"
         ],
         "tutor": [
           "Body Slam",
