@@ -246,6 +246,12 @@ abilities:
   effect: 'It''s sour coating deters any healing effects of any attack by opponent
 
     Opponent cannot heal from attacking this pokemon'
+- id: psychic-puppeteer
+  name: Psychic Puppeteer
+  description: Physical moves does damage based on user’s Special Attack Stat
+  effect: Physical moves does damage based on user’s Special Attack Stat. These moves have their power
+    boosted by 20%
+  designer: Emil
 - id: punchable-face
   name: Punchable Face
   description: On switch-in, taunts every other Pokémon on the field for 2 turns.

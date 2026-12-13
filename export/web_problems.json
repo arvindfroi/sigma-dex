@@ -46,5 +46,11 @@
     "species": "move:emerging-uppercut",
     "row": "new move emerging-uppercut (saved by Emil Venge-Kvamme)",
     "problem": "the name 'Emerging Uppercut' is 17 characters, the game fits at most 16 (saved anyway; the game will show a shorter name)"
+  },
+  {
+    "id": 4586,
+    "species": "ability:psychic-puppeteer",
+    "row": "new ability psychic-puppeteer (saved by Emil Venge-Kvamme)",
+    "problem": "the name 'Psychic Puppeteer' is 17 characters, the game fits at most 16 (saved anyway; the game will show a shorter name)"
   }
 ]
