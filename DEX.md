@@ -3,7 +3,7 @@
 
 # Council of the Sigmas Pokedex
 
-**229 / 254** slots have a Pokemon - **0** are fully complete - average completeness **78%**.
+**230 / 254** slots have a Pokemon - **0** are fully complete - average completeness **78%**.
 
 What is still missing for each one: [TODO.md](TODO.md)
 
@@ -198,7 +198,7 @@ What is still missing for each one: [TODO.md](TODO.md)
 | 187 | [Franklion](data/species/franklion.yaml) | Steel / Fairy | Cute Charm, Unburden, Maneo el maneo (H) | 485 |  | 34% |
 | 188 | [Razershell](data/species/razershell.yaml) | Bug / Water | Hyper Cutter, Tera Shell, Sheer Force (H) | 420 | Crabatoa (Shiny Stone) | 31% |
 | 189 | [Crabatoa](data/species/crabatoa.yaml) | Bug / Water | Good as Gold, Tera Shell, Sheer Force (H) | 530 |  | 24% |
-| 190 | *open slot* | | | | | |
+| 190 | [Mossodon](data/species/mossodon.yaml) |  |  |  |  | 7% |
 | 191 | *open slot* | | | | | |
 | 192 | *open slot* | | | | | |
 | 193 | *open slot* | | | | | |

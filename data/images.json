@@ -13312,5 +13312,12 @@
     "file": "assets/concept-art/crabatoa/7909.png",
     "caption": "[ds-back] sprite #1433",
     "editor": "Emil Venge-Kvamme"
+  },
+  {
+    "id": 7911,
+    "species": "mossodon",
+    "file": "assets/concept-art/mossodon/7911.webp",
+    "caption": null,
+    "editor": "Ludvig"
   }
 ]
