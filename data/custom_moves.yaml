@@ -343,8 +343,8 @@ moves:
   priority: 1
   target: one opponent
   contact: true
-  effect: 'Hits twice. Fails if the target has not selected a physical damaging move or has already moved
-    this turn.
+  effect: 'Hits twice. Fails if the target has not selected a damaging move or has already moved this
+    turn.
 
 
     basically like sucker punch but it hits twice and only works when opponent selected a physical move'
@@ -368,11 +368,12 @@ moves:
   power: 50
   accuracy: 100
   pp: 5
-  target: one opponent
+  target: all opponents
   effect: 'Sproutage: The move''s power increases by 15 for each remaining turn of Electric Terrain, up
     to a maximum of 150 BP. After dealing damage, it ends Electric Terrain.
 
-    If uses outside of terrain it only hit 1 opponent (like expanding force)'
+    If uses outside of terrain it only hit 1 opponent (like expanding force) May paralize the targets'
+  effect_chance: 10
 - id: stardust-drive
   name: stardust drive
   type: Flying
