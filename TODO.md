@@ -36,7 +36,7 @@ A Pokemon is complete when every item below is filled in. What each field means:
 | Art | back sprite | 4 / 228 |
 | Art | icon | 4 / 228 |
 | Art | footprint | 222 / 228 |
-| Art | shiny palette | 144 / 228 |
+| Art | shiny palette | 146 / 228 |
 | Art | cry | 183 / 228 |
 
 DS sprites for Origin HeartGold (approved in the sprite studio, not counted in the percentages):
@@ -589,15 +589,15 @@ DS sprites for Origin HeartGold (approved in the sprite studio, not counted in t
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #108 [Mortbulk](data/species/mortbulk.yaml) - 79%
+### #108 [Mortbulk](data/species/mortbulk.yaml) - 83%
 
 - **Location:** encounters
-- **Art:** front sprite, front animation frame, back sprite, icon, shiny palette
+- **Art:** front sprite, front animation frame, back sprite, icon
 
-### #109 [Big musi](data/species/big-musi.yaml) - 76%
+### #109 [Big musi](data/species/big-musi.yaml) - 79%
 
 - **Location:** encounters
-- **Art:** front sprite, front animation frame, back sprite, icon, shiny palette, cry
+- **Art:** front sprite, front animation frame, back sprite, icon, cry
 
 ### #110 [Phantomb](data/species/phantomb.yaml) - 83%
 

@@ -29055,7 +29055,7 @@
         "back_sprite": null,
         "icon": null,
         "footprint": "hgss:297",
-        "shiny_palette": null,
+        "shiny_palette": "assets/shiny/mortbulk.json",
         "cry": "assets/cries/mortbulk.json"
       },
       "engine": {
@@ -29361,7 +29361,7 @@
         "back_sprite": null,
         "icon": null,
         "footprint": "hgss:289",
-        "shiny_palette": null,
+        "shiny_palette": "assets/shiny/big-musi.json",
         "cry": null
       },
       "engine": {
