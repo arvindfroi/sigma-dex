@@ -32822,7 +32822,7 @@
         "back_sprite": null,
         "icon": null,
         "footprint": "hgss:274",
-        "shiny_palette": null,
+        "shiny_palette": "assets/shiny/autuman.json",
         "cry": "assets/cries/autuman.json"
       },
       "engine": {
