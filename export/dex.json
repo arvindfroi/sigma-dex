@@ -57376,7 +57376,7 @@
       },
       "types": [
         "Bug",
-        "Fire"
+        "Steel"
       ],
       "category": "Blade Bloom",
       "description": "It was never defeated in battle. Its\nscythe arm cuts like the wind, and when\nit spreads its petals it bursts into a\nblooming storm of fire.\n",
@@ -57420,8 +57420,8 @@
           "changes": "battle",
           "how": "Like Shaymin's Sky Forme: use a Gracidea-like flower on it outside battle during the day. It turns back into Malenio at night, when it is frozen, or when it is put in the PC.",
           "types": [
-            "Fire",
-            "Flying"
+            "Bug",
+            "Steel"
           ],
           "base_stats": {
             "hp": 80,

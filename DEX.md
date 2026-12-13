@@ -260,6 +260,6 @@ What is still missing for each one: [TODO.md](TODO.md)
 | 249 | [Zyzzfu](data/species/zyzzfu.yaml) | Electric / Fighting | Unseen Fist, Surge Surfer (H) | 600 |  | 83% |
 | 250 | [gb vance](data/species/gb-vance.yaml) | Electric | Download, Analytic | 480 |  | 76% |
 | 251 | [de es lite](data/species/de-es-lite.yaml) | Electric | Download, Analytic | 600 |  | 76% |
-| 252 | [Malenio](data/species/malenio.yaml) | Bug / Fire | Scarlet Rot | 580 |  | 83% |
+| 252 | [Malenio](data/species/malenio.yaml) | Bug / Steel | Scarlet Rot | 580 |  | 83% |
 | 253 | [Sandrema](data/species/sandrema.yaml) | Fairy / Ground | Lullaby | 600 |  | 83% |
 | 254 | [Meowthscot](data/species/meowthwo.yaml) | Normal | Second Amendment | 300 |  | 83% |
