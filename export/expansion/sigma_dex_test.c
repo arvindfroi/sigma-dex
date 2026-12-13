@@ -402,10 +402,10 @@ TEST("Sigma dex: Florantula has the data from its species file")
     const struct SpeciesInfo *info = &gSpeciesInfo[SPECIES_FLORANTULA];
     EXPECT_EQ(info->baseHP, 67);
     EXPECT_EQ(info->baseAttack, 110);
-    EXPECT_EQ(info->baseDefense, 120);
+    EXPECT_EQ(info->baseDefense, 125);
     EXPECT_EQ(info->baseSpeed, 20);
-    EXPECT_EQ(info->baseSpAttack, 53);
-    EXPECT_EQ(info->baseSpDefense, 120);
+    EXPECT_EQ(info->baseSpAttack, 43);
+    EXPECT_EQ(info->baseSpDefense, 125);
     EXPECT_EQ(info->types[0], TYPE_BUG);
     EXPECT_EQ(info->types[1], TYPE_GRASS);
     EXPECT_EQ(info->abilities[0], ABILITY_SWARM);

@@ -737,10 +737,10 @@
     {
         .baseHP = 67,
         .baseAttack = 110,
-        .baseDefense = 120,
+        .baseDefense = 125,
         .baseSpeed = 20,
-        .baseSpAttack = 53,
-        .baseSpDefense = 120,
+        .baseSpAttack = 43,
+        .baseSpDefense = 125,
         .types = MON_TYPES(TYPE_BUG, TYPE_GRASS),
         .catchRate = 45,
         .expYield = 170,

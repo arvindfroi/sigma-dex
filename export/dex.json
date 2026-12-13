@@ -4246,9 +4246,9 @@
       "base_stats": {
         "hp": 67,
         "attack": 110,
-        "defense": 120,
-        "sp_attack": 53,
-        "sp_defense": 120,
+        "defense": 125,
+        "sp_attack": 43,
+        "sp_defense": 125,
         "speed": 20
       },
       "ev_yield": {
