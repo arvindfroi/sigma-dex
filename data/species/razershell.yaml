@@ -18,18 +18,18 @@ body_color:              # red blue yellow green black brown purple gray white p
 # --- Battle data ---
 abilities:
   primary: Hyper Cutter
-  secondary: Shell Armor # optional
-  hidden: Tera Shell     # optional
+  secondary: Tera Shell  # optional
+  hidden: Sheer Force    # optional
 
 base_stats:              # each 1-255
-  hp: 60
+  hp: 67
   attack: 130
-  defense: 105
-  sp_attack: 55
-  sp_defense: 105
+  defense: 108
+  sp_attack: 50
+  sp_defense: 100
   speed: 40
 
-ev_yield:                # EVs given when defeated, 1-3 points total, e.g. {speed: 1}
+ev_yield: {attack: 3}    # EVs given when defeated, 1-3 points total, e.g. {speed: 1}
 catch_rate:              # 3 (legendary) to 255 (very easy)
 base_exp:                # exp yield when defeated, e.g. 64
 growth_rate:             # erratic fast medium_fast medium_slow slow fluctuating
@@ -67,8 +67,33 @@ learnset:
   # e.g. [{level: 1, move: Tackle}, {level: 7, move: Vine Whip}]; level 0 = learned when evolving into this Pokemon
   level_up:
     - {level: 1, move: Crabhammer}
-  tm_hm: []              # e.g. [Cut, Solar Beam] - only the game's TMs and HMs
-  tutor: []              # moves a move tutor can teach it
+    - {level: 1, move: Harden}
+    - {level: 4, move: Tackle}
+    - {level: 5, move: Leer}
+    - {level: 6, move: Water Gun}
+    - {level: 10, move: Withdraw}
+    - {level: 12, move: Aqua Jet}
+    - {level: 16, move: Bug Bite}
+    - {level: 25, move: Flail}
+    - {level: 26, move: Slash}
+    - {level: 29, move: Razor Shell}
+    - {level: 32, move: X-Scissor}
+    - {level: 35, move: First Impression}
+    - {level: 38, move: Iron Defense}
+    - {level: 42, move: Crabhammer}
+    - {level: 44, move: Crush Claw}
+    - {level: 48, move: Hydro Pump}
+    - {level: 51, move: Crush Grip}
+    - {level: 54, move: Wave Crash}
+    - {level: 57, move: Shell Smash}
+  # e.g. [Cut, Solar Beam] - only the game's TMs and HMs
+  tm_hm: [Water Pulse, Toxic, Hail, Hidden Power, Ice Beam, Blizzard, Hyper Beam, Protect,
+          Rain Dance, Frustration, Return, Dig, Brick Break, Rock Tomb, Facade,
+          Secret Power, Rest, Attract, Thief, Endure, Giga Impact, Swords Dance, Captivate,
+          Sleep Talk, Swagger, U-turn, Substitute, Scald, Struggle Bug, Lunge, Liquidation,
+          Flip Turn, Surf, Whirlpool, Rock Smash, Waterfall]
+  # moves a move tutor can teach it
+  tutor: [Icy Wind, Body Slam, Aqua Tail, Aqua Jet, Superpower]
   egg: []                # only needed for the first stage of an evolution line
 
 # --- Where it is found ---

@@ -48262,18 +48262,20 @@
       "body_color": null,
       "abilities": {
         "primary": "Hyper Cutter",
-        "secondary": "Shell Armor",
-        "hidden": "Tera Shell"
+        "secondary": "Tera Shell",
+        "hidden": "Sheer Force"
       },
       "base_stats": {
-        "hp": 60,
+        "hp": 67,
         "attack": 130,
-        "defense": 105,
-        "sp_attack": 55,
-        "sp_defense": 105,
+        "defense": 108,
+        "sp_attack": 50,
+        "sp_defense": 100,
         "speed": 40
       },
-      "ev_yield": null,
+      "ev_yield": {
+        "attack": 3
+      },
       "catch_rate": null,
       "base_exp": null,
       "growth_rate": null,
@@ -48292,10 +48294,129 @@
           {
             "level": 1,
             "move": "Crabhammer"
+          },
+          {
+            "level": 1,
+            "move": "Harden"
+          },
+          {
+            "level": 4,
+            "move": "Tackle"
+          },
+          {
+            "level": 5,
+            "move": "Leer"
+          },
+          {
+            "level": 6,
+            "move": "Water Gun"
+          },
+          {
+            "level": 10,
+            "move": "Withdraw"
+          },
+          {
+            "level": 12,
+            "move": "Aqua Jet"
+          },
+          {
+            "level": 16,
+            "move": "Bug Bite"
+          },
+          {
+            "level": 25,
+            "move": "Flail"
+          },
+          {
+            "level": 26,
+            "move": "Slash"
+          },
+          {
+            "level": 29,
+            "move": "Razor Shell"
+          },
+          {
+            "level": 32,
+            "move": "X-Scissor"
+          },
+          {
+            "level": 35,
+            "move": "First Impression"
+          },
+          {
+            "level": 38,
+            "move": "Iron Defense"
+          },
+          {
+            "level": 42,
+            "move": "Crabhammer"
+          },
+          {
+            "level": 44,
+            "move": "Crush Claw"
+          },
+          {
+            "level": 48,
+            "move": "Hydro Pump"
+          },
+          {
+            "level": 51,
+            "move": "Crush Grip"
+          },
+          {
+            "level": 54,
+            "move": "Wave Crash"
+          },
+          {
+            "level": 57,
+            "move": "Shell Smash"
           }
         ],
-        "tm_hm": [],
-        "tutor": [],
+        "tm_hm": [
+          "Water Pulse",
+          "Toxic",
+          "Hail",
+          "Hidden Power",
+          "Ice Beam",
+          "Blizzard",
+          "Hyper Beam",
+          "Protect",
+          "Rain Dance",
+          "Frustration",
+          "Return",
+          "Dig",
+          "Brick Break",
+          "Rock Tomb",
+          "Facade",
+          "Secret Power",
+          "Rest",
+          "Attract",
+          "Thief",
+          "Endure",
+          "Giga Impact",
+          "Swords Dance",
+          "Captivate",
+          "Sleep Talk",
+          "Swagger",
+          "U-turn",
+          "Substitute",
+          "Scald",
+          "Struggle Bug",
+          "Lunge",
+          "Liquidation",
+          "Flip Turn",
+          "Surf",
+          "Whirlpool",
+          "Rock Smash",
+          "Waterfall"
+        ],
+        "tutor": [
+          "Icy Wind",
+          "Body Slam",
+          "Aqua Tail",
+          "Aqua Jet",
+          "Superpower"
+        ],
         "egg": []
       },
       "encounters": [],
