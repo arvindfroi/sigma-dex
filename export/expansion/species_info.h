@@ -6037,7 +6037,7 @@
         .baseSpeed = 125,
         .baseSpAttack = 130,
         .baseSpDefense = 90,
-        .types = MON_TYPES(TYPE_DARK, TYPE_PSYCHIC),
+        .types = MON_TYPES(TYPE_PSYCHIC, TYPE_STEEL),
         .catchRate = 45,
         .expYield = 64,
         .genderRatio = PERCENT_FEMALE(50),

@@ -6,7 +6,7 @@ credits:
   designer: Ivar         # who came up with it (Discord name)
   artist: Ivar           # who drew the concept art
 
-types: [Dark, Psychic]   # 1 or 2 types, e.g. [Grass, Steel]
+types: [Psychic, Steel]  # 1 or 2 types, e.g. [Grass, Steel]
 
 # --- Pokedex page ---
 category:                # e.g. Seed  (shown in game as "Seed Pokemon"), max 12 characters
@@ -88,7 +88,7 @@ design:
 
 # --- Assets (paths inside this repo, leave empty until the file exists) ---
 assets:
-  concept_art: "assets/concept-art/paradoxia/7769.webp"
+  concept_art: "assets/concept-art/paradoxia/7771.webp"
   front_sprite:          # front.png      64x64, 16 colors
   front_anim:            # anim_front.png 64x128, two frames stacked
   back_sprite:           # back.png       64x64, same 16 colors as the front

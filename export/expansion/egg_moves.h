@@ -551,9 +551,6 @@ static const u16 sCharcadetEggMoveLearnset[] = {
 };
 
 static const u16 sDiedoEggMoveLearnset[] = {
-    MOVE_DEFOG,
-    MOVE_FEINT_ATTACK,
-    MOVE_RAZOR_WIND,
     MOVE_FEATHER_DANCE,
     MOVE_HELPING_HAND,
     MOVE_UNAVAILABLE,

@@ -35532,113 +35532,21 @@
         "level_up": [
           {
             "level": 1,
-            "move": "Growl"
+            "move": "Celebrate"
           },
           {
-            "level": 1,
+            "level": 15,
             "move": "Peck"
-          },
-          {
-            "level": 1,
-            "move": "Tackle"
-          },
-          {
-            "level": 2,
-            "move": "Gust"
-          },
-          {
-            "level": 4,
-            "move": "Supersonic"
-          },
-          {
-            "level": 6,
-            "move": "Quick Attack"
-          },
-          {
-            "level": 10,
-            "move": "Confusion"
-          },
-          {
-            "level": 12,
-            "move": "Air Cutter"
-          },
-          {
-            "level": 16,
-            "move": "Wing Attack"
-          },
-          {
-            "level": 18,
-            "move": "Roost"
-          },
-          {
-            "level": 21,
-            "move": "Tailwind"
-          },
-          {
-            "level": 24,
-            "move": "Hurricane"
-          },
-          {
-            "level": 25,
-            "move": "Wish"
-          },
-          {
-            "level": 27,
-            "move": "Agility"
-          },
-          {
-            "level": 31,
-            "move": "Air Slash"
-          },
-          {
-            "level": 37,
-            "move": "Fly"
-          },
-          {
-            "level": 38,
-            "move": "Brave Bird"
           }
         ],
         "tm_hm": [
-          "Toxic",
-          "Hidden Power",
-          "Sunny Day",
           "Protect",
-          "Rain Dance",
-          "Frustration",
-          "Solar Beam",
-          "Return",
-          "Double Team",
-          "Aerial Ace",
-          "Facade",
-          "Secret Power",
-          "Rest",
-          "Attract",
-          "Thief",
-          "Steel Wing",
-          "Roost",
-          "Endure",
-          "Captivate",
-          "Sleep Talk",
-          "Natural Gift",
-          "Swagger",
-          "Pluck",
-          "U-turn",
-          "Substitute",
-          "Dual Wingbeat",
-          "Fly"
+          "Roost"
         ],
         "tutor": [
-          "Air Slash",
-          "Brave Bird",
-          "Heat Wave",
-          "Hurricane",
-          "Sky Attack"
+          "Tailwind"
         ],
         "egg": [
-          "Defog",
-          "Feint Attack",
-          "Razor Wind",
           "Feather Dance",
           "Helping Hand"
         ]
@@ -39835,8 +39743,8 @@
         "artist": "Ivar"
       },
       "types": [
-        "Dark",
-        "Psychic"
+        "Psychic",
+        "Steel"
       ],
       "category": null,
       "description": null,
@@ -39894,7 +39802,7 @@
         "look": null
       },
       "assets": {
-        "concept_art": "assets/concept-art/paradoxia/7769.webp",
+        "concept_art": "assets/concept-art/paradoxia/7771.webp",
         "front_sprite": null,
         "front_anim": null,
         "back_sprite": null,

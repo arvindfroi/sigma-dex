@@ -2845,19 +2845,19 @@ TEST("Sigma dex: Diedo has the data from its species file")
     EXPECT_EQ(info->types[0], TYPE_FLYING);
     EXPECT_EQ(info->types[1], TYPE_FLYING);
     EXPECT_EQ(info->abilities[0], ABILITY_MINDS_EYE);
-    EXPECT_EQ(info->levelUpLearnset[0].move, MOVE_GROWL);
+    EXPECT_EQ(info->levelUpLearnset[0].move, MOVE_CELEBRATE);
     EXPECT_EQ(GetSpeciesName(SPECIES_DIEDO)[0], CHAR_D);
 }
 
 SINGLE_BATTLE_TEST("Sigma dex: Diedo can use its first move in battle")
 {
     GIVEN {
-        PLAYER(SPECIES_DIEDO) { Moves(MOVE_GROWL); }
+        PLAYER(SPECIES_DIEDO) { Moves(MOVE_CELEBRATE); }
         OPPONENT(SPECIES_WOBBUFFET);
     } WHEN {
-        TURN { MOVE(player, MOVE_GROWL); }
+        TURN { MOVE(player, MOVE_CELEBRATE); }
     } SCENE {
-        ANIMATION(ANIM_TYPE_MOVE, MOVE_GROWL, player);
+        ANIMATION(ANIM_TYPE_MOVE, MOVE_CELEBRATE, player);
     }
 }
 
@@ -3262,8 +3262,8 @@ TEST("Sigma dex: Paradoxia has the data from its species file")
     EXPECT_EQ(info->baseSpeed, 125);
     EXPECT_EQ(info->baseSpAttack, 130);
     EXPECT_EQ(info->baseSpDefense, 90);
-    EXPECT_EQ(info->types[0], TYPE_DARK);
-    EXPECT_EQ(info->types[1], TYPE_PSYCHIC);
+    EXPECT_EQ(info->types[0], TYPE_PSYCHIC);
+    EXPECT_EQ(info->types[1], TYPE_STEEL);
     EXPECT_EQ(info->abilities[0], ABILITY_BAD_DREAMS);
     EXPECT_EQ(info->levelUpLearnset[0].move, MOVE_DARK_VOID);
     EXPECT_EQ(GetSpeciesName(SPECIES_PARADOXIA)[0], CHAR_P);
