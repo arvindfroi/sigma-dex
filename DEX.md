@@ -18,7 +18,7 @@ What is still missing for each one: [TODO.md](TODO.md)
 | 7 | [Torchbat](data/species/torchbat.yaml) | Fire | Blaze, No Guard (H) | 320 | Princinder (Lv 16) | 97% |
 | 8 | [Princinder](data/species/heatbat.yaml) | Fire / Flying | Blaze, No Guard (H) | 420 | Monarkhan (Lv 36) | 83% |
 | 9 | [Monarkhan](data/species/blazterra.yaml) | Fire / Flying | Blaze, No Guard (H) | 530 |  | 83% |
-| 10 | [Erobi](data/species/erobi.yaml) | Normal / Flying | Unburden, Keen Eye, Gale Wings (H) | 280 | Harpie (Lv 18) | 79% |
+| 10 | [Erobi](data/species/erobi.yaml) | Normal / Flying | Unburden, Keen Eye, Gale Wings (H) | 280 | Harpie (Lv 16) | 79% |
 | 11 | [Harpie](data/species/harpie.yaml) | Normal / Flying | Unburden, Keen Eye, Gale Wings (H) | 365 | Smeatherace (Lv 36) | 79% |
 | 12 | [Smeatherace](data/species/smeatherace.yaml) | Normal / Flying | Unburden, Keen Eye, Gale Wings (H) | 495 |  | 79% |
 | 13 | [Bolthook](data/species/bolthook.yaml) | Dark / Flying | Strong Jaw, Moxie, Intimidate (H) | 495 |  | 83% |
@@ -190,7 +190,7 @@ What is still missing for each one: [TODO.md](TODO.md)
 | 179 | [Leo](data/species/leo.yaml) | Ice / Water | Arctic Swimmer, Oblivious, Thick Fat (H) | 280 | Leorime (Lv 25) | 79% |
 | 180 | [Leorime](data/species/leorime.yaml) | Ice / Water | Arctic Swimmer, Oblivious, Thick Fat (H) | 450 | Leothrax (Lv 42) | 79% |
 | 181 | [Leothrax](data/species/leothrax.yaml) | Ice / Dragon | Arctic Swimmer, Marvel Scale, Thick Fat (H) | 530 |  | 79% |
-| 182 | [Ghurtling](data/species/ghurtling.yaml) | Normal / Poison | Egg Armor, Run Away (H) | 240 | Ghurtle (Lv 30), Ghortoise (Lv 30) | 83% |
+| 182 | [Ghurtling](data/species/ghurtling.yaml) | Normal / Poison | Egg Armor, Run Away (H) | 240 | Ghurtle (Lv 25), Ghortoise (Lv 25) | 83% |
 | 183 | [Ghurtle](data/species/ghurtle.yaml) | Poison / Ghost | Anger Shell, Dry Skin (H) | 480 |  | 79% |
 | 184 | [Ghortoise](data/species/ghortoise.yaml) | Ghost / Poison | Anger Shell, Sand Rush (H) | 480 |  | 79% |
 | 185 | [Clut](data/species/clut.yaml) | Ground / Poison | Super Simple | 220 |  | 76% |

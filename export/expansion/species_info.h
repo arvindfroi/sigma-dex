@@ -520,7 +520,7 @@
         .levelUpLearnset = sErobiLevelUpLearnset,
         .teachableLearnset = sErobiTeachableLearnset,
         .eggMoveLearnset = sErobiEggMoveLearnset,
-        .evolutions = EVOLUTION({EVO_LEVEL, 18, SPECIES_HARPIE}),
+        .evolutions = EVOLUTION({EVO_LEVEL, 16, SPECIES_HARPIE}),
         FOOTPRINT(QuestionMark)
     },
 

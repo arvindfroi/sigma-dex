@@ -51,12 +51,12 @@ held_items:              # items wild ones can hold (optional)
 evolutions:
   - into: ghurtle
     method: level
-    level: 30
-    note: Reaches Level 30 while surfing
+    level: 25
+    note: Reaches Level 25 while surfing
   - into: ghortoise
     method: level
-    level: 30
-    note: Reaches Level 30 on land
+    level: 25
+    note: Reaches Level 25 on land
 
 # --- Forms: other forms of this Pokemon (only what differs from the normal form) ---
 forms: []
