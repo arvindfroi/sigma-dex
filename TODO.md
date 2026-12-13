@@ -910,7 +910,7 @@ DS sprites for Origin HeartGold (approved in the sprite studio, not counted in t
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon, shiny palette, cry
 
-### #171 [Eiv](data/species/eiv.yaml) - 48%
+### #171 [Eivi](data/species/eiv.yaml) - 48%
 
 - **Stats:** catch rate, base exp, growth rate, base friendship
 - **Breeding:** gender, egg groups, egg cycles
@@ -918,7 +918,7 @@ DS sprites for Origin HeartGold (approved in the sprite studio, not counted in t
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon, shiny palette
 
-### #172 [Eivfield](data/species/eivind.yaml) - 72%
+### #172 [Eivdawg](data/species/eivind.yaml) - 72%
 
 - **Stats:** base exp, base friendship
 - **Breeding:** egg cycles

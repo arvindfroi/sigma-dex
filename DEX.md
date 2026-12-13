@@ -179,8 +179,8 @@ What is still missing for each one: [TODO.md](TODO.md)
 | 168 | [Racedent](data/species/racedent.yaml) | Dark | Speed Boost, Limber, Quick Feet (H) | 255 | Ratpid (Lv 20) | 76% |
 | 169 | [Ratpid](data/species/ratpid.yaml) | Dark | Speed Boost, Limber, Quick Feet (H) | 415 |  | 76% |
 | 170 | [S.Rotom](data/species/s-rotom.yaml) | Electric | Levitate | 440 |  | 76% |
-| 171 | [Eiv](data/species/eiv.yaml) | Normal | Ball Fetch, Skill Link (H) | 340 | Eivfield (Friendship) | 48% |
-| 172 | [Eivfield](data/species/eivind.yaml) | Normal / Fighting | Ball Knowledge, Skill Link (H) | 490 |  | 72% |
+| 171 | [Eivi](data/species/eiv.yaml) | Normal | Ball Fetch, Skill Link (H) | 340 | Eivdawg (Friendship) | 48% |
+| 172 | [Eivdawg](data/species/eivind.yaml) | Normal / Fighting | Ball Knowledge, Skill Link (H) | 490 |  | 72% |
 | 173 | [Subwooca](data/species/subwocada.yaml) | Bug / Electric | Swarm, Subwoofer, Compound Eyes (H) | 320 | Cicadj (Lv 28) | 76% |
 | 174 | [Cicadj](data/species/cicadj.yaml) | Bug / Electric | Swarm, Subwoofer, Compound Eyes (H) | 475 |  | 17% |
 | 175 | [Ibur](data/species/ibur.yaml) | Ice | Sheer Force | 284 | Tbur (Lv 24) | 41% |
