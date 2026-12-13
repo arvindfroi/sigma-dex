@@ -1237,6 +1237,34 @@ SINGLE_BATTLE_TEST("Sigma dex: Sporeshade can use its first move in battle")
     }
 }
 
+TEST("Sigma dex: Docuphant has the data from its species file")
+{
+    const struct SpeciesInfo *info = &gSpeciesInfo[SPECIES_DOCUPHANT];
+    EXPECT_EQ(info->baseHP, 115);
+    EXPECT_EQ(info->baseAttack, 90);
+    EXPECT_EQ(info->baseDefense, 70);
+    EXPECT_EQ(info->baseSpeed, 70);
+    EXPECT_EQ(info->baseSpAttack, 70);
+    EXPECT_EQ(info->baseSpDefense, 85);
+    EXPECT_EQ(info->types[0], TYPE_GROUND);
+    EXPECT_EQ(info->types[1], TYPE_DRAGON);
+    EXPECT_EQ(info->abilities[0], ABILITY_THICK_FAT);
+    EXPECT_EQ(info->levelUpLearnset[0].move, MOVE_GROWL);
+    EXPECT_EQ(GetSpeciesName(SPECIES_DOCUPHANT)[0], CHAR_D);
+}
+
+SINGLE_BATTLE_TEST("Sigma dex: Docuphant can use its first move in battle")
+{
+    GIVEN {
+        PLAYER(SPECIES_DOCUPHANT) { Moves(MOVE_GROWL); }
+        OPPONENT(SPECIES_WOBBUFFET);
+    } WHEN {
+        TURN { MOVE(player, MOVE_GROWL); }
+    } SCENE {
+        ANIMATION(ANIM_TYPE_MOVE, MOVE_GROWL, player);
+    }
+}
+
 TEST("Sigma dex: Razox has the data from its species file")
 {
     const struct SpeciesInfo *info = &gSpeciesInfo[SPECIES_RAZOX];
@@ -1346,6 +1374,34 @@ SINGLE_BATTLE_TEST("Sigma dex: Nuclobyl can use its first move in battle")
         TURN { MOVE(player, MOVE_ACID); }
     } SCENE {
         ANIMATION(ANIM_TYPE_MOVE, MOVE_ACID, player);
+    }
+}
+
+TEST("Sigma dex: Apeshii has the data from its species file")
+{
+    const struct SpeciesInfo *info = &gSpeciesInfo[SPECIES_APESHII];
+    EXPECT_EQ(info->baseHP, 60);
+    EXPECT_EQ(info->baseAttack, 65);
+    EXPECT_EQ(info->baseDefense, 55);
+    EXPECT_EQ(info->baseSpeed, 60);
+    EXPECT_EQ(info->baseSpAttack, 20);
+    EXPECT_EQ(info->baseSpDefense, 30);
+    EXPECT_EQ(info->types[0], TYPE_NORMAL);
+    EXPECT_EQ(info->types[1], TYPE_NORMAL);
+    EXPECT_EQ(info->abilities[0], ABILITY_PICKPOCKET);
+    EXPECT_EQ(info->levelUpLearnset[0].move, MOVE_LEER);
+    EXPECT_EQ(GetSpeciesName(SPECIES_APESHII)[0], CHAR_A);
+}
+
+SINGLE_BATTLE_TEST("Sigma dex: Apeshii can use its first move in battle")
+{
+    GIVEN {
+        PLAYER(SPECIES_APESHII) { Moves(MOVE_LEER); }
+        OPPONENT(SPECIES_WOBBUFFET);
+    } WHEN {
+        TURN { MOVE(player, MOVE_LEER); }
+    } SCENE {
+        ANIMATION(ANIM_TYPE_MOVE, MOVE_LEER, player);
     }
 }
 

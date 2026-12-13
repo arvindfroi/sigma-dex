@@ -22,12 +22,12 @@ body_color: yellow       # red blue yellow green black brown purple gray white p
 # --- Battle data ---
 abilities:
   primary: Psychic Puppeteer
-  secondary:             # optional
-  hidden:                # optional
+  secondary: Electromorphosis # optional
+  hidden: Transistor     # optional
 
 base_stats:              # each 1-255
-  hp: 60
-  attack: 65
+  hp: 65
+  attack: 60
   defense: 120
   sp_attack: 130
   sp_defense: 120
@@ -75,21 +75,26 @@ learnset:
     - {level: 1, move: Harden}
     - {level: 1, move: Protect}
     - {level: 10, move: Hypnosis}
+    - {level: 12, move: Thunder Shock}
+    - {level: 16, move: Psybeam}
     - {level: 18, move: Ancient Power}
-    - {level: 18, move: Psybeam}
     - {level: 20, move: Psyshock}
-    - {level: 20, move: Psychic Fangs}
-    - {level: 25, move: Extrasensory}
+    - {level: 22, move: Shock Wave}
+    - {level: 24, move: Psychic Fangs}
+    - {level: 26, move: Extrasensory}
     - {level: 30, move: Power Gem}
     - {level: 32, move: Rock Slide}
-    - {level: 35, move: Expanding Force}
-    - {level: 37, move: Calm Mind}
+    - {level: 34, move: Expanding Force}
+    - {level: 36, move: Thunderbolt}
+    - {level: 38, move: Calm Mind}
     - {level: 40, move: Psychic}
     - {level: 43, move: Recover}
     - {level: 47, move: Stone Edge}
     - {level: 50, move: Future Sight}
     - {level: 54, move: Meteor Beam}
-    - {level: 58, move: Head Smash}
+    - {level: 58, move: Thunder}
+    - {level: 62, move: Zap Cannon}
+    - {level: 67, move: Head Smash}
   # e.g. [Cut, Solar Beam] - only the game's TMs and HMs
   tm_hm: [Calm Mind, Toxic, Hidden Power, Sunny Day, Hyper Beam, Light Screen, Protect,
           Rain Dance, Safeguard, Frustration, Thunderbolt, Thunder, Earthquake, Return,

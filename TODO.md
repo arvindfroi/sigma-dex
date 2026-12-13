@@ -17,7 +17,7 @@ A Pokemon is complete when every item below is filled in. What each field means:
 | Dex page | weight | 223 / 228 |
 | Dex page | body color | 222 / 228 |
 | Stats | base stats | 227 / 228 |
-| Stats | ability | 223 / 228 |
+| Stats | ability | 225 / 228 |
 | Stats | EV yield | 221 / 228 |
 | Stats | catch rate | 212 / 228 |
 | Stats | base exp | 211 / 228 |
@@ -321,9 +321,8 @@ DS sprites for Origin HeartGold (approved in the sprite studio, not counted in t
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon, shiny palette
 
-### #55 [Docuphant](data/species/docuphant.yaml) - 76%
+### #55 [Docuphant](data/species/docuphant.yaml) - 79%
 
-- **Stats:** ability
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon, shiny palette
 
@@ -362,9 +361,8 @@ DS sprites for Origin HeartGold (approved in the sprite studio, not counted in t
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #63 [Apeshii](data/species/apeshit.yaml) - 79%
+### #63 [Apeshii](data/species/apeshit.yaml) - 83%
 
-- **Stats:** ability
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 

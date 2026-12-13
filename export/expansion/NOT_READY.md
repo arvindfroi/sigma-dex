@@ -2,9 +2,9 @@
 
 # Game export status
 
-**158** Pokemon are written as game code: Leaflet, Leafling, Leafaxer, Waffy, Wealther, Warrallier, Torchbat, Princinder, Monarkhan, Erobi, Harpie, Bolthook, Wump, Twemp, Florantula, Pipwi, Blutie, Coatail, Cowfin, Mooceon, Lapper, Brawleo, Snobbit, Bulbtle, Bulbtoise, Wispole, Croakble, Galfrogtom, Cloudgnome, Nukfae, Toxiren, Stonma, Sigmauler, Tinky, Motinky, Gortiki, Chebbi, Devampry, Chillalit, Zapana, Ampeel, Beatld, Fleuroom, Sporeshade, Razox, Unknighted, Nucloid, Nuclobyl, Julius, Conqrilla, Gorambe, Anjane, Janenon, Saucerl, Abyssys, Octopearl, Roostasaur, Leadling, Leadleak, Blylem, Globzar, Iglomodo, Furamire, Puptive, Detepup, Snownin, Vires, Flurina, Dragem, ROKU, Skiirtle, ambuger, Tortoplasm, Slothbaby, Terratyson, Obsidog, Geronimok, Slamquake, Limulk, Mortbulk, Big musi, Phantomb, Phantail, Oraclaw, Minimonk, Aminimonk, Sparktera, Zapitera, Shadeem, Shadrove, Autuman, Bugmight, Jawie, Jawbreaker, Dreadipede, Dreadfang, Aquat, Aquway, Grincho, Charcadet, Glacépée, Diedo, Riftbloom, riftlees, G-Circuit, Strawboo, Wreckingbo, Wreckdrake, Rosie, Rosievoir, Sealma, Narburr, Whaldrill, Venofrib, Vendepiede, Venorax, Paradoxia, Crysteel, Whyrmshade, Abysspero, Aqualoom, Cabat, Cobramp, Horaxigon, Horaxander, Dinoactyl, Steinar, Steinarur, Fleinar, Fleinmush, duntoday, plumbuzzz, Demetiscet, Racedent, Ratpid, S.Rotom, Subwooca, Razershell, Mantrage, Santrock, Cindreon, Custodix, Primal Gem, Iron Bulb, Wild Claws, Goatjo, Entrigon, Tsunamo, Endermon, Crepawmon, Viltector, Bergflabb, Tenebravis, Solidedge, Everdark, Zyzzfu, gb vance, de es lite
+**160** Pokemon are written as game code: Leaflet, Leafling, Leafaxer, Waffy, Wealther, Warrallier, Torchbat, Princinder, Monarkhan, Erobi, Harpie, Bolthook, Wump, Twemp, Florantula, Pipwi, Blutie, Coatail, Cowfin, Mooceon, Lapper, Brawleo, Snobbit, Bulbtle, Bulbtoise, Wispole, Croakble, Galfrogtom, Cloudgnome, Nukfae, Toxiren, Stonma, Sigmauler, Tinky, Motinky, Gortiki, Chebbi, Devampry, Chillalit, Zapana, Ampeel, Beatld, Fleuroom, Sporeshade, Docuphant, Razox, Unknighted, Nucloid, Nuclobyl, Apeshii, Julius, Conqrilla, Gorambe, Anjane, Janenon, Saucerl, Abyssys, Octopearl, Roostasaur, Leadling, Leadleak, Blylem, Globzar, Iglomodo, Furamire, Puptive, Detepup, Snownin, Vires, Flurina, Dragem, ROKU, Skiirtle, ambuger, Tortoplasm, Slothbaby, Terratyson, Obsidog, Geronimok, Slamquake, Limulk, Mortbulk, Big musi, Phantomb, Phantail, Oraclaw, Minimonk, Aminimonk, Sparktera, Zapitera, Shadeem, Shadrove, Autuman, Bugmight, Jawie, Jawbreaker, Dreadipede, Dreadfang, Aquat, Aquway, Grincho, Charcadet, Glacépée, Diedo, Riftbloom, riftlees, G-Circuit, Strawboo, Wreckingbo, Wreckdrake, Rosie, Rosievoir, Sealma, Narburr, Whaldrill, Venofrib, Vendepiede, Venorax, Paradoxia, Crysteel, Whyrmshade, Abysspero, Aqualoom, Cabat, Cobramp, Horaxigon, Horaxander, Dinoactyl, Steinar, Steinarur, Fleinar, Fleinmush, duntoday, plumbuzzz, Demetiscet, Racedent, Ratpid, S.Rotom, Subwooca, Razershell, Mantrage, Santrock, Cindreon, Custodix, Primal Gem, Iron Bulb, Wild Claws, Goatjo, Entrigon, Tsunamo, Endermon, Crepawmon, Viltector, Bergflabb, Tenebravis, Solidedge, Everdark, Zyzzfu, gb vance, de es lite
 
-## Not exported yet (70)
+## Not exported yet (68)
 
 A Pokemon is exported once it has base stats, a valid type, an ability and a level-up move.
 
@@ -18,11 +18,9 @@ A Pokemon is exported once it has base stats, a valid type, an ability and a lev
 - **Tomaternader** needs: an ability that exists in the game, a name of at most 10 letters
 - **Crappy Meal** needs: an ability that exists in the game, a name of at most 10 letters
 - **Hippore** needs: an ability that exists in the game
-- **Docuphant** needs: an ability that exists in the game
 - **Sigmanian Unown** needs: a name of at most 10 letters
 - **Hairyen** needs: an ability that exists in the game
 - **Panzerien** needs: an ability that exists in the game
-- **Apeshii** needs: an ability that exists in the game
 - **Cryoblade** needs: an ability that exists in the game
 - **Ciggiti** needs: an ability that exists in the game
 - **Chuchar** needs: an ability that exists in the game

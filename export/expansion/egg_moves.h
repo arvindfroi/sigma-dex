@@ -249,6 +249,20 @@ static const u16 sNucloidEggMoveLearnset[] = {
     MOVE_UNAVAILABLE,
 };
 
+static const u16 sApeshiiEggMoveLearnset[] = {
+    MOVE_COUNTER,
+    MOVE_POWER_UP_PUNCH,
+    MOVE_SMELLING_SALTS,
+    MOVE_MACH_PUNCH,
+    MOVE_THUNDER_PUNCH,
+    MOVE_ICE_PUNCH,
+    MOVE_FAKE_OUT,
+    MOVE_REVENGE,
+    MOVE_LAST_RESORT,
+    MOVE_BULLET_PUNCH,
+    MOVE_UNAVAILABLE,
+};
+
 static const u16 sAnjaneEggMoveLearnset[] = {
     MOVE_PUNISHMENT,
     MOVE_UNAVAILABLE,

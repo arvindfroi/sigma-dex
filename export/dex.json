@@ -598,6 +598,8 @@
             "sp_defense": 120,
             "speed": 33
           },
+          "look": "It is a hulking, hunched green dragon-like beast on four heavy legs. Silver armour covers its snout, a two-pointed steel crest sweeps back from its head and a big curved axe-like blade juts out behind its narrow red eye. A long wavy steel plate runs down its back and its belly is pale grey with ridges. Its front legs are shaggy with jagged leaf scales and silver claws. Its curled tail holds a huge silver axe blade.",
+          "movement": "It walks on four legs.",
           "sid": "leafaxer-form-mega-leafaxer"
         }
       ],
@@ -14669,9 +14671,9 @@
       "weight_kg": 110,
       "body_color": "brown",
       "abilities": {
-        "primary": null,
-        "secondary": "Thick Fat",
-        "hidden": null
+        "primary": "Thick Fat",
+        "secondary": "Sand Force",
+        "hidden": "Dragonize"
       },
       "base_stats": {
         "hp": 115,
@@ -16722,9 +16724,9 @@
       "weight_kg": 6,
       "body_color": "black",
       "abilities": {
-        "primary": null,
-        "secondary": null,
-        "hidden": null
+        "primary": "Pickpocket",
+        "secondary": "Run Away",
+        "hidden": "Gorilla Tactics"
       },
       "base_stats": {
         "hp": 60,
@@ -26116,12 +26118,12 @@
       "body_color": "yellow",
       "abilities": {
         "primary": "Psychic Puppeteer",
-        "secondary": null,
-        "hidden": null
+        "secondary": "Electromorphosis",
+        "hidden": "Transistor"
       },
       "base_stats": {
-        "hp": 60,
-        "attack": 65,
+        "hp": 65,
+        "attack": 60,
         "defense": 120,
         "sp_attack": 130,
         "sp_defense": 120,
@@ -26168,23 +26170,31 @@
             "move": "Hypnosis"
           },
           {
-            "level": 18,
-            "move": "Ancient Power"
+            "level": 12,
+            "move": "Thunder Shock"
+          },
+          {
+            "level": 16,
+            "move": "Psybeam"
           },
           {
             "level": 18,
-            "move": "Psybeam"
+            "move": "Ancient Power"
           },
           {
             "level": 20,
             "move": "Psyshock"
           },
           {
-            "level": 20,
+            "level": 22,
+            "move": "Shock Wave"
+          },
+          {
+            "level": 24,
             "move": "Psychic Fangs"
           },
           {
-            "level": 25,
+            "level": 26,
             "move": "Extrasensory"
           },
           {
@@ -26196,11 +26206,15 @@
             "move": "Rock Slide"
           },
           {
-            "level": 35,
+            "level": 34,
             "move": "Expanding Force"
           },
           {
-            "level": 37,
+            "level": 36,
+            "move": "Thunderbolt"
+          },
+          {
+            "level": 38,
             "move": "Calm Mind"
           },
           {
@@ -26225,6 +26239,14 @@
           },
           {
             "level": 58,
+            "move": "Thunder"
+          },
+          {
+            "level": 62,
+            "move": "Zap Cannon"
+          },
+          {
+            "level": 67,
             "move": "Head Smash"
           }
         ],

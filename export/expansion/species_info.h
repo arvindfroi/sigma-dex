@@ -2284,6 +2284,57 @@
         FOOTPRINT(QuestionMark)
     },
 
+    [SPECIES_DOCUPHANT] =
+    {
+        .baseHP = 115,
+        .baseAttack = 90,
+        .baseDefense = 70,
+        .baseSpeed = 70,
+        .baseSpAttack = 70,
+        .baseSpDefense = 85,
+        .types = MON_TYPES(TYPE_GROUND, TYPE_DRAGON),
+        .catchRate = 60,
+        .expYield = 175,
+        .evYield_HP = 2,
+        .genderRatio = PERCENT_FEMALE(50),
+        .eggCycles = 20,
+        .friendship = STANDARD_FRIENDSHIP,
+        .growthRate = GROWTH_MEDIUM_FAST,
+        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD),
+        .abilities = { ABILITY_THICK_FAT, ABILITY_SAND_FORCE, ABILITY_DRAGONIZE },
+        .bodyColor = BODY_COLOR_BROWN,
+        .speciesName = _("Docuphant"),
+        .cryId = CRY_NONE,
+        .natDexNum = NATIONAL_DEX_DOCUPHANT,
+        .categoryName = _("Newspaper"),
+        .height = 11,
+        .weight = 1100,
+        .description = COMPOUND_STRING(
+            "It wears a folded newspaper on its back\n"
+            "to keep off the rain. It reads the news\n"
+            "with its paper trunk and stamps the\n"
+            "ground when it dislikes it."),
+        .pokemonScale = 256,
+        .pokemonOffset = 0,
+        .trainerScale = 256,
+        .trainerOffset = 0,
+        .frontPic = gMonFrontPic_CircledQuestionMark,
+        .frontPicSize = MON_COORDS_SIZE(64, 64),
+        .frontPicYOffset = 0,
+        .frontAnimFrames = sAnims_SingleFramePlaceHolder,
+        .backPic = gMonBackPic_CircledQuestionMark,
+        .backPicSize = MON_COORDS_SIZE(64, 64),
+        .backPicYOffset = 7,
+        .backAnimId = BACK_ANIM_NONE,
+        .palette = gMonPalette_CircledQuestionMark,
+        .shinyPalette = gMonShinyPalette_CircledQuestionMark,
+        .iconSprite = gMonIcon_QuestionMark,
+        .iconPalIndex = 0,
+        .levelUpLearnset = sDocuphantLevelUpLearnset,
+        .teachableLearnset = sDocuphantTeachableLearnset,
+        FOOTPRINT(QuestionMark)
+    },
+
     [SPECIES_RAZOX] =
     {
         .baseHP = 88,
@@ -2487,6 +2538,59 @@
         .iconPalIndex = 0,
         .levelUpLearnset = sNuclobylLevelUpLearnset,
         .teachableLearnset = sNuclobylTeachableLearnset,
+        FOOTPRINT(QuestionMark)
+    },
+
+    [SPECIES_APESHII] =
+    {
+        .baseHP = 60,
+        .baseAttack = 65,
+        .baseDefense = 55,
+        .baseSpeed = 60,
+        .baseSpAttack = 20,
+        .baseSpDefense = 30,
+        .types = MON_TYPES(TYPE_NORMAL),
+        .catchRate = 255,
+        .expYield = 58,
+        .evYield_Attack = 1,
+        .genderRatio = PERCENT_FEMALE(50),
+        .eggCycles = 20,
+        .friendship = STANDARD_FRIENDSHIP,
+        .growthRate = GROWTH_MEDIUM_FAST,
+        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD),
+        .abilities = { ABILITY_PICKPOCKET, ABILITY_RUN_AWAY, ABILITY_GORILLA_TACTICS },
+        .bodyColor = BODY_COLOR_BLACK,
+        .speciesName = _("Apeshii"),
+        .cryId = CRY_NONE,
+        .natDexNum = NATIONAL_DEX_APESHII,
+        .categoryName = _("Baby Chimp"),
+        .height = 4,
+        .weight = 60,
+        .description = COMPOUND_STRING(
+            "It is never without its sweater and its\n"
+            "diaper. It crawls everywhere and grabs\n"
+            "anything it can reach, then laughs\n"
+            "loudly when told off."),
+        .pokemonScale = 256,
+        .pokemonOffset = 0,
+        .trainerScale = 256,
+        .trainerOffset = 0,
+        .frontPic = gMonFrontPic_CircledQuestionMark,
+        .frontPicSize = MON_COORDS_SIZE(64, 64),
+        .frontPicYOffset = 0,
+        .frontAnimFrames = sAnims_SingleFramePlaceHolder,
+        .backPic = gMonBackPic_CircledQuestionMark,
+        .backPicSize = MON_COORDS_SIZE(64, 64),
+        .backPicYOffset = 7,
+        .backAnimId = BACK_ANIM_NONE,
+        .palette = gMonPalette_CircledQuestionMark,
+        .shinyPalette = gMonShinyPalette_CircledQuestionMark,
+        .iconSprite = gMonIcon_QuestionMark,
+        .iconPalIndex = 0,
+        .levelUpLearnset = sApeshiiLevelUpLearnset,
+        .teachableLearnset = sApeshiiTeachableLearnset,
+        .eggMoveLearnset = sApeshiiEggMoveLearnset,
+        .evolutions = EVOLUTION({EVO_LEVEL, 20, SPECIES_JULIUS}),
         FOOTPRINT(QuestionMark)
     },
 

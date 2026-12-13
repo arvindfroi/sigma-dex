@@ -21,9 +21,9 @@ body_color: black        # red blue yellow green black brown purple gray white p
 
 # --- Battle data ---
 abilities:
-  primary:
-  secondary:             # optional
-  hidden:                # optional
+  primary: Pickpocket
+  secondary: Run Away    # optional
+  hidden: Gorilla Tactics # optional
 
 base_stats:              # each 1-255
   hp: 60
