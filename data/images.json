@@ -6650,13 +6650,6 @@
     "editor": "Emil"
   },
   {
-    "id": 2647,
-    "species": "leafaxer",
-    "file": "assets/concept-art/leafaxer/2647.png",
-    "caption": "[ds-back] sprite #519",
-    "editor": "Emil"
-  },
-  {
     "id": 2649,
     "species": "leafaxer",
     "file": "assets/concept-art/leafaxer/2649.png",
@@ -13270,5 +13263,12 @@
     "file": "assets/concept-art/leafaxer/7844.webp",
     "caption": "pasted",
     "editor": "Arvind"
+  },
+  {
+    "id": 7846,
+    "species": "leafaxer",
+    "file": "assets/concept-art/leafaxer/7846.png",
+    "caption": "[ds-back] sprite #1423",
+    "editor": "Morten"
   }
 ]
