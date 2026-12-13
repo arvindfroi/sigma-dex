@@ -123,7 +123,7 @@ What is still missing for each one: [TODO.md](TODO.md)
 | 112 | [Oraclet](data/species/oraclet.yaml) | Psychic | Egg Armor, Magic Guard (H) | 300 | Oraclaw (Lv 38) | 83% |
 | 113 | [Oraclaw](data/species/oraclaw.yaml) | Psychic / Flying | Anticipation, Forewarn, Magic Guard (H) | 525 |  | 83% |
 | 114 | [Minimonk](data/species/alminimonk.yaml) | Psychic | Shields Down | 300 | Aminimonk (Lv 32) | 83% |
-| 115 | [Aminimonk](data/species/alminimonk-utvikling.yaml) | Psychic / Fighting | Shields Down | 440 |  | 76% |
+| 115 | [Aminimonk](data/species/alminimonk-utvikling.yaml) | Psychic / Fighting | Shields Down | 440 |  | 79% |
 | 116 | [Sparktera](data/species/zapitera-mindre-utv.yaml) | Steel / Electric | Volt Absorb, Magnet Pull, Steely Spirit (H) | 305 | Zapitera (Lv 35) | 79% |
 | 117 | [Zapitera](data/species/zapitera.yaml) | Steel / Electric | Levitate, Magnet Pull, Stalwart (H) | 480 |  | 83% |
 | 118 | [Viridub](data/species/viridub.yaml) | Grass | Leaf Mane, Grass Pelt, Chlorophyll (H) | 369 | Viridub Utvikling (Leaf Stone) | 83% |
@@ -131,7 +131,7 @@ What is still missing for each one: [TODO.md](TODO.md)
 | 120 | [Shadeem](data/species/shadeem.yaml) | Dark | Illusion | 330 | Shadrove (Dusk Stone) | 83% |
 | 121 | [Shadrove](data/species/shadrove.yaml) | Dark | Illusion | 510 |  | 83% |
 | 122 | [Autuman](data/species/autuman.yaml) | Grass / Fighting | Justified, Guts, Wind Rider (H) | 500 |  | 79% |
-| 123 | [Bugmight](data/species/bugmight.yaml) | Bug / Fighting | Justified, Guts, Tinted Lens (H) | 500 |  | 79% |
+| 123 | [Bugmight](data/species/bugmight.yaml) | Bug / Fighting | Justified, Guts, Tinted Lens (H) | 500 |  | 83% |
 | 124 | [Jawie](data/species/jawie.yaml) | Fire / Dragon | Strong Jaw, Intimidate, Dragonize (H) | 350 | Jawbreaker (Lv 42) | 83% |
 | 125 | [Jawbreaker](data/species/jawbreaker.yaml) | Fire / Dragon | Strong Jaw, Intimidate, Dragonize (H) | 515 |  | 83% |
 | 126 | [Dreadipede](data/species/dreadipede.yaml) | Bug / Flying | Mold Breaker, Battle Armor, Strong Jaw (H) | 360 | Dreadfang (Lv 59) | 79% |
