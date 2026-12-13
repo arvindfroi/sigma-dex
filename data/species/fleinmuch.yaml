@@ -28,10 +28,10 @@ abilities:
 base_stats:              # each 1-255
   hp: 96
   attack: 15
-  defense: 80
+  defense: 82
   sp_attack: 100
-  sp_defense: 110
-  speed: 19
+  sp_defense: 112
+  speed: 15
 
 ev_yield: {sp_defense: 2} # EVs given when defeated, 1-3 points total, e.g. {speed: 1}
 catch_rate: 60           # 3 (legendary) to 255 (very easy)
@@ -88,11 +88,11 @@ learnset:
     - {level: 50, move: Sludge Wave}
     - {level: 51, move: Future Sight}
   # e.g. [Cut, Solar Beam] - only the game's TMs and HMs
-  tm_hm: [Thief, Rest, Endure, Substitute, Sleep Talk, Protect, Facade, Toxic, Giga Impact,
-          Sludge Bomb, Hyper Beam, Light Screen, Attract, Swagger, Calm Mind, Sunny Day,
-          Frustration, Return, Hidden Power, Rain Dance, Reflect, Shadow Ball, Trick Room,
-          Secret Power, Skill Swap, Expanding Force, Energy Ball, Flash, Psychic Terrain,
-          Psych Up, Safeguard, Grass Knot, Captivate, Thunder Wave, Poison Jab]
+  tm_hm: [Calm Mind, Toxic, Hidden Power, Sunny Day, Hyper Beam, Light Screen, Protect,
+          Rain Dance, Safeguard, Frustration, Return, Shadow Ball, Reflect, Sludge Bomb,
+          Facade, Secret Power, Rest, Attract, Thief, Skill Swap, Energy Ball, Endure,
+          Giga Impact, Flash, Thunder Wave, Psych Up, Captivate, Sleep Talk, Poison Jab,
+          Grass Knot, Swagger, Substitute, Trick Room, Psychic Terrain, Expanding Force]
   tutor: []              # moves a move tutor can teach it
   egg: []                # only needed for the first stage of an evolution line
 

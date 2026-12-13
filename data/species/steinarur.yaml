@@ -28,10 +28,10 @@ abilities:
 base_stats:              # each 1-255
   hp: 96
   attack: 100
-  defense: 110
+  defense: 112
   sp_attack: 15
-  sp_defense: 80
-  speed: 19
+  sp_defense: 82
+  speed: 15
 
 ev_yield: {hp: 1, defense: 2} # EVs given when defeated, 1-3 points total, e.g. {speed: 1}
 catch_rate: 60           # 3 (legendary) to 255 (very easy)
@@ -90,11 +90,10 @@ learnset:
     - {level: 54, move: Stone Edge}
     - {level: 59, move: Head Smash}
   # e.g. [Cut, Solar Beam] - only the game's TMs and HMs
-  tm_hm: [Endure, Protect, Substitute, Sleep Talk, Facade, Rest, Toxic, Giga Impact,
-          Rock Tomb, Sandstorm, Return, Swagger, Hidden Power, Frustration, Attract,
-          Stealth Rock, Secret Power, Hyper Beam, Dig, Bulldoze, Sunny Day, Rock Smash,
-          Strength, Sludge Bomb, Rain Dance, Captivate, Venoshock, Meteor Beam, Thief,
-          Body Press]
+  tm_hm: [Toxic, Hidden Power, Sunny Day, Hyper Beam, Protect, Rain Dance, Frustration,
+          Return, Dig, Sludge Bomb, Sandstorm, Rock Tomb, Facade, Secret Power, Rest,
+          Attract, Thief, Endure, Giga Impact, Stealth Rock, Captivate, Sleep Talk, Swagger,
+          Substitute, Venoshock, Bulldoze, Body Press, Meteor Beam, Strength, Rock Smash]
   tutor: []              # moves a move tutor can teach it
   egg: []                # only needed for the first stage of an evolution line
 

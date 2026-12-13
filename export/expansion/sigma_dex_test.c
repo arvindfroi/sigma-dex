@@ -3622,10 +3622,10 @@ TEST("Sigma dex: Steinarur has the data from its species file")
     const struct SpeciesInfo *info = &gSpeciesInfo[SPECIES_STEINARUR];
     EXPECT_EQ(info->baseHP, 96);
     EXPECT_EQ(info->baseAttack, 100);
-    EXPECT_EQ(info->baseDefense, 110);
-    EXPECT_EQ(info->baseSpeed, 19);
+    EXPECT_EQ(info->baseDefense, 112);
+    EXPECT_EQ(info->baseSpeed, 15);
     EXPECT_EQ(info->baseSpAttack, 15);
-    EXPECT_EQ(info->baseSpDefense, 80);
+    EXPECT_EQ(info->baseSpDefense, 82);
     EXPECT_EQ(info->types[0], TYPE_ROCK);
     EXPECT_EQ(info->types[1], TYPE_POISON);
     EXPECT_EQ(info->abilities[0], ABILITY_STURDY);
@@ -3678,10 +3678,10 @@ TEST("Sigma dex: Fleinmush has the data from its species file")
     const struct SpeciesInfo *info = &gSpeciesInfo[SPECIES_FLEINMUSH];
     EXPECT_EQ(info->baseHP, 96);
     EXPECT_EQ(info->baseAttack, 15);
-    EXPECT_EQ(info->baseDefense, 80);
-    EXPECT_EQ(info->baseSpeed, 19);
+    EXPECT_EQ(info->baseDefense, 82);
+    EXPECT_EQ(info->baseSpeed, 15);
     EXPECT_EQ(info->baseSpAttack, 100);
-    EXPECT_EQ(info->baseSpDefense, 110);
+    EXPECT_EQ(info->baseSpDefense, 112);
     EXPECT_EQ(info->types[0], TYPE_POISON);
     EXPECT_EQ(info->types[1], TYPE_PSYCHIC);
     EXPECT_EQ(info->abilities[0], ABILITY_CURIOUS_MEDICINE);
