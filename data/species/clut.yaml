@@ -71,6 +71,7 @@ learnset:
     - {level: 1, move: Tearful Look}
     - {level: 1, move: Skill Swap}
     - {level: 1, move: Entrainment}
+    - {level: 1, move: Sketch}
     - {level: 3, move: Mud-Slap}
     - {level: 4, move: Tackle}
     - {level: 5, move: Lick}

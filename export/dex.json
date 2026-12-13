@@ -32287,7 +32287,7 @@
       "dex": 121,
       "name": "Shadrove",
       "credits": {
-        "designer": "Micheal",
+        "designer": "Michael",
         "artist": "Michael"
       },
       "types": [
@@ -47748,6 +47748,10 @@
           {
             "level": 1,
             "move": "Entrainment"
+          },
+          {
+            "level": 1,
+            "move": "Sketch"
           },
           {
             "level": 3,
