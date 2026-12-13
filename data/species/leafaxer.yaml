@@ -66,6 +66,7 @@ forms:
     look: "It is a hulking green dragon-like beast on four heavy legs. Dark steel armour covers its snout, a two-pointed steel crest sweeps back from its head and a curved axe-like blade juts out behind its narrow red eye. A long wavy dark steel plate runs down its back and its belly is pale yellow with ridges. Its front legs are shaggy with jagged leaf scales and grey claws. Its curled tail holds a huge grey axe blade."
     movement: It walks on four legs.
     sid: leafaxer-form-mega-leafaxer
+    anim_from: Torterra
 
 # --- Moves ---
 learnset:
