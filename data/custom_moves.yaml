@@ -49,6 +49,18 @@ moves:
     Special Attack falls by one stage.
   similar_to: King’s Shield
   designer: Emil
+- id: emerging-uppercut
+  name: Emerging Uppercut
+  type: Ground
+  category: physical
+  power: 95
+  accuracy: 90
+  pp: 15
+  target: one opponent
+  contact: true
+  effect: "The user burrows into the ground on the first turn, then attacks on the next turn. This move\
+    \ can hit opposing Pokémon that are in the air. \nBoosted By Iron Fist"
+  designer: Emil
 - id: emperor-s-flight
   name: Emperor's Flight
   type: Dragon

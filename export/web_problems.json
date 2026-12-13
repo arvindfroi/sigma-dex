@@ -40,5 +40,11 @@
     "species": "move:sun-kissed-technique",
     "row": "new move sun-kissed-technique (saved by Emil)",
     "problem": "the name 'Sun kissed technique' is 20 characters, the game fits at most 16 (saved anyway; the game will show a shorter name)"
+  },
+  {
+    "id": 4568,
+    "species": "move:emerging-uppercut",
+    "row": "new move emerging-uppercut (saved by Emil Venge-Kvamme)",
+    "problem": "the name 'Emerging Uppercut' is 17 characters, the game fits at most 16 (saved anyway; the game will show a shorter name)"
   }
 ]

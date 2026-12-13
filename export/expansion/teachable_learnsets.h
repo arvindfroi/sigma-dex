@@ -3706,6 +3706,7 @@ static const u16 sTerratysonTeachableLearnset[] = {
     MOVE_PAYBACK,
     MOVE_GIGA_IMPACT,
     MOVE_STONE_EDGE,
+    MOVE_SWORDS_DANCE,
     MOVE_STEALTH_ROCK,
     MOVE_ROCK_SLIDE,
     MOVE_SLEEP_TALK,
@@ -3728,6 +3729,7 @@ static const u16 sTerratysonTeachableLearnset[] = {
     MOVE_POWER_UP_PUNCH,
     MOVE_THUNDER_PUNCH,
     MOVE_MACH_PUNCH,
+    MOVE_FIRE_PUNCH,
     MOVE_UNAVAILABLE,
 };
 

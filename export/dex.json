@@ -27475,8 +27475,16 @@
             "move": "Bulk Up"
           },
           {
+            "level": 31,
+            "move": "Vital Throw"
+          },
+          {
             "level": 32,
             "move": "Crunch"
+          },
+          {
+            "level": 35,
+            "move": "Drill Run"
           },
           {
             "level": 36,
@@ -27541,6 +27549,7 @@
           "Payback",
           "Giga Impact",
           "Stone Edge",
+          "Swords Dance",
           "Stealth Rock",
           "Rock Slide",
           "Sleep Talk",
@@ -27564,7 +27573,8 @@
           "Iron Head",
           "Power-Up Punch",
           "Thunder Punch",
-          "Mach Punch"
+          "Mach Punch",
+          "Fire Punch"
         ],
         "egg": [
           "Seismic Toss",
