@@ -15920,7 +15920,7 @@
       "body_color": "brown",
       "abilities": {
         "primary": "Broken Swivel",
-        "secondary": "Grass Pelt",
+        "secondary": null,
         "hidden": null
       },
       "base_stats": {
