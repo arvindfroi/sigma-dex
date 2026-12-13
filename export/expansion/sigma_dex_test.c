@@ -3901,11 +3901,11 @@ TEST("Sigma dex: Razershell has the data from its species file")
 {
     const struct SpeciesInfo *info = &gSpeciesInfo[SPECIES_RAZERSHELL];
     EXPECT_EQ(info->baseHP, 67);
-    EXPECT_EQ(info->baseAttack, 132);
-    EXPECT_EQ(info->baseDefense, 108);
-    EXPECT_EQ(info->baseSpeed, 43);
-    EXPECT_EQ(info->baseSpAttack, 45);
-    EXPECT_EQ(info->baseSpDefense, 100);
+    EXPECT_EQ(info->baseAttack, 120);
+    EXPECT_EQ(info->baseDefense, 95);
+    EXPECT_EQ(info->baseSpeed, 30);
+    EXPECT_EQ(info->baseSpAttack, 38);
+    EXPECT_EQ(info->baseSpDefense, 80);
     EXPECT_EQ(info->types[0], TYPE_BUG);
     EXPECT_EQ(info->types[1], TYPE_WATER);
     EXPECT_EQ(info->abilities[0], ABILITY_HYPER_CUTTER);

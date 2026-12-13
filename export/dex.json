@@ -48134,14 +48134,14 @@
       },
       "base_stats": {
         "hp": 67,
-        "attack": 132,
-        "defense": 108,
-        "sp_attack": 45,
-        "sp_defense": 100,
-        "speed": 43
+        "attack": 120,
+        "defense": 95,
+        "sp_attack": 38,
+        "sp_defense": 80,
+        "speed": 30
       },
       "ev_yield": {
-        "attack": 3
+        "attack": 2
       },
       "catch_rate": null,
       "base_exp": null,
@@ -48339,19 +48339,22 @@
       "weight_kg": null,
       "body_color": null,
       "abilities": {
-        "primary": null,
-        "secondary": null,
-        "hidden": null
+        "primary": "Good as Gold",
+        "secondary": "Tera Shell",
+        "hidden": "Sheer Force"
       },
       "base_stats": {
-        "hp": null,
-        "attack": null,
-        "defense": null,
-        "sp_attack": null,
-        "sp_defense": null,
-        "speed": null
+        "hp": 76,
+        "attack": 136,
+        "defense": 130,
+        "sp_attack": 48,
+        "sp_defense": 100,
+        "speed": 40
       },
-      "ev_yield": null,
+      "ev_yield": {
+        "attack": 2,
+        "defense": 1
+      },
       "catch_rate": null,
       "base_exp": null,
       "growth_rate": null,
