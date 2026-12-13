@@ -36,7 +36,7 @@ A Pokemon is complete when every item below is filled in. What each field means:
 | Art | back sprite | 4 / 228 |
 | Art | icon | 4 / 228 |
 | Art | footprint | 222 / 228 |
-| Art | shiny palette | 143 / 228 |
+| Art | shiny palette | 144 / 228 |
 | Art | cry | 183 / 228 |
 
 DS sprites for Origin HeartGold (approved in the sprite studio, not counted in the percentages):
@@ -1168,10 +1168,10 @@ DS sprites for Origin HeartGold (approved in the sprite studio, not counted in t
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon, shiny palette
 
-### #237 [Endermon](data/species/endermon.yaml) - 76%
+### #237 [Endermon](data/species/endermon.yaml) - 79%
 
 - **Location:** encounters
-- **Art:** front sprite, front animation frame, back sprite, icon, shiny palette, cry
+- **Art:** front sprite, front animation frame, back sprite, icon, cry
 
 ### #238 [Crepawmon](data/species/crepawmon.yaml) - 76%
 
