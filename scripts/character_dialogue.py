@@ -59,6 +59,7 @@ WHO = {
     "trainer-aa": (["Janine"], ["Ninja Girl Janine"]),
     "trainer-ab": (["Norman"], ["Ace Trainer Norman"]),   # added 2026-11-28
     "trainer-ac": (["Tamao"], ["Kimono Girl Tamao"]),   # added 2026-11-28
+    "trainer-ae": ([], ["Fisherman Barrett"]),   # 2026-12-14: record 947 (unused in Origin) is her record in the Ice gym pair battle
     "trainer-ad": ([], ["PKMN Trainer Tan Hean"]),   # 2026-12-14: record 760 (unused in Origin) is her partner record in the game
     # story characters that never battle (2026-11-28): speakers only
     "story-1": (["Kurt"], []),
@@ -133,8 +134,8 @@ def count(speakers, trainers, story, battle, ids):
 
 
 # Characters whose lines have no speaker label in the game (counted by hand, 2026-12-14):
-# trainer-ad = Norman's wife (bank 577 lines 2, 60, 61; was story-9, made a trainer 12-14), story-10 = Pryce's student, the Haze tutor (bank 613 lines 12-13, 17-20).
-MANUAL = {"trainer-ad": {"story": 3, "battle": 0, "words": 89}, "story-10": {"story": 6, "battle": 0, "words": 114}}
+# trainer-ad = Norman's wife (bank 577 lines 2, 60, 61; was story-9, made a trainer 12-14), trainer-ae = Pryce's student, the Haze tutor (bank 613 lines 12-13, 17-20; was story-10, made a trainer 12-14).
+MANUAL = {"trainer-ad": {"story": 3, "battle": 0, "words": 89}, "trainer-ae": {"story": 6, "battle": 0, "words": 114}}
 
 
 def main():

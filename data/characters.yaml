@@ -150,7 +150,7 @@
   levels: [85, 90]
   dialogue: {story: 78, battle: 6, words: 1235}
   teams:
-  - {lv: 85, size: 6, side: against, original: 'Abomasnow 85, Froslass 85, Mamoswine 85, Walrein 85, Delibird 85, Dewgong 85', iv: 30, fmt: doubles}
+  - {lv: 85, size: 6, side: against, note: 'The player picks a single battle, or a double battle against the leader and their student together.', original: 'Abomasnow 85, Froslass 85, Mamoswine 85, Walrein 85, Delibird 85, Dewgong 85', iv: 30, fmt: both}
   - {lv: 90, size: 6, side: against, original: 'Abomasnow 90, Weavile 90, Glalie 89, Froslass 89, Walrein 89, Mamoswine 90', iv: 30, fmt: both}
 - id: gym-normal
   group: Gym leader
@@ -495,6 +495,17 @@
   dialogue: {story: 3, battle: 0, words: 89}
   teams:
   - {lv: 87, size: 3, side: with, note: 'After the story: a 2-on-2 battle where they fight next to the player against two strong trainers.', original: 'Blissey 87, Lopunny 87, Staraptor 87', iv: 24, fmt: doubles}
+- id: trainer-ae
+  group: Important trainer
+  type: Ice
+  about: a student at a gym who teaches you a move; close to the leader
+  place: you meet them a couple of times
+  code: Trainer AE
+  battles: 1
+  levels: [85]
+  dialogue: {story: 6, battle: 0, words: 114}
+  teams:
+  - {lv: 85, size: 3, side: against, note: 'In the gym battle the player can pick a double battle against the leader and this trainer together, each with their own team.', original: 'Glaceon 85, Cloyster 85, Lapras 85', iv: 30, fmt: doubles}
 - id: story-1
   group: Story character
   about: a craftsman whose work every Trainer uses
@@ -566,13 +577,4 @@
   battles: 0
   levels: []
   dialogue: {story: 81, battle: 0, words: 889}
-  teams: []
-- id: story-10
-  group: Story character
-  about: a student at a gym who teaches you a move; close to the leader
-  place: you meet them a couple of times
-  code: Story 10
-  battles: 0
-  levels: []
-  dialogue: {story: 6, battle: 0, words: 114}
   teams: []
