@@ -32075,7 +32075,7 @@
         },
         "body_shape": null,
         "movement": null,
-        "look": null
+        "look": "grass lion"
       },
       "assets": {
         "concept_art": "assets/concept-art/viridub-utvikling/7902.webp",
