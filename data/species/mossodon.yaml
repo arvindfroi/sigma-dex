@@ -112,7 +112,7 @@ design:
     egg moves: 51
   body_shape: an upright body on two legs with a tail
   movement: It walks upright on two legs.
-  look: roars            # what it looks like, a few plain sentences: It is a ...
+  look: roars open moth  # what it looks like, a few plain sentences: It is a ...
 
 # --- Assets (paths inside this repo, leave empty until the file exists) ---
 assets:
