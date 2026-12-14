@@ -193,7 +193,7 @@ What is still missing for each one: [TODO.md](TODO.md)
 | 182 | [Ghurtling](data/species/ghurtling.yaml) | Normal / Poison | Egg Armor, Run Away (H) | 240 | Ghurtle (Lv 25), Ghortoise (Lv 25) | 83% |
 | 183 | [Ghurtle](data/species/ghurtle.yaml) | Poison / Ghost | Anger Shell, Dry Skin (H) | 480 |  | 83% |
 | 184 | [Ghortoise](data/species/ghortoise.yaml) | Ghost / Poison | Anger Shell, Sand Rush (H) | 480 |  | 83% |
-| 185 | [Clut](data/species/clut.yaml) | Ground / Poison | Super Simple | 220 |  | 76% |
+| 185 | [Clut](data/species/clut.yaml) | Ground / Poison | Super Simple | 220 |  | 79% |
 | 186 | [Frankline](data/species/franklin.yaml) | Steel / Fairy | Cute Charm, Unburden, Hustle (H) | 327 | Franklion (Lv 28) | 41% |
 | 187 | [Franklion](data/species/franklion.yaml) | Steel / Fairy | Cute Charm, Unburden, Maneo el maneo (H) | 485 |  | 41% |
 | 188 | [Razershell](data/species/razershell.yaml) | Bug / Water | Hyper Cutter, Tera Shell, Sheer Force (H) | 420 | Crabatoa (Shiny Stone) | 31% |
