@@ -7227,10 +7227,10 @@
     {
         .baseHP = 67,
         .baseAttack = 120,
-        .baseDefense = 95,
+        .baseDefense = 90,
         .baseSpeed = 30,
         .baseSpAttack = 38,
-        .baseSpDefense = 70,
+        .baseSpDefense = 75,
         .types = MON_TYPES(TYPE_BUG, TYPE_WATER),
         .catchRate = 45,
         .expYield = 64,
