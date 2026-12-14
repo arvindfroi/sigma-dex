@@ -13431,5 +13431,47 @@
     "file": "assets/concept-art/beareter/7977.webp",
     "caption": "pasted",
     "editor": "Arvind"
+  },
+  {
+    "id": 7978,
+    "species": "beareter",
+    "file": "assets/concept-art/beareter/7978.png",
+    "caption": "[ds-front] sprite #1449",
+    "editor": "Arvind"
+  },
+  {
+    "id": 7979,
+    "species": "beareter",
+    "file": "assets/concept-art/beareter/7979.png",
+    "caption": "[ds-back] sprite #1449",
+    "editor": "Arvind"
+  },
+  {
+    "id": 7980,
+    "species": "beareter",
+    "file": "assets/concept-art/beareter/7980.png",
+    "caption": "[ds-icon] sprite #1449",
+    "editor": "Arvind"
+  },
+  {
+    "id": 7981,
+    "species": "beareter",
+    "file": "assets/concept-art/beareter/7981.png",
+    "caption": "[ds-follower] sprite #1449",
+    "editor": "Arvind"
+  },
+  {
+    "id": 7982,
+    "species": "beareter",
+    "file": "assets/concept-art/beareter/7982.png",
+    "caption": "[ds-front2] sprite #1449",
+    "editor": "Arvind"
+  },
+  {
+    "id": 7983,
+    "species": "beareter",
+    "file": "assets/concept-art/beareter/7983.png",
+    "caption": "[ds-back2] sprite #1449",
+    "editor": "Arvind"
   }
 ]
