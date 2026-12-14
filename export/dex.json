@@ -48492,14 +48492,16 @@
         "hidden": "Regenerator"
       },
       "base_stats": {
-        "hp": null,
-        "attack": null,
-        "defense": null,
-        "sp_attack": null,
-        "sp_defense": null,
-        "speed": 105
+        "hp": 50,
+        "attack": 85,
+        "defense": 50,
+        "sp_attack": 72,
+        "sp_defense": 50,
+        "speed": 108
       },
-      "ev_yield": null,
+      "ev_yield": {
+        "speed": 1
+      },
       "catch_rate": null,
       "base_exp": null,
       "growth_rate": null,
