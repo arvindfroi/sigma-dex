@@ -13424,5 +13424,12 @@
     "file": "assets/concept-art/crabatoa/7963.png",
     "caption": "[ds-follower] sprite #1446",
     "editor": "Emil Venge-Kvamme"
+  },
+  {
+    "id": 7975,
+    "species": "beareter",
+    "file": "assets/concept-art/beareter/7975.webp",
+    "caption": null,
+    "editor": "Arvind"
   }
 ]
