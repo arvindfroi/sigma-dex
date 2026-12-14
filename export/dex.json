@@ -48478,7 +48478,8 @@
         "artist": "Ludvig"
       },
       "types": [
-        "Grass"
+        "Grass",
+        "Dragon"
       ],
       "category": null,
       "description": null,
@@ -48487,8 +48488,8 @@
       "body_color": null,
       "abilities": {
         "primary": "Root Runner",
-        "secondary": null,
-        "hidden": null
+        "secondary": "Quick Feet",
+        "hidden": "Regenerator"
       },
       "base_stats": {
         "hp": null,
@@ -48496,7 +48497,7 @@
         "defense": null,
         "sp_attack": null,
         "sp_defense": null,
-        "speed": null
+        "speed": 105
       },
       "ev_yield": null,
       "catch_rate": null,
@@ -48575,7 +48576,7 @@
       },
       "types": [
         "Grass",
-        "Flying"
+        "Dragon"
       ],
       "category": null,
       "description": null,
