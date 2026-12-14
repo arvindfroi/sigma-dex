@@ -13361,5 +13361,54 @@
     "file": "assets/concept-art/crabatoa/7926.png",
     "caption": "[ds-back2] sprite #1438",
     "editor": "Emil Venge-Kvamme"
+  },
+  {
+    "id": 7931,
+    "species": "viridub-utvikling",
+    "file": "assets/concept-art/viridub-utvikling/7931.png",
+    "caption": "[ds-front] sprite #1439",
+    "editor": "Emil Venge-Kvamme"
+  },
+  {
+    "id": 7932,
+    "species": "viridub-utvikling",
+    "file": "assets/concept-art/viridub-utvikling/7932.png",
+    "caption": "[ds-back] sprite #1439",
+    "editor": "Emil Venge-Kvamme"
+  },
+  {
+    "id": 7933,
+    "species": "viridub-utvikling",
+    "file": "assets/concept-art/viridub-utvikling/7933.png",
+    "caption": "[ds-icon] sprite #1439",
+    "editor": "Emil Venge-Kvamme"
+  },
+  {
+    "id": 7934,
+    "species": "viridub-utvikling",
+    "file": "assets/concept-art/viridub-utvikling/7934.png",
+    "caption": "[ds-follower] sprite #1439",
+    "editor": "Emil Venge-Kvamme"
+  },
+  {
+    "id": 7935,
+    "species": "mossodon",
+    "file": "assets/concept-art/mossodon/7935.png",
+    "caption": "[ds-front] sprite #1440",
+    "editor": "Emil Venge-Kvamme"
+  },
+  {
+    "id": 7936,
+    "species": "mossodon",
+    "file": "assets/concept-art/mossodon/7936.png",
+    "caption": "[ds-back] sprite #1440",
+    "editor": "Emil Venge-Kvamme"
+  },
+  {
+    "id": 7937,
+    "species": "mossodon",
+    "file": "assets/concept-art/mossodon/7937.png",
+    "caption": "[ds-icon] sprite #1440",
+    "editor": "Emil Venge-Kvamme"
   }
 ]

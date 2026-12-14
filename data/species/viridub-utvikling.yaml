@@ -1,6 +1,6 @@
 # Sigma Dex species file. What every field means: docs/DEX_DATA.md#field-guide
 dex: 119
-name: Viridub Utvikling
+name: Scarmane
 
 credits:
   designer:              # who came up with it (Discord name)
@@ -23,9 +23,9 @@ abilities:
 
 base_stats:              # each 1-255
   hp: 84
-  attack: 112
+  attack: 122
   defense: 76
-  sp_attack: 65
+  sp_attack: 55
   sp_defense: 67
   speed: 106
 
@@ -73,6 +73,7 @@ learnset:
     - {level: 1, move: Scratch}
     - {level: 1, move: Tackle}
     - {level: 1, move: Tail Whip}
+    - {level: 8, move: Growth}
     - {level: 10, move: Quick Attack}
     - {level: 12, move: Mega Drain}
     - {level: 13, move: Vine Whip}
@@ -82,21 +83,25 @@ learnset:
     - {level: 28, move: Petal Blizzard}
     - {level: 30, move: Synthesis}
     - {level: 31, move: Slash}
-    - {level: 40, move: Seed Bomb}
+    - {level: 34, move: Seed Bomb}
+    - {level: 37, move: Power Trip}
     - {level: 40, move: Grassy Glide}
     - {level: 42, move: Crunch}
     - {level: 44, move: Power Whip}
+    - {level: 45, move: Foul Play}
     - {level: 48, move: Wood Hammer}
     - {level: 50, move: Leaf Blade}
     - {level: 60, move: Wild Charge}
   # e.g. [Cut, Solar Beam] - only the game's TMs and HMs
-  tm_hm: [Toxic, Bullet Seed, Hidden Power, Sunny Day, Hyper Beam, Protect, Rain Dance,
-          Giga Drain, Frustration, Solar Beam, Return, Dig, Brick Break, Double Team,
-          Facade, Secret Power, Rest, Attract, Energy Ball, Endure, Giga Impact, Flash,
-          Swords Dance, Sleep Talk, Grass Knot, Swagger, U-turn, Substitute, Grassy Terrain]
+  tm_hm: [Toxic, Bullet Seed, Hidden Power, Sunny Day, Taunt, Hyper Beam, Protect,
+          Rain Dance, Giga Drain, Frustration, Solar Beam, Return, Dig, Brick Break,
+          Double Team, Aerial Ace, Torment, Facade, Secret Power, Rest, Attract, Thief,
+          Energy Ball, Endure, Payback, Giga Impact, Flash, Swords Dance, Captivate,
+          Dark Pulse, Sleep Talk, Grass Knot, Swagger, U-turn, Substitute, Foul Play,
+          Grassy Terrain, Play Rough, Cut, Strength, Rock Smash]
   # moves a move tutor can teach it
   tutor: [Body Slam, Endeavor, Leaf Storm, Magical Leaf, Seed Bomb, Solar Blade, Synthesis,
-          Zen Headbutt]
+          Zen Headbutt, Sucker Punch, Horn Leech, Knock Off, Superpower, Snarl, Nasty Plot]
   egg: []                # only needed for the first stage of an evolution line
 
 # --- Where it is found ---

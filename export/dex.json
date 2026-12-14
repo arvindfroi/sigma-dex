@@ -31852,7 +31852,7 @@
     },
     {
       "dex": 119,
-      "name": "Viridub Utvikling",
+      "name": "Scarmane",
       "credits": {
         "designer": null,
         "artist": null
@@ -31873,9 +31873,9 @@
       },
       "base_stats": {
         "hp": 84,
-        "attack": 112,
+        "attack": 122,
         "defense": 76,
-        "sp_attack": 65,
+        "sp_attack": 55,
         "sp_defense": 67,
         "speed": 106
       },
@@ -31929,6 +31929,10 @@
             "move": "Tail Whip"
           },
           {
+            "level": 8,
+            "move": "Growth"
+          },
+          {
             "level": 10,
             "move": "Quick Attack"
           },
@@ -31965,8 +31969,12 @@
             "move": "Slash"
           },
           {
-            "level": 40,
+            "level": 34,
             "move": "Seed Bomb"
+          },
+          {
+            "level": 37,
+            "move": "Power Trip"
           },
           {
             "level": 40,
@@ -31979,6 +31987,10 @@
           {
             "level": 44,
             "move": "Power Whip"
+          },
+          {
+            "level": 45,
+            "move": "Foul Play"
           },
           {
             "level": 48,
@@ -31998,6 +32010,7 @@
           "Bullet Seed",
           "Hidden Power",
           "Sunny Day",
+          "Taunt",
           "Hyper Beam",
           "Protect",
           "Rain Dance",
@@ -32008,21 +32021,32 @@
           "Dig",
           "Brick Break",
           "Double Team",
+          "Aerial Ace",
+          "Torment",
           "Facade",
           "Secret Power",
           "Rest",
           "Attract",
+          "Thief",
           "Energy Ball",
           "Endure",
+          "Payback",
           "Giga Impact",
           "Flash",
           "Swords Dance",
+          "Captivate",
+          "Dark Pulse",
           "Sleep Talk",
           "Grass Knot",
           "Swagger",
           "U-turn",
           "Substitute",
-          "Grassy Terrain"
+          "Foul Play",
+          "Grassy Terrain",
+          "Play Rough",
+          "Cut",
+          "Strength",
+          "Rock Smash"
         ],
         "tutor": [
           "Body Slam",
@@ -32032,7 +32056,13 @@
           "Seed Bomb",
           "Solar Blade",
           "Synthesis",
-          "Zen Headbutt"
+          "Zen Headbutt",
+          "Sucker Punch",
+          "Horn Leech",
+          "Knock Off",
+          "Superpower",
+          "Snarl",
+          "Nasty Plot"
         ],
         "egg": []
       },
@@ -48477,8 +48507,8 @@
         "wishes": null,
         "claude_fill": false,
         "filled_by_claude": [],
-        "body_shape": null,
-        "movement": null,
+        "body_shape": "an upright body on two legs with a tail",
+        "movement": "It walks upright on two legs.",
         "look": null
       },
       "assets": {

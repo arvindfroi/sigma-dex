@@ -43,9 +43,9 @@ DS sprites for Origin HeartGold (approved in the sprite studio, not counted in t
 
 | Item | Approved |
 |------|---------:|
-| DS front sprite 80x80 | 224 / 231 |
-| DS back sprite 80x80 | 224 / 231 |
-| DS icon 32x32 | 224 / 231 |
+| DS front sprite 80x80 | 226 / 231 |
+| DS back sprite 80x80 | 226 / 231 |
+| DS icon 32x32 | 226 / 231 |
 
 ## Open dex slots (23)
 
@@ -641,7 +641,7 @@ DS sprites for Origin HeartGold (approved in the sprite studio, not counted in t
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #119 [Viridub Utvikling](data/species/viridub-utvikling.yaml) - 62%
+### #119 [Scarmane](data/species/viridub-utvikling.yaml) - 62%
 
 - **Identity:** designer credit
 - **Dex page:** category, description

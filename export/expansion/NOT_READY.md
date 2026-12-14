@@ -36,7 +36,7 @@ A Pokemon is exported once it has base stats, a valid type, an ability and a lev
 - **Slothku** needs: an ability that exists in the game
 - **Oraclet** needs: an ability that exists in the game
 - **Viridub** needs: an ability that exists in the game
-- **Viridub Utvikling** needs: an ability that exists in the game, a name of at most 10 letters
+- **Scarmane** needs: an ability that exists in the game
 - **Seraphinnen** needs: a name of at most 10 letters
 - **Crystax** needs: an ability that exists in the game
 - **Wondertusk** needs: an ability that exists in the game
