@@ -48519,7 +48519,16 @@
       ],
       "forms": [],
       "learnset": {
-        "level_up": [],
+        "level_up": [
+          {
+            "level": 38,
+            "move": "Shed Tail"
+          },
+          {
+            "level": 42,
+            "move": "Rootstorm"
+          }
+        ],
         "tm_hm": [],
         "tutor": [],
         "egg": []
