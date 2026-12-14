@@ -48656,12 +48656,12 @@
         "hidden": null
       },
       "base_stats": {
-        "hp": 110,
-        "attack": 25,
+        "hp": 100,
+        "attack": 40,
         "defense": 75,
-        "sp_attack": 117,
+        "sp_attack": 107,
         "sp_defense": 79,
-        "speed": 35
+        "speed": 40
       },
       "ev_yield": null,
       "catch_rate": null,
