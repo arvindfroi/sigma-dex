@@ -494,7 +494,7 @@
   levels: [87]
   dialogue: {story: 3, battle: 0, words: 89}
   teams:
-  - {lv: 87, size: 3, side: with, note: 'After the story: a 2-on-2 battle where they fight next to the player against two strong trainers.', iv: 24, fmt: doubles}
+  - {lv: 87, size: 3, side: with, note: 'After the story: a 2-on-2 battle where they fight next to the player against two strong trainers.', original: 'Blissey 87, Lopunny 87, Staraptor 87', iv: 24, fmt: doubles}
 - id: story-1
   group: Story character
   about: a craftsman whose work every Trainer uses
