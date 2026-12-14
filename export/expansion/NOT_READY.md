@@ -59,7 +59,7 @@ A Pokemon is exported once it has base stats, a valid type, an ability and a lev
 - **Crabatoa** needs: a level-up move that exists in the game
 - **Mossodon** needs: base stats, an ability that exists in the game, a level-up move that exists in the game
 - **Brambrodon** needs: base stats, an ability that exists in the game, a level-up move that exists in the game
-- **beareter** needs: base stats, an ability that exists in the game, a level-up move that exists in the game
+- **beareter** needs: a level-up move that exists in the game
 - **Balleisk** needs: an ability that exists in the game
 - **Greation** needs: an ability that exists in the game
 - **Ultragon** needs: an ability that exists in the game

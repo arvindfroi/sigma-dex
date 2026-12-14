@@ -48651,17 +48651,17 @@
       "weight_kg": null,
       "body_color": null,
       "abilities": {
-        "primary": null,
-        "secondary": null,
+        "primary": "Sniper",
+        "secondary": "omnitolerance",
         "hidden": null
       },
       "base_stats": {
-        "hp": null,
-        "attack": null,
-        "defense": null,
-        "sp_attack": null,
-        "sp_defense": null,
-        "speed": null
+        "hp": 110,
+        "attack": 25,
+        "defense": 75,
+        "sp_attack": 117,
+        "sp_defense": 79,
+        "speed": 35
       },
       "ev_yield": null,
       "catch_rate": null,
