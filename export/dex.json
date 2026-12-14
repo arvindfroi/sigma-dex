@@ -47851,7 +47851,31 @@
         "rare": null
       },
       "evolutions": [],
-      "forms": [],
+      "forms": [
+        {
+          "name": "State of divinty",
+          "changes": "battle",
+          "types": [
+            "Ground",
+            "Psychic"
+          ],
+          "abilities": {
+            "primary": "Super Simple"
+          },
+          "base_stats": {
+            "hp": 50,
+            "attack": 60,
+            "defense": 65,
+            "sp_attack": 60,
+            "sp_defense": 65,
+            "speed": 80
+          },
+          "look": "A higher form has taken control of clut",
+          "body_shape": "a quadruped body",
+          "movement": "It walks on four legs.",
+          "sid": "clut-form-state-of-divinty"
+        }
+      ],
       "learnset": {
         "level_up": [
           {
