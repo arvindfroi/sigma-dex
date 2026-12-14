@@ -220,7 +220,7 @@ abilities:
   similar_to: Schooling
   designer: Emil
 - id: omnitolerance
-  name: omnitolerance
+  name: Omnitolerance
   effect: Damage from super-effective moves is reduced by 25%. This Pokémon takes no damage from weather,
     and weather-based damage boosts do not apply to moves targeting it.
   notes: 'filter + cloud nine in one ability
