@@ -47841,10 +47841,10 @@
           },
           "base_stats": {
             "hp": 50,
-            "attack": 60,
-            "defense": 65,
-            "sp_attack": 60,
-            "sp_defense": 65,
+            "attack": 50,
+            "defense": 50,
+            "sp_attack": 50,
+            "sp_defense": 50,
             "speed": 80
           },
           "look": "A higher form has taken control, it has mindless eyes, but there appears to be a glowing shape in its head. It stands on four legs and mud is running down.",
