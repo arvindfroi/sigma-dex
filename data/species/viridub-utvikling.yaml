@@ -22,14 +22,14 @@ abilities:
   hidden: Chlorophyll    # optional
 
 base_stats:              # each 1-255
-  hp: 84
-  attack: 122
-  defense: 76
-  sp_attack: 55
-  sp_defense: 67
+  hp: 81
+  attack: 58
+  defense: 67
+  sp_attack: 122
+  sp_defense: 76
   speed: 106
 
-ev_yield: {attack: 2}    # EVs given when defeated, 1-3 points total, e.g. {speed: 1}
+ev_yield: {sp_attack: 2} # EVs given when defeated, 1-3 points total, e.g. {speed: 1}
 catch_rate: 45           # 3 (legendary) to 255 (very easy)
 base_exp: 179            # exp yield when defeated, e.g. 64
 growth_rate: medium_slow # erratic fast medium_fast medium_slow slow fluctuating

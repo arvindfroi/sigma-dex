@@ -31646,14 +31646,14 @@
       },
       "base_stats": {
         "hp": 57,
-        "attack": 83,
-        "defense": 53,
-        "sp_attack": 40,
-        "sp_defense": 49,
+        "attack": 40,
+        "defense": 49,
+        "sp_attack": 84,
+        "sp_defense": 53,
         "speed": 72
       },
       "ev_yield": {
-        "attack": 1
+        "sp_attack": 1
       },
       "catch_rate": 120,
       "base_exp": 74,
@@ -31872,15 +31872,15 @@
         "hidden": "Chlorophyll"
       },
       "base_stats": {
-        "hp": 84,
-        "attack": 122,
-        "defense": 76,
-        "sp_attack": 55,
-        "sp_defense": 67,
+        "hp": 81,
+        "attack": 58,
+        "defense": 67,
+        "sp_attack": 122,
+        "sp_defense": 76,
         "speed": 106
       },
       "ev_yield": {
-        "attack": 2
+        "sp_attack": 2
       },
       "catch_rate": 45,
       "base_exp": 179,
