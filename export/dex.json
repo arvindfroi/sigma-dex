@@ -48643,7 +48643,7 @@
       },
       "types": [
         "Bug",
-        "Steel"
+        "Rock"
       ],
       "category": null,
       "description": null,
@@ -48696,7 +48696,7 @@
         "look": null
       },
       "assets": {
-        "concept_art": "assets/concept-art/beareter/7975.webp",
+        "concept_art": "assets/concept-art/beareter/7976.webp",
         "front_sprite": null,
         "front_anim": null,
         "back_sprite": null,
