@@ -13363,13 +13363,6 @@
     "editor": "Emil Venge-Kvamme"
   },
   {
-    "id": 7931,
-    "species": "viridub-utvikling",
-    "file": "assets/concept-art/viridub-utvikling/7931.png",
-    "caption": "[ds-front] sprite #1439",
-    "editor": "Emil Venge-Kvamme"
-  },
-  {
     "id": 7932,
     "species": "viridub-utvikling",
     "file": "assets/concept-art/viridub-utvikling/7932.png",
@@ -13409,6 +13402,13 @@
     "species": "mossodon",
     "file": "assets/concept-art/mossodon/7937.png",
     "caption": "[ds-icon] sprite #1440",
+    "editor": "Emil Venge-Kvamme"
+  },
+  {
+    "id": 7938,
+    "species": "viridub-utvikling",
+    "file": "assets/concept-art/viridub-utvikling/7938.png",
+    "caption": "[ds-front] sprite #1442",
     "editor": "Emil Venge-Kvamme"
   }
 ]

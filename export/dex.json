@@ -31645,11 +31645,11 @@
         "hidden": "Chlorophyll"
       },
       "base_stats": {
-        "hp": 62,
-        "attack": 73,
-        "defense": 58,
-        "sp_attack": 50,
-        "sp_defense": 54,
+        "hp": 57,
+        "attack": 83,
+        "defense": 53,
+        "sp_attack": 40,
+        "sp_defense": 49,
         "speed": 72
       },
       "ev_yield": {
