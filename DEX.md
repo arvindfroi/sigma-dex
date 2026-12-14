@@ -3,7 +3,7 @@
 
 # Council of the Sigmas Pokedex
 
-**232 / 254** slots have a Pokemon - **0** are fully complete - average completeness **78%**.
+**233 / 254** slots have a Pokemon - **0** are fully complete - average completeness **77%**.
 
 What is still missing for each one: [TODO.md](TODO.md)
 
@@ -201,7 +201,7 @@ What is still missing for each one: [TODO.md](TODO.md)
 | 190 | [Mossodon](data/species/mossodon.yaml) | Grass / Dragon | Root Runner, Quick Feet, Regenerator (H) | 420 | Brambrodon (Lv 37) | 28% |
 | 191 | [Brambrodon](data/species/brambrodon.yaml) | Grass / Dragon |  |  |  | 10% |
 | 192 | [beareter](data/species/beareter.yaml) | Bug / Rock | Sniper, omnitolerance | 444 |  | 28% |
-| 193 | *open slot* | | | | | |
+| 193 | [Basilikan](data/species/basilikan.yaml) |  |  |  |  | 10% |
 | 194 | *open slot* | | | | | |
 | 195 | *open slot* | | | | | |
 | 196 | *open slot* | | | | | |

@@ -13494,5 +13494,12 @@
     "file": "assets/concept-art/paradoxia/7999.png",
     "caption": "[ds-follower] sprite #1453",
     "editor": "Ivar"
+  },
+  {
+    "id": 8020,
+    "species": "basilikan",
+    "file": "assets/concept-art/basilikan/8020.png",
+    "caption": null,
+    "editor": "Noora"
   }
 ]
