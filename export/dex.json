@@ -31694,6 +31694,10 @@
           },
           {
             "level": 7,
+            "move": "Absorb"
+          },
+          {
+            "level": 9,
             "move": "Bite"
           },
           {
@@ -31706,15 +31710,15 @@
           },
           {
             "level": 15,
-            "move": "Leech Seed"
-          },
-          {
-            "level": 15,
             "move": "Quick Attack"
           },
           {
+            "level": 17,
+            "move": "Leech Seed"
+          },
+          {
             "level": 22,
-            "move": "Seed Bomb"
+            "move": "Mega Drain"
           },
           {
             "level": 28,
@@ -31723,6 +31727,10 @@
           {
             "level": 30,
             "move": "Slam"
+          },
+          {
+            "level": 32,
+            "move": "Giga Drain"
           },
           {
             "level": 36,
@@ -31933,12 +31941,12 @@
             "move": "Growth"
           },
           {
-            "level": 10,
-            "move": "Quick Attack"
+            "level": 8,
+            "move": "Absorb"
           },
           {
-            "level": 12,
-            "move": "Mega Drain"
+            "level": 10,
+            "move": "Quick Attack"
           },
           {
             "level": 13,
@@ -31953,6 +31961,10 @@
             "move": "Bullet Seed"
           },
           {
+            "level": 20,
+            "move": "Mega Drain"
+          },
+          {
             "level": 25,
             "move": "Slam"
           },
@@ -31965,16 +31977,16 @@
             "move": "Synthesis"
           },
           {
-            "level": 31,
+            "level": 32,
             "move": "Slash"
           },
           {
             "level": 34,
-            "move": "Seed Bomb"
+            "move": "Giga Drain"
           },
           {
             "level": 37,
-            "move": "Power Trip"
+            "move": "Snarl"
           },
           {
             "level": 40,
@@ -31986,23 +31998,19 @@
           },
           {
             "level": 44,
-            "move": "Power Whip"
-          },
-          {
-            "level": 45,
-            "move": "Foul Play"
+            "move": "Nasty Plot"
           },
           {
             "level": 48,
-            "move": "Wood Hammer"
+            "move": "Dark Pulse"
           },
           {
-            "level": 50,
-            "move": "Leaf Blade"
+            "level": 52,
+            "move": "Solar Beam"
           },
           {
-            "level": 60,
-            "move": "Wild Charge"
+            "level": 56,
+            "move": "Leaf Storm"
           }
         ],
         "tm_hm": [
@@ -32061,6 +32069,8 @@
           "Horn Leech",
           "Knock Off",
           "Superpower",
+          "Snarl",
+          "Nasty Plot",
           "Snarl",
           "Nasty Plot"
         ],

@@ -71,14 +71,16 @@ learnset:
     - {level: 1, move: Leafage}
     - {level: 1, move: Scratch}
     - {level: 1, move: Tail Whip}
-    - {level: 7, move: Bite}
+    - {level: 7, move: Absorb}
+    - {level: 9, move: Bite}
     - {level: 12, move: Razor Leaf}
     - {level: 13, move: Vine Whip}
-    - {level: 15, move: Leech Seed}
     - {level: 15, move: Quick Attack}
-    - {level: 22, move: Seed Bomb}
+    - {level: 17, move: Leech Seed}
+    - {level: 22, move: Mega Drain}
     - {level: 28, move: Synthesis}
     - {level: 30, move: Slam}
+    - {level: 32, move: Giga Drain}
     - {level: 36, move: Leaf Blade}
     - {level: 42, move: Wood Hammer}
     - {level: 46, move: Power Whip}

@@ -74,24 +74,24 @@ learnset:
     - {level: 1, move: Tackle}
     - {level: 1, move: Tail Whip}
     - {level: 8, move: Growth}
+    - {level: 8, move: Absorb}
     - {level: 10, move: Quick Attack}
-    - {level: 12, move: Mega Drain}
     - {level: 13, move: Vine Whip}
     - {level: 15, move: Leech Seed}
     - {level: 16, move: Bullet Seed}
+    - {level: 20, move: Mega Drain}
     - {level: 25, move: Slam}
     - {level: 28, move: Petal Blizzard}
     - {level: 30, move: Synthesis}
-    - {level: 31, move: Slash}
-    - {level: 34, move: Seed Bomb}
-    - {level: 37, move: Power Trip}
+    - {level: 32, move: Slash}
+    - {level: 34, move: Giga Drain}
+    - {level: 37, move: Snarl}
     - {level: 40, move: Grassy Glide}
     - {level: 42, move: Crunch}
-    - {level: 44, move: Power Whip}
-    - {level: 45, move: Foul Play}
-    - {level: 48, move: Wood Hammer}
-    - {level: 50, move: Leaf Blade}
-    - {level: 60, move: Wild Charge}
+    - {level: 44, move: Nasty Plot}
+    - {level: 48, move: Dark Pulse}
+    - {level: 52, move: Solar Beam}
+    - {level: 56, move: Leaf Storm}
   # e.g. [Cut, Solar Beam] - only the game's TMs and HMs
   tm_hm: [Toxic, Bullet Seed, Hidden Power, Sunny Day, Taunt, Hyper Beam, Protect,
           Rain Dance, Giga Drain, Frustration, Solar Beam, Return, Dig, Brick Break,
@@ -101,7 +101,8 @@ learnset:
           Grassy Terrain, Play Rough, Cut, Strength, Rock Smash]
   # moves a move tutor can teach it
   tutor: [Body Slam, Endeavor, Leaf Storm, Magical Leaf, Seed Bomb, Solar Blade, Synthesis,
-          Zen Headbutt, Sucker Punch, Horn Leech, Knock Off, Superpower, Snarl, Nasty Plot]
+          Zen Headbutt, Sucker Punch, Horn Leech, Knock Off, Superpower, Snarl, Nasty Plot,
+          Snarl, Nasty Plot]
   egg: []                # only needed for the first stage of an evolution line
 
 # --- Where it is found ---
