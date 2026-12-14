@@ -48691,9 +48691,9 @@
         "wishes": null,
         "claude_fill": false,
         "filled_by_claude": [],
-        "body_shape": null,
-        "movement": null,
-        "look": null
+        "body_shape": "tentacles or many legs",
+        "movement": "It crawls along the ground on its many legs.",
+        "look": "Tardigrade"
       },
       "assets": {
         "concept_art": "assets/concept-art/beareter/7977.webp",
