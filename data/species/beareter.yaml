@@ -67,9 +67,26 @@ learnset:
   # e.g. [{level: 1, move: Tackle}, {level: 7, move: Vine Whip}]; level 0 = learned when evolving into this Pokemon
   level_up:
     - {level: 1, move: Nose scope}
+    - {level: 1, move: Leer}
+    - {level: 4, move: Tackle}
+    - {level: 5, move: Harden}
+    - {level: 6, move: Water Gun}
+    - {level: 10, move: Rock Polish}
+    - {level: 13, move: Rock Throw}
+    - {level: 15, move: Struggle Bug}
+    - {level: 16, move: Bug Bite}
+    - {level: 20, move: Ancient Power}
     - {level: 35, move: Snipe Shot}
-  tm_hm: []              # e.g. [Cut, Solar Beam] - only the game's TMs and HMs
-  tutor: []              # moves a move tutor can teach it
+    - {level: 38, move: Bug Buzz}
+    - {level: 40, move: Power Gem}
+    - {level: 41, move: Iron Defense}
+    - {level: 50, move: Sticky Web}
+  # e.g. [Cut, Solar Beam] - only the game's TMs and HMs
+  tm_hm: [Toxic, Hidden Power, Hyper Beam, Protect, Frustration, Return, Sandstorm,
+          Rock Tomb, Facade, Secret Power, Rest, Endure, Silver Wind, Giga Impact,
+          Stone Edge, Stealth Rock, Captivate, Rock Slide, Sleep Talk, Swagger, Substitute,
+          Meteor Beam]
+  tutor: [Earth Power, Body Slam] # moves a move tutor can teach it
   egg: []                # only needed for the first stage of an evolution line
 
 # --- Where it is found ---

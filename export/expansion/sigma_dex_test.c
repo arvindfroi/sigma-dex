@@ -3937,19 +3937,19 @@ TEST("Sigma dex: beareter has the data from its species file")
     EXPECT_EQ(info->types[0], TYPE_BUG);
     EXPECT_EQ(info->types[1], TYPE_ROCK);
     EXPECT_EQ(info->abilities[0], ABILITY_SNIPER);
-    EXPECT_EQ(info->levelUpLearnset[0].move, MOVE_SNIPE_SHOT);
+    EXPECT_EQ(info->levelUpLearnset[0].move, MOVE_LEER);
     EXPECT_EQ(GetSpeciesName(SPECIES_BEARETER)[0], CHAR_B);
 }
 
 SINGLE_BATTLE_TEST("Sigma dex: beareter can use its first move in battle")
 {
     GIVEN {
-        PLAYER(SPECIES_BEARETER) { Moves(MOVE_SNIPE_SHOT); }
+        PLAYER(SPECIES_BEARETER) { Moves(MOVE_LEER); }
         OPPONENT(SPECIES_WOBBUFFET);
     } WHEN {
-        TURN { MOVE(player, MOVE_SNIPE_SHOT); }
+        TURN { MOVE(player, MOVE_LEER); }
     } SCENE {
-        ANIMATION(ANIM_TYPE_MOVE, MOVE_SNIPE_SHOT, player);
+        ANIMATION(ANIM_TYPE_MOVE, MOVE_LEER, player);
     }
 }
 
