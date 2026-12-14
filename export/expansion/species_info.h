@@ -7271,6 +7271,53 @@
         FOOTPRINT(QuestionMark)
     },
 
+    [SPECIES_BEARETER] =
+    {
+        .baseHP = 100,
+        .baseAttack = 40,
+        .baseDefense = 75,
+        .baseSpeed = 40,
+        .baseSpAttack = 107,
+        .baseSpDefense = 79,
+        .types = MON_TYPES(TYPE_BUG, TYPE_ROCK),
+        .catchRate = 45,
+        .expYield = 64,
+        .genderRatio = PERCENT_FEMALE(50),
+        .eggCycles = 20,
+        .friendship = STANDARD_FRIENDSHIP,
+        .growthRate = GROWTH_MEDIUM_FAST,
+        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_NO_EGGS_DISCOVERED),
+        .abilities = { ABILITY_SNIPER, ABILITY_NONE, ABILITY_NONE },
+        .bodyColor = BODY_COLOR_GRAY,
+        .speciesName = _("beareter"),
+        .cryId = CRY_NONE,
+        .natDexNum = NATIONAL_DEX_BEARETER,
+        .categoryName = _("Unknown"),
+        .height = 0,
+        .weight = 0,
+        .description = COMPOUND_STRING(
+            "This Pokemon has no Pokedex entry yet."),
+        .pokemonScale = 256,
+        .pokemonOffset = 0,
+        .trainerScale = 256,
+        .trainerOffset = 0,
+        .frontPic = gMonFrontPic_CircledQuestionMark,
+        .frontPicSize = MON_COORDS_SIZE(64, 64),
+        .frontPicYOffset = 0,
+        .frontAnimFrames = sAnims_SingleFramePlaceHolder,
+        .backPic = gMonBackPic_CircledQuestionMark,
+        .backPicSize = MON_COORDS_SIZE(64, 64),
+        .backPicYOffset = 7,
+        .backAnimId = BACK_ANIM_NONE,
+        .palette = gMonPalette_CircledQuestionMark,
+        .shinyPalette = gMonShinyPalette_CircledQuestionMark,
+        .iconSprite = gMonIcon_QuestionMark,
+        .iconPalIndex = 0,
+        .levelUpLearnset = sBeareterLevelUpLearnset,
+        .teachableLearnset = sBeareterTeachableLearnset,
+        FOOTPRINT(QuestionMark)
+    },
+
     [SPECIES_MANTRAGE] =
     {
         .baseHP = 99,

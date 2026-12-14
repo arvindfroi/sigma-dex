@@ -6729,6 +6729,10 @@ static const u16 sRazershellTeachableLearnset[] = {
     MOVE_UNAVAILABLE,
 };
 
+static const u16 sBeareterTeachableLearnset[] = {
+    MOVE_UNAVAILABLE,
+};
+
 static const u16 sMantrageTeachableLearnset[] = {
     MOVE_TOXIC,
     MOVE_HIDDEN_POWER,
