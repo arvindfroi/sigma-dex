@@ -13473,5 +13473,19 @@
     "file": "assets/concept-art/beareter/7983.png",
     "caption": "[ds-back2] sprite #1449",
     "editor": "Arvind"
+  },
+  {
+    "id": 7988,
+    "species": "viridub-utvikling",
+    "file": "assets/concept-art/viridub-utvikling/7988.png",
+    "caption": "[ds-front2] sprite #1450",
+    "editor": "Arvind"
+  },
+  {
+    "id": 7989,
+    "species": "viridub-utvikling",
+    "file": "assets/concept-art/viridub-utvikling/7989.png",
+    "caption": "[ds-back2] sprite #1450",
+    "editor": "Arvind"
   }
 ]
