@@ -219,6 +219,41 @@ abilities:
     form.
   similar_to: Schooling
   designer: Emil
+- id: omnitolerance
+  name: omnitolerance
+  effect: Damage from super-effective moves is reduced by 25%. This Pokémon takes no damage from weather,
+    and weather-based damage boosts do not apply to moves targeting it.
+  notes: '## Omnitolerance - Ability Mechanics
+
+
+    Combines three defensive effects:
+
+
+    1. **Filter / Solid Rock:** Damage from super-effective moves is reduced by 25% (apply a 0.75x damage
+    multiplier).
+
+
+    2. **Overcoat:** This Pokémon is immune to damage caused directly by weather conditions, such as Sandstorm
+    and Hail.
+
+
+    3. **Weather Damage Negation:** Weather-based damage boosts do not apply to moves targeting this Pokémon.
+    The move should deal the same damage it would normally deal without the weather boost.
+
+
+    ### Examples
+
+
+    - **Surf in Rain:** Rain normally increases Water-type move damage by 50%. Against this Pokémon, Surf
+    deals normal damage as if Rain were not active.
+
+    - **Fire Blast in Sun:** Sun normally increases Fire-type move damage by 50%. Against this Pokémon,
+    Fire Blast deals normal damage without the boost.
+
+    - **Sandstorm:** This Pokémon takes no residual damage from Sandstorm.
+
+    - **Super-effective moves:** If an incoming move is super effective, its final damage is reduced by
+    an additional'
 - id: ore-body
   name: Ore Body
   description: If Sandstorm is active, user heals 1/16 of its max HP each turn.
