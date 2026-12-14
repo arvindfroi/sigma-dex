@@ -79,7 +79,6 @@ learnset:
     - {level: 9, move: Draining Kiss}
     - {level: 12, move: Charm}
     - {level: 15, move: Magical Leaf}
-    - {level: 18, move: Tidy Up}
     - {level: 22, move: Wish}
     - {level: 24, move: Tri Attack}
     - {level: 25, move: Dazzling Gleam}

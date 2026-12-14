@@ -107,7 +107,7 @@ moves:
   target: one opponent
   contact: true
   effect: 'Wild Claws lunges at its opponent and delivers a savage cross-slash with its never-melting
-    ice claws, leaving behind scorching forstbite wounds. 30% chance to either burn or freeze the target.
+    ice claws, leaving behind scorching frostbite wounds. 30% chance to either burn or freeze the target.
 
 
     Slicing Move'
@@ -361,15 +361,13 @@ moves:
   type: Fighting
   category: physical
   power: 40
+  accuracy: 100
   pp: 10
   priority: 1
   target: one opponent
   contact: true
-  effect: 'Hits twice. Fails if the target has not selected a damaging move or has already moved this
-    turn.
-
-
-    basically like sucker punch but it hits twice and only works when opponent selected a physical move'
+  effect: Hits twice. Fails unless the target has chosen a move that targets the user and has not moved
+    yet this turn.
   similar_to: Sucker Punch
 - id: spin-steal
   name: Spin Steal

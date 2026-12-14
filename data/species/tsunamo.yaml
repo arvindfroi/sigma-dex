@@ -93,7 +93,6 @@ learnset:
     - {level: 67, move: Perish Song}
     - {level: 70, move: Freezy Frost}
     - {level: 72, move: Hydro Pump}
-    - {level: 76, move: Hyper Beam}
   # e.g. [Cut, Solar Beam] - only the game's TMs and HMs
   tm_hm: [Water Pulse, Toxic, Hail, Hidden Power, Taunt, Ice Beam, Blizzard, Hyper Beam,
           Protect, Rain Dance, Safeguard, Frustration, Thunderbolt, Thunder, Return,

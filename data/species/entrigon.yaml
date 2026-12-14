@@ -94,7 +94,6 @@ learnset:
     - {level: 60, move: Bolt Strike}
     - {level: 67, move: Volt Tackle}
     - {level: 72, move: Sacred Fire}
-    - {level: 76, move: Bolt Strike}
     - {level: 88, move: Thunder Fang}
     - {level: 96, move: Close Combat}
   # e.g. [Cut, Solar Beam] - only the game's TMs and HMs
