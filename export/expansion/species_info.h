@@ -7277,7 +7277,7 @@
         .baseAttack = 40,
         .baseDefense = 75,
         .baseSpeed = 40,
-        .baseSpAttack = 107,
+        .baseSpAttack = 110,
         .baseSpDefense = 79,
         .types = MON_TYPES(TYPE_BUG, TYPE_ROCK),
         .catchRate = 45,

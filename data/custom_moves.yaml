@@ -285,6 +285,16 @@ moves:
   notes: The point is that nothing on the oppentes side can negate any damage. It can still miss if accuracy
     is lowered
   designer: Arvind
+- id: nose-scope
+  name: Nose scope
+  type: Rock
+  category: special
+  power: 75
+  accuracy: 100
+  pp: 10
+  target: one opponent
+  effect: 'Effect: Critical hits deal 2× damage. This multiplier stacks multiplicatively with the normal
+    critical-hit multiplier and Sniper.'
 - id: nuke
   name: Nuke
   type: Poison
