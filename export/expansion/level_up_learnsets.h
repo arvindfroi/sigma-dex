@@ -3503,7 +3503,7 @@ static const struct LevelUpMove sRazershellLevelUpLearnset[] = {
 };
 
 static const struct LevelUpMove sBeareterLevelUpLearnset[] = {
-    LEVEL_UP_MOVE( 1, MOVE_SNIPE_SHOT),
+    LEVEL_UP_MOVE(35, MOVE_SNIPE_SHOT),
     LEVEL_UP_END
 };
 

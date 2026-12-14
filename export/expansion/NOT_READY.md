@@ -133,4 +133,5 @@ A Pokemon is exported once it has base stats, a valid type, an ability and a lev
 - Zapitera: move 'Heat Laser Gaze' is not in the game yet, left out
 - ambuger: evolution into Ambrr left out until that Pokemon is ready
 - beareter: ability 'omnitolerance' is not in the game yet, left out
+- beareter: move 'Nose scope' is not in the game yet, left out
 

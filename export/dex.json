@@ -48681,6 +48681,10 @@
         "level_up": [
           {
             "level": 1,
+            "move": "Nose scope"
+          },
+          {
+            "level": 35,
             "move": "Snipe Shot"
           }
         ],
