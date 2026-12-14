@@ -68,6 +68,7 @@ WHO = {
     "story-6": (["Prof. Elm"], []),
     "story-7": (["Granny Kin"], []),
     "story-8": (["Bill"], []),
+    # 2026-12-14: these two speak without a name label in the game, so their numbers are counted by hand (MANUAL below)
     "rival-blue": (["Blue"], ["Rival Blue"]),      # Arvind's own (owner: Arvind), hidden from everyone else
 }
 TAG = re.compile(r"^\s*([A-Z][A-Za-z.'\- ]{0,24}):\s")
@@ -130,6 +131,11 @@ def count(speakers, trainers, story, battle, ids):
     return {"story": sum(x[0] for x in s), "battle": sum(x[0] for x in b), "words": sum(x[1] for x in s) + sum(x[1] for x in b)}
 
 
+# Characters whose lines have no speaker label in the game (counted by hand, 2026-12-14):
+# story-9 = Norman's wife (bank 577 lines 2, 60, 61), story-10 = Pryce's student, the Haze tutor (bank 613 lines 12-13, 17-20).
+MANUAL = {"story-9": {"story": 3, "battle": 0, "words": 89}, "story-10": {"story": 6, "battle": 0, "words": 114}}
+
+
 def main():
     story, battle, ids = story_lines(), battle_lines(), trainer_ids()
     result = {}
@@ -139,6 +145,7 @@ def main():
             result[cid] = max(options, key=lambda x: x["words"])
         else:
             result[cid] = count(speakers, trainers, story, battle, ids)
+    result.update(MANUAL)
     text = FILE.read_text(encoding="utf-8")
     text = re.sub(r"^  dialogue: \{[^}]*\}\n", "", text, flags=re.M)
     for cid, c in result.items():

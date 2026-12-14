@@ -556,3 +556,21 @@
   levels: []
   dialogue: {story: 81, battle: 0, words: 889}
   teams: []
+- id: story-9
+  group: Story character
+  about: lives with a trainer you get to know; their partner at home
+  place: you meet them a couple of times
+  code: Story 9
+  battles: 0
+  levels: []
+  dialogue: {story: 3, battle: 0, words: 89}
+  teams: []
+- id: story-10
+  group: Story character
+  about: a student at a gym who teaches you a move; close to the leader
+  place: you meet them a couple of times
+  code: Story 10
+  battles: 0
+  levels: []
+  dialogue: {story: 6, battle: 0, words: 114}
+  teams: []
