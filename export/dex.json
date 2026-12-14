@@ -47853,8 +47853,9 @@
       "evolutions": [],
       "forms": [
         {
-          "name": "State of divinty",
+          "name": "Divine Intervention",
           "changes": "battle",
+          "how": "A deity has taken control of clut has it reaches +6 in any (base) stat\n\nThe player loses control of the clut for the remainder of the match and moves are selected for them (as if the AI was chosing moves so not at random)",
           "types": [
             "Ground",
             "Psychic"
