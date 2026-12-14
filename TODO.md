@@ -36,7 +36,7 @@ A Pokemon is complete when every item below is filled in. What each field means:
 | Art | back sprite | 4 / 232 |
 | Art | icon | 4 / 232 |
 | Art | footprint | 222 / 232 |
-| Art | shiny palette | 153 / 232 |
+| Art | shiny palette | 154 / 232 |
 | Art | cry | 183 / 232 |
 
 DS sprites for Origin HeartGold (approved in the sprite studio, not counted in the percentages):
@@ -641,13 +641,13 @@ DS sprites for Origin HeartGold (approved in the sprite studio, not counted in t
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #119 [Scarmane](data/species/viridub-utvikling.yaml) - 62%
+### #119 [Scarmane](data/species/viridub-utvikling.yaml) - 66%
 
 - **Identity:** designer credit
 - **Dex page:** category, description
 - **Location:** encounters
 - **Design:** concept
-- **Art:** front sprite, front animation frame, back sprite, icon, shiny palette, cry
+- **Art:** front sprite, front animation frame, back sprite, icon, cry
 
 ### #120 [Shadeem](data/species/shadeem.yaml) - 83%
 

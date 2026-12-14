@@ -32111,7 +32111,7 @@
         "back_sprite": null,
         "icon": null,
         "footprint": "hgss:404",
-        "shiny_palette": null,
+        "shiny_palette": "assets/shiny/viridub-utvikling.json",
         "cry": null
       },
       "engine": {
