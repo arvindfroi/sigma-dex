@@ -36,7 +36,7 @@ A Pokemon is complete when every item below is filled in. What each field means:
 | Art | back sprite | 4 / 232 |
 | Art | icon | 4 / 232 |
 | Art | footprint | 222 / 232 |
-| Art | shiny palette | 151 / 232 |
+| Art | shiny palette | 152 / 232 |
 | Art | cry | 183 / 232 |
 
 DS sprites for Origin HeartGold (approved in the sprite studio, not counted in the percentages):
@@ -794,14 +794,14 @@ DS sprites for Origin HeartGold (approved in the sprite studio, not counted in t
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #149 [Paradoxia](data/species/paradoxia.yaml) - 31%
+### #149 [Paradoxia](data/species/paradoxia.yaml) - 34%
 
 - **Dex page:** category, description, height, weight, body color
 - **Stats:** catch rate, base exp, growth rate, base friendship
 - **Breeding:** gender, egg groups, egg cycles
 - **Moves:** TM/HM moves
 - **Location:** encounters
-- **Art:** front sprite, front animation frame, back sprite, icon, footprint, shiny palette
+- **Art:** front sprite, front animation frame, back sprite, icon, footprint
 
 ### #150 [Crysteel](data/species/crysteel.yaml) - 83%
 
