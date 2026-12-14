@@ -13417,5 +13417,12 @@
     "file": "assets/concept-art/crabatoa/7958.png",
     "caption": "[ds-front2] sprite #1445",
     "editor": "Emil Venge-Kvamme"
+  },
+  {
+    "id": 7963,
+    "species": "crabatoa",
+    "file": "assets/concept-art/crabatoa/7963.png",
+    "caption": "[ds-follower] sprite #1446",
+    "editor": "Emil Venge-Kvamme"
   }
 ]

@@ -48384,8 +48384,8 @@
       ],
       "category": null,
       "description": null,
-      "height_m": null,
-      "weight_kg": null,
+      "height_m": 15.2,
+      "weight_kg": 1500,
       "body_color": null,
       "abilities": {
         "primary": "Good as Gold",
