@@ -26195,7 +26195,11 @@
             "move": "Psychic Fangs"
           },
           {
-            "level": 26,
+            "level": 25,
+            "move": "Magnet Rise"
+          },
+          {
+            "level": 27,
             "move": "Extrasensory"
           },
           {
@@ -26270,6 +26274,7 @@
           "Shadow Ball",
           "Double Team",
           "Reflect",
+          "Shock Wave",
           "Sandstorm",
           "Rock Tomb",
           "Facade",
@@ -26317,7 +26322,12 @@
           "Power Gem",
           "Zen Headbutt",
           "Teleport",
-          "Curse"
+          "Curse",
+          "Volt Switch",
+          "Crunch",
+          "Fire Fang",
+          "Thunder Fang",
+          "Ice Fang"
         ],
         "egg": []
       },

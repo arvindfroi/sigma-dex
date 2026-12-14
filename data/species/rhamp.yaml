@@ -81,7 +81,8 @@ learnset:
     - {level: 20, move: Psyshock}
     - {level: 22, move: Shock Wave}
     - {level: 24, move: Psychic Fangs}
-    - {level: 26, move: Extrasensory}
+    - {level: 25, move: Magnet Rise}
+    - {level: 27, move: Extrasensory}
     - {level: 30, move: Power Gem}
     - {level: 32, move: Rock Slide}
     - {level: 34, move: Expanding Force}
@@ -98,15 +99,16 @@ learnset:
   # e.g. [Cut, Solar Beam] - only the game's TMs and HMs
   tm_hm: [Calm Mind, Toxic, Hidden Power, Sunny Day, Hyper Beam, Light Screen, Protect,
           Rain Dance, Safeguard, Frustration, Thunderbolt, Thunder, Earthquake, Return,
-          Psychic, Shadow Ball, Double Team, Reflect, Sandstorm, Rock Tomb, Facade,
-          Secret Power, Rest, Attract, Skill Swap, Focus Blast, Energy Ball, Charge Beam,
-          Endure, Explosion, Giga Impact, Rock Polish, Flash, Stone Edge, Thunder Wave,
-          Stealth Rock, Psych Up, Rock Slide, Sleep Talk, Natural Gift, Grass Knot, Swagger,
-          Substitute, Flash Cannon, Trick Room, Psyshock, Heavy Slam, Bulldoze, Electroweb,
-          Play Rough, Mystical Fire, Psychic Terrain, Smart Strike, Psychic Fangs,
-          Expanding Force, Meteor Beam, Rock Smash]
+          Psychic, Shadow Ball, Double Team, Reflect, Shock Wave, Sandstorm, Rock Tomb,
+          Facade, Secret Power, Rest, Attract, Skill Swap, Focus Blast, Energy Ball,
+          Charge Beam, Endure, Explosion, Giga Impact, Rock Polish, Flash, Stone Edge,
+          Thunder Wave, Stealth Rock, Psych Up, Rock Slide, Sleep Talk, Natural Gift,
+          Grass Knot, Swagger, Substitute, Flash Cannon, Trick Room, Psyshock, Heavy Slam,
+          Bulldoze, Electroweb, Play Rough, Mystical Fire, Psychic Terrain, Smart Strike,
+          Psychic Fangs, Expanding Force, Meteor Beam, Rock Smash]
   # moves a move tutor can teach it
-  tutor: [Ancient Power, Body Slam, Earth Power, Power Gem, Zen Headbutt, Teleport, Curse]
+  tutor: [Ancient Power, Body Slam, Earth Power, Power Gem, Zen Headbutt, Teleport, Curse,
+          Volt Switch, Crunch, Fire Fang, Thunder Fang, Ice Fang]
   egg: []                # only needed for the first stage of an evolution line
 
 # --- Where it is found ---
