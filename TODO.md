@@ -36,8 +36,8 @@ A Pokemon is complete when every item below is filled in. What each field means:
 | Art | back sprite | 4 / 232 |
 | Art | icon | 4 / 232 |
 | Art | footprint | 222 / 232 |
-| Art | shiny palette | 154 / 232 |
-| Art | cry | 183 / 232 |
+| Art | shiny palette | 155 / 232 |
+| Art | cry | 184 / 232 |
 
 DS sprites for Origin HeartGold (approved in the sprite studio, not counted in the percentages):
 
@@ -1038,14 +1038,14 @@ DS sprites for Origin HeartGold (approved in the sprite studio, not counted in t
 - **Design:** concept
 - **Art:** front sprite, front animation frame, back sprite, icon, footprint, cry
 
-### #190 [Mossodon](data/species/mossodon.yaml) - 28%
+### #190 [Mossodon](data/species/mossodon.yaml) - 31%
 
 - **Dex page:** category, description, height, weight, body color
 - **Stats:** catch rate, base exp, growth rate, base friendship
 - **Breeding:** gender, egg groups, egg cycles
 - **Location:** encounters
 - **Design:** concept
-- **Art:** front sprite, front animation frame, back sprite, icon, footprint, shiny palette, cry
+- **Art:** front sprite, front animation frame, back sprite, icon, footprint, cry
 
 ### #192 [beareter](data/species/beareter.yaml) - 28%
 
@@ -1056,14 +1056,14 @@ DS sprites for Origin HeartGold (approved in the sprite studio, not counted in t
 - **Design:** concept
 - **Art:** front sprite, front animation frame, back sprite, icon, footprint, cry
 
-### #193 [Basilikan](data/species/basilikan.yaml) - 31%
+### #193 [Basilikan](data/species/basilikan.yaml) - 34%
 
 - **Dex page:** category
 - **Stats:** base stats, ability, EV yield, base exp, growth rate, base friendship
 - **Breeding:** gender, egg groups, egg cycles
 - **Moves:** level-up moves, TM/HM moves
 - **Location:** encounters
-- **Art:** front sprite, front animation frame, back sprite, icon, footprint, shiny palette, cry
+- **Art:** front sprite, front animation frame, back sprite, icon, footprint, shiny palette
 
 ### #215 [Mantrage](data/species/kvartide.yaml) - 52%
 

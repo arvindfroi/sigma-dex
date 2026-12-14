@@ -1,0 +1,41 @@
+{
+ "v": 1,
+ "seed": 0,
+ "layers": [
+  {
+   "dex": 374,
+   "semi": 2.0,
+   "gain": 0.45,
+   "at": 0.0,
+   "rev": false
+  },
+  {
+   "dex": 267,
+   "semi": -0.5,
+   "gain": 0.5,
+   "at": 0.07,
+   "rev": false
+  },
+  {
+   "dex": 395,
+   "semi": 2.0,
+   "gain": 0.5,
+   "at": 0.0,
+   "rev": false
+  }
+ ],
+ "stretch": 1.0,
+ "sweep": 0.0,
+ "tone": 0.0,
+ "drive": 0.0,
+ "len": 1.6,
+ "vib": null,
+ "ring": null,
+ "echo": null,
+ "reasons": [
+  "Designed by hand",
+  "Changed by hand: the voices"
+ ],
+ "by": "Noora",
+ "at": "2026-12-14T21:10:07.050Z"
+}
