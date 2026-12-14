@@ -13307,13 +13307,6 @@
     "editor": "Ivar"
   },
   {
-    "id": 7916,
-    "species": "brambrodon",
-    "file": "assets/concept-art/brambrodon/7916.webp",
-    "caption": null,
-    "editor": "Ludvig"
-  },
-  {
     "id": 7919,
     "species": "paradoxia",
     "file": "assets/concept-art/paradoxia/7919.png",
@@ -13501,5 +13494,12 @@
     "file": "assets/concept-art/basilikan/8020.png",
     "caption": null,
     "editor": "Noora"
+  },
+  {
+    "id": 8024,
+    "species": "razershell",
+    "file": "assets/concept-art/razershell/8024.png",
+    "caption": "[ds-follower] sprite #1458",
+    "editor": "Emil Venge-Kvamme"
   }
 ]

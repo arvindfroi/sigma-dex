@@ -3,7 +3,7 @@
 
 # Council of the Sigmas Pokedex
 
-**233 / 254** slots have a Pokemon - **0** are fully complete - average completeness **77%**.
+**232 / 254** slots have a Pokemon - **0** are fully complete - average completeness **78%**.
 
 What is still missing for each one: [TODO.md](TODO.md)
 
@@ -198,10 +198,10 @@ What is still missing for each one: [TODO.md](TODO.md)
 | 187 | [Franklion](data/species/franklion.yaml) | Steel / Fairy | Cute Charm, Unburden, Maneo el maneo (H) | 485 |  | 48% |
 | 188 | [Razershell](data/species/razershell.yaml) | Bug / Water | Hyper Cutter, Tera Shell, Sheer Force (H) | 420 | Crabatoa (Shiny Stone) | 31% |
 | 189 | [Crabatoa](data/species/crabatoa.yaml) | Bug / Water | Good as Gold, Tera Shell, Sheer Force (H) | 520 |  | 31% |
-| 190 | [Mossodon](data/species/mossodon.yaml) | Grass / Dragon | Root Runner, Quick Feet, Regenerator (H) | 420 | Brambrodon (Lv 37) | 28% |
-| 191 | [Brambrodon](data/species/brambrodon.yaml) | Grass / Dragon |  |  |  | 10% |
+| 190 | [Mossodon](data/species/mossodon.yaml) | Grass / Dragon | Root Runner, Quick Feet, Regenerator (H) | 420 |  | 28% |
+| 191 | *open slot* | | | | | |
 | 192 | [beareter](data/species/beareter.yaml) | Bug / Rock | Sniper, omnitolerance | 444 |  | 28% |
-| 193 | [Basilikan](data/species/basilikan.yaml) | Water |  |  |  | 24% |
+| 193 | [Basilikan](data/species/basilikan.yaml) | Water |  |  |  | 31% |
 | 194 | *open slot* | | | | | |
 | 195 | *open slot* | | | | | |
 | 196 | *open slot* | | | | | |
