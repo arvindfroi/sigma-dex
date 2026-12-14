@@ -107,7 +107,7 @@ design:
   filled_by_claude: []   # fields Claude filled in (people can change them)
   body_shape: an insect body with a hard shell
   movement: It crawls along the ground on its many legs.
-  look: walks like a hermit crab # what it looks like, a few plain sentences: It is a ...
+  look: big hermit crab with a round big shell
 
 # --- Assets (paths inside this repo, leave empty until the file exists) ---
 assets:

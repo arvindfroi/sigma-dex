@@ -49236,7 +49236,7 @@
         "filled_by_claude": [],
         "body_shape": "an insect body with a hard shell",
         "movement": "It crawls along the ground on its many legs.",
-        "look": "walks like a hermit crab"
+        "look": "big hermit crab with a round big shell"
       },
       "assets": {
         "concept_art": "assets/concept-art/razershell/7725.webp",
@@ -49541,7 +49541,7 @@
         },
         "body_shape": "an upright body on two legs with a tail",
         "movement": "It walks upright on two legs.",
-        "look": null
+        "look": "roars"
       },
       "assets": {
         "concept_art": "assets/concept-art/mossodon/7911.webp",
