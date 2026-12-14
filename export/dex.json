@@ -19251,7 +19251,8 @@
         "artist": null
       },
       "types": [
-        "Ice"
+        "Ice",
+        "Dark"
       ],
       "category": "Executioner",
       "description": "It guards its territory with arms and\nlegs of solid ice. Its icy breath freezes\neverything around it in an instant.\n",
