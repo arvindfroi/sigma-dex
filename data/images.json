@@ -10794,13 +10794,6 @@
     "editor": "Emil"
   },
   {
-    "id": 6035,
-    "species": "leothrax",
-    "file": "assets/concept-art/leothrax/6035.png",
-    "caption": "[ds-front] sprite #1117",
-    "editor": null
-  },
-  {
     "id": 6036,
     "species": "leothrax",
     "file": "assets/concept-art/leothrax/6036.png",
@@ -13486,6 +13479,13 @@
     "species": "viridub-utvikling",
     "file": "assets/concept-art/viridub-utvikling/7989.png",
     "caption": "[ds-back2] sprite #1450",
+    "editor": "Arvind"
+  },
+  {
+    "id": 7990,
+    "species": "leothrax",
+    "file": "assets/concept-art/leothrax/7990.png",
+    "caption": "[ds-front] sprite #1451",
     "editor": "Arvind"
   }
 ]
