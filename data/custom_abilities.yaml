@@ -306,6 +306,9 @@ abilities:
     The Pokémon is levitating which gives it ground immunity aswell as immunity to stage hazards exluding
     stealth rock
   designer: Emil
+- id: root-runner
+  name: Root Runner
+  effect: Doubles the user's Speed stat whenever Grassy Terrain is active
 - id: scarlet-bloom
   name: Scarlet bloom
   description: Scarlet blooms...

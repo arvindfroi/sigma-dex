@@ -48482,7 +48482,7 @@
       "weight_kg": null,
       "body_color": null,
       "abilities": {
-        "primary": null,
+        "primary": "Root Runner",
         "secondary": null,
         "hidden": null
       },
