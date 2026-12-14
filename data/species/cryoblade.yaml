@@ -21,7 +21,7 @@ body_color: blue         # red blue yellow green black brown purple gray white p
 # --- Battle data ---
 abilities:
   primary: Cold-hearted
-  secondary: Ice Body    # optional
+  secondary: Moxie       # optional
   hidden: Refrigerate    # optional
 
 base_stats:              # each 1-255
