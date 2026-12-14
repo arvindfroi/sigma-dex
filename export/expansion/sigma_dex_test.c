@@ -1801,11 +1801,11 @@ TEST("Sigma dex: Furamire has the data from its species file")
 {
     const struct SpeciesInfo *info = &gSpeciesInfo[SPECIES_FURAMIRE];
     EXPECT_EQ(info->baseHP, 69);
-    EXPECT_EQ(info->baseAttack, 50);
+    EXPECT_EQ(info->baseAttack, 42);
     EXPECT_EQ(info->baseDefense, 67);
     EXPECT_EQ(info->baseSpeed, 106);
-    EXPECT_EQ(info->baseSpAttack, 98);
-    EXPECT_EQ(info->baseSpDefense, 90);
+    EXPECT_EQ(info->baseSpAttack, 100);
+    EXPECT_EQ(info->baseSpDefense, 96);
     EXPECT_EQ(info->types[0], TYPE_NORMAL);
     EXPECT_EQ(info->types[1], TYPE_FAIRY);
     EXPECT_EQ(info->abilities[0], ABILITY_CUTE_CHARM);

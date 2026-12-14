@@ -3326,11 +3326,11 @@
     [SPECIES_FURAMIRE] =
     {
         .baseHP = 69,
-        .baseAttack = 50,
+        .baseAttack = 42,
         .baseDefense = 67,
         .baseSpeed = 106,
-        .baseSpAttack = 98,
-        .baseSpDefense = 90,
+        .baseSpAttack = 100,
+        .baseSpDefense = 96,
         .types = MON_TYPES(TYPE_NORMAL, TYPE_FAIRY),
         .catchRate = 60,
         .expYield = 168,
