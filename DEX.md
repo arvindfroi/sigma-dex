@@ -201,7 +201,7 @@ What is still missing for each one: [TODO.md](TODO.md)
 | 190 | [Mossodon](data/species/mossodon.yaml) | Grass / Dragon | Root Runner, Quick Feet, Regenerator (H) | 420 | Brambrodon (Lv 37) | 28% |
 | 191 | [Brambrodon](data/species/brambrodon.yaml) | Grass / Dragon |  |  |  | 10% |
 | 192 | [beareter](data/species/beareter.yaml) | Bug / Rock | Sniper, omnitolerance | 444 |  | 28% |
-| 193 | [Basilikan](data/species/basilikan.yaml) |  |  |  |  | 10% |
+| 193 | [Basilikan](data/species/basilikan.yaml) | Water |  |  |  | 24% |
 | 194 | *open slot* | | | | | |
 | 195 | *open slot* | | | | | |
 | 196 | *open slot* | | | | | |

@@ -49821,12 +49821,14 @@
         "designer": "Noora",
         "artist": "Noora"
       },
-      "types": [],
+      "types": [
+        "Water"
+      ],
       "category": null,
       "description": null,
-      "height_m": null,
-      "weight_kg": null,
-      "body_color": null,
+      "height_m": 2.16,
+      "weight_kg": 40,
+      "body_color": "blue",
       "abilities": {
         "primary": null,
         "secondary": null,
