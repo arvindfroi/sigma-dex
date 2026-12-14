@@ -114,7 +114,7 @@ A Pokemon is exported once it has base stats, a valid type, an ability and a lev
 - Slothbaby: evolution into Slothku left out until that Pokemon is ready
 - Snobbit: evolution into Freezrick left out until that Pokemon is ready
 - Sporeshade: move 'Type beam' is not in the game yet, left out
-- Steinar: evolution into Steinarur needs custom code (Levled up with pokerus)
+- Steinar: evolution into Steinarur needs custom code (level up with pokerus)
 - Strawboo: ability 'Enticing Lure' is not in the game yet, left out
 - Subwooca: ability 'Subwoofer' is not in the game yet, left out
 - Subwooca: evolution into Cicadj left out until that Pokemon is ready

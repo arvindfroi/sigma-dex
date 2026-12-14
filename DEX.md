@@ -35,7 +35,7 @@ What is still missing for each one: [TODO.md](TODO.md)
 | 24 | [Brawleo](data/species/brawleo.yaml) | Normal / Fighting | Scrappy, Fur Coat, Technician (H) | 485 |  | 83% |
 | 25 | [Sigmanian Sudowoodo](data/species/sigmanian-sudowoodo.yaml) | Rock / Ground | Iron Barbs, Sand Veil, Sand Force (H) | 410 |  | 79% |
 | 26 | [Snobbit](data/species/icy-freeze.yaml) | Ice | Ice Body, Slush Rush, Oblivious (H) | 280 | Freezrick (Lv 23) | 83% |
-| 27 | [Freezrick](data/species/freezrick.yaml) | Ice | Hypeman, Slush Rush, Oblivious (H) | 420 |  | 83% |
+| 27 | [Freezrick](data/species/freezrick.yaml) | Ice | Hype man, Slush Rush, Oblivious (H) | 420 |  | 83% |
 | 28 | [Bulbtle](data/species/bulbtle.yaml) | Ground / Electric | Shell Armor, Earth Eater, Electric Surge (H) | 280 | Bulbtoise (Lv 30) | 83% |
 | 29 | [Bulbtoise](data/species/bulbtoise.yaml) | Ground / Electric | Shell Armor, Earth Eater, Electric Surge (H) | 485 |  | 83% |
 | 30 | [Wispole](data/species/wispole.yaml) | Water | Swift Swim, Water Veil, Water Bubble (H) | 230 | Galfrogtom (Thunder Stone), Croakble (Lv 30) | 83% |
@@ -157,7 +157,7 @@ What is still missing for each one: [TODO.md](TODO.md)
 | 146 | [Venofrib](data/species/venofrib.yaml) | Poison | Color Change, Poison Point, Protean (H) | 320 | Vendepiede (Lv 18) | 83% |
 | 147 | [Vendepiede](data/species/vendepiede.yaml) | Poison / Fire | Color Change, Spicy Spray, Protean (H) | 420 | Venorax (Lv 38) | 83% |
 | 148 | [Venorax](data/species/venorax.yaml) | Poison / Fire | Color Change, Spicy Spray, Protean (H) | 530 |  | 83% |
-| 149 | [Paradoxia](data/species/paradoxia.yaml) | Psychic / Steel | Bad Dreams | 520 |  | 34% |
+| 149 | [Paradoxia](data/species/paradoxia.yaml) | Psychic / Steel | Bad Dreams | 520 |  | 41% |
 | 150 | [Crysteel](data/species/crysteel.yaml) | Steel / Rock | Clear Body, Pickup, Sand Force (H) | 290 | Crystax (Lv 35) | 83% |
 | 151 | [Crystax](data/species/crystax.yaml) | Steel / Rock | Crystal Body, Tough Claws, Sand Force (H) | 510 |  | 83% |
 | 152 | [Whyrmshade](data/species/whyrmshade.yaml) | Ghost | Cursed Body, Levitate, Infiltrator (H) | 340 | Abysspero (Lv 45) | 83% |
@@ -169,7 +169,7 @@ What is still missing for each one: [TODO.md](TODO.md)
 | 158 | [Horaxander](data/species/horaxander.yaml) | Steel / Dragon | Bulletproof, Download, Sheer Force (H) | 540 |  | 83% |
 | 159 | [Dinoactyl](data/species/dinoactyl.yaml) | Dragon / Ground | Rough Skin, Compound Eyes | 515 |  | 76% |
 | 160 | [Wondertusk](data/species/tusksir.yaml) | Normal / Fire | Heat Vocoder | 525 |  | 76% |
-| 161 | [Steinar](data/species/steinar.yaml) | Rock / Poison | Sturdy, Rock Head, Simple (H) | 420 | Steinarur (Other: Levled up with pokerus) | 76% |
+| 161 | [Steinar](data/species/steinar.yaml) | Rock / Poison | Sturdy, Rock Head, Simple (H) | 420 | Steinarur (Other: level up with pokerus) | 76% |
 | 162 | [Steinarur](data/species/steinarur.yaml) | Rock / Poison | Sturdy, Rock Head, Simple (H) | 420 |  | 76% |
 | 163 | [Fleinar](data/species/fleinar.yaml) | Poison / Psychic | Curious Medicine, Effect Spore, Contrary (H) | 420 | Fleinmush (Other: level up with pokerus) | 76% |
 | 164 | [Fleinmush](data/species/fleinmuch.yaml) | Poison / Psychic | Curious Medicine, Effect Spore, Contrary (H) | 420 |  | 76% |
@@ -194,8 +194,8 @@ What is still missing for each one: [TODO.md](TODO.md)
 | 183 | [Ghurtle](data/species/ghurtle.yaml) | Poison / Ghost | Anger Shell, Dry Skin (H) | 480 |  | 83% |
 | 184 | [Ghortoise](data/species/ghortoise.yaml) | Ghost / Poison | Anger Shell, Sand Rush (H) | 480 |  | 83% |
 | 185 | [Clut](data/species/clut.yaml) | Ground / Poison | Super Simple | 220 |  | 76% |
-| 186 | [Frankline](data/species/franklin.yaml) | Steel / Fairy | Cute Charm, Unburden, Hustle (H) | 327 | Franklion (Lv 28) | 34% |
-| 187 | [Franklion](data/species/franklion.yaml) | Steel / Fairy | Cute Charm, Unburden, Maneo el maneo (H) | 485 |  | 34% |
+| 186 | [Frankline](data/species/franklin.yaml) | Steel / Fairy | Cute Charm, Unburden, Hustle (H) | 327 | Franklion (Lv 28) | 41% |
+| 187 | [Franklion](data/species/franklion.yaml) | Steel / Fairy | Cute Charm, Unburden, Maneo el maneo (H) | 485 |  | 41% |
 | 188 | [Razershell](data/species/razershell.yaml) | Bug / Water | Hyper Cutter, Tera Shell, Sheer Force (H) | 420 | Crabatoa (Shiny Stone) | 31% |
 | 189 | [Crabatoa](data/species/crabatoa.yaml) | Bug / Water | Good as Gold, Tera Shell, Sheer Force (H) | 520 |  | 31% |
 | 190 | [Mossodon](data/species/mossodon.yaml) | Grass | Root Runner |  | Brambrodon (Lv 37) | 14% |
@@ -230,7 +230,7 @@ What is still missing for each one: [TODO.md](TODO.md)
 | 219 | [Santrock](data/species/santrock.yaml) | Fire / Rock | Fire Mane, Flame Body, Solar Power (H) | 300 | Cindreon (Lv 30) | 79% |
 | 220 | [Cindreon](data/species/cindreon.yaml) | Fire / Rock | Fire Mane, Flame Body, Solar Power (H) | 420 | Custodix (Lv 55) | 79% |
 | 221 | [Custodix](data/species/custodix.yaml) | Fire / Rock | Fire Mane, Drought, Solar Power (H) | 600 |  | 79% |
-| 222 | [Primal Gem](data/species/primal-gem.yaml) | Rock / Fairy | Protosynthesis | 570 |  | 31% |
+| 222 | [Primal Gem](data/species/primal-gem.yaml) | Rock / Fairy | Protosynthesis | 570 |  | 38% |
 | 223 | [Iron Bulb](data/species/iron-wire.yaml) | Electric | Quark Drive | 570 |  | 83% |
 | 224 | [Wild Claws](data/species/wild-claws.yaml) | Ice / Fire | Protosynthesis | 570 |  | 48% |
 | 225 | [Thooji](data/species/thooji.yaml) | Fighting | Heavenly Pact | 600 |  | 76% |

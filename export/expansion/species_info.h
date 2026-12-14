@@ -26,10 +26,9 @@
         .height = 10,
         .weight = 100,
         .description = COMPOUND_STRING(
-            "LEAFING hides among fallen leaves to\n"
-            "nap in the sun. The leaf on its head\n"
-            "hardens a little each time it battles,\n"
-            "until the edge shines like metal."),
+            "It hides in fallen leaves to nap in the\n"
+            "sun. The leaf on its head hardens with\n"
+            "each battle until it shines like metal."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -80,9 +79,8 @@
         .weight = 700,
         .description = COMPOUND_STRING(
             "The leaves on its back harden like\n"
-            "plates when it is threatened. It swings\n"
-            "the steel blade on its tail to cut paths\n"
-            "through tall grass."),
+            "plates when it is threatened. Its steel\n"
+            "tail blade clears paths through grass."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -131,10 +129,9 @@
         .height = 21,
         .weight = 3000,
         .description = COMPOUND_STRING(
-            "One swing of the great axe on its tail\n"
-            "can fell an old tree. Its leaf scales\n"
-            "are as hard as steel, yet it lies still\n"
-            "for hours to soak up sunlight."),
+            "One swing of the axe on its tail can fell\n"
+            "an old tree. Its leaf scales are hard as\n"
+            "steel, yet it lies still in the sun."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -183,9 +180,8 @@
         .weight = 65,
         .description = COMPOUND_STRING(
             "It paddles with its flat tail and digs\n"
-            "in riverbanks with its webbed claws. Its\n"
-            "bill senses the tiny sparks given off by\n"
-            "prey in mud."),
+            "riverbanks with webbed claws. Its bill\n"
+            "senses the tiny sparks of prey in mud."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -237,9 +233,8 @@
         .weight = 245,
         .description = COMPOUND_STRING(
             "The black mask on its face hides its\n"
-            "eyes from prey. It sneaks through rivers\n"
-            "at night and snatches food with its\n"
-            "sharp claws before anyone notices."),
+            "eyes from prey. It sneaks through\n"
+            "rivers at night and snatches food."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -289,10 +284,9 @@
         .height = 16,
         .weight = 550,
         .description = COMPOUND_STRING(
-            "It fights with its fists and with the\n"
+            "It fights with its fists and the\n"
             "venomous spurs on its heels. It guards\n"
-            "its river fiercely and slaps the water\n"
-            "with its tail to warn off rivals."),
+            "its river fiercely."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -340,10 +334,9 @@
         .height = 8,
         .weight = 125,
         .description = COMPOUND_STRING(
-            "Its ears and tail burn with intense\n"
-            "flame, which it uses to find its way in\n"
-            "the dark. It stretches its long arms to\n"
-            "glide and shoots sparks at its foes."),
+            "Its ears and tail burn with a flame that\n"
+            "lights its way in the dark. It glides on\n"
+            "long arms and shoots sparks."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -394,10 +387,9 @@
         .height = 11,
         .weight = 240,
         .description = COMPOUND_STRING(
-            "It hangs from cave ceilings during the\n"
-            "day. When it takes flight, small embers\n"
-            "drift around its body and light up the\n"
-            "tunnels like candles."),
+            "It hangs from cave ceilings by day. When\n"
+            "it flies, small embers drift around it\n"
+            "and light up tunnels like candles."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -448,8 +440,7 @@
         .description = COMPOUND_STRING(
             "It rules the skies over volcanoes. A\n"
             "single beat of its fiery wings sends a\n"
-            "wave of heat across the land that dries\n"
-            "rivers to dust."),
+            "wave of heat that dries rivers to dust."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -497,10 +488,9 @@
         .height = 4,
         .weight = 19,
         .description = COMPOUND_STRING(
-            "Erobi is a cheerful regional bird\n"
-            "Pokémon known for the bright yellow\n"
-            "feathers covering its face. The black\n"
-            "smiley markings on its face look as if\n"),
+            "A cheerful bird with bright yellow\n"
+            "feathers on its face. Its black smiley\n"
+            "markings look drawn on with a marker."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -552,8 +542,7 @@
         .description = COMPOUND_STRING(
             "The sunflower feathers around its face\n"
             "gather sunlight. Its smile calms smaller\n"
-            "Pokémon, and it leads flocks of Erobi\n"
-            "across breezy plains."),
+            "Pokémon, and it leads flocks of Erobi."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -601,10 +590,9 @@
         .height = 20,
         .weight = 860,
         .description = COMPOUND_STRING(
-            "Bolthook waits in eerie stillness until\n"
-            "prey comes into view. It then spreads\n"
-            "its great wings to blot out the sun and\n"
-            "strikes with its enormous beak in a\n"),
+            "It waits in eerie stillness for prey.\n"
+            "Then it spreads its great wings and\n"
+            "strikes with a thunderous beak blow."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -653,10 +641,9 @@
         .height = 4,
         .weight = 43,
         .description = COMPOUND_STRING(
-            "It lives in the middle of its own web\n"
-            "and never leaves it. It carries the web\n"
-            "on its long legs and spreads it wide to\n"
-            "catch drifting seeds and bugs."),
+            "It lives in the middle of its own web. It\n"
+            "carries the web on its long legs and\n"
+            "spreads it to catch drifting bugs."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -707,10 +694,9 @@
         .height = 5,
         .weight = 73,
         .description = COMPOUND_STRING(
-            "It plants itself in gardens and lights\n"
-            "the colourful bulbs around its crown at\n"
-            "night. Bugs drawn to the light are\n"
-            "caught in the web on its face."),
+            "It stands in gardens and lights the\n"
+            "colorful bulbs on its crown at night.\n"
+            "Bugs drawn in get stuck in its web."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -762,8 +748,7 @@
         .description = COMPOUND_STRING(
             "The huge flower on its back smells sweet\n"
             "and looks harmless. Prey that lands on\n"
-            "the petals gets stuck in the web at its\n"
-            "centre and is never seen again."),
+            "the petals sticks in the web inside."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -811,10 +796,9 @@
         .height = 4,
         .weight = 38,
         .description = COMPOUND_STRING(
-            "It pokes its long beak into the soil to\n"
-            "find grubs. When it feels shy it hides\n"
-            "its kiwi face under its leaf feathers\n"
-            "and stays perfectly still."),
+            "It pokes its long beak into soil to find\n"
+            "grubs. When shy, it hides its kiwi face\n"
+            "under its leaf feathers and freezes."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -864,9 +848,8 @@
         .weight = 60,
         .description = COMPOUND_STRING(
             "It is very quick and sneaks into fields\n"
-            "at night to nibble on farmers' crops. It\n"
-            "wraps its long, thick tail around itself\n"
-            "when it sleeps."),
+            "at night to nibble crops. It wraps its\n"
+            "long, thick tail around itself to sleep."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -916,10 +899,9 @@
         .height = 13,
         .weight = 300,
         .description = COMPOUND_STRING(
-            "It plants the berry seeds it has stolen\n"
-            "to grow its own berries. The more berry\n"
-            "trees it grows, the bigger the territory\n"
-            "it claims."),
+            "It plants stolen berry seeds to grow\n"
+            "its own berries. The more berry trees it\n"
+            "grows, the larger its territory."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -967,10 +949,9 @@
         .height = 5,
         .weight = 112,
         .description = COMPOUND_STRING(
-            "It splashes about in shallow water near\n"
-            "the shore. Its loud moo carries far\n"
-            "across the waves and calls its herd back\n"
-            "together."),
+            "It splashes in shallow water near the\n"
+            "shore. Its loud moo carries far across\n"
+            "the waves and calls its herd back."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -1021,9 +1002,8 @@
         .weight = 2100,
         .description = COMPOUND_STRING(
             "It grazes on seagrass in warm bays and\n"
-            "swims with its whale-like tail. Sailors\n"
-            "say a herd of them in the bay means calm\n"
-            "weather is coming."),
+            "swims with its whale-like tail. A herd in\n"
+            "the bay means calm weather is coming."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -1072,9 +1052,8 @@
         .weight = 68,
         .description = COMPOUND_STRING(
             "Its ears are so large they cover its\n"
-            "eyes. It swings them to slap its foes,\n"
-            "but since it can barely see, it is quite\n"
-            "clumsy and often misses."),
+            "eyes. It swings them to slap foes, but\n"
+            "it can barely see and often misses."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -1170,14 +1149,13 @@
         .speciesName = _("Snobbit"),
         .cryId = CRY_NONE,
         .natDexNum = NATIONAL_DEX_SNOBBIT,
-        .categoryName = _("Frost Swagge"),
+        .categoryName = _("Swagger"),
         .height = 4,
         .weight = 220,
         .description = COMPOUND_STRING(
-            "Icy Freeze roams city streets with\n"
-            "effortless swagger, chilling the air\n"
-            "around him wherever he goes. When\n"
-            "threatened, he unleashes a freezing\n"),
+            "It roams city streets with effortless\n"
+            "swagger, chilling the air. When\n"
+            "threatened, it glares and freezes foes."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -1226,10 +1204,9 @@
         .height = 4,
         .weight = 90,
         .description = COMPOUND_STRING(
-            "Its nose glows when it's excited, alert,\n"
-            "or using its light. It uses that light\n"
-            "to light up dark caves or to blind\n"
-            "enemies."),
+            "Its nose glows when it's excited,\n"
+            "alert, or using its light. It uses\n"
+            "that light to light up dark caves or\n"),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -1279,10 +1256,9 @@
         .height = 11,
         .weight = 950,
         .description = COMPOUND_STRING(
-            "Bulbtoise's shell is made of glass,\n"
-            "which it fills with its own light. It\n"
-            "uses this light to illuminate caves or\n"
-            "to blind enemies in battle."),
+            "Its shell is made of glass and filled with\n"
+            "its own light. It uses the glow to light\n"
+            "up caves or to blind enemies in battle."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -1330,7 +1306,8 @@
         .height = 4,
         .weight = 70,
         .description = COMPOUND_STRING(
-            "Boosts the Pokemon's Speed stat in rain."),
+            "Boosts the Pokemon's Speed stat in\n"
+            "rain."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -1429,8 +1406,8 @@
         .height = 13,
         .weight = 304,
         .description = COMPOUND_STRING(
-            "May disable a move that deals damage to\n"
-            "the Pokemon."),
+            "May disable a move that deals damage\n"
+            "to the Pokemon."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -1478,10 +1455,9 @@
         .height = 6,
         .weight = 74,
         .description = COMPOUND_STRING(
-            "It is often seen floating on soft\n"
-            "clouds, lost in its own daydreams. It is\n"
-            "said to bring a sense of calm to those\n"
-            "who spot it in the sky."),
+            "It floats on soft clouds, lost in\n"
+            "daydreams. It is said to bring a sense\n"
+            "of calm to those who spot it in the sky."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -1526,14 +1502,13 @@
         .speciesName = _("Nukfae"),
         .cryId = CRY_NONE,
         .natDexNum = NATIONAL_DEX_NUKFAE,
-        .categoryName = _("Nuclear Slud"),
+        .categoryName = _("Sludge"),
         .height = 12,
         .weight = 325,
         .description = COMPOUND_STRING(
-            "Nukfae is made entirely of toxic nuclear\n"
-            "waste. Its sweet appearance can be\n"
-            "deceiving - it releases highly poisonous\n"
-            "chemicals from its body and tentacles.\n"),
+            "It is made entirely of toxic nuclear\n"
+            "waste. It looks sweet, but its body and\n"
+            "tentacles release deadly poison."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -1583,10 +1558,9 @@
         .height = 24,
         .weight = 687,
         .description = COMPOUND_STRING(
-            "Toxsiren is entirely transformed into\n"
-            "toxic waste. Its tentacles are both\n"
-            "alluring and deadly, releasing poisonous\n"
-            "chemicals that can melt flesh and\n"),
+            "It has transformed entirely into toxic\n"
+            "waste. Its alluring tentacles release\n"
+            "poison that melts flesh."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -1634,9 +1608,9 @@
         .height = 7,
         .weight = 600,
         .description = COMPOUND_STRING(
-            "Can support immense weight on its head.\n"
-            "Its thumbs-up form is a mystery of\n"
-            "ancient masonry."),
+            "Can support immense weight on its\n"
+            "head. Its thumbs-up form is a mystery\n"
+            "of ancient masonry."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -1687,9 +1661,8 @@
         .weight = 3800,
         .description = COMPOUND_STRING(
             "When groups of Stonma unite they form\n"
-            "Sigmauler. It protects ancient ruins and\n"
-            "smashes through bedrock with\n"
-            "disciplined, crushing blows."),
+            "Sigmauler. It guards ancient ruins and\n"
+            "smashes bedrock with disciplined blows."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -1737,10 +1710,9 @@
         .height = 4,
         .weight = 50,
         .description = COMPOUND_STRING(
-            "A very small Pokémon. It struggles to\n"
-            "form its first masks, its hands\n"
-            "constantly gripping and shaping the raw\n"
-            "wood face it wears. The unique green\n"),
+            "A very small Pokémon that struggles to\n"
+            "form its first masks, gripping and\n"
+            "shaping the raw wood face it wears."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -1791,10 +1763,9 @@
         .height = 8,
         .weight = 160,
         .description = COMPOUND_STRING(
-            "A Pokémon that performs intricate fire\n"
-            "dances, mimicking moves it observes. The\n"
-            "flames on its staff are said to burn\n"
-            "hotter with the complexity of its\n"),
+            "It performs fiery dances, copying moves\n"
+            "it has seen. Its staff flames burn\n"
+            "hotter as its routines grow complex."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -1844,10 +1815,9 @@
         .height = 17,
         .weight = 1100,
         .description = COMPOUND_STRING(
-            "A powerful Pokémon that leads its tribe\n"
-            "with fiery passion. Gortiki's burning\n"
-            "torch can incinerate thick trees in an\n"
-            "instant. It performs intense dances to\n"),
+            "It leads its tribe with fiery passion.\n"
+            "Its burning torch can burn through\n"
+            "thick trees; it dances to rally allies."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -1896,8 +1866,8 @@
         .weight = 120,
         .description = COMPOUND_STRING(
             "It's loud, it's fuzzy, and it doesn't\n"
-            "care who hears it. Chebbi lives for the\n"
-            "stage-and the chaos it brings."),
+            "care who hears it. Chebbi lives for\n"
+            "the stage-and the chaos it brings."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -1998,10 +1968,9 @@
         .height = 11,
         .weight = 265,
         .description = COMPOUND_STRING(
-            "Chillalit is a laid-back Pokémon that\n"
-            "rides a surfboard made of fluid water.\n"
-            "It controls the shape and sharpness of\n"
-            "the board to outmaneuver opponents. Its\n"),
+            "A laid-back Pokémon that rides a\n"
+            "surfboard of flowing water. Its flames\n"
+            "never burn it or its board."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -2050,10 +2019,9 @@
         .height = 5,
         .weight = 50,
         .description = COMPOUND_STRING(
-            "Zapana stores electricity in special\n"
-            "cells along its body. It practices by\n"
-            "discharging small shocks in the water to\n"
-            "stun prey. It grows stronger as it\n"),
+            "It stores electricity in special cells\n"
+            "along its body. It practices by\n"
+            "discharging small shocks to stun prey."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -2103,10 +2071,9 @@
         .height = 9,
         .weight = 220,
         .description = COMPOUND_STRING(
-            "Ampeel generates electricity by flexing\n"
-            "its slender body at high speed. It\n"
-            "stores massive amounts of electric\n"
-            "energy within its muscles and releases\n"),
+            "It builds up electricity by flexing its\n"
+            "slender body. It is extremely\n"
+            "aggressive and attacks intruders."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -2154,10 +2121,9 @@
         .height = 10,
         .weight = 307,
         .description = COMPOUND_STRING(
-            "Four of them are always seen together.\n"
-            "They walk in a line across the street,\n"
-            "and their catchy songs are said to make\n"
-            "crowds faint with joy."),
+            "Four of them always walk in a line\n"
+            "across the street. Their catchy songs\n"
+            "are said to make crowds faint with joy."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -2208,8 +2174,7 @@
         .description = COMPOUND_STRING(
             "It spreads sweet spores from the pores\n"
             "in its cap. Those who breathe them feel\n"
-            "oddly happy and relaxed, then fall into\n"
-            "a deep, dreamlike sleep."),
+            "happy, then fall into a dreamlike sleep."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -2259,10 +2224,9 @@
         .height = 11,
         .weight = 156,
         .description = COMPOUND_STRING(
-            "It waves its flower-tipped staff to\n"
-            "release enchanting spores. They show\n"
-            "beautiful illusions, but those who\n"
-            "linger fall into a deep sleep."),
+            "It waves its flower staff to release\n"
+            "spores. They show lovely illusions, but\n"
+            "those who linger fall asleep."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -2311,9 +2275,8 @@
         .weight = 1100,
         .description = COMPOUND_STRING(
             "It wears a folded newspaper on its back\n"
-            "to keep off the rain. It reads the news\n"
-            "with its paper trunk and stamps the\n"
-            "ground when it dislikes it."),
+            "against rain. It reads with its paper\n"
+            "trunk and stamps at bad news."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -2363,8 +2326,7 @@
         .description = COMPOUND_STRING(
             "The ice crystals on its head work like\n"
             "wings and let it hop over snowdrifts.\n"
-            "Its warm pink body never freezes, even\n"
-            "in a blizzard."),
+            "Its warm pink body never freezes."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -2409,14 +2371,13 @@
         .speciesName = _("Unknighted"),
         .cryId = CRY_NONE,
         .natDexNum = NATIONAL_DEX_UNKNIGHTED,
-        .categoryName = _("Closed Circu"),
+        .categoryName = _("Circuit"),
         .height = 14,
         .weight = 228,
         .description = COMPOUND_STRING(
             "When four Unown attune to compatible\n"
             "energies, they form a closed circuit.\n"
-            "Their connection stabilizes energy flow\n"
-            "and prevents dissipation, allowing power\n"),
+            "Power cycles endlessly through it."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -2516,10 +2477,9 @@
         .height = 17,
         .weight = 1884,
         .description = COMPOUND_STRING(
-            "Its core has grown dangerously unstable.\n"
-            "It lumbers through wastelands, venting\n"
-            "corrosive fumes while its reinforced\n"
-            "body shields the toxin within."),
+            "Its core has grown dangerously\n"
+            "unstable. It lumbers through\n"
+            "wastelands, venting corrosive fumes."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -2567,10 +2527,9 @@
         .height = 4,
         .weight = 60,
         .description = COMPOUND_STRING(
-            "It is never without its sweater and its\n"
-            "diaper. It crawls everywhere and grabs\n"
-            "anything it can reach, then laughs\n"
-            "loudly when told off."),
+            "It is never without its sweater and\n"
+            "diaper. It grabs anything within reach\n"
+            "and laughs loudly when scolded."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -2622,8 +2581,7 @@
         .description = COMPOUND_STRING(
             "It is very aggressive and picks fights\n"
             "with anything that looks at it. It beats\n"
-            "its chest and screams to show off its\n"
-            "strength."),
+            "its chest and screams."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -2673,10 +2631,9 @@
         .height = 28,
         .weight = 3207,
         .description = COMPOUND_STRING(
-            "It uses its very long arms to hurl large\n"
-            "rocks at its foes. Its body is covered\n"
-            "in battle scars and its armour is\n"
-            "cracked from countless fights."),
+            "It hurls large rocks at foes with its\n"
+            "very long arms. Its body is covered in\n"
+            "battle scars, and its armor is cracked."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -2725,10 +2682,9 @@
         .height = 20,
         .weight = 1800,
         .description = COMPOUND_STRING(
-            "It sits cross-legged and waves gently at\n"
-            "those who visit it. The ghostly flames\n"
-            "around its body are said to be the love\n"
-            "of those it once protected."),
+            "It sits cross-legged and waves gently\n"
+            "at visitors. Its ghostly flames are said\n"
+            "to be the love of those it guarded."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -2772,14 +2728,13 @@
         .speciesName = _("Anjane"),
         .cryId = CRY_NONE,
         .natDexNum = NATIONAL_DEX_ANJANE,
-        .categoryName = _("Drooping Hai"),
+        .categoryName = _("Hair Doll"),
         .height = 8,
         .weight = 110,
         .description = COMPOUND_STRING(
-            "Anjane's heavy hair droops down to the\n"
-            "ground. It absorbs the curse-filled\n"
-            "emotions of others and hangs motionless.\n"
-            "When angered, the hair stiffens and\n"),
+            "Its heavy hair droops to the ground\n"
+            "and soaks up cursed feelings. When\n"
+            "angered, the hair stiffens and sways."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -2825,13 +2780,13 @@
         .speciesName = _("Janenon"),
         .cryId = CRY_NONE,
         .natDexNum = NATIONAL_DEX_JANENON,
-        .categoryName = _("Cursed Canno"),
+        .categoryName = _("Hex Cannon"),
         .height = 18,
         .weight = 450,
         .description = COMPOUND_STRING(
-            "It's said that when it fires its cannon,\n"
-            "the sound is like the curse a thousand\n"
-            "spirits let loose in a single scream."),
+            "It's said that when it fires its\n"
+            "cannon, the sound is like the curse a\n"
+            "thousand spirits let loose in a single\n"),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -2879,10 +2834,9 @@
         .height = 5,
         .weight = 40,
         .description = COMPOUND_STRING(
-            "It floats on the surface of the sea like\n"
-            "a swim ring. It always looks worried,\n"
-            "and it uses its psychic power to stay\n"
-            "afloat in rough waves."),
+            "It floats on the sea like a swim ring. It\n"
+            "always looks worried and uses psychic\n"
+            "power to stay afloat in rough waves."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -2933,10 +2887,9 @@
         .height = 8,
         .weight = 140,
         .description = COMPOUND_STRING(
-            "It drifts in the deep sea with the eye\n"
-            "on its stalk held up high. It reads the\n"
-            "thoughts of prey that pass and lures\n"
-            "them into its opening."),
+            "It drifts in the deep sea with its eye on\n"
+            "a high stalk. It reads the thoughts of\n"
+            "passing prey and lures them in."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -2987,9 +2940,8 @@
         .weight = 480,
         .description = COMPOUND_STRING(
             "Its six petals open to show the shining\n"
-            "centre of its body. It grips its foes\n"
-            "with its long frilled tube and squeezes\n"
-            "them with psychic force."),
+            "center of its body. It grips foes with\n"
+            "its long tube and squeezes psychically."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -3038,9 +2990,8 @@
         .weight = 400,
         .description = COMPOUND_STRING(
             "It swings the huge drumsticks on its\n"
-            "shoulders like clubs. When it flaps its\n"
-            "wings, flames burst from them and it\n"
-            "rockets into the sky."),
+            "shoulders like clubs. Flames burst from\n"
+            "its wings as it rockets skyward."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -3090,9 +3041,8 @@
         .weight = 123,
         .description = COMPOUND_STRING(
             "Its body is made of soft lead, so it\n"
-            "walks with a heavy, slow gait. The skull\n"
-            "mask on its face protects a weak core\n"
-            "inside its body."),
+            "walks with a heavy, slow gait. Its skull\n"
+            "mask protects a weak core inside."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -3142,10 +3092,9 @@
         .height = 14,
         .weight = 1100,
         .description = COMPOUND_STRING(
-            "Toxic fumes leak from the cracks in its\n"
+            "Toxic fumes leak from cracks in its\n"
             "body, so it wears a mask to filter them.\n"
-            "Bones stick out where its lead body has\n"
-            "worn away."),
+            "Bones show through its worn lead."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -3195,9 +3144,8 @@
         .weight = 4120,
         .description = COMPOUND_STRING(
             "It rises from bones and lead in polluted\n"
-            "lands, absorbing radiation to sustain\n"
-            "itself. What it cannot use falls from\n"
-            "its body as toxic debris."),
+            "lands and absorbs radiation. What it\n"
+            "cannot use falls off as toxic debris."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -3247,8 +3195,7 @@
         .description = COMPOUND_STRING(
             "It carries a snow globe on its back.\n"
             "When it shakes its body, snow swirls\n"
-            "inside the globe and a cold wind blows\n"
-            "through the area."),
+            "inside the globe and a cold wind blows."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -3298,10 +3245,9 @@
         .height = 25,
         .weight = 2800,
         .description = COMPOUND_STRING(
-            "It hunts in frozen wetlands and icy\n"
-            "rivers, using its frost breath and\n"
-            "venomous tongue to immobilize prey. When\n"
-            "it feels safe or needs to conserve\n"),
+            "It hunts in frozen wetlands with frost\n"
+            "breath and a venomous tongue. To rest,\n"
+            "it curls into an igloo of icy scales."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -3349,10 +3295,9 @@
         .height = 16,
         .weight = 382,
         .description = COMPOUND_STRING(
-            "It is calm and watches people from a\n"
-            "distance. It weaves the long hair on its\n"
-            "head into delicate shapes and can sense\n"
-            "the feelings of others."),
+            "It is calm and watches people from afar.\n"
+            "It weaves its long hair into delicate\n"
+            "shapes and senses others' feelings."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -3402,9 +3347,8 @@
         .weight = 66,
         .description = COMPOUND_STRING(
             "It is a curious puppy that sniffs every\n"
-            "corner it passes. It follows interesting\n"
-            "smells for hours and always finds what\n"
-            "was lost."),
+            "corner it passes. It follows smells for\n"
+            "hours and always finds what was lost."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -3456,9 +3400,8 @@
         .weight = 355,
         .description = COMPOUND_STRING(
             "It solves any mystery with its sharp\n"
-            "nose and its magnifying glass. It never\n"
-            "gives up on a case until the culprit has\n"
-            "been found."),
+            "nose and magnifying glass. It never\n"
+            "drops a case until the culprit is found."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -3506,10 +3449,9 @@
         .height = 14,
         .weight = 220,
         .description = COMPOUND_STRING(
-            "It hides under a cloak that looks just\n"
-            "like a snowdrift. Travellers who step\n"
-            "too close are frozen by a blast of cold\n"
-            "from its floating hand."),
+            "It hides under a cloak that looks like a\n"
+            "snowdrift. Travelers who step too close\n"
+            "are frozen by its floating hand."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -3559,9 +3501,8 @@
         .weight = 20,
         .description = COMPOUND_STRING(
             "It clings to other Pokémon with its six\n"
-            "thin legs. It is harmless on its own,\n"
-            "but large groups of them can make a\n"
-            "whole town feel feverish."),
+            "thin legs. It is harmless alone, but a\n"
+            "swarm can make a town feverish."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -3611,10 +3552,9 @@
         .height = 8,
         .weight = 220,
         .description = COMPOUND_STRING(
-            "It is calm and composed and floats\n"
-            "gently on its ribbon-like legs. Its\n"
-            "crystal body shines in the sun, and\n"
-            "those who touch it catch a fever."),
+            "It floats calmly on its ribbon-like legs.\n"
+            "Its crystal body shines in the sun, and\n"
+            "its touch gives a fever."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -3664,8 +3604,7 @@
         .description = COMPOUND_STRING(
             "It lies still in desert sand for days\n"
             "with only the stones on its back\n"
-            "showing. The stalks on its back sense\n"
-            "the footsteps of prey."),
+            "showing. Its stalks sense footsteps."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -3715,10 +3654,9 @@
         .height = 29,
         .weight = 6800,
         .description = COMPOUND_STRING(
-            "A stone warrior whose rock slabs are\n"
-            "held together by psychic power. It\n"
-            "guards lost ruins, and its painted smile\n"
-            "hides great sorrow."),
+            "A stone warrior whose slabs are held\n"
+            "together by psychic power. Its painted\n"
+            "smile hides great sorrow."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -3767,9 +3705,8 @@
         .weight = 120,
         .description = COMPOUND_STRING(
             "Flames roar out of the back of its shell\n"
-            "when it gets excited. It loves speed and\n"
-            "races anything that moves, even when it\n"
-            "cannot win."),
+            "when it gets excited. It loves speed\n"
+            "and races anything that moves."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -3818,10 +3755,9 @@
         .height = 3,
         .weight = 35,
         .description = COMPOUND_STRING(
-            "It was trapped in amber for thousands of\n"
-            "years and brought back to life by\n"
-            "science. It still tries to suck sap from\n"
-            "trees with its long nose."),
+            "Trapped in amber for ages, it was\n"
+            "revived by science. It still tries to\n"
+            "suck sap from trees with its long nose."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -3871,9 +3807,8 @@
         .weight = 300,
         .description = COMPOUND_STRING(
             "Its ghostly body took over an ancient\n"
-            "fossil shell. It swims through the sea\n"
-            "at night and its pale head glows faintly\n"
-            "in the dark water."),
+            "fossil shell. It swims the sea at night,\n"
+            "its pale head glowing in the dark water."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -3922,10 +3857,9 @@
         .height = 10,
         .weight = 284,
         .description = COMPOUND_STRING(
-            "It naps most of the day, even surrounded\n"
-            "by flames. The steady fire on its head\n"
-            "keeps it warm and drowsy, but it bursts\n"
-            "into flame if startled."),
+            "It naps most of the day, even\n"
+            "surrounded by flames. The fire on its\n"
+            "head keeps it drowsy."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -3975,9 +3909,8 @@
         .weight = 1050,
         .description = COMPOUND_STRING(
             "It swims through sand and dirt as easily\n"
-            "as through water. It bursts out of the\n"
-            "ground and throws punches with its huge\n"
-            "gloved fists."),
+            "as water. It bursts from the ground\n"
+            "and punches with its huge gloved fists."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -4027,9 +3960,8 @@
         .weight = 300,
         .description = COMPOUND_STRING(
             "Its body is made of volcanic glass. It\n"
-            "guards ancient ruins and sits silently\n"
-            "until intruders come near. Its fangs and\n"
-            "claws can cut steel."),
+            "guards ancient ruins and sits silent\n"
+            "until intruders come near."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -4129,10 +4061,9 @@
         .height = 19,
         .weight = 3160,
         .description = COMPOUND_STRING(
-            "A fire burns in the furnace in its\n"
-            "belly. It stomps so hard that the ground\n"
-            "shakes, and it never draws the sword on\n"
-            "its back without reason."),
+            "A fire burns in the furnace in its belly.\n"
+            "It stomps so hard the ground shakes,\n"
+            "and rarely draws its sword."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -4183,8 +4114,7 @@
         .description = COMPOUND_STRING(
             "It is always angry and swings its round\n"
             "fists at anything nearby. It trains\n"
-            "every day so that it can grow as strong\n"
-            "as its evolutions."),
+            "daily to match its evolutions."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -4234,10 +4164,9 @@
         .height = 16,
         .weight = 950,
         .description = COMPOUND_STRING(
-            "One of its legs is far bigger than the\n"
-            "other. It balances on the thin leg and\n"
-            "lands kicks with the giant one strong\n"
-            "enough to crack boulders."),
+            "One leg is far bigger than the other. It\n"
+            "balances on the thin one and kicks with\n"
+            "the giant one to crack boulders."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -4338,10 +4267,9 @@
         .height = 5,
         .weight = 22,
         .description = COMPOUND_STRING(
-            "It hides its face under a striped hood\n"
-            "and drifts silently through graveyards.\n"
-            "Its three eyes glow red when it spots\n"
-            "someone alone at night."),
+            "It hides under a striped hood and drifts\n"
+            "through graveyards. Its three eyes\n"
+            "glow red when it sees someone alone."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -4391,10 +4319,9 @@
         .height = 12,
         .weight = 100,
         .description = COMPOUND_STRING(
-            "It spreads its cloak like wings and\n"
-            "flies faster than the eye can follow. It\n"
-            "is hard to spot, and those who see it\n"
-            "say it was only a shadow."),
+            "It spreads its cloak like wings and flies\n"
+            "faster than the eye can follow.\n"
+            "Witnesses say they saw only a shadow."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -4442,10 +4369,9 @@
         .height = 21,
         .weight = 784,
         .description = COMPOUND_STRING(
-            "Oraclaw can see glimpses into the\n"
-            "future. It soars through the skies,\n"
-            "striking its prey before they even\n"
-            "realize they've been targeted."),
+            "It can see glimpses of the future. It\n"
+            "soars the skies and strikes prey before\n"
+            "they know they are targeted."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -4493,10 +4419,9 @@
         .height = 4,
         .weight = 48,
         .description = COMPOUND_STRING(
-            "It wears a hat of foil to hold in its\n"
-            "immense psychic powers. If the hat comes\n"
-            "off, its third eye opens and its powers\n"
-            "run out of control."),
+            "It wears a foil hat to hold in its\n"
+            "psychic power. If the hat comes off, its\n"
+            "third eye opens and runs wild."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -4547,9 +4472,8 @@
         .weight = 433,
         .description = COMPOUND_STRING(
             "It floats in deep meditation on one leg,\n"
-            "with its powers fully under control. Its\n"
-            "foil body glows and psychic winds swirl\n"
-            "around it."),
+            "its powers under control. Its foil body\n"
+            "glows amid psychic winds."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -4598,9 +4522,8 @@
         .weight = 78,
         .description = COMPOUND_STRING(
             "It is a curious bird that plays with any\n"
-            "VR headset it finds. It is said to be\n"
-            "always searching for new digital\n"
-            "experiences."),
+            "VR headset it finds. It is always\n"
+            "searching for new digital experiences."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -4652,8 +4575,7 @@
         .description = COMPOUND_STRING(
             "Its wings generate powerful electric\n"
             "currents. It soars through the skies,\n"
-            "giving off bolts of electricity from the\n"
-            "tips of its feathers."),
+            "giving off bolts from its feather tips."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -4702,9 +4624,8 @@
         .weight = 125,
         .description = COMPOUND_STRING(
             "It keeps its single eye open at all\n"
-            "times. Its wide grin shows its\n"
-            "curiosity, and it explores everything\n"
-            "around it with its long arms."),
+            "times. Its wide grin shows its curiosity,\n"
+            "and it explores with its long arms."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -4754,10 +4675,9 @@
         .height = 16,
         .weight = 580,
         .description = COMPOUND_STRING(
-            "It moves through tight spaces with its\n"
+            "It slips through tight spaces with its\n"
             "long arms and pops up where it should\n"
-            "not be. Its grin grows wider each time\n"
-            "it fools someone."),
+            "not be. Its grin widens as it fools you."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -4806,9 +4726,8 @@
         .weight = 380,
         .description = COMPOUND_STRING(
             "It appears when the leaves start to\n"
-            "turn. It wraps itself in a cape of maple\n"
-            "leaves and fights off anyone who tries\n"
-            "to stop autumn."),
+            "turn. It wears a maple-leaf cape and\n"
+            "fights anyone who tries to stop autumn."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -4857,10 +4776,9 @@
         .height = 19,
         .weight = 1050,
         .description = COMPOUND_STRING(
-            "Bugmight fights for smiles and justice.\n"
-            "It flares its wings like a cape to\n"
-            "inspire its allies and crush evil with\n"
-            "overwhelming might."),
+            "It fights for smiles and justice. It\n"
+            "flares its wings like a cape to inspire\n"
+            "allies and crush evil with great might."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -4910,9 +4828,8 @@
         .weight = 194,
         .description = COMPOUND_STRING(
             "It is always grinning and chomps on hard\n"
-            "things to sharpen its teeth. The chain\n"
-            "around its neck is said to keep its\n"
-            "fiery temper in check."),
+            "things to sharpen its teeth. A chain on\n"
+            "its neck keeps its temper in check."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -4963,9 +4880,8 @@
         .weight = 1241,
         .description = COMPOUND_STRING(
             "It broke free of its chains when it\n"
-            "evolved. Its jaws can crush boulders,\n"
-            "and it breathes fire hot enough to melt\n"
-            "iron."),
+            "evolved. Its jaws crush boulders, and\n"
+            "its fire is hot enough to melt iron."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -5014,9 +4930,8 @@
         .weight = 52,
         .description = COMPOUND_STRING(
             "It hides under fallen leaves and waits\n"
-            "for prey. It can fly only short hops,\n"
-            "but the sting of its tail can paralyse a\n"
-            "much bigger Pokémon."),
+            "for prey. It only hops short distances,\n"
+            "but its sting can paralyze big Pokémon."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -5067,9 +4982,8 @@
         .weight = 1574,
         .description = COMPOUND_STRING(
             "It hunts from the air on four clear\n"
-            "wings. It grabs prey with its claws,\n"
-            "bites with its snake-like fangs and\n"
-            "finishes them with its sting."),
+            "wings. It grabs prey with claws, bites\n"
+            "with fangs and finishes with a sting."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -5117,10 +5031,9 @@
         .height = 4,
         .weight = 72,
         .description = COMPOUND_STRING(
-            "It wears a ring of water around its neck\n"
-            "to stay afloat. It loves to play in the\n"
-            "waves and steers with the fin at the end\n"
-            "of its tail."),
+            "It wears a ring of water around its\n"
+            "neck to stay afloat. It loves to play in\n"
+            "the waves and steers with its tail fin."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -5170,10 +5083,9 @@
         .height = 11,
         .weight = 333,
         .description = COMPOUND_STRING(
-            "It rides the waves with the big water\n"
-            "fin on its back. It is so fast that it\n"
-            "can run along tunnels and rivers without\n"
-            "ever slowing down."),
+            "It rides the waves with the water fin on\n"
+            "its back. It is so fast it can run along\n"
+            "tunnels and rivers without slowing."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -5221,10 +5133,9 @@
         .height = 19,
         .weight = 442,
         .description = COMPOUND_STRING(
-            "It is seen in quiet places at night,\n"
-            "holding a strange orb. It is said that\n"
-            "if it shows you its grin, it will follow\n"
-            "you forever."),
+            "It appears in quiet places at night,\n"
+            "holding a strange orb. If it shows you\n"
+            "its grin, it is said to follow you."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -5325,10 +5236,9 @@
         .height = 17,
         .weight = 520,
         .description = COMPOUND_STRING(
-            "It fights with the precision of a fencer\n"
-            "and the power of ice. It hardens its\n"
-            "blade in an instant, and every move it\n"
-            "makes is calculated."),
+            "It fights with a fencer's precision and\n"
+            "the power of ice. It hardens its blade\n"
+            "in an instant."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -5376,10 +5286,9 @@
         .height = 3,
         .weight = 3,
         .description = COMPOUND_STRING(
-            "It is a quiet bird with a small halo\n"
-            "floating above its head. It is said to\n"
-            "watch over travellers and lead lost ones\n"
-            "back home."),
+            "It is a quiet bird with a small halo above\n"
+            "its head. It is said to watch over\n"
+            "travelers and lead them home."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -5429,9 +5338,8 @@
         .weight = 48,
         .description = COMPOUND_STRING(
             "It opens small rifts in space to peek\n"
-            "into far-off places. Its face shows\n"
-            "simple expressions, but no one knows\n"
-            "what it sees on the other side."),
+            "into far-off places. No one knows what\n"
+            "it sees on the other side."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -5483,8 +5391,7 @@
         .description = COMPOUND_STRING(
             "It sends three of itself through its\n"
             "rift to watch, record and share what\n"
-            "they see. It drifts silently, and its\n"
-            "rift pulses with distant light."),
+            "they see. The rift pulses with light."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -5534,8 +5441,7 @@
         .description = COMPOUND_STRING(
             "A flame burns inside its glass head. It\n"
             "bounces around on its spring body, and\n"
-            "its sparks are bright enough to light up\n"
-            "a whole room."),
+            "its sparks can light up a whole room."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -5586,8 +5492,7 @@
         .description = COMPOUND_STRING(
             "It bobs in shallow water like a toy. Its\n"
             "glowing lure draws curious children and\n"
-            "prey out into deeper water, where it\n"
-            "shows its true nature."),
+            "prey into deeper water."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -5640,8 +5545,7 @@
         .description = COMPOUND_STRING(
             "It cannot breathe underwater, so it\n"
             "floats on the surface. It lures prey\n"
-            "close with the smiling face on its\n"
-            "stalk, then grabs them with its hands."),
+            "with the smiling face on its stalk."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -5690,10 +5594,9 @@
         .height = 72,
         .weight = 19800,
         .description = COMPOUND_STRING(
-            "It rules the deep sea. It makes glowing\n"
-            "currents that look like rescue signals\n"
-            "and drags those who follow them down\n"
-            "into the abyss."),
+            "It rules the deep sea. Its glowing\n"
+            "currents look like rescue signals and\n"
+            "drag followers into the abyss."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -5741,10 +5644,9 @@
         .height = 6,
         .weight = 101,
         .description = COMPOUND_STRING(
-            "It dances in gardens on spring mornings.\n"
-            "The rosebud on its chest opens only for\n"
-            "people it trusts, and its scent makes\n"
-            "others smile."),
+            "It dances in gardens on spring\n"
+            "mornings. The rosebud on its chest\n"
+            "opens only for people it trusts."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -5795,9 +5697,8 @@
         .weight = 460,
         .description = COMPOUND_STRING(
             "It protects its trainer with its life.\n"
-            "When it spreads its petal gown, a sweet\n"
-            "scent fills the air and calms even the\n"
-            "angriest foes."),
+            "Its spread petal gown fills the air with\n"
+            "a scent that calms even angry foes."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -5846,9 +5747,8 @@
         .weight = 350,
         .description = COMPOUND_STRING(
             "It balances a spiral shell on its head\n"
-            "and never lets it fall. It slides across\n"
-            "ice on its belly and rams snow with its\n"
-            "shell to dig dens."),
+            "and never lets it fall. It slides on its\n"
+            "belly and rams snow to dig dens."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -5900,9 +5800,8 @@
         .weight = 1800,
         .description = COMPOUND_STRING(
             "It burrows through frozen tundra and\n"
-            "rocky ground with its drill horn. It\n"
-            "bursts out from under the ice or sand to\n"
-            "ambush its prey."),
+            "rock with its drill horn. It bursts out\n"
+            "from under ice or sand to ambush prey."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -5954,8 +5853,7 @@
         .description = COMPOUND_STRING(
             "Its huge drill horn can bore through\n"
             "glaciers. It digs tunnels under the ice\n"
-            "and rests on frozen shores, where its\n"
-            "weight cracks the ice."),
+            "and rests on frozen shores."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -6003,10 +5901,9 @@
         .height = 8,
         .weight = 243,
         .description = COMPOUND_STRING(
-            "Its bright frill warns others of the\n"
-            "poison it carries. It lurks in marshes\n"
-            "and uses the toxins in its skin to keep\n"
-            "predators away."),
+            "Its bright frill warns others of its\n"
+            "poison. It lurks in marshes and uses its\n"
+            "skin toxins to keep predators away."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -6056,10 +5953,9 @@
         .height = 14,
         .weight = 568,
         .description = COMPOUND_STRING(
-            "Its frill is now larger and brighter,\n"
-            "and its skin makes a stronger poison. It\n"
-            "frightens rivals by raising itself up to\n"
-            "its full height."),
+            "Its frill is larger and brighter, and its\n"
+            "skin makes a stronger poison. It scares\n"
+            "rivals by rising to full height."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -6110,9 +6006,8 @@
         .weight = 876,
         .description = COMPOUND_STRING(
             "It rules its land with a frill that\n"
-            "releases a paralysing mist. Its poison\n"
-            "grows stronger with age, and a brief\n"
-            "breath of it causes visions."),
+            "releases a paralyzing mist. Its poison\n"
+            "grows stronger with age."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -6157,11 +6052,13 @@
         .speciesName = _("Paradoxia"),
         .cryId = CRY_NONE,
         .natDexNum = NATIONAL_DEX_PARADOXIA,
-        .categoryName = _("Unknown"),
+        .categoryName = _("Dream"),
         .height = 0,
         .weight = 0,
         .description = COMPOUND_STRING(
-            "This Pokemon has no Pokedex entry yet."),
+            "It controls both bad dreams and good\n"
+            "ones. Anyone it chooses can be put into\n"
+            "an eternal slumber."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -6211,8 +6108,7 @@
         .description = COMPOUND_STRING(
             "Its body is a tough alloy around a\n"
             "crystal core. It lives near mineral\n"
-            "deposits and collects rare crystals to\n"
-            "make itself stronger."),
+            "deposits and collects rare crystals."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -6261,10 +6157,9 @@
         .height = 12,
         .weight = 40,
         .description = COMPOUND_STRING(
-            "A drifting mass of spirit flames, said\n"
-            "to be the soul of an ancient dragon. Its\n"
-            "eerie fire burns away memories instead\n"
-            "of matter."),
+            "A drifting mass of spirit flames, said to\n"
+            "be the soul of an ancient dragon. Its\n"
+            "fire burns away memories, not matter."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -6315,9 +6210,8 @@
         .weight = 1500,
         .description = COMPOUND_STRING(
             "Its spirit flames have hardened into\n"
-            "jagged armour. It stalks ruined castles\n"
-            "on all fours, leaving trails of burning\n"
-            "shadows behind it."),
+            "jagged armor. It stalks ruined castles\n"
+            "on all fours, trailing burning shadows."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -6367,9 +6261,8 @@
         .weight = 124,
         .description = COMPOUND_STRING(
             "Its body is made of a strange liquid. It\n"
-            "appears where strong feelings linger and\n"
-            "soaks them up into its floating drops of\n"
-            "water."),
+            "appears where strong feelings linger\n"
+            "and soaks them into its water drops."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -6419,9 +6312,8 @@
         .weight = 41,
         .description = COMPOUND_STRING(
             "It hangs upside down in dark caves and\n"
-            "purrs in its sleep. At night it flies\n"
-            "out to hunt, and its yellow eyes shine\n"
-            "in the dark."),
+            "purrs in its sleep. At night it flies out\n"
+            "to hunt, yellow eyes shining."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -6471,10 +6363,9 @@
         .height = 11,
         .weight = 319,
         .description = COMPOUND_STRING(
-            "It swoops down on prey from above with\n"
-            "its huge mouth wide open. It drains\n"
-            "their energy and leaves them too weak to\n"
-            "fly away."),
+            "It swoops down on prey with its huge\n"
+            "mouth wide open. It drains their energy\n"
+            "and leaves them too weak to fly away."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -6524,8 +6415,7 @@
         .description = COMPOUND_STRING(
             "Its steel scales are still soft. It\n"
             "bites on metal to harden them and\n"
-            "sharpens its claws on rocks until they\n"
-            "shine."),
+            "sharpens its claws on rocks until they\n"),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -6576,10 +6466,9 @@
         .height = 17,
         .weight = 830,
         .description = COMPOUND_STRING(
-            "Its armour is harder than any metal made\n"
-            "by people. With one beat of its blade-\n"
-            "edged wings it can slice through a steel\n"
-            "tower."),
+            "Its armor is harder than any metal made\n"
+            "by people. One beat of its bladed wings\n"
+            "can slice through a steel tower."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -6629,8 +6518,7 @@
         .description = COMPOUND_STRING(
             "It was the top predator of its time. It\n"
             "runs on six legs and spreads its rainbow\n"
-            "wings to glide down on its prey from\n"
-            "cliffs."),
+            "wings to glide down on prey from cliffs."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -6679,9 +6567,8 @@
         .weight = 767,
         .description = COMPOUND_STRING(
             "It looks like an ordinary rock until it\n"
-            "gets up and walks away. Toxic moss grows\n"
-            "in the cracks of its body and poisons\n"
-            "anyone who touches it."),
+            "stands up and walks away. Toxic moss in\n"
+            "its cracks poisons what it touches."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -6733,8 +6620,7 @@
         .description = COMPOUND_STRING(
             "It stands still on hilltops for years\n"
             "like an old statue. When disturbed, it\n"
-            "swings its heavy stone arms and spreads\n"
-            "poisonous dust."),
+            "swings stone arms and spreads poison."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -6783,9 +6669,8 @@
         .weight = 420,
         .description = COMPOUND_STRING(
             "It floats around forests with a worried\n"
-            "look. Breathing in the spores from its\n"
-            "cap causes strange visions and fits of\n"
-            "laughter."),
+            "look. Breathing the spores from its cap\n"
+            "causes visions and fits of laughter."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -6834,9 +6719,8 @@
         .weight = 580,
         .description = COMPOUND_STRING(
             "It floats in a cloud of its own spores.\n"
-            "Its psychic waves make those around it\n"
-            "dizzy, and they wander in circles for\n"
-            "hours."),
+            "Its psychic waves make those nearby\n"
+            "dizzy, so they wander in circles."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -6886,8 +6770,7 @@
         .description = COMPOUND_STRING(
             "It is too fat to fly well and bumps into\n"
             "walls all day. It eats anything left\n"
-            "lying around and is always grinning with\n"
-            "its mouth open."),
+            "lying around, grinning widely."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -6938,8 +6821,7 @@
         .description = COMPOUND_STRING(
             "It is too lazy to move and lies on its\n"
             "back all day. Leaves sprout from its\n"
-            "body, and it is often mistaken for a\n"
-            "turnip in the field."),
+            "body, and it is mistaken for a turnip."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -6990,10 +6872,9 @@
         .height = 11,
         .weight = 260,
         .description = COMPOUND_STRING(
-            "It is very old and walks with a cane\n"
-            "made from a twig. It slowly flies from\n"
-            "flower to flower and tells young flies\n"
-            "about the old days."),
+            "It is very old and walks with a twig for\n"
+            "a cane. It flies slowly between flowers,\n"
+            "telling young flies of the old days."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -7041,10 +6922,9 @@
         .height = 4,
         .weight = 101,
         .description = COMPOUND_STRING(
-            "It races through city streets at top\n"
-            "speed with a flag waving from its tail.\n"
-            "It steals food from shops and is gone\n"
-            "before anyone notices."),
+            "It races through city streets with a\n"
+            "flag waving from its tail. It steals food\n"
+            "from shops and is gone in a flash."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -7094,10 +6974,9 @@
         .height = 11,
         .weight = 375,
         .description = COMPOUND_STRING(
-            "It runs so fast that it can outrun cars.\n"
-            "It waves the flag on its tail at the\n"
-            "finish line and laughs at those it left\n"
-            "behind."),
+            "It runs so fast it can outrun cars. It\n"
+            "waves the flag on its tail at the finish\n"
+            "line and laughs at those left behind."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -7146,10 +7025,9 @@
         .height = 3,
         .weight = 3,
         .description = COMPOUND_STRING(
-            "A strange plasma Pokémon that floats\n"
-            "inside a cloud of red energy. It grins\n"
-            "at people and slips into electronic\n"
-            "devices to cause trouble."),
+            "A strange plasma Pokémon that floats in\n"
+            "a cloud of red energy. It grins at\n"
+            "people and slips into devices."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -7249,10 +7127,9 @@
         .height = 14,
         .weight = 519,
         .description = COMPOUND_STRING(
-            "The back half of this turtle's shell has turned\n"
-            "into a poisonous, floating gas. It drifts\n"
-            "slowly through the sea and poisons fish\n"
-            "that swim too close."),
+            "The back half of its shell has turned\n"
+            "into floating poison gas. It drifts\n"
+            "through the sea and poisons fish."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -7300,10 +7177,9 @@
         .height = 14,
         .weight = 519,
         .description = COMPOUND_STRING(
-            "It wanders through old swamps on its\n"
+            "It wanders through old swamps on\n"
             "strong legs. A poisonous purple mist\n"
-            "seeps from its shell and makes plants\n"
-            "wither where it walks."),
+            "seeps from its shell and withers plants."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -7447,9 +7323,8 @@
         .weight = 1800,
         .description = COMPOUND_STRING(
             "It guards the waters off Kristiansand.\n"
-            "Its glowing fins guide lost sailors\n"
-            "home. Beneath its jaws, tiny limbs grasp\n"
-            "prey and a ghastly horror is unveiled.\n"),
+            "Its glowing fins guide lost sailors home\n"
+            "in fine weather."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -7497,10 +7372,9 @@
         .height = 8,
         .weight = 400,
         .description = COMPOUND_STRING(
-            "Santrock stores the sun's warmth in the stones covering its shoulders.\n"
-            "These stones keep it warm long after sunset.\n"
-            "The flame on its tail flickers brightly when it gets excited.\n"
-            "Still learning to control its fire, it sometimes sneezes out tiny embers."),
+            "It stores the sun's warmth in the\n"
+            "stones on its shoulders. Its tail flame\n"
+            "flickers when it is excited."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -7549,10 +7423,9 @@
         .height = 15,
         .weight = 1000,
         .description = COMPOUND_STRING(
-            "Heat builds deep within Cindreon's\n"
-            "stone-armored shoulders. When\n"
-            "threatened, it rises onto its hind legs\n"
-            "and releases twin streams of flame from\n"),
+            "When threatened, it rises on its hind\n"
+            "legs and shoots twin streams of flame\n"
+            "from the kilns in its stone shoulders."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -7597,14 +7470,13 @@
         .speciesName = _("Custodix"),
         .cryId = CRY_NONE,
         .natDexNum = NATIONAL_DEX_CUSTODIX,
-        .categoryName = _("Solar lion e"),
+        .categoryName = _("Solar Lion"),
         .height = 22,
         .weight = 1000,
         .description = COMPOUND_STRING(
-            "Custodix guards the sunny shores of Kristiansand.\n"
-            "Its celestial forehead symbol draws in sunlight and drives away storm clouds.\n"
-            "Though fur conceals its eyes, it senses movement through warmth and vibrations in stone.\n"
-            "Despite its divine stature, it is notoriously weak to pop-up religions and sand."),
+            "It guards the sunny shores of\n"
+            "Kristiansand. The sun mark on its\n"
+            "forehead draws in sunlight."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -7647,11 +7519,13 @@
         .speciesName = _("Primal Gem"),
         .cryId = CRY_NONE,
         .natDexNum = NATIONAL_DEX_PRIMAL_GEM,
-        .categoryName = _("Unknown"),
+        .categoryName = _("Gem"),
         .height = 0,
         .weight = 0,
         .description = COMPOUND_STRING(
-            "This Pokemon has no Pokedex entry yet."),
+            "Its body is made of gemstones. Six\n"
+            "ancient minerals are said to meet in its\n"
+            "iridescent horn and bend reality."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -7699,10 +7573,9 @@
         .height = 7,
         .weight = 40,
         .description = COMPOUND_STRING(
-            "It is said to be a future form of a\n"
-            "plant Pokémon. Wires twist all over its\n"
-            "body, and it plugs its hands into\n"
-            "outlets to feed on power."),
+            "It is said to be a future form of a plant\n"
+            "Pokémon. Wires twist all over it, and it\n"
+            "plugs its hands into outlets to feed."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -7750,10 +7623,9 @@
         .height = 13,
         .weight = 500,
         .description = COMPOUND_STRING(
-            "Legends tell of Wild Claws roaming\n"
-            "frozen wastelands alongside ancient\n"
-            "tribes of warriors. The flames burning\n"
-            "atop its head never go out. Its enormous\n"),
+            "Flames atop its head never go out. Its\n"
+            "claws of never-melting ice cause burning\n"
+            "frostbite."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -7804,9 +7676,8 @@
         .weight = 403,
         .description = COMPOUND_STRING(
             "It wanders lonely mountain peaks. The\n"
-            "orb at the tip of its tail holds great\n"
-            "psychic power, and it can bend the space\n"
-            "around it."),
+            "orb on its tail holds great psychic\n"
+            "power and can bend space."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -7857,9 +7728,8 @@
         .weight = 505,
         .description = COMPOUND_STRING(
             "An engine burns inside its body. It runs\n"
-            "on its long legs at great speed and\n"
-            "sparks fly from the glowing pipes along\n"
-            "its back."),
+            "at great speed on long legs, and sparks\n"
+            "fly from the glowing pipes on its back."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -7907,10 +7777,9 @@
         .height = 17,
         .weight = 661,
         .description = COMPOUND_STRING(
-            "It walks on the surface of the sea. With\n"
-            "a swing of its many tails it raises\n"
-            "great waves, and its icy breath turns\n"
-            "them to frost."),
+            "It walks on the sea's surface. A swing\n"
+            "of its many tails raises great waves,\n"
+            "and its icy breath frosts them."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -8012,8 +7881,7 @@
         .description = COMPOUND_STRING(
             "It sneaks up silently behind people. If\n"
             "it gets too close it starts to hiss, so\n"
-            "step away quickly when you hear the\n"
-            "sound."),
+            "step away quickly when you hear it."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -8061,10 +7929,9 @@
         .height = 25,
         .weight = 5679,
         .description = COMPOUND_STRING(
-            "It protects villages and the people\n"
-            "living there. Vines grow on its iron\n"
-            "body, and it gently gives flowers to\n"
-            "children it trusts."),
+            "It protects villages and the people in\n"
+            "them. Vines grow on its iron body, and it\n"
+            "gives flowers to trusted children."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -8108,14 +7975,13 @@
         .speciesName = _("Bergflabb"),
         .cryId = CRY_NONE,
         .natDexNum = NATIONAL_DEX_BERGFLABB,
-        .categoryName = _("Fjellfisk"),
+        .categoryName = _("Mount Fish"),
         .height = 990,
         .weight = 99990,
         .description = COMPOUND_STRING(
-            "Bergflabbser is a rare Pokémon that\n"
-            "dwells in the fjords of Bergen. The\n"
-            "seven mountains on its back form a\n"
-            "living ecosystem, and the Ulriken pillar\n"),
+            "A rare Pokémon of the Bergen fjords.\n"
+            "The seven mountains on its back form a\n"
+            "living ecosystem."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -8165,9 +8031,8 @@
         .weight = 964,
         .description = COMPOUND_STRING(
             "It is said to have fallen from the\n"
-            "heavens. It dwells in shadowy places and\n"
-            "is still guided by the faint halo\n"
-            "floating above its head."),
+            "heavens. It dwells in shadows, still\n"
+            "guided by the faint halo above its head."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -8217,9 +8082,8 @@
         .weight = 280,
         .description = COMPOUND_STRING(
             "Its brain floats inside a glass dome on\n"
-            "its head. It reads the thoughts of its\n"
-            "prey and wraps them in its long striped\n"
-            "body."),
+            "its head. It reads the thoughts of prey\n"
+            "and wraps them in its striped body."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -8269,8 +8133,7 @@
         .description = COMPOUND_STRING(
             "The eyes in its palms see the thoughts\n"
             "of others. It never sleeps, and those\n"
-            "who meet its gaze in the dark feel as if\n"
-            "they are being watched."),
+            "who meet its gaze feel watched."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -8320,10 +8183,9 @@
         .height = 17,
         .weight = 750,
         .description = COMPOUND_STRING(
-            "It trains its body every day and fights\n"
-            "with fast, crackling punches. It pulls a\n"
-            "fierce pose before each fight to scare\n"
-            "its foe."),
+            "It trains every day and fights with\n"
+            "fast, crackling punches. It strikes a\n"
+            "fierce pose before each fight."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -8425,9 +8287,8 @@
         .weight = 666,
         .description = COMPOUND_STRING(
             "It has two screens, and its face moves\n"
-            "between them. It walks around on its\n"
-            "little legs looking for someone to play\n"
-            "games with."),
+            "between them. It walks on little legs,\n"
+            "looking for someone to play games with."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,

@@ -31,7 +31,7 @@
         "Grass"
       ],
       "category": "Sprout",
-      "description": "LEAFING hides among fallen leaves to\nnap in the sun. The leaf on its head\nhardens a little each time it battles,\nuntil the edge shines like metal.\n",
+      "description": "It hides in fallen leaves to nap in the\nsun. The leaf on its head hardens with\neach battle until it shines like metal.\n",
       "height_m": 1,
       "weight_kg": 10,
       "body_color": "green",
@@ -269,7 +269,7 @@
         "Grass"
       ],
       "category": "Leaf Armor",
-      "description": "The leaves on its back harden like\nplates when it is threatened. It swings\nthe steel blade on its tail to cut paths\nthrough tall grass.\n",
+      "description": "The leaves on its back harden like\nplates when it is threatened. Its steel\ntail blade clears paths through grass.\n",
       "height_m": 1.4,
       "weight_kg": 70,
       "body_color": "green",
@@ -548,7 +548,7 @@
         "Steel"
       ],
       "category": "Axe Tail",
-      "description": "One swing of the great axe on its tail\ncan fell an old tree. Its leaf scales\nare as hard as steel, yet it lies still\nfor hours to soak up sunlight.\n",
+      "description": "One swing of the axe on its tail can fell\nan old tree. Its leaf scales are hard as\nsteel, yet it lies still in the sun.\n",
       "height_m": 2.1,
       "weight_kg": 300,
       "body_color": "green",
@@ -883,7 +883,7 @@
         "Water"
       ],
       "category": "Platypus",
-      "description": "It paddles with its flat tail and digs\nin riverbanks with its webbed claws. Its\nbill senses the tiny sparks given off by\nprey in mud.\n",
+      "description": "It paddles with its flat tail and digs\nriverbanks with webbed claws. Its bill\nsenses the tiny sparks of prey in mud.\n",
       "height_m": 0.4,
       "weight_kg": 6.5,
       "body_color": "blue",
@@ -1127,7 +1127,7 @@
         "Dark"
       ],
       "category": "Bandit",
-      "description": "The black mask on its face hides its\neyes from prey. It sneaks through rivers\nat night and snatches food with its\nsharp claws before anyone notices.\n",
+      "description": "The black mask on its face hides its\neyes from prey. It sneaks through\nrivers at night and snatches food.\n",
       "height_m": 0.9,
       "weight_kg": 24.5,
       "body_color": "blue",
@@ -1414,7 +1414,7 @@
         "Dark"
       ],
       "category": "Warrior",
-      "description": "It fights with its fists and with the\nvenomous spurs on its heels. It guards\nits river fiercely and slaps the water\nwith its tail to warn off rivals.\n",
+      "description": "It fights with its fists and the\nvenomous spurs on its heels. It guards\nits river fiercely.\n",
       "height_m": 1.6,
       "weight_kg": 55,
       "body_color": "blue",
@@ -1537,10 +1537,6 @@
           {
             "level": 13,
             "move": "Aqua Jet"
-          },
-          {
-            "level": 14,
-            "move": "Aqua Cutter"
           },
           {
             "level": 15,
@@ -1776,7 +1772,7 @@
         "Fire"
       ],
       "category": "Flame Bat",
-      "description": "Its ears and tail burn with intense\nflame, which it uses to find its way in\nthe dark. It stretches its long arms to\nglide and shoots sparks at its foes.\n",
+      "description": "Its ears and tail burn with a flame that\nlights its way in the dark. It glides on\nlong arms and shoots sparks.\n",
       "height_m": 0.8,
       "weight_kg": 12.5,
       "body_color": "red",
@@ -2033,7 +2029,7 @@
         "Flying"
       ],
       "category": "Flame Bat",
-      "description": "It hangs from cave ceilings during the\nday. When it takes flight, small embers\ndrift around its body and light up the\ntunnels like candles.\n",
+      "description": "It hangs from cave ceilings by day. When\nit flies, small embers drift around it\nand light up tunnels like candles.\n",
       "height_m": 1.1,
       "weight_kg": 24,
       "body_color": "red",
@@ -2314,7 +2310,7 @@
         "Flying"
       ],
       "category": "Blaze King",
-      "description": "It rules the skies over volcanoes. A\nsingle beat of its fiery wings sends a\nwave of heat across the land that dries\nrivers to dust.\n",
+      "description": "It rules the skies over volcanoes. A\nsingle beat of its fiery wings sends a\nwave of heat that dries rivers to dust.\n",
       "height_m": 1.8,
       "weight_kg": 75,
       "body_color": "red",
@@ -2641,7 +2637,7 @@
         "Flying"
       ],
       "category": "Smiley Bird",
-      "description": "Erobi is a cheerful regional bird Pokémon known for the bright yellow feathers covering its face. The black smiley markings on its face look as if they were drawn on with a marker, and they help it appear friendly to both people and Pokémon. Even when startled, Erobi keeps its painted smile, making it difficult to tell what it is really thinking.",
+      "description": "A cheerful bird with bright yellow\nfeathers on its face. Its black smiley\nmarkings look drawn on with a marker.\n",
       "height_m": 0.4,
       "weight_kg": 1.9,
       "body_color": "white",
@@ -2899,7 +2895,7 @@
         "Flying"
       ],
       "category": "Sunface",
-      "description": "The sunflower feathers around its face\ngather sunlight. Its smile calms smaller\nPokémon, and it leads flocks of Erobi\nacross breezy plains.\n",
+      "description": "The sunflower feathers around its face\ngather sunlight. Its smile calms smaller\nPokémon, and it leads flocks of Erobi.\n",
       "height_m": 0.8,
       "weight_kg": 11.6,
       "body_color": "white",
@@ -3165,8 +3161,8 @@
         "Normal",
         "Flying"
       ],
-      "category": "Skyemoji Bird",
-      "description": "Smeatherace rides high winds with silent grace, using the emoji-like marking on its chest to signal its flock from afar. When it drops what it carries, its body becomes startlingly light, letting it burst through the sky with incredible speed.",
+      "category": "Emoji Bird",
+      "description": "It rides high winds with silent grace and\nsignals its flock with the emoji-like\nmark on its chest.\n",
       "height_m": 1.7,
       "weight_kg": 28.4,
       "body_color": "white",
@@ -3444,7 +3440,7 @@
         "Flying"
       ],
       "category": "Gaze",
-      "description": "Bolthook waits in eerie stillness until prey comes into view. It then spreads its great wings to blot out the sun and strikes with its enormous beak in a single, thunderous blow. The echo of its beak can be heard for miles.",
+      "description": "It waits in eerie stillness for prey.\nThen it spreads its great wings and\nstrikes with a thunderous beak blow.\n",
       "height_m": 2,
       "weight_kg": 86,
       "body_color": "black",
@@ -3713,7 +3709,7 @@
         "Bug"
       ],
       "category": "Web",
-      "description": "It lives in the middle of its own web\nand never leaves it. It carries the web\non its long legs and spreads it wide to\ncatch drifting seeds and bugs.\n",
+      "description": "It lives in the middle of its own web. It\ncarries the web on its long legs and\nspreads it to catch drifting bugs.\n",
       "height_m": 0.4,
       "weight_kg": 4.3,
       "body_color": "gray",
@@ -3949,7 +3945,7 @@
         "Grass"
       ],
       "category": "Web Bloom",
-      "description": "It plants itself in gardens and lights\nthe colourful bulbs around its crown at\nnight. Bugs drawn to the light are\ncaught in the web on its face.\n",
+      "description": "It stands in gardens and lights the\ncolorful bulbs on its crown at night.\nBugs drawn in get stuck in its web.\n",
       "height_m": 0.5,
       "weight_kg": 7.3,
       "body_color": "white",
@@ -4234,7 +4230,7 @@
         "Grass"
       ],
       "category": "Flower Web",
-      "description": "The huge flower on its back smells sweet\nand looks harmless. Prey that lands on\nthe petals gets stuck in the web at its\ncentre and is never seen again.\n",
+      "description": "The huge flower on its back smells sweet\nand looks harmless. Prey that lands on\nthe petals sticks in the web inside.\n",
       "height_m": 1.5,
       "weight_kg": 85,
       "body_color": "green",
@@ -4311,10 +4307,6 @@
           {
             "level": 13,
             "move": "Stun Spore"
-          },
-          {
-            "level": 15,
-            "move": "Scary Face"
           },
           {
             "level": 15,
@@ -4521,7 +4513,7 @@
         "Grass"
       ],
       "category": "Kiwi",
-      "description": "It pokes its long beak into the soil to\nfind grubs. When it feels shy it hides\nits kiwi face under its leaf feathers\nand stays perfectly still.\n",
+      "description": "It pokes its long beak into soil to find\ngrubs. When shy, it hides its kiwi face\nunder its leaf feathers and freezes.\n",
       "height_m": 0.4,
       "weight_kg": 3.8,
       "body_color": "brown",
@@ -4765,7 +4757,7 @@
         "Flying"
       ],
       "category": "Tropic Bird",
-      "description": "Its long legs let it outrun almost\nanything. It wanders the tropics with\nits leaf crown held high and its long\nneck sways as it runs.\n",
+      "description": "Its long legs let it outrun almost\nanything. It wanders the tropics with\nits leaf crown held high.\n",
       "height_m": 1.9,
       "weight_kg": 62,
       "body_color": "brown",
@@ -5050,7 +5042,7 @@
         "Normal"
       ],
       "category": "Coati",
-      "description": "It is very quick and sneaks into fields\nat night to nibble on farmers' crops. It\nwraps its long, thick tail around itself\nwhen it sleeps.\n",
+      "description": "It is very quick and sneaks into fields\nat night to nibble crops. It wraps its\nlong, thick tail around itself to sleep.\n",
       "height_m": 0.3,
       "weight_kg": 6,
       "body_color": "white",
@@ -5308,7 +5300,7 @@
         "Normal"
       ],
       "category": "Coati",
-      "description": "It plants the berry seeds it has stolen\nto grow its own berries. The more berry\ntrees it grows, the bigger the territory\nit claims.\n",
+      "description": "It plants stolen berry seeds to grow\nits own berries. The more berry trees it\ngrows, the larger its territory.\n",
       "height_m": 1.3,
       "weight_kg": 30,
       "body_color": "blue",
@@ -5596,7 +5588,7 @@
         "Water"
       ],
       "category": "Sea Calf",
-      "description": "It splashes about in shallow water near\nthe shore. Its loud moo carries far\nacross the waves and calls its herd back\ntogether.\n",
+      "description": "It splashes in shallow water near the\nshore. Its loud moo carries far across\nthe waves and calls its herd back.\n",
       "height_m": 0.5,
       "weight_kg": 11.2,
       "body_color": "white",
@@ -5860,7 +5852,7 @@
         "Water"
       ],
       "category": "Sea Cow",
-      "description": "It grazes on seagrass in warm bays and\nswims with its whale-like tail. Sailors\nsay a herd of them in the bay means calm\nweather is coming.\n",
+      "description": "It grazes on seagrass in warm bays and\nswims with its whale-like tail. A herd in\nthe bay means calm weather is coming.\n",
       "height_m": 2.2,
       "weight_kg": 210,
       "body_color": "blue",
@@ -6177,7 +6169,7 @@
         "Fighting"
       ],
       "category": "Ear Slapper",
-      "description": "Its ears are so large they cover its\neyes. It swings them to slap its foes,\nbut since it can barely see, it is quite\nclumsy and often misses.\n",
+      "description": "Its ears are so large they cover its\neyes. It swings them to slap foes, but\nit can barely see and often misses.\n",
       "height_m": 0.5,
       "weight_kg": 6.8,
       "body_color": "brown",
@@ -6765,7 +6757,7 @@
         "Ground"
       ],
       "category": "Imitation",
-      "description": "It pretends to be a dead tree in dry\nfields. The spikes on its body are\npebbles it stuck on itself to look more\nlike a thorny plant.\n",
+      "description": "It pretends to be a dead tree in dry\nfields. Its spikes are pebbles it stuck\non to look like a thorny plant.\n",
       "height_m": 1.2,
       "weight_kg": 67.3,
       "body_color": "yellow",
@@ -7027,8 +7019,8 @@
       "types": [
         "Ice"
       ],
-      "category": "Frost Swagger",
-      "description": "Icy Freeze roams city streets with effortless swagger, chilling the air around him wherever he goes. When threatened, he unleashes a freezing glare and a burst of icy wind that can stop opponents in their tracks.",
+      "category": "Swagger",
+      "description": "It roams city streets with effortless\nswagger, chilling the air. When\nthreatened, it glares and freezes foes.\n",
       "height_m": 0.4,
       "weight_kg": 22,
       "body_color": "blue",
@@ -7265,12 +7257,12 @@
         "Ice"
       ],
       "category": "Ice Rabbit",
-      "description": "Freezrick evolved by gaining more ice mass and perfecting control over its frigid aura. Its hair bangs, made of fine ice crystals, are so cold they conceal even its eyes.",
+      "description": "It evolved by gaining ice mass and\nmastering its frigid aura. Its icy bangs\nare so cold they hide its eyes.\n",
       "height_m": 0.89,
       "weight_kg": 60,
       "body_color": "blue",
       "abilities": {
-        "primary": "Hypeman",
+        "primary": "Hype man",
         "secondary": "Slush Rush",
         "hidden": "Oblivious"
       },
@@ -7795,7 +7787,7 @@
         "Electric"
       ],
       "category": "Light Shell",
-      "description": "Bulbtoise's shell is made of glass, which it fills with its own light. It uses this light to illuminate caves or to blind enemies in battle.",
+      "description": "Its shell is made of glass and filled with\nits own light. It uses the glow to light\nup caves or to blind enemies in battle.\n",
       "height_m": 1.1,
       "weight_kg": 95,
       "body_color": "brown",
@@ -8851,7 +8843,7 @@
         "Flying"
       ],
       "category": "Daydream",
-      "description": "It is often seen floating on soft\nclouds, lost in its own daydreams. It is\nsaid to bring a sense of calm to those\nwho spot it in the sky.\n",
+      "description": "It floats on soft clouds, lost in\ndaydreams. It is said to bring a sense\nof calm to those who spot it in the sky.\n",
       "height_m": 0.6,
       "weight_kg": 7.4,
       "body_color": "white",
@@ -9110,7 +9102,7 @@
         "Flying"
       ],
       "category": "Dreamjester",
-      "description": "It drifts through the skies playing\ntricks on those lost in thought. It is\nsaid to turn worries into dreams with\nits playful melodies.\n",
+      "description": "It drifts through the skies playing\ntricks on dreamers. Its playful melodies\nare said to turn worries into dreams.\n",
       "height_m": 1.1,
       "weight_kg": 18.9,
       "body_color": "white",
@@ -9384,7 +9376,7 @@
         "Ice"
       ],
       "category": "Jackpot",
-      "description": "The ice block on its head spins like a\nslot machine. If it stops on three\nsevens, it is said that great luck comes\nto whoever saw it.\n",
+      "description": "The ice block on its head spins like a\nslot machine. Three sevens are said to\nbring luck to whoever sees them.\n",
       "height_m": 1.2,
       "weight_kg": 65,
       "body_color": "black",
@@ -9637,7 +9629,7 @@
         "Normal"
       ],
       "category": "Rainbow",
-      "description": "It appears after a rain shower. Its body\nshows every colour of the rainbow, and\nit crosses its arms and smiles proudly\nwhen people stare.\n",
+      "description": "It appears after rain. Its body shows\nevery color of the rainbow, and it\nsmiles proudly with crossed arms.\n",
       "height_m": 0.8,
       "weight_kg": 20.4,
       "body_color": "white",
@@ -9867,8 +9859,8 @@
         "Poison",
         "Fairy"
       ],
-      "category": "Nuclear Sludge",
-      "description": "Nukfae is made entirely of toxic nuclear waste. Its sweet appearance can be deceiving — it releases highly poisonous chemicals from its body and tentacles. The rainbow sheen on its sludge is a sign of concentrated radiation. It may look friendly, but it can be lethal if it gets too close.",
+      "category": "Sludge",
+      "description": "It is made entirely of toxic nuclear\nwaste. It looks sweet, but its body and\ntentacles release deadly poison.\n",
       "height_m": 1.2,
       "weight_kg": 32.5,
       "body_color": "green",
@@ -10109,7 +10101,7 @@
         "Fairy"
       ],
       "category": "Toxic Siren",
-      "description": "Toxsiren is entirely transformed into toxic waste. Its tentacles are both alluring and deadly, releasing poisonous chemicals that can melt flesh and corrode the environment. Despite its dangerous nature, it possesses a haunting beauty that draws in prey and prey alike.",
+      "description": "It has transformed entirely into toxic\nwaste. Its alluring tentacles release\npoison that melts flesh.\n",
       "height_m": 2.4,
       "weight_kg": 68.7,
       "body_color": "green",
@@ -10643,7 +10635,7 @@
         "Fighting"
       ],
       "category": "Mason Golem",
-      "description": "When groups of Stonma unite they form\nSigmauler. It protects ancient ruins and\nsmashes through bedrock with\ndisciplined, crushing blows.\n",
+      "description": "When groups of Stonma unite they form\nSigmauler. It guards ancient ruins and\nsmashes bedrock with disciplined blows.\n",
       "height_m": 2.2,
       "weight_kg": 380,
       "body_color": "brown",
@@ -10915,7 +10907,7 @@
         "Grass"
       ],
       "category": "Small Tiki",
-      "description": "A very small Pokémon. It struggles to form its first masks, its hands constantly gripping and shaping the raw wood face it wears. The unique green moss that forms around its mouth and in its wood grain provides its natural nutrition. It is much less active than its evolution.",
+      "description": "A very small Pokémon that struggles to\nform its first masks, gripping and\nshaping the raw wood face it wears.\n",
       "height_m": 0.4,
       "weight_kg": 5,
       "body_color": "brown",
@@ -11154,7 +11146,7 @@
         "Fire"
       ],
       "category": "Tiki Monkey",
-      "description": "A Pokémon that performs intricate fire dances, mimicking moves it observes. The flames on its staff are said to burn hotter with the complexity of its routines. While its tail now trails only smoke, it uses it to create smokescreens.",
+      "description": "It performs fiery dances, copying moves\nit has seen. Its staff flames burn\nhotter as its routines grow complex.\n",
       "height_m": 0.8,
       "weight_kg": 16,
       "body_color": "brown",
@@ -11447,7 +11439,7 @@
         "Fire"
       ],
       "category": "Tiki Gorilla",
-      "description": "A powerful Pokémon that leads its tribe with fiery passion. Gortiki’s burning torch can incinerate thick trees in an instant. It performs intense dances to inspire allies and intimidate foes. When its flames die down, it retreats to the jungle to meditate and rekindle its inner fire.",
+      "description": "It leads its tribe with fiery passion.\nIts burning torch can burn through\nthick trees; it dances to rally allies.\n",
       "height_m": 1.7,
       "weight_kg": 110,
       "body_color": "brown",
@@ -12284,7 +12276,7 @@
         "Water"
       ],
       "category": "Flame Surf",
-      "description": "Chillalit is a laid-back Pokémon that rides a surfboard made of fluid water. It controls the shape and sharpness of the board to outmaneuver opponents. Its flames never burn it—or its board.",
+      "description": "A laid-back Pokémon that rides a\nsurfboard of flowing water. Its flames\nnever burn it or its board.\n",
       "height_m": 1.1,
       "weight_kg": 26.5,
       "body_color": "black",
@@ -12558,7 +12550,7 @@
         "Electric"
       ],
       "category": "Eel",
-      "description": "Zapana stores electricity in special cells along its body. It practices by discharging small shocks in the water to stun prey. It grows stronger as it learns to control its power.",
+      "description": "It stores electricity in special cells\nalong its body. It practices by\ndischarging small shocks to stun prey.\n",
       "height_m": 0.5,
       "weight_kg": 5,
       "body_color": "white",
@@ -12806,7 +12798,7 @@
         "Electric"
       ],
       "category": "Eel",
-      "description": "Ampeel generates electricity by flexing its slender body at high speed. It stores massive amounts of electric energy within its muscles and releases it in blinding bursts. It's extremely aggressive and will attack anything that enters its territory without hesitation.",
+      "description": "It builds up electricity by flexing its\nslender body. It is extremely\naggressive and attacks intruders.\n",
       "height_m": 0.9,
       "weight_kg": 22,
       "body_color": "yellow",
@@ -13106,7 +13098,7 @@
         "Grass"
       ],
       "category": "Toxic Burger",
-      "description": "An urban plain-sight stealth specialist, often found hiding in bins and picnic leftovers. Its leafy eyes reveal its mood.",
+      "description": "An urban stealth specialist, often\nhiding in bins and picnic leftovers. Its\nleafy eyes reveal its mood.\n",
       "height_m": 0.8,
       "weight_kg": 24.5,
       "body_color": "red",
@@ -13352,7 +13344,7 @@
         "Grass"
       ],
       "category": "Toxic Burger",
-      "description": "It hides among discarded takeaway meals. The fries on its bun bristle when threatened, while its leafy eyes reveal its mood.",
+      "description": "It hides among discarded takeaway\nmeals. The fries on its bun bristle when\nit is threatened.\n",
       "height_m": 1.1,
       "weight_kg": 42,
       "body_color": "red",
@@ -13622,7 +13614,7 @@
         "Psychic"
       ],
       "category": "Beat Bug",
-      "description": "Four of them are always seen together.\nThey walk in a line across the street,\nand their catchy songs are said to make\ncrowds faint with joy.\n",
+      "description": "Four of them always walk in a line\nacross the street. Their catchy songs\nare said to make crowds faint with joy.\n",
       "height_m": 1,
       "weight_kg": 30.7,
       "body_color": "blue",
@@ -13892,7 +13884,7 @@
         "Fairy"
       ],
       "category": "Mushroom",
-      "description": "It spreads sweet spores from the pores\nin its cap. Those who breathe them feel\noddly happy and relaxed, then fall into\na deep, dreamlike sleep.\n",
+      "description": "It spreads sweet spores from the pores\nin its cap. Those who breathe them feel\nhappy, then fall into a dreamlike sleep.\n",
       "height_m": 0.4,
       "weight_kg": 6,
       "body_color": "red",
@@ -14134,7 +14126,7 @@
         "Fairy"
       ],
       "category": "Bloomshade",
-      "description": "It waves its flower-tipped staff to\nrelease enchanting spores. They show\nbeautiful illusions, but those who\nlinger fall into a deep sleep.\n",
+      "description": "It waves its flower staff to release\nspores. They show lovely illusions, but\nthose who linger fall asleep.\n",
       "height_m": 1.1,
       "weight_kg": 15.6,
       "body_color": "pink",
@@ -14411,7 +14403,7 @@
         "Rock"
       ],
       "category": "Armor Hippo",
-      "description": "Its back is covered in plates of stone\nand steel. It wallows in rivers to cool\noff and can shrug off a charging Pokémon\nwithout moving.\n",
+      "description": "Its back is covered in plates of stone\nand steel. It wallows in rivers to cool\noff and shrugs off charging Pokémon.\n",
       "height_m": 1.5,
       "weight_kg": 230,
       "body_color": "gray",
@@ -14667,7 +14659,7 @@
         "Dragon"
       ],
       "category": "Newspaper",
-      "description": "It wears a folded newspaper on its back\nto keep off the rain. It reads the news\nwith its paper trunk and stamps the\nground when it dislikes it.\n",
+      "description": "It wears a folded newspaper on its back\nagainst rain. It reads with its paper\ntrunk and stamps at bad news.\n",
       "height_m": 1.1,
       "weight_kg": 110,
       "body_color": "brown",
@@ -14906,7 +14898,7 @@
         "Ice"
       ],
       "category": "Frost Ox",
-      "description": "The ice crystals on its head work like\nwings and let it hop over snowdrifts.\nIts warm pink body never freezes, even\nin a blizzard.\n",
+      "description": "The ice crystals on its head work like\nwings and let it hop over snowdrifts.\nIts warm pink body never freezes.\n",
       "height_m": 0.8,
       "weight_kg": 30,
       "body_color": "pink",
@@ -15162,8 +15154,8 @@
         "Electric",
         "Psychic"
       ],
-      "category": "Circuit Symbol",
-      "description": "This form of Unown appears in abandoned control panels and ancient circuit diagrams. It channels energy in one direction, quietly preventing dangerous surges.",
+      "category": "Diode",
+      "description": "This Unown lives in old control panels\nand circuit diagrams. It channels\nenergy one way and stops surges.\n",
       "height_m": 0.5,
       "weight_kg": 5,
       "body_color": "black",
@@ -15401,8 +15393,8 @@
         "Electric",
         "Psychic"
       ],
-      "category": "Closed Circuit",
-      "description": "When four Unown attune to compatible energies, they form a closed circuit. Their connection stabilizes energy flow and prevents dissipation, allowing power to cycle endlessly within their loop. They appear where strong currents convene.",
+      "category": "Circuit",
+      "description": "When four Unown attune to compatible\nenergies, they form a closed circuit.\nPower cycles endlessly through it.\n",
       "height_m": 1.4,
       "weight_kg": 22.8,
       "body_color": "black",
@@ -15659,7 +15651,7 @@
         "Water"
       ],
       "category": "Ambush",
-      "description": "It hides in marshes beneath curtains of swamp grass. In heavy rain, it sinks low into the water, causing attacks from above to pass harmlessly by.",
+      "description": "It hides in marshes beneath curtains of\nswamp grass. In heavy rain it sinks low,\nso attacks from above miss.\n",
       "height_m": 0.6,
       "weight_kg": 25,
       "body_color": "brown",
@@ -15917,7 +15909,7 @@
         "Ground"
       ],
       "category": "Tank",
-      "description": "A group of Hairyen has taken over an abandoned tank. They patched it up with swamp weeds and logs to keep moving. It can only fire at what's straight ahead.",
+      "description": "A group of Hairyen took over an old\ntank and patched it with swamp weeds.\nIt can only fire straight ahead.\n",
       "height_m": 1.6,
       "weight_kg": 420,
       "body_color": "brown",
@@ -15987,10 +15979,6 @@
           {
             "level": 4,
             "move": "Withdraw"
-          },
-          {
-            "level": 8,
-            "move": "Autotomize"
           },
           {
             "level": 9,
@@ -16451,7 +16439,7 @@
         "Steel"
       ],
       "category": "Hazard Core",
-      "description": "Its core has grown dangerously unstable. It lumbers through wastelands, venting corrosive fumes while its reinforced body shields the toxin within.",
+      "description": "Its core has grown dangerously\nunstable. It lumbers through\nwastelands, venting corrosive fumes.\n",
       "height_m": 1.7,
       "weight_kg": 188.4,
       "body_color": "black",
@@ -16523,10 +16511,6 @@
           {
             "level": 16,
             "move": "Gyro Ball"
-          },
-          {
-            "level": 20,
-            "move": "Flash Cannon"
           },
           {
             "level": 22,
@@ -16720,7 +16704,7 @@
         "Normal"
       ],
       "category": "Baby Chimp",
-      "description": "It is never without its sweater and its\ndiaper. It crawls everywhere and grabs\nanything it can reach, then laughs\nloudly when told off.\n",
+      "description": "It is never without its sweater and\ndiaper. It grabs anything within reach\nand laughs loudly when scolded.\n",
       "height_m": 0.4,
       "weight_kg": 6,
       "body_color": "black",
@@ -16990,7 +16974,7 @@
         "Normal"
       ],
       "category": "Chimpanzee",
-      "description": "It is very aggressive and picks fights\nwith anything that looks at it. It beats\nits chest and screams to show off its\nstrength.\n",
+      "description": "It is very aggressive and picks fights\nwith anything that looks at it. It beats\nits chest and screams.\n",
       "height_m": 1.1,
       "weight_kg": 40,
       "body_color": "black",
@@ -17296,7 +17280,7 @@
         "Steel"
       ],
       "category": "Conqueror",
-      "description": "It uses its very long arms to hurl large\nrocks at its foes. Its body is covered\nin battle scars and its armour is\ncracked from countless fights.\n",
+      "description": "It hurls large rocks at foes with its\nvery long arms. Its body is covered in\nbattle scars, and its armor is cracked.\n",
       "height_m": 2.8,
       "weight_kg": 320.7,
       "body_color": "gray",
@@ -17578,7 +17562,7 @@
         "Fairy"
       ],
       "category": "Gorilla",
-      "description": "It sits cross-legged and waves gently at\nthose who visit it. The ghostly flames\naround its body are said to be the love\nof those it once protected.\n",
+      "description": "It sits cross-legged and waves gently\nat visitors. Its ghostly flames are said\nto be the love of those it guarded.\n",
       "height_m": 2,
       "weight_kg": 180,
       "body_color": "pink",
@@ -17917,8 +17901,8 @@
         "Dark",
         "Fairy"
       ],
-      "category": "Drooping Hair",
-      "description": "Anjane's heavy hair droops down to the ground. It absorbs the curse-filled emotions of others and hangs motionless. When angered, the hair stiffens and sways, unleashing bursts of cursed energy. It's said that when it sways its hair, the sound is like the curse a thousand spirits let loose in a single moan.",
+      "category": "Hair Doll",
+      "description": "Its heavy hair droops to the ground\nand soaks up cursed feelings. When\nangered, the hair stiffens and sways.\n",
       "height_m": 0.8,
       "weight_kg": 11,
       "body_color": "black",
@@ -18152,7 +18136,7 @@
         "Dark",
         "Fairy"
       ],
-      "category": "Cursed Cannon",
+      "category": "Hex Cannon",
       "description": "It's said that when it fires its cannon, the sound is like the curse a thousand spirits let loose in a single scream.",
       "height_m": 1.8,
       "weight_kg": 45,
@@ -18415,7 +18399,7 @@
         "Water"
       ],
       "category": "Swim Ring",
-      "description": "It floats on the surface of the sea like\na swim ring. It always looks worried,\nand it uses its psychic power to stay\nafloat in rough waves.\n",
+      "description": "It floats on the sea like a swim ring. It\nalways looks worried and uses psychic\npower to stay afloat in rough waves.\n",
       "height_m": 0.5,
       "weight_kg": 4,
       "body_color": "purple",
@@ -18686,7 +18670,7 @@
         "Water"
       ],
       "category": "Deep Sea",
-      "description": "It drifts in the deep sea with the eye\non its stalk held up high. It reads the\nthoughts of prey that pass and lures\nthem into its opening.\n",
+      "description": "It drifts in the deep sea with its eye on\na high stalk. It reads the thoughts of\npassing prey and lures them in.\n",
       "height_m": 0.8,
       "weight_kg": 14,
       "body_color": "white",
@@ -18967,7 +18951,7 @@
         "Water"
       ],
       "category": "Pearl",
-      "description": "Its six petals open to show the shining\ncentre of its body. It grips its foes\nwith its long frilled tube and squeezes\nthem with psychic force.\n",
+      "description": "Its six petals open to show the shining\ncenter of its body. It grips foes with\nits long tube and squeezes psychically.\n",
       "height_m": 1.4,
       "weight_kg": 48,
       "body_color": "pink",
@@ -19269,8 +19253,8 @@
       "types": [
         "Ice"
       ],
-      "category": "Frozen Executioner",
-      "description": "It guards its territory with arms and\nlegs made of solid ice. With its icy\nbreath it can freeze everything around\nit in an instant.\n",
+      "category": "Executioner",
+      "description": "It guards its territory with arms and\nlegs of solid ice. Its icy breath freezes\neverything around it in an instant.\n",
       "height_m": 2.1,
       "weight_kg": 182,
       "body_color": "blue",
@@ -19525,7 +19509,7 @@
         "Normal"
       ],
       "category": "Drumstick",
-      "description": "It swings the huge drumsticks on its\nshoulders like clubs. When it flaps its\nwings, flames burst from them and it\nrockets into the sky.\n",
+      "description": "It swings the huge drumsticks on its\nshoulders like clubs. Flames burst from\nits wings as it rockets skyward.\n",
       "height_m": 1.5,
       "weight_kg": 40,
       "body_color": "white",
@@ -19788,7 +19772,7 @@
         "Poison"
       ],
       "category": "Lead Golem",
-      "description": "Its body is made of soft lead, so it\nwalks with a heavy, slow gait. The skull\nmask on its face protects a weak core\ninside its body.\n",
+      "description": "Its body is made of soft lead, so it\nwalks with a heavy, slow gait. Its skull\nmask protects a weak core inside.\n",
       "height_m": 0.5,
       "weight_kg": 12.3,
       "body_color": "gray",
@@ -20034,7 +20018,7 @@
         "Poison"
       ],
       "category": "Lead Leak",
-      "description": "Toxic fumes leak from the cracks in its\nbody, so it wears a mask to filter them.\nBones stick out where its lead body has\nworn away.\n",
+      "description": "Toxic fumes leak from cracks in its\nbody, so it wears a mask to filter them.\nBones show through its worn lead.\n",
       "height_m": 1.4,
       "weight_kg": 110,
       "body_color": "blue",
@@ -20300,7 +20284,7 @@
         "Poison"
       ],
       "category": "Lead Golem",
-      "description": "It rises from bones and lead in polluted lands, absorbing radiation to sustain itself. What it cannot use falls from its body as toxic debris.",
+      "description": "It rises from bones and lead in polluted\nlands and absorbs radiation. What it\ncannot use falls off as toxic debris.\n",
       "height_m": 2.6,
       "weight_kg": 412,
       "body_color": "gray",
@@ -20595,7 +20579,7 @@
         "Poison"
       ],
       "category": "Snow Globe",
-      "description": "It carries a snow globe on its back.\nWhen it shakes its body, snow swirls\ninside the globe and a cold wind blows\nthrough the area.\n",
+      "description": "It carries a snow globe on its back.\nWhen it shakes its body, snow swirls\ninside the globe and a cold wind blows.\n",
       "height_m": 1,
       "weight_kg": 50,
       "body_color": "blue",
@@ -20826,7 +20810,7 @@
         "Poison"
       ],
       "category": "Frost Arena",
-      "description": "It hunts in frozen wetlands and icy rivers, using its frost breath and venomous tongue to immobilize prey. When it feels safe or needs to conserve energy, it curls its body into an iglo, using its own icy scales as a protective shell.",
+      "description": "It hunts in frozen wetlands with frost\nbreath and a venomous tongue. To rest,\nit curls into an igloo of icy scales.\n",
       "height_m": 2.5,
       "weight_kg": 280,
       "body_color": "blue",
@@ -20946,10 +20930,6 @@
           {
             "level": 40,
             "move": "Blizzard"
-          },
-          {
-            "level": 42,
-            "move": "Gunk Shot"
           },
           {
             "level": 45,
@@ -21122,7 +21102,7 @@
         "Fairy"
       ],
       "category": "Velvet",
-      "description": "It is calm and watches people from a\ndistance. It weaves the long hair on its\nhead into delicate shapes and can sense\nthe feelings of others.\n",
+      "description": "It is calm and watches people from afar.\nIt weaves its long hair into delicate\nshapes and senses others' feelings.\n",
       "height_m": 1.6,
       "weight_kg": 38.2,
       "body_color": "brown",
@@ -21410,7 +21390,7 @@
         "Ghost"
       ],
       "category": "Smoke",
-      "description": "Ciggiti is always puffing on a cigarette it found. Its smoke clouds its mind and body, and it can barely hold itself together. It’s said to enjoy the feeling—right before it fades away.",
+      "description": "It is always puffing on a cigarette it\nfound. Its smoke clouds its mind, and it\ncan barely hold itself together.\n",
       "height_m": 0.7,
       "weight_kg": 4.2,
       "body_color": "gray",
@@ -21655,7 +21635,7 @@
         "Ghost"
       ],
       "category": "Smoke",
-      "description": "CHURCHAR evolved from CIGGITI after its smoke condensed into a wicked, scheming spirit. It lurks in dim alleys and abandoned halls, grinning through thick haze as its cursed cigar burns ever brighter.",
+      "description": "It evolved when Ciggiti's smoke became\na scheming spirit. It lurks in alleys,\ngrinning as its cigar burns.\n",
       "height_m": 1.2,
       "weight_kg": 9.6,
       "body_color": "black",
@@ -21896,7 +21876,7 @@
         "Ghost"
       ],
       "category": "Smoke",
-      "description": "PARAHAUNT slips through the night like a drifting phantom, silently trailing smoke from its jeweled cigarette holder. It vanishes before anyone can react, leaving only a chill haze and the feeling of being watched.",
+      "description": "It slips through the night like a\ndrifting phantom, trailing smoke from its\njeweled cigarette holder.\n",
       "height_m": 1,
       "weight_kg": 6.8,
       "body_color": "black",
@@ -22140,7 +22120,7 @@
         "Normal"
       ],
       "category": "Puppy",
-      "description": "It is a curious puppy that sniffs every\ncorner it passes. It follows interesting\nsmells for hours and always finds what\nwas lost.\n",
+      "description": "It is a curious puppy that sniffs every\ncorner it passes. It follows smells for\nhours and always finds what was lost.\n",
       "height_m": 0.5,
       "weight_kg": 6.6,
       "body_color": "brown",
@@ -22381,7 +22361,7 @@
         "Normal"
       ],
       "category": "Detective",
-      "description": "It solves any mystery with its sharp\nnose and its magnifying glass. It never\ngives up on a case until the culprit has\nbeen found.\n",
+      "description": "It solves any mystery with its sharp\nnose and magnifying glass. It never\ndrops a case until the culprit is found.\n",
       "height_m": 1.1,
       "weight_kg": 35.5,
       "body_color": "brown",
@@ -22670,7 +22650,7 @@
         "Ice"
       ],
       "category": "Snow Ninja",
-      "description": "It hides under a cloak that looks just\nlike a snowdrift. Travellers who step\ntoo close are frozen by a blast of cold\nfrom its floating hand.\n",
+      "description": "It hides under a cloak that looks like a\nsnowdrift. Travelers who step too close\nare frozen by its floating hand.\n",
       "height_m": 1.4,
       "weight_kg": 22,
       "body_color": "white",
@@ -22951,7 +22931,7 @@
         "Steel"
       ],
       "category": "Grave Knight",
-      "description": "The ghost of a fallen knight lives\ninside its body of rusty stone plates.\nIt guards old battlefields and cuts down\nintruders with its blade arm.\n",
+      "description": "The ghost of a fallen knight lives in its\nbody of rusty stone plates. It guards\nold battlefields with its blade arm.\n",
       "height_m": 1.8,
       "weight_kg": 200,
       "body_color": "brown",
@@ -23210,7 +23190,7 @@
         "Normal"
       ],
       "category": "Drowsy",
-      "description": "It clings to a bottle of its special\nbrew wherever it goes. The soothing\ntoxins dull its weariness and keep it in\na pleasant haze all day.\n",
+      "description": "It clings to a bottle of its special brew\neverywhere it goes. The soothing toxins\ndull its weariness and keep it hazy.\n",
       "height_m": 0.5,
       "weight_kg": 15,
       "body_color": "green",
@@ -23450,7 +23430,7 @@
         "Normal"
       ],
       "category": "Drowsy Brew",
-      "description": "It lugs twin barrels of its potent brew\nwherever it wanders. The fumes keep it\nin a dazed calm, but when roused its\nstrength is frightening.\n",
+      "description": "It lugs twin barrels of potent brew\neverywhere. The fumes keep it dazed,\nbut when roused it is very strong.\n",
       "height_m": 1.8,
       "weight_kg": 160,
       "body_color": "green",
@@ -23748,7 +23728,7 @@
         "Fairy"
       ],
       "category": "Virus",
-      "description": "It clings to other Pokémon with its six\nthin legs. It is harmless on its own,\nbut large groups of them can make a\nwhole town feel feverish.\n",
+      "description": "It clings to other Pokémon with its six\nthin legs. It is harmless alone, but a\nswarm can make a town feverish.\n",
       "height_m": 0.3,
       "weight_kg": 2,
       "body_color": "pink",
@@ -23983,7 +23963,7 @@
         "Fairy"
       ],
       "category": "Virus",
-      "description": "It is calm and composed and floats\ngently on its ribbon-like legs. Its\ncrystal body shines in the sun, and\nthose who touch it catch a fever.\n",
+      "description": "It floats calmly on its ribbon-like legs.\nIts crystal body shines in the sun, and\nits touch gives a fever.\n",
       "height_m": 0.8,
       "weight_kg": 22,
       "body_color": "pink",
@@ -24225,7 +24205,7 @@
         "Rock"
       ],
       "category": "Gem Croc",
-      "description": "It lies still in desert sand for days\nwith only the stones on its back\nshowing. The stalks on its back sense\nthe footsteps of prey.\n",
+      "description": "It lies still in desert sand for days\nwith only the stones on its back\nshowing. Its stalks sense footsteps.\n",
       "height_m": 1.6,
       "weight_kg": 125.7,
       "body_color": "yellow",
@@ -24515,7 +24495,7 @@
         "Psychic"
       ],
       "category": "Absentminded",
-      "description": "It often drifts off in thought, unaware\nof its surroundings. Its glasses are\nsaid to help it focus on the many things\nit thinks about at once.\n",
+      "description": "It often drifts off in thought, unaware\nof its surroundings. Its glasses are\nsaid to help it focus on its thoughts.\n",
       "height_m": 0.7,
       "weight_kg": 14.2,
       "body_color": "white",
@@ -24778,7 +24758,7 @@
         "Psychic"
       ],
       "category": "Stone Guard",
-      "description": "A stone warrior whose rock slabs are\nheld together by psychic power. It\nguards lost ruins, and its painted smile\nhides great sorrow.\n",
+      "description": "A stone warrior whose slabs are held\ntogether by psychic power. Its painted\nsmile hides great sorrow.\n",
       "height_m": 2.9,
       "weight_kg": 680,
       "body_color": "brown",
@@ -25034,7 +25014,7 @@
         "Fire"
       ],
       "category": "Hot Rod",
-      "description": "Flames roar out of the back of its shell\nwhen it gets excited. It loves speed and\nraces anything that moves, even when it\ncannot win.\n",
+      "description": "Flames roar out of the back of its shell\nwhen it gets excited. It loves speed\nand races anything that moves.\n",
       "height_m": 0.5,
       "weight_kg": 12,
       "body_color": "pink",
@@ -25286,7 +25266,7 @@
         "Electric"
       ],
       "category": "Turbo",
-      "description": "The rocket booster on its back lets it\nreach incredible speeds. It leaves a\ntrail of flames and sparks wherever it\nraces.\n",
+      "description": "The rocket booster on its back gives it\nincredible speed. It leaves a trail of\nflames and sparks wherever it races.\n",
       "height_m": 1.2,
       "weight_kg": 90,
       "body_color": "purple",
@@ -25587,7 +25567,7 @@
         "Bug"
       ],
       "category": "Amber Bug",
-      "description": "It was trapped in amber for thousands of\nyears and brought back to life by\nscience. It still tries to suck sap from\ntrees with its long nose.\n",
+      "description": "Trapped in amber for ages, it was\nrevived by science. It still tries to\nsuck sap from trees with its long nose.\n",
       "height_m": 0.3,
       "weight_kg": 3.5,
       "body_color": "red",
@@ -25833,7 +25813,7 @@
         "Bug"
       ],
       "category": "Amber Bug",
-      "description": "The wings on its back spin like rotors\nand let it hover in place. It drips\nsticky resin to trap prey, the same way\nit was once trapped itself.\n",
+      "description": "Its back wings spin like rotors to hover\nin place. It drips sticky resin to trap\nprey, as it was once trapped.\n",
       "height_m": 1.1,
       "weight_kg": 45,
       "body_color": "red",
@@ -26113,7 +26093,7 @@
         "Rock"
       ],
       "category": "Spark Rock",
-      "description": "It strikes rocks together with its\npsychic power. The sparks form the shape\nof a huge electric shark that circles\nover its head.\n",
+      "description": "It strikes rocks together with psychic\npower. The sparks form a huge electric\nshark that circles above its head.\n",
       "height_m": 1.3,
       "weight_kg": 91.3,
       "body_color": "yellow",
@@ -26413,7 +26393,7 @@
         "Ghost"
       ],
       "category": "Fossil Shell",
-      "description": "Its ghostly body took over an ancient\nfossil shell. It swims through the sea\nat night and its pale head glows faintly\nin the dark water.\n",
+      "description": "Its ghostly body took over an ancient\nfossil shell. It swims the sea at night,\nits pale head glowing in the dark water.\n",
       "height_m": 0.6,
       "weight_kg": 30,
       "body_color": "black",
@@ -26662,7 +26642,7 @@
         "Ghost"
       ],
       "category": "Fossil Shell",
-      "description": "Its body is now mostly an ancient skull.\nIt floats through the deep sea on its\nglowing ghostly flippers, searching for\nthe rest of its bones.\n",
+      "description": "Its body is now mostly an ancient skull.\nIt floats through the deep sea on\nglowing flippers, seeking its lost bones.\n",
       "height_m": 1.4,
       "weight_kg": 150,
       "body_color": "gray",
@@ -26910,7 +26890,7 @@
         "Fire"
       ],
       "category": "Sloth",
-      "description": "It naps most of the day, even surrounded\nby flames. The steady fire on its head\nkeeps it warm and drowsy, but it bursts\ninto flame if startled.\n",
+      "description": "It naps most of the day, even\nsurrounded by flames. The fire on its\nhead keeps it drowsy.\n",
       "height_m": 1,
       "weight_kg": 28.4,
       "body_color": "red",
@@ -27147,7 +27127,7 @@
         "Fighting"
       ],
       "category": "Fire Sloth",
-      "description": "It moves slowly, but its long claws\nstrike faster than the eye can see. When\nit fights, the flames on its mane flare\nup into a raging blaze.\n",
+      "description": "It moves slowly, but its long claws\nstrike faster than the eye can see. In\na fight, its mane flames flare up.\n",
       "height_m": 2.3,
       "weight_kg": 176.4,
       "body_color": "red",
@@ -27466,7 +27446,7 @@
         "Fighting"
       ],
       "category": "Land Shark",
-      "description": "It swims through sand and dirt as easily\nas through water. It bursts out of the\nground and throws punches with its huge\ngloved fists.\n",
+      "description": "It swims through sand and dirt as easily\nas water. It bursts from the ground\nand punches with its huge gloved fists.\n",
       "height_m": 1.8,
       "weight_kg": 105,
       "body_color": "brown",
@@ -27740,7 +27720,7 @@
         "Rock"
       ],
       "category": "Gargoyle",
-      "description": "Its body is made of volcanic glass. It\nguards ancient ruins and sits silently\nuntil intruders come near. Its fangs and\nclaws can cut steel.\n",
+      "description": "Its body is made of volcanic glass. It\nguards ancient ruins and sits silent\nuntil intruders come near.\n",
       "height_m": 0.6,
       "weight_kg": 30,
       "body_color": "black",
@@ -28282,7 +28262,7 @@
         "Ground"
       ],
       "category": "Furnace",
-      "description": "A fire burns in the furnace in its\nbelly. It stomps so hard that the ground\nshakes, and it never draws the sword on\nits back without reason.\n",
+      "description": "A fire burns in the furnace in its belly.\nIt stomps so hard the ground shakes,\nand rarely draws its sword.\n",
       "height_m": 1.9,
       "weight_kg": 316,
       "body_color": "gray",
@@ -28593,7 +28573,7 @@
         "Fighting"
       ],
       "category": "Fuzzball",
-      "description": "It is always angry and swings its round\nfists at anything nearby. It trains\nevery day so that it can grow as strong\nas its evolutions.\n",
+      "description": "It is always angry and swings its round\nfists at anything nearby. It trains\ndaily to match its evolutions.\n",
       "height_m": 0.6,
       "weight_kg": 14,
       "body_color": "green",
@@ -28865,7 +28845,7 @@
         "Fighting"
       ],
       "category": "Kick",
-      "description": "One of its legs is far bigger than the\nother. It balances on the thin leg and\nlands kicks with the giant one strong\nenough to crack boulders.\n",
+      "description": "One leg is far bigger than the other. It\nbalances on the thin one and kicks with\nthe giant one to crack boulders.\n",
       "height_m": 1.6,
       "weight_kg": 95,
       "body_color": "green",
@@ -29451,7 +29431,7 @@
         "Flying"
       ],
       "category": "Hooded Ghost",
-      "description": "It hides its face under a striped hood\nand drifts silently through graveyards.\nIts three eyes glow red when it spots\nsomeone alone at night.\n",
+      "description": "It hides under a striped hood and drifts\nthrough graveyards. Its three eyes\nglow red when it sees someone alone.\n",
       "height_m": 0.5,
       "weight_kg": 2.2,
       "body_color": "white",
@@ -29699,7 +29679,7 @@
         "Flying"
       ],
       "category": "Phantom",
-      "description": "It spreads its cloak like wings and\nflies faster than the eye can follow. It\nis hard to spot, and those who see it\nsay it was only a shadow.\n",
+      "description": "It spreads its cloak like wings and flies\nfaster than the eye can follow.\nWitnesses say they saw only a shadow.\n",
       "height_m": 1.2,
       "weight_kg": 10,
       "body_color": "white",
@@ -29963,7 +29943,7 @@
         "Psychic"
       ],
       "category": "Hatchling",
-      "description": "Oraclet hatches from a shell covered in mysterious eyes. It scurries around on its newly formed legs, using its psychic power to sense the world around it.",
+      "description": "It hatches from a shell covered in\nmysterious eyes. It scurries about on\nnew legs, sensing the world psychically.\n",
       "height_m": 0.6,
       "weight_kg": 6.8,
       "body_color": "purple",
@@ -30210,7 +30190,7 @@
         "Flying"
       ],
       "category": "Oracle",
-      "description": "Oraclaw can see glimpses into the future. It soars through the skies, striking its prey before they even realize they've been targeted.",
+      "description": "It can see glimpses of the future. It\nsoars the skies and strikes prey before\nthey know they are targeted.\n",
       "height_m": 2.1,
       "weight_kg": 78.4,
       "body_color": "purple",
@@ -30517,7 +30497,7 @@
         "Psychic"
       ],
       "category": "Foil Hat",
-      "description": "It wears a hat of foil to hold in its\nimmense psychic powers. If the hat comes\noff, its third eye opens and its powers\nrun out of control.\n",
+      "description": "It wears a foil hat to hold in its\npsychic power. If the hat comes off, its\nthird eye opens and runs wild.\n",
       "height_m": 0.4,
       "weight_kg": 4.8,
       "body_color": "white",
@@ -30793,7 +30773,7 @@
         "Fighting"
       ],
       "category": "Foil Monk",
-      "description": "It floats in deep meditation on one leg,\nwith its powers fully under control. Its\nfoil body glows and psychic winds swirl\naround it.\n",
+      "description": "It floats in deep meditation on one leg,\nits powers under control. Its foil body\nglows amid psychic winds.\n",
       "height_m": 1.3,
       "weight_kg": 43.3,
       "body_color": "red",
@@ -31117,7 +31097,7 @@
         "Electric"
       ],
       "category": "Gadget Bird",
-      "description": "It is a curious bird that plays with any\nVR headset it finds. It is said to be\nalways searching for new digital\nexperiences.\n",
+      "description": "It is a curious bird that plays with any\nVR headset it finds. It is always\nsearching for new digital experiences.\n",
       "height_m": 0.7,
       "weight_kg": 7.8,
       "body_color": "black",
@@ -31355,7 +31335,7 @@
         "Electric"
       ],
       "category": "Thunderbird",
-      "description": "Its wings generate powerful electric\ncurrents. It soars through the skies,\ngiving off bolts of electricity from the\ntips of its feathers.\n",
+      "description": "Its wings generate powerful electric\ncurrents. It soars through the skies,\ngiving off bolts from its feather tips.\n",
       "height_m": 1.5,
       "weight_kg": 34.2,
       "body_color": "blue",
@@ -31645,7 +31625,7 @@
         "Grass"
       ],
       "category": "Leaf Cub",
-      "description": "The sprout on its head grows a little\ntaller each day it spends in the sun. It\nplays by chasing its leaf-shaped tail\naround in circles.\n",
+      "description": "The sprout on its head grows taller\neach day in the sun. It plays by chasing\nits leaf-shaped tail in circles.\n",
       "height_m": 0.5,
       "weight_kg": 9,
       "body_color": "yellow",
@@ -32159,7 +32139,7 @@
         "Dark"
       ],
       "category": "Curious",
-      "description": "It keeps its single eye open at all\ntimes. Its wide grin shows its\ncuriosity, and it explores everything\naround it with its long arms.\n",
+      "description": "It keeps its single eye open at all\ntimes. Its wide grin shows its curiosity,\nand it explores with its long arms.\n",
       "height_m": 0.8,
       "weight_kg": 12.5,
       "body_color": "white",
@@ -32415,7 +32395,7 @@
         "Dark"
       ],
       "category": "Trickster",
-      "description": "It moves through tight spaces with its\nlong arms and pops up where it should\nnot be. Its grin grows wider each time\nit fools someone.\n",
+      "description": "It slips through tight spaces with its\nlong arms and pops up where it should\nnot be. Its grin widens as it fools you.\n",
       "height_m": 1.6,
       "weight_kg": 58,
       "body_color": "brown",
@@ -32679,7 +32659,7 @@
         "Fighting"
       ],
       "category": "Autumn",
-      "description": "It appears when the leaves start to\nturn. It wraps itself in a cape of maple\nleaves and fights off anyone who tries\nto stop autumn.\n",
+      "description": "It appears when the leaves start to\nturn. It wears a maple-leaf cape and\nfights anyone who tries to stop autumn.\n",
       "height_m": 1.4,
       "weight_kg": 38,
       "body_color": "gray",
@@ -32955,7 +32935,7 @@
         "Fighting"
       ],
       "category": "Hero",
-      "description": "Bugmight fights for smiles and justice. It flares its wings like a cape to inspire its allies and crush evil with overwhelming might.",
+      "description": "It fights for smiles and justice. It\nflares its wings like a cape to inspire\nallies and crush evil with great might.\n",
       "height_m": 1.9,
       "weight_kg": 105,
       "body_color": "blue",
@@ -33215,7 +33195,7 @@
         "Dragon"
       ],
       "category": "Chained Jaw",
-      "description": "It is always grinning and chomps on hard\nthings to sharpen its teeth. The chain\naround its neck is said to keep its\nfiery temper in check.\n",
+      "description": "It is always grinning and chomps on hard\nthings to sharpen its teeth. A chain on\nits neck keeps its temper in check.\n",
       "height_m": 0.7,
       "weight_kg": 19.4,
       "body_color": "red",
@@ -33480,7 +33460,7 @@
         "Dragon"
       ],
       "category": "Jawbreaker",
-      "description": "It broke free of its chains when it\nevolved. Its jaws can crush boulders,\nand it breathes fire hot enough to melt\niron.\n",
+      "description": "It broke free of its chains when it\nevolved. Its jaws crush boulders, and\nits fire is hot enough to melt iron.\n",
       "height_m": 1.7,
       "weight_kg": 124.1,
       "body_color": "red",
@@ -33757,7 +33737,7 @@
         "Flying"
       ],
       "category": "Scorpion",
-      "description": "It hides under fallen leaves and waits\nfor prey. It can fly only short hops,\nbut the sting of its tail can paralyse a\nmuch bigger Pokémon.\n",
+      "description": "It hides under fallen leaves and waits\nfor prey. It only hops short distances,\nbut its sting can paralyze big Pokémon.\n",
       "height_m": 0.4,
       "weight_kg": 5.2,
       "body_color": "green",
@@ -34007,7 +33987,7 @@
         "Flying"
       ],
       "category": "Scorpion",
-      "description": "It hunts from the air on four clear\nwings. It grabs prey with its claws,\nbites with its snake-like fangs and\nfinishes them with its sting.\n",
+      "description": "It hunts from the air on four clear\nwings. It grabs prey with claws, bites\nwith fangs and finishes with a sting.\n",
       "height_m": 2,
       "weight_kg": 157.4,
       "body_color": "green",
@@ -34260,7 +34240,7 @@
         "Water"
       ],
       "category": "Water Cat",
-      "description": "It wears a ring of water around its neck\nto stay afloat. It loves to play in the\nwaves and steers with the fin at the end\nof its tail.\n",
+      "description": "It wears a ring of water around its\nneck to stay afloat. It loves to play in\nthe waves and steers with its tail fin.\n",
       "height_m": 0.4,
       "weight_kg": 7.2,
       "body_color": "red",
@@ -34502,7 +34482,7 @@
         "Ground"
       ],
       "category": "Wave Rider",
-      "description": "It rides the waves with the big water\nfin on its back. It is so fast that it\ncan run along tunnels and rivers without\never slowing down.\n",
+      "description": "It rides the waves with the water fin on\nits back. It is so fast it can run along\ntunnels and rivers without slowing.\n",
       "height_m": 1.1,
       "weight_kg": 33.3,
       "body_color": "red",
@@ -34788,7 +34768,7 @@
         "Ghost"
       ],
       "category": "Smile",
-      "description": "It is seen in quiet places at night,\nholding a strange orb. It is said that\nif it shows you its grin, it will follow\nyou forever.\n",
+      "description": "It appears in quiet places at night,\nholding a strange orb. If it shows you\nits grin, it is said to follow you.\n",
       "height_m": 1.9,
       "weight_kg": 44.2,
       "body_color": "white",
@@ -35302,7 +35282,7 @@
         "Fighting"
       ],
       "category": "Ice Fencer",
-      "description": "It fights with the precision of a fencer\nand the power of ice. It hardens its\nblade in an instant, and every move it\nmakes is calculated.\n",
+      "description": "It fights with a fencer's precision and\nthe power of ice. It hardens its blade\nin an instant.\n",
       "height_m": 1.7,
       "weight_kg": 52,
       "body_color": "blue",
@@ -35607,7 +35587,7 @@
         "Flying"
       ],
       "category": "Little Dove",
-      "description": "It is a quiet bird with a small halo\nfloating above its head. It is said to\nwatch over travellers and lead lost ones\nback home.\n",
+      "description": "It is a quiet bird with a small halo above\nits head. It is said to watch over\ntravelers and lead them home.\n",
       "height_m": 0.3,
       "weight_kg": 0.3,
       "body_color": "white",
@@ -35753,7 +35733,7 @@
         "Flying"
       ],
       "category": "Angel",
-      "description": "A ring of eyes watches every direction\nat once. It is said to appear in the sky\nover those in danger, wrapped in a\nblazing golden light.\n",
+      "description": "A ring of eyes watches every direction\nat once. It is said to appear over\nthose in danger, in golden light.\n",
       "height_m": 1.4,
       "weight_kg": 25,
       "body_color": "yellow",
@@ -36078,7 +36058,7 @@
         "Psychic"
       ],
       "category": "Rift",
-      "description": "It opens small rifts in space to peek\ninto far-off places. Its face shows\nsimple expressions, but no one knows\nwhat it sees on the other side.\n",
+      "description": "It opens small rifts in space to peek\ninto far-off places. No one knows what\nit sees on the other side.\n",
       "height_m": 0.6,
       "weight_kg": 4.8,
       "body_color": "white",
@@ -36341,7 +36321,7 @@
         "Psychic"
       ],
       "category": "Rift",
-      "description": "It sends three of itself through its\nrift to watch, record and share what\nthey see. It drifts silently, and its\nrift pulses with distant light.\n",
+      "description": "It sends three of itself through its\nrift to watch, record and share what\nthey see. The rift pulses with light.\n",
       "height_m": 1.2,
       "weight_kg": 12.6,
       "body_color": "brown",
@@ -36624,7 +36604,7 @@
         "Electric"
       ],
       "category": "Light Bulb",
-      "description": "A flame burns inside its glass head. It\nbounces around on its spring body, and\nits sparks are bright enough to light up\na whole room.\n",
+      "description": "A flame burns inside its glass head. It\nbounces around on its spring body, and\nits sparks can light up a whole room.\n",
       "height_m": 1.6,
       "weight_kg": 30,
       "body_color": "blue",
@@ -36871,7 +36851,7 @@
         "Water"
       ],
       "category": "Tiny Lure",
-      "description": "It bobs in shallow water like a toy. Its\nglowing lure draws curious children and\nprey out into deeper water, where it\nshows its true nature.\n",
+      "description": "It bobs in shallow water like a toy. Its\nglowing lure draws curious children and\nprey into deeper water.\n",
       "height_m": 0.4,
       "weight_kg": 8,
       "body_color": "red",
@@ -37123,7 +37103,7 @@
         "Water"
       ],
       "category": "Lure",
-      "description": "It cannot breathe underwater, so it\nfloats on the surface. It lures prey\nclose with the smiling face on its\nstalk, then grabs them with its hands.\n",
+      "description": "It cannot breathe underwater, so it\nfloats on the surface. It lures prey\nwith the smiling face on its stalk.\n",
       "height_m": 1,
       "weight_kg": 35,
       "body_color": "red",
@@ -37396,7 +37376,7 @@
         "Dragon"
       ],
       "category": "Abyssal Lure",
-      "description": "It rules the deep sea. It makes glowing\ncurrents that look like rescue signals\nand drags those who follow them down\ninto the abyss.\n",
+      "description": "It rules the deep sea. Its glowing\ncurrents look like rescue signals and\ndrag followers into the abyss.\n",
       "height_m": 7.2,
       "weight_kg": 1980,
       "body_color": "red",
@@ -37643,7 +37623,7 @@
         "Psychic"
       ],
       "category": "Rosebud",
-      "description": "It dances in gardens on spring mornings.\nThe rosebud on its chest opens only for\npeople it trusts, and its scent makes\nothers smile.\n",
+      "description": "It dances in gardens on spring\nmornings. The rosebud on its chest\nopens only for people it trusts.\n",
       "height_m": 0.6,
       "weight_kg": 10.1,
       "body_color": "green",
@@ -37897,7 +37877,7 @@
         "Psychic"
       ],
       "category": "Rose Gown",
-      "description": "It protects its trainer with its life.\nWhen it spreads its petal gown, a sweet\nscent fills the air and calms even the\nangriest foes.\n",
+      "description": "It protects its trainer with its life.\nIts spread petal gown fills the air with\na scent that calms even angry foes.\n",
       "height_m": 1.3,
       "weight_kg": 46,
       "body_color": "white",
@@ -38177,7 +38157,7 @@
         "Ground"
       ],
       "category": "Shell Seal",
-      "description": "It balances a spiral shell on its head\nand never lets it fall. It slides across\nice on its belly and rams snow with its\nshell to dig dens.\n",
+      "description": "It balances a spiral shell on its head\nand never lets it fall. It slides on its\nbelly and rams snow to dig dens.\n",
       "height_m": 0.7,
       "weight_kg": 35,
       "body_color": "brown",
@@ -38443,7 +38423,7 @@
         "Ground"
       ],
       "category": "Drill Whale",
-      "description": "It burrows through frozen tundra and\nrocky ground with its drill horn. It\nbursts out from under the ice or sand to\nambush its prey.\n",
+      "description": "It burrows through frozen tundra and\nrock with its drill horn. It bursts out\nfrom under ice or sand to ambush prey.\n",
       "height_m": 1.7,
       "weight_kg": 180,
       "body_color": "brown",
@@ -38708,7 +38688,7 @@
         "Ground"
       ],
       "category": "Drill Whale",
-      "description": "Its huge drill horn can bore through\nglaciers. It digs tunnels under the ice\nand rests on frozen shores, where its\nweight cracks the ice.\n",
+      "description": "Its huge drill horn can bore through\nglaciers. It digs tunnels under the ice\nand rests on frozen shores.\n",
       "height_m": 3,
       "weight_kg": 420,
       "body_color": "brown",
@@ -38994,7 +38974,7 @@
         "Poison"
       ],
       "category": "Warning Frog",
-      "description": "Its bright frill warns others of the\npoison it carries. It lurks in marshes\nand uses the toxins in its skin to keep\npredators away.\n",
+      "description": "Its bright frill warns others of its\npoison. It lurks in marshes and uses its\nskin toxins to keep predators away.\n",
       "height_m": 0.8,
       "weight_kg": 24.3,
       "body_color": "green",
@@ -39231,7 +39211,7 @@
         "Fire"
       ],
       "category": "Toxic Frill",
-      "description": "Its frill is now larger and brighter,\nand its skin makes a stronger poison. It\nfrightens rivals by raising itself up to\nits full height.\n",
+      "description": "Its frill is larger and brighter, and its\nskin makes a stronger poison. It scares\nrivals by rising to full height.\n",
       "height_m": 1.4,
       "weight_kg": 56.8,
       "body_color": "green",
@@ -39533,7 +39513,7 @@
         "Fire"
       ],
       "category": "Toxic Crown",
-      "description": "It rules its land with a frill that\nreleases a paralysing mist. Its poison\ngrows stronger with age, and a brief\nbreath of it causes visions.\n",
+      "description": "It rules its land with a frill that\nreleases a paralyzing mist. Its poison\ngrows stronger with age.\n",
       "height_m": 1.9,
       "weight_kg": 87.6,
       "body_color": "yellow",
@@ -39867,8 +39847,8 @@
         "Psychic",
         "Steel"
       ],
-      "category": null,
-      "description": null,
+      "category": "Dream",
+      "description": "It controls both bad dreams and good\nones. Anyone it chooses can be put into\nan eternal slumber.\n",
       "height_m": null,
       "weight_kg": null,
       "body_color": null,
@@ -39958,7 +39938,7 @@
         "Rock"
       ],
       "category": "Alloy Core",
-      "description": "Its body is a tough alloy around a\ncrystal core. It lives near mineral\ndeposits and collects rare crystals to\nmake itself stronger.\n",
+      "description": "Its body is a tough alloy around a\ncrystal core. It lives near mineral\ndeposits and collects rare crystals.\n",
       "height_m": 1.3,
       "weight_kg": 82.4,
       "body_color": "white",
@@ -40201,7 +40181,7 @@
         "Rock"
       ],
       "category": "Crystal",
-      "description": "Its body has fully crystallised, and the\nred gem it carried has fused with its\nhands into sharp crystal claws. It\nguards rich crystal veins.\n",
+      "description": "Its body is fully crystallized, and its\nred gem has fused with its hands into\nsharp claws.\n",
       "height_m": 1.9,
       "weight_kg": 134.6,
       "body_color": "gray",
@@ -40483,7 +40463,7 @@
         "Ghost"
       ],
       "category": "Wisp",
-      "description": "A drifting mass of spirit flames, said\nto be the soul of an ancient dragon. Its\neerie fire burns away memories instead\nof matter.\n",
+      "description": "A drifting mass of spirit flames, said to\nbe the soul of an ancient dragon. Its\nfire burns away memories, not matter.\n",
       "height_m": 1.2,
       "weight_kg": 4,
       "body_color": "purple",
@@ -40727,7 +40707,7 @@
         "Ghost"
       ],
       "category": "Wisp",
-      "description": "Its spirit flames have hardened into\njagged armour. It stalks ruined castles\non all fours, leaving trails of burning\nshadows behind it.\n",
+      "description": "Its spirit flames have hardened into\njagged armor. It stalks ruined castles\non all fours, trailing burning shadows.\n",
       "height_m": 3,
       "weight_kg": 150,
       "body_color": "red",
@@ -41024,7 +41004,7 @@
         "Steel"
       ],
       "category": "Liquid Ghost",
-      "description": "Its body is made of a strange liquid. It\nappears where strong feelings linger and\nsoaks them up into its floating drops of\nwater.\n",
+      "description": "Its body is made of a strange liquid. It\nappears where strong feelings linger\nand soaks them into its water drops.\n",
       "height_m": 0.8,
       "weight_kg": 12.4,
       "body_color": "blue",
@@ -41265,7 +41245,7 @@
         "Flying"
       ],
       "category": "Cat Bat",
-      "description": "It hangs upside down in dark caves and\npurrs in its sleep. At night it flies\nout to hunt, and its yellow eyes shine\nin the dark.\n",
+      "description": "It hangs upside down in dark caves and\npurrs in its sleep. At night it flies out\nto hunt, yellow eyes shining.\n",
       "height_m": 0.4,
       "weight_kg": 4.1,
       "body_color": "purple",
@@ -41511,7 +41491,7 @@
         "Flying"
       ],
       "category": "Vampire",
-      "description": "It swoops down on prey from above with\nits huge mouth wide open. It drains\ntheir energy and leaves them too weak to\nfly away.\n",
+      "description": "It swoops down on prey with its huge\nmouth wide open. It drains their energy\nand leaves them too weak to fly away.\n",
       "height_m": 1.1,
       "weight_kg": 31.9,
       "body_color": "purple",
@@ -42011,7 +41991,7 @@
         "Dragon"
       ],
       "category": "Steel Drake",
-      "description": "Its armour is harder than any metal made\nby people. With one beat of its blade-\nedged wings it can slice through a steel\ntower.\n",
+      "description": "Its armor is harder than any metal made\nby people. One beat of its bladed wings\ncan slice through a steel tower.\n",
       "height_m": 1.7,
       "weight_kg": 83,
       "body_color": "gray",
@@ -42272,7 +42252,7 @@
         "Ground"
       ],
       "category": "Primal",
-      "description": "It was the top predator of its time. It\nruns on six legs and spreads its rainbow\nwings to glide down on its prey from\ncliffs.\n",
+      "description": "It was the top predator of its time. It\nruns on six legs and spreads its rainbow\nwings to glide down on prey from cliffs.\n",
       "height_m": 3.5,
       "weight_kg": 280,
       "body_color": "green",
@@ -42484,7 +42464,7 @@
         "Fire"
       ],
       "category": "Tusk",
-      "description": "It charges with its great striped tusks.\nThe swirl on its head spins when it gets\nangry, and it can hypnotise foes who\nstare at it.\n",
+      "description": "It charges with its great striped\ntusks. The swirl on its head spins when\nit is angry and can hypnotize foes.\n",
       "height_m": 1.3,
       "weight_kg": 120,
       "body_color": "red",
@@ -42714,7 +42694,7 @@
         "Poison"
       ],
       "category": "Rock",
-      "description": "It looks like an ordinary rock until it\ngets up and walks away. Toxic moss grows\nin the cracks of its body and poisons\nanyone who touches it.\n",
+      "description": "It looks like an ordinary rock until it\nstands up and walks away. Toxic moss in\nits cracks poisons what it touches.\n",
       "height_m": 1.3,
       "weight_kg": 76.7,
       "body_color": "gray",
@@ -42751,7 +42731,7 @@
         {
           "into": "steinarur",
           "method": "other",
-          "note": "Levled up with pokerus"
+          "note": "level up with pokerus"
         }
       ],
       "forms": [],
@@ -42962,7 +42942,7 @@
         "Poison"
       ],
       "category": "Moai",
-      "description": "It stands still on hilltops for years\nlike an old statue. When disturbed, it\nswings its heavy stone arms and spreads\npoisonous dust.\n",
+      "description": "It stands still on hilltops for years\nlike an old statue. When disturbed, it\nswings stone arms and spreads poison.\n",
       "height_m": 2,
       "weight_kg": 210,
       "body_color": "gray",
@@ -43193,7 +43173,7 @@
         "Psychic"
       ],
       "category": "Toadstool",
-      "description": "It floats around forests with a worried\nlook. Breathing in the spores from its\ncap causes strange visions and fits of\nlaughter.\n",
+      "description": "It floats around forests with a worried\nlook. Breathing the spores from its cap\ncauses visions and fits of laughter.\n",
       "height_m": 1.2,
       "weight_kg": 42,
       "body_color": "red",
@@ -43451,7 +43431,7 @@
         "Psychic"
       ],
       "category": "Toadstool",
-      "description": "It floats in a cloud of its own spores.\nIts psychic waves make those around it\ndizzy, and they wander in circles for\nhours.\n",
+      "description": "It floats in a cloud of its own spores.\nIts psychic waves make those nearby\ndizzy, so they wander in circles.\n",
       "height_m": 1.6,
       "weight_kg": 58,
       "body_color": "blue",
@@ -43677,7 +43657,7 @@
         "Bug"
       ],
       "category": "Fat Fly",
-      "description": "It is too fat to fly well and bumps into\nwalls all day. It eats anything left\nlying around and is always grinning with\nits mouth open.\n",
+      "description": "It is too fat to fly well and bumps into\nwalls all day. It eats anything left\nlying around, grinning widely.\n",
       "height_m": 0.4,
       "weight_kg": 6,
       "body_color": "white",
@@ -43876,7 +43856,7 @@
         "Bug"
       ],
       "category": "Lazy Fly",
-      "description": "It is too lazy to move and lies on its\nback all day. Leaves sprout from its\nbody, and it is often mistaken for a\nturnip in the field.\n",
+      "description": "It is too lazy to move and lies on its\nback all day. Leaves sprout from its\nbody, and it is mistaken for a turnip.\n",
       "height_m": 0.7,
       "weight_kg": 18,
       "body_color": "white",
@@ -44088,7 +44068,7 @@
         "Bug"
       ],
       "category": "Old Fly",
-      "description": "It is very old and walks with a cane\nmade from a twig. It slowly flies from\nflower to flower and tells young flies\nabout the old days.\n",
+      "description": "It is very old and walks with a twig for\na cane. It flies slowly between flowers,\ntelling young flies of the old days.\n",
       "height_m": 1.1,
       "weight_kg": 26,
       "body_color": "white",
@@ -44302,7 +44282,7 @@
         "Dark"
       ],
       "category": "Race Rat",
-      "description": "It races through city streets at top\nspeed with a flag waving from its tail.\nIt steals food from shops and is gone\nbefore anyone notices.\n",
+      "description": "It races through city streets with a\nflag waving from its tail. It steals food\nfrom shops and is gone in a flash.\n",
       "height_m": 0.4,
       "weight_kg": 10.1,
       "body_color": "blue",
@@ -44528,7 +44508,7 @@
         "Dark"
       ],
       "category": "Race Rat",
-      "description": "It runs so fast that it can outrun cars.\nIt waves the flag on its tail at the\nfinish line and laughs at those it left\nbehind.\n",
+      "description": "It runs so fast it can outrun cars. It\nwaves the flag on its tail at the finish\nline and laughs at those left behind.\n",
       "height_m": 1.1,
       "weight_kg": 37.5,
       "body_color": "blue",
@@ -44775,7 +44755,7 @@
         "Electric"
       ],
       "category": "Plasma",
-      "description": "A strange plasma Pokémon that floats\ninside a cloud of red energy. It grins\nat people and slips into electronic\ndevices to cause trouble.\n",
+      "description": "A strange plasma Pokémon that floats in\na cloud of red energy. It grins at\npeople and slips into devices.\n",
       "height_m": 0.3,
       "weight_kg": 0.3,
       "body_color": "red",
@@ -45133,7 +45113,7 @@
         "Normal"
       ],
       "category": "Helper",
-      "description": "It is a quiet and friendly Pokémon known\nfor never causing trouble for others. It\nwears a big green hood and smiles all\nthe time.\n",
+      "description": "It is a quiet, friendly Pokémon known\nfor never causing trouble. It wears a\nbig green hood and always smiles.\n",
       "height_m": 0.9,
       "weight_kg": 25,
       "body_color": "brown",
@@ -45239,7 +45219,7 @@
         "Fighting"
       ],
       "category": "Baller",
-      "description": "It stands up for Pokémon that are picked\non by others. It is tough and fearless,\nand bullies run away as soon as they see\nit coming.\n",
+      "description": "It stands up for Pokémon that are\npicked on. It is tough and fearless, and\nbullies run when they see it coming.\n",
       "height_m": 1.9,
       "weight_kg": 80,
       "body_color": "green",
@@ -45733,7 +45713,7 @@
         "Ice"
       ],
       "category": "Snowman",
-      "description": "It walks around with its hands in its\npockets and its scarf flapping in the\nwind. It is very cool and hardly ever\nshows any feelings.\n",
+      "description": "It walks with its hands in its pockets\nand its scarf flapping in the wind. It is\nvery cool and rarely shows feelings.\n",
       "height_m": 1.1,
       "weight_kg": 40,
       "body_color": "white",
@@ -45837,7 +45817,7 @@
         "Ice"
       ],
       "category": "Snowman",
-      "description": "It is very proud of its hair and checks\nit in every icy puddle. It rolls around\non its big snowball body and never lets\nits hood down.\n",
+      "description": "It is proud of its hair and checks it in\nevery icy puddle. It never lowers its\nhood.\n",
       "height_m": 1.3,
       "weight_kg": 55,
       "body_color": "white",
@@ -45946,7 +45926,7 @@
         "Electric"
       ],
       "category": "Storm Rider",
-      "description": "It rides an eagle made of pure\nelectricity. It is said to be born when\na Tbur jumped on a Zapitera during a\ngreat storm.\n",
+      "description": "It rides an eagle made of pure\nelectricity. It is said to be born when a\nTbur leapt on a Zapitera in a storm.\n",
       "height_m": 2.4,
       "weight_kg": 75,
       "body_color": "yellow",
@@ -46154,7 +46134,7 @@
         "Water"
       ],
       "category": "Ice Seal",
-      "description": "It slides happily across the ice on its\nbelly. The ice crystals on its flippers\ngrow a little bigger every time it swims\nin cold water.\n",
+      "description": "It slides happily across the ice on its\nbelly. The ice crystals on its flippers\ngrow with each swim in the cold.\n",
       "height_m": 0.5,
       "weight_kg": 8.6,
       "body_color": "white",
@@ -46393,7 +46373,7 @@
         "Water"
       ],
       "category": "Ice Seal",
-      "description": "It hunts fish in freezing seas. The ice\ncrystals on its back cut through the\nwater and let it swim faster than a\nspeedboat.\n",
+      "description": "It hunts fish in freezing seas. The ice\ncrystals on its back cut the water and\nlet it swim faster than a speedboat.\n",
       "height_m": 0.8,
       "weight_kg": 19.4,
       "body_color": "white",
@@ -46663,7 +46643,7 @@
         "Dragon"
       ],
       "category": "Ice Dragon",
-      "description": "It is the ruler of the polar seas. Its\njagged ice fins slice through icebergs,\nand its roar is said to freeze waves\nwhere they stand.\n",
+      "description": "It rules the polar seas. Its jagged ice\nfins slice through icebergs, and its\nroar is said to freeze waves in place.\n",
       "height_m": 1.5,
       "weight_kg": 65.8,
       "body_color": "blue",
@@ -46917,7 +46897,7 @@
         "Poison"
       ],
       "category": "Hatchling",
-      "description": "It has just hatched and still partially hides in\nits eggshell, careful about stepping into the world. It is curious, yet timid, and it pulls in its head at the slightest\nsound.\n",
+      "description": "It has just hatched and still half hides\nin its eggshell. It is curious but timid,\nand pulls in its head at any sound.\n",
       "height_m": 0.4,
       "weight_kg": 6.7,
       "body_color": "purple",
@@ -47165,7 +47145,7 @@
         "Ghost"
       ],
       "category": "Ghost Turtle",
-      "description": "The back half of this turtle's shell has turned\ninto a poisonous, floating gas. It drifts\nslowly through the sea and poisons fish\nthat swim too close.\n",
+      "description": "The back half of its shell has turned\ninto floating poison gas. It drifts\nthrough the sea and poisons fish.\n",
       "height_m": 1.4,
       "weight_kg": 51.9,
       "body_color": "purple",
@@ -47494,7 +47474,7 @@
         "Poison"
       ],
       "category": "Ghost Turtle",
-      "description": "It wanders through old swamps on its\nstrong legs. A poisonous purple mist\nseeps from its shell and makes plants\nwither where it walks.\n",
+      "description": "It wanders through old swamps on\nstrong legs. A poisonous purple mist\nseeps from its shell and withers plants.\n",
       "height_m": 1.4,
       "weight_kg": 51.9,
       "body_color": "purple",
@@ -48028,8 +48008,8 @@
         "Steel",
         "Fairy"
       ],
-      "category": null,
-      "description": null,
+      "category": "Kitten",
+      "description": "A small, cute cat with smooth white fur\nand silver and bronze markings. Its big\nyellow eyes look sweet and curious.\n",
       "height_m": 0.4,
       "weight_kg": 7,
       "body_color": "gray",
@@ -48117,8 +48097,8 @@
         "Steel",
         "Fairy"
       ],
-      "category": null,
-      "description": null,
+      "category": "Lion",
+      "description": "A sleek lion with smooth white fur and\nsilver and bronze accents on its mane.\nIts yellow eyes look commanding.\n",
       "height_m": 1.2,
       "weight_kg": 260,
       "body_color": "white",
@@ -48841,7 +48821,7 @@
         "Ghost"
       ],
       "category": "Phantom ray",
-      "description": "It guards the waters off Kristiansand. Its glowing fins guide lost sailors home. Beneath its jaws, tiny limbs grasp prey and a ghastly horror is unveiled. Locals insist it only visits in fine weather.",
+      "description": "It guards the waters off Kristiansand.\nIts glowing fins guide lost sailors home\nin fine weather.\n",
       "height_m": 2.4,
       "weight_kg": 180,
       "body_color": "black",
@@ -49025,7 +49005,7 @@
         "Bug"
       ],
       "category": "Ball Drake",
-      "description": "It drags a ball around on a cord tied to\nits tail and never lets go of it. It\nshouts loudly at anything that tries to\ntake its ball.\n",
+      "description": "It drags a ball on a cord tied to its\ntail and never lets go. It shouts at\nanything that tries to take its ball.\n",
       "height_m": 0.4,
       "weight_kg": 6.3,
       "body_color": "red",
@@ -49280,7 +49260,7 @@
         "Bug"
       ],
       "category": "Ball Drake",
-      "description": "The ball on its tail has grown into part\nof its body. It swings it like a hammer\nand is very proud of how heavy it has\nbecome.\n",
+      "description": "The ball on its tail has grown into part\nof its body. It swings the ball like a\nhammer and is proud of its weight.\n",
       "height_m": 1.4,
       "weight_kg": 60,
       "body_color": "blue",
@@ -49553,7 +49533,7 @@
         "Bug"
       ],
       "category": "Ball Drake",
-      "description": "It flies on four golden insect wings.\nThe ball at the end of its tail shines\nlike gold, and it is said that nothing\ncan escape once caught by it.\n",
+      "description": "It flies on four golden insect wings. The\nball on its tail shines like gold, and\nnothing escapes once caught by it.\n",
       "height_m": 2,
       "weight_kg": 150,
       "body_color": "blue",
@@ -49900,7 +49880,7 @@
         "Rock"
       ],
       "category": "Lion",
-      "description": "Santrock stores the sun’s warmth in the stones covering its shoulders.\nThese stones keep it warm long after sunset.\nThe flame on its tail flickers brightly when it gets excited.\nStill learning to control its fire, it sometimes sneezes out tiny embers.\n",
+      "description": "It stores the sun's warmth in the\nstones on its shoulders. Its tail flame\nflickers when it is excited.\n",
       "height_m": 0.8,
       "weight_kg": 40,
       "body_color": "yellow",
@@ -50162,7 +50142,7 @@
         "Rock"
       ],
       "category": "Lion",
-      "description": "Heat builds deep within Cindreon’s stone-armored shoulders. When threatened, it rises onto its hind legs and releases twin streams of flame from its kilns. The rocks along its back remain warm long after sunset. Master of fire and roasting unsuspecting prey. Freakishly sneaky.",
+      "description": "When threatened, it rises on its hind\nlegs and shoots twin streams of flame\nfrom the kilns in its stone shoulders.\n",
       "height_m": 1.5,
       "weight_kg": 100,
       "body_color": "yellow",
@@ -50432,8 +50412,8 @@
         "Fire",
         "Rock"
       ],
-      "category": "Solar lion evolution",
-      "description": "Custodix guards the sunny shores of Kristiansand.\nIts celestial forehead symbol draws in sunlight and drives away storm clouds.\nThough fur conceals its eyes, it senses movement through warmth and vibrations in stone.\nDespite its divine stature, it is notoriously weak to pop-up religions and sand.\n",
+      "category": "Solar Lion",
+      "description": "It guards the sunny shores of\nKristiansand. The sun mark on its\nforehead draws in sunlight.\n",
       "height_m": 2.2,
       "weight_kg": 100,
       "body_color": "yellow",
@@ -50740,8 +50720,8 @@
         "Rock",
         "Fairy"
       ],
-      "category": null,
-      "description": null,
+      "category": "Gem",
+      "description": "Its body is made of gemstones. Six\nancient minerals are said to meet in its\niridescent horn and bend reality.\n",
       "height_m": null,
       "weight_kg": null,
       "body_color": null,
@@ -50835,7 +50815,7 @@
         "Electric"
       ],
       "category": "Paradox",
-      "description": "It is said to be a future form of a\nplant Pokémon. Wires twist all over its\nbody, and it plugs its hands into\noutlets to feed on power.\n",
+      "description": "It is said to be a future form of a plant\nPokémon. Wires twist all over it, and it\nplugs its hands into outlets to feed.\n",
       "height_m": 0.7,
       "weight_kg": 4,
       "body_color": "yellow",
@@ -51066,7 +51046,7 @@
         "Fire"
       ],
       "category": "Berserker",
-      "description": "Legends tell of Wild Claws roaming frozen wastelands alongside ancient tribes of warriors. The flames burning atop its head never go out. Its enormous claws and armor are made from a mysterious ice that never melts. Victims of its claws describe the wounds as an unbearable sensation of burning frostbite, as if their flesh were being frozen and scorched at the same time",
+      "description": "Flames atop its head never go out. Its\nclaws of never-melting ice cause burning\nfrostbite.\n",
       "height_m": 1.3,
       "weight_kg": 50,
       "body_color": null,
@@ -51305,7 +51285,7 @@
         "Fighting"
       ],
       "category": "Prowler",
-      "description": "It prowls on all fours, low to the\nground, and pounces with surprising\nforce. A trail of purple smoke rises\nfrom its tail when it is ready to fight.\n",
+      "description": "It prowls low on all fours and pounces\nwith surprising force. Purple smoke\nrises from its tail when it is ready.\n",
       "height_m": 1.1,
       "weight_kg": 45,
       "body_color": "black",
@@ -51533,7 +51513,7 @@
         "Dragon"
       ],
       "category": "Mystic Goat",
-      "description": "It wanders lonely mountain peaks. The\norb at the tip of its tail holds great\npsychic power, and it can bend the space\naround it.\n",
+      "description": "It wanders lonely mountain peaks. The\norb on its tail holds great psychic\npower and can bend space.\n",
       "height_m": 1.3,
       "weight_kg": 40.3,
       "body_color": "black",
@@ -51795,7 +51775,7 @@
         "Dark"
       ],
       "category": "Curse King",
-      "description": "It is said to be a cursed king of old\nwho was sealed away. Its fiery rage\nburns so hot that the ground cracks\nunder its feet.\n",
+      "description": "It is said to be a cursed king of old who\nwas sealed away. Its fiery rage burns\nso hot that the ground cracks under it.\n",
       "height_m": 2,
       "weight_kg": 179.6,
       "body_color": "brown",
@@ -52045,7 +52025,7 @@
         "Fire"
       ],
       "category": "Engine",
-      "description": "An engine burns inside its body. It runs\non its long legs at great speed and\nsparks fly from the glowing pipes along\nits back.\n",
+      "description": "An engine burns inside its body. It runs\nat great speed on long legs, and sparks\nfly from the glowing pipes on its back.\n",
       "height_m": 1.5,
       "weight_kg": 50.5,
       "body_color": "black",
@@ -52337,7 +52317,7 @@
         "Water"
       ],
       "category": "Tidal Fox",
-      "description": "It walks on the surface of the sea. With\na swing of its many tails it raises\ngreat waves, and its icy breath turns\nthem to frost.\n",
+      "description": "It walks on the sea's surface. A swing\nof its many tails raises great waves,\nand its icy breath frosts them.\n",
       "height_m": 1.7,
       "weight_kg": 66.1,
       "body_color": "blue",
@@ -52608,7 +52588,7 @@
         "Steel"
       ],
       "category": "Gladiator",
-      "description": "It fights with a sword and shield and\nhas never lost a duel. Its gaze is so\nheavy that foes feel as if gravity is\npulling them down.\n",
+      "description": "It fights with sword and shield and has\nnever lost a duel. Its gaze is so heavy\nthat foes feel pulled down.\n",
       "height_m": 2,
       "weight_kg": 180,
       "body_color": "purple",
@@ -52752,7 +52732,7 @@
         "Flying"
       ],
       "category": "Pegasus",
-      "description": "It gallops across the night sky on its\nwhite wings. The swirling orb on its\nchest shines like a galaxy, and its\ntrail looks like stars.\n",
+      "description": "It gallops across the night sky on white\nwings. The swirling orb on its chest\nshines like a galaxy.\n",
       "height_m": 1.9,
       "weight_kg": 110,
       "body_color": "white",
@@ -52974,7 +52954,7 @@
         "Fire"
       ],
       "category": "Hellhound",
-      "description": "It guards the gates of the underworld\nwith its three heads. Purple flames rise\nfrom its back, and it lets no one pass\nin either direction.\n",
+      "description": "It guards the gates of the underworld\nwith its three heads. Purple flames rise\nfrom its back, and it lets no one pass.\n",
       "height_m": 1.9,
       "weight_kg": 140,
       "body_color": "yellow",
@@ -53081,7 +53061,7 @@
         "Dragon"
       ],
       "category": "Meteor",
-      "description": "It falls from the sky like a meteor. A\ngreat fiery dragon spirit coils around\nits body and burns anything that comes\ntoo close.\n",
+      "description": "It falls from the sky like a meteor. A\ngreat fiery dragon spirit coils around it\nand burns anything that comes close.\n",
       "height_m": 5,
       "weight_kg": 180,
       "body_color": "red",
@@ -53306,7 +53286,7 @@
         "Flying"
       ],
       "category": "Forest Elk",
-      "description": "It is said to be the guardian of old\nforests. Golden rings float around its\nleafy antlers, and the leaves of its\nwing rustle like a breeze.\n",
+      "description": "It is said to guard old forests. Golden\nrings float around its leafy antlers,\nand its leaf wing rustles like a breeze.\n",
       "height_m": 2,
       "weight_kg": 230,
       "body_color": "brown",
@@ -53572,7 +53552,7 @@
         "Fairy"
       ],
       "category": "Aurora",
-      "description": "Its antlers shine like the northern\nlights. Once in a while it gallops\nacross the night sky, and many people\ngather to watch it.\n",
+      "description": "Its antlers shine like the northern\nlights. Now and then it gallops across\nthe night sky as crowds watch.\n",
       "height_m": 2.3,
       "weight_kg": 320,
       "body_color": "white",
@@ -53838,7 +53818,7 @@
         "Psychic"
       ],
       "category": "Rocket Deer",
-      "description": "It turns the orbs on its antlers into\nrocket flames with its psychic power and\nflies at great speed. When angered, its\nantlers blaze like comets.\n",
+      "description": "It turns its antler orbs into rocket\nflames with psychic power and flies\nfast. Its antlers blaze like comets.\n",
       "height_m": 1.9,
       "weight_kg": 210,
       "body_color": "blue",
@@ -54349,7 +54329,7 @@
         "Grass"
       ],
       "category": "Creeper",
-      "description": "It sneaks up silently behind people. If\nit gets too close it starts to hiss, so\nstep away quickly when you hear the\nsound.\n",
+      "description": "It sneaks up silently behind people. If\nit gets too close it starts to hiss, so\nstep away quickly when you hear it.\n",
       "height_m": 3,
       "weight_kg": 215,
       "body_color": "green",
@@ -54626,7 +54606,7 @@
         "Steel"
       ],
       "category": "Iron Golem",
-      "description": "It protects villages and the people\nliving there. Vines grow on its iron\nbody, and it gently gives flowers to\nchildren it trusts.\n",
+      "description": "It protects villages and the people in\nthem. Vines grow on its iron body, and it\ngives flowers to trusted children.\n",
       "height_m": 2.5,
       "weight_kg": 567.9,
       "body_color": "white",
@@ -54852,7 +54832,7 @@
         "Ghost"
       ],
       "category": "Wither",
-      "description": "It has three skull heads and fires dark\nblasts from all of them. Wherever it\nfloats, plants wither and the ground\nturns to black sand.\n",
+      "description": "It has three skull heads and fires dark\nblasts from all of them. Where it floats,\nplants wither and the ground blackens.\n",
       "height_m": 2,
       "weight_kg": 82.2,
       "body_color": "black",
@@ -55105,8 +55085,8 @@
         "Flying",
         "Poison"
       ],
-      "category": "Weather Switch",
-      "description": "It stores three swords made of gaseous matter within its body. The oily coating on its wings and tail lets it glide through any weather. It flips the weather at will, bringing balance to the skies above the sea.",
+      "category": "Weather Flip",
+      "description": "It hides three swords of gas in its\nbody, and its oily wings let it glide in\nany weather. It flips the weather.\n",
       "height_m": 4,
       "weight_kg": 200,
       "body_color": "white",
@@ -55342,8 +55322,8 @@
         "Water",
         "Ground"
       ],
-      "category": "Fjellfisk",
-      "description": "Bergflabbser is a rare Pokémon that dwells in the fjords of Bergen. The seven mountains on its back form a living ecosystem, and the Ulriken pillar serves as its guiding beacon. It summons rain with its Drizzle and moves silently through the deep, using its wide mouth to catch prey.",
+      "category": "Mount Fish",
+      "description": "A rare Pokémon of the Bergen fjords.\nThe seven mountains on its back form a\nliving ecosystem.\n",
       "height_m": 99,
       "weight_kg": 9999,
       "body_color": "brown",
@@ -55578,7 +55558,7 @@
         "Grass"
       ],
       "category": "Ghost Ship",
-      "description": "Long ago, Gravriel was the first mate of a cruel pirate. After betrayal, he was cast into the ocean, left to rot with his ship. Now, he haunts the seabed, seeking those who dare to steal from the deep.",
+      "description": "Gravriel was a pirate's first mate, cast\ninto the sea after a betrayal. He\nhaunts the seabed, hunting thieves.\n",
       "height_m": 2.1,
       "weight_kg": 78.6,
       "body_color": "black",
@@ -55852,7 +55832,7 @@
         "Water"
       ],
       "category": "Pirate",
-      "description": "It roams the seven seas with a ship on\nits back. It raids other ships with its\nlong tusks, and it is said to hide its\ntreasure on lonely islands.\n",
+      "description": "It roams the seven seas with a ship on\nits back. It raids ships with its long\ntusks and hides treasure on islands.\n",
       "height_m": 3,
       "weight_kg": 410,
       "body_color": "black",
@@ -56136,7 +56116,7 @@
         "Flying"
       ],
       "category": "Creation",
-      "description": "It is said to have existed before time\nitself. It shaped the world, creating\nboth light and shadow to keep reality in\nbalance.\n",
+      "description": "It is said to have existed before time\nitself. It shaped the world, creating\nlight and shadow to keep it balanced.\n",
       "height_m": 12.8,
       "weight_kg": 729,
       "body_color": "purple",
@@ -56236,7 +56216,7 @@
         "Dark"
       ],
       "category": "Fallen Halo",
-      "description": "It is said to have fallen from the\nheavens. It dwells in shadowy places and\nis still guided by the faint halo\nfloating above its head.\n",
+      "description": "It is said to have fallen from the\nheavens. It dwells in shadows, still\nguided by the faint halo above its head.\n",
       "height_m": 2.3,
       "weight_kg": 96.4,
       "body_color": "black",
@@ -56490,7 +56470,7 @@
         "Psychic"
       ],
       "category": "Jellyfish",
-      "description": "Its brain floats inside a glass dome on\nits head. It reads the thoughts of its\nprey and wraps them in its long striped\nbody.\n",
+      "description": "Its brain floats inside a glass dome on\nits head. It reads the thoughts of prey\nand wraps them in its striped body.\n",
       "height_m": 2.2,
       "weight_kg": 28,
       "body_color": "purple",
@@ -56819,7 +56799,7 @@
         "Psychic"
       ],
       "category": "Eye Tyrant",
-      "description": "The eyes in its palms see the thoughts\nof others. It never sleeps, and those\nwho meet its gaze in the dark feel as if\nthey are being watched.\n",
+      "description": "The eyes in its palms see the thoughts\nof others. It never sleeps, and those\nwho meet its gaze feel watched.\n",
       "height_m": 1.7,
       "weight_kg": 85,
       "body_color": "red",
@@ -57089,7 +57069,7 @@
         "Fighting"
       ],
       "category": "Thunder Fist",
-      "description": "It trains its body every day and fights\nwith fast, crackling punches. It pulls a\nfierce pose before each fight to scare\nits foe.\n",
+      "description": "It trains every day and fights with\nfast, crackling punches. It strikes a\nfierce pose before each fight.\n",
       "height_m": 1.7,
       "weight_kg": 75,
       "body_color": "white",
@@ -57645,7 +57625,7 @@
         "Electric"
       ],
       "category": "Handheld",
-      "description": "It has two screens, and its face moves\nbetween them. It walks around on its\nlittle legs looking for someone to play\ngames with.\n",
+      "description": "It has two screens, and its face moves\nbetween them. It walks on little legs,\nlooking for someone to play games with.\n",
       "height_m": 1.8,
       "weight_kg": 66.6,
       "body_color": "white",
@@ -57878,7 +57858,7 @@
         "Steel"
       ],
       "category": "Blade Bloom",
-      "description": "It was never defeated in battle. Its\nscythe arm cuts like the wind, and when\nit spreads its petals it bursts into a\nblooming storm of fire.\n",
+      "description": "It was never defeated in battle. Its\nscythe arm cuts like the wind, and its\npetals burst into a blooming fire storm.\n",
       "height_m": 1.7,
       "weight_kg": 109.9,
       "body_color": "red",
@@ -58166,7 +58146,7 @@
         "Ground"
       ],
       "category": "Sand Dream",
-      "description": "It floats over deserts at night. The\nrainbow clouds at the ends of its arms\nmake sand fly, and it sends sweet dreams\nto those who sleep.\n",
+      "description": "It floats over deserts at night. The\nrainbow clouds on its arms stir up sand,\nand it sends sweet dreams to sleepers.\n",
       "height_m": 0.8,
       "weight_kg": 20,
       "body_color": "brown",

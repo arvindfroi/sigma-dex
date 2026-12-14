@@ -11,8 +11,8 @@ A Pokemon is complete when every item below is filled in. What each field means:
 |------|------|----------:|
 | Identity | types | 232 / 232 |
 | Identity | designer credit | 229 / 232 |
-| Dex page | category | 219 / 232 |
-| Dex page | description | 219 / 232 |
+| Dex page | category | 223 / 232 |
+| Dex page | description | 223 / 232 |
 | Dex page | height | 224 / 232 |
 | Dex page | weight | 224 / 232 |
 | Dex page | body color | 222 / 232 |
@@ -794,9 +794,9 @@ DS sprites for Origin HeartGold (approved in the sprite studio, not counted in t
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #149 [Paradoxia](data/species/paradoxia.yaml) - 34%
+### #149 [Paradoxia](data/species/paradoxia.yaml) - 41%
 
-- **Dex page:** category, description, height, weight, body color
+- **Dex page:** height, weight, body color
 - **Stats:** catch rate, base exp, growth rate, base friendship
 - **Breeding:** gender, egg groups, egg cycles
 - **Moves:** TM/HM moves
@@ -1008,9 +1008,8 @@ DS sprites for Origin HeartGold (approved in the sprite studio, not counted in t
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon, shiny palette, cry
 
-### #186 [Frankline](data/species/franklin.yaml) - 34%
+### #186 [Frankline](data/species/franklin.yaml) - 41%
 
-- **Dex page:** category, description
 - **Stats:** catch rate, base exp, growth rate, base friendship
 - **Breeding:** gender, egg groups, egg cycles
 - **Moves:** level-up moves, TM/HM moves
@@ -1018,9 +1017,8 @@ DS sprites for Origin HeartGold (approved in the sprite studio, not counted in t
 - **Design:** concept
 - **Art:** front sprite, front animation frame, back sprite, icon, footprint, cry
 
-### #187 [Franklion](data/species/franklion.yaml) - 34%
+### #187 [Franklion](data/species/franklion.yaml) - 41%
 
-- **Dex page:** category, description
 - **Stats:** catch rate, base exp, growth rate, base friendship
 - **Breeding:** gender, egg groups, egg cycles
 - **Moves:** level-up moves, TM/HM moves
@@ -1113,9 +1111,9 @@ DS sprites for Origin HeartGold (approved in the sprite studio, not counted in t
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon, shiny palette
 
-### #222 [Primal Gem](data/species/primal-gem.yaml) - 31%
+### #222 [Primal Gem](data/species/primal-gem.yaml) - 38%
 
-- **Dex page:** category, description, height, weight, body color
+- **Dex page:** height, weight, body color
 - **Stats:** EV yield, catch rate, base exp, growth rate, base friendship
 - **Breeding:** gender, egg groups, egg cycles
 - **Moves:** TM/HM moves
