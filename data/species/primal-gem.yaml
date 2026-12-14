@@ -70,10 +70,35 @@ learnset:
   # e.g. [{level: 1, move: Tackle}, {level: 7, move: Vine Whip}]; level 0 = learned when evolving into this Pokemon
   level_up:
     - {level: 1, move: Trick Room}
+    - {level: 1, move: Harden}
+    - {level: 1, move: Rock Blast}
+    - {level: 1, move: Tackle}
+    - {level: 7, move: Guard Split}
+    - {level: 8, move: Fairy Wind}
+    - {level: 14, move: Smack Down}
+    - {level: 21, move: Flail}
+    - {level: 24, move: Horn Attack}
+    - {level: 28, move: Ancient Power}
     - {level: 30, move: Power Gem}
+    - {level: 35, move: Rock Polish}
+    - {level: 36, move: Iron Defense}
+    - {level: 42, move: Light Screen}
     - {level: 45, move: Infinity beam}
-  tm_hm: []              # e.g. [Cut, Solar Beam] - only the game's TMs and HMs
-  tutor: []              # moves a move tutor can teach it
+    - {level: 55, move: Dazzling Gleam}
+    - {level: 56, move: Skill Swap}
+    - {level: 70, move: Stealth Rock}
+    - {level: 77, move: Moonblast}
+    - {level: 84, move: Stone Edge}
+  # e.g. [Cut, Solar Beam] - only the game's TMs and HMs
+  tm_hm: [Calm Mind, Toxic, Hidden Power, Sunny Day, Hyper Beam, Light Screen, Protect,
+          Rain Dance, Safeguard, Frustration, Return, Psychic, Double Team, Reflect,
+          Sandstorm, Rock Tomb, Facade, Secret Power, Rest, Skill Swap, Focus Blast, Endure,
+          Giga Impact, Rock Polish, Flash, Stone Edge, Gyro Ball, Stealth Rock, Psych Up,
+          Rock Slide, Sleep Talk, Swagger, Substitute, Flash Cannon, Trick Room, Psyshock,
+          Bulldoze, Draining Kiss, Play Rough, Mystical Fire, Meteor Beam, Scorching Sands]
+  # moves a move tutor can teach it
+  tutor: [Ancient Power, Body Slam, Charm, Dazzling Gleam, Earth Power, Endeavor, Heal Bell,
+          Power Gem]
   egg: []                # only needed for the first stage of an evolution line
 
 # --- Where it is found ---
@@ -86,7 +111,12 @@ design:
   notes:
   wishes: bulky special attacker. # for Claude: how it should play, move ideas
   claude_fill: true      # true = Claude may fill in what is missing
-  filled_by_claude: []   # fields Claude filled in (people can change them)
+  # fields Claude filled in (people can change them)
+  filled_by_claude: [level-up moves, "TM/HM moves", tutor moves]
+  claude_sure:             # how sure Claude is about each field it filled in, 0-100 (docs/DEX_DATA.md#letting-claude-fill-in-a-pokemon)
+    level-up moves: 71
+    "TM/HM moves": 76
+    tutor moves: 66
   body_shape: a serpentine body # for the sprite studio, e.g. a quadruped body (docs/ART.md#the-sprite-studio)
   movement: It slithers along the ground.
   look: it's body is made of gemstones # what it looks like, a few plain sentences: It is a ...

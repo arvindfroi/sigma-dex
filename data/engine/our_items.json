@@ -1,0 +1,8 @@
+{
+ "about": "Our own held items in the game (ids after Origin's 0-790, kept in the game repo's dex/item_slots.yaml; names at most 12 letters). The team builder lists them next to Origin's items. Add a new one here when the game gets it.",
+ "items": [
+  {"name": "Leafaxerite", "species": "leafaxer", "form": "Mega", "desc": "Mega Stone. Held by Leafaxer: it becomes Mega Leafaxer in battle."},
+  {"name": "Warralierite", "species": "warrallier", "form": "Mega", "desc": "Mega Stone. Held by Warrallier: it becomes Mega Warrallier in battle."},
+  {"name": "Monarkhanite", "species": "blazterra", "form": "Mega", "desc": "Mega Stone. Held by Monarkhan: it becomes Mega Monarkhan in battle."}
+ ]
+}

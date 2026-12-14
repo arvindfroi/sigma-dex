@@ -67,9 +67,37 @@ forms: []
 
 # --- Moves ---
 learnset:
-  level_up: []           # e.g. [{level: 1, move: Tackle}, {level: 7, move: Vine Whip}]; level 0 = learned when evolving into this Pokemon
-  tm_hm: []              # e.g. [Cut, Solar Beam] - only the game's TMs and HMs
-  tutor: []              # moves a move tutor can teach it
+  # e.g. [{level: 1, move: Tackle}, {level: 7, move: Vine Whip}]; level 0 = learned when evolving into this Pokemon
+  level_up:
+    - {level: 1, move: Gust}
+    - {level: 1, move: Leer}
+    - {level: 1, move: Tail Whip}
+    - {level: 7, move: Roar}
+    - {level: 12, move: Hex}
+    - {level: 19, move: Wing Attack}
+    - {level: 20, move: Dragon Breath}
+    - {level: 24, move: Confuse Ray}
+    - {level: 25, move: Agility}
+    - {level: 26, move: Horn Attack}
+    - {level: 30, move: Haze}
+    - {level: 35, move: Air Slash}
+    - {level: 36, move: Shadow Ball}
+    - {level: 42, move: Take Down}
+    - {level: 50, move: Crunch}
+    - {level: 54, move: Hurricane}
+    - {level: 54, move: Thrash}
+    - {level: 60, move: Disable}
+    - {level: 72, move: Nasty Plot}
+    - {level: 90, move: Hyper Beam}
+  # e.g. [Cut, Solar Beam] - only the game's TMs and HMs
+  tm_hm: [Calm Mind, Toxic, Hidden Power, Sunny Day, Taunt, Hyper Beam, Protect, Rain Dance,
+          Frustration, Return, Psychic, Shadow Ball, Double Team, Aerial Ace, Facade,
+          Secret Power, Rest, Endure, Will-O-Wisp, Shadow Claw, Giga Impact, Dark Pulse,
+          Sleep Talk, Swagger, Substitute, Fly, Dragon Claw, Dragon Pulse, Heavy Slam,
+          Focus Blast, U-turn]
+  # moves a move tutor can teach it
+  tutor: [Air Slash, Body Slam, Brave Bird, Curse, Hurricane, Poltergeist, Night Slash,
+          Dragon Dance]
   egg: []                # only needed for the first stage of an evolution line
 
 # --- Where it is found ---
@@ -84,15 +112,18 @@ design:
   claude_fill: true      # true = Claude may fill in what is missing
   # fields Claude filled in (people can change them)
   filled_by_claude: [category, description, look, body shape, movement, body color,
-                     footprint]
+                     footprint, level-up moves, "TM/HM moves", tutor moves]
   claude_sure:             # how sure Claude is about each field it filled in, 0-100 (docs/DEX_DATA.md#letting-claude-fill-in-a-pokemon)
-    category: 90
-    description: 90
+    category: 60
+    description: 60
     look: 80
     body shape: 80
     movement: 80
-    body color: 90
+    body color: 55
     footprint: 60
+    level-up moves: 57
+    "TM/HM moves": 62
+    tutor moves: 52
   body_shape: a body with one pair of wings
   movement: It floats in the air. # e.g. It walks on four legs. / It floats in the air.
   look: "It is a huge, slender dragon with a black body and long golden spikes and horns on its head, shoulders and limbs. It has two giant lavender wings with golden frames, a glowing red star-shaped core on its chest, red eyes and a long tail of black, red and golden spikes."

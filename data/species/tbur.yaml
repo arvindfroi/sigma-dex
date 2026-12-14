@@ -64,9 +64,31 @@ forms: []
 
 # --- Moves ---
 learnset:
-  level_up: []           # e.g. [{level: 1, move: Tackle}, {level: 7, move: Vine Whip}]; level 0 = learned when evolving into this Pokemon
-  tm_hm: []              # e.g. [Cut, Solar Beam] - only the game's TMs and HMs
-  tutor: []              # moves a move tutor can teach it
+  # e.g. [{level: 1, move: Tackle}, {level: 7, move: Vine Whip}]; level 0 = learned when evolving into this Pokemon
+  level_up:
+    - {level: 1, move: Astonish}
+    - {level: 1, move: Harden}
+    - {level: 1, move: Mist}
+    - {level: 1, move: Taunt}
+    - {level: 1, move: Growl}
+    - {level: 8, move: Icy Wind}
+    - {level: 11, move: Freeze-Dry}
+    - {level: 14, move: Hail}
+    - {level: 17, move: Powder Snow}
+    - {level: 19, move: Uproar}
+    - {level: 22, move: Acid Armor}
+    - {level: 29, move: Aurora Beam}
+    - {level: 30, move: Mirror Coat}
+    - {level: 41, move: Ice Beam}
+    - {level: 45, move: Ice Fang}
+    - {level: 50, move: Blizzard}
+    - {level: 55, move: Weather Ball}
+  # e.g. [Cut, Solar Beam] - only the game's TMs and HMs
+  tm_hm: [Toxic, Hail, Hidden Power, Taunt, Ice Beam, Blizzard, Light Screen, Protect,
+          Rain Dance, Frustration, Return, Double Team, Facade, Secret Power, Rest, Attract,
+          Endure, Avalanche, Sleep Talk, Swagger, Substitute, Flash Cannon]
+  # moves a move tutor can teach it
+  tutor: [Hyper Voice, Icicle Spear, Icy Wind]
   egg: []                # only needed for the first stage of an evolution line
 
 # --- Where it is found ---
@@ -81,17 +103,20 @@ design:
   claude_fill: false     # true = Claude may fill in what is missing
   # fields Claude filled in (people can change them)
   filled_by_claude: [category, description, body shape, movement, concept, body color,
-                     footprint, height, weight]
+                     footprint, height, weight, level-up moves, "TM/HM moves", tutor moves]
   claude_sure:             # how sure Claude is about each field it filled in, 0-100 (docs/DEX_DATA.md#letting-claude-fill-in-a-pokemon)
-    height: 50
-    weight: 50
-    category: 70
-    description: 70
+    category: 60
+    description: 60
     body shape: 80
     movement: 80
-    concept: 75
-    body color: 90
+    concept: 60
+    body color: 35
     footprint: 60
+    height: 65
+    weight: 65
+    level-up moves: 80
+    "TM/HM moves": 85
+    tutor moves: 75
   body_shape: a head and a base # for the sprite studio, e.g. a quadruped body (docs/ART.md#the-sprite-studio)
   movement: It slithers along the ground.
   look: its a snowman with nice hair # what it looks like, a few plain sentences: It is a ...

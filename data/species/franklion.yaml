@@ -67,9 +67,42 @@ forms: []
 
 # --- Moves ---
 learnset:
-  level_up: []           # e.g. [{level: 1, move: Tackle}, {level: 7, move: Vine Whip}]; level 0 = learned when evolving into this Pokemon
-  tm_hm: []              # e.g. [Cut, Solar Beam] - only the game's TMs and HMs
-  tutor: []              # moves a move tutor can teach it
+  # e.g. [{level: 1, move: Tackle}, {level: 7, move: Vine Whip}]; level 0 = learned when evolving into this Pokemon
+  level_up:
+    - {level: 1, move: Growl}
+    - {level: 1, move: Harden}
+    - {level: 1, move: Leer}
+    - {level: 1, move: Protect}
+    - {level: 1, move: Tackle}
+    - {level: 3, move: Lick}
+    - {level: 6, move: Tail Whip}
+    - {level: 12, move: Bite}
+    - {level: 12, move: Metal Claw}
+    - {level: 14, move: Taunt}
+    - {level: 15, move: Headbutt}
+    - {level: 16, move: Baby-Doll Eyes}
+    - {level: 18, move: Scary Face}
+    - {level: 22, move: Screech}
+    - {level: 24, move: Slash}
+    - {level: 32, move: Iron Defense}
+    - {level: 35, move: Roar}
+    - {level: 36, move: Iron Head}
+    - {level: 39, move: Acrobatics}
+    - {level: 40, move: Iron Tail}
+    - {level: 41, move: Play Rough}
+    - {level: 44, move: Charm}
+    - {level: 45, move: Crunch}
+    - {level: 47, move: Double-Edge}
+    - {level: 55, move: Last Resort}
+  # e.g. [Cut, Solar Beam] - only the game's TMs and HMs
+  tm_hm: [Toxic, Hidden Power, Sunny Day, Hyper Beam, Light Screen, Protect, Rain Dance,
+          Frustration, Earthquake, Return, Dig, Brick Break, Double Team, Sandstorm,
+          Rock Tomb, Facade, Secret Power, Rest, Attract, Thief, Endure, Giga Impact,
+          Stone Edge, Gyro Ball, Stealth Rock, Psych Up, Rock Slide, Sleep Talk, Swagger,
+          Substitute, Flash Cannon, Heavy Slam, Bulldoze, Draining Kiss, Play Rough,
+          Body Press, Rock Smash]
+  # moves a move tutor can teach it
+  tutor: [Body Slam, Charm, Dazzling Gleam, Endeavor, Iron Head, Metal Claw]
   egg: []                # only needed for the first stage of an evolution line
 
 # --- Where it is found ---
@@ -82,7 +115,12 @@ design:
   notes:
   wishes:                # for Claude: how it should play, move ideas
   claude_fill: false     # true = Claude may fill in what is missing
-  filled_by_claude: []   # fields Claude filled in (people can change them)
+  # fields Claude filled in (people can change them)
+  filled_by_claude: [level-up moves, "TM/HM moves", tutor moves]
+  claude_sure:             # how sure Claude is about each field it filled in, 0-100 (docs/DEX_DATA.md#letting-claude-fill-in-a-pokemon)
+    level-up moves: 53
+    "TM/HM moves": 58
+    tutor moves: 48
   body_shape: a quadruped body # for the sprite studio, e.g. a quadruped body (docs/ART.md#the-sprite-studio)
   movement: It walks on four legs. # e.g. It walks on four legs. / It floats in the air.
   look: "A sleek, commanding lion-like evolution with smooth white fur, flowing silver and bronze fur accents across its mane, face, flanks, and curled tail, and piercing yellow eyes with white sparkle pupils. The reflective silver and bronze fur looks distinctly metallic while moving fluidly like fur rather than rigid armor."

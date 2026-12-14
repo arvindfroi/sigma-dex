@@ -71,9 +71,46 @@ forms:
 
 # --- Moves ---
 learnset:
-  level_up: []           # e.g. [{level: 1, move: Tackle}, {level: 7, move: Vine Whip}]; level 0 = learned when evolving into this Pokemon
-  tm_hm: []              # e.g. [Cut, Solar Beam] - only the game's TMs and HMs
-  tutor: []              # moves a move tutor can teach it
+  # e.g. [{level: 1, move: Tackle}, {level: 7, move: Vine Whip}]; level 0 = learned when evolving into this Pokemon
+  level_up:
+    - {level: 1, move: Growl}
+    - {level: 1, move: Leer}
+    - {level: 1, move: Tail Whip}
+    - {level: 1, move: Taunt}
+    - {level: 1, move: Thunder Shock}
+    - {level: 1, move: Thunder Wave}
+    - {level: 1, move: Astonish}
+    - {level: 1, move: Harden}
+    - {level: 1, move: Mist}
+    - {level: 12, move: Icy Wind}
+    - {level: 14, move: Hail}
+    - {level: 22, move: Acid Armor}
+    - {level: 24, move: Powder Snow}
+    - {level: 26, move: Charge}
+    - {level: 28, move: Parabolic Charge}
+    - {level: 28, move: Uproar}
+    - {level: 29, move: Aurora Beam}
+    - {level: 38, move: Mirror Coat}
+    - {level: 45, move: Agility}
+    - {level: 45, move: Ice Fang}
+    - {level: 49, move: Discharge}
+    - {level: 51, move: Freeze-Dry}
+    - {level: 52, move: Blizzard}
+    - {level: 53, move: Ice Beam}
+    - {level: 54, move: Thunderbolt}
+    - {level: 58, move: Thunder}
+    - {level: 58, move: Weather Ball}
+    - {level: 65, move: Volt Switch}
+  # e.g. [Cut, Solar Beam] - only the game's TMs and HMs
+  tm_hm: [Toxic, Hail, Hidden Power, Taunt, Ice Beam, Blizzard, Hyper Beam, Light Screen,
+          Protect, Rain Dance, Frustration, Thunderbolt, Thunder, Return, Double Team,
+          Shock Wave, Facade, Secret Power, Rest, Attract, Charge Beam, Endure, Giga Impact,
+          Flash, Avalanche, Thunder Wave, Sleep Talk, Natural Gift, Swagger, Substitute,
+          Electroweb, Eerie Impulse, Electric Terrain, Flash Cannon, Focus Blast,
+          Shadow Ball]
+  # moves a move tutor can teach it
+  tutor: [Body Slam, Icicle Spear, Icy Wind, Thunder Punch, Volt Switch, Weather Ball,
+          Hyper Voice]
   egg: []                # only needed for the first stage of an evolution line
 
 # --- Where it is found ---
@@ -87,14 +124,18 @@ design:
   wishes:                # for Claude: how it should play, move ideas
   claude_fill: false     # true = Claude may fill in what is missing
   # fields Claude filled in (people can change them)
-  filled_by_claude: [category, description, body color, footprint, height, weight]
+  filled_by_claude: [category, description, body color, footprint, height, weight,
+                     level-up moves, "TM/HM moves", tutor moves]
   claude_sure:             # how sure Claude is about each field it filled in, 0-100 (docs/DEX_DATA.md#letting-claude-fill-in-a-pokemon)
-    height: 40
-    weight: 40
-    category: 70
-    description: 70
-    body color: 90
+    category: 60
+    description: 60
+    body color: 55
     footprint: 60
+    height: 65
+    weight: 65
+    level-up moves: 63
+    "TM/HM moves": 68
+    tutor moves: 58
   body_shape: a body with one pair of wings
   movement: "It flies, flapping its wings."
   look: A muscely Snowman with a hat and a blue scarf standing on top of an eagle made of pure electricity. Make sure that the head of the snowman turns the same way as the head of the eagle

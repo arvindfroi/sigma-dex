@@ -87,7 +87,7 @@ HAZARDS = {"stealthrock", "spikes", "toxicspikes", "stickyweb"}
 SCREENS = {"reflect", "lightscreen", "auroraveil"}
 TYPES = md.TYPES
 # items that never belong in a battle set (catching, evolving, fossils, EV training)
-NOT_BATTLE = re.compile(r"(Ball|Fossil| Stone|Old Amber|Rare Bone|Electirizer|Magmarizer|Protector|Dragon Scale|Up-Grade|Dubious Disc|"
+NOT_BATTLE = re.compile(r"((?<!Light )(?<!Iron )Ball|Fossil|(?<!Hard) Stone|Old Amber|Rare Bone|Electirizer|Magmarizer|Protector|Dragon Scale|Up-Grade|Dubious Disc|"
                         r"Reaper Cloth|Prism Scale|Power (Anklet|Band|Belt|Bracer|Lens|Weight)|Macho Brace|Mail)$")
 
 
@@ -118,11 +118,25 @@ def cmd_items(_):
         p = md.DOCS / other
         if p.exists():
             seen |= {nid(w) for w in re.findall(r"[A-Z][A-Za-z.'’\- ]{1,20}", p.read_text(encoding="utf-8"))}
+    # Origin cuts item names to 12 letters (SafetyGoggls, UtilUmbrella, BlundrPolicy): a table cell of at most 12 letters that
+    # is no full name stands for the one longer Showdown name whose letters it keeps in order (2026-12-15: these were lost)
+    def short_of(cell):
+        c = nid(cell)
+        hits = [n for n in showdown if len(n) > 12 and nid(n)[:1] == c[:1] and nid(n) != c and len(c) >= 0.6 * len(nid(n)) and _in_order(c, nid(n))]
+        return hits[0] if len(hits) == 1 else None
+    for cell in re.findall(r"\| ([^|]{3,12}?) (?=\|)", rest):
+        if nid(cell) not in {nid(n) for n in showdown} and (full := short_of(cell)):
+            seen.add(nid(full))
     items = sorted(n for n in showdown if nid(n) in seen and n not in ("Berry", "Mail", "Stick"))
     out = {"source": "Origin HeartGold player docs (items.md, encounters.md, trades_tutors.md)",
            "battle": [n for n in items if not NOT_BATTLE.search(n)], "other": [n for n in items if NOT_BATTLE.search(n)]}
     ITEMS.write_text(json.dumps(out, indent=1) + "\n", encoding="utf-8")
     print("%d items in the game, %d for battle -> %s" % (len(items), len(out["battle"]), ITEMS.relative_to(ROOT)))
+
+
+def _in_order(short, full):
+    it = iter(full)
+    return all(ch in it for ch in short)
 
 
 def game_items():

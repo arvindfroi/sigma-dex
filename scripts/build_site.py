@@ -159,6 +159,9 @@ def main():
         # the held items you can get in Origin HeartGold (scripts/set_predictor.py items): the team builder offers only these
         "game_items": json.loads((ROOT / "data" / "engine" / "game_items.json").read_text(encoding="utf-8"))["battle"]
         if (ROOT / "data" / "engine" / "game_items.json").exists() else [],
+        # our own held items (Mega Stones), data/engine/our_items.json
+        "our_items": json.loads((ROOT / "data" / "engine" / "our_items.json").read_text(encoding="utf-8"))["items"]
+        if (ROOT / "data" / "engine" / "our_items.json").exists() else [],
         "shinies": saved("shiny"), "cries": cries,
         "official_species": json.loads(official_path.read_text(encoding="utf-8"))["species"] if official_path.exists() else [],
         # the three official Pokemon whose battle animation fits each of ours best (scripts/anim_pick.py)

@@ -63,11 +63,35 @@ forms: []
 learnset:
   # e.g. [{level: 1, move: Tackle}, {level: 7, move: Vine Whip}]; level 0 = learned when evolving into this Pokemon
   level_up:
+    - {level: 1, move: Leer}
+    - {level: 1, move: Quick Attack}
+    - {level: 1, move: Scratch}
+    - {level: 8, move: Dragon Tail}
+    - {level: 11, move: Taunt}
+    - {level: 13, move: Razor Leaf}
+    - {level: 16, move: Bite}
+    - {level: 22, move: Seed Bomb}
+    - {level: 24, move: Dragon Claw}
+    - {level: 25, move: Agility}
+    - {level: 27, move: U-turn}
+    - {level: 31, move: Slam}
     - {level: 38, move: Shed Tail}
+    - {level: 39, move: Screech}
+    - {level: 39, move: Leaf Blade}
+    - {level: 40, move: Dragon Rush}
     - {level: 42, move: Rootstorm}
-  tm_hm: []              # e.g. [Cut, Solar Beam] - only the game's TMs and HMs
-  tutor: []              # moves a move tutor can teach it
-  egg: []                # only needed for the first stage of an evolution line
+    - {level: 43, move: Crunch}
+    - {level: 55, move: Power Whip}
+  # e.g. [Cut, Solar Beam] - only the game's TMs and HMs
+  tm_hm: [Dragon Claw, Toxic, Bullet Seed, Hidden Power, Sunny Day, Protect, Rain Dance,
+          Giga Drain, Frustration, Solar Beam, Iron Tail, Return, Dig, Brick Break,
+          Double Team, Aerial Ace, Facade, Secret Power, Rest, Attract, Thief, Energy Ball,
+          Endure, Dragon Pulse, Flash, Sleep Talk, Grass Knot, Swagger, Substitute,
+          Grassy Terrain]
+  # moves a move tutor can teach it
+  tutor: [Body Slam, Draco Meteor, Endeavor, Leaf Storm, Magical Leaf, Outrage, Seed Bomb,
+          Synthesis]
+  egg: [Worry Seed, Grass Whistle] # only needed for the first stage of an evolution line
 
 # --- Where it is found ---
 encounters: []           # e.g. [{location: Route 1, method: grass, levels: 2-4, rate: 20}]
@@ -79,7 +103,13 @@ design:
   notes:
   wishes:                # for Claude: how it should play, move ideas
   claude_fill: false     # true = Claude may fill in what is missing
-  filled_by_claude: []   # fields Claude filled in (people can change them)
+  # fields Claude filled in (people can change them)
+  filled_by_claude: [level-up moves, "TM/HM moves", tutor moves, egg moves]
+  claude_sure:             # how sure Claude is about each field it filled in, 0-100 (docs/DEX_DATA.md#letting-claude-fill-in-a-pokemon)
+    level-up moves: 56
+    "TM/HM moves": 61
+    tutor moves: 51
+    egg moves: 51
   body_shape: an upright body on two legs with a tail
   movement: It walks upright on two legs.
   look:                  # what it looks like, a few plain sentences: It is a ...

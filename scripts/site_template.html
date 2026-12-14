@@ -8888,6 +8888,16 @@ const allStats = v => Object.fromEntries(STATS.map(([k]) => [k, v]));
 const blankMon = () => ({species: "", nickname: "", level: 50, item: "", ability: "", nature: "Hardy", gender: "", shiny: false,
   evs: allStats(0), ivs: allStats(31), moves: ["", "", "", ""]});
 const speciesByName = name => DEX.species.find(s => norm(s.data.name) === norm(name) || s.id === name);
+// Battle forms in the team builder (2026-12-15, Arvind: "Nebur i team builder er ikke som man forventer"): a team member keeps its
+// base species in m.species and the form's sprite id in m.form (Nebur Unfused, Mega Leafaxer, Rotom's rooms...), so the game
+// export and old teams see the same species as before; its types, stats and abilities come from the form, its moves from the base.
+const battleForms = s => ((s && s.data.forms) || []).map((fm, i) => ({fm, i})).filter(({fm}) => fm && fm.sid && fm.changes === "battle");
+function monSpecies(m) {
+  const base = speciesByName(m.species || "");
+  if (!base || !m.form) return base;
+  const f = battleForms(base).find(x => x.fm.sid === m.form);
+  return f ? formSpecies(base, f.i) : base;
+}
 
 // ---------- set suggestions (2026-11-30, Arvind: "fremhev mest brukte moves og items (som på showdown). Ev forslag og ofc. gjøre
 // team building bedre generelt og lettere for folk som ikke kjenner så mye til pokemon") ----------
@@ -8921,12 +8931,12 @@ function itemRows(sid) {
   const use = new Map(((predOf(sid) || {}).items || []).map(([n, q]) => [n, q]));
   const names = (DEX.game_items || []).length ? DEX.game_items : Object.keys(SD.items || {});
   // our own items too, once the group adds some (Arvind: "ja og de vi legger inn ofc"); none exist yet
-  const ours = ((DEX.custom || {}).item || []).filter(c => c && c.name);
+  const ours = ((DEX.custom || {}).item || []).filter(c => c && c.name).concat(DEX.our_items || []);
   return names.map(name => { const u = use.get(name), pop = POPULAR_ITEMS.indexOf(name);
     return {name, desc: (SD.items || {})[name] || "", use: u ?? null, popular: pop >= 0, order: u != null ? -1000 - u : pop >= 0 ? pop : 100}; })
     .concat(ours.map(c => ({name: c.name, desc: c.effect || c.description || "", custom: true, use: null, order: 50})));
 }
-const notInGame = item => item && (DEX.game_items || []).length && !DEX.game_items.includes(item) && !((DEX.custom || {}).item || []).some(c => c && c.name === item);
+const notInGame = item => item && (DEX.game_items || []).length && !DEX.game_items.includes(item) && !((DEX.custom || {}).item || []).concat(DEX.our_items || []).some(c => c && c.name === item);
 // how often players would use each move of this Pokemon (the move picker shows it and puts the most used first)
 function withUse(sid, rows) {
   const use = new Map(((predOf(sid) || {}).moves || []).map(([n, q]) => [norm(n), q]));
@@ -9024,6 +9034,8 @@ function setTestBox(s, fmt, redraw) {
 
 // The moves a Pokemon can have: its own learnset and every earlier stage's.
 function learnable(sid) {
+  const fo = !byId.has(sid) && formOf(sid);              // a form learns what its base learns
+  if (fo) return learnable(fo.base.id);
   const out = new Map(), seen = new Set();
   const walk = id => {
     if (seen.has(id) || !byId.has(id)) return;
@@ -9040,15 +9052,15 @@ function learnable(sid) {
   return [...out.values()];
 }
 function monStat(m, k) {
-  const s = speciesByName(m.species), base = s && (s.data.base_stats || {})[k];
+  const s = monSpecies(m), base = s && (s.data.base_stats || {})[k];
   if (!Number.isInteger(base)) return null;
   return calcStat(base, Math.max(1, Math.min(100, Number(m.level) || 50)), Number(m.ivs[k]) || 0, Number(m.evs[k]) || 0, natureMult(m.nature, k), k === "hp");
 }
-const monTypes = m => { const s = speciesByName(m.species); return s ? (s.data.types || []) : []; };
+const monTypes = m => { const s = monSpecies(m); return s ? (s.data.types || []) : []; };
 
 // Showdown's text format
 function exportMon(m) {
-  const s = speciesByName(m.species), name = s ? s.data.name : m.species;
+  const b = speciesByName(m.species), s = monSpecies(m), name = b ? b.data.name + (s && s.form ? "-" + s.form.fm.name.trim().replace(/\s+/g, "-") : "") : m.species;
   if (!name) return "";
   const lines = [(m.nickname && m.nickname !== name ? m.nickname + " (" + name + ")" : name) + (m.gender ? " (" + m.gender + ")" : "") + (m.item ? " @ " + m.item : "")];
   if (m.ability) lines.push("Ability: " + m.ability);
@@ -9078,7 +9090,13 @@ function importTeam(text) {
     const nick = first.match(/^(.*)\s\(([^()]+)\)$/);
     let name = first;
     if (nick) { m.nickname = nick[1].trim(); name = nick[2].trim(); }
-    const s = speciesByName(name);
+    let s = speciesByName(name);
+    if (!s && name.includes("-")) {                       // "Nebur-Unfused": base + battle form
+      for (let k = name.indexOf("-"); k > 0 && !s; k = name.indexOf("-", k + 1)) {
+        const b = speciesByName(name.slice(0, k)), f = b && battleForms(b).find(x => norm(x.fm.name) === norm(name.slice(k + 1)));
+        if (f) { s = b; m.form = f.fm.sid; }
+      }
+    }
     m.species = s ? s.id : name;
     if (!s) unknown.push(name);
     const moves = [];
@@ -9369,11 +9387,11 @@ function teamLibrary(team) {
 // hooks (a trainer's manual battle team, edited on the trainer's page): {save, full, removed} in place of TEAMS' own saving and redrawing
 function monEditor(m, team, redraw, hooks) {
   const save = hooks ? hooks.save : saveTeams, full = hooks ? hooks.full : renderTeams;
-  const s = speciesByName(m.species), d = s ? s.data : {}, ab = d.abilities || {};
+  const base = speciesByName(m.species), s = monSpecies(m), d = s ? s.data : {}, ab = d.abilities || {};
   const change = (fn, whole) => ev => { fn(ev.target.value); save(); if (whole) full(); else updateStats(); };
   // search by name, or by type, ability, move, egg group or category, as in Showdown (worked out once per editor)
   let speciesRows = null;
-  const speciesBox = attachPicker(textInput(s ? d.name : m.species, {placeholder: "Pokemon, type, ability or move", "aria-label": "Pokemon"}), "species",
+  const speciesBox = attachPicker(textInput(base ? base.data.name : m.species, {placeholder: "Pokemon, type, ability or move", "aria-label": "Pokemon"}), "species",
     () => speciesRows || (speciesRows = DEX.species.map(x => {
       const xd = x.data, xa = xd.abilities || {}, abs = [xa.primary, xa.secondary, xa.hidden].filter(filled);
       return {name: xd.name, order: xd.dex,
@@ -9383,12 +9401,22 @@ function monEditor(m, team, redraw, hooks) {
     })));
   speciesBox.addEventListener("change", () => {
     const x = speciesByName(speciesBox.value);
-    if (!x || (s && x.id === s.id)) return;
-    m.species = x.id; m.ability = (x.data.abilities || {}).primary || ""; m.moves = ["", "", "", ""];
+    if (!x || (base && x.id === base.id)) return;
+    m.species = x.id; m.form = ""; m.ability = (x.data.abilities || {}).primary || ""; m.moves = ["", "", "", ""];
     redraw();
   });
   const abilities = [ab.primary, ab.secondary, ab.hidden].filter(filled);
   if (s && !m.ability && abilities.length) m.ability = abilities[0];
+  // its battle forms (Mega forms also take their Mega Stone)
+  const forms = battleForms(base);
+  const formSel = forms.length ? h("select", {"aria-label": "Form", onchange: ev => {
+    m.form = ev.target.value;
+    const now = monSpecies(m), stone = m.form && (DEX.our_items || []).find(it => it.species === base.id && norm(it.form) === norm(forms.find(x => x.fm.sid === m.form).fm.name));
+    if (stone) m.item = stone.name;
+    m.ability = ((now.data.abilities || {}).primary) || "";
+    save(); full(); }},
+    h("option", {value: "", selected: !m.form ? "" : null}, base.data.name),
+    forms.map(({fm}) => h("option", {value: fm.sid, selected: m.form === fm.sid ? "" : null}, base.data.name + " " + fm.name))) : null;
   const abilitySel = h("select", {"aria-label": "Ability", onchange: change(v => { m.ability = v; }, true)},
     (abilities.length ? abilities : [m.ability || ""]).map(a => h("option", {value: a, selected: a === m.ability ? "" : null}, a + (a === ab.hidden ? " (hidden)" : ""))));
   const itemBox = attachPicker(textInput(m.item, {placeholder: "Item", "aria-label": "Item"}), "item", () => itemRows(s ? s.id : ""));
@@ -9466,7 +9494,7 @@ function monEditor(m, team, redraw, hooks) {
     h("div", {class: "tleft"},
       pic ? monImg(s, m, {class: "tpic"}) : h("div", {class: "tpic noart"}, "?"),
       s ? h("div", {class: "types"}, (d.types || []).map(typeChip)) : m.species ? h("div", {class: "badge need"}, "Not in our dex") : null,
-      field("Pokemon", speciesBox), field("Nickname", nickBox),
+      field("Pokemon", speciesBox), formSel ? field("Form", formSel) : null, field("Nickname", nickBox),
       h("div", {class: "trow"}, field("Level", levelBox), field("Gender", h("select", {onchange: change(v => { m.gender = v; })}, [["", "—"], ["M", "Male"], ["F", "Female"]].map(([v, t]) => h("option", {value: v, selected: v === m.gender ? "" : null}, t))))),
       h("label", {class: "sub", style: "display:flex;gap:6px;align-items:center"}, h("input", {type: "checkbox", checked: m.shiny ? "" : null, onchange: ev => { m.shiny = ev.target.checked; save(); redraw(); }}), "Shiny"),
       m.shiny && s && !DEX.shinies[s.id] ? h("div", {class: "sub"}, d.name + " has no shiny yet, so it shows its normal colours. ",
@@ -9560,7 +9588,7 @@ function calcSpeciesList(gen) {
 }
 // What the calc needs to know about a side's Pokemon (ours or official); null when no Pokemon is chosen.
 function calcSpecies(C, gen, m) {
-  const ours = speciesByName(m.species);
+  const ours = monSpecies(m);
   if (ours) {
     const b = ours.data.base_stats || {};
     return {ours, name: ours.data.name, types: (ours.data.types || []).slice(0, 2), base: Object.fromEntries(STATS.map(([k]) => [k, Number(b[k]) || 0])),
@@ -9653,7 +9681,7 @@ const hitLabel = x => x.group === "sure" ? "Sure KO" : x.group === "roll" ? Math
 
 // The moves to choose from: its own four first, then what it can learn, then every other damaging move.
 function calcMoveRows(mon) {
-  const s = speciesByName(mon.species), own = mon.moves.filter(Boolean), seen = new Set(own.map(norm)), rows = [];
+  const s = monSpecies(mon), own = mon.moves.filter(Boolean), seen = new Set(own.map(norm)), rows = [];
   const add = (name, order, how) => { const i = moveInfo(name); if (i.unknown || i.category === "Status" || !i.power) return; rows.push(Object.assign({}, i, {name: i.name || name, order, desc: (how ? how + " - " : "") + (i.desc || "")})); };
   own.forEach(n => add(n, -2, "in its set"));
   if (s) learnable(s.id).forEach(x => { if (!seen.has(norm(x.name))) { seen.add(norm(x.name)); add(x.name, -1, x.how); } });
@@ -9663,7 +9691,7 @@ function calcMoveRows(mon) {
 function calcDefaultMove(mon) {
   const rows = calcMoveRows(mon);
   // its own first attack; else the strongest it can learn, same-type moves counted 1.5x (STAB), on its better attacking side
-  const s = speciesByName(mon.species), types = s ? s.data.types || [] : [], b = s ? s.data.base_stats || {} : {};
+  const s = monSpecies(mon), types = s ? s.data.types || [] : [], b = s ? s.data.base_stats || {} : {};
   const side = (b.attack || 0) >= (b.sp_attack || 0) ? "Physical" : "Special";
   const score = r => (r.power || 0) * (types.includes(r.type) ? 1.5 : 1) * (r.category === side ? 1.2 : 1) * (r.power > 120 ? 0.7 : 1);
   const pick = list => list.slice().sort((x, y) => score(y) - score(x))[0];
@@ -9893,7 +9921,7 @@ function drawCalc(box) {
   // the field: one row of on/off chips
   const chip = (label, on, set) => h("button", {type: "button", class: "cchip", "aria-pressed": String(!!on), onclick: () => { set(!on); redraw(); }}, label);
   const sep = () => h("span", {class: "csep"});
-  const weather = [["Sun", "☀ Sun"], ["Rain", "☔ Rain"], ["Sand", "Sandstorm"], ["Hail", "❄ Hail"]].map(([v, t]) => chip(t, f.weather === v, on => { f.weather = on ? v : ""; }));
+  const weather = [["Sun", "☀ Sun"], ["Rain", "☔ Rain"], ["Sand", "Sandstorm"], ["Snow", "❄ Snow (Hail)"]].map(([v, t]) => chip(t, f.weather === v, on => { f.weather = on ? v : ""; }));
   const chips = h("div", {class: "cchips"}, weather, sep(),
     (cs.mode === "speed" ? [["Electric", "Electric Terrain"]] : [["Electric", "Electric Terrain"], ["Grassy", "Grassy Terrain"], ["Psychic", "Psychic Terrain"], ["Misty", "Misty Terrain"]])
       .map(([v, t]) => chip(t, f.terrain === v, on => { f.terrain = on ? v : ""; })), sep(),

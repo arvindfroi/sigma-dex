@@ -63,10 +63,33 @@ forms: []
 
 # --- Moves ---
 learnset:
-  level_up: []           # e.g. [{level: 1, move: Tackle}, {level: 7, move: Vine Whip}]; level 0 = learned when evolving into this Pokemon
-  tm_hm: []              # e.g. [Cut, Solar Beam] - only the game's TMs and HMs
-  tutor: []              # moves a move tutor can teach it
-  egg: []                # only needed for the first stage of an evolution line
+  # e.g. [{level: 1, move: Tackle}, {level: 7, move: Vine Whip}]; level 0 = learned when evolving into this Pokemon
+  level_up:
+    - {level: 1, move: Growl}
+    - {level: 1, move: Scratch}
+    - {level: 1, move: Tackle}
+    - {level: 3, move: Leer}
+    - {level: 5, move: Quick Attack}
+    - {level: 7, move: Sand Attack}
+    - {level: 18, move: Fury Swipes}
+    - {level: 24, move: Take Down}
+    - {level: 25, move: Charm}
+    - {level: 28, move: Double Hit}
+    - {level: 29, move: Agility}
+    - {level: 36, move: Slash}
+    - {level: 39, move: Nasty Plot}
+    - {level: 40, move: Body Slam}
+    - {level: 44, move: Play Rough}
+  # e.g. [Cut, Solar Beam] - only the game's TMs and HMs
+  tm_hm: [Toxic, Hidden Power, Sunny Day, Protect, Rain Dance, Frustration, Solar Beam,
+          Iron Tail, Thunderbolt, Return, Dig, Shadow Ball, Double Team, Aerial Ace, Facade,
+          Secret Power, Rest, Attract, Thief, Endure, Captivate, Sleep Talk, Natural Gift,
+          Swagger, U-turn, Substitute, Cut]
+  # moves a move tutor can teach it
+  tutor: [Body Slam, Endeavor, Hyper Voice, Seed Bomb, Super Fang]
+  # only needed for the first stage of an evolution line
+  egg: [Flail, Last Resort, Uproar, Covet, Fake Out, Endeavor, Rage, Fake Tears, Thrash,
+        Tail Slap]
 
 # --- Where it is found ---
 encounters: []           # e.g. [{location: Route 1, method: grass, levels: 2-4, rate: 20}]
@@ -79,15 +102,20 @@ design:
   wishes: Mid stats. Can ONLY learn physical moves
   claude_fill: true      # true = Claude may fill in what is missing
   # fields Claude filled in (people can change them)
-  filled_by_claude: [category, description, look, body color, footprint, height, weight]
+  filled_by_claude: [category, description, look, body color, footprint, height, weight,
+                     level-up moves, "TM/HM moves", tutor moves, egg moves]
   claude_sure:             # how sure Claude is about each field it filled in, 0-100 (docs/DEX_DATA.md#letting-claude-fill-in-a-pokemon)
-    height: 50
-    weight: 50
-    category: 70
-    description: 70
+    category: 60
+    description: 60
     look: 80
-    body color: 90
+    body color: 80
     footprint: 60
+    height: 65
+    weight: 65
+    level-up moves: 58
+    "TM/HM moves": 63
+    tutor moves: 53
+    egg moves: 53
   body_shape: an upright body on two legs with a tail
   movement: It walks upright on two legs.
   look: "It is a small tan creature with a messy mop of brown spiky hair, closed smiling eyes and a cream face. It wears a big green hooded jacket and has a short green tail."

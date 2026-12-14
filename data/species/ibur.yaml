@@ -64,10 +64,31 @@ forms: []
 
 # --- Moves ---
 learnset:
-  level_up: []           # e.g. [{level: 1, move: Tackle}, {level: 7, move: Vine Whip}]; level 0 = learned when evolving into this Pokemon
-  tm_hm: []              # e.g. [Cut, Solar Beam] - only the game's TMs and HMs
-  tutor: []              # moves a move tutor can teach it
-  egg: []                # only needed for the first stage of an evolution line
+  # e.g. [{level: 1, move: Tackle}, {level: 7, move: Vine Whip}]; level 0 = learned when evolving into this Pokemon
+  level_up:
+    - {level: 1, move: Astonish}
+    - {level: 1, move: Growl}
+    - {level: 1, move: Harden}
+    - {level: 3, move: Taunt}
+    - {level: 6, move: Mist}
+    - {level: 8, move: Icy Wind}
+    - {level: 11, move: Aurora Beam}
+    - {level: 14, move: Hail}
+    - {level: 17, move: Powder Snow}
+    - {level: 19, move: Uproar}
+    - {level: 22, move: Acid Armor}
+    - {level: 25, move: Mirror Coat}
+    - {level: 29, move: Ice Beam}
+    - {level: 32, move: Weather Ball}
+    - {level: 33, move: Blizzard}
+  # e.g. [Cut, Solar Beam] - only the game's TMs and HMs
+  tm_hm: [Toxic, Hail, Hidden Power, Taunt, Ice Beam, Blizzard, Light Screen, Protect,
+          Rain Dance, Frustration, Return, Double Team, Facade, Secret Power, Rest, Attract,
+          Endure, Avalanche, Sleep Talk, Swagger, Substitute, Flash Cannon]
+  # moves a move tutor can teach it
+  tutor: [Hyper Voice, Icicle Spear, Icy Wind]
+  # only needed for the first stage of an evolution line
+  egg: [Icicle Crash, Aurora Veil, Ice Shard, Water Pulse, Magnet Rise]
 
 # --- Where it is found ---
 encounters: []           # e.g. [{location: Route 1, method: grass, levels: 2-4, rate: 20}]
@@ -80,15 +101,20 @@ design:
   wishes:                # for Claude: how it should play, move ideas
   claude_fill: false     # true = Claude may fill in what is missing
   # fields Claude filled in (people can change them)
-  filled_by_claude: [category, description, concept, body color, footprint, height, weight]
+  filled_by_claude: [category, description, concept, body color, footprint, height, weight,
+                     level-up moves, "TM/HM moves", tutor moves, egg moves]
   claude_sure:             # how sure Claude is about each field it filled in, 0-100 (docs/DEX_DATA.md#letting-claude-fill-in-a-pokemon)
-    height: 50
-    weight: 50
-    category: 70
-    description: 70
-    concept: 75
-    body color: 90
+    category: 60
+    description: 60
+    concept: 60
+    body color: 35
     footprint: 60
+    height: 65
+    weight: 65
+    level-up moves: 80
+    "TM/HM moves": 85
+    tutor moves: 75
+    egg moves: 75
   body_shape: a head and a base # for the sprite studio, e.g. a quadruped body (docs/ART.md#the-sprite-studio)
   movement: It walks upright on two legs.
   look: "A snowman with a hat, and a scarf, and 2 legs, with his hands in his pockets"

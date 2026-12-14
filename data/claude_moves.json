@@ -7787,6 +7787,119 @@
    "Curse"
   ]
  },
+ "eiv": {
+  "_hash": "25fd5dee17e5",
+  "egg": [
+   "Flail",
+   "Last Resort",
+   "Uproar",
+   "Covet",
+   "Fake Out",
+   "Endeavor",
+   "Rage",
+   "Fake Tears",
+   "Thrash",
+   "Tail Slap"
+  ],
+  "level_up": [
+   [
+    1,
+    "Growl"
+   ],
+   [
+    1,
+    "Scratch"
+   ],
+   [
+    1,
+    "Tackle"
+   ],
+   [
+    3,
+    "Leer"
+   ],
+   [
+    5,
+    "Quick Attack"
+   ],
+   [
+    7,
+    "Sand Attack"
+   ],
+   [
+    18,
+    "Fury Swipes"
+   ],
+   [
+    24,
+    "Take Down"
+   ],
+   [
+    25,
+    "Charm"
+   ],
+   [
+    28,
+    "Double Hit"
+   ],
+   [
+    29,
+    "Agility"
+   ],
+   [
+    36,
+    "Slash"
+   ],
+   [
+    39,
+    "Nasty Plot"
+   ],
+   [
+    40,
+    "Body Slam"
+   ],
+   [
+    44,
+    "Play Rough"
+   ]
+  ],
+  "tm_hm": [
+   "Toxic",
+   "Hidden Power",
+   "Sunny Day",
+   "Protect",
+   "Rain Dance",
+   "Frustration",
+   "Solar Beam",
+   "Iron Tail",
+   "Thunderbolt",
+   "Return",
+   "Dig",
+   "Shadow Ball",
+   "Double Team",
+   "Aerial Ace",
+   "Facade",
+   "Secret Power",
+   "Rest",
+   "Attract",
+   "Thief",
+   "Endure",
+   "Captivate",
+   "Sleep Talk",
+   "Natural Gift",
+   "Swagger",
+   "U-turn",
+   "Substitute",
+   "Cut"
+  ],
+  "tutor": [
+   "Body Slam",
+   "Endeavor",
+   "Hyper Voice",
+   "Seed Bomb",
+   "Super Fang"
+  ]
+ },
  "endermon": {
   "_hash": "7bb5c4f0de52",
   "level_up": [
@@ -9140,6 +9253,255 @@
    "Endeavor",
    "Heal Bell",
    "Power Gem"
+  ]
+ },
+ "franklin": {
+  "_hash": "3659e86a6587",
+  "level_up": [
+   [
+    1,
+    "Growl"
+   ],
+   [
+    1,
+    "Leer"
+   ],
+   [
+    3,
+    "Lick"
+   ],
+   [
+    8,
+    "Baby-Doll Eyes"
+   ],
+   [
+    12,
+    "Bite"
+   ],
+   [
+    14,
+    "Metal Claw"
+   ],
+   [
+    14,
+    "Taunt"
+   ],
+   [
+    18,
+    "Scary Face"
+   ],
+   [
+    22,
+    "Screech"
+   ],
+   [
+    27,
+    "Charm"
+   ],
+   [
+    31,
+    "Iron Head"
+   ],
+   [
+    32,
+    "Roar"
+   ],
+   [
+    39,
+    "Play Rough"
+   ],
+   [
+    40,
+    "Iron Tail"
+   ],
+   [
+    42,
+    "Crunch"
+   ]
+  ],
+  "tm_hm": [
+   "Toxic",
+   "Hidden Power",
+   "Sunny Day",
+   "Protect",
+   "Rain Dance",
+   "Frustration",
+   "Return",
+   "Dig",
+   "Double Team",
+   "Rock Tomb",
+   "Facade",
+   "Secret Power",
+   "Rest",
+   "Attract",
+   "Thief",
+   "Endure",
+   "Stone Edge",
+   "Rock Slide",
+   "Sleep Talk",
+   "Swagger",
+   "Substitute",
+   "Flash Cannon",
+   "Play Rough"
+  ],
+  "tutor": [
+   "Body Slam",
+   "Charm",
+   "Dazzling Gleam",
+   "Endeavor",
+   "Iron Head"
+  ]
+ },
+ "franklion": {
+  "_hash": "31924394be9a",
+  "level_up": [
+   [
+    1,
+    "Growl"
+   ],
+   [
+    1,
+    "Harden"
+   ],
+   [
+    1,
+    "Leer"
+   ],
+   [
+    1,
+    "Protect"
+   ],
+   [
+    1,
+    "Tackle"
+   ],
+   [
+    6,
+    "Tail Whip"
+   ],
+   [
+    12,
+    "Bite"
+   ],
+   [
+    12,
+    "Metal Claw"
+   ],
+   [
+    15,
+    "Headbutt"
+   ],
+   [
+    16,
+    "Baby-Doll Eyes"
+   ],
+   [
+    24,
+    "Slash"
+   ],
+   [
+    32,
+    "Iron Defense"
+   ],
+   [
+    36,
+    "Iron Head"
+   ],
+   [
+    40,
+    "Iron Tail"
+   ],
+   [
+    41,
+    "Play Rough"
+   ],
+   [
+    44,
+    "Charm"
+   ],
+   [
+    47,
+    "Double-Edge"
+   ],
+   [
+    55,
+    "Last Resort"
+   ],
+   [
+    3,
+    "Lick"
+   ],
+   [
+    14,
+    "Taunt"
+   ],
+   [
+    18,
+    "Scary Face"
+   ],
+   [
+    22,
+    "Screech"
+   ],
+   [
+    35,
+    "Roar"
+   ],
+   [
+    45,
+    "Crunch"
+   ],
+   [
+    39,
+    "Acrobatics"
+   ]
+  ],
+  "tm_hm": [
+   "Toxic",
+   "Hidden Power",
+   "Sunny Day",
+   "Hyper Beam",
+   "Light Screen",
+   "Protect",
+   "Rain Dance",
+   "Frustration",
+   "Earthquake",
+   "Return",
+   "Dig",
+   "Brick Break",
+   "Double Team",
+   "Sandstorm",
+   "Rock Tomb",
+   "Facade",
+   "Secret Power",
+   "Rest",
+   "Attract",
+   "Thief",
+   "Endure",
+   "Giga Impact",
+   "Stone Edge",
+   "Gyro Ball",
+   "Stealth Rock",
+   "Psych Up",
+   "Rock Slide",
+   "Sleep Talk",
+   "Swagger",
+   "Substitute",
+   "Flash Cannon",
+   "Heavy Slam",
+   "Bulldoze",
+   "Draining Kiss",
+   "Play Rough",
+   "Body Press",
+   "Rock Smash"
+  ],
+  "tutor": [
+   "Body Slam",
+   "Charm",
+   "Dazzling Gleam",
+   "Endeavor",
+   "Iron Head",
+   "Metal Claw"
   ]
  },
  "freezrick": {
@@ -12008,6 +12370,130 @@
    "Thunder Punch"
   ]
  },
+ "helldes": {
+  "_hash": "6f2f39d57ea1",
+  "level_up": [
+   [
+    1,
+    "Leer"
+   ],
+   [
+    1,
+    "Stomp"
+   ],
+   [
+    6,
+    "Flame Wheel"
+   ],
+   [
+    8,
+    "Flame Charge"
+   ],
+   [
+    10,
+    "Incinerate"
+   ],
+   [
+    12,
+    "Bite"
+   ],
+   [
+    14,
+    "Howl"
+   ],
+   [
+    18,
+    "Calm Mind"
+   ],
+   [
+    24,
+    "Roar"
+   ],
+   [
+    30,
+    "Fire Fang"
+   ],
+   [
+    35,
+    "Crush Claw"
+   ],
+   [
+    36,
+    "Scary Face"
+   ],
+   [
+    42,
+    "Crunch"
+   ],
+   [
+    42,
+    "Morning Sun"
+   ],
+   [
+    48,
+    "Extrasensory"
+   ],
+   [
+    54,
+    "Fire Lash"
+   ],
+   [
+    66,
+    "Sunny Day"
+   ],
+   [
+    72,
+    "Flare Blitz"
+   ],
+   [
+    78,
+    "Overheat"
+   ]
+  ],
+  "tm_hm": [
+   "Roar",
+   "Toxic",
+   "Hidden Power",
+   "Sunny Day",
+   "Hyper Beam",
+   "Protect",
+   "Rain Dance",
+   "Frustration",
+   "Solar Beam",
+   "Iron Tail",
+   "Earthquake",
+   "Return",
+   "Dig",
+   "Double Team",
+   "Flamethrower",
+   "Sandstorm",
+   "Fire Blast",
+   "Facade",
+   "Secret Power",
+   "Rest",
+   "Overheat",
+   "Endure",
+   "Will-O-Wisp",
+   "Giga Impact",
+   "Stone Edge",
+   "Sleep Talk",
+   "Natural Gift",
+   "Swagger",
+   "Substitute",
+   "Flame Charge",
+   "Bulldoze",
+   "Scorching Sands",
+   "Strength",
+   "Rock Smash"
+  ],
+  "tutor": [
+   "Body Slam",
+   "Fire Fang",
+   "Flare Blitz",
+   "Heat Wave",
+   "Iron Head"
+  ]
+ },
  "hippore": {
   "_hash": "2f6b12499bfa",
   "egg": [
@@ -12366,6 +12852,107 @@
    "Draco Meteor",
    "Iron Head",
    "Outrage"
+  ]
+ },
+ "ibur": {
+  "_hash": "0d02afb9f14e",
+  "egg": [
+   "Icicle Crash",
+   "Aurora Veil",
+   "Ice Shard",
+   "Water Pulse",
+   "Magnet Rise"
+  ],
+  "level_up": [
+   [
+    1,
+    "Astonish"
+   ],
+   [
+    1,
+    "Growl"
+   ],
+   [
+    1,
+    "Harden"
+   ],
+   [
+    3,
+    "Taunt"
+   ],
+   [
+    6,
+    "Mist"
+   ],
+   [
+    8,
+    "Icy Wind"
+   ],
+   [
+    11,
+    "Aurora Beam"
+   ],
+   [
+    14,
+    "Hail"
+   ],
+   [
+    17,
+    "Powder Snow"
+   ],
+   [
+    19,
+    "Uproar"
+   ],
+   [
+    22,
+    "Acid Armor"
+   ],
+   [
+    25,
+    "Mirror Coat"
+   ],
+   [
+    29,
+    "Ice Beam"
+   ],
+   [
+    32,
+    "Weather Ball"
+   ],
+   [
+    33,
+    "Blizzard"
+   ]
+  ],
+  "tm_hm": [
+   "Toxic",
+   "Hail",
+   "Hidden Power",
+   "Taunt",
+   "Ice Beam",
+   "Blizzard",
+   "Light Screen",
+   "Protect",
+   "Rain Dance",
+   "Frustration",
+   "Return",
+   "Double Team",
+   "Facade",
+   "Secret Power",
+   "Rest",
+   "Attract",
+   "Endure",
+   "Avalanche",
+   "Sleep Talk",
+   "Swagger",
+   "Substitute",
+   "Flash Cannon"
+  ],
+  "tutor": [
+   "Hyper Voice",
+   "Icicle Spear",
+   "Icy Wind"
   ]
  },
  "icy-freeze": {
@@ -15551,6 +16138,125 @@
    "High Jump Kick"
   ]
  },
+ "mossodon": {
+  "_hash": "3ed148648570",
+  "egg": [
+   "Worry Seed",
+   "Grass Whistle"
+  ],
+  "level_up": [
+   [
+    1,
+    "Leer"
+   ],
+   [
+    1,
+    "Quick Attack"
+   ],
+   [
+    1,
+    "Scratch"
+   ],
+   [
+    8,
+    "Dragon Tail"
+   ],
+   [
+    11,
+    "Taunt"
+   ],
+   [
+    13,
+    "Razor Leaf"
+   ],
+   [
+    16,
+    "Bite"
+   ],
+   [
+    22,
+    "Seed Bomb"
+   ],
+   [
+    24,
+    "Dragon Claw"
+   ],
+   [
+    25,
+    "Agility"
+   ],
+   [
+    27,
+    "U-turn"
+   ],
+   [
+    31,
+    "Slam"
+   ],
+   [
+    39,
+    "Screech"
+   ],
+   [
+    39,
+    "Leaf Blade"
+   ],
+   [
+    40,
+    "Dragon Rush"
+   ],
+   [
+    43,
+    "Crunch"
+   ],
+   [
+    55,
+    "Power Whip"
+   ]
+  ],
+  "tm_hm": [
+   "Dragon Claw",
+   "Toxic",
+   "Bullet Seed",
+   "Hidden Power",
+   "Sunny Day",
+   "Protect",
+   "Rain Dance",
+   "Giga Drain",
+   "Frustration",
+   "Solar Beam",
+   "Iron Tail",
+   "Return",
+   "Dig",
+   "Brick Break",
+   "Double Team",
+   "Aerial Ace",
+   "Facade",
+   "Secret Power",
+   "Rest",
+   "Attract",
+   "Thief",
+   "Energy Ball",
+   "Endure",
+   "Dragon Pulse",
+   "Flash",
+   "Sleep Talk",
+   "Grass Knot",
+   "Swagger",
+   "Substitute",
+   "Grassy Terrain"
+  ],
+  "tutor": [
+   "Body Slam",
+   "Draco Meteor",
+   "Endeavor",
+   "Leaf Storm",
+   "Magical Leaf",
+   "Outrage",
+   "Seed Bomb",
+   "Synthesis"
+  ]
+ },
  "motinky": {
   "_group": true,
   "level_up": [
@@ -15844,6 +16550,170 @@
    "Seed Bomb",
    "Solar Blade",
    "Zen Headbutt"
+  ]
+ },
+ "nebur": {
+  "_hash": "af45e97ead75",
+  "level_up": [
+   [
+    1,
+    "Growl"
+   ],
+   [
+    1,
+    "Leer"
+   ],
+   [
+    1,
+    "Tail Whip"
+   ],
+   [
+    1,
+    "Taunt"
+   ],
+   [
+    1,
+    "Thunder Shock"
+   ],
+   [
+    1,
+    "Thunder Wave"
+   ],
+   [
+    12,
+    "Icy Wind"
+   ],
+   [
+    24,
+    "Powder Snow"
+   ],
+   [
+    26,
+    "Charge"
+   ],
+   [
+    28,
+    "Parabolic Charge"
+   ],
+   [
+    28,
+    "Uproar"
+   ],
+   [
+    38,
+    "Mirror Coat"
+   ],
+   [
+    45,
+    "Agility"
+   ],
+   [
+    49,
+    "Discharge"
+   ],
+   [
+    51,
+    "Freeze-Dry"
+   ],
+   [
+    52,
+    "Blizzard"
+   ],
+   [
+    53,
+    "Ice Beam"
+   ],
+   [
+    54,
+    "Thunderbolt"
+   ],
+   [
+    58,
+    "Thunder"
+   ],
+   [
+    65,
+    "Volt Switch"
+   ],
+   [
+    1,
+    "Astonish"
+   ],
+   [
+    1,
+    "Harden"
+   ],
+   [
+    1,
+    "Mist"
+   ],
+   [
+    14,
+    "Hail"
+   ],
+   [
+    22,
+    "Acid Armor"
+   ],
+   [
+    29,
+    "Aurora Beam"
+   ],
+   [
+    45,
+    "Ice Fang"
+   ],
+   [
+    58,
+    "Weather Ball"
+   ]
+  ],
+  "tm_hm": [
+   "Toxic",
+   "Hail",
+   "Hidden Power",
+   "Taunt",
+   "Ice Beam",
+   "Blizzard",
+   "Hyper Beam",
+   "Light Screen",
+   "Protect",
+   "Rain Dance",
+   "Frustration",
+   "Thunderbolt",
+   "Thunder",
+   "Return",
+   "Double Team",
+   "Shock Wave",
+   "Facade",
+   "Secret Power",
+   "Rest",
+   "Attract",
+   "Charge Beam",
+   "Endure",
+   "Giga Impact",
+   "Flash",
+   "Avalanche",
+   "Thunder Wave",
+   "Sleep Talk",
+   "Natural Gift",
+   "Swagger",
+   "Substitute",
+   "Electroweb",
+   "Eerie Impulse",
+   "Electric Terrain",
+   "Flash Cannon",
+   "Focus Blast",
+   "Shadow Ball"
+  ],
+  "tutor": [
+   "Body Slam",
+   "Icicle Spear",
+   "Icy Wind",
+   "Thunder Punch",
+   "Volt Switch",
+   "Weather Ball",
+   "Hyper Voice"
   ]
  },
  "nuclobyl": {
@@ -17172,6 +18042,139 @@
    "Yawn"
   ]
  },
+ "paradoxia": {
+  "_hash": "86edbb2fae2e",
+  "egg": [
+   "Extrasensory",
+   "Stored Power"
+  ],
+  "level_up": [
+   [
+    1,
+    "Charm"
+   ],
+   [
+    1,
+    "Confusion"
+   ],
+   [
+    1,
+    "Growl"
+   ],
+   [
+    4,
+    "Helping Hand"
+   ],
+   [
+    5,
+    "Encore"
+   ],
+   [
+    10,
+    "Hypnosis"
+   ],
+   [
+    18,
+    "Psybeam"
+   ],
+   [
+    20,
+    "Psyshock"
+   ],
+   [
+    20,
+    "Swift"
+   ],
+   [
+    24,
+    "Flash Cannon"
+   ],
+   [
+    25,
+    "Recover"
+   ],
+   [
+    29,
+    "Role Play"
+   ],
+   [
+    34,
+    "Light Screen"
+   ],
+   [
+    34,
+    "Reflect"
+   ],
+   [
+    35,
+    "Power Swap"
+   ],
+   [
+    40,
+    "Calm Mind"
+   ],
+   [
+    40,
+    "Psychic"
+   ],
+   [
+    50,
+    "Future Sight"
+   ],
+   [
+    16,
+    "Teleport"
+   ]
+  ],
+  "tm_hm": [
+   "Calm Mind",
+   "Toxic",
+   "Hidden Power",
+   "Sunny Day",
+   "Hyper Beam",
+   "Light Screen",
+   "Protect",
+   "Rain Dance",
+   "Safeguard",
+   "Frustration",
+   "Return",
+   "Psychic",
+   "Shadow Ball",
+   "Double Team",
+   "Reflect",
+   "Facade",
+   "Secret Power",
+   "Rest",
+   "Attract",
+   "Skill Swap",
+   "Focus Blast",
+   "Energy Ball",
+   "Charge Beam",
+   "Endure",
+   "Giga Impact",
+   "Flash",
+   "Thunder Wave",
+   "Psych Up",
+   "Sleep Talk",
+   "Natural Gift",
+   "Grass Knot",
+   "Swagger",
+   "Substitute",
+   "Flash Cannon",
+   "Trick Room",
+   "Psyshock",
+   "Heavy Slam",
+   "Psychic Terrain",
+   "Expanding Force"
+  ],
+  "tutor": [
+   "Body Slam",
+   "Dazzling Gleam",
+   "Iron Head",
+   "Nasty Plot",
+   "Zen Headbutt"
+  ]
+ },
  "parahaunt": {
   "_hash": "d8d44b9df6b2",
   "level_up": [
@@ -17986,6 +18989,133 @@
    "Air Slash",
    "Hurricane",
    "Poltergeist"
+  ]
+ },
+ "primal-gem": {
+  "_hash": "2cf5d7976e90",
+  "level_up": [
+   [
+    1,
+    "Harden"
+   ],
+   [
+    1,
+    "Rock Blast"
+   ],
+   [
+    1,
+    "Tackle"
+   ],
+   [
+    7,
+    "Guard Split"
+   ],
+   [
+    8,
+    "Fairy Wind"
+   ],
+   [
+    14,
+    "Smack Down"
+   ],
+   [
+    21,
+    "Flail"
+   ],
+   [
+    28,
+    "Ancient Power"
+   ],
+   [
+    35,
+    "Rock Polish"
+   ],
+   [
+    36,
+    "Iron Defense"
+   ],
+   [
+    42,
+    "Light Screen"
+   ],
+   [
+    55,
+    "Dazzling Gleam"
+   ],
+   [
+    56,
+    "Skill Swap"
+   ],
+   [
+    70,
+    "Stealth Rock"
+   ],
+   [
+    77,
+    "Moonblast"
+   ],
+   [
+    84,
+    "Stone Edge"
+   ],
+   [
+    24,
+    "Horn Attack"
+   ]
+  ],
+  "tm_hm": [
+   "Calm Mind",
+   "Toxic",
+   "Hidden Power",
+   "Sunny Day",
+   "Hyper Beam",
+   "Light Screen",
+   "Protect",
+   "Rain Dance",
+   "Safeguard",
+   "Frustration",
+   "Return",
+   "Psychic",
+   "Double Team",
+   "Reflect",
+   "Sandstorm",
+   "Rock Tomb",
+   "Facade",
+   "Secret Power",
+   "Rest",
+   "Skill Swap",
+   "Focus Blast",
+   "Endure",
+   "Giga Impact",
+   "Rock Polish",
+   "Flash",
+   "Stone Edge",
+   "Gyro Ball",
+   "Stealth Rock",
+   "Psych Up",
+   "Rock Slide",
+   "Sleep Talk",
+   "Swagger",
+   "Substitute",
+   "Flash Cannon",
+   "Trick Room",
+   "Psyshock",
+   "Bulldoze",
+   "Draining Kiss",
+   "Play Rough",
+   "Mystical Fire",
+   "Meteor Beam",
+   "Scorching Sands"
+  ],
+  "tutor": [
+   "Ancient Power",
+   "Body Slam",
+   "Charm",
+   "Dazzling Gleam",
+   "Earth Power",
+   "Endeavor",
+   "Heal Bell",
+   "Power Gem"
   ]
  },
  "quimsy": {
@@ -23197,6 +24327,108 @@
    "Icy Wind"
   ]
  },
+ "tbur": {
+  "_hash": "f7707ff2ac1c",
+  "level_up": [
+   [
+    1,
+    "Astonish"
+   ],
+   [
+    1,
+    "Harden"
+   ],
+   [
+    1,
+    "Mist"
+   ],
+   [
+    1,
+    "Taunt"
+   ],
+   [
+    8,
+    "Icy Wind"
+   ],
+   [
+    11,
+    "Freeze-Dry"
+   ],
+   [
+    14,
+    "Hail"
+   ],
+   [
+    17,
+    "Powder Snow"
+   ],
+   [
+    22,
+    "Acid Armor"
+   ],
+   [
+    29,
+    "Aurora Beam"
+   ],
+   [
+    30,
+    "Mirror Coat"
+   ],
+   [
+    41,
+    "Ice Beam"
+   ],
+   [
+    45,
+    "Ice Fang"
+   ],
+   [
+    50,
+    "Blizzard"
+   ],
+   [
+    55,
+    "Weather Ball"
+   ],
+   [
+    1,
+    "Growl"
+   ],
+   [
+    19,
+    "Uproar"
+   ]
+  ],
+  "tm_hm": [
+   "Toxic",
+   "Hail",
+   "Hidden Power",
+   "Taunt",
+   "Ice Beam",
+   "Blizzard",
+   "Light Screen",
+   "Protect",
+   "Rain Dance",
+   "Frustration",
+   "Return",
+   "Double Team",
+   "Facade",
+   "Secret Power",
+   "Rest",
+   "Attract",
+   "Endure",
+   "Avalanche",
+   "Sleep Talk",
+   "Swagger",
+   "Substitute",
+   "Flash Cannon"
+  ],
+  "tutor": [
+   "Hyper Voice",
+   "Icicle Spear",
+   "Icy Wind"
+  ]
+ },
  "thooji": {
   "_hash": "696ad8dcce54",
   "level_up": [
@@ -25220,6 +26452,134 @@
    "Solar Blade",
    "Synthesis",
    "Zen Headbutt"
+  ]
+ },
+ "voraxia": {
+  "_hash": "ef4c00f13fc8",
+  "level_up": [
+   [
+    1,
+    "Gust"
+   ],
+   [
+    1,
+    "Leer"
+   ],
+   [
+    1,
+    "Tail Whip"
+   ],
+   [
+    7,
+    "Roar"
+   ],
+   [
+    12,
+    "Hex"
+   ],
+   [
+    24,
+    "Confuse Ray"
+   ],
+   [
+    25,
+    "Agility"
+   ],
+   [
+    30,
+    "Haze"
+   ],
+   [
+    35,
+    "Air Slash"
+   ],
+   [
+    36,
+    "Shadow Ball"
+   ],
+   [
+    42,
+    "Take Down"
+   ],
+   [
+    54,
+    "Hurricane"
+   ],
+   [
+    54,
+    "Thrash"
+   ],
+   [
+    60,
+    "Disable"
+   ],
+   [
+    72,
+    "Nasty Plot"
+   ],
+   [
+    90,
+    "Hyper Beam"
+   ],
+   [
+    50,
+    "Crunch"
+   ],
+   [
+    20,
+    "Dragon Breath"
+   ],
+   [
+    26,
+    "Horn Attack"
+   ],
+   [
+    19,
+    "Wing Attack"
+   ]
+  ],
+  "tm_hm": [
+   "Calm Mind",
+   "Toxic",
+   "Hidden Power",
+   "Sunny Day",
+   "Taunt",
+   "Hyper Beam",
+   "Protect",
+   "Rain Dance",
+   "Frustration",
+   "Return",
+   "Psychic",
+   "Shadow Ball",
+   "Double Team",
+   "Aerial Ace",
+   "Facade",
+   "Secret Power",
+   "Rest",
+   "Endure",
+   "Will-O-Wisp",
+   "Shadow Claw",
+   "Giga Impact",
+   "Dark Pulse",
+   "Sleep Talk",
+   "Swagger",
+   "Substitute",
+   "Fly",
+   "Dragon Claw",
+   "Dragon Pulse",
+   "Heavy Slam",
+   "Focus Blast",
+   "U-turn"
+  ],
+  "tutor": [
+   "Air Slash",
+   "Body Slam",
+   "Brave Bird",
+   "Curse",
+   "Hurricane",
+   "Poltergeist",
+   "Night Slash",
+   "Dragon Dance"
   ]
  },
  "waffy": {

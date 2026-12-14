@@ -71,8 +71,33 @@ learnset:
   level_up:
     - {level: 1, move: Hades Gate}
     - {level: 1, move: Hades Drive}
-  tm_hm: []              # e.g. [Cut, Solar Beam] - only the game's TMs and HMs
-  tutor: []              # moves a move tutor can teach it
+    - {level: 1, move: Leer}
+    - {level: 1, move: Stomp}
+    - {level: 6, move: Flame Wheel}
+    - {level: 8, move: Flame Charge}
+    - {level: 10, move: Incinerate}
+    - {level: 12, move: Bite}
+    - {level: 14, move: Howl}
+    - {level: 18, move: Calm Mind}
+    - {level: 24, move: Roar}
+    - {level: 30, move: Fire Fang}
+    - {level: 35, move: Crush Claw}
+    - {level: 36, move: Scary Face}
+    - {level: 42, move: Crunch}
+    - {level: 42, move: Morning Sun}
+    - {level: 48, move: Extrasensory}
+    - {level: 54, move: Fire Lash}
+    - {level: 66, move: Sunny Day}
+    - {level: 72, move: Flare Blitz}
+    - {level: 78, move: Overheat}
+  # e.g. [Cut, Solar Beam] - only the game's TMs and HMs
+  tm_hm: [Roar, Toxic, Hidden Power, Sunny Day, Hyper Beam, Protect, Rain Dance,
+          Frustration, Solar Beam, Iron Tail, Earthquake, Return, Dig, Double Team,
+          Flamethrower, Sandstorm, Fire Blast, Facade, Secret Power, Rest, Overheat, Endure,
+          Will-O-Wisp, Giga Impact, Stone Edge, Sleep Talk, Natural Gift, Swagger,
+          Substitute, Flame Charge, Bulldoze, Scorching Sands, Strength, Rock Smash]
+  # moves a move tutor can teach it
+  tutor: [Body Slam, Fire Fang, Flare Blitz, Heat Wave, Iron Head]
   egg: []                # only needed for the first stage of an evolution line
 
 # --- Where it is found ---
@@ -86,15 +111,19 @@ design:
   wishes:                # for Claude: how it should play, move ideas
   claude_fill: false     # true = Claude may fill in what is missing
   # fields Claude filled in (people can change them)
-  filled_by_claude: [category, description, concept, body color, footprint, height, weight]
+  filled_by_claude: [category, description, concept, body color, footprint, height, weight,
+                     level-up moves, "TM/HM moves", tutor moves]
   claude_sure:             # how sure Claude is about each field it filled in, 0-100 (docs/DEX_DATA.md#letting-claude-fill-in-a-pokemon)
-    height: 50
-    weight: 50
-    category: 70
-    description: 70
-    concept: 75
-    body color: 90
+    category: 60
+    description: 60
+    concept: 60
+    body color: 80
     footprint: 60
+    height: 65
+    weight: 65
+    level-up moves: 80
+    "TM/HM moves": 85
+    tutor moves: 75
   body_shape: a quadruped body # for the sprite studio, e.g. a quadruped body (docs/ART.md#the-sprite-studio)
   movement: It walks on four legs. # e.g. It walks on four legs. / It floats in the air.
   look: yellow Three headed dog spirit with purple flames
