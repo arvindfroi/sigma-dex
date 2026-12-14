@@ -3897,6 +3897,62 @@ SINGLE_BATTLE_TEST("Sigma dex: Subwooca can use its first move in battle")
     }
 }
 
+TEST("Sigma dex: Ghurtle has the data from its species file")
+{
+    const struct SpeciesInfo *info = &gSpeciesInfo[SPECIES_GHURTLE];
+    EXPECT_EQ(info->baseHP, 67);
+    EXPECT_EQ(info->baseAttack, 45);
+    EXPECT_EQ(info->baseDefense, 95);
+    EXPECT_EQ(info->baseSpeed, 42);
+    EXPECT_EQ(info->baseSpAttack, 95);
+    EXPECT_EQ(info->baseSpDefense, 136);
+    EXPECT_EQ(info->types[0], TYPE_POISON);
+    EXPECT_EQ(info->types[1], TYPE_GHOST);
+    EXPECT_EQ(info->abilities[0], ABILITY_ANGER_SHELL);
+    EXPECT_EQ(info->levelUpLearnset[0].move, MOVE_SURF);
+    EXPECT_EQ(GetSpeciesName(SPECIES_GHURTLE)[0], CHAR_G);
+}
+
+SINGLE_BATTLE_TEST("Sigma dex: Ghurtle can use its first move in battle")
+{
+    GIVEN {
+        PLAYER(SPECIES_GHURTLE) { Moves(MOVE_SURF); }
+        OPPONENT(SPECIES_WOBBUFFET);
+    } WHEN {
+        TURN { MOVE(player, MOVE_SURF); }
+    } SCENE {
+        ANIMATION(ANIM_TYPE_MOVE, MOVE_SURF, player);
+    }
+}
+
+TEST("Sigma dex: Ghortoise has the data from its species file")
+{
+    const struct SpeciesInfo *info = &gSpeciesInfo[SPECIES_GHORTOISE];
+    EXPECT_EQ(info->baseHP, 67);
+    EXPECT_EQ(info->baseAttack, 95);
+    EXPECT_EQ(info->baseDefense, 136);
+    EXPECT_EQ(info->baseSpeed, 42);
+    EXPECT_EQ(info->baseSpAttack, 45);
+    EXPECT_EQ(info->baseSpDefense, 95);
+    EXPECT_EQ(info->types[0], TYPE_GHOST);
+    EXPECT_EQ(info->types[1], TYPE_POISON);
+    EXPECT_EQ(info->abilities[0], ABILITY_ANGER_SHELL);
+    EXPECT_EQ(info->levelUpLearnset[0].move, MOVE_LANDS_WRATH);
+    EXPECT_EQ(GetSpeciesName(SPECIES_GHORTOISE)[0], CHAR_G);
+}
+
+SINGLE_BATTLE_TEST("Sigma dex: Ghortoise can use its first move in battle")
+{
+    GIVEN {
+        PLAYER(SPECIES_GHORTOISE) { Moves(MOVE_LANDS_WRATH); }
+        OPPONENT(SPECIES_WOBBUFFET);
+    } WHEN {
+        TURN { MOVE(player, MOVE_LANDS_WRATH); }
+    } SCENE {
+        ANIMATION(ANIM_TYPE_MOVE, MOVE_LANDS_WRATH, player);
+    }
+}
+
 TEST("Sigma dex: Razershell has the data from its species file")
 {
     const struct SpeciesInfo *info = &gSpeciesInfo[SPECIES_RAZERSHELL];

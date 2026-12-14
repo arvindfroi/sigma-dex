@@ -47170,8 +47170,8 @@
       "weight_kg": 51.9,
       "body_color": "purple",
       "abilities": {
-        "primary": null,
-        "secondary": "Anger Shell",
+        "primary": "Anger Shell",
+        "secondary": null,
         "hidden": "Dry Skin"
       },
       "base_stats": {
@@ -47499,8 +47499,8 @@
       "weight_kg": 51.9,
       "body_color": "purple",
       "abilities": {
-        "primary": null,
-        "secondary": "Anger Shell",
+        "primary": "Anger Shell",
+        "secondary": null,
         "hidden": "Sand Rush"
       },
       "base_stats": {

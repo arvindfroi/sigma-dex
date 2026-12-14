@@ -21,8 +21,8 @@ body_color: purple       # red blue yellow green black brown purple gray white p
 
 # --- Battle data ---
 abilities:
-  primary:
-  secondary: Anger Shell # optional
+  primary: Anger Shell
+  secondary:             # optional
   hidden: Sand Rush      # optional
 
 base_stats:              # each 1-255

@@ -7223,6 +7223,108 @@
         FOOTPRINT(QuestionMark)
     },
 
+    [SPECIES_GHURTLE] =
+    {
+        .baseHP = 67,
+        .baseAttack = 45,
+        .baseDefense = 95,
+        .baseSpeed = 42,
+        .baseSpAttack = 95,
+        .baseSpDefense = 136,
+        .types = MON_TYPES(TYPE_POISON, TYPE_GHOST),
+        .catchRate = 60,
+        .expYield = 168,
+        .evYield_SpDefense = 3,
+        .genderRatio = PERCENT_FEMALE(50),
+        .eggCycles = 20,
+        .friendship = STANDARD_FRIENDSHIP,
+        .growthRate = GROWTH_MEDIUM_FAST,
+        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_MONSTER),
+        .abilities = { ABILITY_ANGER_SHELL, ABILITY_NONE, ABILITY_DRY_SKIN },
+        .bodyColor = BODY_COLOR_PURPLE,
+        .speciesName = _("Ghurtle"),
+        .cryId = CRY_NONE,
+        .natDexNum = NATIONAL_DEX_GHURTLE,
+        .categoryName = _("Ghost Turtle"),
+        .height = 14,
+        .weight = 519,
+        .description = COMPOUND_STRING(
+            "The back half of this turtle's shell has turned\n"
+            "into a poisonous, floating gas. It drifts\n"
+            "slowly through the sea and poisons fish\n"
+            "that swim too close."),
+        .pokemonScale = 256,
+        .pokemonOffset = 0,
+        .trainerScale = 256,
+        .trainerOffset = 0,
+        .frontPic = gMonFrontPic_CircledQuestionMark,
+        .frontPicSize = MON_COORDS_SIZE(64, 64),
+        .frontPicYOffset = 0,
+        .frontAnimFrames = sAnims_SingleFramePlaceHolder,
+        .backPic = gMonBackPic_CircledQuestionMark,
+        .backPicSize = MON_COORDS_SIZE(64, 64),
+        .backPicYOffset = 7,
+        .backAnimId = BACK_ANIM_NONE,
+        .palette = gMonPalette_CircledQuestionMark,
+        .shinyPalette = gMonShinyPalette_CircledQuestionMark,
+        .iconSprite = gMonIcon_QuestionMark,
+        .iconPalIndex = 0,
+        .levelUpLearnset = sGhurtleLevelUpLearnset,
+        .teachableLearnset = sGhurtleTeachableLearnset,
+        FOOTPRINT(QuestionMark)
+    },
+
+    [SPECIES_GHORTOISE] =
+    {
+        .baseHP = 67,
+        .baseAttack = 95,
+        .baseDefense = 136,
+        .baseSpeed = 42,
+        .baseSpAttack = 45,
+        .baseSpDefense = 95,
+        .types = MON_TYPES(TYPE_GHOST, TYPE_POISON),
+        .catchRate = 60,
+        .expYield = 168,
+        .evYield_Defense = 3,
+        .genderRatio = PERCENT_FEMALE(50),
+        .eggCycles = 20,
+        .friendship = STANDARD_FRIENDSHIP,
+        .growthRate = GROWTH_MEDIUM_FAST,
+        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_MONSTER),
+        .abilities = { ABILITY_ANGER_SHELL, ABILITY_NONE, ABILITY_SAND_RUSH },
+        .bodyColor = BODY_COLOR_PURPLE,
+        .speciesName = _("Ghortoise"),
+        .cryId = CRY_NONE,
+        .natDexNum = NATIONAL_DEX_GHORTOISE,
+        .categoryName = _("Ghost Turtle"),
+        .height = 14,
+        .weight = 519,
+        .description = COMPOUND_STRING(
+            "It wanders through old swamps on its\n"
+            "strong legs. A poisonous purple mist\n"
+            "seeps from its shell and makes plants\n"
+            "wither where it walks."),
+        .pokemonScale = 256,
+        .pokemonOffset = 0,
+        .trainerScale = 256,
+        .trainerOffset = 0,
+        .frontPic = gMonFrontPic_CircledQuestionMark,
+        .frontPicSize = MON_COORDS_SIZE(64, 64),
+        .frontPicYOffset = 0,
+        .frontAnimFrames = sAnims_SingleFramePlaceHolder,
+        .backPic = gMonBackPic_CircledQuestionMark,
+        .backPicSize = MON_COORDS_SIZE(64, 64),
+        .backPicYOffset = 7,
+        .backAnimId = BACK_ANIM_NONE,
+        .palette = gMonPalette_CircledQuestionMark,
+        .shinyPalette = gMonShinyPalette_CircledQuestionMark,
+        .iconSprite = gMonIcon_QuestionMark,
+        .iconPalIndex = 0,
+        .levelUpLearnset = sGhortoiseLevelUpLearnset,
+        .teachableLearnset = sGhortoiseTeachableLearnset,
+        FOOTPRINT(QuestionMark)
+    },
+
     [SPECIES_RAZERSHELL] =
     {
         .baseHP = 67,

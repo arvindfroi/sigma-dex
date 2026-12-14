@@ -17,7 +17,7 @@ A Pokemon is complete when every item below is filled in. What each field means:
 | Dex page | weight | 224 / 232 |
 | Dex page | body color | 222 / 232 |
 | Stats | base stats | 229 / 232 |
-| Stats | ability | 228 / 232 |
+| Stats | ability | 230 / 232 |
 | Stats | EV yield | 223 / 232 |
 | Stats | catch rate | 212 / 232 |
 | Stats | base exp | 211 / 232 |
@@ -993,15 +993,13 @@ DS sprites for Origin HeartGold (approved in the sprite studio, not counted in t
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #183 [Ghurtle](data/species/ghurtle.yaml) - 79%
+### #183 [Ghurtle](data/species/ghurtle.yaml) - 83%
 
-- **Stats:** ability
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #184 [Ghortoise](data/species/ghortoise.yaml) - 79%
+### #184 [Ghortoise](data/species/ghortoise.yaml) - 83%
 
-- **Stats:** ability
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
