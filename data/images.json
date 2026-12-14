@@ -13487,5 +13487,12 @@
     "file": "assets/concept-art/leothrax/7990.png",
     "caption": "[ds-front] sprite #1451",
     "editor": "Arvind"
+  },
+  {
+    "id": 7999,
+    "species": "paradoxia",
+    "file": "assets/concept-art/paradoxia/7999.png",
+    "caption": "[ds-follower] sprite #1453",
+    "editor": "Ivar"
   }
 ]
