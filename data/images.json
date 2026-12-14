@@ -13326,5 +13326,33 @@
     "file": "assets/concept-art/brambrodon/7916.webp",
     "caption": null,
     "editor": "Ludvig"
+  },
+  {
+    "id": 7919,
+    "species": "paradoxia",
+    "file": "assets/concept-art/paradoxia/7919.png",
+    "caption": "[ds-icon] sprite #1436",
+    "editor": "Arvind"
+  },
+  {
+    "id": 7920,
+    "species": "paradoxia",
+    "file": "assets/concept-art/paradoxia/7920.png",
+    "caption": "[ds-front2] sprite #1436",
+    "editor": "Arvind"
+  },
+  {
+    "id": 7921,
+    "species": "paradoxia",
+    "file": "assets/concept-art/paradoxia/7921.png",
+    "caption": "[ds-back2] sprite #1436",
+    "editor": "Arvind"
+  },
+  {
+    "id": 7922,
+    "species": "viridub-utvikling",
+    "file": "assets/concept-art/viridub-utvikling/7922.png",
+    "caption": null,
+    "editor": "Arvind"
   }
 ]
