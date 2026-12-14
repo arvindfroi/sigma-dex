@@ -39884,11 +39884,136 @@
           {
             "level": 1,
             "move": "Dark Void"
+          },
+          {
+            "level": 1,
+            "move": "Charm"
+          },
+          {
+            "level": 1,
+            "move": "Confusion"
+          },
+          {
+            "level": 1,
+            "move": "Growl"
+          },
+          {
+            "level": 4,
+            "move": "Helping Hand"
+          },
+          {
+            "level": 5,
+            "move": "Encore"
+          },
+          {
+            "level": 10,
+            "move": "Hypnosis"
+          },
+          {
+            "level": 16,
+            "move": "Teleport"
+          },
+          {
+            "level": 18,
+            "move": "Psybeam"
+          },
+          {
+            "level": 20,
+            "move": "Psyshock"
+          },
+          {
+            "level": 20,
+            "move": "Swift"
+          },
+          {
+            "level": 24,
+            "move": "Flash Cannon"
+          },
+          {
+            "level": 25,
+            "move": "Recover"
+          },
+          {
+            "level": 29,
+            "move": "Role Play"
+          },
+          {
+            "level": 34,
+            "move": "Light Screen"
+          },
+          {
+            "level": 34,
+            "move": "Reflect"
+          },
+          {
+            "level": 35,
+            "move": "Power Swap"
+          },
+          {
+            "level": 40,
+            "move": "Calm Mind"
+          },
+          {
+            "level": 40,
+            "move": "Psychic"
+          },
+          {
+            "level": 50,
+            "move": "Future Sight"
           }
         ],
-        "tm_hm": [],
-        "tutor": [],
-        "egg": []
+        "tm_hm": [
+          "Calm Mind",
+          "Toxic",
+          "Hidden Power",
+          "Sunny Day",
+          "Hyper Beam",
+          "Light Screen",
+          "Protect",
+          "Rain Dance",
+          "Safeguard",
+          "Frustration",
+          "Return",
+          "Psychic",
+          "Shadow Ball",
+          "Double Team",
+          "Reflect",
+          "Facade",
+          "Secret Power",
+          "Rest",
+          "Attract",
+          "Skill Swap",
+          "Focus Blast",
+          "Energy Ball",
+          "Charge Beam",
+          "Endure",
+          "Giga Impact",
+          "Flash",
+          "Thunder Wave",
+          "Psych Up",
+          "Sleep Talk",
+          "Natural Gift",
+          "Grass Knot",
+          "Swagger",
+          "Substitute",
+          "Flash Cannon",
+          "Trick Room",
+          "Psyshock",
+          "Heavy Slam",
+          "Psychic Terrain",
+          "Expanding Force"
+        ],
+        "tutor": [
+          "Body Slam",
+          "Dazzling Gleam",
+          "Iron Head",
+          "Nasty Plot",
+          "Zen Headbutt"
+        ],
+        "egg": [
+          "Extrasensory",
+          "Stored Power"
+        ]
       },
       "encounters": [],
       "design": {
@@ -39897,7 +40022,18 @@
         "notes": null,
         "wishes": null,
         "claude_fill": true,
-        "filled_by_claude": [],
+        "filled_by_claude": [
+          "level-up moves",
+          "TM/HM moves",
+          "tutor moves",
+          "egg moves"
+        ],
+        "claude_sure": {
+          "level-up moves": 58,
+          "TM/HM moves": 63,
+          "tutor moves": 53,
+          "egg moves": 53
+        },
         "body_shape": "a serpentine body",
         "movement": "It floats in the air.",
         "look": "A ghost with heart on chest"
@@ -45149,10 +45285,116 @@
       ],
       "forms": [],
       "learnset": {
-        "level_up": [],
-        "tm_hm": [],
-        "tutor": [],
-        "egg": []
+        "level_up": [
+          {
+            "level": 1,
+            "move": "Growl"
+          },
+          {
+            "level": 1,
+            "move": "Scratch"
+          },
+          {
+            "level": 1,
+            "move": "Tackle"
+          },
+          {
+            "level": 3,
+            "move": "Leer"
+          },
+          {
+            "level": 5,
+            "move": "Quick Attack"
+          },
+          {
+            "level": 7,
+            "move": "Sand Attack"
+          },
+          {
+            "level": 18,
+            "move": "Fury Swipes"
+          },
+          {
+            "level": 24,
+            "move": "Take Down"
+          },
+          {
+            "level": 25,
+            "move": "Charm"
+          },
+          {
+            "level": 28,
+            "move": "Double Hit"
+          },
+          {
+            "level": 29,
+            "move": "Agility"
+          },
+          {
+            "level": 36,
+            "move": "Slash"
+          },
+          {
+            "level": 39,
+            "move": "Nasty Plot"
+          },
+          {
+            "level": 40,
+            "move": "Body Slam"
+          },
+          {
+            "level": 44,
+            "move": "Play Rough"
+          }
+        ],
+        "tm_hm": [
+          "Toxic",
+          "Hidden Power",
+          "Sunny Day",
+          "Protect",
+          "Rain Dance",
+          "Frustration",
+          "Solar Beam",
+          "Iron Tail",
+          "Thunderbolt",
+          "Return",
+          "Dig",
+          "Shadow Ball",
+          "Double Team",
+          "Aerial Ace",
+          "Facade",
+          "Secret Power",
+          "Rest",
+          "Attract",
+          "Thief",
+          "Endure",
+          "Captivate",
+          "Sleep Talk",
+          "Natural Gift",
+          "Swagger",
+          "U-turn",
+          "Substitute",
+          "Cut"
+        ],
+        "tutor": [
+          "Body Slam",
+          "Endeavor",
+          "Hyper Voice",
+          "Seed Bomb",
+          "Super Fang"
+        ],
+        "egg": [
+          "Flail",
+          "Last Resort",
+          "Uproar",
+          "Covet",
+          "Fake Out",
+          "Endeavor",
+          "Rage",
+          "Fake Tears",
+          "Thrash",
+          "Tail Slap"
+        ]
       },
       "encounters": [],
       "design": {
@@ -45168,16 +45410,24 @@
           "body color",
           "footprint",
           "height",
-          "weight"
+          "weight",
+          "level-up moves",
+          "TM/HM moves",
+          "tutor moves",
+          "egg moves"
         ],
         "claude_sure": {
-          "height": 50,
-          "weight": 50,
-          "category": 70,
-          "description": 70,
+          "category": 60,
+          "description": 60,
           "look": 80,
-          "body color": 90,
-          "footprint": 60
+          "body color": 80,
+          "footprint": 60,
+          "height": 65,
+          "weight": 65,
+          "level-up moves": 58,
+          "TM/HM moves": 63,
+          "tutor moves": 53,
+          "egg moves": 53
         },
         "body_shape": "an upright body on two legs with a tail",
         "movement": "It walks upright on two legs.",
@@ -45748,10 +45998,104 @@
       ],
       "forms": [],
       "learnset": {
-        "level_up": [],
-        "tm_hm": [],
-        "tutor": [],
-        "egg": []
+        "level_up": [
+          {
+            "level": 1,
+            "move": "Astonish"
+          },
+          {
+            "level": 1,
+            "move": "Growl"
+          },
+          {
+            "level": 1,
+            "move": "Harden"
+          },
+          {
+            "level": 3,
+            "move": "Taunt"
+          },
+          {
+            "level": 6,
+            "move": "Mist"
+          },
+          {
+            "level": 8,
+            "move": "Icy Wind"
+          },
+          {
+            "level": 11,
+            "move": "Aurora Beam"
+          },
+          {
+            "level": 14,
+            "move": "Hail"
+          },
+          {
+            "level": 17,
+            "move": "Powder Snow"
+          },
+          {
+            "level": 19,
+            "move": "Uproar"
+          },
+          {
+            "level": 22,
+            "move": "Acid Armor"
+          },
+          {
+            "level": 25,
+            "move": "Mirror Coat"
+          },
+          {
+            "level": 29,
+            "move": "Ice Beam"
+          },
+          {
+            "level": 32,
+            "move": "Weather Ball"
+          },
+          {
+            "level": 33,
+            "move": "Blizzard"
+          }
+        ],
+        "tm_hm": [
+          "Toxic",
+          "Hail",
+          "Hidden Power",
+          "Taunt",
+          "Ice Beam",
+          "Blizzard",
+          "Light Screen",
+          "Protect",
+          "Rain Dance",
+          "Frustration",
+          "Return",
+          "Double Team",
+          "Facade",
+          "Secret Power",
+          "Rest",
+          "Attract",
+          "Endure",
+          "Avalanche",
+          "Sleep Talk",
+          "Swagger",
+          "Substitute",
+          "Flash Cannon"
+        ],
+        "tutor": [
+          "Hyper Voice",
+          "Icicle Spear",
+          "Icy Wind"
+        ],
+        "egg": [
+          "Icicle Crash",
+          "Aurora Veil",
+          "Ice Shard",
+          "Water Pulse",
+          "Magnet Rise"
+        ]
       },
       "encounters": [],
       "design": {
@@ -45767,16 +46111,24 @@
           "body color",
           "footprint",
           "height",
-          "weight"
+          "weight",
+          "level-up moves",
+          "TM/HM moves",
+          "tutor moves",
+          "egg moves"
         ],
         "claude_sure": {
-          "height": 50,
-          "weight": 50,
-          "category": 70,
-          "description": 70,
-          "concept": 75,
-          "body color": 90,
-          "footprint": 60
+          "category": 60,
+          "description": 60,
+          "concept": 60,
+          "body color": 35,
+          "footprint": 60,
+          "height": 65,
+          "weight": 65,
+          "level-up moves": 80,
+          "TM/HM moves": 85,
+          "tutor moves": 75,
+          "egg moves": 75
         },
         "body_shape": "a head and a base",
         "movement": "It walks upright on two legs.",
@@ -45852,9 +46204,105 @@
       ],
       "forms": [],
       "learnset": {
-        "level_up": [],
-        "tm_hm": [],
-        "tutor": [],
+        "level_up": [
+          {
+            "level": 1,
+            "move": "Astonish"
+          },
+          {
+            "level": 1,
+            "move": "Harden"
+          },
+          {
+            "level": 1,
+            "move": "Mist"
+          },
+          {
+            "level": 1,
+            "move": "Taunt"
+          },
+          {
+            "level": 1,
+            "move": "Growl"
+          },
+          {
+            "level": 8,
+            "move": "Icy Wind"
+          },
+          {
+            "level": 11,
+            "move": "Freeze-Dry"
+          },
+          {
+            "level": 14,
+            "move": "Hail"
+          },
+          {
+            "level": 17,
+            "move": "Powder Snow"
+          },
+          {
+            "level": 19,
+            "move": "Uproar"
+          },
+          {
+            "level": 22,
+            "move": "Acid Armor"
+          },
+          {
+            "level": 29,
+            "move": "Aurora Beam"
+          },
+          {
+            "level": 30,
+            "move": "Mirror Coat"
+          },
+          {
+            "level": 41,
+            "move": "Ice Beam"
+          },
+          {
+            "level": 45,
+            "move": "Ice Fang"
+          },
+          {
+            "level": 50,
+            "move": "Blizzard"
+          },
+          {
+            "level": 55,
+            "move": "Weather Ball"
+          }
+        ],
+        "tm_hm": [
+          "Toxic",
+          "Hail",
+          "Hidden Power",
+          "Taunt",
+          "Ice Beam",
+          "Blizzard",
+          "Light Screen",
+          "Protect",
+          "Rain Dance",
+          "Frustration",
+          "Return",
+          "Double Team",
+          "Facade",
+          "Secret Power",
+          "Rest",
+          "Attract",
+          "Endure",
+          "Avalanche",
+          "Sleep Talk",
+          "Swagger",
+          "Substitute",
+          "Flash Cannon"
+        ],
+        "tutor": [
+          "Hyper Voice",
+          "Icicle Spear",
+          "Icy Wind"
+        ],
         "egg": []
       },
       "encounters": [],
@@ -45873,18 +46321,24 @@
           "body color",
           "footprint",
           "height",
-          "weight"
+          "weight",
+          "level-up moves",
+          "TM/HM moves",
+          "tutor moves"
         ],
         "claude_sure": {
-          "height": 50,
-          "weight": 50,
-          "category": 70,
-          "description": 70,
+          "category": 60,
+          "description": 60,
           "body shape": 80,
           "movement": 80,
-          "concept": 75,
-          "body color": 90,
-          "footprint": 60
+          "concept": 60,
+          "body color": 35,
+          "footprint": 60,
+          "height": 65,
+          "weight": 65,
+          "level-up moves": 80,
+          "TM/HM moves": 85,
+          "tutor moves": 75
         },
         "body_shape": "a head and a base",
         "movement": "It slithers along the ground.",
@@ -45980,9 +46434,167 @@
         }
       ],
       "learnset": {
-        "level_up": [],
-        "tm_hm": [],
-        "tutor": [],
+        "level_up": [
+          {
+            "level": 1,
+            "move": "Growl"
+          },
+          {
+            "level": 1,
+            "move": "Leer"
+          },
+          {
+            "level": 1,
+            "move": "Tail Whip"
+          },
+          {
+            "level": 1,
+            "move": "Taunt"
+          },
+          {
+            "level": 1,
+            "move": "Thunder Shock"
+          },
+          {
+            "level": 1,
+            "move": "Thunder Wave"
+          },
+          {
+            "level": 1,
+            "move": "Astonish"
+          },
+          {
+            "level": 1,
+            "move": "Harden"
+          },
+          {
+            "level": 1,
+            "move": "Mist"
+          },
+          {
+            "level": 12,
+            "move": "Icy Wind"
+          },
+          {
+            "level": 14,
+            "move": "Hail"
+          },
+          {
+            "level": 22,
+            "move": "Acid Armor"
+          },
+          {
+            "level": 24,
+            "move": "Powder Snow"
+          },
+          {
+            "level": 26,
+            "move": "Charge"
+          },
+          {
+            "level": 28,
+            "move": "Parabolic Charge"
+          },
+          {
+            "level": 28,
+            "move": "Uproar"
+          },
+          {
+            "level": 29,
+            "move": "Aurora Beam"
+          },
+          {
+            "level": 38,
+            "move": "Mirror Coat"
+          },
+          {
+            "level": 45,
+            "move": "Agility"
+          },
+          {
+            "level": 45,
+            "move": "Ice Fang"
+          },
+          {
+            "level": 49,
+            "move": "Discharge"
+          },
+          {
+            "level": 51,
+            "move": "Freeze-Dry"
+          },
+          {
+            "level": 52,
+            "move": "Blizzard"
+          },
+          {
+            "level": 53,
+            "move": "Ice Beam"
+          },
+          {
+            "level": 54,
+            "move": "Thunderbolt"
+          },
+          {
+            "level": 58,
+            "move": "Thunder"
+          },
+          {
+            "level": 58,
+            "move": "Weather Ball"
+          },
+          {
+            "level": 65,
+            "move": "Volt Switch"
+          }
+        ],
+        "tm_hm": [
+          "Toxic",
+          "Hail",
+          "Hidden Power",
+          "Taunt",
+          "Ice Beam",
+          "Blizzard",
+          "Hyper Beam",
+          "Light Screen",
+          "Protect",
+          "Rain Dance",
+          "Frustration",
+          "Thunderbolt",
+          "Thunder",
+          "Return",
+          "Double Team",
+          "Shock Wave",
+          "Facade",
+          "Secret Power",
+          "Rest",
+          "Attract",
+          "Charge Beam",
+          "Endure",
+          "Giga Impact",
+          "Flash",
+          "Avalanche",
+          "Thunder Wave",
+          "Sleep Talk",
+          "Natural Gift",
+          "Swagger",
+          "Substitute",
+          "Electroweb",
+          "Eerie Impulse",
+          "Electric Terrain",
+          "Flash Cannon",
+          "Focus Blast",
+          "Shadow Ball"
+        ],
+        "tutor": [
+          "Body Slam",
+          "Icicle Spear",
+          "Icy Wind",
+          "Thunder Punch",
+          "Volt Switch",
+          "Weather Ball",
+          "Hyper Voice"
+        ],
         "egg": []
       },
       "encounters": [],
@@ -45998,15 +46610,21 @@
           "body color",
           "footprint",
           "height",
-          "weight"
+          "weight",
+          "level-up moves",
+          "TM/HM moves",
+          "tutor moves"
         ],
         "claude_sure": {
-          "height": 40,
-          "weight": 40,
-          "category": 70,
-          "description": 70,
-          "body color": 90,
-          "footprint": 60
+          "category": 60,
+          "description": 60,
+          "body color": 55,
+          "footprint": 60,
+          "height": 65,
+          "weight": 65,
+          "level-up moves": 63,
+          "TM/HM moves": 68,
+          "tutor moves": 58
         },
         "body_shape": "a body with one pair of wings",
         "movement": "It flies, flapping its wings.",
@@ -48047,9 +48665,100 @@
       ],
       "forms": [],
       "learnset": {
-        "level_up": [],
-        "tm_hm": [],
-        "tutor": [],
+        "level_up": [
+          {
+            "level": 1,
+            "move": "Growl"
+          },
+          {
+            "level": 1,
+            "move": "Leer"
+          },
+          {
+            "level": 3,
+            "move": "Lick"
+          },
+          {
+            "level": 8,
+            "move": "Baby-Doll Eyes"
+          },
+          {
+            "level": 12,
+            "move": "Bite"
+          },
+          {
+            "level": 14,
+            "move": "Metal Claw"
+          },
+          {
+            "level": 14,
+            "move": "Taunt"
+          },
+          {
+            "level": 18,
+            "move": "Scary Face"
+          },
+          {
+            "level": 22,
+            "move": "Screech"
+          },
+          {
+            "level": 27,
+            "move": "Charm"
+          },
+          {
+            "level": 31,
+            "move": "Iron Head"
+          },
+          {
+            "level": 32,
+            "move": "Roar"
+          },
+          {
+            "level": 39,
+            "move": "Play Rough"
+          },
+          {
+            "level": 40,
+            "move": "Iron Tail"
+          },
+          {
+            "level": 42,
+            "move": "Crunch"
+          }
+        ],
+        "tm_hm": [
+          "Toxic",
+          "Hidden Power",
+          "Sunny Day",
+          "Protect",
+          "Rain Dance",
+          "Frustration",
+          "Return",
+          "Dig",
+          "Double Team",
+          "Rock Tomb",
+          "Facade",
+          "Secret Power",
+          "Rest",
+          "Attract",
+          "Thief",
+          "Endure",
+          "Stone Edge",
+          "Rock Slide",
+          "Sleep Talk",
+          "Swagger",
+          "Substitute",
+          "Flash Cannon",
+          "Play Rough"
+        ],
+        "tutor": [
+          "Body Slam",
+          "Charm",
+          "Dazzling Gleam",
+          "Endeavor",
+          "Iron Head"
+        ],
         "egg": []
       },
       "encounters": [],
@@ -48059,7 +48768,16 @@
         "notes": null,
         "wishes": null,
         "claude_fill": false,
-        "filled_by_claude": [],
+        "filled_by_claude": [
+          "level-up moves",
+          "TM/HM moves",
+          "tutor moves"
+        ],
+        "claude_sure": {
+          "level-up moves": 55,
+          "TM/HM moves": 60,
+          "tutor moves": 50
+        },
         "body_shape": "a quadruped body",
         "movement": "It walks on four legs.",
         "look": "A small, cute feline Pokémon with smooth white fur, silver and bronze markings, a striped tail, and large yellow eyes with white sparkle pupils that keep it looking sweet and curious despite the piercing yellow hue. Its metallic-sheen markings blend naturally into soft, flowing fur rather than armor."
@@ -48130,9 +48848,155 @@
       "evolutions": [],
       "forms": [],
       "learnset": {
-        "level_up": [],
-        "tm_hm": [],
-        "tutor": [],
+        "level_up": [
+          {
+            "level": 1,
+            "move": "Growl"
+          },
+          {
+            "level": 1,
+            "move": "Harden"
+          },
+          {
+            "level": 1,
+            "move": "Leer"
+          },
+          {
+            "level": 1,
+            "move": "Protect"
+          },
+          {
+            "level": 1,
+            "move": "Tackle"
+          },
+          {
+            "level": 3,
+            "move": "Lick"
+          },
+          {
+            "level": 6,
+            "move": "Tail Whip"
+          },
+          {
+            "level": 12,
+            "move": "Bite"
+          },
+          {
+            "level": 12,
+            "move": "Metal Claw"
+          },
+          {
+            "level": 14,
+            "move": "Taunt"
+          },
+          {
+            "level": 15,
+            "move": "Headbutt"
+          },
+          {
+            "level": 16,
+            "move": "Baby-Doll Eyes"
+          },
+          {
+            "level": 18,
+            "move": "Scary Face"
+          },
+          {
+            "level": 22,
+            "move": "Screech"
+          },
+          {
+            "level": 24,
+            "move": "Slash"
+          },
+          {
+            "level": 32,
+            "move": "Iron Defense"
+          },
+          {
+            "level": 35,
+            "move": "Roar"
+          },
+          {
+            "level": 36,
+            "move": "Iron Head"
+          },
+          {
+            "level": 39,
+            "move": "Acrobatics"
+          },
+          {
+            "level": 40,
+            "move": "Iron Tail"
+          },
+          {
+            "level": 41,
+            "move": "Play Rough"
+          },
+          {
+            "level": 44,
+            "move": "Charm"
+          },
+          {
+            "level": 45,
+            "move": "Crunch"
+          },
+          {
+            "level": 47,
+            "move": "Double-Edge"
+          },
+          {
+            "level": 55,
+            "move": "Last Resort"
+          }
+        ],
+        "tm_hm": [
+          "Toxic",
+          "Hidden Power",
+          "Sunny Day",
+          "Hyper Beam",
+          "Light Screen",
+          "Protect",
+          "Rain Dance",
+          "Frustration",
+          "Earthquake",
+          "Return",
+          "Dig",
+          "Brick Break",
+          "Double Team",
+          "Sandstorm",
+          "Rock Tomb",
+          "Facade",
+          "Secret Power",
+          "Rest",
+          "Attract",
+          "Thief",
+          "Endure",
+          "Giga Impact",
+          "Stone Edge",
+          "Gyro Ball",
+          "Stealth Rock",
+          "Psych Up",
+          "Rock Slide",
+          "Sleep Talk",
+          "Swagger",
+          "Substitute",
+          "Flash Cannon",
+          "Heavy Slam",
+          "Bulldoze",
+          "Draining Kiss",
+          "Play Rough",
+          "Body Press",
+          "Rock Smash"
+        ],
+        "tutor": [
+          "Body Slam",
+          "Charm",
+          "Dazzling Gleam",
+          "Endeavor",
+          "Iron Head",
+          "Metal Claw"
+        ],
         "egg": []
       },
       "encounters": [],
@@ -48142,7 +49006,16 @@
         "notes": null,
         "wishes": null,
         "claude_fill": false,
-        "filled_by_claude": [],
+        "filled_by_claude": [
+          "level-up moves",
+          "TM/HM moves",
+          "tutor moves"
+        ],
+        "claude_sure": {
+          "level-up moves": 53,
+          "TM/HM moves": 58,
+          "tutor moves": 48
+        },
         "body_shape": "a quadruped body",
         "movement": "It walks on four legs.",
         "look": "A sleek, commanding lion-like evolution with smooth white fur, flowing silver and bronze fur accents across its mane, face, flanks, and curled tail, and piercing yellow eyes with white sparkle pupils. The reflective silver and bronze fur looks distinctly metallic while moving fluidly like fur rather than rigid armor."
@@ -48524,17 +49397,128 @@
       "learnset": {
         "level_up": [
           {
+            "level": 1,
+            "move": "Leer"
+          },
+          {
+            "level": 1,
+            "move": "Quick Attack"
+          },
+          {
+            "level": 1,
+            "move": "Scratch"
+          },
+          {
+            "level": 8,
+            "move": "Dragon Tail"
+          },
+          {
+            "level": 11,
+            "move": "Taunt"
+          },
+          {
+            "level": 13,
+            "move": "Razor Leaf"
+          },
+          {
+            "level": 16,
+            "move": "Bite"
+          },
+          {
+            "level": 22,
+            "move": "Seed Bomb"
+          },
+          {
+            "level": 24,
+            "move": "Dragon Claw"
+          },
+          {
+            "level": 25,
+            "move": "Agility"
+          },
+          {
+            "level": 27,
+            "move": "U-turn"
+          },
+          {
+            "level": 31,
+            "move": "Slam"
+          },
+          {
             "level": 38,
             "move": "Shed Tail"
           },
           {
+            "level": 39,
+            "move": "Screech"
+          },
+          {
+            "level": 39,
+            "move": "Leaf Blade"
+          },
+          {
+            "level": 40,
+            "move": "Dragon Rush"
+          },
+          {
             "level": 42,
             "move": "Rootstorm"
+          },
+          {
+            "level": 43,
+            "move": "Crunch"
+          },
+          {
+            "level": 55,
+            "move": "Power Whip"
           }
         ],
-        "tm_hm": [],
-        "tutor": [],
-        "egg": []
+        "tm_hm": [
+          "Dragon Claw",
+          "Toxic",
+          "Bullet Seed",
+          "Hidden Power",
+          "Sunny Day",
+          "Protect",
+          "Rain Dance",
+          "Giga Drain",
+          "Frustration",
+          "Solar Beam",
+          "Iron Tail",
+          "Return",
+          "Dig",
+          "Brick Break",
+          "Double Team",
+          "Aerial Ace",
+          "Facade",
+          "Secret Power",
+          "Rest",
+          "Attract",
+          "Thief",
+          "Energy Ball",
+          "Endure",
+          "Dragon Pulse",
+          "Flash",
+          "Sleep Talk",
+          "Grass Knot",
+          "Swagger",
+          "Substitute",
+          "Grassy Terrain"
+        ],
+        "tutor": [
+          "Body Slam",
+          "Draco Meteor",
+          "Endeavor",
+          "Leaf Storm",
+          "Magical Leaf",
+          "Outrage",
+          "Seed Bomb",
+          "Synthesis"
+        ],
+        "egg": [
+          "Worry Seed",
+          "Grass Whistle"
+        ]
       },
       "encounters": [],
       "design": {
@@ -48543,7 +49527,18 @@
         "notes": null,
         "wishes": null,
         "claude_fill": false,
-        "filled_by_claude": [],
+        "filled_by_claude": [
+          "level-up moves",
+          "TM/HM moves",
+          "tutor moves",
+          "egg moves"
+        ],
+        "claude_sure": {
+          "level-up moves": 56,
+          "TM/HM moves": 61,
+          "tutor moves": 51,
+          "egg moves": 51
+        },
         "body_shape": "an upright body on two legs with a tail",
         "movement": "It walks upright on two legs.",
         "look": null
@@ -50769,16 +51764,136 @@
             "move": "Trick Room"
           },
           {
+            "level": 1,
+            "move": "Harden"
+          },
+          {
+            "level": 1,
+            "move": "Rock Blast"
+          },
+          {
+            "level": 1,
+            "move": "Tackle"
+          },
+          {
+            "level": 7,
+            "move": "Guard Split"
+          },
+          {
+            "level": 8,
+            "move": "Fairy Wind"
+          },
+          {
+            "level": 14,
+            "move": "Smack Down"
+          },
+          {
+            "level": 21,
+            "move": "Flail"
+          },
+          {
+            "level": 24,
+            "move": "Horn Attack"
+          },
+          {
+            "level": 28,
+            "move": "Ancient Power"
+          },
+          {
             "level": 30,
             "move": "Power Gem"
           },
           {
+            "level": 35,
+            "move": "Rock Polish"
+          },
+          {
+            "level": 36,
+            "move": "Iron Defense"
+          },
+          {
+            "level": 42,
+            "move": "Light Screen"
+          },
+          {
             "level": 45,
             "move": "Infinity beam"
+          },
+          {
+            "level": 55,
+            "move": "Dazzling Gleam"
+          },
+          {
+            "level": 56,
+            "move": "Skill Swap"
+          },
+          {
+            "level": 70,
+            "move": "Stealth Rock"
+          },
+          {
+            "level": 77,
+            "move": "Moonblast"
+          },
+          {
+            "level": 84,
+            "move": "Stone Edge"
           }
         ],
-        "tm_hm": [],
-        "tutor": [],
+        "tm_hm": [
+          "Calm Mind",
+          "Toxic",
+          "Hidden Power",
+          "Sunny Day",
+          "Hyper Beam",
+          "Light Screen",
+          "Protect",
+          "Rain Dance",
+          "Safeguard",
+          "Frustration",
+          "Return",
+          "Psychic",
+          "Double Team",
+          "Reflect",
+          "Sandstorm",
+          "Rock Tomb",
+          "Facade",
+          "Secret Power",
+          "Rest",
+          "Skill Swap",
+          "Focus Blast",
+          "Endure",
+          "Giga Impact",
+          "Rock Polish",
+          "Flash",
+          "Stone Edge",
+          "Gyro Ball",
+          "Stealth Rock",
+          "Psych Up",
+          "Rock Slide",
+          "Sleep Talk",
+          "Swagger",
+          "Substitute",
+          "Flash Cannon",
+          "Trick Room",
+          "Psyshock",
+          "Bulldoze",
+          "Draining Kiss",
+          "Play Rough",
+          "Mystical Fire",
+          "Meteor Beam",
+          "Scorching Sands"
+        ],
+        "tutor": [
+          "Ancient Power",
+          "Body Slam",
+          "Charm",
+          "Dazzling Gleam",
+          "Earth Power",
+          "Endeavor",
+          "Heal Bell",
+          "Power Gem"
+        ],
         "egg": []
       },
       "encounters": [],
@@ -50788,7 +51903,16 @@
         "notes": null,
         "wishes": "bulky special attacker.",
         "claude_fill": true,
-        "filled_by_claude": [],
+        "filled_by_claude": [
+          "level-up moves",
+          "TM/HM moves",
+          "tutor moves"
+        ],
+        "claude_sure": {
+          "level-up moves": 71,
+          "TM/HM moves": 76,
+          "tutor moves": 66
+        },
         "body_shape": "a serpentine body",
         "movement": "It slithers along the ground.",
         "look": "it's body is made of gemstones"
@@ -52996,10 +54120,127 @@
           {
             "level": 1,
             "move": "Hades Drive"
+          },
+          {
+            "level": 1,
+            "move": "Leer"
+          },
+          {
+            "level": 1,
+            "move": "Stomp"
+          },
+          {
+            "level": 6,
+            "move": "Flame Wheel"
+          },
+          {
+            "level": 8,
+            "move": "Flame Charge"
+          },
+          {
+            "level": 10,
+            "move": "Incinerate"
+          },
+          {
+            "level": 12,
+            "move": "Bite"
+          },
+          {
+            "level": 14,
+            "move": "Howl"
+          },
+          {
+            "level": 18,
+            "move": "Calm Mind"
+          },
+          {
+            "level": 24,
+            "move": "Roar"
+          },
+          {
+            "level": 30,
+            "move": "Fire Fang"
+          },
+          {
+            "level": 35,
+            "move": "Crush Claw"
+          },
+          {
+            "level": 36,
+            "move": "Scary Face"
+          },
+          {
+            "level": 42,
+            "move": "Crunch"
+          },
+          {
+            "level": 42,
+            "move": "Morning Sun"
+          },
+          {
+            "level": 48,
+            "move": "Extrasensory"
+          },
+          {
+            "level": 54,
+            "move": "Fire Lash"
+          },
+          {
+            "level": 66,
+            "move": "Sunny Day"
+          },
+          {
+            "level": 72,
+            "move": "Flare Blitz"
+          },
+          {
+            "level": 78,
+            "move": "Overheat"
           }
         ],
-        "tm_hm": [],
-        "tutor": [],
+        "tm_hm": [
+          "Roar",
+          "Toxic",
+          "Hidden Power",
+          "Sunny Day",
+          "Hyper Beam",
+          "Protect",
+          "Rain Dance",
+          "Frustration",
+          "Solar Beam",
+          "Iron Tail",
+          "Earthquake",
+          "Return",
+          "Dig",
+          "Double Team",
+          "Flamethrower",
+          "Sandstorm",
+          "Fire Blast",
+          "Facade",
+          "Secret Power",
+          "Rest",
+          "Overheat",
+          "Endure",
+          "Will-O-Wisp",
+          "Giga Impact",
+          "Stone Edge",
+          "Sleep Talk",
+          "Natural Gift",
+          "Swagger",
+          "Substitute",
+          "Flame Charge",
+          "Bulldoze",
+          "Scorching Sands",
+          "Strength",
+          "Rock Smash"
+        ],
+        "tutor": [
+          "Body Slam",
+          "Fire Fang",
+          "Flare Blitz",
+          "Heat Wave",
+          "Iron Head"
+        ],
         "egg": []
       },
       "encounters": [],
@@ -53016,16 +54257,22 @@
           "body color",
           "footprint",
           "height",
-          "weight"
+          "weight",
+          "level-up moves",
+          "TM/HM moves",
+          "tutor moves"
         ],
         "claude_sure": {
-          "height": 50,
-          "weight": 50,
-          "category": 70,
-          "description": 70,
-          "concept": 75,
-          "body color": 90,
-          "footprint": 60
+          "category": 60,
+          "description": 60,
+          "concept": 60,
+          "body color": 80,
+          "footprint": 60,
+          "height": 65,
+          "weight": 65,
+          "level-up moves": 80,
+          "TM/HM moves": 85,
+          "tutor moves": 75
         },
         "body_shape": "a quadruped body",
         "movement": "It walks on four legs.",
@@ -56152,9 +57399,131 @@
       "evolutions": [],
       "forms": [],
       "learnset": {
-        "level_up": [],
-        "tm_hm": [],
-        "tutor": [],
+        "level_up": [
+          {
+            "level": 1,
+            "move": "Gust"
+          },
+          {
+            "level": 1,
+            "move": "Leer"
+          },
+          {
+            "level": 1,
+            "move": "Tail Whip"
+          },
+          {
+            "level": 7,
+            "move": "Roar"
+          },
+          {
+            "level": 12,
+            "move": "Hex"
+          },
+          {
+            "level": 19,
+            "move": "Wing Attack"
+          },
+          {
+            "level": 20,
+            "move": "Dragon Breath"
+          },
+          {
+            "level": 24,
+            "move": "Confuse Ray"
+          },
+          {
+            "level": 25,
+            "move": "Agility"
+          },
+          {
+            "level": 26,
+            "move": "Horn Attack"
+          },
+          {
+            "level": 30,
+            "move": "Haze"
+          },
+          {
+            "level": 35,
+            "move": "Air Slash"
+          },
+          {
+            "level": 36,
+            "move": "Shadow Ball"
+          },
+          {
+            "level": 42,
+            "move": "Take Down"
+          },
+          {
+            "level": 50,
+            "move": "Crunch"
+          },
+          {
+            "level": 54,
+            "move": "Hurricane"
+          },
+          {
+            "level": 54,
+            "move": "Thrash"
+          },
+          {
+            "level": 60,
+            "move": "Disable"
+          },
+          {
+            "level": 72,
+            "move": "Nasty Plot"
+          },
+          {
+            "level": 90,
+            "move": "Hyper Beam"
+          }
+        ],
+        "tm_hm": [
+          "Calm Mind",
+          "Toxic",
+          "Hidden Power",
+          "Sunny Day",
+          "Taunt",
+          "Hyper Beam",
+          "Protect",
+          "Rain Dance",
+          "Frustration",
+          "Return",
+          "Psychic",
+          "Shadow Ball",
+          "Double Team",
+          "Aerial Ace",
+          "Facade",
+          "Secret Power",
+          "Rest",
+          "Endure",
+          "Will-O-Wisp",
+          "Shadow Claw",
+          "Giga Impact",
+          "Dark Pulse",
+          "Sleep Talk",
+          "Swagger",
+          "Substitute",
+          "Fly",
+          "Dragon Claw",
+          "Dragon Pulse",
+          "Heavy Slam",
+          "Focus Blast",
+          "U-turn"
+        ],
+        "tutor": [
+          "Air Slash",
+          "Body Slam",
+          "Brave Bird",
+          "Curse",
+          "Hurricane",
+          "Poltergeist",
+          "Night Slash",
+          "Dragon Dance"
+        ],
         "egg": []
       },
       "encounters": [],
@@ -56171,16 +57540,22 @@
           "body shape",
           "movement",
           "body color",
-          "footprint"
+          "footprint",
+          "level-up moves",
+          "TM/HM moves",
+          "tutor moves"
         ],
         "claude_sure": {
-          "category": 90,
-          "description": 90,
+          "category": 60,
+          "description": 60,
           "look": 80,
           "body shape": 80,
           "movement": 80,
-          "body color": 90,
-          "footprint": 60
+          "body color": 55,
+          "footprint": 60,
+          "level-up moves": 57,
+          "TM/HM moves": 62,
+          "tutor moves": 52
         },
         "body_shape": "a body with one pair of wings",
         "movement": "It floats in the air.",

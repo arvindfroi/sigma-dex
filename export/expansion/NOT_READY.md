@@ -2,9 +2,9 @@
 
 # Game export status
 
-**163** Pokemon are written as game code: Leaflet, Leafling, Leafaxer, Waffy, Wealther, Warrallier, Torchbat, Princinder, Monarkhan, Erobi, Harpie, Bolthook, Wump, Twemp, Florantula, Pipwi, Blutie, Coatail, Cowfin, Mooceon, Lapper, Brawleo, Snobbit, Bulbtle, Bulbtoise, Wispole, Croakble, Galfrogtom, Cloudgnome, Nukfae, Toxiren, Stonma, Sigmauler, Tinky, Motinky, Gortiki, Chebbi, Devampry, Chillalit, Zapana, Ampeel, Beatld, Fleuroom, Sporeshade, Docuphant, Razox, Unknighted, Nucloid, Nuclobyl, Apeshii, Julius, Conqrilla, Gorambe, Anjane, Janenon, Saucerl, Abyssys, Octopearl, Roostasaur, Leadling, Leadleak, Blylem, Globzar, Iglomodo, Furamire, Puptive, Detepup, Snownin, Vires, Flurina, Dragem, ROKU, Skiirtle, ambuger, Tortoplasm, Slothbaby, Terratyson, Obsidog, Geronimok, Slamquake, Limulk, Mortbulk, Big musi, Phantomb, Phantail, Oraclaw, Minimonk, Aminimonk, Sparktera, Zapitera, Shadeem, Shadrove, Autuman, Bugmight, Jawie, Jawbreaker, Dreadipede, Dreadfang, Aquat, Aquway, Grincho, Charcadet, Glacépée, Diedo, Riftbloom, riftlees, G-Circuit, Strawboo, Wreckingbo, Wreckdrake, Rosie, Rosievoir, Sealma, Narburr, Whaldrill, Venofrib, Vendepiede, Venorax, Paradoxia, Crysteel, Whyrmshade, Abysspero, Aqualoom, Cabat, Cobramp, Horaxigon, Horaxander, Dinoactyl, Steinar, Steinarur, Fleinar, Fleinmush, duntoday, plumbuzzz, Demetiscet, Racedent, Ratpid, S.Rotom, Subwooca, Ghurtle, Ghortoise, Razershell, beareter, Mantrage, Santrock, Cindreon, Custodix, Primal Gem, Iron Bulb, Wild Claws, Goatjo, Entrigon, Tsunamo, Endermon, Crepawmon, Viltector, Bergflabb, Tenebravis, Solidedge, Everdark, Zyzzfu, gb vance, de es lite
+**169** Pokemon are written as game code: Leaflet, Leafling, Leafaxer, Waffy, Wealther, Warrallier, Torchbat, Princinder, Monarkhan, Erobi, Harpie, Bolthook, Wump, Twemp, Florantula, Pipwi, Blutie, Coatail, Cowfin, Mooceon, Lapper, Brawleo, Snobbit, Bulbtle, Bulbtoise, Wispole, Croakble, Galfrogtom, Cloudgnome, Nukfae, Toxiren, Stonma, Sigmauler, Tinky, Motinky, Gortiki, Chebbi, Devampry, Chillalit, Zapana, Ampeel, Beatld, Fleuroom, Sporeshade, Docuphant, Razox, Unknighted, Nucloid, Nuclobyl, Apeshii, Julius, Conqrilla, Gorambe, Anjane, Janenon, Saucerl, Abyssys, Octopearl, Roostasaur, Leadling, Leadleak, Blylem, Globzar, Iglomodo, Furamire, Puptive, Detepup, Snownin, Vires, Flurina, Dragem, ROKU, Skiirtle, ambuger, Tortoplasm, Slothbaby, Terratyson, Obsidog, Geronimok, Slamquake, Limulk, Mortbulk, Big musi, Phantomb, Phantail, Oraclaw, Minimonk, Aminimonk, Sparktera, Zapitera, Shadeem, Shadrove, Autuman, Bugmight, Jawie, Jawbreaker, Dreadipede, Dreadfang, Aquat, Aquway, Grincho, Charcadet, Glacépée, Diedo, Riftbloom, riftlees, G-Circuit, Strawboo, Wreckingbo, Wreckdrake, Rosie, Rosievoir, Sealma, Narburr, Whaldrill, Venofrib, Vendepiede, Venorax, Paradoxia, Crysteel, Whyrmshade, Abysspero, Aqualoom, Cabat, Cobramp, Horaxigon, Horaxander, Dinoactyl, Steinar, Steinarur, Fleinar, Fleinmush, duntoday, plumbuzzz, Demetiscet, Racedent, Ratpid, S.Rotom, Eivi, Subwooca, Ibur, Tbur, Ghurtle, Ghortoise, Frankline, Franklion, Razershell, beareter, Mantrage, Santrock, Cindreon, Custodix, Primal Gem, Iron Bulb, Wild Claws, Goatjo, Entrigon, Tsunamo, Endermon, Crepawmon, Viltector, Bergflabb, Voraxia, Tenebravis, Solidedge, Everdark, Zyzzfu, gb vance, de es lite
 
-## Not exported yet (69)
+## Not exported yet (63)
 
 A Pokemon is exported once it has base stats, a valid type, an ability and a level-up move.
 
@@ -40,20 +40,15 @@ A Pokemon is exported once it has base stats, a valid type, an ability and a lev
 - **Seraphinnen** needs: a name of at most 10 letters
 - **Crystax** needs: an ability that exists in the game
 - **Wondertusk** needs: an ability that exists in the game
-- **Eivi** needs: a level-up move that exists in the game
 - **Eivdawg** needs: an ability that exists in the game
 - **Cicadj** needs: a level-up move that exists in the game
-- **Ibur** needs: a level-up move that exists in the game
-- **Tbur** needs: a level-up move that exists in the game
-- **Nebur** needs: an ability that exists in the game, a level-up move that exists in the game
+- **Nebur** needs: an ability that exists in the game
 - **Minant** needs: base stats, an ability that exists in the game, a level-up move that exists in the game
 - **Leo** needs: an ability that exists in the game
 - **Leorime** needs: an ability that exists in the game
 - **Leothrax** needs: an ability that exists in the game
 - **Ghurtling** needs: an ability that exists in the game
 - **Clut** needs: an ability that exists in the game
-- **Frankline** needs: a level-up move that exists in the game
-- **Franklion** needs: a level-up move that exists in the game
 - **Crabatoa** needs: a level-up move that exists in the game
 - **Mossodon** needs: an ability that exists in the game
 - **Brambrodon** needs: base stats, an ability that exists in the game, a level-up move that exists in the game
@@ -64,7 +59,7 @@ A Pokemon is exported once it has base stats, a valid type, an ability and a lev
 - **Sukunomon** needs: an ability that exists in the game
 - **Gravideity** needs: an ability that exists in the game
 - **Gingalaxy** needs: an ability that exists in the game
-- **Helldes** needs: an ability that exists in the game, a level-up move that exists in the game
+- **Helldes** needs: an ability that exists in the game
 - **Ledrake** needs: an ability that exists in the game
 - **Felk** needs: an ability that exists in the game
 - **Moosus** needs: an ability that exists in the game
@@ -73,7 +68,6 @@ A Pokemon is exported once it has base stats, a valid type, an ability and a lev
 - **Maagamad** needs: an ability that exists in the game
 - **Gravriel** needs: an ability that exists in the game
 - **Sabertann** needs: an ability that exists in the game
-- **Voraxia** needs: a level-up move that exists in the game
 - **Malenio** needs: an ability that exists in the game
 - **Sandrema** needs: an ability that exists in the game
 - **Meowthscot** needs: an ability that exists in the game
@@ -91,8 +85,10 @@ A Pokemon is exported once it has base stats, a valid type, an ability and a lev
 - Cobramp: ability 'Heckler' is not in the game yet, left out
 - Crysteel: evolution into Crystax left out until that Pokemon is ready
 - Diedo: evolution into Seraphinnen left out until that Pokemon is ready
+- Eivi: evolution into Eivdawg left out until that Pokemon is ready
 - Fleinar: evolution into Fleinmush needs custom code (level up with pokerus)
 - Florantula: ability 'Enticing Lure' is not in the game yet, left out
+- Franklion: ability 'Maneo el maneo' is not in the game yet, left out
 - Furamire: move 'Flirty Punch' is not in the game yet, left out
 - Glacépée: move 'Icicle Thrust' is not in the game yet, left out
 - Harpie: evolution into Smeatherace left out until that Pokemon is ready
@@ -118,6 +114,7 @@ A Pokemon is exported once it has base stats, a valid type, an ability and a lev
 - Strawboo: ability 'Enticing Lure' is not in the game yet, left out
 - Subwooca: ability 'Subwoofer' is not in the game yet, left out
 - Subwooca: evolution into Cicadj left out until that Pokemon is ready
+- Tbur: evolution into Nebur left out until that Pokemon is ready
 - Terratyson: move 'Emerging Uppercut' is not in the game yet, left out
 - Tortoplasm: evolution into Fossitoise left out until that Pokemon is ready
 - Toxiren: ability 'Toxic Voice' is not in the game yet, left out

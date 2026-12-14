@@ -622,6 +622,12 @@ static const u16 sVenofribEggMoveLearnset[] = {
     MOVE_UNAVAILABLE,
 };
 
+static const u16 sParadoxiaEggMoveLearnset[] = {
+    MOVE_EXTRASENSORY,
+    MOVE_STORED_POWER,
+    MOVE_UNAVAILABLE,
+};
+
 static const u16 sCrysteelEggMoveLearnset[] = {
     MOVE_CURSE,
     MOVE_HEAD_SMASH,
@@ -699,6 +705,20 @@ static const u16 sSRotomEggMoveLearnset[] = {
     MOVE_UNAVAILABLE,
 };
 
+static const u16 sEiviEggMoveLearnset[] = {
+    MOVE_FLAIL,
+    MOVE_LAST_RESORT,
+    MOVE_UPROAR,
+    MOVE_COVET,
+    MOVE_FAKE_OUT,
+    MOVE_ENDEAVOR,
+    MOVE_RAGE,
+    MOVE_FAKE_TEARS,
+    MOVE_THRASH,
+    MOVE_TAIL_SLAP,
+    MOVE_UNAVAILABLE,
+};
+
 static const u16 sSubwoocaEggMoveLearnset[] = {
     MOVE_PIN_MISSILE,
     MOVE_CAMOUFLAGE,
@@ -706,6 +726,15 @@ static const u16 sSubwoocaEggMoveLearnset[] = {
     MOVE_PURSUIT,
     MOVE_SIGNAL_BEAM,
     MOVE_FEINT_ATTACK,
+    MOVE_UNAVAILABLE,
+};
+
+static const u16 sIburEggMoveLearnset[] = {
+    MOVE_ICICLE_CRASH,
+    MOVE_AURORA_VEIL,
+    MOVE_ICE_SHARD,
+    MOVE_WATER_PULSE,
+    MOVE_MAGNET_RISE,
     MOVE_UNAVAILABLE,
 };
 

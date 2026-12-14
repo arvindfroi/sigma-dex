@@ -3869,6 +3869,34 @@ SINGLE_BATTLE_TEST("Sigma dex: S.Rotom can use its first move in battle")
     }
 }
 
+TEST("Sigma dex: Eivi has the data from its species file")
+{
+    const struct SpeciesInfo *info = &gSpeciesInfo[SPECIES_EIVI];
+    EXPECT_EQ(info->baseHP, 48);
+    EXPECT_EQ(info->baseAttack, 70);
+    EXPECT_EQ(info->baseDefense, 47);
+    EXPECT_EQ(info->baseSpeed, 67);
+    EXPECT_EQ(info->baseSpAttack, 60);
+    EXPECT_EQ(info->baseSpDefense, 48);
+    EXPECT_EQ(info->types[0], TYPE_NORMAL);
+    EXPECT_EQ(info->types[1], TYPE_NORMAL);
+    EXPECT_EQ(info->abilities[0], ABILITY_BALL_FETCH);
+    EXPECT_EQ(info->levelUpLearnset[0].move, MOVE_GROWL);
+    EXPECT_EQ(GetSpeciesName(SPECIES_EIVI)[0], CHAR_E);
+}
+
+SINGLE_BATTLE_TEST("Sigma dex: Eivi can use its first move in battle")
+{
+    GIVEN {
+        PLAYER(SPECIES_EIVI) { Moves(MOVE_GROWL); }
+        OPPONENT(SPECIES_WOBBUFFET);
+    } WHEN {
+        TURN { MOVE(player, MOVE_GROWL); }
+    } SCENE {
+        ANIMATION(ANIM_TYPE_MOVE, MOVE_GROWL, player);
+    }
+}
+
 TEST("Sigma dex: Subwooca has the data from its species file")
 {
     const struct SpeciesInfo *info = &gSpeciesInfo[SPECIES_SUBWOOCA];
@@ -3894,6 +3922,62 @@ SINGLE_BATTLE_TEST("Sigma dex: Subwooca can use its first move in battle")
         TURN { MOVE(player, MOVE_ABSORB); }
     } SCENE {
         ANIMATION(ANIM_TYPE_MOVE, MOVE_ABSORB, player);
+    }
+}
+
+TEST("Sigma dex: Ibur has the data from its species file")
+{
+    const struct SpeciesInfo *info = &gSpeciesInfo[SPECIES_IBUR];
+    EXPECT_EQ(info->baseHP, 39);
+    EXPECT_EQ(info->baseAttack, 44);
+    EXPECT_EQ(info->baseDefense, 43);
+    EXPECT_EQ(info->baseSpeed, 40);
+    EXPECT_EQ(info->baseSpAttack, 63);
+    EXPECT_EQ(info->baseSpDefense, 55);
+    EXPECT_EQ(info->types[0], TYPE_ICE);
+    EXPECT_EQ(info->types[1], TYPE_ICE);
+    EXPECT_EQ(info->abilities[0], ABILITY_SHEER_FORCE);
+    EXPECT_EQ(info->levelUpLearnset[0].move, MOVE_ASTONISH);
+    EXPECT_EQ(GetSpeciesName(SPECIES_IBUR)[0], CHAR_I);
+}
+
+SINGLE_BATTLE_TEST("Sigma dex: Ibur can use its first move in battle")
+{
+    GIVEN {
+        PLAYER(SPECIES_IBUR) { Moves(MOVE_ASTONISH); }
+        OPPONENT(SPECIES_WOBBUFFET);
+    } WHEN {
+        TURN { MOVE(player, MOVE_ASTONISH); }
+    } SCENE {
+        ANIMATION(ANIM_TYPE_MOVE, MOVE_ASTONISH, player);
+    }
+}
+
+TEST("Sigma dex: Tbur has the data from its species file")
+{
+    const struct SpeciesInfo *info = &gSpeciesInfo[SPECIES_TBUR];
+    EXPECT_EQ(info->baseHP, 50);
+    EXPECT_EQ(info->baseAttack, 48);
+    EXPECT_EQ(info->baseDefense, 59);
+    EXPECT_EQ(info->baseSpeed, 44);
+    EXPECT_EQ(info->baseSpAttack, 75);
+    EXPECT_EQ(info->baseSpDefense, 72);
+    EXPECT_EQ(info->types[0], TYPE_ICE);
+    EXPECT_EQ(info->types[1], TYPE_ICE);
+    EXPECT_EQ(info->abilities[0], ABILITY_SHEER_FORCE);
+    EXPECT_EQ(info->levelUpLearnset[0].move, MOVE_ASTONISH);
+    EXPECT_EQ(GetSpeciesName(SPECIES_TBUR)[0], CHAR_T);
+}
+
+SINGLE_BATTLE_TEST("Sigma dex: Tbur can use its first move in battle")
+{
+    GIVEN {
+        PLAYER(SPECIES_TBUR) { Moves(MOVE_ASTONISH); }
+        OPPONENT(SPECIES_WOBBUFFET);
+    } WHEN {
+        TURN { MOVE(player, MOVE_ASTONISH); }
+    } SCENE {
+        ANIMATION(ANIM_TYPE_MOVE, MOVE_ASTONISH, player);
     }
 }
 
@@ -3950,6 +4034,62 @@ SINGLE_BATTLE_TEST("Sigma dex: Ghortoise can use its first move in battle")
         TURN { MOVE(player, MOVE_LANDS_WRATH); }
     } SCENE {
         ANIMATION(ANIM_TYPE_MOVE, MOVE_LANDS_WRATH, player);
+    }
+}
+
+TEST("Sigma dex: Frankline has the data from its species file")
+{
+    const struct SpeciesInfo *info = &gSpeciesInfo[SPECIES_FRANKLINE];
+    EXPECT_EQ(info->baseHP, 50);
+    EXPECT_EQ(info->baseAttack, 65);
+    EXPECT_EQ(info->baseDefense, 60);
+    EXPECT_EQ(info->baseSpeed, 77);
+    EXPECT_EQ(info->baseSpAttack, 25);
+    EXPECT_EQ(info->baseSpDefense, 50);
+    EXPECT_EQ(info->types[0], TYPE_STEEL);
+    EXPECT_EQ(info->types[1], TYPE_FAIRY);
+    EXPECT_EQ(info->abilities[0], ABILITY_CUTE_CHARM);
+    EXPECT_EQ(info->levelUpLearnset[0].move, MOVE_GROWL);
+    EXPECT_EQ(GetSpeciesName(SPECIES_FRANKLINE)[0], CHAR_F);
+}
+
+SINGLE_BATTLE_TEST("Sigma dex: Frankline can use its first move in battle")
+{
+    GIVEN {
+        PLAYER(SPECIES_FRANKLINE) { Moves(MOVE_GROWL); }
+        OPPONENT(SPECIES_WOBBUFFET);
+    } WHEN {
+        TURN { MOVE(player, MOVE_GROWL); }
+    } SCENE {
+        ANIMATION(ANIM_TYPE_MOVE, MOVE_GROWL, player);
+    }
+}
+
+TEST("Sigma dex: Franklion has the data from its species file")
+{
+    const struct SpeciesInfo *info = &gSpeciesInfo[SPECIES_FRANKLION];
+    EXPECT_EQ(info->baseHP, 80);
+    EXPECT_EQ(info->baseAttack, 90);
+    EXPECT_EQ(info->baseDefense, 110);
+    EXPECT_EQ(info->baseSpeed, 88);
+    EXPECT_EQ(info->baseSpAttack, 30);
+    EXPECT_EQ(info->baseSpDefense, 87);
+    EXPECT_EQ(info->types[0], TYPE_STEEL);
+    EXPECT_EQ(info->types[1], TYPE_FAIRY);
+    EXPECT_EQ(info->abilities[0], ABILITY_CUTE_CHARM);
+    EXPECT_EQ(info->levelUpLearnset[0].move, MOVE_GROWL);
+    EXPECT_EQ(GetSpeciesName(SPECIES_FRANKLION)[0], CHAR_F);
+}
+
+SINGLE_BATTLE_TEST("Sigma dex: Franklion can use its first move in battle")
+{
+    GIVEN {
+        PLAYER(SPECIES_FRANKLION) { Moves(MOVE_GROWL); }
+        OPPONENT(SPECIES_WOBBUFFET);
+    } WHEN {
+        TURN { MOVE(player, MOVE_GROWL); }
+    } SCENE {
+        ANIMATION(ANIM_TYPE_MOVE, MOVE_GROWL, player);
     }
 }
 
@@ -4398,6 +4538,34 @@ SINGLE_BATTLE_TEST("Sigma dex: Bergflabb can use its first move in battle")
         TURN { MOVE(player, MOVE_ANCIENT_POWER); }
     } SCENE {
         ANIMATION(ANIM_TYPE_MOVE, MOVE_ANCIENT_POWER, player);
+    }
+}
+
+TEST("Sigma dex: Voraxia has the data from its species file")
+{
+    const struct SpeciesInfo *info = &gSpeciesInfo[SPECIES_VORAXIA];
+    EXPECT_EQ(info->baseHP, 125);
+    EXPECT_EQ(info->baseAttack, 75);
+    EXPECT_EQ(info->baseDefense, 75);
+    EXPECT_EQ(info->baseSpeed, 100);
+    EXPECT_EQ(info->baseSpAttack, 115);
+    EXPECT_EQ(info->baseSpDefense, 110);
+    EXPECT_EQ(info->types[0], TYPE_GHOST);
+    EXPECT_EQ(info->types[1], TYPE_FLYING);
+    EXPECT_EQ(info->abilities[0], ABILITY_SHADOW_SHIELD);
+    EXPECT_EQ(info->levelUpLearnset[0].move, MOVE_GUST);
+    EXPECT_EQ(GetSpeciesName(SPECIES_VORAXIA)[0], CHAR_V);
+}
+
+SINGLE_BATTLE_TEST("Sigma dex: Voraxia can use its first move in battle")
+{
+    GIVEN {
+        PLAYER(SPECIES_VORAXIA) { Moves(MOVE_GUST); }
+        OPPONENT(SPECIES_WOBBUFFET);
+    } WHEN {
+        TURN { MOVE(player, MOVE_GUST); }
+    } SCENE {
+        ANIMATION(ANIM_TYPE_MOVE, MOVE_GUST, player);
     }
 }
 
