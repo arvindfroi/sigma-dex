@@ -484,6 +484,17 @@
   teams:
   - {lv: 75, size: 5, side: against, original: 'Umbreon 75, Mr. Mime 74, Azumarill 74, Smeargle 74, Blissey 74', iv: 24, fmt: singles}
   - {lv: 85, size: 6, side: against, note: 'Fought once in one town, and again in another where the player picks a single or a double battle.', original: 'Umbreon 85, Clefairy 84, Raichu 84, Crawdaunt 84, Noctowl 85, Claydol 85', iv: 24, fmt: both}
+- id: trainer-ad
+  group: Important trainer
+  type: Mixed
+  about: lives with a trainer you get to know; fights on your side once
+  place: you meet them a couple of times
+  code: Trainer AD
+  battles: 1
+  levels: [87]
+  dialogue: {story: 3, battle: 0, words: 89}
+  teams:
+  - {lv: 87, size: 3, side: with, note: 'After the story: a 2-on-2 battle where they fight next to the player against two strong trainers.', iv: 24, fmt: doubles}
 - id: story-1
   group: Story character
   about: a craftsman whose work every Trainer uses
@@ -555,15 +566,6 @@
   battles: 0
   levels: []
   dialogue: {story: 81, battle: 0, words: 889}
-  teams: []
-- id: story-9
-  group: Story character
-  about: lives with a trainer you get to know; their partner at home
-  place: you meet them a couple of times
-  code: Story 9
-  battles: 0
-  levels: []
-  dialogue: {story: 3, battle: 0, words: 89}
   teams: []
 - id: story-10
   group: Story character

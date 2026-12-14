@@ -132,8 +132,8 @@ def count(speakers, trainers, story, battle, ids):
 
 
 # Characters whose lines have no speaker label in the game (counted by hand, 2026-12-14):
-# story-9 = Norman's wife (bank 577 lines 2, 60, 61), story-10 = Pryce's student, the Haze tutor (bank 613 lines 12-13, 17-20).
-MANUAL = {"story-9": {"story": 3, "battle": 0, "words": 89}, "story-10": {"story": 6, "battle": 0, "words": 114}}
+# trainer-ad = Norman's wife (bank 577 lines 2, 60, 61; was story-9, made a trainer 12-14), story-10 = Pryce's student, the Haze tutor (bank 613 lines 12-13, 17-20).
+MANUAL = {"trainer-ad": {"story": 3, "battle": 0, "words": 89}, "story-10": {"story": 6, "battle": 0, "words": 114}}
 
 
 def main():
