@@ -65,6 +65,7 @@ forms:
     body_shape: a quadruped body
     movement: It walks on four legs.
     sid: clut-form-state-of-divinty
+    anim_from: Ditto
 
 # --- Moves ---
 learnset:
