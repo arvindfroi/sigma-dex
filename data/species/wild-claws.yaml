@@ -10,7 +10,10 @@ types: [Ice, Fire]       # 1 or 2 types, e.g. [Grass, Steel]
 
 # --- Pokedex page ---
 category: Berserker      # e.g. Seed  (shown in game as "Seed Pokemon"), max 12 characters
-description: "Legends tell of Wild Claws roaming frozen wastelands alongside ancient tribes of warriors. The flames burning atop its head never go out. Its enormous claws and armor are made from a mysterious ice that never melts. Victims of its claws describe the wounds as an unbearable sensation of burning frostbite, as if their flesh were being frozen and scorched at the same time"
+description: |           # the Pokedex entry text: max 3 lines of about 40 characters (the game shows 3)
+  Flames atop its head never go out. Its
+  claws of never-melting ice cause burning
+  frostbite.
 height_m: 1.3            # e.g. 0.7
 weight_kg: 50            # e.g. 6.9
 body_color:              # red blue yellow green black brown purple gray white pink

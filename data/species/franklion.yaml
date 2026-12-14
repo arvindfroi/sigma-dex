@@ -9,8 +9,11 @@ credits:
 types: [Steel, Fairy]    # 1 or 2 types, e.g. [Grass, Steel]
 
 # --- Pokedex page ---
-category:                # e.g. Seed  (shown in game as "Seed Pokemon"), max 12 characters
-description:             # the Pokedex entry text: max 4 lines of about 40 characters
+category: Lion           # e.g. Seed  (shown in game as "Seed Pokemon"), max 12 characters
+description: |           # the Pokedex entry text: max 3 lines of about 40 characters (the game shows 3)
+  A sleek lion with smooth white fur and
+  silver and bronze accents on its mane.
+  Its yellow eyes look commanding.
 height_m: 1.2            # e.g. 0.7
 weight_kg: 260           # e.g. 6.9
 body_color: white        # red blue yellow green black brown purple gray white pink

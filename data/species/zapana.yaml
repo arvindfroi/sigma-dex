@@ -10,7 +10,10 @@ types: [Water, Electric] # 1 or 2 types, e.g. [Grass, Steel]
 
 # --- Pokedex page ---
 category: Eel            # e.g. Seed  (shown in game as "Seed Pokemon"), max 12 characters
-description: Zapana stores electricity in special cells along its body. It practices by discharging small shocks in the water to stun prey. It grows stronger as it learns to control its power.
+description: |           # the Pokedex entry text: max 3 lines of about 40 characters (the game shows 3)
+  It stores electricity in special cells
+  along its body. It practices by
+  discharging small shocks to stun prey.
 height_m: 0.5            # e.g. 0.7
 weight_kg: 5             # e.g. 6.9
 body_color: white        # red blue yellow green black brown purple gray white pink

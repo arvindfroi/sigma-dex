@@ -10,11 +10,10 @@ types: [Ice]             # 1 or 2 types, e.g. [Grass, Steel]
 
 # --- Pokedex page ---
 category: Snowman        # e.g. Seed  (shown in game as "Seed Pokemon"), max 12 characters
-description: |           # the Pokedex entry text: max 4 lines of about 40 characters
-  It walks around with its hands in its
-  pockets and its scarf flapping in the
-  wind. It is very cool and hardly ever
-  shows any feelings.
+description: |           # the Pokedex entry text: max 3 lines of about 40 characters (the game shows 3)
+  It walks with its hands in its pockets
+  and its scarf flapping in the wind. It is
+  very cool and rarely shows feelings.
 height_m: 1.1            # e.g. 0.7
 weight_kg: 40            # e.g. 6.9
 body_color: white        # red blue yellow green black brown purple gray white pink

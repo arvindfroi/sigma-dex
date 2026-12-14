@@ -10,11 +10,10 @@ types: [Rock, Poison]    # 1 or 2 types, e.g. [Grass, Steel]
 
 # --- Pokedex page ---
 category: Lead Leak      # e.g. Seed  (shown in game as "Seed Pokemon"), max 12 characters
-description: |           # the Pokedex entry text: max 4 lines of about 40 characters
-  Toxic fumes leak from the cracks in its
+description: |           # the Pokedex entry text: max 3 lines of about 40 characters (the game shows 3)
+  Toxic fumes leak from cracks in its
   body, so it wears a mask to filter them.
-  Bones stick out where its lead body has
-  worn away.
+  Bones show through its worn lead.
 height_m: 1.4            # e.g. 0.7
 weight_kg: 110           # e.g. 6.9
 body_color: blue         # red blue yellow green black brown purple gray white pink

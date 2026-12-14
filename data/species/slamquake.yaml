@@ -10,11 +10,10 @@ types: [Steel, Ground]   # 1 or 2 types, e.g. [Grass, Steel]
 
 # --- Pokedex page ---
 category: Furnace        # e.g. Seed  (shown in game as "Seed Pokemon"), max 12 characters
-description: |           # the Pokedex entry text: max 4 lines of about 40 characters
-  A fire burns in the furnace in its
-  belly. It stomps so hard that the ground
-  shakes, and it never draws the sword on
-  its back without reason.
+description: |           # the Pokedex entry text: max 3 lines of about 40 characters (the game shows 3)
+  A fire burns in the furnace in its belly.
+  It stomps so hard the ground shakes,
+  and rarely draws its sword.
 height_m: 1.9            # e.g. 0.7
 weight_kg: 316           # e.g. 6.9
 body_color: gray         # red blue yellow green black brown purple gray white pink

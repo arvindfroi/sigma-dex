@@ -10,11 +10,10 @@ types: [Flying]          # 1 or 2 types, e.g. [Grass, Steel]
 
 # --- Pokedex page ---
 category: Angel          # e.g. Seed  (shown in game as "Seed Pokemon"), max 12 characters
-description: |           # the Pokedex entry text: max 4 lines of about 40 characters
+description: |           # the Pokedex entry text: max 3 lines of about 40 characters (the game shows 3)
   A ring of eyes watches every direction
-  at once. It is said to appear in the sky
-  over those in danger, wrapped in a
-  blazing golden light.
+  at once. It is said to appear over
+  those in danger, in golden light.
 height_m: 1.4            # e.g. 0.7
 weight_kg: 25            # e.g. 6.9
 body_color: yellow       # red blue yellow green black brown purple gray white pink

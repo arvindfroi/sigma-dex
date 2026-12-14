@@ -10,11 +10,10 @@ types: [Bug, Grass]      # 1 or 2 types, e.g. [Grass, Steel]
 
 # --- Pokedex page ---
 category: Flower Web     # e.g. Seed  (shown in game as "Seed Pokemon"), max 12 characters
-description: |           # the Pokedex entry text: max 4 lines of about 40 characters
+description: |           # the Pokedex entry text: max 3 lines of about 40 characters (the game shows 3)
   The huge flower on its back smells sweet
   and looks harmless. Prey that lands on
-  the petals gets stuck in the web at its
-  centre and is never seen again.
+  the petals sticks in the web inside.
 height_m: 1.5            # e.g. 0.7
 weight_kg: 85            # e.g. 6.9
 body_color: green        # red blue yellow green black brown purple gray white pink
@@ -80,7 +79,6 @@ learnset:
     - {level: 1, move: Tackle}
     - {level: 11, move: Feint}
     - {level: 13, move: Stun Spore}
-    - {level: 15, move: Scary Face}
     - {level: 15, move: String Shot}
     - {level: 17, move: Fury Cutter}
     - {level: 19, move: Sleep Powder}

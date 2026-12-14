@@ -10,11 +10,10 @@ types: [Steel, Electric] # 1 or 2 types, e.g. [Grass, Steel]
 
 # --- Pokedex page ---
 category: Gadget Bird    # e.g. Seed  (shown in game as "Seed Pokemon"), max 12 characters
-description: |           # the Pokedex entry text: max 4 lines of about 40 characters
+description: |           # the Pokedex entry text: max 3 lines of about 40 characters (the game shows 3)
   It is a curious bird that plays with any
-  VR headset it finds. It is said to be
-  always searching for new digital
-  experiences.
+  VR headset it finds. It is always
+  searching for new digital experiences.
 height_m: 0.7            # e.g. 0.7
 weight_kg: 7.8           # e.g. 6.9
 body_color: black        # red blue yellow green black brown purple gray white pink

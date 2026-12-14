@@ -10,11 +10,10 @@ types: [Fire, Psychic]   # 1 or 2 types, e.g. [Grass, Steel]
 
 # --- Pokedex page ---
 category: Rocket Deer    # e.g. Seed  (shown in game as "Seed Pokemon"), max 12 characters
-description: |           # the Pokedex entry text: max 4 lines of about 40 characters
-  It turns the orbs on its antlers into
-  rocket flames with its psychic power and
-  flies at great speed. When angered, its
-  antlers blaze like comets.
+description: |           # the Pokedex entry text: max 3 lines of about 40 characters (the game shows 3)
+  It turns its antler orbs into rocket
+  flames with psychic power and flies
+  fast. Its antlers blaze like comets.
 height_m: 1.9            # e.g. 0.7
 weight_kg: 210           # e.g. 6.9
 body_color: blue         # red blue yellow green black brown purple gray white pink

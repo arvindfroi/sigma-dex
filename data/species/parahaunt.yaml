@@ -10,7 +10,10 @@ types: [Ghost]           # 1 or 2 types, e.g. [Grass, Steel]
 
 # --- Pokedex page ---
 category: Smoke          # e.g. Seed  (shown in game as "Seed Pokemon"), max 12 characters
-description: "PARAHAUNT slips through the night like a drifting phantom, silently trailing smoke from its jeweled cigarette holder. It vanishes before anyone can react, leaving only a chill haze and the feeling of being watched."
+description: |           # the Pokedex entry text: max 3 lines of about 40 characters (the game shows 3)
+  It slips through the night like a
+  drifting phantom, trailing smoke from its
+  jeweled cigarette holder.
 height_m: 1              # e.g. 0.7
 weight_kg: 6.8           # e.g. 6.9
 body_color: black        # red blue yellow green black brown purple gray white pink

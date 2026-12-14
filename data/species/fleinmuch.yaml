@@ -10,11 +10,10 @@ types: [Poison, Psychic] # 1 or 2 types, e.g. [Grass, Steel]
 
 # --- Pokedex page ---
 category: Toadstool      # e.g. Seed  (shown in game as "Seed Pokemon"), max 12 characters
-description: |           # the Pokedex entry text: max 4 lines of about 40 characters
+description: |           # the Pokedex entry text: max 3 lines of about 40 characters (the game shows 3)
   It floats in a cloud of its own spores.
-  Its psychic waves make those around it
-  dizzy, and they wander in circles for
-  hours.
+  Its psychic waves make those nearby
+  dizzy, so they wander in circles.
 height_m: 1.6            # e.g. 0.7
 weight_kg: 58            # e.g. 6.9
 body_color: blue         # red blue yellow green black brown purple gray white pink

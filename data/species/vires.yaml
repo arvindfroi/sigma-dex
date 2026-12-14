@@ -10,11 +10,10 @@ types: [Fairy]           # 1 or 2 types, e.g. [Grass, Steel]
 
 # --- Pokedex page ---
 category: Virus          # e.g. Seed  (shown in game as "Seed Pokemon"), max 12 characters
-description: |           # the Pokedex entry text: max 4 lines of about 40 characters
+description: |           # the Pokedex entry text: max 3 lines of about 40 characters (the game shows 3)
   It clings to other Pokémon with its six
-  thin legs. It is harmless on its own,
-  but large groups of them can make a
-  whole town feel feverish.
+  thin legs. It is harmless alone, but a
+  swarm can make a town feverish.
 height_m: 0.3            # e.g. 0.7
 weight_kg: 2             # e.g. 6.9
 body_color: pink         # red blue yellow green black brown purple gray white pink

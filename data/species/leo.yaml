@@ -10,11 +10,10 @@ types: [Ice, Water]      # 1 or 2 types, e.g. [Grass, Steel]
 
 # --- Pokedex page ---
 category: Ice Seal       # e.g. Seed  (shown in game as "Seed Pokemon"), max 12 characters
-description: |           # the Pokedex entry text: max 4 lines of about 40 characters
+description: |           # the Pokedex entry text: max 3 lines of about 40 characters (the game shows 3)
   It slides happily across the ice on its
   belly. The ice crystals on its flippers
-  grow a little bigger every time it swims
-  in cold water.
+  grow with each swim in the cold.
 height_m: 0.5            # e.g. 0.7
 weight_kg: 8.6           # e.g. 6.9
 body_color: white        # red blue yellow green black brown purple gray white pink

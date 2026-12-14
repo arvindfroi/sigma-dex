@@ -10,11 +10,10 @@ types: [Water, Dark]     # 1 or 2 types, e.g. [Grass, Steel]
 
 # --- Pokedex page ---
 category: Warrior        # e.g. Seed  (shown in game as "Seed Pokemon"), max 12 characters
-description: |           # the Pokedex entry text: max 4 lines of about 40 characters
-  It fights with its fists and with the
+description: |           # the Pokedex entry text: max 3 lines of about 40 characters (the game shows 3)
+  It fights with its fists and the
   venomous spurs on its heels. It guards
-  its river fiercely and slaps the water
-  with its tail to warn off rivals.
+  its river fiercely.
 height_m: 1.6            # e.g. 0.7
 weight_kg: 55            # e.g. 6.9
 body_color: blue         # red blue yellow green black brown purple gray white pink
@@ -86,7 +85,6 @@ learnset:
     - {level: 11, move: Torment}
     - {level: 12, move: Protect}
     - {level: 13, move: Aqua Jet}
-    - {level: 14, move: Aqua Cutter}
     - {level: 15, move: Bite}
     - {level: 16, move: Scary Face}
     - {level: 20, move: Double Hit}

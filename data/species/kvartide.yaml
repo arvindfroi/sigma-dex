@@ -10,7 +10,10 @@ types: [Water, Ghost]    # 1 or 2 types, e.g. [Grass, Steel]
 
 # --- Pokedex page ---
 category: Phantom ray    # e.g. Seed  (shown in game as "Seed Pokemon"), max 12 characters
-description: "It guards the waters off Kristiansand. Its glowing fins guide lost sailors home. Beneath its jaws, tiny limbs grasp prey and a ghastly horror is unveiled. Locals insist it only visits in fine weather."
+description: |           # the Pokedex entry text: max 3 lines of about 40 characters (the game shows 3)
+  It guards the waters off Kristiansand.
+  Its glowing fins guide lost sailors home
+  in fine weather.
 height_m: 2.4            # e.g. 0.7
 weight_kg: 180           # e.g. 6.9
 body_color: black        # red blue yellow green black brown purple gray white pink

@@ -48,8 +48,8 @@ NAME_LIMIT = 10              # POKEMON_NAME_LENGTH in the HeartGold decomp; Orig
 CATEGORY_LIMIT = 12          # categoryName[13]
 MOVE_NAME_LIMIT = 16
 ABILITY_NAME_LIMIT = 16
-DESCRIPTION_LINES = 4
-DESCRIPTION_LINE_LENGTH = 42
+DESCRIPTION_LINES = 3
+DESCRIPTION_LINE_LENGTH = 40
 
 def slugify(name):
     return re.sub(r"[^a-z0-9]+", "-", str(name).lower()).strip("-")
@@ -129,10 +129,10 @@ def render_species(data):
     put(0, "category", scalar(data.get("category")), 'e.g. Seed  (shown in game as "Seed Pokemon"), max 12 characters')
     description = data.get("description")
     if isinstance(description, str) and "\n" in description.strip():
-        put(0, "description", "|", "the Pokedex entry text: max 4 lines of about 40 characters")
+        put(0, "description", "|", "the Pokedex entry text: max 3 lines of about 40 characters (the game shows 3)")
         lines.extend("  " + row.strip() for row in description.strip().split("\n"))
     else:
-        put(0, "description", scalar(description), "the Pokedex entry text: max 4 lines of about 40 characters")
+        put(0, "description", scalar(description), "the Pokedex entry text: max 3 lines of about 40 characters (the game shows 3)")
     put(0, "height_m", scalar(data.get("height_m")), "e.g. 0.7")
     put(0, "weight_kg", scalar(data.get("weight_kg")), "e.g. 6.9")
     put(0, "body_color", scalar(data.get("body_color")), "red blue yellow green black brown purple gray white pink")

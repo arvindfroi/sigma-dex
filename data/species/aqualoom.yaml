@@ -10,11 +10,10 @@ types: [Water, Steel]    # 1 or 2 types, e.g. [Grass, Steel]
 
 # --- Pokedex page ---
 category: Liquid Ghost   # e.g. Seed  (shown in game as "Seed Pokemon"), max 12 characters
-description: |           # the Pokedex entry text: max 4 lines of about 40 characters
+description: |           # the Pokedex entry text: max 3 lines of about 40 characters (the game shows 3)
   Its body is made of a strange liquid. It
-  appears where strong feelings linger and
-  soaks them up into its floating drops of
-  water.
+  appears where strong feelings linger
+  and soaks them into its water drops.
 height_m: 0.8            # e.g. 0.7
 weight_kg: 12.4          # e.g. 6.9
 body_color: blue         # red blue yellow green black brown purple gray white pink

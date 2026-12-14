@@ -10,11 +10,10 @@ types: [Steel, Rock]     # 1 or 2 types, e.g. [Grass, Steel]
 
 # --- Pokedex page ---
 category: Crystal        # e.g. Seed  (shown in game as "Seed Pokemon"), max 12 characters
-description: |           # the Pokedex entry text: max 4 lines of about 40 characters
-  Its body has fully crystallised, and the
-  red gem it carried has fused with its
-  hands into sharp crystal claws. It
-  guards rich crystal veins.
+description: |           # the Pokedex entry text: max 3 lines of about 40 characters (the game shows 3)
+  Its body is fully crystallized, and its
+  red gem has fused with its hands into
+  sharp claws.
 height_m: 1.9            # e.g. 0.7
 weight_kg: 134.6         # e.g. 6.9
 body_color: gray         # red blue yellow green black brown purple gray white pink

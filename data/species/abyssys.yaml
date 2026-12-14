@@ -10,11 +10,10 @@ types: [Psychic, Water]  # 1 or 2 types, e.g. [Grass, Steel]
 
 # --- Pokedex page ---
 category: Deep Sea       # e.g. Seed  (shown in game as "Seed Pokemon"), max 12 characters
-description: |           # the Pokedex entry text: max 4 lines of about 40 characters
-  It drifts in the deep sea with the eye
-  on its stalk held up high. It reads the
-  thoughts of prey that pass and lures
-  them into its opening.
+description: |           # the Pokedex entry text: max 3 lines of about 40 characters (the game shows 3)
+  It drifts in the deep sea with its eye on
+  a high stalk. It reads the thoughts of
+  passing prey and lures them in.
 height_m: 0.8            # e.g. 0.7
 weight_kg: 14            # e.g. 6.9
 body_color: white        # red blue yellow green black brown purple gray white pink

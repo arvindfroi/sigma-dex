@@ -10,11 +10,10 @@ types: [Steel]           # 1 or 2 types, e.g. [Grass, Steel]
 
 # --- Pokedex page ---
 category: Gladiator      # e.g. Seed  (shown in game as "Seed Pokemon"), max 12 characters
-description: |           # the Pokedex entry text: max 4 lines of about 40 characters
-  It fights with a sword and shield and
-  has never lost a duel. Its gaze is so
-  heavy that foes feel as if gravity is
-  pulling them down.
+description: |           # the Pokedex entry text: max 3 lines of about 40 characters (the game shows 3)
+  It fights with sword and shield and has
+  never lost a duel. Its gaze is so heavy
+  that foes feel pulled down.
 height_m: 2              # e.g. 0.7
 weight_kg: 180           # e.g. 6.9
 body_color: purple       # red blue yellow green black brown purple gray white pink

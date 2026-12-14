@@ -10,11 +10,10 @@ types: [Fairy, Ice]      # 1 or 2 types, e.g. [Grass, Steel]
 
 # --- Pokedex page ---
 category: Frost Ox       # e.g. Seed  (shown in game as "Seed Pokemon"), max 12 characters
-description: |           # the Pokedex entry text: max 4 lines of about 40 characters
+description: |           # the Pokedex entry text: max 3 lines of about 40 characters (the game shows 3)
   The ice crystals on its head work like
   wings and let it hop over snowdrifts.
-  Its warm pink body never freezes, even
-  in a blizzard.
+  Its warm pink body never freezes.
 height_m: 0.8            # e.g. 0.7
 weight_kg: 30            # e.g. 6.9
 body_color: pink         # red blue yellow green black brown purple gray white pink

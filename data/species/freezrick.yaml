@@ -10,14 +10,17 @@ types: [Ice]             # 1 or 2 types, e.g. [Grass, Steel]
 
 # --- Pokedex page ---
 category: Ice Rabbit     # e.g. Seed  (shown in game as "Seed Pokemon"), max 12 characters
-description: "Freezrick evolved by gaining more ice mass and perfecting control over its frigid aura. Its hair bangs, made of fine ice crystals, are so cold they conceal even its eyes."
+description: |           # the Pokedex entry text: max 3 lines of about 40 characters (the game shows 3)
+  It evolved by gaining ice mass and
+  mastering its frigid aura. Its icy bangs
+  are so cold they hide its eyes.
 height_m: 0.89           # e.g. 0.7
 weight_kg: 60            # e.g. 6.9
 body_color: blue         # red blue yellow green black brown purple gray white pink
 
 # --- Battle data ---
 abilities:
-  primary: Hypeman
+  primary: Hype man
   secondary: Slush Rush  # optional
   hidden: Oblivious      # optional
 

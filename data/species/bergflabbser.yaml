@@ -9,8 +9,11 @@ credits:
 types: [Water, Ground]   # 1 or 2 types, e.g. [Grass, Steel]
 
 # --- Pokedex page ---
-category: Fjellfisk      # e.g. Seed  (shown in game as "Seed Pokemon"), max 12 characters
-description: "Bergflabbser is a rare Pokémon that dwells in the fjords of Bergen. The seven mountains on its back form a living ecosystem, and the Ulriken pillar serves as its guiding beacon. It summons rain with its Drizzle and moves silently through the deep, using its wide mouth to catch prey."
+category: Mount Fish     # e.g. Seed  (shown in game as "Seed Pokemon"), max 12 characters
+description: |           # the Pokedex entry text: max 3 lines of about 40 characters (the game shows 3)
+  A rare Pokémon of the Bergen fjords.
+  The seven mountains on its back form a
+  living ecosystem.
 height_m: 99             # e.g. 0.7
 weight_kg: 9999          # e.g. 6.9
 body_color: brown        # red blue yellow green black brown purple gray white pink

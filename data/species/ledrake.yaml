@@ -10,11 +10,10 @@ types: [Dragon]          # 1 or 2 types, e.g. [Grass, Steel]
 
 # --- Pokedex page ---
 category: Meteor         # e.g. Seed  (shown in game as "Seed Pokemon"), max 12 characters
-description: |           # the Pokedex entry text: max 4 lines of about 40 characters
+description: |           # the Pokedex entry text: max 3 lines of about 40 characters (the game shows 3)
   It falls from the sky like a meteor. A
-  great fiery dragon spirit coils around
-  its body and burns anything that comes
-  too close.
+  great fiery dragon spirit coils around it
+  and burns anything that comes close.
 height_m: 5              # e.g. 0.7
 weight_kg: 180           # e.g. 6.9
 body_color: red          # red blue yellow green black brown purple gray white pink

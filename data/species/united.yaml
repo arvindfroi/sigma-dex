@@ -9,8 +9,11 @@ credits:
 types: [Electric, Psychic] # 1 or 2 types, e.g. [Grass, Steel]
 
 # --- Pokedex page ---
-category: Closed Circuit # e.g. Seed  (shown in game as "Seed Pokemon"), max 12 characters
-description: "When four Unown attune to compatible energies, they form a closed circuit. Their connection stabilizes energy flow and prevents dissipation, allowing power to cycle endlessly within their loop. They appear where strong currents convene."
+category: Circuit        # e.g. Seed  (shown in game as "Seed Pokemon"), max 12 characters
+description: |           # the Pokedex entry text: max 3 lines of about 40 characters (the game shows 3)
+  When four Unown attune to compatible
+  energies, they form a closed circuit.
+  Power cycles endlessly through it.
 height_m: 1.4            # e.g. 0.7
 weight_kg: 22.8          # e.g. 6.9
 body_color: black        # red blue yellow green black brown purple gray white pink

@@ -10,11 +10,10 @@ types: [Fairy, Flying]   # 1 or 2 types, e.g. [Grass, Steel]
 
 # --- Pokedex page ---
 category: Dreamjester    # e.g. Seed  (shown in game as "Seed Pokemon"), max 12 characters
-description: |           # the Pokedex entry text: max 4 lines of about 40 characters
+description: |           # the Pokedex entry text: max 3 lines of about 40 characters (the game shows 3)
   It drifts through the skies playing
-  tricks on those lost in thought. It is
-  said to turn worries into dreams with
-  its playful melodies.
+  tricks on dreamers. Its playful melodies
+  are said to turn worries into dreams.
 height_m: 1.1            # e.g. 0.7
 weight_kg: 18.9          # e.g. 6.9
 body_color: white        # red blue yellow green black brown purple gray white pink

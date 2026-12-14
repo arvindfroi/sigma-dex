@@ -10,11 +10,10 @@ types: [Fire, Fighting]  # 1 or 2 types, e.g. [Grass, Steel]
 
 # --- Pokedex page ---
 category: Fire Sloth     # e.g. Seed  (shown in game as "Seed Pokemon"), max 12 characters
-description: |           # the Pokedex entry text: max 4 lines of about 40 characters
+description: |           # the Pokedex entry text: max 3 lines of about 40 characters (the game shows 3)
   It moves slowly, but its long claws
-  strike faster than the eye can see. When
-  it fights, the flames on its mane flare
-  up into a raging blaze.
+  strike faster than the eye can see. In
+  a fight, its mane flames flare up.
 height_m: 2.3            # e.g. 0.7
 weight_kg: 176.4         # e.g. 6.9
 body_color: red          # red blue yellow green black brown purple gray white pink

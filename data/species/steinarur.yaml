@@ -10,11 +10,10 @@ types: [Rock, Poison]    # 1 or 2 types, e.g. [Grass, Steel]
 
 # --- Pokedex page ---
 category: Moai           # e.g. Seed  (shown in game as "Seed Pokemon"), max 12 characters
-description: |           # the Pokedex entry text: max 4 lines of about 40 characters
+description: |           # the Pokedex entry text: max 3 lines of about 40 characters (the game shows 3)
   It stands still on hilltops for years
   like an old statue. When disturbed, it
-  swings its heavy stone arms and spreads
-  poisonous dust.
+  swings stone arms and spreads poison.
 height_m: 2              # e.g. 0.7
 weight_kg: 210           # e.g. 6.9
 body_color: gray         # red blue yellow green black brown purple gray white pink

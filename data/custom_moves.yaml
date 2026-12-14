@@ -41,10 +41,9 @@ moves:
   name: Cosmic Shield
   type: Psychic
   category: status
-  accuracy: 100
   pp: 10
   priority: 4
-  target: one opponent
+  target: the user
   effect: Protects the user from all moves this turn. If a special move would have hit, the attacker's
     Special Attack falls by one stage.
   similar_to: King’s Shield
@@ -138,10 +137,11 @@ moves:
 - id: hades-drive
   name: Hades Drive
   type: Fire
-  category: status
+  category: special
+  power: 35
   accuracy: 100
   pp: 10
-  target: one opponent
+  target: all opponents
   effect: 'Hades Drive inflicts damage on the first turn then traps all opponents, causing them to lose
     1⁄8 of their maximum HP after each turn, for 4-5 turns.
 
@@ -226,7 +226,7 @@ moves:
     HP instead. It is a ball and bomb move, so Bulletproof makes the target immune to it when it is used
     offensively. It makes no contact, and it can't heal an ally that is already at full HP. Like Pollen
     Puff, it can't be used with Heal Block active, and it is blocked by Psychic Terrain if used on a grounded
-    ally's priority-boosted... no, that doesn't apply, so it works normally under all terrains.
+    ally.
   similar_to: Pollen Puff
   designer: Emil
 - id: icicle-thrust
@@ -293,7 +293,7 @@ moves:
   accuracy: 100
   pp: 10
   target: one opponent
-  effect: 'Effect: Critical hits deal 2× damage. This multiplier stacks multiplicatively with the normal
+  effect: 'Critical hits deal 2× damage. This multiplier stacks multiplicatively with the normal
     critical-hit multiplier and Sniper.'
 - id: nuke
   name: Nuke
@@ -376,10 +376,11 @@ moves:
   type: Dragon
   category: status
   pp: 10
-  target: one opponent
+  priority: 4
+  target: the user
   effect: 'A protect variant like kings shield. Protects the user from all damage (just like protect)
     but if it gets hit with a contact move it heals 1/8 of its hp AND causes the attacker to lose 1/8
-    hp. like spin steal
+    hp.
 
 
     Like protect it has a higher chance of failing the more it gets uses consecutively.'
@@ -414,7 +415,7 @@ moves:
   type: Grass
   category: status
   pp: 5
-  target: one opponent
+  target: the user
   effect: Work like synthesis, but if full HP works like victory dance
   similar_to: Synthesis
   designer: Emil & Arvind
@@ -426,8 +427,7 @@ moves:
   pp: 10
   target: one opponent
   effect: "Causes Pokémon of the opposite gender to become infatuated and badly poisoned. Infatuated Pokémon\
-    \ have a 50% chance of being immobilized by love each turn and unable to attack. the target to be\
-    \ badly poisoned.  \n\nToxic Love will fail on Pokémon of the same gender, genderless Pokémon and\
+    \ have a 50% chance of being immobilized by love each turn and unable to attack.\n\nToxic Love will fail on Pokémon of the same gender, genderless Pokémon and\
     \ those with the ability Oblivious."
   similar_to: Attract
   designer: Emil & Arvind

@@ -10,11 +10,10 @@ types: [Ice, Fairy]      # 1 or 2 types, e.g. [Grass, Steel]
 
 # --- Pokedex page ---
 category: Aurora         # e.g. Seed  (shown in game as "Seed Pokemon"), max 12 characters
-description: |           # the Pokedex entry text: max 4 lines of about 40 characters
+description: |           # the Pokedex entry text: max 3 lines of about 40 characters (the game shows 3)
   Its antlers shine like the northern
-  lights. Once in a while it gallops
-  across the night sky, and many people
-  gather to watch it.
+  lights. Now and then it gallops across
+  the night sky as crowds watch.
 height_m: 2.3            # e.g. 0.7
 weight_kg: 320           # e.g. 6.9
 body_color: white        # red blue yellow green black brown purple gray white pink

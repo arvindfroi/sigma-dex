@@ -10,11 +10,10 @@ types: [Bug, Psychic]    # 1 or 2 types, e.g. [Grass, Steel]
 
 # --- Pokedex page ---
 category: Jellyfish      # e.g. Seed  (shown in game as "Seed Pokemon"), max 12 characters
-description: |           # the Pokedex entry text: max 4 lines of about 40 characters
+description: |           # the Pokedex entry text: max 3 lines of about 40 characters (the game shows 3)
   Its brain floats inside a glass dome on
-  its head. It reads the thoughts of its
-  prey and wraps them in its long striped
-  body.
+  its head. It reads the thoughts of prey
+  and wraps them in its striped body.
 height_m: 2.2            # e.g. 0.7
 weight_kg: 28            # e.g. 6.9
 body_color: purple       # red blue yellow green black brown purple gray white pink

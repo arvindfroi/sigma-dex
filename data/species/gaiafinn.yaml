@@ -10,11 +10,10 @@ types: [Ground, Fighting] # 1 or 2 types, e.g. [Grass, Steel]
 
 # --- Pokedex page ---
 category: Land Shark     # e.g. Seed  (shown in game as "Seed Pokemon"), max 12 characters
-description: |           # the Pokedex entry text: max 4 lines of about 40 characters
+description: |           # the Pokedex entry text: max 3 lines of about 40 characters (the game shows 3)
   It swims through sand and dirt as easily
-  as through water. It bursts out of the
-  ground and throws punches with its huge
-  gloved fists.
+  as water. It bursts from the ground
+  and punches with its huge gloved fists.
 height_m: 1.8            # e.g. 0.7
 weight_kg: 105           # e.g. 6.9
 body_color: brown        # red blue yellow green black brown purple gray white pink

@@ -10,11 +10,10 @@ types: [Rock, Ghost]     # 1 or 2 types, e.g. [Grass, Steel]
 
 # --- Pokedex page ---
 category: Fossil Shell   # e.g. Seed  (shown in game as "Seed Pokemon"), max 12 characters
-description: |           # the Pokedex entry text: max 4 lines of about 40 characters
+description: |           # the Pokedex entry text: max 3 lines of about 40 characters (the game shows 3)
   Its ghostly body took over an ancient
-  fossil shell. It swims through the sea
-  at night and its pale head glows faintly
-  in the dark water.
+  fossil shell. It swims the sea at night,
+  its pale head glowing in the dark water.
 height_m: 0.6            # e.g. 0.7
 weight_kg: 30            # e.g. 6.9
 body_color: black        # red blue yellow green black brown purple gray white pink

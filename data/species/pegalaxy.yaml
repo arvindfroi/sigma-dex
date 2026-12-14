@@ -10,11 +10,10 @@ types: [Flying]          # 1 or 2 types, e.g. [Grass, Steel]
 
 # --- Pokedex page ---
 category: Pegasus        # e.g. Seed  (shown in game as "Seed Pokemon"), max 12 characters
-description: |           # the Pokedex entry text: max 4 lines of about 40 characters
-  It gallops across the night sky on its
-  white wings. The swirling orb on its
-  chest shines like a galaxy, and its
-  trail looks like stars.
+description: |           # the Pokedex entry text: max 3 lines of about 40 characters (the game shows 3)
+  It gallops across the night sky on white
+  wings. The swirling orb on its chest
+  shines like a galaxy.
 height_m: 1.9            # e.g. 0.7
 weight_kg: 110           # e.g. 6.9
 body_color: white        # red blue yellow green black brown purple gray white pink

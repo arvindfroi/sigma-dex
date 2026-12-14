@@ -10,11 +10,10 @@ types: [Water]           # 1 or 2 types, e.g. [Grass, Steel]
 
 # --- Pokedex page ---
 category: Lure           # e.g. Seed  (shown in game as "Seed Pokemon"), max 12 characters
-description: |           # the Pokedex entry text: max 4 lines of about 40 characters
+description: |           # the Pokedex entry text: max 3 lines of about 40 characters (the game shows 3)
   It cannot breathe underwater, so it
   floats on the surface. It lures prey
-  close with the smiling face on its
-  stalk, then grabs them with its hands.
+  with the smiling face on its stalk.
 height_m: 1              # e.g. 0.7
 weight_kg: 35            # e.g. 6.9
 body_color: red          # red blue yellow green black brown purple gray white pink

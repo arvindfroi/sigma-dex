@@ -10,11 +10,10 @@ types: [Ghost, Steel]    # 1 or 2 types, e.g. [Grass, Steel]
 
 # --- Pokedex page ---
 category: Grave Knight   # e.g. Seed  (shown in game as "Seed Pokemon"), max 12 characters
-description: |           # the Pokedex entry text: max 4 lines of about 40 characters
-  The ghost of a fallen knight lives
-  inside its body of rusty stone plates.
-  It guards old battlefields and cuts down
-  intruders with its blade arm.
+description: |           # the Pokedex entry text: max 3 lines of about 40 characters (the game shows 3)
+  The ghost of a fallen knight lives in its
+  body of rusty stone plates. It guards
+  old battlefields with its blade arm.
 height_m: 1.8            # e.g. 0.7
 weight_kg: 200           # e.g. 6.9
 body_color: brown        # red blue yellow green black brown purple gray white pink

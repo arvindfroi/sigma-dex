@@ -10,11 +10,10 @@ types: [Rock, Bug]       # 1 or 2 types, e.g. [Grass, Steel]
 
 # --- Pokedex page ---
 category: Amber Bug      # e.g. Seed  (shown in game as "Seed Pokemon"), max 12 characters
-description: |           # the Pokedex entry text: max 4 lines of about 40 characters
-  It was trapped in amber for thousands of
-  years and brought back to life by
-  science. It still tries to suck sap from
-  trees with its long nose.
+description: |           # the Pokedex entry text: max 3 lines of about 40 characters (the game shows 3)
+  Trapped in amber for ages, it was
+  revived by science. It still tries to
+  suck sap from trees with its long nose.
 height_m: 0.3            # e.g. 0.7
 weight_kg: 3.5           # e.g. 6.9
 body_color: red          # red blue yellow green black brown purple gray white pink

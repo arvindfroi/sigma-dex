@@ -10,11 +10,10 @@ types: [Normal]          # 1 or 2 types, e.g. [Grass, Steel]
 
 # --- Pokedex page ---
 category: Drowsy Brew    # e.g. Seed  (shown in game as "Seed Pokemon"), max 12 characters
-description: |           # the Pokedex entry text: max 4 lines of about 40 characters
-  It lugs twin barrels of its potent brew
-  wherever it wanders. The fumes keep it
-  in a dazed calm, but when roused its
-  strength is frightening.
+description: |           # the Pokedex entry text: max 3 lines of about 40 characters (the game shows 3)
+  It lugs twin barrels of potent brew
+  everywhere. The fumes keep it dazed,
+  but when roused it is very strong.
 height_m: 1.8            # e.g. 0.7
 weight_kg: 160           # e.g. 6.9
 body_color: green        # red blue yellow green black brown purple gray white pink

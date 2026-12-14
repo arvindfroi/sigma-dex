@@ -10,11 +10,10 @@ types: [Bug, Flying]     # 1 or 2 types, e.g. [Grass, Steel]
 
 # --- Pokedex page ---
 category: Scorpion       # e.g. Seed  (shown in game as "Seed Pokemon"), max 12 characters
-description: |           # the Pokedex entry text: max 4 lines of about 40 characters
+description: |           # the Pokedex entry text: max 3 lines of about 40 characters (the game shows 3)
   It hunts from the air on four clear
-  wings. It grabs prey with its claws,
-  bites with its snake-like fangs and
-  finishes them with its sting.
+  wings. It grabs prey with claws, bites
+  with fangs and finishes with a sting.
 height_m: 2              # e.g. 0.7
 weight_kg: 157.4         # e.g. 6.9
 body_color: green        # red blue yellow green black brown purple gray white pink

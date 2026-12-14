@@ -10,11 +10,10 @@ types: [Poison, Ghost]   # 1 or 2 types, e.g. [Grass, Steel]
 
 # --- Pokedex page ---
 category: Ghost Turtle   # e.g. Seed  (shown in game as "Seed Pokemon"), max 12 characters
-description: |           # the Pokedex entry text: max 4 lines of about 40 characters
-  The back half of this turtle's shell has turned
-  into a poisonous, floating gas. It drifts
-  slowly through the sea and poisons fish
-  that swim too close.
+description: |           # the Pokedex entry text: max 3 lines of about 40 characters (the game shows 3)
+  The back half of its shell has turned
+  into floating poison gas. It drifts
+  through the sea and poisons fish.
 height_m: 1.4            # e.g. 0.7
 weight_kg: 51.9          # e.g. 6.9
 body_color: purple       # red blue yellow green black brown purple gray white pink

@@ -10,11 +10,10 @@ types: [Grass]           # 1 or 2 types, e.g. [Grass, Steel]
 
 # --- Pokedex page ---
 category: Kiwi           # e.g. Seed  (shown in game as "Seed Pokemon"), max 12 characters
-description: |           # the Pokedex entry text: max 4 lines of about 40 characters
-  It pokes its long beak into the soil to
-  find grubs. When it feels shy it hides
-  its kiwi face under its leaf feathers
-  and stays perfectly still.
+description: |           # the Pokedex entry text: max 3 lines of about 40 characters (the game shows 3)
+  It pokes its long beak into soil to find
+  grubs. When shy, it hides its kiwi face
+  under its leaf feathers and freezes.
 height_m: 0.4            # e.g. 0.7
 weight_kg: 3.8           # e.g. 6.9
 body_color: brown        # red blue yellow green black brown purple gray white pink

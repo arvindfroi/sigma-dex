@@ -10,11 +10,10 @@ types: [Ice]             # 1 or 2 types, e.g. [Grass, Steel]
 
 # --- Pokedex page ---
 category: Snow Ninja     # e.g. Seed  (shown in game as "Seed Pokemon"), max 12 characters
-description: |           # the Pokedex entry text: max 4 lines of about 40 characters
-  It hides under a cloak that looks just
-  like a snowdrift. Travellers who step
-  too close are frozen by a blast of cold
-  from its floating hand.
+description: |           # the Pokedex entry text: max 3 lines of about 40 characters (the game shows 3)
+  It hides under a cloak that looks like a
+  snowdrift. Travelers who step too close
+  are frozen by its floating hand.
 height_m: 1.4            # e.g. 0.7
 weight_kg: 22            # e.g. 6.9
 body_color: white        # red blue yellow green black brown purple gray white pink

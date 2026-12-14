@@ -10,11 +10,10 @@ types: [Poison, Fire]    # 1 or 2 types, e.g. [Grass, Steel]
 
 # --- Pokedex page ---
 category: Toxic Crown    # e.g. Seed  (shown in game as "Seed Pokemon"), max 12 characters
-description: |           # the Pokedex entry text: max 4 lines of about 40 characters
+description: |           # the Pokedex entry text: max 3 lines of about 40 characters (the game shows 3)
   It rules its land with a frill that
-  releases a paralysing mist. Its poison
-  grows stronger with age, and a brief
-  breath of it causes visions.
+  releases a paralyzing mist. Its poison
+  grows stronger with age.
 height_m: 1.9            # e.g. 0.7
 weight_kg: 87.6          # e.g. 6.9
 body_color: yellow       # red blue yellow green black brown purple gray white pink

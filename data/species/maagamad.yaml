@@ -9,8 +9,11 @@ credits:
 types: [Flying, Poison]  # 1 or 2 types, e.g. [Grass, Steel]
 
 # --- Pokedex page ---
-category: Weather Switch # e.g. Seed  (shown in game as "Seed Pokemon"), max 12 characters
-description: "It stores three swords made of gaseous matter within its body. The oily coating on its wings and tail lets it glide through any weather. It flips the weather at will, bringing balance to the skies above the sea."
+category: Weather Flip   # e.g. Seed  (shown in game as "Seed Pokemon"), max 12 characters
+description: |           # the Pokedex entry text: max 3 lines of about 40 characters (the game shows 3)
+  It hides three swords of gas in its
+  body, and its oily wings let it glide in
+  any weather. It flips the weather.
 height_m: 4              # e.g. 0.7
 weight_kg: 200           # e.g. 6.9
 body_color: white        # red blue yellow green black brown purple gray white pink

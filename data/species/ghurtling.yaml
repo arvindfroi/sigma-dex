@@ -10,10 +10,10 @@ types: [Normal, Poison]  # 1 or 2 types, e.g. [Grass, Steel]
 
 # --- Pokedex page ---
 category: Hatchling      # e.g. Seed  (shown in game as "Seed Pokemon"), max 12 characters
-description: |           # the Pokedex entry text: max 4 lines of about 40 characters
-  It has just hatched and still partially hides in
-  its eggshell, careful about stepping into the world. It is curious, yet timid, and it pulls in its head at the slightest
-  sound.
+description: |           # the Pokedex entry text: max 3 lines of about 40 characters (the game shows 3)
+  It has just hatched and still half hides
+  in its eggshell. It is curious but timid,
+  and pulls in its head at any sound.
 height_m: 0.4            # e.g. 0.7
 weight_kg: 6.7           # e.g. 6.9
 body_color: purple       # red blue yellow green black brown purple gray white pink

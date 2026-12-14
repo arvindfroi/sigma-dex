@@ -10,11 +10,10 @@ types: [Poison, Psychic] # 1 or 2 types, e.g. [Grass, Steel]
 
 # --- Pokedex page ---
 category: Toadstool      # e.g. Seed  (shown in game as "Seed Pokemon"), max 12 characters
-description: |           # the Pokedex entry text: max 4 lines of about 40 characters
+description: |           # the Pokedex entry text: max 3 lines of about 40 characters (the game shows 3)
   It floats around forests with a worried
-  look. Breathing in the spores from its
-  cap causes strange visions and fits of
-  laughter.
+  look. Breathing the spores from its cap
+  causes visions and fits of laughter.
 height_m: 1.2            # e.g. 0.7
 weight_kg: 42            # e.g. 6.9
 body_color: red          # red blue yellow green black brown purple gray white pink

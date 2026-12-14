@@ -10,11 +10,10 @@ types: [Dark, Rock]      # 1 or 2 types, e.g. [Grass, Steel]
 
 # --- Pokedex page ---
 category: Gargoyle       # e.g. Seed  (shown in game as "Seed Pokemon"), max 12 characters
-description: |           # the Pokedex entry text: max 4 lines of about 40 characters
+description: |           # the Pokedex entry text: max 3 lines of about 40 characters (the game shows 3)
   Its body is made of volcanic glass. It
-  guards ancient ruins and sits silently
-  until intruders come near. Its fangs and
-  claws can cut steel.
+  guards ancient ruins and sits silent
+  until intruders come near.
 height_m: 0.6            # e.g. 0.7
 weight_kg: 30            # e.g. 6.9
 body_color: black        # red blue yellow green black brown purple gray white pink

@@ -10,11 +10,10 @@ types: [Poison]          # 1 or 2 types, e.g. [Grass, Steel]
 
 # --- Pokedex page ---
 category: Warning Frog   # e.g. Seed  (shown in game as "Seed Pokemon"), max 12 characters
-description: |           # the Pokedex entry text: max 4 lines of about 40 characters
-  Its bright frill warns others of the
-  poison it carries. It lurks in marshes
-  and uses the toxins in its skin to keep
-  predators away.
+description: |           # the Pokedex entry text: max 3 lines of about 40 characters (the game shows 3)
+  Its bright frill warns others of its
+  poison. It lurks in marshes and uses its
+  skin toxins to keep predators away.
 height_m: 0.8            # e.g. 0.7
 weight_kg: 24.3          # e.g. 6.9
 body_color: green        # red blue yellow green black brown purple gray white pink

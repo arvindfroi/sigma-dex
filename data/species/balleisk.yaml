@@ -10,11 +10,10 @@ types: [Dragon, Bug]     # 1 or 2 types, e.g. [Grass, Steel]
 
 # --- Pokedex page ---
 category: Ball Drake     # e.g. Seed  (shown in game as "Seed Pokemon"), max 12 characters
-description: |           # the Pokedex entry text: max 4 lines of about 40 characters
-  It drags a ball around on a cord tied to
-  its tail and never lets go of it. It
-  shouts loudly at anything that tries to
-  take its ball.
+description: |           # the Pokedex entry text: max 3 lines of about 40 characters (the game shows 3)
+  It drags a ball on a cord tied to its
+  tail and never lets go. It shouts at
+  anything that tries to take its ball.
 height_m: 0.4            # e.g. 0.7
 weight_kg: 6.3           # e.g. 6.9
 body_color: red          # red blue yellow green black brown purple gray white pink

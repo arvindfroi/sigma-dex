@@ -10,7 +10,10 @@ types: [Ghost, Grass]    # 1 or 2 types, e.g. [Grass, Steel]
 
 # --- Pokedex page ---
 category: Ghost Ship     # e.g. Seed  (shown in game as "Seed Pokemon"), max 12 characters
-description: "Long ago, Gravriel was the first mate of a cruel pirate. After betrayal, he was cast into the ocean, left to rot with his ship. Now, he haunts the seabed, seeking those who dare to steal from the deep."
+description: |           # the Pokedex entry text: max 3 lines of about 40 characters (the game shows 3)
+  Gravriel was a pirate's first mate, cast
+  into the sea after a betrayal. He
+  haunts the seabed, hunting thieves.
 height_m: 2.1            # e.g. 0.7
 weight_kg: 78.6          # e.g. 6.9
 body_color: black        # red blue yellow green black brown purple gray white pink

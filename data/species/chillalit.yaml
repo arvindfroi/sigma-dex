@@ -10,7 +10,10 @@ types: [Fire, Water]     # 1 or 2 types, e.g. [Grass, Steel]
 
 # --- Pokedex page ---
 category: Flame Surf     # e.g. Seed  (shown in game as "Seed Pokemon"), max 12 characters
-description: "Chillalit is a laid-back Pokémon that rides a surfboard made of fluid water. It controls the shape and sharpness of the board to outmaneuver opponents. Its flames never burn it—or its board."
+description: |           # the Pokedex entry text: max 3 lines of about 40 characters (the game shows 3)
+  A laid-back Pokémon that rides a
+  surfboard of flowing water. Its flames
+  never burn it or its board.
 height_m: 1.1            # e.g. 0.7
 weight_kg: 26.5          # e.g. 6.9
 body_color: black        # red blue yellow green black brown purple gray white pink

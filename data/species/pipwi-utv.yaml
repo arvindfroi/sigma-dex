@@ -10,11 +10,10 @@ types: [Grass, Flying]   # 1 or 2 types, e.g. [Grass, Steel]
 
 # --- Pokedex page ---
 category: Tropic Bird    # e.g. Seed  (shown in game as "Seed Pokemon"), max 12 characters
-description: |           # the Pokedex entry text: max 4 lines of about 40 characters
+description: |           # the Pokedex entry text: max 3 lines of about 40 characters (the game shows 3)
   Its long legs let it outrun almost
   anything. It wanders the tropics with
-  its leaf crown held high and its long
-  neck sways as it runs.
+  its leaf crown held high.
 height_m: 1.9            # e.g. 0.7
 weight_kg: 62            # e.g. 6.9
 body_color: brown        # red blue yellow green black brown purple gray white pink

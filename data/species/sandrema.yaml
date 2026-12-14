@@ -10,11 +10,10 @@ types: [Fairy, Ground]   # 1 or 2 types, e.g. [Grass, Steel]
 
 # --- Pokedex page ---
 category: Sand Dream     # e.g. Seed  (shown in game as "Seed Pokemon"), max 12 characters
-description: |           # the Pokedex entry text: max 4 lines of about 40 characters
+description: |           # the Pokedex entry text: max 3 lines of about 40 characters (the game shows 3)
   It floats over deserts at night. The
-  rainbow clouds at the ends of its arms
-  make sand fly, and it sends sweet dreams
-  to those who sleep.
+  rainbow clouds on its arms stir up sand,
+  and it sends sweet dreams to sleepers.
 height_m: 0.8            # e.g. 0.7
 weight_kg: 20            # e.g. 6.9
 body_color: brown        # red blue yellow green black brown purple gray white pink

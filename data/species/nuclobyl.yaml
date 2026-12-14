@@ -10,7 +10,10 @@ types: [Poison, Steel]   # 1 or 2 types, e.g. [Grass, Steel]
 
 # --- Pokedex page ---
 category: Hazard Core    # e.g. Seed  (shown in game as "Seed Pokemon"), max 12 characters
-description: "Its core has grown dangerously unstable. It lumbers through wastelands, venting corrosive fumes while its reinforced body shields the toxin within."
+description: |           # the Pokedex entry text: max 3 lines of about 40 characters (the game shows 3)
+  Its core has grown dangerously
+  unstable. It lumbers through
+  wastelands, venting corrosive fumes.
 height_m: 1.7            # e.g. 0.7
 weight_kg: 188.4         # e.g. 6.9
 body_color: black        # red blue yellow green black brown purple gray white pink
@@ -75,7 +78,6 @@ learnset:
     - {level: 1, move: Poison Gas}
     - {level: 4, move: Smog}
     - {level: 16, move: Gyro Ball}
-    - {level: 20, move: Flash Cannon}
     - {level: 22, move: Venoshock}
     - {level: 24, move: Poison Jab}
     - {level: 26, move: Acid Spray}

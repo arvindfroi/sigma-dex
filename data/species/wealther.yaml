@@ -10,11 +10,10 @@ types: [Water, Dark]     # 1 or 2 types, e.g. [Grass, Steel]
 
 # --- Pokedex page ---
 category: Bandit         # e.g. Seed  (shown in game as "Seed Pokemon"), max 12 characters
-description: |           # the Pokedex entry text: max 4 lines of about 40 characters
+description: |           # the Pokedex entry text: max 3 lines of about 40 characters (the game shows 3)
   The black mask on its face hides its
-  eyes from prey. It sneaks through rivers
-  at night and snatches food with its
-  sharp claws before anyone notices.
+  eyes from prey. It sneaks through
+  rivers at night and snatches food.
 height_m: 0.9            # e.g. 0.7
 weight_kg: 24.5          # e.g. 6.9
 body_color: blue         # red blue yellow green black brown purple gray white pink

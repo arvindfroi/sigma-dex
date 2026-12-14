@@ -10,11 +10,10 @@ types: [Dark, Water]     # 1 or 2 types, e.g. [Grass, Steel]
 
 # --- Pokedex page ---
 category: Pirate         # e.g. Seed  (shown in game as "Seed Pokemon"), max 12 characters
-description: |           # the Pokedex entry text: max 4 lines of about 40 characters
+description: |           # the Pokedex entry text: max 3 lines of about 40 characters (the game shows 3)
   It roams the seven seas with a ship on
-  its back. It raids other ships with its
-  long tusks, and it is said to hide its
-  treasure on lonely islands.
+  its back. It raids ships with its long
+  tusks and hides treasure on islands.
 height_m: 3              # e.g. 0.7
 weight_kg: 410           # e.g. 6.9
 body_color: black        # red blue yellow green black brown purple gray white pink

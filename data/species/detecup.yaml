@@ -10,11 +10,10 @@ types: [Normal]          # 1 or 2 types, e.g. [Grass, Steel]
 
 # --- Pokedex page ---
 category: Detective      # e.g. Seed  (shown in game as "Seed Pokemon"), max 12 characters
-description: |           # the Pokedex entry text: max 4 lines of about 40 characters
+description: |           # the Pokedex entry text: max 3 lines of about 40 characters (the game shows 3)
   It solves any mystery with its sharp
-  nose and its magnifying glass. It never
-  gives up on a case until the culprit has
-  been found.
+  nose and magnifying glass. It never
+  drops a case until the culprit is found.
 height_m: 1.1            # e.g. 0.7
 weight_kg: 35.5          # e.g. 6.9
 body_color: brown        # red blue yellow green black brown purple gray white pink

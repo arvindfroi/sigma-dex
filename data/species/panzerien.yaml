@@ -10,7 +10,10 @@ types: [Steel, Ground]   # 1 or 2 types, e.g. [Grass, Steel]
 
 # --- Pokedex page ---
 category: Tank           # e.g. Seed  (shown in game as "Seed Pokemon"), max 12 characters
-description: A group of Hairyen has taken over an abandoned tank. They patched it up with swamp weeds and logs to keep moving. It can only fire at what's straight ahead.
+description: |           # the Pokedex entry text: max 3 lines of about 40 characters (the game shows 3)
+  A group of Hairyen took over an old
+  tank and patched it with swamp weeds.
+  It can only fire straight ahead.
 height_m: 1.6            # e.g. 0.7
 weight_kg: 420           # e.g. 6.9
 body_color: brown        # red blue yellow green black brown purple gray white pink
@@ -74,7 +77,6 @@ learnset:
     - {level: 1, move: Snipe Shot}
     - {level: 1, move: Mirror Shot}
     - {level: 4, move: Withdraw}
-    - {level: 8, move: Autotomize}
     - {level: 9, move: Mud Shot}
     - {level: 10, move: Mud-Slap}
     - {level: 16, move: Curse}

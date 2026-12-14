@@ -10,11 +10,10 @@ types: [Rock, Bug]       # 1 or 2 types, e.g. [Grass, Steel]
 
 # --- Pokedex page ---
 category: Amber Bug      # e.g. Seed  (shown in game as "Seed Pokemon"), max 12 characters
-description: |           # the Pokedex entry text: max 4 lines of about 40 characters
-  The wings on its back spin like rotors
-  and let it hover in place. It drips
-  sticky resin to trap prey, the same way
-  it was once trapped itself.
+description: |           # the Pokedex entry text: max 3 lines of about 40 characters (the game shows 3)
+  Its back wings spin like rotors to hover
+  in place. It drips sticky resin to trap
+  prey, as it was once trapped.
 height_m: 1.1            # e.g. 0.7
 weight_kg: 45            # e.g. 6.9
 body_color: red          # red blue yellow green black brown purple gray white pink

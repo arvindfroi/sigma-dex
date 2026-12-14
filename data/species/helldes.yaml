@@ -10,11 +10,10 @@ types: [Fire]            # 1 or 2 types, e.g. [Grass, Steel]
 
 # --- Pokedex page ---
 category: Hellhound      # e.g. Seed  (shown in game as "Seed Pokemon"), max 12 characters
-description: |           # the Pokedex entry text: max 4 lines of about 40 characters
+description: |           # the Pokedex entry text: max 3 lines of about 40 characters (the game shows 3)
   It guards the gates of the underworld
   with its three heads. Purple flames rise
-  from its back, and it lets no one pass
-  in either direction.
+  from its back, and it lets no one pass.
 height_m: 1.9            # e.g. 0.7
 weight_kg: 140           # e.g. 6.9
 body_color: yellow       # red blue yellow green black brown purple gray white pink

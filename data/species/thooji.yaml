@@ -10,11 +10,10 @@ types: [Fighting]        # 1 or 2 types, e.g. [Grass, Steel]
 
 # --- Pokedex page ---
 category: Prowler        # e.g. Seed  (shown in game as "Seed Pokemon"), max 12 characters
-description: |           # the Pokedex entry text: max 4 lines of about 40 characters
-  It prowls on all fours, low to the
-  ground, and pounces with surprising
-  force. A trail of purple smoke rises
-  from its tail when it is ready to fight.
+description: |           # the Pokedex entry text: max 3 lines of about 40 characters (the game shows 3)
+  It prowls low on all fours and pounces
+  with surprising force. Purple smoke
+  rises from its tail when it is ready.
 height_m: 1.1            # e.g. 0.7
 weight_kg: 45            # e.g. 6.9
 body_color: black        # red blue yellow green black brown purple gray white pink

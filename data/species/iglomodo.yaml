@@ -10,7 +10,10 @@ types: [Ice, Poison]     # 1 or 2 types, e.g. [Grass, Steel]
 
 # --- Pokedex page ---
 category: Frost Arena    # e.g. Seed  (shown in game as "Seed Pokemon"), max 12 characters
-description: "It hunts in frozen wetlands and icy rivers, using its frost breath and venomous tongue to immobilize prey. When it feels safe or needs to conserve energy, it curls its body into an iglo, using its own icy scales as a protective shell."
+description: |           # the Pokedex entry text: max 3 lines of about 40 characters (the game shows 3)
+  It hunts in frozen wetlands with frost
+  breath and a venomous tongue. To rest,
+  it curls into an igloo of icy scales.
 height_m: 2.5            # e.g. 0.7
 weight_kg: 280           # e.g. 6.9
 body_color: blue         # red blue yellow green black brown purple gray white pink
@@ -87,7 +90,6 @@ learnset:
     - {level: 39, move: Slash}
     - {level: 39, move: Withdraw}
     - {level: 40, move: Blizzard}
-    - {level: 42, move: Gunk Shot}
     - {level: 45, move: Ice Spinner}
     - {level: 48, move: Avalanche}
     - {level: 50, move: Gunk Shot}

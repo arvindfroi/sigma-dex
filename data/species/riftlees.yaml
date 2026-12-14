@@ -10,11 +10,10 @@ types: [Ghost, Psychic]  # 1 or 2 types, e.g. [Grass, Steel]
 
 # --- Pokedex page ---
 category: Rift           # e.g. Seed  (shown in game as "Seed Pokemon"), max 12 characters
-description: |           # the Pokedex entry text: max 4 lines of about 40 characters
+description: |           # the Pokedex entry text: max 3 lines of about 40 characters (the game shows 3)
   It sends three of itself through its
   rift to watch, record and share what
-  they see. It drifts silently, and its
-  rift pulses with distant light.
+  they see. The rift pulses with light.
 height_m: 1.2            # e.g. 0.7
 weight_kg: 12.6          # e.g. 6.9
 body_color: brown        # red blue yellow green black brown purple gray white pink

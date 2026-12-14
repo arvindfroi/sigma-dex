@@ -10,7 +10,10 @@ types: [Grass, Water]    # 1 or 2 types, e.g. [Grass, Steel]
 
 # --- Pokedex page ---
 category: Ambush         # e.g. Seed  (shown in game as "Seed Pokemon"), max 12 characters
-description: "It hides in marshes beneath curtains of swamp grass. In heavy rain, it sinks low into the water, causing attacks from above to pass harmlessly by."
+description: |           # the Pokedex entry text: max 3 lines of about 40 characters (the game shows 3)
+  It hides in marshes beneath curtains of
+  swamp grass. In heavy rain it sinks low,
+  so attacks from above miss.
 height_m: 0.6            # e.g. 0.7
 weight_kg: 25            # e.g. 6.9
 body_color: brown        # red blue yellow green black brown purple gray white pink

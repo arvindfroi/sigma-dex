@@ -10,7 +10,10 @@ types: [Poison, Fairy]   # 1 or 2 types, e.g. [Grass, Steel]
 
 # --- Pokedex page ---
 category: Toxic Siren    # e.g. Seed  (shown in game as "Seed Pokemon"), max 12 characters
-description: "Toxsiren is entirely transformed into toxic waste. Its tentacles are both alluring and deadly, releasing poisonous chemicals that can melt flesh and corrode the environment. Despite its dangerous nature, it possesses a haunting beauty that draws in prey and prey alike."
+description: |           # the Pokedex entry text: max 3 lines of about 40 characters (the game shows 3)
+  It has transformed entirely into toxic
+  waste. Its alluring tentacles release
+  poison that melts flesh.
 height_m: 2.4            # e.g. 0.7
 weight_kg: 68.7          # e.g. 6.9
 body_color: green        # red blue yellow green black brown purple gray white pink

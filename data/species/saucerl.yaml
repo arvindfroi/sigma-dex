@@ -10,11 +10,10 @@ types: [Psychic, Water]  # 1 or 2 types, e.g. [Grass, Steel]
 
 # --- Pokedex page ---
 category: Swim Ring      # e.g. Seed  (shown in game as "Seed Pokemon"), max 12 characters
-description: |           # the Pokedex entry text: max 4 lines of about 40 characters
-  It floats on the surface of the sea like
-  a swim ring. It always looks worried,
-  and it uses its psychic power to stay
-  afloat in rough waves.
+description: |           # the Pokedex entry text: max 3 lines of about 40 characters (the game shows 3)
+  It floats on the sea like a swim ring. It
+  always looks worried and uses psychic
+  power to stay afloat in rough waves.
 height_m: 0.5            # e.g. 0.7
 weight_kg: 4             # e.g. 6.9
 body_color: purple       # red blue yellow green black brown purple gray white pink

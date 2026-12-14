@@ -10,11 +10,10 @@ types: [Fighting]        # 1 or 2 types, e.g. [Grass, Steel]
 
 # --- Pokedex page ---
 category: Kick           # e.g. Seed  (shown in game as "Seed Pokemon"), max 12 characters
-description: |           # the Pokedex entry text: max 4 lines of about 40 characters
-  One of its legs is far bigger than the
-  other. It balances on the thin leg and
-  lands kicks with the giant one strong
-  enough to crack boulders.
+description: |           # the Pokedex entry text: max 3 lines of about 40 characters (the game shows 3)
+  One leg is far bigger than the other. It
+  balances on the thin one and kicks with
+  the giant one to crack boulders.
 height_m: 1.6            # e.g. 0.7
 weight_kg: 95            # e.g. 6.9
 body_color: green        # red blue yellow green black brown purple gray white pink

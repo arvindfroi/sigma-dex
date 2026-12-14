@@ -10,11 +10,10 @@ types: [Poison, Fire]    # 1 or 2 types, e.g. [Grass, Steel]
 
 # --- Pokedex page ---
 category: Toxic Frill    # e.g. Seed  (shown in game as "Seed Pokemon"), max 12 characters
-description: |           # the Pokedex entry text: max 4 lines of about 40 characters
-  Its frill is now larger and brighter,
-  and its skin makes a stronger poison. It
-  frightens rivals by raising itself up to
-  its full height.
+description: |           # the Pokedex entry text: max 3 lines of about 40 characters (the game shows 3)
+  Its frill is larger and brighter, and its
+  skin makes a stronger poison. It scares
+  rivals by rising to full height.
 height_m: 1.4            # e.g. 0.7
 weight_kg: 56.8          # e.g. 6.9
 body_color: green        # red blue yellow green black brown purple gray white pink

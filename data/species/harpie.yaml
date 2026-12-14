@@ -10,11 +10,10 @@ types: [Normal, Flying]  # 1 or 2 types, e.g. [Grass, Steel]
 
 # --- Pokedex page ---
 category: Sunface        # e.g. Seed  (shown in game as "Seed Pokemon"), max 12 characters
-description: |           # the Pokedex entry text: max 4 lines of about 40 characters
+description: |           # the Pokedex entry text: max 3 lines of about 40 characters (the game shows 3)
   The sunflower feathers around its face
   gather sunlight. Its smile calms smaller
-  Pokémon, and it leads flocks of Erobi
-  across breezy plains.
+  Pokémon, and it leads flocks of Erobi.
 height_m: 0.8            # e.g. 0.7
 weight_kg: 11.6          # e.g. 6.9
 body_color: white        # red blue yellow green black brown purple gray white pink

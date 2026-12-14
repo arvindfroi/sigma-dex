@@ -10,11 +10,10 @@ types: [Dark]            # 1 or 2 types, e.g. [Grass, Steel]
 
 # --- Pokedex page ---
 category: Race Rat       # e.g. Seed  (shown in game as "Seed Pokemon"), max 12 characters
-description: |           # the Pokedex entry text: max 4 lines of about 40 characters
-  It races through city streets at top
-  speed with a flag waving from its tail.
-  It steals food from shops and is gone
-  before anyone notices.
+description: |           # the Pokedex entry text: max 3 lines of about 40 characters (the game shows 3)
+  It races through city streets with a
+  flag waving from its tail. It steals food
+  from shops and is gone in a flash.
 height_m: 0.4            # e.g. 0.7
 weight_kg: 10.1          # e.g. 6.9
 body_color: blue         # red blue yellow green black brown purple gray white pink

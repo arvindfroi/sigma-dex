@@ -10,7 +10,10 @@ types: [Ground, Electric] # 1 or 2 types, e.g. [Grass, Steel]
 
 # --- Pokedex page ---
 category: Light Shell    # e.g. Seed  (shown in game as "Seed Pokemon"), max 12 characters
-description: "Bulbtoise's shell is made of glass, which it fills with its own light. It uses this light to illuminate caves or to blind enemies in battle."
+description: |           # the Pokedex entry text: max 3 lines of about 40 characters (the game shows 3)
+  Its shell is made of glass and filled with
+  its own light. It uses the glow to light
+  up caves or to blind enemies in battle.
 height_m: 1.1            # e.g. 0.7
 weight_kg: 95            # e.g. 6.9
 body_color: brown        # red blue yellow green black brown purple gray white pink

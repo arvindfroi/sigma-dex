@@ -10,11 +10,10 @@ types: [Grass, Steel]    # 1 or 2 types, e.g. [Grass, Steel]
 
 # --- Pokedex page ---
 category: Axe Tail       # e.g. Seed  (shown in game as "Seed Pokemon"), max 12 characters
-description: |           # the Pokedex entry text: max 4 lines of about 40 characters
-  One swing of the great axe on its tail
-  can fell an old tree. Its leaf scales
-  are as hard as steel, yet it lies still
-  for hours to soak up sunlight.
+description: |           # the Pokedex entry text: max 3 lines of about 40 characters (the game shows 3)
+  One swing of the axe on its tail can fell
+  an old tree. Its leaf scales are hard as
+  steel, yet it lies still in the sun.
 height_m: 2.1            # e.g. 0.7
 weight_kg: 300           # e.g. 6.9
 body_color: green        # red blue yellow green black brown purple gray white pink

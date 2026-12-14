@@ -10,11 +10,10 @@ types: [Fighting, Steel] # 1 or 2 types, e.g. [Grass, Steel]
 
 # --- Pokedex page ---
 category: Conqueror      # e.g. Seed  (shown in game as "Seed Pokemon"), max 12 characters
-description: |           # the Pokedex entry text: max 4 lines of about 40 characters
-  It uses its very long arms to hurl large
-  rocks at its foes. Its body is covered
-  in battle scars and its armour is
-  cracked from countless fights.
+description: |           # the Pokedex entry text: max 3 lines of about 40 characters (the game shows 3)
+  It hurls large rocks at foes with its
+  very long arms. Its body is covered in
+  battle scars, and its armor is cracked.
 height_m: 2.8            # e.g. 0.7
 weight_kg: 320.7         # e.g. 6.9
 body_color: gray         # red blue yellow green black brown purple gray white pink

@@ -10,11 +10,10 @@ types: [Bug, Psychic]    # 1 or 2 types, e.g. [Grass, Steel]
 
 # --- Pokedex page ---
 category: Beat Bug       # e.g. Seed  (shown in game as "Seed Pokemon"), max 12 characters
-description: |           # the Pokedex entry text: max 4 lines of about 40 characters
-  Four of them are always seen together.
-  They walk in a line across the street,
-  and their catchy songs are said to make
-  crowds faint with joy.
+description: |           # the Pokedex entry text: max 3 lines of about 40 characters (the game shows 3)
+  Four of them always walk in a line
+  across the street. Their catchy songs
+  are said to make crowds faint with joy.
 height_m: 1              # e.g. 0.7
 weight_kg: 30.7          # e.g. 6.9
 body_color: blue         # red blue yellow green black brown purple gray white pink

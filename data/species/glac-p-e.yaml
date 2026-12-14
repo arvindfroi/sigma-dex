@@ -10,11 +10,10 @@ types: [Ice, Fighting]   # 1 or 2 types, e.g. [Grass, Steel]
 
 # --- Pokedex page ---
 category: Ice Fencer     # e.g. Seed  (shown in game as "Seed Pokemon"), max 12 characters
-description: |           # the Pokedex entry text: max 4 lines of about 40 characters
-  It fights with the precision of a fencer
-  and the power of ice. It hardens its
-  blade in an instant, and every move it
-  makes is calculated.
+description: |           # the Pokedex entry text: max 3 lines of about 40 characters (the game shows 3)
+  It fights with a fencer's precision and
+  the power of ice. It hardens its blade
+  in an instant.
 height_m: 1.7            # e.g. 0.7
 weight_kg: 52            # e.g. 6.9
 body_color: blue         # red blue yellow green black brown purple gray white pink

@@ -10,11 +10,10 @@ types: [Normal]          # 1 or 2 types, e.g. [Grass, Steel]
 
 # --- Pokedex page ---
 category: Puppy          # e.g. Seed  (shown in game as "Seed Pokemon"), max 12 characters
-description: |           # the Pokedex entry text: max 4 lines of about 40 characters
+description: |           # the Pokedex entry text: max 3 lines of about 40 characters (the game shows 3)
   It is a curious puppy that sniffs every
-  corner it passes. It follows interesting
-  smells for hours and always finds what
-  was lost.
+  corner it passes. It follows smells for
+  hours and always finds what was lost.
 height_m: 0.5            # e.g. 0.7
 weight_kg: 6.6           # e.g. 6.9
 body_color: brown        # red blue yellow green black brown purple gray white pink

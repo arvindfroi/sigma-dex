@@ -10,11 +10,10 @@ types: [Normal, Fighting] # 1 or 2 types, e.g. [Grass, Steel]
 
 # --- Pokedex page ---
 category: Baller         # e.g. Seed  (shown in game as "Seed Pokemon"), max 12 characters
-description: |           # the Pokedex entry text: max 4 lines of about 40 characters
-  It stands up for Pokémon that are picked
-  on by others. It is tough and fearless,
-  and bullies run away as soon as they see
-  it coming.
+description: |           # the Pokedex entry text: max 3 lines of about 40 characters (the game shows 3)
+  It stands up for Pokémon that are
+  picked on. It is tough and fearless, and
+  bullies run when they see it coming.
 height_m: 1.9            # e.g. 0.7
 weight_kg: 80            # e.g. 6.9
 body_color: green        # red blue yellow green black brown purple gray white pink

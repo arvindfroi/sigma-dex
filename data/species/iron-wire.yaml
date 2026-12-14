@@ -10,11 +10,10 @@ types: [Electric]        # 1 or 2 types, e.g. [Grass, Steel]
 
 # --- Pokedex page ---
 category: Paradox        # e.g. Seed  (shown in game as "Seed Pokemon"), max 12 characters
-description: |           # the Pokedex entry text: max 4 lines of about 40 characters
-  It is said to be a future form of a
-  plant Pokémon. Wires twist all over its
-  body, and it plugs its hands into
-  outlets to feed on power.
+description: |           # the Pokedex entry text: max 3 lines of about 40 characters (the game shows 3)
+  It is said to be a future form of a plant
+  Pokémon. Wires twist all over it, and it
+  plugs its hands into outlets to feed.
 height_m: 0.7            # e.g. 0.7
 weight_kg: 4             # e.g. 6.9
 body_color: yellow       # red blue yellow green black brown purple gray white pink

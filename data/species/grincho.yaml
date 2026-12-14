@@ -10,11 +10,10 @@ types: [Normal, Ghost]   # 1 or 2 types, e.g. [Grass, Steel]
 
 # --- Pokedex page ---
 category: Smile          # e.g. Seed  (shown in game as "Seed Pokemon"), max 12 characters
-description: |           # the Pokedex entry text: max 4 lines of about 40 characters
-  It is seen in quiet places at night,
-  holding a strange orb. It is said that
-  if it shows you its grin, it will follow
-  you forever.
+description: |           # the Pokedex entry text: max 3 lines of about 40 characters (the game shows 3)
+  It appears in quiet places at night,
+  holding a strange orb. If it shows you
+  its grin, it is said to follow you.
 height_m: 1.9            # e.g. 0.7
 weight_kg: 44.2          # e.g. 6.9
 body_color: white        # red blue yellow green black brown purple gray white pink

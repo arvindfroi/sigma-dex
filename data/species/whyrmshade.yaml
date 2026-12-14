@@ -10,11 +10,10 @@ types: [Ghost]           # 1 or 2 types, e.g. [Grass, Steel]
 
 # --- Pokedex page ---
 category: Wisp           # e.g. Seed  (shown in game as "Seed Pokemon"), max 12 characters
-description: |           # the Pokedex entry text: max 4 lines of about 40 characters
-  A drifting mass of spirit flames, said
-  to be the soul of an ancient dragon. Its
-  eerie fire burns away memories instead
-  of matter.
+description: |           # the Pokedex entry text: max 3 lines of about 40 characters (the game shows 3)
+  A drifting mass of spirit flames, said to
+  be the soul of an ancient dragon. Its
+  fire burns away memories, not matter.
 height_m: 1.2            # e.g. 0.7
 weight_kg: 4             # e.g. 6.9
 body_color: purple       # red blue yellow green black brown purple gray white pink

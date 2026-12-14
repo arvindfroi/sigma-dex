@@ -10,11 +10,10 @@ types: [Psychic]         # 1 or 2 types, e.g. [Grass, Steel]
 
 # --- Pokedex page ---
 category: Foil Hat       # e.g. Seed  (shown in game as "Seed Pokemon"), max 12 characters
-description: |           # the Pokedex entry text: max 4 lines of about 40 characters
-  It wears a hat of foil to hold in its
-  immense psychic powers. If the hat comes
-  off, its third eye opens and its powers
-  run out of control.
+description: |           # the Pokedex entry text: max 3 lines of about 40 characters (the game shows 3)
+  It wears a foil hat to hold in its
+  psychic power. If the hat comes off, its
+  third eye opens and runs wild.
 height_m: 0.4            # e.g. 0.7
 weight_kg: 4.8           # e.g. 6.9
 body_color: white        # red blue yellow green black brown purple gray white pink

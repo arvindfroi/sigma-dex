@@ -10,11 +10,10 @@ types: [Fire, Flying]    # 1 or 2 types, e.g. [Grass, Steel]
 
 # --- Pokedex page ---
 category: Flame Bat      # e.g. Seed  (shown in game as "Seed Pokemon"), max 12 characters
-description: |           # the Pokedex entry text: max 4 lines of about 40 characters
-  It hangs from cave ceilings during the
-  day. When it takes flight, small embers
-  drift around its body and light up the
-  tunnels like candles.
+description: |           # the Pokedex entry text: max 3 lines of about 40 characters (the game shows 3)
+  It hangs from cave ceilings by day. When
+  it flies, small embers drift around it
+  and light up tunnels like candles.
 height_m: 1.1            # e.g. 0.7
 weight_kg: 24            # e.g. 6.9
 body_color: red          # red blue yellow green black brown purple gray white pink

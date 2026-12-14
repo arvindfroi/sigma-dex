@@ -10,11 +10,10 @@ types: [Fire, Flying]    # 1 or 2 types, e.g. [Grass, Steel]
 
 # --- Pokedex page ---
 category: Blaze King     # e.g. Seed  (shown in game as "Seed Pokemon"), max 12 characters
-description: |           # the Pokedex entry text: max 4 lines of about 40 characters
+description: |           # the Pokedex entry text: max 3 lines of about 40 characters (the game shows 3)
   It rules the skies over volcanoes. A
   single beat of its fiery wings sends a
-  wave of heat across the land that dries
-  rivers to dust.
+  wave of heat that dries rivers to dust.
 height_m: 1.8            # e.g. 0.7
 weight_kg: 75            # e.g. 6.9
 body_color: red          # red blue yellow green black brown purple gray white pink

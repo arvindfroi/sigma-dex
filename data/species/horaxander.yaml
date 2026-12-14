@@ -10,11 +10,10 @@ types: [Steel, Dragon]   # 1 or 2 types, e.g. [Grass, Steel]
 
 # --- Pokedex page ---
 category: Steel Drake    # e.g. Seed  (shown in game as "Seed Pokemon"), max 12 characters
-description: |           # the Pokedex entry text: max 4 lines of about 40 characters
-  Its armour is harder than any metal made
-  by people. With one beat of its blade-
-  edged wings it can slice through a steel
-  tower.
+description: |           # the Pokedex entry text: max 3 lines of about 40 characters (the game shows 3)
+  Its armor is harder than any metal made
+  by people. One beat of its bladed wings
+  can slice through a steel tower.
 height_m: 1.7            # e.g. 0.7
 weight_kg: 83            # e.g. 6.9
 body_color: gray         # red blue yellow green black brown purple gray white pink

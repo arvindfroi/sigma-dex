@@ -9,8 +9,11 @@ credits:
 types: [Ice]             # 1 or 2 types, e.g. [Grass, Steel]
 
 # --- Pokedex page ---
-category: Frost Swagger  # e.g. Seed  (shown in game as "Seed Pokemon"), max 12 characters
-description: "Icy Freeze roams city streets with effortless swagger, chilling the air around him wherever he goes. When threatened, he unleashes a freezing glare and a burst of icy wind that can stop opponents in their tracks."
+category: Swagger        # e.g. Seed  (shown in game as "Seed Pokemon"), max 12 characters
+description: |           # the Pokedex entry text: max 3 lines of about 40 characters (the game shows 3)
+  It roams city streets with effortless
+  swagger, chilling the air. When
+  threatened, it glares and freezes foes.
 height_m: 0.4            # e.g. 0.7
 weight_kg: 22            # e.g. 6.9
 body_color: blue         # red blue yellow green black brown purple gray white pink

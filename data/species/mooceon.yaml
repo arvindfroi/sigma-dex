@@ -10,11 +10,10 @@ types: [Normal, Water]   # 1 or 2 types, e.g. [Grass, Steel]
 
 # --- Pokedex page ---
 category: Sea Cow        # e.g. Seed  (shown in game as "Seed Pokemon"), max 12 characters
-description: |           # the Pokedex entry text: max 4 lines of about 40 characters
+description: |           # the Pokedex entry text: max 3 lines of about 40 characters (the game shows 3)
   It grazes on seagrass in warm bays and
-  swims with its whale-like tail. Sailors
-  say a herd of them in the bay means calm
-  weather is coming.
+  swims with its whale-like tail. A herd in
+  the bay means calm weather is coming.
 height_m: 2.2            # e.g. 0.7
 weight_kg: 210           # e.g. 6.9
 body_color: blue         # red blue yellow green black brown purple gray white pink

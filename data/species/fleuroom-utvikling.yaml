@@ -10,11 +10,10 @@ types: [Grass, Fairy]    # 1 or 2 types, e.g. [Grass, Steel]
 
 # --- Pokedex page ---
 category: Bloomshade     # e.g. Seed  (shown in game as "Seed Pokemon"), max 12 characters
-description: |           # the Pokedex entry text: max 4 lines of about 40 characters
-  It waves its flower-tipped staff to
-  release enchanting spores. They show
-  beautiful illusions, but those who
-  linger fall into a deep sleep.
+description: |           # the Pokedex entry text: max 3 lines of about 40 characters (the game shows 3)
+  It waves its flower staff to release
+  spores. They show lovely illusions, but
+  those who linger fall asleep.
 height_m: 1.1            # e.g. 0.7
 weight_kg: 15.6          # e.g. 6.9
 body_color: pink         # red blue yellow green black brown purple gray white pink

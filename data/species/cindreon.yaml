@@ -10,7 +10,10 @@ types: [Fire, Rock]      # 1 or 2 types, e.g. [Grass, Steel]
 
 # --- Pokedex page ---
 category: Lion           # e.g. Seed  (shown in game as "Seed Pokemon"), max 12 characters
-description: "Heat builds deep within Cindreon’s stone-armored shoulders. When threatened, it rises onto its hind legs and releases twin streams of flame from its kilns. The rocks along its back remain warm long after sunset. Master of fire and roasting unsuspecting prey. Freakishly sneaky."
+description: |           # the Pokedex entry text: max 3 lines of about 40 characters (the game shows 3)
+  When threatened, it rises on its hind
+  legs and shoots twin streams of flame
+  from the kilns in its stone shoulders.
 height_m: 1.5            # e.g. 0.7
 weight_kg: 100           # e.g. 6.9
 body_color: yellow       # red blue yellow green black brown purple gray white pink

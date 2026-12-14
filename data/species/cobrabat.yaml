@@ -10,11 +10,10 @@ types: [Dark, Flying]    # 1 or 2 types, e.g. [Grass, Steel]
 
 # --- Pokedex page ---
 category: Vampire        # e.g. Seed  (shown in game as "Seed Pokemon"), max 12 characters
-description: |           # the Pokedex entry text: max 4 lines of about 40 characters
-  It swoops down on prey from above with
-  its huge mouth wide open. It drains
-  their energy and leaves them too weak to
-  fly away.
+description: |           # the Pokedex entry text: max 3 lines of about 40 characters (the game shows 3)
+  It swoops down on prey with its huge
+  mouth wide open. It drains their energy
+  and leaves them too weak to fly away.
 height_m: 1.1            # e.g. 0.7
 weight_kg: 31.9          # e.g. 6.9
 body_color: purple       # red blue yellow green black brown purple gray white pink

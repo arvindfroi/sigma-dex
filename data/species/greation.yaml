@@ -10,11 +10,10 @@ types: [Dragon, Bug]     # 1 or 2 types, e.g. [Grass, Steel]
 
 # --- Pokedex page ---
 category: Ball Drake     # e.g. Seed  (shown in game as "Seed Pokemon"), max 12 characters
-description: |           # the Pokedex entry text: max 4 lines of about 40 characters
+description: |           # the Pokedex entry text: max 3 lines of about 40 characters (the game shows 3)
   The ball on its tail has grown into part
-  of its body. It swings it like a hammer
-  and is very proud of how heavy it has
-  become.
+  of its body. It swings the ball like a
+  hammer and is proud of its weight.
 height_m: 1.4            # e.g. 0.7
 weight_kg: 60            # e.g. 6.9
 body_color: blue         # red blue yellow green black brown purple gray white pink

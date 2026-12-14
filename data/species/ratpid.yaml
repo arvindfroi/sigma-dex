@@ -10,11 +10,10 @@ types: [Dark]            # 1 or 2 types, e.g. [Grass, Steel]
 
 # --- Pokedex page ---
 category: Race Rat       # e.g. Seed  (shown in game as "Seed Pokemon"), max 12 characters
-description: |           # the Pokedex entry text: max 4 lines of about 40 characters
-  It runs so fast that it can outrun cars.
-  It waves the flag on its tail at the
-  finish line and laughs at those it left
-  behind.
+description: |           # the Pokedex entry text: max 3 lines of about 40 characters (the game shows 3)
+  It runs so fast it can outrun cars. It
+  waves the flag on its tail at the finish
+  line and laughs at those left behind.
 height_m: 1.1            # e.g. 0.7
 weight_kg: 37.5          # e.g. 6.9
 body_color: blue         # red blue yellow green black brown purple gray white pink

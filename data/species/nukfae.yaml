@@ -9,8 +9,11 @@ credits:
 types: [Poison, Fairy]   # 1 or 2 types, e.g. [Grass, Steel]
 
 # --- Pokedex page ---
-category: Nuclear Sludge # e.g. Seed  (shown in game as "Seed Pokemon"), max 12 characters
-description: "Nukfae is made entirely of toxic nuclear waste. Its sweet appearance can be deceiving — it releases highly poisonous chemicals from its body and tentacles. The rainbow sheen on its sludge is a sign of concentrated radiation. It may look friendly, but it can be lethal if it gets too close."
+category: Sludge         # e.g. Seed  (shown in game as "Seed Pokemon"), max 12 characters
+description: |           # the Pokedex entry text: max 3 lines of about 40 characters (the game shows 3)
+  It is made entirely of toxic nuclear
+  waste. It looks sweet, but its body and
+  tentacles release deadly poison.
 height_m: 1.2            # e.g. 0.7
 weight_kg: 32.5          # e.g. 6.9
 body_color: green        # red blue yellow green black brown purple gray white pink

@@ -10,11 +10,10 @@ types: [Ice]             # 1 or 2 types, e.g. [Grass, Steel]
 
 # --- Pokedex page ---
 category: Jackpot        # e.g. Seed  (shown in game as "Seed Pokemon"), max 12 characters
-description: |           # the Pokedex entry text: max 4 lines of about 40 characters
+description: |           # the Pokedex entry text: max 3 lines of about 40 characters (the game shows 3)
   The ice block on its head spins like a
-  slot machine. If it stops on three
-  sevens, it is said that great luck comes
-  to whoever saw it.
+  slot machine. Three sevens are said to
+  bring luck to whoever sees them.
 height_m: 1.2            # e.g. 0.7
 weight_kg: 65            # e.g. 6.9
 body_color: black        # red blue yellow green black brown purple gray white pink

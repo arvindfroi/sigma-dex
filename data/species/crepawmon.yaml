@@ -10,11 +10,10 @@ types: [Normal, Grass]   # 1 or 2 types, e.g. [Grass, Steel]
 
 # --- Pokedex page ---
 category: Creeper        # e.g. Seed  (shown in game as "Seed Pokemon"), max 12 characters
-description: |           # the Pokedex entry text: max 4 lines of about 40 characters
+description: |           # the Pokedex entry text: max 3 lines of about 40 characters (the game shows 3)
   It sneaks up silently behind people. If
   it gets too close it starts to hiss, so
-  step away quickly when you hear the
-  sound.
+  step away quickly when you hear it.
 height_m: 3              # e.g. 0.7
 weight_kg: 215           # e.g. 6.9
 body_color: green        # red blue yellow green black brown purple gray white pink

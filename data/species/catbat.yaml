@@ -10,11 +10,10 @@ types: [Dark, Flying]    # 1 or 2 types, e.g. [Grass, Steel]
 
 # --- Pokedex page ---
 category: Cat Bat        # e.g. Seed  (shown in game as "Seed Pokemon"), max 12 characters
-description: |           # the Pokedex entry text: max 4 lines of about 40 characters
+description: |           # the Pokedex entry text: max 3 lines of about 40 characters (the game shows 3)
   It hangs upside down in dark caves and
-  purrs in its sleep. At night it flies
-  out to hunt, and its yellow eyes shine
-  in the dark.
+  purrs in its sleep. At night it flies out
+  to hunt, yellow eyes shining.
 height_m: 0.4            # e.g. 0.7
 weight_kg: 4.1           # e.g. 6.9
 body_color: purple       # red blue yellow green black brown purple gray white pink

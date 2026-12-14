@@ -10,11 +10,10 @@ types: [Electric, Fire]  # 1 or 2 types, e.g. [Grass, Steel]
 
 # --- Pokedex page ---
 category: Engine         # e.g. Seed  (shown in game as "Seed Pokemon"), max 12 characters
-description: |           # the Pokedex entry text: max 4 lines of about 40 characters
+description: |           # the Pokedex entry text: max 3 lines of about 40 characters (the game shows 3)
   An engine burns inside its body. It runs
-  on its long legs at great speed and
-  sparks fly from the glowing pipes along
-  its back.
+  at great speed on long legs, and sparks
+  fly from the glowing pipes on its back.
 height_m: 1.5            # e.g. 0.7
 weight_kg: 50.5          # e.g. 6.9
 body_color: black        # red blue yellow green black brown purple gray white pink

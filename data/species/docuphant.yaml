@@ -10,11 +10,10 @@ types: [Ground, Dragon]  # 1 or 2 types, e.g. [Grass, Steel]
 
 # --- Pokedex page ---
 category: Newspaper      # e.g. Seed  (shown in game as "Seed Pokemon"), max 12 characters
-description: |           # the Pokedex entry text: max 4 lines of about 40 characters
+description: |           # the Pokedex entry text: max 3 lines of about 40 characters (the game shows 3)
   It wears a folded newspaper on its back
-  to keep off the rain. It reads the news
-  with its paper trunk and stamps the
-  ground when it dislikes it.
+  against rain. It reads with its paper
+  trunk and stamps at bad news.
 height_m: 1.1            # e.g. 0.7
 weight_kg: 110           # e.g. 6.9
 body_color: brown        # red blue yellow green black brown purple gray white pink

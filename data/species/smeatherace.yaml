@@ -9,8 +9,11 @@ credits:
 types: [Normal, Flying]  # 1 or 2 types, e.g. [Grass, Steel]
 
 # --- Pokedex page ---
-category: Skyemoji Bird  # e.g. Seed  (shown in game as "Seed Pokemon"), max 12 characters
-description: "Smeatherace rides high winds with silent grace, using the emoji-like marking on its chest to signal its flock from afar. When it drops what it carries, its body becomes startlingly light, letting it burst through the sky with incredible speed."
+category: Emoji Bird     # e.g. Seed  (shown in game as "Seed Pokemon"), max 12 characters
+description: |           # the Pokedex entry text: max 3 lines of about 40 characters (the game shows 3)
+  It rides high winds with silent grace and
+  signals its flock with the emoji-like
+  mark on its chest.
 height_m: 1.7            # e.g. 0.7
 weight_kg: 28.4          # e.g. 6.9
 body_color: white        # red blue yellow green black brown purple gray white pink

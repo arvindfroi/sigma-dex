@@ -10,11 +10,10 @@ types: [Fire]            # 1 or 2 types, e.g. [Grass, Steel]
 
 # --- Pokedex page ---
 category: Sloth          # e.g. Seed  (shown in game as "Seed Pokemon"), max 12 characters
-description: |           # the Pokedex entry text: max 4 lines of about 40 characters
-  It naps most of the day, even surrounded
-  by flames. The steady fire on its head
-  keeps it warm and drowsy, but it bursts
-  into flame if startled.
+description: |           # the Pokedex entry text: max 3 lines of about 40 characters (the game shows 3)
+  It naps most of the day, even
+  surrounded by flames. The fire on its
+  head keeps it drowsy.
 height_m: 1              # e.g. 0.7
 weight_kg: 28.4          # e.g. 6.9
 body_color: red          # red blue yellow green black brown purple gray white pink

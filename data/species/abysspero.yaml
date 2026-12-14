@@ -10,11 +10,10 @@ types: [Dragon, Ghost]   # 1 or 2 types, e.g. [Grass, Steel]
 
 # --- Pokedex page ---
 category: Wisp           # e.g. Seed  (shown in game as "Seed Pokemon"), max 12 characters
-description: |           # the Pokedex entry text: max 4 lines of about 40 characters
+description: |           # the Pokedex entry text: max 3 lines of about 40 characters (the game shows 3)
   Its spirit flames have hardened into
-  jagged armour. It stalks ruined castles
-  on all fours, leaving trails of burning
-  shadows behind it.
+  jagged armor. It stalks ruined castles
+  on all fours, trailing burning shadows.
 height_m: 3              # e.g. 0.7
 weight_kg: 150           # e.g. 6.9
 body_color: red          # red blue yellow green black brown purple gray white pink

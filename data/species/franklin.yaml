@@ -9,8 +9,11 @@ credits:
 types: [Steel, Fairy]    # 1 or 2 types, e.g. [Grass, Steel]
 
 # --- Pokedex page ---
-category:                # e.g. Seed  (shown in game as "Seed Pokemon"), max 12 characters
-description:             # the Pokedex entry text: max 4 lines of about 40 characters
+category: Kitten         # e.g. Seed  (shown in game as "Seed Pokemon"), max 12 characters
+description: |           # the Pokedex entry text: max 3 lines of about 40 characters (the game shows 3)
+  A small, cute cat with smooth white fur
+  and silver and bronze markings. Its big
+  yellow eyes look sweet and curious.
 height_m: 0.4            # e.g. 0.7
 weight_kg: 7             # e.g. 6.9
 body_color: gray         # red blue yellow green black brown purple gray white pink
