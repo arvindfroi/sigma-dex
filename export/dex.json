@@ -49368,15 +49368,15 @@
         "hidden": "Regenerator"
       },
       "base_stats": {
-        "hp": 70,
-        "attack": 85,
-        "defense": 45,
-        "sp_attack": 67,
-        "sp_defense": 45,
-        "speed": 108
+        "hp": 90,
+        "attack": 67,
+        "defense": 67,
+        "sp_attack": 90,
+        "sp_defense": 67,
+        "speed": 118
       },
       "ev_yield": {
-        "speed": 1
+        "speed": 2
       },
       "catch_rate": null,
       "base_exp": null,

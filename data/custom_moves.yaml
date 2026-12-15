@@ -293,8 +293,8 @@ moves:
   accuracy: 100
   pp: 10
   target: one opponent
-  effect: 'Critical hits deal 2× damage. This multiplier stacks multiplicatively with the normal
-    critical-hit multiplier and Sniper.'
+  effect: Critical hits deal 2× damage. This multiplier stacks multiplicatively with the normal critical-hit
+    multiplier and Sniper.
 - id: nuke
   name: Nuke
   type: Poison
@@ -332,6 +332,16 @@ moves:
 
     Punching Move buffed by Iron Fist'
   similar_to: Hammer Arm
+  designer: Emil
+- id: root-storm
+  name: Root Storm
+  type: Grass
+  category: special
+  power: 70
+  accuracy: 100
+  pp: 20
+  target: one opponent
+  effect: Power Doubles If used while Grassy Terrain is active
   designer: Emil
 - id: siro-stream
   name: Siro Stream
@@ -424,9 +434,12 @@ moves:
   accuracy: 100
   pp: 10
   target: one opponent
-  effect: "Causes Pokémon of the opposite gender to become infatuated and badly poisoned. Infatuated Pokémon\
-    \ have a 50% chance of being immobilized by love each turn and unable to attack.\n\nToxic Love will fail on Pokémon of the same gender, genderless Pokémon and\
-    \ those with the ability Oblivious."
+  effect: 'Causes Pokémon of the opposite gender to become infatuated and badly poisoned. Infatuated Pokémon
+    have a 50% chance of being immobilized by love each turn and unable to attack.
+
+
+    Toxic Love will fail on Pokémon of the same gender, genderless Pokémon and those with the ability
+    Oblivious.'
   similar_to: Attract
   designer: Emil & Arvind
 - id: type-beam
