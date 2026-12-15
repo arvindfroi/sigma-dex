@@ -49438,8 +49438,16 @@
             "move": "U-turn"
           },
           {
-            "level": 31,
+            "level": 30,
             "move": "Slam"
+          },
+          {
+            "level": 32,
+            "move": "Grassy Glide"
+          },
+          {
+            "level": 34,
+            "move": "Screech"
           },
           {
             "level": 38,
@@ -49447,11 +49455,7 @@
           },
           {
             "level": 39,
-            "move": "Screech"
-          },
-          {
-            "level": 39,
-            "move": "Leaf Blade"
+            "move": "Energy Ball"
           },
           {
             "level": 40,
@@ -49463,11 +49467,23 @@
           },
           {
             "level": 43,
-            "move": "Crunch"
+            "move": "Dragon Pulse"
           },
           {
-            "level": 55,
-            "move": "Power Whip"
+            "level": 47,
+            "move": "Dragon Cheer"
+          },
+          {
+            "level": 50,
+            "move": "Leaf Storm"
+          },
+          {
+            "level": 54,
+            "move": "Draco Meteor"
+          },
+          {
+            "level": 58,
+            "move": "Solar Beam"
           }
         ],
         "tm_hm": [
