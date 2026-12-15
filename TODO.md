@@ -37,7 +37,7 @@ A Pokemon is complete when every item below is filled in. What each field means:
 | Art | icon | 4 / 232 |
 | Art | footprint | 222 / 232 |
 | Art | shiny palette | 155 / 232 |
-| Art | cry | 184 / 232 |
+| Art | cry | 186 / 232 |
 
 DS sprites for Origin HeartGold (approved in the sprite studio, not counted in the percentages):
 
@@ -1019,14 +1019,14 @@ DS sprites for Origin HeartGold (approved in the sprite studio, not counted in t
 - **Design:** concept
 - **Art:** front sprite, front animation frame, back sprite, icon, footprint, cry
 
-### #188 [Razershell](data/species/razershell.yaml) - 31%
+### #188 [Razershell](data/species/razershell.yaml) - 34%
 
 - **Dex page:** category, description, height, weight, body color
 - **Stats:** catch rate, base exp, growth rate, base friendship
 - **Breeding:** gender, egg groups, egg cycles
 - **Location:** encounters
 - **Design:** concept
-- **Art:** front sprite, front animation frame, back sprite, icon, footprint, cry
+- **Art:** front sprite, front animation frame, back sprite, icon, footprint
 
 ### #189 [Crabatoa](data/species/crabatoa.yaml) - 31%
 
@@ -1038,14 +1038,14 @@ DS sprites for Origin HeartGold (approved in the sprite studio, not counted in t
 - **Design:** concept
 - **Art:** front sprite, front animation frame, back sprite, icon, footprint, cry
 
-### #190 [Mossodon](data/species/mossodon.yaml) - 31%
+### #190 [Mossodon](data/species/mossodon.yaml) - 34%
 
 - **Dex page:** category, description, height, weight, body color
 - **Stats:** catch rate, base exp, growth rate, base friendship
 - **Breeding:** gender, egg groups, egg cycles
 - **Location:** encounters
 - **Design:** concept
-- **Art:** front sprite, front animation frame, back sprite, icon, footprint, cry
+- **Art:** front sprite, front animation frame, back sprite, icon, footprint
 
 ### #192 [Beareter](data/species/beareter.yaml) - 31%
 

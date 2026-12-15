@@ -1,0 +1,36 @@
+{
+ "v": 1,
+ "seed": 974488063,
+ "layers": [
+  {
+   "dex": 98,
+   "semi": -3.05,
+   "gain": 1.0,
+   "at": 0.0,
+   "rev": false
+  }
+ ],
+ "stretch": 1.0,
+ "sweep": 0.0,
+ "tone": 0.65,
+ "drive": 0.0,
+ "len": 1.6,
+ "vib": {
+  "rate": 6.04,
+  "depth": 0.54
+ },
+ "ring": {
+  "hz": 70.0,
+  "mix": 0.18
+ },
+ "echo": null,
+ "reasons": [
+  "Starts from Krabby's cry: same body plan, also Water",
+  "Lower by 3 steps",
+  "Its Bug/Water side gives a wobble in the voice, a brighter sound",
+  "Bent lower so it is its own cry, not Krabby's",
+  "Changed by hand: buzz 0.18"
+ ],
+ "by": "Ludvig",
+ "at": "2026-12-15T21:09:44.547Z"
+}
