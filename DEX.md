@@ -200,7 +200,7 @@ What is still missing for each one: [TODO.md](TODO.md)
 | 189 | [Crabatoa](data/species/crabatoa.yaml) | Bug / Water | Good as Gold, Tera Shell, Sheer Force (H) | 520 |  | 31% |
 | 190 | [Mossodon](data/species/mossodon.yaml) | Grass / Dragon | Root Runner, Quick Feet, Regenerator (H) | 420 |  | 31% |
 | 191 | *open slot* | | | | | |
-| 192 | [beareter](data/species/beareter.yaml) | Bug / Rock | Sniper, omnitolerance | 444 |  | 28% |
+| 192 | [Beareter](data/species/beareter.yaml) | Bug / Rock | Sniper, omnitolerance, Stakeout (H) | 444 |  | 31% |
 | 193 | [Basilikan](data/species/basilikan.yaml) | Water |  |  |  | 34% |
 | 194 | *open slot* | | | | | |
 | 195 | *open slot* | | | | | |

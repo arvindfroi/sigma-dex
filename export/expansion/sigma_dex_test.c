@@ -4121,15 +4121,15 @@ SINGLE_BATTLE_TEST("Sigma dex: Razershell can use its first move in battle")
     }
 }
 
-TEST("Sigma dex: beareter has the data from its species file")
+TEST("Sigma dex: Beareter has the data from its species file")
 {
     const struct SpeciesInfo *info = &gSpeciesInfo[SPECIES_BEARETER];
-    EXPECT_EQ(info->baseHP, 100);
-    EXPECT_EQ(info->baseAttack, 40);
-    EXPECT_EQ(info->baseDefense, 75);
-    EXPECT_EQ(info->baseSpeed, 40);
-    EXPECT_EQ(info->baseSpAttack, 110);
-    EXPECT_EQ(info->baseSpDefense, 79);
+    EXPECT_EQ(info->baseHP, 94);
+    EXPECT_EQ(info->baseAttack, 44);
+    EXPECT_EQ(info->baseDefense, 74);
+    EXPECT_EQ(info->baseSpeed, 24);
+    EXPECT_EQ(info->baseSpAttack, 124);
+    EXPECT_EQ(info->baseSpDefense, 84);
     EXPECT_EQ(info->types[0], TYPE_BUG);
     EXPECT_EQ(info->types[1], TYPE_ROCK);
     EXPECT_EQ(info->abilities[0], ABILITY_SNIPER);
@@ -4137,7 +4137,7 @@ TEST("Sigma dex: beareter has the data from its species file")
     EXPECT_EQ(GetSpeciesName(SPECIES_BEARETER)[0], CHAR_B);
 }
 
-SINGLE_BATTLE_TEST("Sigma dex: beareter can use its first move in battle")
+SINGLE_BATTLE_TEST("Sigma dex: Beareter can use its first move in battle")
 {
     GIVEN {
         PLAYER(SPECIES_BEARETER) { Moves(MOVE_LEER); }

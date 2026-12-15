@@ -49563,7 +49563,7 @@
     },
     {
       "dex": 192,
-      "name": "beareter",
+      "name": "Beareter",
       "credits": {
         "designer": "Frøkk og Arvind",
         "artist": "Frøkk og Arvind"
@@ -49580,17 +49580,19 @@
       "abilities": {
         "primary": "Sniper",
         "secondary": "omnitolerance",
-        "hidden": null
+        "hidden": "Stakeout"
       },
       "base_stats": {
-        "hp": 100,
-        "attack": 40,
-        "defense": 75,
-        "sp_attack": 110,
-        "sp_defense": 79,
-        "speed": 40
+        "hp": 94,
+        "attack": 44,
+        "defense": 74,
+        "sp_attack": 124,
+        "sp_defense": 84,
+        "speed": 24
       },
-      "ev_yield": null,
+      "ev_yield": {
+        "sp_attack": 2
+      },
       "catch_rate": null,
       "base_exp": null,
       "growth_rate": null,
