@@ -46977,7 +46977,7 @@
         "back_sprite": null,
         "icon": null,
         "footprint": "hgss:86",
-        "shiny_palette": null,
+        "shiny_palette": "assets/shiny/leo.json",
         "cry": "assets/cries/leo.json"
       },
       "engine": {
@@ -47247,7 +47247,7 @@
         "back_sprite": null,
         "icon": null,
         "footprint": "hgss:87",
-        "shiny_palette": null,
+        "shiny_palette": "assets/shiny/leorime.json",
         "cry": "assets/cries/leorime.json"
       },
       "engine": {
@@ -47501,7 +47501,7 @@
         "back_sprite": null,
         "icon": null,
         "footprint": "hgss:131",
-        "shiny_palette": null,
+        "shiny_palette": "assets/shiny/leothrax.json",
         "cry": "assets/cries/leothrax.json"
       },
       "engine": {

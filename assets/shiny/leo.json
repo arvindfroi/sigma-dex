@@ -1,0 +1,107 @@
+{
+ "map": {
+  "#082e70": "#300098",
+  "#1467d4": "#5848f8",
+  "#181520": "#181520",
+  "#292a4e": "#292a4e",
+  "#3cbbee": "#e888f8",
+  "#3f4a6b": "#5818c0",
+  "#546086": "#6828e8",
+  "#74748f": "#a08800",
+  "#8d90ad": "#c0a000",
+  "#9eedfc": "#e8d8f8",
+  "#b6b9da": "#c8a8f8",
+  "#c6cddf": "#f8d050",
+  "#f3835d": "#f3835d",
+  "#faf7f2": "#f8e080"
+ },
+ "follower": {
+  "#03010a": "#03010a",
+  "#0b115c": "#280068",
+  "#121737": "#121737",
+  "#203554": "#203554",
+  "#354f76": "#4000e0",
+  "#496893": "#5038f8",
+  "#4facbd": "#b888f8",
+  "#55c7d2": "#c0a8f8",
+  "#75f4f6": "#d8d8f8",
+  "#8286b6": "#b89800",
+  "#8c91bf": "#c0a000",
+  "#b1b9e3": "#c0b0f8",
+  "#b5512f": "#b5512f",
+  "#c1d5ec": "#f8d858",
+  "#f2f9f8": "#f8e080"
+ },
+ "sliders": [
+  {
+   "adj": {
+    "hue": 19,
+    "sat": 1,
+    "light": 0.02
+   },
+   "keep": false,
+   "colours": [
+    "#082e70",
+    "#3f4a6b",
+    "#546086",
+    "#1467d4",
+    "#b6b9da"
+   ]
+  },
+  {
+   "adj": {
+    "hue": 89,
+    "sat": 0.46,
+    "light": 0.08
+   },
+   "keep": false,
+   "colours": [
+    "#3cbbee",
+    "#9eedfc"
+   ]
+  },
+  {
+   "adj": null,
+   "keep": false,
+   "colours": [
+    "#f3835d"
+   ]
+  },
+  {
+   "adj": {
+    "hue": 94,
+    "sat": 1,
+    "tint": true,
+    "light": 0.13
+   },
+   "keep": false,
+   "colours": [
+    "#74748f",
+    "#8d90ad",
+    "#c6cddf"
+   ]
+  },
+  {
+   "adj": {
+    "hue": 94,
+    "sat": 1,
+    "tint": true,
+    "light": -0.06
+   },
+   "keep": false,
+   "colours": [
+    "#faf7f2"
+   ]
+  }
+ ],
+ "v": 2,
+ "over": {},
+ "outline": [
+  "#181520",
+  "#292a4e"
+ ],
+ "why": "",
+ "front": "https://hlkabnevaljtrbldgeqm.supabase.co/storage/v1/object/public/art/tries/leo/4060-4-6d286468-image.png",
+ "by": "Ludvig",
+ "at": "2026-12-15T21:12:15.697Z"
+}

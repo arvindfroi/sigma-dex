@@ -36,7 +36,7 @@ A Pokemon is complete when every item below is filled in. What each field means:
 | Art | back sprite | 4 / 232 |
 | Art | icon | 4 / 232 |
 | Art | footprint | 222 / 232 |
-| Art | shiny palette | 155 / 232 |
+| Art | shiny palette | 158 / 232 |
 | Art | cry | 186 / 232 |
 
 DS sprites for Origin HeartGold (approved in the sprite studio, not counted in the percentages):
@@ -968,20 +968,20 @@ DS sprites for Origin HeartGold (approved in the sprite studio, not counted in t
 - **Design:** concept
 - **Art:** concept art, front sprite, front animation frame, back sprite, icon, shiny palette, cry
 
-### #179 [Leo](data/species/leo.yaml) - 79%
+### #179 [Leo](data/species/leo.yaml) - 83%
 
 - **Location:** encounters
-- **Art:** front sprite, front animation frame, back sprite, icon, shiny palette
+- **Art:** front sprite, front animation frame, back sprite, icon
 
-### #180 [Leorime](data/species/leorime.yaml) - 79%
-
-- **Location:** encounters
-- **Art:** front sprite, front animation frame, back sprite, icon, shiny palette
-
-### #181 [Leothrax](data/species/leothrax.yaml) - 79%
+### #180 [Leorime](data/species/leorime.yaml) - 83%
 
 - **Location:** encounters
-- **Art:** front sprite, front animation frame, back sprite, icon, shiny palette
+- **Art:** front sprite, front animation frame, back sprite, icon
+
+### #181 [Leothrax](data/species/leothrax.yaml) - 83%
+
+- **Location:** encounters
+- **Art:** front sprite, front animation frame, back sprite, icon
 
 ### #182 [Ghurtling](data/species/ghurtling.yaml) - 83%
 
