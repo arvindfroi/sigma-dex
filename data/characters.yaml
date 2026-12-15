@@ -505,7 +505,7 @@
   levels: [85]
   dialogue: {story: 6, battle: 0, words: 114}
   teams:
-  - {lv: 85, size: 3, side: against, note: 'In the gym battle the player can pick a double battle against the leader and this trainer together, each with their own team.', original: 'Glaceon 85, Cloyster 85, Lapras 85', iv: 30, fmt: doubles}
+  - {lv: 85, size: 6, side: against, note: 'In the gym battle the player can pick a double battle against the leader and this trainer together, each with their own team of six (12 against your 6).', original: 'Glaceon 85, Cloyster 85, Lapras 85, Jynx 85, Glalie 85, Beartic 85', iv: 30, fmt: doubles}
 - id: story-1
   group: Story character
   about: a craftsman whose work every Trainer uses

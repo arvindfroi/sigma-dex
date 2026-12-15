@@ -61,6 +61,7 @@ forms:
   - name: Unfused
     changes: battle
     how: this is the base form
+    types: [Ice]
     abilities: {primary: Sheer Force}
     base_stats: {hp: 67, attack: 63, defense: 62, sp_attack: 80, sp_defense: 68, speed: 85}
     look: A muscled Snowman with a hat and a blue scarf standing on skis
