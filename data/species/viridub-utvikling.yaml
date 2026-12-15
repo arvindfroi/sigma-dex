@@ -90,8 +90,10 @@ learnset:
     - {level: 42, move: Crunch}
     - {level: 44, move: Nasty Plot}
     - {level: 48, move: Dark Pulse}
-    - {level: 52, move: Solar Beam}
-    - {level: 56, move: Leaf Storm}
+    - {level: 51, move: Foul Play}
+    - {level: 54, move: Solar Beam}
+    - {level: 57, move: Root Storm}
+    - {level: 60, move: Leaf Storm}
   # e.g. [Cut, Solar Beam] - only the game's TMs and HMs
   tm_hm: [Toxic, Bullet Seed, Hidden Power, Sunny Day, Taunt, Hyper Beam, Protect,
           Rain Dance, Giga Drain, Frustration, Solar Beam, Return, Dig, Brick Break,

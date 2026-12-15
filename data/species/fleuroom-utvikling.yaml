@@ -87,9 +87,10 @@ learnset:
     - {level: 32, move: Giga Drain}
     - {level: 38, move: Dazzling Gleam}
     - {level: 41, move: Energy Ball}
-    - {level: 44, move: Type beam}
-    - {level: 48, move: Solar Beam}
-    - {level: 50, move: Moonblast}
+    - {level: 43, move: Type beam}
+    - {level: 46, move: Root Storm}
+    - {level: 49, move: Solar Beam}
+    - {level: 52, move: Moonblast}
     - {level: 56, move: Spore}
   # e.g. [Cut, Solar Beam] - only the game's TMs and HMs
   tm_hm: [Calm Mind, Toxic, Bullet Seed, Hidden Power, Sunny Day, Taunt, Hyper Beam,

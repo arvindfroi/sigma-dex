@@ -14236,15 +14236,19 @@
             "move": "Energy Ball"
           },
           {
-            "level": 44,
+            "level": 43,
             "move": "Type beam"
           },
           {
-            "level": 48,
+            "level": 46,
+            "move": "Root Storm"
+          },
+          {
+            "level": 49,
             "move": "Solar Beam"
           },
           {
-            "level": 50,
+            "level": 52,
             "move": "Moonblast"
           },
           {
@@ -31992,11 +31996,19 @@
             "move": "Dark Pulse"
           },
           {
-            "level": 52,
+            "level": 51,
+            "move": "Foul Play"
+          },
+          {
+            "level": 54,
             "move": "Solar Beam"
           },
           {
-            "level": 56,
+            "level": 57,
+            "move": "Root Storm"
+          },
+          {
+            "level": 60,
             "move": "Leaf Storm"
           }
         ],

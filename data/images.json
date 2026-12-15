@@ -13496,13 +13496,6 @@
     "editor": "Ludvig"
   },
   {
-    "id": 8057,
-    "species": "mossodon",
-    "file": "assets/concept-art/mossodon/8057.png",
-    "caption": "[ds-front] sprite #1463",
-    "editor": "Ludvig"
-  },
-  {
     "id": 8060,
     "species": "mossodon",
     "file": "assets/concept-art/mossodon/8060.png",
@@ -13510,10 +13503,24 @@
     "editor": "Ludvig"
   },
   {
-    "id": 8061,
+    "id": 8067,
     "species": "mossodon",
-    "file": "assets/concept-art/mossodon/8061.png",
-    "caption": "[ds-front2] sprite #1463",
-    "editor": "Ludvig"
+    "file": "assets/concept-art/mossodon/8067.png",
+    "caption": "[ds-front] sprite #1464",
+    "editor": "Emil Venge-Kvamme"
+  },
+  {
+    "id": 8071,
+    "species": "mossodon",
+    "file": "assets/concept-art/mossodon/8071.png",
+    "caption": "[ds-front2] sprite #1464",
+    "editor": "Emil Venge-Kvamme"
+  },
+  {
+    "id": 8072,
+    "species": "mossodon",
+    "file": "assets/concept-art/mossodon/8072.png",
+    "caption": "[ds-back2] sprite #1464",
+    "editor": "Emil Venge-Kvamme"
   }
 ]
