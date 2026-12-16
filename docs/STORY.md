@@ -165,8 +165,8 @@ legendaries) and our theme (names are placeholders):**
   are novices. Darkest of the three; fits the Giovanni-in-the-harness ending.
 - Per version (one per legend) is possible on top, but doubles the text work.
 
-**Open:** where Sabertann and Gravriel appear in the story (Origin's Ho-Oh/Lugia scenes: Bell Tower, Whirl Islands,
-the two cutscenes each are already mapped in docs/STORY.md ("Ho-Oh and Lugia scenes: what Origin does and how we replace them")).
+**Settled (Arvind 2026-11-15, scenes locked 2026-11-17):** Sabertann takes all of Ho-Oh's scenes (Bell Tower, title
+screen), Gravriel all of Lugia's (Whirl Islands); see "Ho-Oh and Lugia scenes: what Origin does and how we replace them".
 
 ### 5. Fun moments to build (scripted events)
 
@@ -268,7 +268,7 @@ Ordered by how much the story uses them. "Text" = how many lines outside the Pok
 | Origin Pokémon | Where it matters | Our candidate | Status |
 |---|---|---|---|
 | Pikachu (25) | Offered by Prof. Oak today; becomes Blue's starter (see below); Viridian Forest; text 93 | — | **new**: an electric mascot, mono Electric (also missing in DEX_ANALYSIS). Bugmight was only a test. |
-| Bulbasaur line (1-3) | Gift on Route 5; Green's ace (Venusaur, text 77) | Leafing → Leafsteel → Leafaxer | fits |
+| Bulbasaur line (1-3) | Gift on Route 5; Green's ace (Venusaur, text 77) | Leaflet → Leafsteel → Leafaxer | fits |
 | Charmander line (4-6) | Gift in Pewter (the weak Charmander story, text 111); Lance and Blaine use Charizard | Torchbat → Heatbat → Blazterra | fits (Blazterra is Fire/Flying like Charizard) |
 | Squirtle line (7-9) | Blue's starter today; becomes one of the three player choices (see below); gift on Route 9 | Waffy → Wealther → Warrallier | fits |
 | Chikorita (152) | Battle on Route 31 | Tinky → Motinky → Gortiki | partly (Grass/Fire; could also stay real) |
@@ -297,8 +297,8 @@ Larvitar/Tyranitar, Magnemite, Gastly/Gengar, Ursaring; 8 battles), **Gold** (Cy
 Aipom, Poliwag, Togepi, Sunkern, Mantine) and **Crystal** (Chikorita line, Natu, Cubone,
 Parasect, Smoochum, Hitmonchan). Only Silver's three Dragon's Den battles change starter.
 
-**Decided 2026-10-08 (Arvind): the player picks between our three starters (Leafing, Torchbat,
-Waffy) and Blue gets the electric mascot.** Plan, keeping every mon in its natural slot (Leafing
+**Decided 2026-10-08 (Arvind): the player picks between our three starters (Leaflet, Torchbat,
+Waffy) and Blue gets the electric mascot.** Plan, keeping every mon in its natural slot (Leaflet
 1-3, Torchbat 4-6, Waffy 7-9, mascot 25-26):
 
 - Oak's lab script (`a/0/1/2` member 738) holds the offered species as plain numbers (`SetVar …,
@@ -350,9 +350,9 @@ Pikachu story and the wild Viridian Forest Pikachu to the Water starter.)
 | Origin | Role in the story | Our candidate | Status |
 |---|---|---|---|
 | Kyogre / Groudon / Rayquaza (382-384) | Red/Blue/Jade Orb story, Embedded Tower, Team Rocket's League takeover (Archie, Maxie, Ariana) | Bergflabbser / WIP drought one / Maagamad | fits (see DEX_REPLACEMENT) |
-| Raikou / Entei / Suicune (243-245) | Burned Tower, Eusine chasing Suicune, static battles at level 90; text 89 / 201 / 190 | Sabertann + Gravriel + the third, not yet made | fits: a pirate trio "roaming the seven seas" is the same idea as roaming beasts. **New**: the third pirate (Fire would make it Entei's) |
-| Ho-Oh (250) | Bell Tower cutscene, gift at level 95, Archer's ace, **title screen**; text 205 | — | **new**: Arvind wants a Sigma cover legendary here. The title model is real-time 3D (see below) |
-| Lugia (249) | Whirl Islands cutscene and battle, Lawrence's ace | — | same as Ho-Oh |
+| Raikou / Entei / Suicune (243-245) | Burned Tower, Eusine chasing Suicune, static battles at level 90; text 89 / 201 / 190 | Rockedeer + Moosus + Felk (the deer trio) | settled: the deer trio takes the beasts (Sabertann and Gravriel moved to Ho-Oh/Lugia on 2026-11-15) |
+| Ho-Oh (250) | Bell Tower cutscene, gift at level 95, Archer's ace, **title screen**; text 205 | Sabertann | settled 2026-11-15 (Pokémon Glory's mascot). The title model is real-time 3D (see below) |
+| Lugia (249) | Whirl Islands cutscene and battle, Lawrence's ace | Gravriel | settled 2026-11-15 (Pokémon Grave's mascot) |
 | Celebi (251) | Ilex Forest shrine, gift, time-travel cutscene; text 80 | Sandrema | partly (see Mew) |
 | Articuno / Zapdos / Moltres | Static battles, Rocket executives' aces | — | keep real for now, or a **new** bird trio later |
 | Arceus (493) | Sinjoh Ruins, Giovanni's ace; text 84 | Darkgonark ("when its song ends the universe is remade")? | keep real: the slot has 17 type forms |
@@ -426,13 +426,13 @@ Each one fills a story role and, where possible, a gap from DEX_ANALYSIS.
 4. **Early Psychic line** (mono Psychic, 3 stages, Abra/Ralts-like): rival's and Sabrina's ace.
 5. **Team Rocket's cat** (mono Normal, 2 stages, cunning): Meowth/Persian; it talks in the story.
 6. **Sleepy giant** (mono Normal, single stage, very heavy): Snorlax's road-block on Route 12.
-7. **The third pirate legendary** (Fire to match Entei, or any type the trio needs): completes Sabertann + Gravriel.
+7. ~~The third pirate legendary~~ not needed: Sabertann and Gravriel took Ho-Oh and Lugia (2026-11-15), the deer trio took the beasts.
 8. **Mono Fighting line** (2-3 stages): Chuck, Bruno, the Hitmon gifts.
 9. **Cave bat** (Poison/Flying or Dark/Flying): Zubat's place in every cave.
 10. **Sigmanian Eevee + nine Eeveelutions** (Arvind's idea, see above).
 11. **A Tyranitar-like pseudo-legendary** (Rock/Dark), unless Obsidog takes the role.
 12. **A second mythical** (Mew or Celebi, whichever Sandrema does not take).
-13. **A cover legendary** for Ho-Oh (title screen, Bell Tower) and one for Lugia.
+13. ~~A cover legendary for Ho-Oh and one for Lugia~~ done: Sabertann (Glory) and Gravriel (Grave).
 14. Later: a **bird trio**, a **Rocket-made legendary** (if Cryoblade is not it).
 
 Items 1-6 together add 5 monotype lines, which DEX_ANALYSIS asks for anyway (mono Normal, Psychic,

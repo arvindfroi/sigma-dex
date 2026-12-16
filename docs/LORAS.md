@@ -64,7 +64,7 @@ image to image: at denoise 0.6 nothing changes, at 0.85 the style is right but t
 
 - **Back v3** (front + official artwork in, species balanced to 3 entries with paired hue shifts, 20% without
   artwork, lr 5e-5 cosine, EMA 0.99, 1500 steps) is clearly better than v2 on our own mons (Autuman, Bugmight,
-  Chillalit, Leafing, Nukfae, Waffy get real backs with their details) and no longer copies the front late in
+  Chillalit, Leaflet, Nukfae, Waffy get real backs with their details) and no longer copies the front late in
   training: the lower rate, decay and EMA fixed that. Without the artwork it is worse. Best at step 1000.
 - Not good enough yet (Arvind: "a couple I would use"): the framing depends on the seed (seed 2 is best for
   almost all), the dark outline is often missing, shading is softer than the games', single-coloured designs
@@ -582,8 +582,8 @@ pictures), `v5cfg\pod_setup.sh`, `v5cfg\pod_train.sh`, `v5cfg\dash.py` + `dash.h
   and Kadabra (the artwork's busy pose kept by the front) stays the weakest. About 3 minutes per mon once the candidates
   exist, 8 from scratch.
   **Our own mons (`pipe_ours.py`, results\pipe_ours; one clean concept picture each, front size 68/74/78 from the dex):**
-  Erobi and Waffy good in every view; Autuman, Leafing, Stonma and Janenon good fronts, followers and icons, odd backs
-  (Leafing's a green lump, Stonma's a grey slab). **Torchbat failed at first**: its concept is a thin line drawing and all 4
+  Erobi and Waffy good in every view; Autuman, Leaflet, Stonma and Janenon good fronts, followers and icons, odd backs
+  (Leaflet's a green lump, Stonma's a grey slab). **Torchbat failed at first**: its concept is a thin line drawing and all 4
   seeds copied the grey guide as the creature, and the chain carried the grey through every view. Fix, now in the front
   stage: a **safety gate** - if no front scores 2 or more, a second round with an almost-white guide (fill 246, edge 190),
   and a `NEEDS_A_PERSON.txt` flag if that fails too. Torchbat's second round scored 6.8-7.9 and came out in colour, but a
@@ -656,12 +656,12 @@ pictures), `v5cfg\pod_setup.sh`, `v5cfg\pod_train.sh`, `v5cfg\dash.py` + `dash.h
     restarts now go through `cfg/restart_dash.sh` (pgrep on the exact command, from a script file).
   - **Front v7 result (1800 steps, 3 h 25 min):** the progress pictures (WITH the similar-species style sheet, seed 42)
     turned into **merges**: Waffy with a Charmander tail, Erobi a Togepi mix, Autuman drawing the whole sheet into the
-    picture, Leafing / Stonma hybrids, Tentacool with red balls; worse at 1200 than at 600 (Kadabra and Cyndaquil fine at
+    picture, Leaflet / Stonma hybrids, Tentacool with red balls; worse at 1200 than at 600 (Kadabra and Cyndaquil fine at
     600, broken at 1200). Arvind: "it cannot take ONLY the style from the reference sheets". The loss went 0.081 -> ~0.06
     in 150 steps and stayed flat: it rewards single denoising steps against the true sprite, so it never directly punishes
     copying the sheet. **With a BLANK sheet and 3 seeds** (free test on the Legion, `v6cfg\eval_front_v7.py`) step 600 has
     no merges: Cyndaquil, Houndour, Bronzor, Jigglypuff, Diglett look like real HGSS fronts at the right size; Erobi and
-    Autuman good in all seeds, Leafing / Stonma / Torchbat (a real creature for the first time) / Waffy good in one seed of
+    Autuman good in all seeds, Leaflet / Stonma / Torchbat (a real creature for the first time) / Waffy good in one seed of
     three. Seeds vary a lot, so best-of-N with a picker matters. The dashboard (sheet mode, one seed) was misleading.
   - Research (agent, 12 Oct): references must not be able to carry a creature (fragments, shuffled), pick references
     UNLIKE the target, effective batch 4-8, frequent checkpoints chosen on several seeds. **ai-toolkit's EMA has no
@@ -677,7 +677,7 @@ pictures), `v5cfg\pod_setup.sh`, `v5cfg\pod_train.sh`, `v5cfg\dash.py` + `dash.h
     1280x1280 x 1115, 0 OOM; up to 3300 steps, Arvind stops it once it is saturated. **Step 0 vs 600** (sheet per mon:
     front | sheet | picture | truth, made on the pod by `back_sheet.py`): at step 0 the base model only pastes the sheet
     (follower frame + artwork side by side, small); at 600 it already draws big backs cut flat by the bottom edge (Haunter,
-    Tentacool, Leafing, Waffy the most convincing), but several still draw two things side by side (what is left of
+    Tentacool, Leaflet, Waffy the most convincing), but several still draw two things side by side (what is left of
     pasting the sheet) or break into fragments. Arvind: "it learns much more than I thought, I see the direction".
   - **Free post-processing of front v7** (`v6cfg\post_fv7.py`): unfake (dominant colour per 16 px cell, auto palette,
     morph + jaggy clean-up) + loose pixels removed takes the colour count from 15-30 to 5-14 (real HGSS about 10) and
@@ -701,10 +701,10 @@ pictures), `v5cfg\pod_setup.sh`, `v5cfg\pod_train.sh`, `v5cfg\dash.py` + `dash.h
     **Result at 600 (strength 1.0):** the reference art is what matters. Janenon now looks like the creature (the hair
     cannon with the pink muzzle and the small purple body) instead of a scribble, Torchbat is a clean coloured sprite with
     flame ears in all three seeds, Waffy has no snow; the 8 Game Freak mons (40 steps the only change) look the same as at
-    25 steps, so 25 steps is enough; the corrected tags changed nothing visible (Erobi, Autuman, Leafing as before).
+    25 steps, so 25 steps is enough; the corrected tags changed nothing visible (Erobi, Autuman, Leaflet as before).
     **At 900 (strength 1.0) it is overtrained**: Kadabra in pieces, Autuman exploding into leaves, Janenon / Torchbat
     messy, a Cyndaquil merge. **Best so far: step 600 at strength 0.75 with the new inputs** (Janenon and Torchbat good
-    in all three seeds, Waffy clean); seed 1 draws Leafing and Stonma tiny at every setting (a seed effect, the picker's
+    in all three seeds, Waffy clean); seed 1 draws Leaflet and Stonma tiny at every setting (a seed effect, the picker's
     job). At 0.75 step 900 is as steady as 600 (the lower strength hides the overtraining).
   - **Sampler knobs** (`v6cfg\sampler_grid.py`, front v7 600 at 1.0, Cyndaquil / Kadabra / Waffy / Torchbat / Janenon x
     2 seeds; Legion seconds per 1280 picture): **8 steps** (28 s) breaks up (Kadabra in fragments), **12** (33 s) nearly
@@ -746,14 +746,14 @@ pictures), `v5cfg\pod_setup.sh`, `v5cfg\pod_train.sh`, `v5cfg\dash.py` + `dash.h
     the pod. Round 3 cost about 20 $ (12 h at 1.69 $/h).
   - **Front v7d result** (progress pictures, one seed, `v6cfg\front_sheet_v7d.py`): with `<image2>` empty, as our mons
     are drawn, **step 200 is the cleanest** (= 800 examples, near where front v7 peaked at 600); at 300 / 400 it grows
-    noisy (Erobi fuzzier, Autuman cluttered, Stonma falls apart, Tentacool worse). Janenon, Torchbat, Waffy, Leafing good
+    noisy (Erobi fuzzier, Autuman cluttered, Stonma falls apart, Tentacool worse). Janenon, Torchbat, Waffy, Leaflet good
     at 200. With the REAL back it clearly uses it: Kadabra at 300 takes the real sprite's pose and brown body,
     Cyndaquil's colours come closer to the truth.
   - **Front v7d vs v7, no back, strength 1.0, 3 seeds, all 15 mons** (`v6cfg\eval_v7d.py`): v7d at 150 / 200 / 250 is
     far steadier than v7 600: the three seeds nearly agree for every mon and none breaks (v7 600's seed 2 broke Haunter,
     Tentacool and Kadabra); 150 ~ 200 ~ 250. It keeps closer to the drawing's pose (Kadabra still in the artwork's pose,
     not HGSS's). Whether that comes from the back or from the shorter training cannot be told apart from this; either
-    way v7d 200 at full strength is as steady as v7 600 at 0.75. Seed 1 still draws Leafing / Stonma tiny.
+    way v7d 200 at full strength is as steady as v7 600 at 0.75. Seed 1 still draws Leaflet / Stonma tiny.
   - **Torchbat, 6 ways x 8 seeds** (`v6cfg\show_mon.py torchbat`, Arvind: "make another one of a character"): every
     way is a big step up from the sketch-based run. v7 600 at 0.75 and v7d 200 at 1.0: all 8 seeds faithful and alike;
     **cfg 2.5 + negative prompt (at 0.75) gives the most sprite-like look** (bold dark outline, flat saturated colours)
@@ -843,7 +843,7 @@ pictures), `v5cfg\pod_setup.sh`, `v5cfg\pod_train.sh`, `v5cfg\dash.py` + `dash.h
     one plain instruction (`legion_test\run.py`); icon v6A takes back + follower frame + artwork, so a muddy follower
     v5 frame made a muddy icon. `v6cfg\icon_edit_v2_test.py` reruns the 6 Oct way on the new fronts. Checked: the
     6 Oct script (`legion_test\run.py`) on the same fronts today reproduces those icons pixel for pixel (0 pixels
-    different; LoRA file and ComfyUI unchanged), and on NEW fronts of the same mons (Erobi, Leafing, Stonma, Autuman,
+    different; LoRA file and ComfyUI unchanged), and on NEW fronts of the same mons (Erobi, Leaflet, Stonma, Autuman,
     Waffy) it gives icons as good as on 6 Oct. So the bad Blazterra icon was (1) MY choice in the chain: icon v6A with
     the muddy follower frame in its sheet (copied from pipe_ours) instead of icon_edit_v2 with the front only, and (2) a
     hard design (huge wings, fire, a torch) for 32x32; Gortiki and Octopearl are hard the same way. Use icon_edit_v2,
@@ -860,7 +860,7 @@ pictures), `v5cfg\pod_setup.sh`, `v5cfg\pod_train.sh`, `v5cfg\dash.py` + `dash.h
     seeds 1 and 2, seed 2 picked; read at the cell centres (median of the middle 40 %, near-white = see-through). No
     other post-processing: the box sheet (`compare\make2.py`) only pastes the 32x32 icons. `icon_eval.py`'s "v2" column
     reproduces it pixel for pixel (all 8 mons identical), so v7c is compared against the real PC box recipe.
-  - **Icon knobs** (`v6cfg\icon_play.py`, icon_edit_v2, seeds 1-3; Blazterra, Leadling, Octopearl, Stonma, Leafing,
+  - **Icon knobs** (`v6cfg\icon_play.py`, icon_edit_v2, seeds 1-3; Blazterra, Leadling, Octopearl, Stonma, Leaflet,
     Autuman): strength 0.8 / 1.2, 15 / 40 steps, the artwork as `<image2>`, and a second edit on the result (50 % noise)
     change little. **The canvas swap wins: start from the front shrunk to icon size (figure fitted in 28 px on the 32
     grid, feet low, 16x on white), 70 % noise, the front as reference**: every part kept in all seeds (Leadling's
@@ -869,7 +869,7 @@ pictures), `v5cfg\pod_setup.sh`, `v5cfg\pod_train.sh`, `v5cfg\dash.py` + `dash.h
     borderline"). Character consistency comes from the start picture, the icon style from the LoRA. Arvind: "it worked,
     but the colours do not fit icons"; "they get so small". `v6cfg\icon_play2.py`: the start front shrunk to FILL the
     cell (32 wide or 30 high, feet on the bottom row), 60 / 70 / 80 % noise: full-size icons with every part for all six
-    (Leadling, Stonma, Leafing, Autuman whole); 60-80 % differ little; colours stay the front's (darker, more shading than
+    (Leadling, Stonma, Leaflet, Autuman whole); 60-80 % differ little; colours stay the front's (darker, more shading than
     real icons), still to solve. Arvind: "Autuman V0 seed 2 is a splendid example" (= the PC box icon).
   - **Pose and size** (Arvind: "compare with Charizard"; "check Mega Charizard X / Y"): real fronts fill the frame:
     Charizard 76x79, Mega X 80x80, Mega Y 80x80, Crobat 78x65, with wings raised and an upright body; real icons
@@ -920,7 +920,7 @@ pictures), `v5cfg\pod_setup.sh`, `v5cfg\pod_train.sh`, `v5cfg\dash.py` + `dash.h
     model with an 8-bit optimizer (the LoRA itself in bf16), as icon v2 did; quality cost expected small, speed ~5x
     slower than the pod.
   - **Icon v7c trained** (14 Oct 02:01, ~33 s/step on the Legion). The progress sheet had been empty all evening
-    (`icon_progress.py` looked only for .jpg; v7c writes .png): fixed. The pictures at 0-400: Leadling and Leafing clean
+    (`icon_progress.py` looked only for .jpg; v7c writes .png): fixed. The pictures at 0-400: Leadling and Leaflet clean
     from 100, Stonma and Blazterra more icon-like over time, Octopearl loses its pink by 300-400, Autuman's cape gets
     noisy at 400.
   - **Box / no box / fill the cell, and direction** (`v6cfg\icon_tmpl_test.py`, final checkpoint, 12 mons x seeds 1-4,

@@ -194,7 +194,7 @@ python scripts/sprites.py make waffy --front front.png --back back.png
 ### What helps
 
 - Clear concept art: a front view, and if possible a back view and an action pose (like the
-  character sheets for Leafing and Torchbat). Pictures with a lot of text work, but the creature
+  character sheets for Leaflet and Torchbat). Pictures with a lot of text work, but the creature
   should be big in them.
 - A short look on the Pokemon's page (colours and the 2-3 things that must be there).
 - A `signature` for detailed creatures (in `data/sprite_prompts.yaml` under the Pokemon): the

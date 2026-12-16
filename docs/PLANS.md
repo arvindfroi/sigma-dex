@@ -258,7 +258,7 @@ earlier conflicts: Fairy type, hidden abilities, the physical/special split and 
     [Replacing the whole dex: where real Pokémon still show](GAME_TECH.md#replacing-the-whole-dex-where-real-pokémon-still-show). Still open: which slots they take (pure, mixed or
     post-Champion dex).
 15. **Region name** - goes in `data/config.yaml`.
-16. **Leafing's values are a draft** made for the proof of concept. Review them.
+16. **Leaflet's values are a draft** made for the proof of concept. Review them.
 
 ---
 

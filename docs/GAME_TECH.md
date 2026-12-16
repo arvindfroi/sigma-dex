@@ -82,7 +82,7 @@ Swablu 69, Magikarp 69, Eevee 63, Totodile 58, Lapras 57, Clefairy 55, Manaphy 5
   so the battle or gift becomes our mon by itself.
 - **MUST FIX before the export (Arvind, 2026-10-18): menu icons and their palettes.** In the game every icon uses
   one of three shared 16-colour palettes (the same for all Pokémon); the studio's icons keep their own colours, so at
-  export each icon is mapped to the nearest colours of one palette, and a wrong palette looks bad (Leafing on Pikachu's
+  export each icon is mapped to the nearest colours of one palette, and a wrong palette looks bad (Leaflet on Pikachu's
   yellow palette came out olive and muddy in the 17 Oct test). The export must choose the best of the three palettes
   per mon (the one that keeps its colours closest), map the icon to it with care (keep the outline and shading), and
   write the choice into the palette table. Found on 17 Oct (`~/sigma-origin/lw/build_lw.py`): Origin reads
@@ -556,14 +556,14 @@ into `export/expansion/`, and `scripts/apply_to_expansion.py` puts it into the g
 
 ### Proof of concept (2026-10-02)
 
-**On pokeemerald-expansion (the real base):** expansion 1.17.1 was built on macOS. Leafing
+**On pokeemerald-expansion (the real base):** expansion 1.17.1 was built on macOS. Leaflet
 (draft values) was exported and added as a **new** species, next to the existing ones.
 The game compiled, and its automated test system confirmed both generated checks:
 
-- "Leafing has the data from its species file" - stats, type, ability, first move and name
+- "Leaflet has the data from its species file" - stats, type, ability, first move and name
   in the running game match the species file.
-- "Leafing can use its first move in battle" - a real battle against a Wobbuffet in which
-  Leafing uses Tackle.
+- "Leaflet can use its first move in battle" - a real battle against a Wobbuffet in which
+  Leaflet uses Tackle.
 
 Sprites and cry are the game's question-mark placeholders until we have art.
 
@@ -572,7 +572,7 @@ a move that is pure data (Sigma Strike) and an ability that needs new code (Sigm
 All four of their tests passed. They live in [`game/examples/`](../game/examples) as a
 reference for the real ones; [`game/README.md`](../game/README.md) describes the routine.
 
-**Earlier, on plain Emerald:** the same Leafing was put into `fuddlesworth/pokeemerald-native`
+**Earlier, on plain Emerald:** the same Leaflet was put into `fuddlesworth/pokeemerald-native`
 (the native macOS port) in Treecko's slot and played through the first battle. That showed
 the native port works on this machine, which matters if we port expansion to it later.
 

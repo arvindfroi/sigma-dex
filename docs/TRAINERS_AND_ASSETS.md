@@ -214,7 +214,7 @@ Whether Origin's trainer NCGR uses the same linear 4bpp layout as its Pokemon NC
 1. (1 h, no GPU) Extract the 129 first frames and measure fill, size box and bottom gap per class; open Origin's `a/0/5/8` member 0-4 and decode one (proves the format).
 2. (2 h) Build the caption list (describer on the sprite, hand-corrected) and a held-out split of 12 classes.
 3. (3 h Legion) Style LoRA A, picking by sheets sent to Arvind; in parallel decide with Arvind whether DP/Pt trainer dumps may be added to the data.
-4. Replace one class in a test ROM with a placeholder trainer (like the Leafing/Waffy test) and look at it in the emulator.
+4. Replace one class in a test ROM with a placeholder trainer (like the Leaflet/Waffy test) and look at it in the emulator.
 5. Only then the overworld LoRA and any new-class work.
 
 ---
@@ -249,7 +249,7 @@ Counts are from the repo checkout (branch detached on `origin/main`): **150 spec
 | Evolutions | table in Origin | none written yet | `evolutions` 55 of 150 | not tested; evolution lines without a method (docs/PLANS.md ("Open questions for the Council") 10) |
 | New moves and abilities | ids 468+ / 311+ via an overlay-14 patch | `scripts/origin_custom` (Weather Switch PoC works) | 1 proof of concept | each custom ability or move needs code (new ids, not reused ids) |
 | Forms of our own | extra sprites or species entries | docs/DEX_DATA.md ("Field guide") `forms` | 1 species has `forms` | how Origin stores forms is **not checked** |
-| **Automatic export** | writes everything above into a patch | **`scripts/export_origin.py` does not exist** | the one-off `~/sigma-origin/lw/build_lw.py` (132 lines, outside the repo) did Leafing (slot 25) and Waffy (slot 7) end to end | the repo has no exporter; all of the above is wired by hand for 2 mons |
+| **Automatic export** | writes everything above into a patch | **`scripts/export_origin.py` does not exist** | the one-off `~/sigma-origin/lw/build_lw.py` (132 lines, outside the repo) did Leaflet (slot 25) and Waffy (slot 7) end to end | the repo has no exporter; all of the above is wired by hand for 2 mons |
 
 ### 2.2 In general (not per creature)
 
@@ -274,8 +274,8 @@ The first three are not art, but they decide whether a mon is playable at all.
 |---|---|---|
 | 1 | **No exporter in the repo; game data for most mons incomplete** (learnset 39/150, catch rate / exp / growth / gender 1/150, 8 placeholder names) | A mon with the old slot's data plays like the old mon and has no moves of its own. The proof exists for 2 mons only |
 | 2 | **Sprites for the other 79 mons** (front, back, icon, follower; 70 have art) | No sprites, no mon. The pipeline exists and works; it is queue time and picking |
-| 3 | **Battle animation entry and second front frame** | Every battle shows it. A mon now moves like the species it replaced (Waffy like Squirtle, Leafing like Pikachu) and its two frames are identical |
-| 4 | **Cry** | Heard every battle and in the dex. The old cry plays (a Pikachu cry on Leafing). No tool, no plan chosen |
+| 3 | **Battle animation entry and second front frame** | Every battle shows it. A mon now moves like the species it replaced (Waffy like Squirtle, Leaflet like Pikachu) and its two frames are identical |
+| 4 | **Cry** | Heard every battle and in the dex. The old cry plays (a Pikachu cry on Leaflet). No tool, no plan chosen |
 | 5 | **Icon palette index per mon** | The icon draws in the wrong colours if the slot's old palette is kept. Table found, not automated |
 | 6 | Shiny palette | Only wrong when shiny; Arvind postponed it |
 | 7 | Dex height/weight, body shape/colour, footprint | Cosmetic; locations unknown (height/weight, shape) or not exported (footprint) |
@@ -317,12 +317,12 @@ in the ROM's arm9/overlays, not in a data file in `~/sigma-hgengine`.
 **How hg-engine gives new species an animation (verified in the wiki):** "New mons are prefilled with Bulbasaur's data as placeholder", and you
 copy the animation ids and frame list from an existing species whose motion you like. Nothing generates animations.
 
-### 3.2 What happened for Leafing and Waffy (verified)
+### 3.2 What happened for Leaflet and Waffy (verified)
 
 `~/sigma-origin/lw/build_lw.py` replaces the front/back NCGR and palette members, the height table, followers, icons, dex text, names and learnsets.
 It **does not touch `a/1/8/0`** (grep: no match for `a/1/8`). So in the in-game test:
 
-- Leafing (slot 25) kept Pikachu's entry (front id 0, frames start (1, 6 ticks); back id 105) and Waffy (slot 7) kept Squirtle's (front id 6, delay 8,
+- Leaflet (slot 25) kept Pikachu's entry (front id 0, frames start (1, 6 ticks); back id 105) and Waffy (slot 7) kept Squirtle's (front id 6, delay 8,
   frames (1, 3 ticks), (0, 3 ticks); back id 6). Their two sprite frames were identical copies, so the visible motion is only the shifts and the
   motion type of the old species.
 - The project docs record screenshots and that "all working", but **no note says whether the battle motion was looked at or judged**. Treat it as unchecked.

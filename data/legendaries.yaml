@@ -9,7 +9,7 @@ mythical: [sandrema]
 # Groups that belong together (they get matching numbers).
 trios:
   - [rockedeer, moosus, felk]
-  - [sabertann, gravriel]          # the pirate trio; the third is not made yet
+  - [sabertann, gravriel]          # the two mascots: Sabertann = Ho-Oh's role (Glory), Gravriel = Lugia's (Grave)
   - [thooji, goatjo, sukunomon]    # the lake trio (Uxie, Mesprit, Azelf roles; Arvind 7 Dec 2026)
 
 # Not decided yet: treated as ordinary Pokemon until they are moved to legendary or mythical above.

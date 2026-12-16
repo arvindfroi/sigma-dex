@@ -612,7 +612,7 @@ Type in a cell; every 15 minutes the dex picks it up, checks it and updates the 
 | `Type 1`, `Type 2` | `Grass`, `Steel` |
 | `Ability 1`, `Ability 2`, `Hidden ability` | `Overgrow` |
 | `HP` ... `Speed` | Base stats, 1-255 |
-| `Evolves from`, `Evo condition` | On the **evolved** Pokemon's row: `Leafing` and `Lv 16`. Other conditions: `Thunder Stone`, `Trade`, `Trade holding Metal Coat`, `Friendship`, `Friendship (night)`, `Other: explain it here` |
+| `Evolves from`, `Evo condition` | On the **evolved** Pokemon's row: `Leaflet` and `Lv 16`. Other conditions: `Thunder Stone`, `Trade`, `Trade holding Metal Coat`, `Friendship`, `Friendship (night)`, `Other: explain it here` |
 | `Height (m)`, `Weight (kg)` | `0.5`, `5.8` (a comma works too) |
 | `EV yield` | `1 attack` or `1 attack, 1 speed` |
 | `Gender (% male)` | `87.5`, `50`, `0`, ... or `genderless` |
@@ -1271,8 +1271,8 @@ These have a name in the picture that matches no Pokemon in the dex. Add them on
 ### The two older channels
 
 The very first designs were posted on 2026-05-01 in #kanteradet and #pokemon-goons, before the
-dex channel existed. Found there on 2026-10-03 and attached: the three starters (Leafing,
-Torchbat, Waffy) with the Leafing line, Warrallier, Blazterra, Cryoblade, Giga-Circuit, Insectoid,
+dex channel existed. Found there on 2026-10-03 and attached: the three starters (Leaflet,
+Torchbat, Waffy) with the Leaflet line, Warrallier, Blazterra, Cryoblade, Giga-Circuit, Insectoid,
 plus sketches of Ampeel and Darkgonark. Cryoblade and Insectoid got their card data.
 
 Designs from those channels that are not in the dex: Zarevok, Slobbleaf, Bratgore, Scorcoal /
@@ -1291,7 +1291,7 @@ and with what was posted right before and after.
 - 178 pictures examined; 54 more pictures or cut-outs attached (captions say "probably" when
   the link rests on resemblance, not on a written name).
 - Pictures with several creatures were cut up, so each Pokemon gets its own clean picture - for
-  example the ghost trio (Ciggiti, Parahaunt, Chuchar), Hippore / Docuphant / Razox, the Leafing
+  example the ghost trio (Ciggiti, Parahaunt, Chuchar), Hippore / Docuphant / Razox, the Leaflet
   line, Tinky / Motinky / Gortiki, Stonma / Sigmauler. The cut-out boxes were estimated by eye.
 - First art for: Saucerl, Octopearl, Balleisk (all "probably").
 - Too uncertain to attach (low confidence): a larger ring creature that may be Abyssys, a pink
