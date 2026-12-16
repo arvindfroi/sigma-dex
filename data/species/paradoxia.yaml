@@ -21,7 +21,7 @@ body_color:              # red blue yellow green black brown purple gray white p
 # --- Battle data ---
 abilities:
   primary: Imposter
-  secondary:             # optional
+  secondary: Huge Power  # optional
   hidden:                # optional
 
 base_stats:              # each 1-255
@@ -83,12 +83,15 @@ learnset:
     - {level: 24, move: Flash Cannon}
     - {level: 25, move: Recover}
     - {level: 29, move: Role Play}
+    - {level: 32, move: Psycho Boost}
     - {level: 34, move: Light Screen}
     - {level: 34, move: Reflect}
     - {level: 35, move: Power Swap}
     - {level: 40, move: Calm Mind}
     - {level: 40, move: Psychic}
     - {level: 50, move: Future Sight}
+    - {level: 55, move: Psycho Boost}
+    - {level: 60, move: Trick Room}
   # e.g. [Cut, Solar Beam] - only the game's TMs and HMs
   tm_hm: [Calm Mind, Toxic, Hidden Power, Sunny Day, Hyper Beam, Light Screen, Protect,
           Rain Dance, Safeguard, Frustration, Return, Psychic, Shadow Ball, Double Team,

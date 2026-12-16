@@ -39863,7 +39863,7 @@
       "body_color": null,
       "abilities": {
         "primary": "Imposter",
-        "secondary": null,
+        "secondary": "Huge Power",
         "hidden": null
       },
       "base_stats": {
@@ -39950,6 +39950,10 @@
             "move": "Role Play"
           },
           {
+            "level": 32,
+            "move": "Psycho Boost"
+          },
+          {
             "level": 34,
             "move": "Light Screen"
           },
@@ -39972,6 +39976,14 @@
           {
             "level": 50,
             "move": "Future Sight"
+          },
+          {
+            "level": 55,
+            "move": "Psycho Boost"
+          },
+          {
+            "level": 60,
+            "move": "Trick Room"
           }
         ],
         "tm_hm": [
