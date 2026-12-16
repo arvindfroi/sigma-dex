@@ -303,7 +303,7 @@ moves:
   accuracy: 100
   pp: 5
   target: everyone else
-  effect: Badly poisons targets. User faints
+  effect: Badly poisons targets. User faints hitts all targets on the field
   similar_to: Explosion
   designer: Emil
 - id: poison-hug
