@@ -15195,8 +15195,8 @@
       "evolutions": [
         {
           "into": "united",
-          "method": "other",
-          "note": "Link found from the group's cards, art and names on 8 Nov 2026; how it evolves is not decided yet."
+          "method": "level",
+          "level": 33
         }
       ],
       "forms": [],
