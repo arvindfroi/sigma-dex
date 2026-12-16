@@ -28,6 +28,9 @@ abilities:
   effect: This ability activates 3 turn after the pokemon has been on the field continuously. When conditions
     are met they get +2 priority on all moves
   designer: Arvind
+- id: broken-swivel
+  name: Broken Swivel
+  effect: makes a pokemon unable to target any pokemon but the one right infront of it
 - id: catch-master
   name: Catch Master
   description: Weakens wild Pokémon's resistance to Poké Balls
