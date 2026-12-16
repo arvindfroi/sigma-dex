@@ -3320,7 +3320,7 @@ TEST("Sigma dex: Paradoxia has the data from its species file")
     EXPECT_EQ(info->baseSpDefense, 100);
     EXPECT_EQ(info->types[0], TYPE_PSYCHIC);
     EXPECT_EQ(info->types[1], TYPE_STEEL);
-    EXPECT_EQ(info->abilities[0], ABILITY_BAD_DREAMS);
+    EXPECT_EQ(info->abilities[0], ABILITY_IMPOSTER);
     EXPECT_EQ(info->levelUpLearnset[0].move, MOVE_DARK_VOID);
     EXPECT_EQ(GetSpeciesName(SPECIES_PARADOXIA)[0], CHAR_P);
 }

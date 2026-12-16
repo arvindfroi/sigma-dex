@@ -13300,13 +13300,6 @@
     "editor": "Ludvig"
   },
   {
-    "id": 7913,
-    "species": "paradoxia",
-    "file": "assets/concept-art/paradoxia/7913.png",
-    "caption": "[ds-back] sprite #1435",
-    "editor": "Ivar"
-  },
-  {
     "id": 7919,
     "species": "paradoxia",
     "file": "assets/concept-art/paradoxia/7919.png",
@@ -13318,13 +13311,6 @@
     "species": "paradoxia",
     "file": "assets/concept-art/paradoxia/7920.png",
     "caption": "[ds-front2] sprite #1436",
-    "editor": "Arvind"
-  },
-  {
-    "id": 7921,
-    "species": "paradoxia",
-    "file": "assets/concept-art/paradoxia/7921.png",
-    "caption": "[ds-back2] sprite #1436",
     "editor": "Arvind"
   },
   {
@@ -13522,5 +13508,19 @@
     "file": "assets/concept-art/mossodon/8072.png",
     "caption": "[ds-back2] sprite #1464",
     "editor": "Emil Venge-Kvamme"
+  },
+  {
+    "id": 8074,
+    "species": "paradoxia",
+    "file": "assets/concept-art/paradoxia/8074.png",
+    "caption": "[ds-back] sprite #1465",
+    "editor": "Ivar"
+  },
+  {
+    "id": 8078,
+    "species": "paradoxia",
+    "file": "assets/concept-art/paradoxia/8078.png",
+    "caption": "[ds-back2] sprite #1465",
+    "editor": "Ivar"
   }
 ]
