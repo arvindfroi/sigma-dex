@@ -39863,8 +39863,8 @@
       "body_color": null,
       "abilities": {
         "primary": "Imposter",
-        "secondary": "Huge Power",
-        "hidden": null
+        "secondary": null,
+        "hidden": "Huge Power"
       },
       "base_stats": {
         "hp": 67,

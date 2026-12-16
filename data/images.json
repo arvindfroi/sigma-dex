@@ -13510,17 +13510,17 @@
     "editor": "Emil Venge-Kvamme"
   },
   {
-    "id": 8074,
+    "id": 8084,
     "species": "paradoxia",
-    "file": "assets/concept-art/paradoxia/8074.png",
-    "caption": "[ds-back] sprite #1465",
+    "file": "assets/concept-art/paradoxia/8084.png",
+    "caption": "[ds-back2] sprite #1467",
     "editor": "Ivar"
   },
   {
-    "id": 8078,
+    "id": 8086,
     "species": "paradoxia",
-    "file": "assets/concept-art/paradoxia/8078.png",
-    "caption": "[ds-back2] sprite #1465",
+    "file": "assets/concept-art/paradoxia/8086.png",
+    "caption": "[ds-back] sprite #1467",
     "editor": "Ivar"
   }
 ]

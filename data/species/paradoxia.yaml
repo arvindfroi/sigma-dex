@@ -21,8 +21,8 @@ body_color:              # red blue yellow green black brown purple gray white p
 # --- Battle data ---
 abilities:
   primary: Imposter
-  secondary: Huge Power  # optional
-  hidden:                # optional
+  secondary:             # optional
+  hidden: Huge Power     # optional
 
 base_stats:              # each 1-255
   hp: 67
