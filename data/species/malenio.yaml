@@ -81,6 +81,7 @@ learnset:
     - {level: 18, move: Incinerate}
     - {level: 18, move: Stomp}
     - {level: 24, move: Lava Plume}
+    - {level: 27, move: X-Scissor}
     - {level: 30, move: Lunge}
     - {level: 35, move: Bug Buzz}
     - {level: 36, move: Iron Defense}
@@ -93,6 +94,8 @@ learnset:
     - {level: 66, move: Inferno}
     - {level: 72, move: Hyper Beam}
     - {level: 84, move: Overheat}
+    - {level: 87, move: Fury Cutter}
+    - {level: 92, move: Magnet Bomb}
   # e.g. [Cut, Solar Beam] - only the game's TMs and HMs
   tm_hm: [Toxic, Hidden Power, Sunny Day, Taunt, Hyper Beam, Light Screen, Protect,
           Rain Dance, Frustration, Solar Beam, Earthquake, Return, Dig, Double Team,
