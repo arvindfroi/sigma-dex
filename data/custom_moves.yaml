@@ -417,7 +417,6 @@ moves:
 
 
     removes weather effects (primordial sea, desolate land, delta stream, wither storm cannot be removed)'
-  notes: so the turn it is used and the next one
 - id: sun-kissed-technique
   name: Sun kissed technique
   type: Grass
