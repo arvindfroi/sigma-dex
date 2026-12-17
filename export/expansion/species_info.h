@@ -7480,8 +7480,8 @@
         .cryId = CRY_NONE,
         .natDexNum = NATIONAL_DEX_RAZERSHELL,
         .categoryName = _("Unknown"),
-        .height = 13,
-        .weight = 497,
+        .height = 200,
+        .weight = 20070,
         .description = COMPOUND_STRING(
             "This Pokemon has no Pokedex entry yet."),
         .pokemonScale = 256,

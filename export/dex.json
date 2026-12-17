@@ -49102,8 +49102,8 @@
       ],
       "category": null,
       "description": null,
-      "height_m": 1.3,
-      "weight_kg": 49.7,
+      "height_m": 20,
+      "weight_kg": 2007,
       "body_color": "red",
       "abilities": {
         "primary": "Hyper Cutter",
@@ -49287,7 +49287,7 @@
         "filled_by_claude": [],
         "body_shape": "an insect body with a hard shell",
         "movement": "It crawls along the ground on its many legs.",
-        "look": "big hermit crab with a round big shell with his claws out"
+        "look": "big crab with a round big shell with his claws out"
       },
       "assets": {
         "concept_art": "assets/concept-art/razershell/7725.webp",
