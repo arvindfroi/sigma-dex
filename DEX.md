@@ -201,7 +201,7 @@ What is still missing for each one: [TODO.md](TODO.md)
 | 190 | [Mossodon](data/species/mossodon.yaml) | Grass / Dragon | Root Runner, Quick Feet, Regenerator (H) | 500 |  | 69% |
 | 191 | [Vecrot](data/species/vecrot.yaml) | Grass / Ghost |  |  |  | 14% |
 | 192 | [Beareter](data/species/beareter.yaml) | Bug / Rock | Sniper, omnitolerance, Stakeout (H) | 444 |  | 66% |
-| 193 | [Basilikan](data/species/basilikan.yaml) | Water |  |  |  | 34% |
+| 193 | [Basilikan](data/species/basilikan.yaml) | Water |  |  |  | 38% |
 | 194 | *open slot* | | | | | |
 | 195 | *open slot* | | | | | |
 | 196 | *open slot* | | | | | |

@@ -3,39 +3,42 @@
  "seed": 0,
  "layers": [
   {
-   "dex": 374,
-   "semi": 2.0,
-   "gain": 0.45,
+   "dex": 292,
+   "semi": 4.0,
+   "gain": 0.5,
    "at": 0.0,
    "rev": false
   },
   {
-   "dex": 267,
-   "semi": -0.5,
-   "gain": 0.5,
-   "at": 0.07,
+   "dex": 300,
+   "semi": -8.0,
+   "gain": 0.75,
+   "at": 0.0,
    "rev": false
   },
   {
-   "dex": 395,
-   "semi": 2.0,
-   "gain": 0.5,
+   "dex": 155,
+   "semi": -8.5,
+   "gain": 0.6,
    "at": 0.0,
    "rev": false
   }
  ],
- "stretch": 1.0,
- "sweep": 0.0,
- "tone": 0.0,
- "drive": 0.0,
+ "stretch": 1.3,
+ "sweep": 2.5,
+ "tone": -0.1,
+ "drive": 0.15,
  "len": 1.6,
  "vib": null,
  "ring": null,
- "echo": null,
+ "echo": {
+  "ms": 100.0,
+  "gain": 0.2
+ },
  "reasons": [
   "Designed by hand",
-  "Changed by hand: the voices"
+  "Changed by hand: length 1.3, glide 2.5, brightness -0.1, echo 0.2, rough 0.15"
  ],
  "by": "Noora",
- "at": "2026-12-14T21:10:07.050Z"
+ "at": "2026-12-17T20:22:38.141Z"
 }

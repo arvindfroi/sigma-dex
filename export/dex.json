@@ -49939,7 +49939,7 @@
         "name_origin": "Name comes from the water gliding lizard \"Basilisk.\"",
         "notes": null,
         "wishes": "A quick Pokemon who walks on two legs.",
-        "claude_fill": false,
+        "claude_fill": true,
         "filled_by_claude": [],
         "body_shape": "an upright body on two legs with a tail",
         "movement": "It walks upright on two legs.",
@@ -49952,7 +49952,7 @@
         "back_sprite": null,
         "icon": null,
         "footprint": null,
-        "shiny_palette": null,
+        "shiny_palette": "assets/shiny/basilikan.json",
         "cry": "assets/cries/basilikan.json"
       },
       "engine": {

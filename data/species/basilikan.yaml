@@ -78,7 +78,7 @@ design:
   name_origin: "Name comes from the water gliding lizard \"Basilisk.\""
   notes:
   wishes: A quick Pokemon who walks on two legs.
-  claude_fill: false     # true = Claude may fill in what is missing
+  claude_fill: true      # true = Claude may fill in what is missing
   filled_by_claude: []   # fields Claude filled in (people can change them)
   body_shape: an upright body on two legs with a tail
   movement: It walks upright on two legs.
@@ -92,7 +92,7 @@ assets:
   back_sprite:           # back.png       64x64, same 16 colors as the front
   icon:                  # icon.png       32x64, two frames stacked
   footprint:             # footprint.png  16x16, black and white
-  shiny_palette:         # shiny.pal      the 16 colors of the shiny version
+  shiny_palette: "assets/shiny/basilikan.json"
   cry: "assets/cries/basilikan.json" # sound file
 
 # --- Game engine details (only matter once sprites exist, see docs/GAME_TECH.md#the-game-we-build-on) ---
