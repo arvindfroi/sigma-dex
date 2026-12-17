@@ -49901,17 +49901,17 @@
       "weight_kg": null,
       "body_color": null,
       "abilities": {
-        "primary": null,
+        "primary": "Desolate Land",
         "secondary": null,
         "hidden": null
       },
       "base_stats": {
-        "hp": null,
-        "attack": null,
-        "defense": null,
-        "sp_attack": null,
-        "sp_defense": null,
-        "speed": null
+        "hp": 150,
+        "attack": 110,
+        "defense": 110,
+        "sp_attack": 130,
+        "sp_defense": 130,
+        "speed": 50
       },
       "ev_yield": null,
       "catch_rate": null,
