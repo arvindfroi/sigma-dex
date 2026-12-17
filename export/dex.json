@@ -50024,8 +50024,8 @@
         "claude_fill": false,
         "filled_by_claude": [],
         "body_shape": null,
-        "movement": null,
-        "look": null
+        "movement": "Spreads wings",
+        "look": "Opens beak and spreads wings"
       },
       "assets": {
         "concept_art": "assets/concept-art/dumpap/8122.png",
