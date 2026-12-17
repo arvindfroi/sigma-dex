@@ -47856,7 +47856,8 @@
             "sp_defense": 95,
             "speed": 42
           },
-          "look": "The Ghost Turtle Pokemon It wanders through old swamps on its strong legs. A poisonous purple mist seeps from its shell and makes plants wither where it walks."
+          "look": "The Ghost Turtle Pokemon It wanders through old swamps on its strong legs. A poisonous purple mist seeps from its shell and makes plants wither where it walks.",
+          "sid": "ghurtle-form-ghurtoise"
         }
       ],
       "learnset": {
@@ -48181,7 +48182,8 @@
             "sp_defense": 136,
             "speed": 42
           },
-          "look": "The back half of this sea turtle's shell has turned\ninto a poisonous, floating gas. It drifts\nslowly through the sea and poisons fish\nthat swim too close."
+          "look": "The back half of this sea turtle's shell has turned\ninto a poisonous, floating gas. It drifts\nslowly through the sea and poisons fish\nthat swim too close.",
+          "sid": "ghortoise-form-ghurtle"
         }
       ],
       "learnset": {

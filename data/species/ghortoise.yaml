@@ -63,6 +63,7 @@ forms:
     abilities: {secondary: Anger Shell, hidden: Dry Skin}
     base_stats: {hp: 67, attack: 45, defense: 95, sp_attack: 95, sp_defense: 136, speed: 42}
     look: "The back half of this sea turtle's shell has turned\ninto a poisonous, floating gas. It drifts\nslowly through the sea and poisons fish\nthat swim too close."
+    sid: ghortoise-form-ghurtle
 
 # --- Moves ---
 learnset:
