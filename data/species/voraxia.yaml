@@ -33,15 +33,15 @@ base_stats:              # each 1-255
   speed: 100
 
 ev_yield: {hp: 3}        # EVs given when defeated, 1-3 points total, e.g. {speed: 1}
-catch_rate:              # 3 (legendary) to 255 (very easy)
-base_exp:                # exp yield when defeated, e.g. 64
-growth_rate:             # erratic fast medium_fast medium_slow slow fluctuating
-base_friendship:         # 70 is the standard value
+catch_rate: 3            # 3 (legendary) to 255 (very easy)
+base_exp: 270            # exp yield when defeated, e.g. 64
+growth_rate: slow        # erratic fast medium_fast medium_slow slow fluctuating
+base_friendship: 35      # 70 is the standard value
 
 # --- Breeding ---
-gender:                  # percent male: 0, 12.5, 25, 50, 75, 87.5, 100 - or genderless
-egg_groups: []           # 1 or 2, e.g. [field, grass]
-egg_cycles:              # hatch time, 20 is typical
+gender: genderless       # percent male: 0, 12.5, 25, 50, 75, 87.5, 100 - or genderless
+egg_groups: [undiscovered] # 1 or 2, e.g. [field, grass]
+egg_cycles: 120          # hatch time, 20 is typical
 
 held_items:              # items wild ones can hold (optional)
   common:
@@ -114,16 +114,16 @@ design:
   filled_by_claude: [category, description, look, body shape, movement, body color,
                      footprint, level-up moves, "TM/HM moves", tutor moves]
   claude_sure:             # how sure Claude is about each field it filled in, 0-100 (docs/DEX_DATA.md#letting-claude-fill-in-a-pokemon)
-    category: 60
-    description: 60
     look: 80
-    body shape: 80
+    category: 60
     movement: 80
-    body color: 55
     footprint: 60
-    level-up moves: 57
+    body color: 55
+    body shape: 80
     "TM/HM moves": 62
+    description: 60
     tutor moves: 52
+    level-up moves: 57
   body_shape: a body with one pair of wings
   movement: It floats in the air. # e.g. It walks on four legs. / It floats in the air.
   look: "It is a huge, slender dragon with a black body and long golden spikes and horns on its head, shoulders and limbs. It has two giant lavender wings with golden frames, a glowing red star-shaped core on its chest, red eyes and a long tail of black, red and golden spikes."

@@ -32,16 +32,16 @@ base_stats:              # each 1-255
   sp_defense: 50
   speed: 105
 
-ev_yield:                # EVs given when defeated, 1-3 points total, e.g. {speed: 1}
-catch_rate:              # 3 (legendary) to 255 (very easy)
-base_exp:                # exp yield when defeated, e.g. 64
-growth_rate:             # erratic fast medium_fast medium_slow slow fluctuating
-base_friendship:         # 70 is the standard value
+ev_yield: {hp: 2, attack: 1} # EVs given when defeated, 1-3 points total, e.g. {speed: 1}
+catch_rate: 3            # 3 (legendary) to 255 (very easy)
+base_exp: 261            # exp yield when defeated, e.g. 64
+growth_rate: slow        # erratic fast medium_fast medium_slow slow fluctuating
+base_friendship: 0       # 70 is the standard value
 
 # --- Breeding ---
-gender:                  # percent male: 0, 12.5, 25, 50, 75, 87.5, 100 - or genderless
-egg_groups: []           # 1 or 2, e.g. [field, grass]
-egg_cycles:              # hatch time, 20 is typical
+gender: genderless       # percent male: 0, 12.5, 25, 50, 75, 87.5, 100 - or genderless
+egg_groups: [undiscovered] # 1 or 2, e.g. [field, grass]
+egg_cycles: 120          # hatch time, 20 is typical
 
 held_items:              # items wild ones can hold (optional)
   common:
@@ -95,10 +95,10 @@ design:
   claude_sure:             # how sure Claude is about each field it filled in, 0-100 (docs/DEX_DATA.md#letting-claude-fill-in-a-pokemon)
     height: 50
     weight: 50
-    category: 70
-    description: 70
     concept: 75
+    category: 70
     footprint: 60
+    description: 70
   body_shape: an upright body on two legs without a tail
   movement: It walks upright on two legs.
   look: a gladiator with sword and shield. snake hair

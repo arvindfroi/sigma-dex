@@ -39858,9 +39858,9 @@
       ],
       "category": "Dream",
       "description": "It controls both bad dreams and good\nones. Anyone it chooses can be put into\nan eternal slumber.\n",
-      "height_m": null,
-      "weight_kg": null,
-      "body_color": null,
+      "height_m": 1.3,
+      "weight_kg": 16,
+      "body_color": "purple",
       "abilities": {
         "primary": "Imposter",
         "secondary": null,
@@ -39878,13 +39878,15 @@
         "sp_attack": 2,
         "speed": 1
       },
-      "catch_rate": null,
-      "base_exp": null,
-      "growth_rate": null,
-      "base_friendship": null,
-      "gender": null,
-      "egg_groups": [],
-      "egg_cycles": null,
+      "catch_rate": 45,
+      "base_exp": 182,
+      "growth_rate": "medium_fast",
+      "base_friendship": 70,
+      "gender": 50,
+      "egg_groups": [
+        "amorphous"
+      ],
+      "egg_cycles": 20,
       "held_items": {
         "common": null,
         "rare": null
@@ -40053,10 +40055,10 @@
           "egg moves"
         ],
         "claude_sure": {
-          "level-up moves": 58,
+          "egg moves": 53,
           "TM/HM moves": 63,
           "tutor moves": 53,
-          "egg moves": 53
+          "level-up moves": 58
         },
         "body_shape": "a serpentine body",
         "movement": "It floats in the air.",
@@ -45290,13 +45292,15 @@
       "ev_yield": {
         "attack": 1
       },
-      "catch_rate": null,
-      "base_exp": null,
-      "growth_rate": null,
-      "base_friendship": null,
-      "gender": null,
-      "egg_groups": [],
-      "egg_cycles": null,
+      "catch_rate": 190,
+      "base_exp": 68,
+      "growth_rate": "medium_fast",
+      "base_friendship": 70,
+      "gender": 100,
+      "egg_groups": [
+        "human_like"
+      ],
+      "egg_cycles": 20,
       "held_items": {
         "common": null,
         "rare": null
@@ -45441,17 +45445,17 @@
           "egg moves"
         ],
         "claude_sure": {
-          "category": 60,
-          "description": 60,
           "look": 80,
-          "body color": 80,
-          "footprint": 60,
           "height": 65,
           "weight": 65,
-          "level-up moves": 58,
+          "category": 60,
+          "egg moves": 53,
+          "footprint": 60,
+          "body color": 80,
           "TM/HM moves": 63,
+          "description": 60,
           "tutor moves": 53,
-          "egg moves": 53
+          "level-up moves": 58
         },
         "body_shape": "an upright body on two legs with a tail",
         "movement": "It walks upright on two legs.",
@@ -45511,14 +45515,14 @@
         "attack": 2
       },
       "catch_rate": 55,
-      "base_exp": null,
+      "base_exp": 172,
       "growth_rate": "medium_fast",
-      "base_friendship": null,
+      "base_friendship": 70,
       "gender": 100,
       "egg_groups": [
         "human_like"
       ],
-      "egg_cycles": null,
+      "egg_cycles": 20,
       "held_items": {
         "common": null,
         "rare": null
@@ -45617,9 +45621,9 @@
           "footprint"
         ],
         "claude_sure": {
-          "description": 70,
+          "footprint": 60,
           "body color": 90,
-          "footprint": 60
+          "description": 70
         },
         "body_shape": "a quadruped body",
         "movement": "It walks on four legs.",
@@ -46001,14 +46005,18 @@
         "sp_defense": 55,
         "speed": 40
       },
-      "ev_yield": null,
-      "catch_rate": null,
-      "base_exp": null,
-      "growth_rate": null,
-      "base_friendship": null,
-      "gender": null,
-      "egg_groups": [],
-      "egg_cycles": null,
+      "ev_yield": {
+        "sp_attack": 1
+      },
+      "catch_rate": 255,
+      "base_exp": 57,
+      "growth_rate": "slow",
+      "base_friendship": 70,
+      "gender": 50,
+      "egg_groups": [
+        "mineral"
+      ],
+      "egg_cycles": 20,
       "held_items": {
         "common": null,
         "rare": null
@@ -46142,17 +46150,17 @@
           "egg moves"
         ],
         "claude_sure": {
-          "category": 60,
-          "description": 60,
-          "concept": 60,
-          "body color": 35,
-          "footprint": 60,
           "height": 65,
           "weight": 65,
-          "level-up moves": 80,
+          "concept": 60,
+          "category": 60,
+          "egg moves": 75,
+          "footprint": 60,
+          "body color": 35,
           "TM/HM moves": 85,
+          "description": 60,
           "tutor moves": 75,
-          "egg moves": 75
+          "level-up moves": 80
         },
         "body_shape": "a head and a base",
         "movement": "It walks upright on two legs.",
@@ -46207,14 +46215,19 @@
         "sp_defense": 72,
         "speed": 44
       },
-      "ev_yield": null,
-      "catch_rate": null,
-      "base_exp": null,
-      "growth_rate": null,
-      "base_friendship": null,
-      "gender": null,
-      "egg_groups": [],
-      "egg_cycles": null,
+      "ev_yield": {
+        "sp_attack": 1,
+        "sp_defense": 1
+      },
+      "catch_rate": 120,
+      "base_exp": 122,
+      "growth_rate": "slow",
+      "base_friendship": 70,
+      "gender": 50,
+      "egg_groups": [
+        "mineral"
+      ],
+      "egg_cycles": 20,
       "held_items": {
         "common": null,
         "rare": null
@@ -46351,18 +46364,18 @@
           "tutor moves"
         ],
         "claude_sure": {
-          "category": 60,
-          "description": 60,
-          "body shape": 80,
-          "movement": 80,
-          "concept": 60,
-          "body color": 35,
-          "footprint": 60,
           "height": 65,
           "weight": 65,
-          "level-up moves": 80,
+          "concept": 60,
+          "category": 60,
+          "movement": 80,
+          "footprint": 60,
+          "body color": 35,
+          "body shape": 80,
           "TM/HM moves": 85,
-          "tutor moves": 75
+          "description": 60,
+          "tutor moves": 75,
+          "level-up moves": 80
         },
         "body_shape": "a head and a base",
         "movement": "It slithers along the ground.",
@@ -46422,13 +46435,15 @@
         "sp_attack": 1,
         "speed": 2
       },
-      "catch_rate": null,
-      "base_exp": null,
-      "growth_rate": null,
-      "base_friendship": null,
-      "gender": null,
-      "egg_groups": [],
-      "egg_cycles": null,
+      "catch_rate": 45,
+      "base_exp": 261,
+      "growth_rate": "slow",
+      "base_friendship": 70,
+      "gender": 50,
+      "egg_groups": [
+        "mineral"
+      ],
+      "egg_cycles": 20,
       "held_items": {
         "common": null,
         "rare": null
@@ -46643,15 +46658,15 @@
           "tutor moves"
         ],
         "claude_sure": {
-          "category": 60,
-          "description": 60,
-          "body color": 55,
-          "footprint": 60,
           "height": 65,
           "weight": 65,
-          "level-up moves": 63,
+          "category": 60,
+          "footprint": 60,
+          "body color": 55,
           "TM/HM moves": 68,
-          "tutor moves": 58
+          "description": 60,
+          "tutor moves": 58,
+          "level-up moves": 63
         },
         "body_shape": "a body with one pair of wings",
         "movement": "It flies, flapping its wings.",
@@ -48672,13 +48687,15 @@
       "ev_yield": {
         "speed": 1
       },
-      "catch_rate": null,
-      "base_exp": null,
-      "growth_rate": null,
-      "base_friendship": null,
-      "gender": null,
-      "egg_groups": [],
-      "egg_cycles": null,
+      "catch_rate": 190,
+      "base_exp": 65,
+      "growth_rate": "medium_fast",
+      "base_friendship": 70,
+      "gender": 50,
+      "egg_groups": [
+        "field"
+      ],
+      "egg_cycles": 20,
       "held_items": {
         "common": null,
         "rare": null
@@ -48801,9 +48818,9 @@
           "tutor moves"
         ],
         "claude_sure": {
-          "level-up moves": 55,
           "TM/HM moves": 60,
-          "tutor moves": 50
+          "tutor moves": 50,
+          "level-up moves": 55
         },
         "body_shape": "a quadruped body",
         "movement": "It walks on four legs.",
@@ -48861,13 +48878,15 @@
       "ev_yield": {
         "defense": 2
       },
-      "catch_rate": null,
-      "base_exp": null,
-      "growth_rate": null,
-      "base_friendship": null,
-      "gender": null,
-      "egg_groups": [],
-      "egg_cycles": null,
+      "catch_rate": 60,
+      "base_exp": 170,
+      "growth_rate": "medium_fast",
+      "base_friendship": 70,
+      "gender": 50,
+      "egg_groups": [
+        "field"
+      ],
+      "egg_cycles": 20,
       "held_items": {
         "common": null,
         "rare": null
@@ -49039,9 +49058,9 @@
           "tutor moves"
         ],
         "claude_sure": {
-          "level-up moves": 53,
           "TM/HM moves": 58,
-          "tutor moves": 48
+          "tutor moves": 48,
+          "level-up moves": 53
         },
         "body_shape": "a quadruped body",
         "movement": "It walks on four legs.",
@@ -49081,9 +49100,9 @@
       ],
       "category": null,
       "description": null,
-      "height_m": null,
-      "weight_kg": null,
-      "body_color": null,
+      "height_m": 1.3,
+      "weight_kg": 49.7,
+      "body_color": "red",
       "abilities": {
         "primary": "Hyper Cutter",
         "secondary": "Tera Shell",
@@ -49100,13 +49119,16 @@
       "ev_yield": {
         "attack": 2
       },
-      "catch_rate": null,
-      "base_exp": null,
-      "growth_rate": null,
-      "base_friendship": null,
-      "gender": null,
-      "egg_groups": [],
-      "egg_cycles": null,
+      "catch_rate": 200,
+      "base_exp": 84,
+      "growth_rate": "medium_fast",
+      "base_friendship": 70,
+      "gender": 50,
+      "egg_groups": [
+        "water_3",
+        "bug"
+      ],
+      "egg_cycles": 20,
       "held_items": {
         "common": null,
         "rare": null
@@ -49300,7 +49322,7 @@
       "description": null,
       "height_m": 15.2,
       "weight_kg": 1500,
-      "body_color": null,
+      "body_color": "purple",
       "abilities": {
         "primary": "Good as Gold",
         "secondary": "Tera Shell",
@@ -49318,13 +49340,16 @@
         "attack": 2,
         "defense": 1
       },
-      "catch_rate": null,
-      "base_exp": null,
-      "growth_rate": null,
-      "base_friendship": null,
-      "gender": null,
-      "egg_groups": [],
-      "egg_cycles": null,
+      "catch_rate": 45,
+      "base_exp": 182,
+      "growth_rate": "medium_fast",
+      "base_friendship": 70,
+      "gender": 50,
+      "egg_groups": [
+        "water_3",
+        "bug"
+      ],
+      "egg_cycles": 20,
       "held_items": {
         "common": null,
         "rare": null
@@ -49383,9 +49408,9 @@
       ],
       "category": null,
       "description": null,
-      "height_m": null,
-      "weight_kg": null,
-      "body_color": null,
+      "height_m": 1.5,
+      "weight_kg": 55.4,
+      "body_color": "green",
       "abilities": {
         "primary": "Root Runner",
         "secondary": "Quick Feet",
@@ -49402,13 +49427,16 @@
       "ev_yield": {
         "speed": 2
       },
-      "catch_rate": null,
-      "base_exp": null,
-      "growth_rate": null,
-      "base_friendship": null,
-      "gender": null,
-      "egg_groups": [],
-      "egg_cycles": null,
+      "catch_rate": 60,
+      "base_exp": 175,
+      "growth_rate": "medium_fast",
+      "base_friendship": 70,
+      "gender": 50,
+      "egg_groups": [
+        "monster",
+        "dragon"
+      ],
+      "egg_cycles": 20,
       "held_items": {
         "common": null,
         "rare": null
@@ -49571,10 +49599,10 @@
           "egg moves"
         ],
         "claude_sure": {
-          "level-up moves": 56,
+          "egg moves": 51,
           "TM/HM moves": 61,
           "tutor moves": 51,
-          "egg moves": 51
+          "level-up moves": 56
         },
         "body_shape": "an upright body on two legs with a tail",
         "movement": "It walks upright on two legs.",
@@ -49614,9 +49642,9 @@
       ],
       "category": null,
       "description": null,
-      "height_m": null,
-      "weight_kg": null,
-      "body_color": null,
+      "height_m": 1.1,
+      "weight_kg": 78,
+      "body_color": "green",
       "abilities": {
         "primary": "Sniper",
         "secondary": "omnitolerance",
@@ -49633,13 +49661,15 @@
       "ev_yield": {
         "sp_attack": 2
       },
-      "catch_rate": null,
-      "base_exp": null,
-      "growth_rate": null,
-      "base_friendship": null,
-      "gender": null,
-      "egg_groups": [],
-      "egg_cycles": null,
+      "catch_rate": 60,
+      "base_exp": 156,
+      "growth_rate": "medium_fast",
+      "base_friendship": 70,
+      "gender": 50,
+      "egg_groups": [
+        "bug"
+      ],
+      "egg_cycles": 20,
       "held_items": {
         "common": null,
         "rare": null
@@ -49884,13 +49914,15 @@
       "ev_yield": {
         "speed": 2
       },
-      "catch_rate": null,
-      "base_exp": null,
-      "growth_rate": null,
-      "base_friendship": null,
-      "gender": null,
-      "egg_groups": [],
-      "egg_cycles": null,
+      "catch_rate": 60,
+      "base_exp": 171,
+      "growth_rate": "medium_fast",
+      "base_friendship": 70,
+      "gender": 50,
+      "egg_groups": [
+        "amorphous"
+      ],
+      "egg_cycles": 20,
       "held_items": {
         "common": null,
         "rare": null
@@ -51765,9 +51797,9 @@
       ],
       "category": "Gem",
       "description": "Its body is made of gemstones. Six\nancient minerals are said to meet in its\niridescent horn and bend reality.\n",
-      "height_m": null,
-      "weight_kg": null,
-      "body_color": null,
+      "height_m": 7.5,
+      "weight_kg": 310,
+      "body_color": "pink",
       "abilities": {
         "primary": "Protosynthesis",
         "secondary": null,
@@ -51781,14 +51813,18 @@
         "sp_defense": 105,
         "speed": 9
       },
-      "ev_yield": null,
-      "catch_rate": null,
-      "base_exp": null,
-      "growth_rate": null,
-      "base_friendship": null,
-      "gender": null,
-      "egg_groups": [],
-      "egg_cycles": null,
+      "ev_yield": {
+        "sp_attack": 3
+      },
+      "catch_rate": 3,
+      "base_exp": 256,
+      "growth_rate": "slow",
+      "base_friendship": 70,
+      "gender": "genderless",
+      "egg_groups": [
+        "undiscovered"
+      ],
+      "egg_cycles": 120,
       "held_items": {
         "common": null,
         "rare": null
@@ -51947,9 +51983,9 @@
           "tutor moves"
         ],
         "claude_sure": {
-          "level-up moves": 71,
           "TM/HM moves": 76,
-          "tutor moves": 66
+          "tutor moves": 66,
+          "level-up moves": 71
         },
         "body_shape": "a serpentine body",
         "movement": "It slithers along the ground.",
@@ -52221,7 +52257,7 @@
       "description": "Flames atop its head never go out. Its\nclaws of never-melting ice cause burning\nfrostbite.\n",
       "height_m": 1.3,
       "weight_kg": 50,
-      "body_color": null,
+      "body_color": "blue",
       "abilities": {
         "primary": "Protosynthesis",
         "secondary": null,
@@ -52238,13 +52274,15 @@
       "ev_yield": {
         "attack": 3
       },
-      "catch_rate": null,
-      "base_exp": null,
-      "growth_rate": null,
-      "base_friendship": null,
-      "gender": null,
-      "egg_groups": [],
-      "egg_cycles": null,
+      "catch_rate": 3,
+      "base_exp": 285,
+      "growth_rate": "slow",
+      "base_friendship": 0,
+      "gender": "genderless",
+      "egg_groups": [
+        "undiscovered"
+      ],
+      "egg_cycles": 120,
       "held_items": {
         "common": null,
         "rare": null
@@ -53769,14 +53807,19 @@
         "sp_defense": 50,
         "speed": 105
       },
-      "ev_yield": null,
-      "catch_rate": null,
-      "base_exp": null,
-      "growth_rate": null,
-      "base_friendship": null,
-      "gender": null,
-      "egg_groups": [],
-      "egg_cycles": null,
+      "ev_yield": {
+        "hp": 2,
+        "attack": 1
+      },
+      "catch_rate": 3,
+      "base_exp": 261,
+      "growth_rate": "slow",
+      "base_friendship": 0,
+      "gender": "genderless",
+      "egg_groups": [
+        "undiscovered"
+      ],
+      "egg_cycles": 120,
       "held_items": {
         "common": null,
         "rare": null
@@ -53855,10 +53898,10 @@
         "claude_sure": {
           "height": 50,
           "weight": 50,
-          "category": 70,
-          "description": 70,
           "concept": 75,
-          "footprint": 60
+          "category": 70,
+          "footprint": 60,
+          "description": 70
         },
         "body_shape": "an upright body on two legs without a tail",
         "movement": "It walks upright on two legs.",
@@ -54135,14 +54178,18 @@
         "sp_defense": 66,
         "speed": 90
       },
-      "ev_yield": null,
-      "catch_rate": null,
-      "base_exp": null,
-      "growth_rate": null,
-      "base_friendship": null,
-      "gender": null,
-      "egg_groups": [],
-      "egg_cycles": null,
+      "ev_yield": {
+        "attack": 3
+      },
+      "catch_rate": 3,
+      "base_exp": 261,
+      "growth_rate": "slow",
+      "base_friendship": 35,
+      "gender": "genderless",
+      "egg_groups": [
+        "undiscovered"
+      ],
+      "egg_cycles": 120,
       "held_items": {
         "common": null,
         "rare": null
@@ -54301,16 +54348,16 @@
           "tutor moves"
         ],
         "claude_sure": {
-          "category": 60,
-          "description": 60,
-          "concept": 60,
-          "body color": 80,
-          "footprint": 60,
           "height": 65,
           "weight": 65,
-          "level-up moves": 80,
+          "concept": 60,
+          "category": 60,
+          "footprint": 60,
+          "body color": 80,
           "TM/HM moves": 85,
-          "tutor moves": 75
+          "description": 60,
+          "tutor moves": 75,
+          "level-up moves": 80
         },
         "body_shape": "a quadruped body",
         "movement": "It walks on four legs.",
@@ -57423,13 +57470,15 @@
       "ev_yield": {
         "hp": 3
       },
-      "catch_rate": null,
-      "base_exp": null,
-      "growth_rate": null,
-      "base_friendship": null,
-      "gender": null,
-      "egg_groups": [],
-      "egg_cycles": null,
+      "catch_rate": 3,
+      "base_exp": 270,
+      "growth_rate": "slow",
+      "base_friendship": 35,
+      "gender": "genderless",
+      "egg_groups": [
+        "undiscovered"
+      ],
+      "egg_cycles": 120,
       "held_items": {
         "common": null,
         "rare": null
@@ -57584,16 +57633,16 @@
           "tutor moves"
         ],
         "claude_sure": {
-          "category": 60,
-          "description": 60,
           "look": 80,
-          "body shape": 80,
+          "category": 60,
           "movement": 80,
-          "body color": 55,
           "footprint": 60,
-          "level-up moves": 57,
+          "body color": 55,
+          "body shape": 80,
           "TM/HM moves": 62,
-          "tutor moves": 52
+          "description": 60,
+          "tutor moves": 52,
+          "level-up moves": 57
         },
         "body_shape": "a body with one pair of wings",
         "movement": "It floats in the air.",

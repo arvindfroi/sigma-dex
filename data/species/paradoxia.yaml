@@ -14,9 +14,9 @@ description: |           # the Pokedex entry text: max 3 lines of about 40 chara
   It controls both bad dreams and good
   ones. Anyone it chooses can be put into
   an eternal slumber.
-height_m:                # e.g. 0.7
-weight_kg:               # e.g. 6.9
-body_color:              # red blue yellow green black brown purple gray white pink
+height_m: 1.3            # e.g. 0.7
+weight_kg: 16            # e.g. 6.9
+body_color: purple       # red blue yellow green black brown purple gray white pink
 
 # --- Battle data ---
 abilities:
@@ -33,15 +33,15 @@ base_stats:              # each 1-255
   speed: 100
 
 ev_yield: {sp_attack: 2, speed: 1} # EVs given when defeated, 1-3 points total, e.g. {speed: 1}
-catch_rate:              # 3 (legendary) to 255 (very easy)
-base_exp:                # exp yield when defeated, e.g. 64
-growth_rate:             # erratic fast medium_fast medium_slow slow fluctuating
-base_friendship:         # 70 is the standard value
+catch_rate: 45           # 3 (legendary) to 255 (very easy)
+base_exp: 182            # exp yield when defeated, e.g. 64
+growth_rate: medium_fast # erratic fast medium_fast medium_slow slow fluctuating
+base_friendship: 70      # 70 is the standard value
 
 # --- Breeding ---
-gender:                  # percent male: 0, 12.5, 25, 50, 75, 87.5, 100 - or genderless
-egg_groups: []           # 1 or 2, e.g. [field, grass]
-egg_cycles:              # hatch time, 20 is typical
+gender: 50               # percent male: 0, 12.5, 25, 50, 75, 87.5, 100 - or genderless
+egg_groups: [amorphous]  # 1 or 2, e.g. [field, grass]
+egg_cycles: 20           # hatch time, 20 is typical
 
 held_items:              # items wild ones can hold (optional)
   common:
@@ -116,10 +116,10 @@ design:
   # fields Claude filled in (people can change them)
   filled_by_claude: [level-up moves, "TM/HM moves", tutor moves, egg moves]
   claude_sure:             # how sure Claude is about each field it filled in, 0-100 (docs/DEX_DATA.md#letting-claude-fill-in-a-pokemon)
-    level-up moves: 58
+    egg moves: 53
     "TM/HM moves": 63
     tutor moves: 53
-    egg moves: 53
+    level-up moves: 58
   body_shape: a serpentine body # for the sprite studio, e.g. a quadruped body (docs/ART.md#the-sprite-studio)
   movement: It floats in the air. # e.g. It walks on four legs. / It floats in the air.
   look: A ghost with heart on chest # what it looks like, a few plain sentences: It is a ...
