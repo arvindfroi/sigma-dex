@@ -4149,6 +4149,34 @@ SINGLE_BATTLE_TEST("Sigma dex: Beareter can use its first move in battle")
     }
 }
 
+TEST("Sigma dex: Javeljar has the data from its species file")
+{
+    const struct SpeciesInfo *info = &gSpeciesInfo[SPECIES_JAVELJAR];
+    EXPECT_EQ(info->baseHP, 100);
+    EXPECT_EQ(info->baseAttack, 80);
+    EXPECT_EQ(info->baseDefense, 85);
+    EXPECT_EQ(info->baseSpeed, 110);
+    EXPECT_EQ(info->baseSpAttack, 135);
+    EXPECT_EQ(info->baseSpDefense, 100);
+    EXPECT_EQ(info->types[0], TYPE_FIRE);
+    EXPECT_EQ(info->types[1], TYPE_FLYING);
+    EXPECT_EQ(info->abilities[0], ABILITY_DESOLATE_LAND);
+    EXPECT_EQ(info->levelUpLearnset[0].move, MOVE_MORNING_SUN);
+    EXPECT_EQ(GetSpeciesName(SPECIES_JAVELJAR)[0], CHAR_J);
+}
+
+SINGLE_BATTLE_TEST("Sigma dex: Javeljar can use its first move in battle")
+{
+    GIVEN {
+        PLAYER(SPECIES_JAVELJAR) { Moves(MOVE_MORNING_SUN); }
+        OPPONENT(SPECIES_WOBBUFFET);
+    } WHEN {
+        TURN { MOVE(player, MOVE_MORNING_SUN); }
+    } SCENE {
+        ANIMATION(ANIM_TYPE_MOVE, MOVE_MORNING_SUN, player);
+    }
+}
+
 TEST("Sigma dex: Mantrage has the data from its species file")
 {
     const struct SpeciesInfo *info = &gSpeciesInfo[SPECIES_MANTRAGE];

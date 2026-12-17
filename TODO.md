@@ -26,7 +26,7 @@ A Pokemon is complete when every item below is filled in. What each field means:
 | Breeding | gender | 229 / 234 |
 | Breeding | egg groups | 229 / 234 |
 | Breeding | egg cycles | 229 / 234 |
-| Moves | level-up moves | 228 / 234 |
+| Moves | level-up moves | 229 / 234 |
 | Moves | TM/HM moves | 227 / 234 |
 | Location | encounters | 1 / 234 |
 | Design | concept | 223 / 234 |
@@ -1048,12 +1048,12 @@ DS sprites for Origin HeartGold (approved in the sprite studio, not counted in t
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon, footprint
 
-### #200 [Javeljar](data/species/javeljar.yaml) - 24%
+### #200 [Javeljar](data/species/javeljar.yaml) - 28%
 
 - **Dex page:** category, description, height, weight, body color
 - **Stats:** catch rate, base exp, growth rate, base friendship
 - **Breeding:** gender, egg groups, egg cycles
-- **Moves:** level-up moves, TM/HM moves
+- **Moves:** TM/HM moves
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon, footprint, shiny palette, cry
 
