@@ -6047,7 +6047,7 @@
         .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_FAST,
         .eggGroups = MON_EGG_GROUPS(EGG_GROUP_AMORPHOUS),
-        .abilities = { ABILITY_IMPOSTER, ABILITY_NONE, ABILITY_HUGE_POWER },
+        .abilities = { ABILITY_IMPOSTER, ABILITY_NONE, ABILITY_NONE },
         .bodyColor = BODY_COLOR_PURPLE,
         .speciesName = _("Paradoxia"),
         .cryId = CRY_NONE,

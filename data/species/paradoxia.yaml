@@ -22,7 +22,7 @@ body_color: purple       # red blue yellow green black brown purple gray white p
 abilities:
   primary: Imposter
   secondary:             # optional
-  hidden: Huge Power     # optional
+  hidden:                # optional
 
 base_stats:              # each 1-255
   hp: 67
