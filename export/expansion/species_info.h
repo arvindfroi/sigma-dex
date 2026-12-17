@@ -8281,7 +8281,7 @@
         .speciesName = _("Bergflabb"),
         .cryId = CRY_NONE,
         .natDexNum = NATIONAL_DEX_BERGFLABB,
-        .categoryName = _("Mount Fish"),
+        .categoryName = _("Bergen"),
         .height = 990,
         .weight = 99990,
         .description = COMPOUND_STRING(

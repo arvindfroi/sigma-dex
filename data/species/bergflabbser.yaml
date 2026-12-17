@@ -9,7 +9,7 @@ credits:
 types: [Water, Ground]   # 1 or 2 types, e.g. [Grass, Steel]
 
 # --- Pokedex page ---
-category: Mount Fish     # e.g. Seed  (shown in game as "Seed Pokemon"), max 12 characters
+category: Bergen         # e.g. Seed  (shown in game as "Seed Pokemon"), max 12 characters
 description: |           # the Pokedex entry text: max 3 lines of about 40 characters (the game shows 3)
   A rare Pokémon of the Bergen fjords.
   The seven mountains on its back form a
