@@ -13522,5 +13522,12 @@
     "file": "assets/concept-art/paradoxia/8086.png",
     "caption": "[ds-back] sprite #1467",
     "editor": "Ivar"
+  },
+  {
+    "id": 8091,
+    "species": "javeljar",
+    "file": "assets/concept-art/javeljar/8091.webp",
+    "caption": null,
+    "editor": "Casper"
   }
 ]
