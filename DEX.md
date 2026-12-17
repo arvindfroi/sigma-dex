@@ -202,7 +202,7 @@ What is still missing for each one: [TODO.md](TODO.md)
 | 191 | [Vecrot](data/species/vecrot.yaml) | Grass / Ghost |  |  |  | 14% |
 | 192 | [Beareter](data/species/beareter.yaml) | Bug / Rock | Sniper, omnitolerance, Stakeout (H) | 444 |  | 66% |
 | 193 | [Basilikan](data/species/basilikan.yaml) | Water |  |  |  | 38% |
-| 194 | [dumpap](data/species/dumpap.yaml) | Normal / Flying |  |  |  | 10% |
+| 194 | [dumpap](data/species/dumpap.yaml) | Normal / Flying |  |  |  | 14% |
 | 195 | *open slot* | | | | | |
 | 196 | *open slot* | | | | | |
 | 197 | *open slot* | | | | | |

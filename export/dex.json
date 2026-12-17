@@ -50035,7 +50035,7 @@
         "icon": null,
         "footprint": null,
         "shiny_palette": null,
-        "cry": null
+        "cry": "assets/cries/dumpap.json"
       },
       "engine": {
         "no_flip": false,
