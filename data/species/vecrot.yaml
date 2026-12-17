@@ -80,8 +80,8 @@ design:
   wishes: "A slow, bulky physical tank with strong Defense, good Attack and decent Special Defense. It uses its leafy shield to withstand attacks, thorny vines to punish physical contact and poisonous mushrooms to inflict status conditions. It sustains itself through draining moves and gradually wears down opponents.\n\nAbilities: Effect Spore / Harvest\nHidden Ability: Poison Touch\n\nSuggested BST: 515\nHP: 95\nAttack: 110\nDefense: 115\nSp. Attack: 65\nSp. Defense: 90\nSpeed: 40\n\nShould learn Vine Whip, Leech Seed, Astonish, Poison Powder, Shadow Sneak, Ingrain, Hex, Poison Jab, Shadow Claw, Spiky Shield, Horn Leech, Toxic, Power Whip, Phantom Force, Forest's Curse and Wood Hammer.\n\nFocus on physical Grass and Ghost attacks, defensive utility, health recovery and Poison-type coverage. Avoid excessive elemental coverage. Should feel like an ancient, stubborn forest guardian that becomes increasingly difficult to defeat the longer it remains in battle."
   claude_fill: true      # true = Claude may fill in what is missing
   filled_by_claude: []   # fields Claude filled in (people can change them)
-  body_shape:            # for the sprite studio, e.g. a quadruped body (docs/ART.md#the-sprite-studio)
-  movement:              # e.g. It walks on four legs. / It floats in the air.
+  body_shape: an upright body on two legs without a tail
+  movement: It walks upright on two legs.
   look:                  # what it looks like, a few plain sentences: It is a ...
 
 # --- Assets (paths inside this repo, leave empty until the file exists) ---
