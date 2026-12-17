@@ -49901,7 +49901,7 @@
       "weight_kg": null,
       "body_color": null,
       "abilities": {
-        "primary": "Desolate Land",
+        "primary": "Seraph's Blaze",
         "secondary": null,
         "hidden": null
       },
@@ -49913,7 +49913,9 @@
         "sp_defense": 130,
         "speed": 50
       },
-      "ev_yield": null,
+      "ev_yield": {
+        "hp": 3
+      },
       "catch_rate": null,
       "base_exp": null,
       "growth_rate": null,
@@ -49941,9 +49943,9 @@
         "wishes": null,
         "claude_fill": true,
         "filled_by_claude": [],
-        "body_shape": null,
-        "movement": null,
-        "look": null
+        "body_shape": "a body with two or more pairs of wings",
+        "movement": "It walks on four legs.",
+        "look": "white-feathered griffin with a royal blue crest, a long golden beak covering its entire face and four clawed legs. Its four wings have golden and orange tips, with two halves of a sun on its upper wings that can form a sun. A glowing orange chest and a long white tail with a sleek golden dagger."
       },
       "assets": {
         "concept_art": "assets/concept-art/javeljar/8091.webp",

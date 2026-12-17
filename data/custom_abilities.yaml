@@ -336,6 +336,12 @@ abilities:
   name: Second Amendment
   description: When hp is below half the user changes forms
   effect: When hp is below half the user changes forms
+- id: seraph-s-blaze
+  name: Seraph's Blaze
+  description: Summons extremely harsh sunlight
+  effect: Summons extremely harsh sunlight, boosting Fire-type moves while making damaging Water-type
+    moves fail
+  similar_to: Desolate Land
 - id: sloth-combat
   name: Sloth Combat
   description: Doubles the user's Attack stat while it is asleep.
