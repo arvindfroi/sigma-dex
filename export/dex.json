@@ -49909,7 +49909,7 @@
         "hp": 150,
         "attack": 110,
         "defense": 110,
-        "sp_attack": 130,
+        "sp_attack": 140,
         "sp_defense": 130,
         "speed": 50
       },
@@ -56516,7 +56516,7 @@
       },
       "base_stats": {
         "hp": 120,
-        "attack": 140,
+        "attack": 150,
         "defense": 100,
         "sp_attack": 100,
         "sp_defense": 120,
@@ -56753,7 +56753,7 @@
       },
       "base_stats": {
         "hp": 150,
-        "attack": 130,
+        "attack": 140,
         "defense": 130,
         "sp_attack": 110,
         "sp_defense": 110,

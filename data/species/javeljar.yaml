@@ -25,7 +25,7 @@ base_stats:              # each 1-255
   hp: 150
   attack: 110
   defense: 110
-  sp_attack: 130
+  sp_attack: 140
   sp_defense: 130
   speed: 50
 

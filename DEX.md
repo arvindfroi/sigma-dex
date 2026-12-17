@@ -208,7 +208,7 @@ What is still missing for each one: [TODO.md](TODO.md)
 | 197 | *open slot* | | | | | |
 | 198 | *open slot* | | | | | |
 | 199 | *open slot* | | | | | |
-| 200 | [Javeljar](data/species/javeljar.yaml) | Fire / Flying | Seraph's Blaze | 680 |  | 24% |
+| 200 | [Javeljar](data/species/javeljar.yaml) | Fire / Flying | Seraph's Blaze | 690 |  | 24% |
 | 201 | *open slot* | | | | | |
 | 202 | *open slot* | | | | | |
 | 203 | *open slot* | | | | | |
@@ -249,8 +249,8 @@ What is still missing for each one: [TODO.md](TODO.md)
 | 238 | [Crepawmon](data/species/crepawmon.yaml) | Normal / Grass | Lightning Rod | 680 |  | 79% |
 | 239 | [Viltector](data/species/viltector.yaml) | Steel | Sap Sipper | 680 |  | 76% |
 | 240 | [Withstar](data/species/withstar.yaml) | Ground / Ghost | Channeling | 720 |  | 83% |
-| 241 | [Maagamad](data/species/maagamad.yaml) | Flying / Poison | Climate change | 680 |  | 83% |
-| 242 | [Bergflabb](data/species/bergflabbser.yaml) | Water / Ground | Primordial Sea | 680 |  | 97% |
+| 241 | [Maagamad](data/species/maagamad.yaml) | Flying / Poison | Climate change | 690 |  | 83% |
+| 242 | [Bergflabb](data/species/bergflabbser.yaml) | Water / Ground | Primordial Sea | 690 |  | 97% |
 | 243 | [Gravriel](data/species/gravriel.yaml) | Ghost / Grass | Sea Ghost Emperor | 700 |  | 83% |
 | 244 | [Sabertann](data/species/sabertann.yaml) | Dark / Water | King of the Sea | 700 |  | 83% |
 | 245 | [Voraxia](data/species/voraxia.yaml) | Ghost / Flying | Shadow Shield | 600 |  | 83% |

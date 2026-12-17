@@ -8214,7 +8214,7 @@
     [SPECIES_BERGFLABB] =
     {
         .baseHP = 150,
-        .baseAttack = 130,
+        .baseAttack = 140,
         .baseDefense = 130,
         .baseSpeed = 50,
         .baseSpAttack = 110,

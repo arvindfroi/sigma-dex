@@ -4517,7 +4517,7 @@ TEST("Sigma dex: Bergflabb has the data from its species file")
 {
     const struct SpeciesInfo *info = &gSpeciesInfo[SPECIES_BERGFLABB];
     EXPECT_EQ(info->baseHP, 150);
-    EXPECT_EQ(info->baseAttack, 130);
+    EXPECT_EQ(info->baseAttack, 140);
     EXPECT_EQ(info->baseDefense, 130);
     EXPECT_EQ(info->baseSpeed, 50);
     EXPECT_EQ(info->baseSpAttack, 110);
