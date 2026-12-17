@@ -246,7 +246,7 @@ What is still missing for each one: [TODO.md](TODO.md)
 | 235 | [Moosus](data/species/moosus.yaml) | Ice / Fairy | Aurora Dancer | 600 |  | 83% |
 | 236 | [Rockedeer](data/species/rockedeer.yaml) | Fire / Psychic | Rocket Science | 600 |  | 79% |
 | 237 | [Endermon](data/species/endermon.yaml) | Psychic | Anger Point | 680 |  | 79% |
-| 238 | [Crepawmon](data/species/crepawmon.yaml) | Normal / Grass | Lightning Rod | 680 |  | 76% |
+| 238 | [Crepawmon](data/species/crepawmon.yaml) | Normal / Grass | Lightning Rod | 680 |  | 79% |
 | 239 | [Viltector](data/species/viltector.yaml) | Steel | Sap Sipper | 680 |  | 76% |
 | 240 | [Withstar](data/species/withstar.yaml) | Ground / Ghost | Channeling | 720 |  | 83% |
 | 241 | [Maagamad](data/species/maagamad.yaml) | Flying / Poison | Climate change | 680 |  | 83% |

@@ -10,7 +10,7 @@ A Pokemon is complete when every item below is filled in. What each field means:
 | Area | Item | Filled in |
 |------|------|----------:|
 | Identity | types | 232 / 232 |
-| Identity | designer credit | 229 / 232 |
+| Identity | designer credit | 230 / 232 |
 | Dex page | category | 223 / 232 |
 | Dex page | description | 224 / 232 |
 | Dex page | height | 225 / 232 |
@@ -1194,9 +1194,8 @@ DS sprites for Origin HeartGold (approved in the sprite studio, not counted in t
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon, cry
 
-### #238 [Crepawmon](data/species/crepawmon.yaml) - 76%
+### #238 [Crepawmon](data/species/crepawmon.yaml) - 79%
 
-- **Identity:** designer credit
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon, cry
 
