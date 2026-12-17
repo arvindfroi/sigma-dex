@@ -43,9 +43,9 @@ DS sprites for Origin HeartGold (approved in the sprite studio, not counted in t
 
 | Item | Approved |
 |------|---------:|
-| DS front sprite 80x80 | 230 / 235 |
-| DS back sprite 80x80 | 230 / 235 |
-| DS icon 32x32 | 230 / 235 |
+| DS front sprite 80x80 | 231 / 235 |
+| DS back sprite 80x80 | 231 / 235 |
+| DS icon 32x32 | 231 / 235 |
 
 ## Open dex slots (19)
 

@@ -13662,5 +13662,33 @@
     "file": "assets/concept-art/dumpap/8128.webp",
     "caption": "pasted",
     "editor": "Ludvig"
+  },
+  {
+    "id": 8129,
+    "species": "dumpap",
+    "file": "assets/concept-art/dumpap/8129.png",
+    "caption": "[ds-front] sprite #1474",
+    "editor": null
+  },
+  {
+    "id": 8130,
+    "species": "dumpap",
+    "file": "assets/concept-art/dumpap/8130.png",
+    "caption": "[ds-back] sprite #1474",
+    "editor": null
+  },
+  {
+    "id": 8131,
+    "species": "dumpap",
+    "file": "assets/concept-art/dumpap/8131.png",
+    "caption": "[ds-icon] sprite #1474",
+    "editor": null
+  },
+  {
+    "id": 8132,
+    "species": "dumpap",
+    "file": "assets/concept-art/dumpap/8132.png",
+    "caption": "[ds-follower] sprite #1474",
+    "editor": null
   }
 ]
