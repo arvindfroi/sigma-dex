@@ -3,7 +3,7 @@
 
 # Council of the Sigmas Pokedex
 
-**234 / 254** slots have a Pokemon - **0** are fully complete - average completeness **80%**.
+**235 / 254** slots have a Pokemon - **0** are fully complete - average completeness **79%**.
 
 What is still missing for each one: [TODO.md](TODO.md)
 
@@ -202,7 +202,7 @@ What is still missing for each one: [TODO.md](TODO.md)
 | 191 | [Vecrot](data/species/vecrot.yaml) | Grass / Ghost |  |  |  | 14% |
 | 192 | [Beareter](data/species/beareter.yaml) | Bug / Rock | Sniper, omnitolerance, Stakeout (H) | 444 |  | 66% |
 | 193 | [Basilikan](data/species/basilikan.yaml) | Water |  |  |  | 38% |
-| 194 | *open slot* | | | | | |
+| 194 | [dumpap](data/species/dumpap.yaml) | Normal / Flying |  |  |  | 10% |
 | 195 | *open slot* | | | | | |
 | 196 | *open slot* | | | | | |
 | 197 | *open slot* | | | | | |

@@ -13613,5 +13613,40 @@
     "file": "assets/concept-art/basilikan/8103.png",
     "caption": "[ds-back2] sprite #1471",
     "editor": "Noora"
+  },
+  {
+    "id": 8122,
+    "species": "dumpap",
+    "file": "assets/concept-art/dumpap/8122.png",
+    "caption": null,
+    "editor": "Ludvig"
+  },
+  {
+    "id": 8123,
+    "species": "vecrot",
+    "file": "assets/concept-art/vecrot/8123.png",
+    "caption": "[ds-front] sprite #1473",
+    "editor": "Casper"
+  },
+  {
+    "id": 8124,
+    "species": "vecrot",
+    "file": "assets/concept-art/vecrot/8124.png",
+    "caption": "[ds-back] sprite #1473",
+    "editor": "Casper"
+  },
+  {
+    "id": 8125,
+    "species": "vecrot",
+    "file": "assets/concept-art/vecrot/8125.png",
+    "caption": "[ds-icon] sprite #1473",
+    "editor": "Casper"
+  },
+  {
+    "id": 8126,
+    "species": "vecrot",
+    "file": "assets/concept-art/vecrot/8126.png",
+    "caption": "[ds-follower] sprite #1473",
+    "editor": "Casper"
   }
 ]
