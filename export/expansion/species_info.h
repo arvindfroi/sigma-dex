@@ -7466,7 +7466,7 @@
         .baseSpAttack = 38,
         .baseSpDefense = 75,
         .types = MON_TYPES(TYPE_BUG, TYPE_WATER),
-        .catchRate = 200,
+        .catchRate = 20,
         .expYield = 84,
         .evYield_Attack = 2,
         .genderRatio = PERCENT_FEMALE(50),
