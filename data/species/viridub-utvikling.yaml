@@ -3,8 +3,8 @@ dex: 119
 name: Scarmane
 
 credits:
-  designer:              # who came up with it (Discord name)
-  artist:                # who drew the concept art
+  designer: Ruben        # who came up with it (Discord name)
+  artist: Ruben          # who drew the concept art
 
 types: [Grass, Dark]     # 1 or 2 types, e.g. [Grass, Steel]
 

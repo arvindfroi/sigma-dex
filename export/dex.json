@@ -31853,8 +31853,8 @@
       "dex": 119,
       "name": "Scarmane",
       "credits": {
-        "designer": null,
-        "artist": null
+        "designer": "Ruben",
+        "artist": "Ruben"
       },
       "types": [
         "Grass",

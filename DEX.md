@@ -127,7 +127,7 @@ What is still missing for each one: [TODO.md](TODO.md)
 | 116 | [Sparktera](data/species/zapitera-mindre-utv.yaml) | Steel / Electric | Volt Absorb, Magnet Pull, Steely Spirit (H) | 305 | Zapitera (Lv 35) | 79% |
 | 117 | [Zapitera](data/species/zapitera.yaml) | Steel / Electric | Levitate, Magnet Pull, Stalwart (H) | 480 |  | 83% |
 | 118 | [Viridub](data/species/viridub.yaml) | Grass | Leaf Mane, Grass Pelt, Chlorophyll (H) | 355 | Scarmane (Leaf Stone) | 83% |
-| 119 | [Scarmane](data/species/viridub-utvikling.yaml) | Grass / Dark | Leaf Mane, Grass Pelt, Chlorophyll (H) | 510 |  | 66% |
+| 119 | [Scarmane](data/species/viridub-utvikling.yaml) | Grass / Dark | Leaf Mane, Grass Pelt, Chlorophyll (H) | 510 |  | 69% |
 | 120 | [Shadeem](data/species/shadeem.yaml) | Dark | Illusion | 330 | Shadrove (Dusk Stone) | 83% |
 | 121 | [Shadrove](data/species/shadrove.yaml) | Dark | Illusion | 510 |  | 83% |
 | 122 | [Autuman](data/species/autuman.yaml) | Grass / Fighting | Justified, Guts, Wind Rider (H) | 500 |  | 83% |
