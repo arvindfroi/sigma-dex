@@ -13571,5 +13571,47 @@
     "file": "assets/concept-art/vecrot/8097.png",
     "caption": null,
     "editor": "Casper"
+  },
+  {
+    "id": 8098,
+    "species": "basilikan",
+    "file": "assets/concept-art/basilikan/8098.png",
+    "caption": "[ds-front] sprite #1471",
+    "editor": "Noora"
+  },
+  {
+    "id": 8099,
+    "species": "basilikan",
+    "file": "assets/concept-art/basilikan/8099.png",
+    "caption": "[ds-back] sprite #1471",
+    "editor": "Noora"
+  },
+  {
+    "id": 8100,
+    "species": "basilikan",
+    "file": "assets/concept-art/basilikan/8100.png",
+    "caption": "[ds-icon] sprite #1471",
+    "editor": "Noora"
+  },
+  {
+    "id": 8101,
+    "species": "basilikan",
+    "file": "assets/concept-art/basilikan/8101.png",
+    "caption": "[ds-follower] sprite #1471",
+    "editor": "Noora"
+  },
+  {
+    "id": 8102,
+    "species": "basilikan",
+    "file": "assets/concept-art/basilikan/8102.png",
+    "caption": "[ds-front2] sprite #1471",
+    "editor": "Noora"
+  },
+  {
+    "id": 8103,
+    "species": "basilikan",
+    "file": "assets/concept-art/basilikan/8103.png",
+    "caption": "[ds-back2] sprite #1471",
+    "editor": "Noora"
   }
 ]
