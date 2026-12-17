@@ -13557,5 +13557,19 @@
     "file": "assets/concept-art/javeljar/8095.png",
     "caption": "[ds-follower] sprite #1468",
     "editor": "Casper"
+  },
+  {
+    "id": 8096,
+    "species": "vecrot",
+    "file": "assets/concept-art/vecrot/8096.webp",
+    "caption": null,
+    "editor": "Casper"
+  },
+  {
+    "id": 8097,
+    "species": "vecrot",
+    "file": "assets/concept-art/vecrot/8097.png",
+    "caption": null,
+    "editor": "Casper"
   }
 ]

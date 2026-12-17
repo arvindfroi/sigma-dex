@@ -3,7 +3,7 @@
 
 # Council of the Sigmas Pokedex
 
-**233 / 254** slots have a Pokemon - **0** are fully complete - average completeness **80%**.
+**234 / 254** slots have a Pokemon - **0** are fully complete - average completeness **80%**.
 
 What is still missing for each one: [TODO.md](TODO.md)
 
@@ -199,7 +199,7 @@ What is still missing for each one: [TODO.md](TODO.md)
 | 188 | [Razershell](data/species/razershell.yaml) | Bug / Water | Hyper Cutter, Tera Shell, Sheer Force (H) | 420 | Crabatoa (Shiny Stone) | 69% |
 | 189 | [Crabatoa](data/species/crabatoa.yaml) | Bug / Water | Good as Gold, Tera Shell, Sheer Force (H) | 520 |  | 59% |
 | 190 | [Mossodon](data/species/mossodon.yaml) | Grass / Dragon | Root Runner, Quick Feet, Regenerator (H) | 500 |  | 69% |
-| 191 | *open slot* | | | | | |
+| 191 | [Vecrot](data/species/vecrot.yaml) | Grass / Ghost |  |  |  | 14% |
 | 192 | [Beareter](data/species/beareter.yaml) | Bug / Rock | Sniper, omnitolerance, Stakeout (H) | 444 |  | 66% |
 | 193 | [Basilikan](data/species/basilikan.yaml) | Water |  |  |  | 34% |
 | 194 | *open slot* | | | | | |
