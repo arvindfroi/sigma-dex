@@ -205,8 +205,8 @@ What is still missing for each one: [TODO.md](TODO.md)
 | 194 | [Dompap](data/species/dumpap.yaml) | Normal / Flying | Feather Coat |  |  | 21% |
 | 195 | [Mantrage](data/species/kvartide.yaml) | Water / Ghost | Wandering Spirit, Water Absorb, Insomnia (H) | 489 |  | 76% |
 | 196 | [Nova](data/species/staraxe.yaml) | Fire / Dragon | Filter | 542 |  | 31% |
-| 197 | [Pyrax](data/species/pyrax.yaml) | Fire | Adaptability | 287 |  | 21% |
-| 198 | [Fusorax](data/species/fusorax.yaml) | Fire |  | 420 |  | 17% |
+| 197 | [Pyrax](data/species/pyrax.yaml) | Fire | Adaptability | 287 |  | 31% |
+| 198 | [Fusorax](data/species/fusorax.yaml) | Fire | Blaze | 412 |  | 31% |
 | 199 | *open slot* | | | | | |
 | 200 | *open slot* | | | | | |
 | 201 | *open slot* | | | | | |

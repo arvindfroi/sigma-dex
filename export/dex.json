@@ -50334,9 +50334,9 @@
       ],
       "category": null,
       "description": null,
-      "height_m": null,
-      "weight_kg": null,
-      "body_color": null,
+      "height_m": 0.7,
+      "weight_kg": 20,
+      "body_color": "red",
       "abilities": {
         "primary": "Adaptability",
         "secondary": null,
@@ -50378,8 +50378,8 @@
         "wishes": null,
         "claude_fill": true,
         "filled_by_claude": [],
-        "body_shape": null,
-        "movement": null,
+        "body_shape": "a body with two or more pairs of wings",
+        "movement": "It walks on four legs",
         "look": null
       },
       "assets": {
@@ -50414,16 +50414,16 @@
       ],
       "category": null,
       "description": null,
-      "height_m": null,
-      "weight_kg": null,
-      "body_color": null,
+      "height_m": 1.5,
+      "weight_kg": 67,
+      "body_color": "red",
       "abilities": {
-        "primary": null,
+        "primary": "Blaze",
         "secondary": null,
         "hidden": null
       },
       "base_stats": {
-        "hp": 61,
+        "hp": 53,
         "attack": 70,
         "defense": 65,
         "sp_attack": 84,
@@ -50458,7 +50458,7 @@
         "wishes": null,
         "claude_fill": true,
         "filled_by_claude": [],
-        "body_shape": null,
+        "body_shape": "an upright body on two legs with a tail",
         "movement": null,
         "look": null
       },

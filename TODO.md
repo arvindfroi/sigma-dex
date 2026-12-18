@@ -13,11 +13,11 @@ A Pokemon is complete when every item below is filled in. What each field means:
 | Identity | designer credit | 237 / 238 |
 | Dex page | category | 224 / 238 |
 | Dex page | description | 224 / 238 |
-| Dex page | height | 231 / 238 |
-| Dex page | weight | 231 / 238 |
-| Dex page | body color | 231 / 238 |
+| Dex page | height | 233 / 238 |
+| Dex page | weight | 233 / 238 |
+| Dex page | body color | 233 / 238 |
 | Stats | base stats | 235 / 238 |
-| Stats | ability | 234 / 238 |
+| Stats | ability | 235 / 238 |
 | Stats | EV yield | 231 / 238 |
 | Stats | catch rate | 230 / 238 |
 | Stats | base exp | 229 / 238 |
@@ -1072,19 +1072,19 @@ DS sprites for Origin HeartGold (approved in the sprite studio, not counted in t
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon, footprint, shiny palette, cry
 
-### #197 [Pyrax](data/species/pyrax.yaml) - 21%
+### #197 [Pyrax](data/species/pyrax.yaml) - 31%
 
-- **Dex page:** category, description, height, weight, body color
+- **Dex page:** category, description
 - **Stats:** EV yield, catch rate, base exp, growth rate, base friendship
 - **Breeding:** gender, egg groups, egg cycles
 - **Moves:** level-up moves, TM/HM moves
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon, footprint, shiny palette, cry
 
-### #198 [Fusorax](data/species/fusorax.yaml) - 17%
+### #198 [Fusorax](data/species/fusorax.yaml) - 31%
 
-- **Dex page:** category, description, height, weight, body color
-- **Stats:** ability, EV yield, catch rate, base exp, growth rate, base friendship
+- **Dex page:** category, description
+- **Stats:** EV yield, catch rate, base exp, growth rate, base friendship
 - **Breeding:** gender, egg groups, egg cycles
 - **Moves:** level-up moves, TM/HM moves
 - **Location:** encounters
