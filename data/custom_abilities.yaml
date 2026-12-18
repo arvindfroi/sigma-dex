@@ -108,9 +108,10 @@ abilities:
   designer: Emil
 - id: feather-coat
   name: Feather Coat
-  description: Halves damage from Ice-Type moves, restore hp when user eats a berry
-  effect: Halves damage from Ice-Type moves. When the holder eats a Berry, it restores 1/4 of its max
-    HP on top of the Berry's normal effect
+  description: Halves damage from Ice-Type moves, freeze immune
+  effect: 'Halves damage from Ice-Type moves.
+
+    Can’t be frozen. If user gains this ability while frozen it thaws out'
   designer: Emil
 - id: fog-of-war
   name: Fog Of War

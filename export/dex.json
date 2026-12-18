@@ -50235,7 +50235,7 @@
     },
     {
       "dex": 196,
-      "name": "Staraxe",
+      "name": "Nova",
       "credits": {
         "designer": "Thomas",
         "artist": "Thomas"
@@ -50295,7 +50295,7 @@
         "look": null
       },
       "assets": {
-        "concept_art": "assets/concept-art/staraxe/8157.jpg",
+        "concept_art": null,
         "front_sprite": null,
         "front_anim": null,
         "back_sprite": null,
