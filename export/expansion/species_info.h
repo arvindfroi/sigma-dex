@@ -7555,8 +7555,8 @@
 
     [SPECIES_JAVELJAR] =
     {
-        .baseHP = 100,
-        .baseAttack = 80,
+        .baseHP = 110,
+        .baseAttack = 100,
         .baseDefense = 85,
         .baseSpeed = 100,
         .baseSpAttack = 135,

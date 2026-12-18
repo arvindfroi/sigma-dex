@@ -4152,8 +4152,8 @@ SINGLE_BATTLE_TEST("Sigma dex: Beareter can use its first move in battle")
 TEST("Sigma dex: Javeljar has the data from its species file")
 {
     const struct SpeciesInfo *info = &gSpeciesInfo[SPECIES_JAVELJAR];
-    EXPECT_EQ(info->baseHP, 100);
-    EXPECT_EQ(info->baseAttack, 80);
+    EXPECT_EQ(info->baseHP, 110);
+    EXPECT_EQ(info->baseAttack, 100);
     EXPECT_EQ(info->baseDefense, 85);
     EXPECT_EQ(info->baseSpeed, 100);
     EXPECT_EQ(info->baseSpAttack, 135);

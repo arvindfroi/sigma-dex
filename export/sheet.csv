@@ -717,7 +717,7 @@ Its yellow eyes look commanding.
 197,,,,,,,=SUM(I199:N199),,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 198,,,,,,,=SUM(I200:N200),,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 199,,,,,,,=SUM(I201:N201),,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
-200,Javeljar,Fire,Flying,Desolate Land,Flash Fire,Solar Power,=SUM(I202:N202),100,80,85,135,100,100,,,,,,,3 sp_attack,,,,,,,,,,,"Morning Sun (1), Ember (1), Leer (1), Peck (1), Quick Attack (6), Flame Charge (12), Wing Attack (18), Sunny Day (24), Air Slash (30), Flamethrower (36), Roost (42), Solar Beam (48), Bitter Blade (54), Tailwind (60), Heat Wave (64), Hurricane (70), Fire Blast (78), Sky Attack (84), Overheat (90), Solar decree (96)",,,,,,"Legendary solar pokemon guarding the great weather in krs, known to stop by fiskebrygga, known for its warm nature and being the steed of Kristian kvart.",,,Casper,Casper
+200,Javeljar,Fire,Flying,Desolate Land,Flash Fire,Solar Power,=SUM(I202:N202),110,100,85,135,100,100,,,,,,,3 sp_attack,,,,,,,,,,,"Morning Sun (1), Ember (1), Leer (1), Peck (1), Quick Attack (6), Flame Charge (12), Wing Attack (18), Sunny Day (24), Air Slash (30), Flamethrower (36), Roost (42), Solar Beam (48), Bitter Blade (54), Tailwind (60), Heat Wave (64), Hurricane (70), Fire Blast (78), Sky Attack (84), Overheat (90), Solar decree (96)",,,,,,"Legendary solar pokemon guarding the great weather in krs, known to stop by fiskebrygga, known for its warm nature and being the steed of Kristian kvart.",,,Casper,Casper
 201,,,,,,,=SUM(I203:N203),,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 202,,,,,,,=SUM(I204:N204),,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 203,,,,,,,=SUM(I205:N205),,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
