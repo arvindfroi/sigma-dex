@@ -10093,7 +10093,7 @@
       "dex": 38,
       "name": "Toxiren",
       "credits": {
-        "designer": "Emil Venge-Kvamme",
+        "designer": "Emil",
         "artist": null
       },
       "types": [
@@ -10391,7 +10391,7 @@
       "dex": 39,
       "name": "Stonma",
       "credits": {
-        "designer": "Emil Venge-Kvamme",
+        "designer": "Emil",
         "artist": null
       },
       "types": [
@@ -10627,7 +10627,7 @@
       "dex": 40,
       "name": "Sigmauler",
       "credits": {
-        "designer": "Emil Venge-Kvamme",
+        "designer": "Emil",
         "artist": null
       },
       "types": [
@@ -10900,7 +10900,7 @@
       "dex": 41,
       "name": "Tinky",
       "credits": {
-        "designer": "Emil Venge-Kvamme",
+        "designer": "Emil",
         "artist": null
       },
       "types": [
@@ -11031,16 +11031,16 @@
           "Energy Ball",
           "Endure",
           "Flash",
+          "Thunder Wave",
           "Swords Dance",
           "Captivate",
+          "Rock Slide",
           "Sleep Talk",
           "Natural Gift",
           "Grass Knot",
           "Swagger",
           "Substitute",
-          "Grassy Terrain",
-          "Rock Slide",
-          "Thunder Wave"
+          "Grassy Terrain"
         ],
         "tutor": [
           "Charm",
@@ -11138,7 +11138,7 @@
       "dex": 42,
       "name": "Motinky",
       "credits": {
-        "designer": "Emil Venge-Kvamme",
+        "designer": "Emil",
         "artist": null
       },
       "types": [
@@ -11431,7 +11431,7 @@
       "dex": 43,
       "name": "Gortiki",
       "credits": {
-        "designer": "Emil Venge-Kvamme",
+        "designer": "Emil",
         "artist": null
       },
       "types": [
@@ -11708,7 +11708,7 @@
       "dex": 44,
       "name": "Chebbi",
       "credits": {
-        "designer": "Emil Venge-Kvamme",
+        "designer": "Emil",
         "artist": null
       },
       "types": [
@@ -11963,7 +11963,7 @@
       "dex": 45,
       "name": "Devampry",
       "credits": {
-        "designer": "Emil Venge-Kvamme",
+        "designer": "Emil",
         "artist": null
       },
       "types": [
@@ -17276,7 +17276,7 @@
       "dex": 65,
       "name": "Conqrilla",
       "credits": {
-        "designer": "Emil Venge-Kvamme",
+        "designer": "Emil",
         "artist": null
       },
       "types": [
@@ -17530,7 +17530,7 @@
           "description": 90,
           "concept": 75
         },
-        "body_shape": "a big ape that stands on its legs and long arms",
+        "body_shape": null,
         "movement": "It walks on its legs and knuckles.",
         "look": "It is a huge, heavy grey gorilla with very long, thick arms and big brown knuckles, covered in shaggy grey fur with dark grey stone-like armour plates on its chest, shoulders and arms. It has a brown bald face with small yellow eyes, a heavy brow and a red battle scar."
       },
@@ -17898,7 +17898,7 @@
       "dex": 67,
       "name": "Anjane",
       "credits": {
-        "designer": "Emil Venge-Kvamme",
+        "designer": "Emil",
         "artist": null
       },
       "types": [
@@ -18019,6 +18019,7 @@
           }
         ],
         "tm_hm": [
+          "Water Pulse",
           "Toxic",
           "Hidden Power",
           "Sunny Day",
@@ -18044,11 +18045,10 @@
           "Sleep Talk",
           "Swagger",
           "Substitute",
+          "Trick Room",
           "Foul Play",
           "Draining Kiss",
-          "Misty Terrain",
-          "Trick Room",
-          "Water Pulse"
+          "Misty Terrain"
         ],
         "tutor": [
           "Charm",
@@ -18133,7 +18133,7 @@
       "dex": 68,
       "name": "Janenon",
       "credits": {
-        "designer": "Emil Venge-Kvamme",
+        "designer": "Emil",
         "artist": null
       },
       "types": [
@@ -19769,7 +19769,7 @@
       "dex": 74,
       "name": "Leadling",
       "credits": {
-        "designer": "Emil Venge-Kvamme",
+        "designer": "Emil",
         "artist": null
       },
       "types": [
@@ -20281,7 +20281,7 @@
       "dex": 76,
       "name": "Blylem",
       "credits": {
-        "designer": "Emil Venge-Kvamme",
+        "designer": "Emil",
         "artist": null
       },
       "types": [
@@ -20807,7 +20807,7 @@
       "dex": 78,
       "name": "Iglomodo",
       "credits": {
-        "designer": "Emil Venge-Kvamme",
+        "designer": "Emil",
         "artist": null
       },
       "types": [
@@ -26892,7 +26892,7 @@
       "dex": 101,
       "name": "Slothbaby",
       "credits": {
-        "designer": "Emil Venge-Kvamme",
+        "designer": "Emil",
         "artist": null
       },
       "types": [
@@ -27128,7 +27128,7 @@
       "dex": 102,
       "name": "Slothku",
       "credits": {
-        "designer": "Emil Venge-Kvamme",
+        "designer": "Emil",
         "artist": null
       },
       "types": [
@@ -27447,7 +27447,7 @@
       "dex": 103,
       "name": "Terratyson",
       "credits": {
-        "designer": "Emil Venge-Kvamme",
+        "designer": "Emil",
         "artist": null
       },
       "types": [
@@ -27721,7 +27721,7 @@
       "dex": 104,
       "name": "Obsidog",
       "credits": {
-        "designer": "Emil Venge-Kvamme",
+        "designer": "Emil",
         "artist": null
       },
       "types": [
@@ -30499,7 +30499,7 @@
       "dex": 114,
       "name": "Minimonk",
       "credits": {
-        "designer": "Emil Venge-Kvamme",
+        "designer": "Emil",
         "artist": null
       },
       "types": [
@@ -30774,7 +30774,7 @@
       "dex": 115,
       "name": "Aminimonk",
       "credits": {
-        "designer": "Emil Venge-Kvamme",
+        "designer": "Emil",
         "artist": null
       },
       "types": [
@@ -32944,7 +32944,7 @@
       "dex": 123,
       "name": "Bugmight",
       "credits": {
-        "designer": "Emil Venge-Kvamme",
+        "designer": "Emil",
         "artist": null
       },
       "types": [
@@ -35291,7 +35291,7 @@
       "dex": 132,
       "name": "Glacépée",
       "credits": {
-        "designer": "Emil Venge-Kvamme",
+        "designer": "Emil",
         "artist": null
       },
       "types": [
@@ -56990,7 +56990,7 @@
       "dex": 241,
       "name": "Bergflabb",
       "credits": {
-        "designer": "Emil Venge-Kvamme",
+        "designer": "Emil",
         "artist": null
       },
       "types": [
@@ -57462,7 +57462,7 @@
       "dex": 243,
       "name": "Gravriel",
       "credits": {
-        "designer": "Emil Venge-Kvamme",
+        "designer": "Emil",
         "artist": null
       },
       "types": [
@@ -57736,7 +57736,7 @@
       "dex": 244,
       "name": "Sabertann",
       "credits": {
-        "designer": "Emil Venge-Kvamme",
+        "designer": "Emil",
         "artist": "Emil & Arvind"
       },
       "types": [

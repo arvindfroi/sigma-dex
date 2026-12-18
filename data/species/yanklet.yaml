@@ -3,7 +3,7 @@ dex: 65
 name: Conqrilla
 
 credits:
-  designer: Emil Venge-Kvamme # who came up with it (Discord name)
+  designer: Emil         # who came up with it (Discord name)
   artist:                # who drew the concept art
 
 types: [Fighting, Steel] # 1 or 2 types, e.g. [Grass, Steel]
@@ -138,7 +138,7 @@ design:
     category: 90
     description: 90
     concept: 75
-  body_shape: a big ape that stands on its legs and long arms
+  body_shape:            # for the sprite studio, e.g. a quadruped body (docs/ART.md#the-sprite-studio)
   movement: It walks on its legs and knuckles.
   look: "It is a huge, heavy grey gorilla with very long, thick arms and big brown knuckles, covered in shaggy grey fur with dark grey stone-like armour plates on its chest, shoulders and arms. It has a brown bald face with small yellow eyes, a heavy brow and a red battle scar."
 
