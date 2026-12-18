@@ -50449,7 +50449,13 @@
         "common": null,
         "rare": null
       },
-      "evolutions": [],
+      "evolutions": [
+        {
+          "into": "staraxe",
+          "method": "level",
+          "level": 40
+        }
+      ],
       "forms": [],
       "learnset": {
         "level_up": [],
