@@ -51,10 +51,10 @@ held_items:              # items wild ones can hold (optional)
 evolutions:
   - into: chuchar
     method: other
-    note: "Link found from the group's cards, art and names on 8 Nov 2026; how it evolves is not decided yet."
+    note: level up while knowing the move cigar blow
   - into: parahaunt
     method: other
-    note: "Link found from the group's cards, art and names on 8 Nov 2026; how it evolves is not decided yet."
+    note: level up while learning the move operatic puff
 
 # --- Forms: other forms of this Pokemon (only what differs from the normal form) ---
 forms: []
@@ -78,7 +78,9 @@ learnset:
     - {level: 12, move: Payback}
     - {level: 16, move: Spite}
     - {level: 20, move: Curse}
+    - {level: 23, move: Cigar Puff}
     - {level: 24, move: Hex}
+    - {level: 26, move: operatic blow}
     - {level: 28, move: Night Shade}
     - {level: 32, move: Pain Split}
     - {level: 32, move: Sucker Punch}

@@ -37,6 +37,14 @@ moves:
   effect: Lowers the user's Defense stat and Special Defense stat by one stage each.
   similar_to: Close Combat
   designer: Emil
+- id: cigar-puff
+  name: Cigar Puff
+  type: Ghost
+  category: special
+  power: 80
+  pp: 15
+  target: one opponent
+  effect: 10 % burn chance
 - id: cosmic-shield
   name: Cosmic Shield
   type: Psychic
@@ -306,6 +314,15 @@ moves:
   effect: Badly poisons targets. User faints hitts all targets on the field
   similar_to: Explosion
   designer: Emil
+- id: operatic-blow
+  name: operatic blow
+  type: Ghost
+  category: special
+  power: 40
+  accuracy: 100
+  pp: 15
+  target: one opponent
+  effect: priority +1, 10 percent burn chance
 - id: poison-hug
   name: Poison Hug
   type: Poison

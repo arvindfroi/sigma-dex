@@ -21428,12 +21428,12 @@
         {
           "into": "chuchar",
           "method": "other",
-          "note": "Link found from the group's cards, art and names on 8 Nov 2026; how it evolves is not decided yet."
+          "note": "level up while knowing the move cigar blow"
         },
         {
           "into": "parahaunt",
           "method": "other",
-          "note": "Link found from the group's cards, art and names on 8 Nov 2026; how it evolves is not decided yet."
+          "note": "level up while learning the move operatic puff"
         }
       ],
       "forms": [],
@@ -21476,8 +21476,16 @@
             "move": "Curse"
           },
           {
+            "level": 23,
+            "move": "Cigar Puff"
+          },
+          {
             "level": 24,
             "move": "Hex"
+          },
+          {
+            "level": 26,
+            "move": "operatic blow"
           },
           {
             "level": 28,
@@ -50295,7 +50303,7 @@
         "look": null
       },
       "assets": {
-        "concept_art": null,
+        "concept_art": "assets/concept-art/staraxe/8176.png",
         "front_sprite": null,
         "front_anim": null,
         "back_sprite": null,

@@ -30,7 +30,7 @@ A Pokemon is complete when every item below is filled in. What each field means:
 | Moves | TM/HM moves | 227 / 236 |
 | Location | encounters | 1 / 236 |
 | Design | concept | 224 / 236 |
-| Art | concept art | 232 / 236 |
+| Art | concept art | 233 / 236 |
 | Art | front sprite | 4 / 236 |
 | Art | front animation frame | 4 / 236 |
 | Art | back sprite | 4 / 236 |
@@ -1063,14 +1063,14 @@ DS sprites for Origin HeartGold (approved in the sprite studio, not counted in t
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon, footprint, cry
 
-### #196 [Nova](data/species/staraxe.yaml) - 14%
+### #196 [Nova](data/species/staraxe.yaml) - 17%
 
 - **Dex page:** category, description, height, weight, body color
 - **Stats:** ability, EV yield, catch rate, base exp, growth rate, base friendship
 - **Breeding:** gender, egg groups, egg cycles
 - **Moves:** level-up moves, TM/HM moves
 - **Location:** encounters
-- **Art:** concept art, front sprite, front animation frame, back sprite, icon, footprint, shiny palette, cry
+- **Art:** front sprite, front animation frame, back sprite, icon, footprint, shiny palette, cry
 
 ### #215 [Balleisk](data/species/balleisk.yaml) - 83%
 

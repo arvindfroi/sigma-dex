@@ -88,7 +88,7 @@ What is still missing for each one: [TODO.md](TODO.md)
 | 77 | [Globzar](data/species/iglomodo-mindre-utv.yaml) | Ice / Poison | Ice Body, Merciless, Ice Scales (H) | 320 | Iglomodo (Lv 35) | 79% |
 | 78 | [Iglomodo](data/species/iglomodo.yaml) | Ice / Poison | Ice Body, Merciless, Ice Scales (H) | 520 |  | 83% |
 | 79 | [Furamire](data/species/furamire.yaml) | Normal / Fairy | Cute Charm, Competitive, Serene Grace (H) | 480 |  | 83% |
-| 80 | [Ciggiti](data/species/ciggiti.yaml) | Ghost | Smoked Up | 310 | Chuchar (Other: Link found from the group's cards, art and names on 8 Nov 2026; how it evolves is not decided yet.), Parahaunt (Other: Link found from the group's cards, art and names on 8 Nov 2026; how it evolves is not decided yet.) | 79% |
+| 80 | [Ciggiti](data/species/ciggiti.yaml) | Ghost | Smoked Up | 310 | Chuchar (Other: level up while knowing the move cigar blow), Parahaunt (Other: level up while learning the move operatic puff) | 79% |
 | 81 | [Chuchar](data/species/chuchar.yaml) | Ghost | Smoked Up | 567 |  | 79% |
 | 82 | [Parahaunt](data/species/parahaunt.yaml) | Ghost | Smoked Up | 557 |  | 79% |
 | 83 | [Puptive](data/species/darkgonark.yaml) | Normal | Pickup, Keen Eye, Download (H) | 317 | Detepup (Lv 20) | 76% |
@@ -204,7 +204,7 @@ What is still missing for each one: [TODO.md](TODO.md)
 | 193 | [Beareter](data/species/beareter.yaml) | Bug / Rock | Sniper, omnitolerance, Stakeout (H) | 444 |  | 66% |
 | 194 | [Dompap](data/species/dumpap.yaml) | Normal / Flying | Feather Coat |  |  | 21% |
 | 195 | [Mantrage](data/species/kvartide.yaml) | Water / Ghost | Wandering Spirit, Water Absorb, Insomnia (H) | 489 |  | 76% |
-| 196 | [Nova](data/species/staraxe.yaml) | Fire / Dragon |  | 542 |  | 14% |
+| 196 | [Nova](data/species/staraxe.yaml) | Fire / Dragon |  | 542 |  | 17% |
 | 197 | *open slot* | | | | | |
 | 198 | *open slot* | | | | | |
 | 199 | *open slot* | | | | | |
