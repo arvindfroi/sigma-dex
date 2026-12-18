@@ -716,7 +716,7 @@ Its yellow eyes look commanding.
 Its glowing fins guide lost sailors home
 in fine weather.
 ","Manta like ghost and water pokemon. Navigates but not limited to the ocean, and packs a punch.",,,Casper,Casper
-196,Staraxe,Fire,Dragon,,,,=SUM(I198:N198),,,,,,,,,,,,,,,,,,,,,,,,,,,,,,A powerful dragon who is able to use the sun’s ability to do fusuion which makes it able to acsess unlimited energy by fusuion in its core,,,Thomas,Thomas
+196,Staraxe,Fire,Dragon,,,,=SUM(I198:N198),85,96,92,100,85,84,,,,,,,,,,,,,,,,,,,,,,,,A powerful dragon who is able to use the sun’s ability to do fusuion which makes it able to acsess unlimited energy by fusuion in its core,,,Thomas,Thomas
 197,,,,,,,=SUM(I199:N199),,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 198,,,,,,,=SUM(I200:N200),,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 199,,,,,,,=SUM(I201:N201),,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,

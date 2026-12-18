@@ -50255,12 +50255,12 @@
         "hidden": null
       },
       "base_stats": {
-        "hp": null,
-        "attack": null,
-        "defense": null,
-        "sp_attack": null,
-        "sp_defense": null,
-        "speed": null
+        "hp": 85,
+        "attack": 96,
+        "defense": 92,
+        "sp_attack": 100,
+        "sp_defense": 85,
+        "speed": 84
       },
       "ev_yield": null,
       "catch_rate": null,
