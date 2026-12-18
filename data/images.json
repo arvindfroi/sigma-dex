@@ -13713,10 +13713,17 @@
     "editor": null
   },
   {
-    "id": 8156,
-    "species": "dumpap",
-    "file": "assets/concept-art/dumpap/8156.png",
-    "caption": "[ds-back2] sprite #1478",
+    "id": 8157,
+    "species": "staraxe",
+    "file": "assets/concept-art/staraxe/8157.jpg",
+    "caption": null,
     "editor": null
+  },
+  {
+    "id": 8163,
+    "species": "dumpap",
+    "file": "assets/concept-art/dumpap/8163.png",
+    "caption": "[ds-back2] sprite #1481",
+    "editor": "Noora"
   }
 ]
