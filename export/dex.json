@@ -45512,12 +45512,12 @@
         "hidden": "Skill Link"
       },
       "base_stats": {
-        "hp": 67,
-        "attack": 105,
-        "defense": 67,
-        "sp_attack": 90,
-        "sp_defense": 61,
-        "speed": 100
+        "hp": 92,
+        "attack": 110,
+        "defense": 87,
+        "sp_attack": 73,
+        "sp_defense": 71,
+        "speed": 105
       },
       "ev_yield": {
         "attack": 2
