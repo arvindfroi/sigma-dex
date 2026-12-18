@@ -7558,7 +7558,7 @@
         .baseHP = 100,
         .baseAttack = 80,
         .baseDefense = 85,
-        .baseSpeed = 110,
+        .baseSpeed = 100,
         .baseSpAttack = 135,
         .baseSpDefense = 100,
         .types = MON_TYPES(TYPE_FIRE, TYPE_FLYING),

@@ -199,7 +199,7 @@ What is still missing for each one: [TODO.md](TODO.md)
 | 188 | [Razershell](data/species/razershell.yaml) | Bug / Water | Hyper Cutter, Tera Shell, Sheer Force (H) | 420 | Crabatoa (Shiny Stone) | 69% |
 | 189 | [Crabatoa](data/species/crabatoa.yaml) | Bug / Water | Good as Gold, Tera Shell, Sheer Force (H) | 520 |  | 59% |
 | 190 | [Mossodon](data/species/mossodon.yaml) | Grass / Dragon | Root Runner, Quick Feet, Regenerator (H) | 500 |  | 69% |
-| 191 | [Vecrot](data/species/vecrot.yaml) | Grass / Ghost |  |  |  | 14% |
+| 191 | [Vecrot](data/species/vecrot.yaml) | Grass / Ghost |  | 515 |  | 17% |
 | 192 | [Beareter](data/species/beareter.yaml) | Bug / Rock | Sniper, omnitolerance, Stakeout (H) | 444 |  | 66% |
 | 193 | [Basilikan](data/species/basilikan.yaml) | Water |  |  |  | 38% |
 | 194 | [dompap](data/species/dumpap.yaml) | Normal / Flying |  |  |  | 14% |
@@ -208,7 +208,7 @@ What is still missing for each one: [TODO.md](TODO.md)
 | 197 | *open slot* | | | | | |
 | 198 | *open slot* | | | | | |
 | 199 | *open slot* | | | | | |
-| 200 | [Javeljar](data/species/javeljar.yaml) | Fire / Flying | Desolate Land, Flash Fire, Solar Power (H) | 610 |  | 28% |
+| 200 | [Javeljar](data/species/javeljar.yaml) | Fire / Flying | Desolate Land, Flash Fire, Solar Power (H) | 600 |  | 28% |
 | 201 | *open slot* | | | | | |
 | 202 | *open slot* | | | | | |
 | 203 | *open slot* | | | | | |

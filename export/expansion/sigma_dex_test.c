@@ -4155,7 +4155,7 @@ TEST("Sigma dex: Javeljar has the data from its species file")
     EXPECT_EQ(info->baseHP, 100);
     EXPECT_EQ(info->baseAttack, 80);
     EXPECT_EQ(info->baseDefense, 85);
-    EXPECT_EQ(info->baseSpeed, 110);
+    EXPECT_EQ(info->baseSpeed, 100);
     EXPECT_EQ(info->baseSpAttack, 135);
     EXPECT_EQ(info->baseSpDefense, 100);
     EXPECT_EQ(info->types[0], TYPE_FIRE);

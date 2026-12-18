@@ -13643,13 +13643,6 @@
     "editor": "Casper"
   },
   {
-    "id": 8126,
-    "species": "vecrot",
-    "file": "assets/concept-art/vecrot/8126.png",
-    "caption": "[ds-follower] sprite #1473",
-    "editor": "Casper"
-  },
-  {
     "id": 8127,
     "species": "dumpap",
     "file": "assets/concept-art/dumpap/8127.webp",
@@ -13690,5 +13683,26 @@
     "file": "assets/concept-art/dumpap/8132.png",
     "caption": "[ds-follower] sprite #1474",
     "editor": null
+  },
+  {
+    "id": 8136,
+    "species": "vecrot",
+    "file": "assets/concept-art/vecrot/8136.png",
+    "caption": "[ds-follower] sprite #1477",
+    "editor": "Casper"
+  },
+  {
+    "id": 8137,
+    "species": "vecrot",
+    "file": "assets/concept-art/vecrot/8137.png",
+    "caption": "[ds-front2] sprite #1477",
+    "editor": "Casper"
+  },
+  {
+    "id": 8138,
+    "species": "vecrot",
+    "file": "assets/concept-art/vecrot/8138.png",
+    "caption": "[ds-back2] sprite #1477",
+    "editor": "Casper"
   }
 ]
