@@ -97,7 +97,7 @@ A Pokemon is exported once it has base stats, a valid type, an ability and a lev
 - Glacépée: move 'Icicle Thrust' is not in the game yet, left out
 - Harpie: evolution into Smeatherace left out until that Pokemon is ready
 - Iron Bulb: move 'Sproutage' is not in the game yet, left out
-- Javeljar: move 'solar' is not in the game yet, left out
+- Javeljar: move 'Solar decree' is not in the game yet, left out
 - Leadleak: ability 'Radiation Eater' is not in the game yet, left out
 - Leadling: ability 'Radiation Eater' is not in the game yet, left out
 - Leafaxer: move 'Axe Swing' is not in the game yet, left out

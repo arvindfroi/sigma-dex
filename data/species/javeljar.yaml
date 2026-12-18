@@ -85,7 +85,7 @@ learnset:
     - {level: 78, move: Fire Blast}
     - {level: 84, move: Sky Attack}
     - {level: 90, move: Overheat}
-    - {level: 96, move: solar}
+    - {level: 96, move: Solar decree}
   tm_hm: []              # e.g. [Cut, Solar Beam] - only the game's TMs and HMs
   tutor: []              # moves a move tutor can teach it
   egg: []                # only needed for the first stage of an evolution line

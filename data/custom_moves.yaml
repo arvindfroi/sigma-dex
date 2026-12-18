@@ -354,6 +354,49 @@ moves:
   effect: A scalding, searing wind that hits both foes with a chance to burn, sets up tailwind
   effect_chance: 10
   designer: Emil
+- id: solar-decree
+  name: Solar decree
+  type: Fire
+  category: special
+  power: 120
+  pp: 5
+  target: one opponent
+  effect: 'Type: Fire
+
+    Category: Special
+
+    Power: 120
+
+    Accuracy: Always hits
+
+    PP: 5
+
+    Priority: 0
+
+    Target: One adjacent opponent
+
+
+    Turn 1: The user flies high into the sky, becoming semi-invulnerable under the same conditions as
+    Fly. Its upper wings join to form a complete sun, absorbing solar energy.
+
+
+    Turn 2: The user unleashes a concentrated beam of solar energy from its chest, dealing Fire-type special
+    damage. The attack bypasses accuracy and evasion checks.
+
+
+    The charging turn is mandatory, even during harsh sunlight or extremely harsh sunlight. Normal weather
+    damage modifiers apply.
+
+
+    Protect and Detect can block the attack. Fire-type immunities remain effective.
+
+
+    In double battles, the attack targets one opponent only.
+
+
+    No recharge turn is required. No additional effects outside battle.'
+  similar_to: Fly
+  designer: Casper
 - id: soul-slash
   name: Soul Slash
   type: Ghost
