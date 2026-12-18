@@ -24,7 +24,7 @@
       "dex": 1,
       "name": "Leaflet",
       "credits": {
-        "designer": "Emil Venge-Kvamme",
+        "designer": "Emil",
         "artist": "Arvind"
       },
       "types": [
@@ -262,7 +262,7 @@
       "dex": 2,
       "name": "Leafling",
       "credits": {
-        "designer": "Emil Venge-Kvamme",
+        "designer": "Emil",
         "artist": null
       },
       "types": [
@@ -876,7 +876,7 @@
       "dex": 4,
       "name": "Waffy",
       "credits": {
-        "designer": "Emil Venge-Kvamme",
+        "designer": "Emil",
         "artist": "Emil"
       },
       "types": [
@@ -1119,7 +1119,7 @@
       "dex": 5,
       "name": "Wealther",
       "credits": {
-        "designer": "Emil Venge-Kvamme",
+        "designer": "Emil",
         "artist": "Emil"
       },
       "types": [
@@ -1406,7 +1406,7 @@
       "dex": 6,
       "name": "Warrallier",
       "credits": {
-        "designer": "Emil Venge-Kvamme",
+        "designer": "Emil",
         "artist": "Emil"
       },
       "types": [
@@ -4506,7 +4506,7 @@
       "dex": 17,
       "name": "Pipwi",
       "credits": {
-        "designer": "Emil Venge-Kvamme",
+        "designer": "Emil",
         "artist": null
       },
       "types": [
@@ -4749,7 +4749,7 @@
       "dex": 18,
       "name": "Tropistrich",
       "credits": {
-        "designer": "Emil Venge-Kvamme",
+        "designer": "Emil",
         "artist": null
       },
       "types": [
@@ -6161,7 +6161,7 @@
       "dex": 23,
       "name": "Lapper",
       "credits": {
-        "designer": "Emil Venge-Kvamme",
+        "designer": "Emil",
         "artist": null
       },
       "types": [
@@ -6425,7 +6425,7 @@
       "dex": 24,
       "name": "Brawleo",
       "credits": {
-        "designer": "Emil Venge-Kvamme",
+        "designer": "Emil",
         "artist": null
       },
       "types": [
@@ -7013,7 +7013,7 @@
       "dex": 26,
       "name": "Snobbit",
       "credits": {
-        "designer": "Emil Venge-Kvamme",
+        "designer": "Emil",
         "artist": null
       },
       "types": [
@@ -7250,7 +7250,7 @@
       "dex": 27,
       "name": "Freezrick",
       "credits": {
-        "designer": "Emil Venge-Kvamme",
+        "designer": "Emil",
         "artist": null
       },
       "types": [
@@ -7527,7 +7527,7 @@
       "dex": 28,
       "name": "Bulbtle",
       "credits": {
-        "designer": "Emil Venge-Kvamme",
+        "designer": "Emil",
         "artist": null
       },
       "types": [
@@ -7779,7 +7779,7 @@
       "dex": 29,
       "name": "Bulbtoise",
       "credits": {
-        "designer": "Emil Venge-Kvamme",
+        "designer": "Emil",
         "artist": null
       },
       "types": [
@@ -8054,7 +8054,7 @@
       "dex": 30,
       "name": "Wispole",
       "credits": {
-        "designer": "Emil Venge-Kvamme",
+        "designer": "Emil",
         "artist": null
       },
       "types": [
@@ -8291,7 +8291,7 @@
       "dex": 31,
       "name": "Croakble",
       "credits": {
-        "designer": "Emil Venge-Kvamme",
+        "designer": "Emil",
         "artist": null
       },
       "types": [
@@ -8441,6 +8441,7 @@
           "Secret Power",
           "Rest",
           "Attract",
+          "Thief",
           "Brine",
           "Endure",
           "Giga Impact",
@@ -8454,8 +8455,7 @@
           "Flip Turn",
           "Surf",
           "Whirlpool",
-          "Waterfall",
-          "Thief"
+          "Waterfall"
         ],
         "tutor": [
           "Aqua Tail",
@@ -8531,7 +8531,7 @@
       "dex": 32,
       "name": "Galfrogtom",
       "credits": {
-        "designer": "Emil Venge-Kvamme",
+        "designer": "Emil",
         "artist": null
       },
       "types": [
@@ -9852,7 +9852,7 @@
       "dex": 37,
       "name": "Nukfae",
       "credits": {
-        "designer": "Emil Venge-Kvamme",
+        "designer": "Emil",
         "artist": null
       },
       "types": [

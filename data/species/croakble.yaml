@@ -3,14 +3,14 @@ dex: 31
 name: Croakble
 
 credits:
-  designer: Emil Venge-Kvamme # who came up with it (Discord name)
+  designer: Emil         # who came up with it (Discord name)
   artist:                # who drew the concept art
 
 types: [Water]           # 1 or 2 types, e.g. [Grass, Steel]
 
 # --- Pokedex page ---
 category:                # e.g. Seed  (shown in game as "Seed Pokemon"), max 12 characters
-description:             # the Pokedex entry text: max 4 lines of about 40 characters
+description:             # the Pokedex entry text: max 3 lines of about 40 characters (the game shows 3)
 height_m: 1.2            # e.g. 0.7
 weight_kg: 38.2          # e.g. 6.9
 body_color: brown        # red blue yellow green black brown purple gray white pink
@@ -91,8 +91,8 @@ learnset:
   # e.g. [Cut, Solar Beam] - only the game's TMs and HMs
   tm_hm: [Water Pulse, Toxic, Hail, Hidden Power, Ice Beam, Blizzard, Hyper Beam, Protect,
           Rain Dance, Frustration, Return, Double Team, Facade, Secret Power, Rest, Attract,
-          Brine, Endure, Giga Impact, Captivate, Sleep Talk, Natural Gift, Swagger,
-          Substitute, Scald, Liquidation, Flip Turn, Surf, Whirlpool, Waterfall, Thief]
+          Thief, Brine, Endure, Giga Impact, Captivate, Sleep Talk, Natural Gift, Swagger,
+          Substitute, Scald, Liquidation, Flip Turn, Surf, Whirlpool, Waterfall]
   # moves a move tutor can teach it
   tutor: [Aqua Tail, Body Slam, Ice Punch, Icy Wind, Hyper Voice]
   egg: []                # only needed for the first stage of an evolution line
