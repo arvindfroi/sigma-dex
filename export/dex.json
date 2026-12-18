@@ -50058,7 +50058,7 @@
         "Fire",
         "Flying"
       ],
-      "category": null,
+      "category": "Kristiansand",
       "description": null,
       "height_m": null,
       "weight_kg": null,
@@ -56745,10 +56745,10 @@
         "artist": "Arvind"
       },
       "types": [
-        "Flying",
+        "Fighting",
         "Poison"
       ],
-      "category": "Weather Flip",
+      "category": "Sandnes",
       "description": "It hides three swords of gas in its\nbody, and its oily wings let it glide in\nany weather. It flips the weather.\n",
       "height_m": 4,
       "weight_kg": 200,
