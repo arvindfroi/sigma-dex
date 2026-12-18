@@ -30,7 +30,9 @@ abilities:
   designer: Arvind
 - id: broken-swivel
   name: Broken Swivel
-  effect: makes a pokemon unable to target any pokemon but the one right infront of it
+  effect: makes a pokemon unable to target any pokemon but the one right infront of it. moves that hit
+    both target become single target. moves that hit all adjacent opponents still hit all adjacent opponents
+  notes: the point of this is that in doubles it can hit hit the opponent that is across from him
 - id: catch-master
   name: Catch Master
   description: Weakens wild Pokémon's resistance to Poké Balls

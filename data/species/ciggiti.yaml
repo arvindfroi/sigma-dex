@@ -51,10 +51,10 @@ held_items:              # items wild ones can hold (optional)
 evolutions:
   - into: chuchar
     method: other
-    note: level up while knowing the move cigar blow
+    note: level up while knowing the move cigar puff
   - into: parahaunt
     method: other
-    note: level up while learning the move operatic puff
+    note: level up while learning the move operatic blow
 
 # --- Forms: other forms of this Pokemon (only what differs from the normal form) ---
 forms: []
