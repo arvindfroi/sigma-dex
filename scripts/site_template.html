@@ -10185,12 +10185,139 @@ function putLeague(team, m, set) {
   m.evs = Object.assign(allStats(0), set.evs || {});
   if (battleIv(team) === null) m.ivs = Object.assign(allStats(31), set.ivs || {});
 }
+// ---------- the model builds the team (19 Dec 2026, Arvind: "det den teambuilderen skal gjøre er å bygge lag ikke huske lag") ----------
+// The league's own vector model runs in the browser (league_model.js + league_model_<fmt>.bin, a copy of the game repo's
+// league_net.py, checked against PyTorch to 1e-6). It starts from the league team that holds the most of yours, then changes one
+// slot at a time - any mon with any of its league sets, or who leads - and keeps a change while the model says the team wins
+// more against the league's 32 best teams. Your own members stay (their sets too, unless "my sets may change" is ticked).
+// Web Workers share the work so the page does not freeze.
+const MODEL = {};                           // fmt -> {pool, ready}
+function modelPool(fmt) {
+  if (MODEL[fmt]) return MODEL[fmt].ready;
+  const M = MODEL[fmt] = {};
+  M.ready = (async () => {
+    const [man, buf] = await Promise.all([fetch("league_model_" + fmt + ".json", {cache: "no-cache"}).then(r => { if (!r.ok) throw new Error("no model for " + fmt); return r.json(); }),
+      fetch("league_model_" + fmt + ".bin", {cache: "no-cache"}).then(r => r.arrayBuffer())]);
+    const lib = new URL("league_model.js", location.href).href;
+    const code = "let net=null,foes=null;onmessage=e=>{const m=e.data;if(m.type==='init'){importScripts(m.lib);net=new SigmaModel.Net(m.man,m.buf);" +
+      "foes=m.man.foes.map(t=>net.team(t));postMessage({type:'ready'});return;}if(m.type==='score'){const F=m.n?foes.slice(0,m.n):foes;" +
+      "postMessage({type:'scored',id:m.id,out:m.teams.map(t=>net.vs(net.team(t),F))});}};";
+    const url = URL.createObjectURL(new Blob([code], {type: "text/javascript"}));
+    const n = Math.max(1, Math.min(6, (navigator.hardwareConcurrency || 4) - 1));
+    M.workers = await Promise.all(Array.from({length: n}, () => new Promise((ok, bad) => {
+      const w = new Worker(url); w.onerror = e => bad(new Error(e.message || "worker failed"));
+      w.onmessage = e => { if (e.data.type === "ready") { w.onmessage = null; ok(w); } };
+      w.postMessage({type: "init", lib, man, buf: buf.slice(0)});
+    })));
+    M.man = man; M.seq = 0;
+    // score team rows (each 6 x 11 ids) against the first n foes (0 = all 32): the mean win chance, split over the workers
+    M.score = (teams, nf) => Promise.all(M.workers.map((w, k) => new Promise(ok => {
+      const part = teams.filter((_, i) => i % M.workers.length === k), id = ++M.seq;
+      if (!part.length) return ok([]);
+      const on = e => { if (e.data.id === id) { w.removeEventListener("message", on); ok(e.data.out); } };
+      w.addEventListener("message", on); w.postMessage({type: "score", id, teams: part, n: nf});
+    }))).then(parts => teams.map((_, i) => parts[i % M.workers.length][Math.floor(i / M.workers.length)]));
+    return M;
+  })();
+  M.ready.catch(() => { delete MODEL[fmt]; });
+  return M.ready;
+}
+// a team member as the model's 11 ids (entry, species, ability, item, 4 moves, nature, IVs, EV spread); null = not in the league
+function modelIds(m) {
+  const id = (speciesByName(m.species) || {}).id, e = LEAGUE.mons.findIndex(([b, f]) => b === id && (f || "") === (m.form || ""));
+  if (e < 0) return null;
+  const X = LEAGUE.model, ev = m.evs || {}, prof = X.profiles.map(p => p.reduce((s, v, k) => s + Math.abs(v - (Number(ev[{HP: "hp", Atk: "attack", Def: "defense", Spe: "speed", SpA: "sp_attack", SpD: "sp_defense"}[X.profile_stats[k]]]) || 0)), 0));
+  const iv = m.ivs || {};
+  return [e, X.skey[e], X.ids.ability[m.ability] || 0, X.ids.item[m.item] || 0].concat([0, 1, 2, 3].map(k => X.ids.move[(m.moves || [])[k]] || 0),
+    [Math.max(0, LEAGUE.names.nature.indexOf(m.nature)), Number(iv.speed) === 0 ? 1 : Number(iv.attack) === 0 ? 2 : 0, prof.indexOf(Math.min(...prof))]);
+}
+// every mon's league sets in this format, as builder options
+function modelOptions(fmt) {
+  const out = [];
+  LEAGUE.mons.forEach(([base, form], e) => {
+    const p = leaguePred(form || base, fmt);
+    (p && p.sets || []).slice(0, 3).forEach((set, k) => out.push({e, base, form, k, set: Object.assign({}, set, {base, form}), ids: set.ids}));
+  });
+  return out;
+}
+async function modelBuild(team, fmt, keepSets, progress) {
+  const M = await modelPool(fmt), T = leagueTeams(fmt), rules = team.rules || {}, legs = rules.noLegend ? legendSet() : null;
+  const G = leagueFit(team, fmt), members = team.mons.filter(m => m.species);
+  // the start: your members (in your order), the empty places from the league team that holds the most of yours
+  const slots = members.map(m => { const ids = modelIds(m); const id = (speciesByName(m.species) || {}).id;
+    const fixed = m.moves.some(Boolean) && keepSets ? "all" : "mon";
+    if (!ids) return null;
+    if (fixed === "mon") { const p = leaguePred(m.form || id, fmt), s0 = p && p.sets && p.sets[0];
+      if (s0) return {e: ids[0], base: id, form: m.form || "", ids: s0.ids, set: Object.assign({}, s0, {base: id, form: m.form || ""}), fixed, m}; }
+    return {e: ids[0], base: id, form: m.form || "", ids, fixed, m}; });
+  if (slots.some(x => !x)) throw new Error("not every member is in the league yet");
+  const pool = members.length ? G.okRows.slice(0, 1) : G.okRows.slice(0, 10), pick = pool[Math.floor(Math.random() * pool.length)];
+  if (pick) pick.row.slice(0, 6).forEach((e, j) => {
+    const [base, form] = LEAGUE.mons[e];
+    if (slots.length >= 6 || slots.some(x => x.base === base)) return;
+    const r = T.sets[pick.row[6 + j]];
+    slots.push({e, base, form, ids: r.slice(10, 21), set: leagueSet(T, pick.row[6 + j]), fixed: ""});
+  });
+  const opts = modelOptions(fmt);
+  // a free place tries the 60 mons with the best league teams (and its own other sets): the model's time goes where it matters
+  const rankOf = e => { const [b, f] = LEAGUE.mons[e], p = leaguePred(f || b, fmt); return p && p.best_rank || 1e9; };
+  const strong = new Set(LEAGUE.mons.map((_, e) => e).sort((x, y) => rankOf(x) - rankOf(y)).slice(0, 60));
+  while (slots.length < 6) { const o = opts.find(o => !slots.some(x => x.base === o.base)); if (!o) break; slots.push({e: o.e, base: o.base, form: o.form, ids: o.ids, set: o.set, fixed: ""}); }
+  const ok = rows => {
+    const bases = new Set(rows.map(x => x.base)); if (bases.size < rows.length) return false;
+    if (rows.filter(x => LEAGUE.model.mega[x.e]).length > 1) return false;
+    return rows.every(x => x.fixed || ((!rules.type || ((leagueMon(x.e) || {data: {}}).data.types || []).includes(rules.type)) && !(legs && legs.has(x.base))));
+  };
+  let cur = slots, curV = (await M.score([cur.map(x => x.ids)], 0))[0];
+  const before = curV, steps = [];
+  for (let r = 0; r < 6; r++) {
+    const cands = [];
+    cur.forEach((s, j) => {
+      if (s.fixed === "all") return;
+      for (const o of opts) {
+        if (s.fixed === "mon" ? o.e !== s.e : (o.e !== s.e && (o.k > 0 || !strong.has(o.e)))) continue;   // a free place: a strong mon's first set, or its own other sets
+        if (o.e === s.e && o.ids.join() === s.ids.join()) continue;
+        const rows = cur.slice(); rows[j] = Object.assign({}, s, {e: o.e, base: o.base, form: o.form, ids: o.ids, set: o.set});
+        if (ok(rows)) cands.push({rows, what: o.e === s.e ? "set" : "mon", from: s, to: rows[j]});
+      }
+    });
+    for (let j = 1; j < 6; j++) { const rows = cur.slice(); [rows[0], rows[j]] = [rows[j], rows[0]]; cands.push({rows, what: "lead", to: rows[0]}); }
+    if (progress) progress(r + 1, cands.length, curV);
+    const q = await M.score(cands.map(c => c.rows.map(x => x.ids)), 2);
+    const top = cands.map((c, i) => [q[i], c]).sort((a, b) => b[0] - a[0]).slice(0, 16).map(x => x[1]);
+    const v = await M.score(top.map(c => c.rows.map(x => x.ids)), 0);
+    let bi = 0; v.forEach((x, i) => { if (x > v[bi]) bi = i; });
+    if (!top.length || v[bi] <= curV + 0.002) break;
+    const c = top[bi]; steps.push({what: c.what, from: c.from, to: c.to, gain: v[bi] - curV});
+    cur = c.rows; curV = v[bi];
+  }
+  return {slots: cur, before, after: curV, steps};
+}
+const modelState = new Map();             // team -> {busy, text, result}
+function applyBuild(team, res) {
+  const out = res.slots.map(x => {
+    if (x.m && x.fixed === "all") return x.m;
+    const m = x.m || blankMon();
+    putLeague(team, m, x.set);
+    return m;
+  });
+  team.mons = out.concat(team.mons.filter(m => !m.species && !out.includes(m)).slice(0, Math.max(0, 6 - out.length)));
+}
+
 function leagueHelper(team, redraw, fmt) {
   const filled = team.mons.filter(m => m.species).length, rules = team.rules || (team.rules = {});
   const F = leagueFit(team, fmt), T = F.T;
   const bare = team.mons.filter(m => m.species && !m.moves.some(Boolean));
   const slotFor = () => { let m = team.mons.find(y => !y.species); if (!m) { m = blankMon(); team.mons.push(m); } return m; };
   const add = c => { const m = slotFor(); putLeague(team, m, c.set); tb.slot = team.mons.indexOf(m); redraw(); };
+  const ms = modelState.get(team) || {};
+  const modelFill = () => {
+    if (ms.busy) return;
+    const st = {busy: true, text: "The model is loading…"}; modelState.set(team, st); redraw();
+    modelBuild(team, fmt, !rules.setsFree, (r, n, v) => { st.text = "The model is building: round " + r + ", " + n.toLocaleString("en") + " teams tried, now " + Math.round(100 * v) + " % against the league's best"; redraw(); })
+      .then(res => { applyBuild(team, res); modelState.set(team, {result: res}); tb.slot = 0; redraw(); },
+        err => { modelState.set(team, {text: "The model could not run here (" + err.message + "); filled from the league's teams instead."}); fillTeam(); });
+  };
   const fillTeam = () => {
     // the league team to fill from: the best-ranked one that holds the most of yours and keeps the rules; for an empty team one
     // of the league's ten best (a new one on every tap)
@@ -10228,8 +10355,15 @@ function leagueHelper(team, redraw, fmt) {
   const why = c => "team no. " + c.rank.toLocaleString("en") + (c.held ? " with " + c.mates.map(nameOf).join(" + ") : "") + " · " + c.set.item + " · " + c.set.moves.join(", ");
   return h("div", {class: "treport"}, h("h2", {}, filled ? "Who fits this team?" : "Build a team"),
     h("div", {class: "fitrules"}, typeSel, legBox,
-      filled < 6 || bare.length ? h("button", {type: "button", class: "hot", onclick: fillTeam, title: "Fill the empty places from the league's best team that has the most of yours, each with the set it plays there"},
-        filled < 6 ? (filled ? "FILL THE TEAM" : "BUILD ONE FOR ME") : "FILL IN THE MISSING SETS") : null),
+      h("label", {class: "sub", title: "Off: your members keep the sets you gave them. On: the model may change their sets (never the Pokémon)"},
+        h("input", {type: "checkbox", checked: rules.setsFree ? "" : null, onchange: ev => { rules.setsFree = ev.target.checked; redraw(); }}), " my sets may change"),
+      h("button", {type: "button", class: "hot", onclick: modelFill, disabled: ms.busy ? "" : null,
+        title: "The league's model builds the team around yours: it tries every Pokémon and set in every free place and who leads, and keeps what wins most against the league's best teams"},
+        filled < 6 ? (filled ? "FILL THE TEAM" : "BUILD ONE FOR ME") : "IMPROVE IT")),
+    ms.busy || ms.text ? h("p", {class: "sub"}, ms.text || "") : null,
+    ms.result ? h("div", {class: "sub", style: "margin:4px 0 8px"}, h("b", {}, "The model built it: " + Math.round(100 * ms.result.before) + " % → " + Math.round(100 * ms.result.after) +
+        " % against the league's 32 best teams."), ms.result.steps.length ? " " + ms.result.steps.map(st => st.what === "lead" ? nameOf(st.to.base) + " leads" :
+        st.what === "set" ? nameOf(st.to.base) + ": another set" : nameOf(st.from.base) + " → " + nameOf(st.to.base)).join(" · ") : " Nothing it tried did better.") : null,
     off.length ? h("p", {class: "sub", style: "color:var(--warn)"}, "Not " + rules.type + ": " + off.map(m => nameOf(m.species)).join(", ") + ".") : null,
     rowsShown.length ? [h("p", {class: "sub"}, (filled ? "What the league's best teams with yours play. " : "The league's best teams start with these. ") +
         "Add = with the set it plays there (" + fmt + "); FILL = the rest of that team. No. 1 leads, as in the game."),
