@@ -356,7 +356,7 @@ moves:
   designer: Emil
 - id: solar-decree
   name: Solar decree
-  type: Fire
+  type: Flying
   category: special
   power: 120
   pp: 5
@@ -394,7 +394,10 @@ moves:
     In double battles, the attack targets one opponent only.
 
 
-    No recharge turn is required. No additional effects outside battle.'
+    No recharge turn is required. No additional effects outside battle.
+
+
+    Power is boosted by 1.5x if harsh sunlight is active'
   similar_to: Fly
   designer: Casper
 - id: soul-slash
