@@ -36,7 +36,7 @@ A Pokemon is complete when every item below is filled in. What each field means:
 | Art | back sprite | 4 / 235 |
 | Art | icon | 4 / 235 |
 | Art | footprint | 222 / 235 |
-| Art | shiny palette | 159 / 235 |
+| Art | shiny palette | 160 / 235 |
 | Art | cry | 187 / 235 |
 
 DS sprites for Origin HeartGold (approved in the sprite studio, not counted in the percentages):
@@ -1048,7 +1048,7 @@ DS sprites for Origin HeartGold (approved in the sprite studio, not counted in t
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon, footprint
 
-### #194 [dompap](data/species/dumpap.yaml) - 14%
+### #194 [dompap](data/species/dumpap.yaml) - 17%
 
 - **Dex page:** category, description, height, weight, body color
 - **Stats:** base stats, ability, EV yield, catch rate, base exp, growth rate, base friendship
@@ -1056,7 +1056,7 @@ DS sprites for Origin HeartGold (approved in the sprite studio, not counted in t
 - **Moves:** level-up moves, TM/HM moves
 - **Location:** encounters
 - **Design:** concept
-- **Art:** front sprite, front animation frame, back sprite, icon, footprint, shiny palette
+- **Art:** front sprite, front animation frame, back sprite, icon, footprint
 
 ### #200 [Javeljar](data/species/javeljar.yaml) - 28%
 
