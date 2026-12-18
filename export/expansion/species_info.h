@@ -890,7 +890,7 @@
         .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_FAST,
         .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD),
-        .abilities = { ABILITY_RUN_AWAY, ABILITY_QUICK_FEET, ABILITY_UNBURDEN },
+        .abilities = { ABILITY_CHEEK_POUCH, ABILITY_QUICK_FEET, ABILITY_UNBURDEN },
         .bodyColor = BODY_COLOR_BLUE,
         .speciesName = _("Coatail"),
         .cryId = CRY_NONE,

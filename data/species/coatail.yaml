@@ -20,7 +20,7 @@ body_color: blue         # red blue yellow green black brown purple gray white p
 
 # --- Battle data ---
 abilities:
-  primary: Run Away
+  primary: Cheek Pouch
   secondary: Quick Feet  # optional
   hidden: Unburden       # optional
 

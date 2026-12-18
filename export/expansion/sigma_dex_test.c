@@ -492,7 +492,7 @@ TEST("Sigma dex: Coatail has the data from its species file")
     EXPECT_EQ(info->baseSpDefense, 67);
     EXPECT_EQ(info->types[0], TYPE_NORMAL);
     EXPECT_EQ(info->types[1], TYPE_NORMAL);
-    EXPECT_EQ(info->abilities[0], ABILITY_RUN_AWAY);
+    EXPECT_EQ(info->abilities[0], ABILITY_CHEEK_POUCH);
     EXPECT_EQ(info->levelUpLearnset[0].move, MOVE_AGILITY);
     EXPECT_EQ(GetSpeciesName(SPECIES_COATAIL)[0], CHAR_C);
 }
