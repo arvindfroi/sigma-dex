@@ -7053,11 +7053,11 @@
 
     [SPECIES_EIVI] =
     {
-        .baseHP = 48,
-        .baseAttack = 70,
-        .baseDefense = 47,
-        .baseSpeed = 67,
-        .baseSpAttack = 60,
+        .baseHP = 58,
+        .baseAttack = 75,
+        .baseDefense = 52,
+        .baseSpeed = 72,
+        .baseSpAttack = 45,
         .baseSpDefense = 48,
         .types = MON_TYPES(TYPE_NORMAL),
         .catchRate = 190,

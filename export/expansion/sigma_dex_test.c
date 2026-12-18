@@ -3872,11 +3872,11 @@ SINGLE_BATTLE_TEST("Sigma dex: S.Rotom can use its first move in battle")
 TEST("Sigma dex: Eivi has the data from its species file")
 {
     const struct SpeciesInfo *info = &gSpeciesInfo[SPECIES_EIVI];
-    EXPECT_EQ(info->baseHP, 48);
-    EXPECT_EQ(info->baseAttack, 70);
-    EXPECT_EQ(info->baseDefense, 47);
-    EXPECT_EQ(info->baseSpeed, 67);
-    EXPECT_EQ(info->baseSpAttack, 60);
+    EXPECT_EQ(info->baseHP, 58);
+    EXPECT_EQ(info->baseAttack, 75);
+    EXPECT_EQ(info->baseDefense, 52);
+    EXPECT_EQ(info->baseSpeed, 72);
+    EXPECT_EQ(info->baseSpAttack, 45);
     EXPECT_EQ(info->baseSpDefense, 48);
     EXPECT_EQ(info->types[0], TYPE_NORMAL);
     EXPECT_EQ(info->types[1], TYPE_NORMAL);

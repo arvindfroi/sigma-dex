@@ -40,7 +40,7 @@ A Pokemon is exported once it has base stats, a valid type, an ability and a lev
 - **Seraphinnen** needs: a name of at most 10 letters
 - **Crystax** needs: an ability that exists in the game
 - **Wondertusk** needs: an ability that exists in the game
-- **Eivdawg** needs: an ability that exists in the game
+- **Eivdawg** needs: an ability that exists in the game, a level-up move that exists in the game
 - **Cicadj** needs: a level-up move that exists in the game
 - **Nebur** needs: an ability that exists in the game
 - **Minant** needs: base stats, an ability that exists in the game, a level-up move that exists in the game

@@ -70,15 +70,6 @@ learnset:
   # e.g. [{level: 1, move: Tackle}, {level: 7, move: Vine Whip}]; level 0 = learned when evolving into this Pokemon
   level_up:
     - {level: 0, move: Foot Ball}
-    - {level: 1, move: Electro Ball}
-    - {level: 6, move: Energy Ball}
-    - {level: 11, move: Gyro Ball}
-    - {level: 16, move: Ice Ball}
-    - {level: 21, move: Mist Ball}
-    - {level: 26, move: Pyro Ball}
-    - {level: 31, move: Shadow Ball}
-    - {level: 36, move: Weather Ball}
-    - {level: 40, move: Focus Energy}
   # e.g. [Cut, Solar Beam] - only the game's TMs and HMs
   tm_hm: [Focus Punch, Calm Mind, Bulk Up, Protect, Return, Brick Break, Torment, Facade,
           Rest, Attract, Thief, Snatch, False Swipe, Fling, Endure, Drain Punch, Flash,
@@ -93,9 +84,9 @@ encounters: []           # e.g. [{location: Route 1, method: grass, levels: 2-4,
 # --- Design ---
 design:
   concept: "Eivind, the gangster pokemon. Kjent for å stå opp for pokemoner som blir hakket på av andre"
-  name_origin:
+  name_origin: Comes from the dwag he shows when he needs to figth
   notes:
-  wishes: "Quick and tanky, but also fragile. Only physical moves."
+  wishes: Quick and tanky. Only physical moves. Make a ability where it can be relentless.
   claude_fill: true      # true = Claude may fill in what is missing
   # fields Claude filled in (people can change them)
   filled_by_claude: [description, body color, footprint]

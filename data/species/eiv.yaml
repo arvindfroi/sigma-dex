@@ -25,12 +25,12 @@ abilities:
   hidden: Skill Link     # optional
 
 base_stats:              # each 1-255
-  hp: 48
-  attack: 70
-  defense: 47
-  sp_attack: 60
+  hp: 58
+  attack: 75
+  defense: 52
+  sp_attack: 45
   sp_defense: 48
-  speed: 67
+  speed: 72
 
 ev_yield: {attack: 1}    # EVs given when defeated, 1-3 points total, e.g. {speed: 1}
 catch_rate: 190          # 3 (legendary) to 255 (very easy)

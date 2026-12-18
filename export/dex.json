@@ -45290,12 +45290,12 @@
         "hidden": "Skill Link"
       },
       "base_stats": {
-        "hp": 48,
-        "attack": 70,
-        "defense": 47,
-        "sp_attack": 60,
+        "hp": 58,
+        "attack": 75,
+        "defense": 52,
+        "sp_attack": 45,
         "sp_defense": 48,
-        "speed": 67
+        "speed": 72
       },
       "ev_yield": {
         "attack": 1
@@ -45542,42 +45542,6 @@
           {
             "level": 0,
             "move": "Foot Ball"
-          },
-          {
-            "level": 1,
-            "move": "Electro Ball"
-          },
-          {
-            "level": 6,
-            "move": "Energy Ball"
-          },
-          {
-            "level": 11,
-            "move": "Gyro Ball"
-          },
-          {
-            "level": 16,
-            "move": "Ice Ball"
-          },
-          {
-            "level": 21,
-            "move": "Mist Ball"
-          },
-          {
-            "level": 26,
-            "move": "Pyro Ball"
-          },
-          {
-            "level": 31,
-            "move": "Shadow Ball"
-          },
-          {
-            "level": 36,
-            "move": "Weather Ball"
-          },
-          {
-            "level": 40,
-            "move": "Focus Energy"
           }
         ],
         "tm_hm": [
@@ -45619,9 +45583,9 @@
       "encounters": [],
       "design": {
         "concept": "Eivind, the gangster pokemon. Kjent for å stå opp for pokemoner som blir hakket på av andre",
-        "name_origin": null,
+        "name_origin": "Comes from the dwag he shows when he needs to figth",
         "notes": null,
-        "wishes": "Quick and tanky, but also fragile. Only physical moves.",
+        "wishes": "Quick and tanky. Only physical moves. Make a ability where it can be relentless.",
         "claude_fill": true,
         "filled_by_claude": [
           "description",
