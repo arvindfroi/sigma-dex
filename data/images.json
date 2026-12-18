@@ -13704,5 +13704,19 @@
     "file": "assets/concept-art/vecrot/8138.png",
     "caption": "[ds-back2] sprite #1477",
     "editor": "Casper"
+  },
+  {
+    "id": 8155,
+    "species": "dumpap",
+    "file": "assets/concept-art/dumpap/8155.png",
+    "caption": "[ds-front2] sprite #1478",
+    "editor": null
+  },
+  {
+    "id": 8156,
+    "species": "dumpap",
+    "file": "assets/concept-art/dumpap/8156.png",
+    "caption": "[ds-back2] sprite #1478",
+    "editor": null
   }
 ]

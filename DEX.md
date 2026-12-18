@@ -208,7 +208,7 @@ What is still missing for each one: [TODO.md](TODO.md)
 | 197 | *open slot* | | | | | |
 | 198 | *open slot* | | | | | |
 | 199 | *open slot* | | | | | |
-| 200 | [Javeljar](data/species/javeljar.yaml) | Fire / Flying | Desolate Land, Flash Fire, Solar Power (H) | 690 |  | 28% |
+| 200 | [Javeljar](data/species/javeljar.yaml) | Fire / Flying | Seraph's Blaze | 690 |  | 28% |
 | 201 | *open slot* | | | | | |
 | 202 | *open slot* | | | | | |
 | 203 | *open slot* | | | | | |
