@@ -13781,5 +13781,47 @@
     "file": "assets/concept-art/fusorax/8190.png",
     "caption": null,
     "editor": "Thomas"
+  },
+  {
+    "id": 8191,
+    "species": "pyrax",
+    "file": "assets/concept-art/pyrax/8191.png",
+    "caption": "[ds-front] sprite #1483",
+    "editor": "Thomas"
+  },
+  {
+    "id": 8192,
+    "species": "pyrax",
+    "file": "assets/concept-art/pyrax/8192.png",
+    "caption": "[ds-back] sprite #1483",
+    "editor": "Thomas"
+  },
+  {
+    "id": 8193,
+    "species": "pyrax",
+    "file": "assets/concept-art/pyrax/8193.png",
+    "caption": "[ds-icon] sprite #1483",
+    "editor": "Thomas"
+  },
+  {
+    "id": 8194,
+    "species": "pyrax",
+    "file": "assets/concept-art/pyrax/8194.png",
+    "caption": "[ds-follower] sprite #1483",
+    "editor": "Thomas"
+  },
+  {
+    "id": 8195,
+    "species": "pyrax",
+    "file": "assets/concept-art/pyrax/8195.png",
+    "caption": "[ds-front2] sprite #1483",
+    "editor": "Thomas"
+  },
+  {
+    "id": 8196,
+    "species": "pyrax",
+    "file": "assets/concept-art/pyrax/8196.png",
+    "caption": "[ds-back2] sprite #1483",
+    "editor": "Thomas"
   }
 ]
