@@ -50069,15 +50069,17 @@
         "hidden": "Solar Power"
       },
       "base_stats": {
-        "hp": 110,
-        "attack": 100,
-        "defense": 85,
+        "hp": 115,
+        "attack": 115,
+        "defense": 100,
         "sp_attack": 135,
         "sp_defense": 100,
-        "speed": 100
+        "speed": 125
       },
       "ev_yield": {
-        "sp_attack": 3
+        "attack": 1,
+        "sp_attack": 1,
+        "speed": 1
       },
       "catch_rate": null,
       "base_exp": null,

@@ -7555,16 +7555,18 @@
 
     [SPECIES_JAVELJAR] =
     {
-        .baseHP = 110,
-        .baseAttack = 100,
-        .baseDefense = 85,
-        .baseSpeed = 100,
+        .baseHP = 115,
+        .baseAttack = 115,
+        .baseDefense = 100,
+        .baseSpeed = 125,
         .baseSpAttack = 135,
         .baseSpDefense = 100,
         .types = MON_TYPES(TYPE_FIRE, TYPE_FLYING),
         .catchRate = 45,
         .expYield = 64,
-        .evYield_SpAttack = 3,
+        .evYield_Attack = 1,
+        .evYield_Speed = 1,
+        .evYield_SpAttack = 1,
         .genderRatio = PERCENT_FEMALE(50),
         .eggCycles = 20,
         .friendship = STANDARD_FRIENDSHIP,
