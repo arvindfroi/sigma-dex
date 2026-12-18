@@ -8904,14 +8904,22 @@ function monSpecies(m) {
 // sets.json (scripts/set_predictor.py, rebuilt on every sync) holds for each of our Pokemon how likely every move, item and
 // ability is, and 1-3 ready sets, for singles and for doubles. It is a guess learned from how players build the official
 // Pokemon in Pokemon Champions (Smogon's monthly usage numbers). Loaded the first time a set editor opens.
-let SETS = null, setsLoading = null;
+// The Sigma league (18 Dec 2026, Arvind: "erstatte ... de set anbefalingene og team autocompleteren ... maskin assistance men det
+// er dårlig så gjerne fiks det"): league_sets.json (the game repo's dex/sim/run/site_export.py) = the sets and teams of the trio
+// league, 204,156 teams that played each other in the game's own battle engine round after round and kept what won. Where the
+// league has a Pokemon in a format, its sets replace the guessed ones (same shape as sets.json: the suggestions, the "Used"
+// column of the move and item lists and every autofill read them), and its teams drive the team autocomplete (teamHelper).
+let SETS = null, setsLoading = null, LEAGUE = null;
 function loadSets(then) {
-  if (!SETS && !setsLoading) setsLoading = fetch("sets.json").then(r => r.ok ? r.json() : {species: {}}).catch(() => ({species: {}}))
-    .then(j => { SETS = j; setsLoading = null; if (then) then(); });
+  if (!SETS && !setsLoading) setsLoading = Promise.all([
+      fetch("sets.json").then(r => r.ok ? r.json() : {species: {}}).catch(() => ({species: {}})),
+      fetch("league_sets.json", {cache: "no-cache"}).then(r => r.ok ? r.json() : null).catch(() => null)])
+    .then(([j, lg]) => { LEAGUE = lg; SETS = j; setsLoading = null; if (then) then(); });
   return SETS;
 }
 let setFormat = remember.get("set-format") === "doubles" ? "doubles" : "singles";
-const predOf = (sid, fmt) => (SETS && SETS.species && (SETS.species[sid] || {})[fmt || setFormat]) || null;
+const leaguePred = (sid, fmt) => (LEAGUE && LEAGUE.species && (LEAGUE.species[sid] || {})[fmt]) || null;
+const predOf = (sid, fmt) => leaguePred(sid, fmt || setFormat) || (SETS && SETS.species && (SETS.species[sid] || {})[fmt || setFormat]) || null;
 // A team used for a story battle opens its suggested sets in that battle's format (2026-11-30, Arvind: "du må også automatisk
 // selecte om det er singles eller doubles fra før"): fmt in data/characters.yaml says how Origin starts the battle (singles,
 // doubles, or both when the player picks). A tap on Singles/Doubles changes it for that team until the page loads again;
@@ -8981,8 +8989,11 @@ function setSuggestions(s, apply, redraw, fmtCtl) {
     h("div", {class: "setbtns"}, p.sets.map(set => h("button", {type: "button", class: "setbtn", onclick: () => apply(set)},
       h("b", {}, set.name), h("span", {class: "mvs"}, set.moves.join(" · ")),
       h("span", {class: "sub"}, [set.item, set.ability, set.nature].filter(Boolean).join(" · ")), h("span", {class: "say"}, set.say)))),
-    h("div", {class: "sub"}, SETS && SETS.sets_by === "set_gen" ? "A tap fills in the whole set; change anything after. Written part by part (moves, ability, item, nature, EVs) by a model that learned from about 15,000 of Smogon's written sets of every generation, from this Pokémon's stats, types, abilities, size and movepool - never its name." : "A tap fills in the whole set; change anything after. These are guesses from how players build the official Pokémon in Pokémon Champions (Smogon's usage numbers), worked out from this Pokémon's stats, types and moves."),
-    setTestBox(s, now, redraw));
+    p.teams ? h("div", {class: "sub", title: "The Sigma league: " + (((LEAGUE.teams || {})[now] || {}).of || 204156).toLocaleString("en") + " teams that played each other in the game's own battles round after round (now round " +
+      ((LEAGUE.epochs || {})[now] || "?") + "), changing sets and members and keeping what won. " + p.teams.toLocaleString("en") + " of its good teams have " + s.data.name + "; its best is no. " + p.best_rank.toLocaleString("en") + "."},
+      "From the Sigma league: the sets " + s.data.name + "'s best teams play. A tap fills in the whole set. \"Used\" in the lists = share of those teams.")
+    : h("div", {class: "sub"}, SETS && SETS.sets_by === "set_gen" ? "A tap fills in the whole set; change anything after. Written part by part (moves, ability, item, nature, EVs) by a model that learned from about 15,000 of Smogon's written sets of every generation, from this Pokémon's stats, types, abilities, size and movepool - never its name." : "A tap fills in the whole set; change anything after. These are guesses from how players build the official Pokémon in Pokémon Champions (Smogon's usage numbers), worked out from this Pokémon's stats, types and moves."),
+    p.teams ? null : setTestBox(s, now, redraw));
 }
 // Battle test of abilities, items and natures (2026-12-01, Arvind: "testet du med ulike ability og slik? ... kan du gjøre det
 // bedre?"): set_tests.json (scripts/sim_variants.py, battles on the Legion) - the first suggested set played in the same
@@ -10119,6 +10130,120 @@ function putSet(team, m, sid) {
   if (battleIv(team) === null) m.ivs = Object.assign(allStats(31), set.ivs || {});
 }
 
+// ---------- the team autocomplete from the Sigma league (18 Dec 2026) ----------
+// LEAGUE.teams[fmt] = {rows: [[mon x6, set x6, rank]], sets: [[mon, ability, item, move x4, nature, ev, iv]], of}: the league's best
+// teams plus every Pokemon's best teams, mon = index into LEAGUE.mons ([site id, battle form sid or ""]). The first mon of a league
+// team leads, as Origin sends a trainer's first Pokemon out first. A member of yours counts as "held" by a league team when that
+// team has the same species (any form). The best fit = the best-ranked league team that holds the most of yours and whose other
+// members keep your rules; its other members come in with the exact sets they play on that team (they were tested together).
+const leagueTeams = fmt => { const T = LEAGUE && LEAGUE.teams && LEAGUE.teams[fmt]; return T && (T.rows || []).length ? T : null; };
+function leagueMon(e) {                     // a league mon as the site's Pokemon (its battle form dressed as one)
+  if (!LEAGUE._sp) LEAGUE._sp = new Map();
+  if (!LEAGUE._sp.has(e)) { const [base, form] = LEAGUE.mons[e]; LEAGUE._sp.set(e, byId.has(base) ? monSpecies({species: base, form}) : null); }
+  return LEAGUE._sp.get(e);
+}
+function leagueSet(T, k) {
+  const r = T.sets[k], N = LEAGUE.names, [base, form] = LEAGUE.mons[r[0]];
+  return {base, form, moves: r.slice(3, 7).map(i => N.move[i]), ability: N.ability[r[1]], item: N.item[r[2]], nature: N.nature[r[7]], evs: N.ev[r[8]], ivs: N.iv[r[9]]};
+}
+function leagueFit(team, fmt) {
+  const T = leagueTeams(fmt);
+  if (!T) return null;
+  const rules = team.rules || {}, legs = rules.noLegend ? legendSet() : null;
+  const have = new Set(team.mons.filter(m => m.species).map(m => (speciesByName(m.species) || {}).id).filter(Boolean));
+  const ok = e => { const x = leagueMon(e); return !!x && (!rules.type || (x.data.types || []).includes(rules.type)) && !(legs && legs.has(LEAGUE.mons[e][0])); };
+  const best = new Map(), count = new Map(), okRows = [];
+  let top = null;
+  for (const row of T.rows) {
+    const bases = row.slice(0, 6).map(e => LEAGUE.mons[e][0]);
+    const held = bases.filter(b => have.has(b)).length, rank = row[12];
+    if (!top || held > top.held || (held === top.held && rank < top.rank)) top = {row, held, rank};
+    if (row.slice(0, 6).some((e, j) => !have.has(bases[j]) && !ok(e))) continue;      // its other members must keep the rules
+    okRows.push({row, held, rank});
+    row.slice(0, 6).forEach((e, j) => {
+      if (have.has(bases[j])) return;
+      if (held) count.set(e, (count.get(e) || 0) + 1);
+      const b = best.get(e);
+      if (!b || held > b.held || (held === b.held && (rank < b.rank || (rank === b.rank && j < b.j)))) best.set(e, {e, held, rank, row, j});
+    });
+  }
+  const rows = [...best.values()].sort((a, b) => b.held - a.held || a.rank - b.rank || a.j - b.j);
+  rows.forEach(c => { c.x = leagueMon(c.e); c.n = count.get(c.e) || 0; c.set = leagueSet(T, c.row[6 + c.j]);
+    c.mates = c.row.slice(0, 6).map(e => LEAGUE.mons[e][0]).filter(b => have.has(b)); });
+  okRows.sort((a, b) => b.held - a.held || a.rank - b.rank);
+  return {T, rows, top, have, okRows};
+}
+// a league set into a team slot: ability only if this Pokemon (its form) has it; the battle's IVs win over the set's
+function putLeague(team, m, set) {
+  m.species = set.base;
+  if (set.form) m.form = set.form; else delete m.form;
+  const s = monSpecies(m), ab = (s && s.data.abilities) || {}, abs = [ab.primary, ab.secondary, ab.hidden].filter(filled);
+  m.ability = abs.includes(set.ability) ? set.ability : abs[0] || "";
+  m.moves = set.moves.concat(["", "", "", ""]).slice(0, 4);
+  m.item = set.item || "";
+  if (set.nature) m.nature = set.nature;
+  m.evs = Object.assign(allStats(0), set.evs || {});
+  if (battleIv(team) === null) m.ivs = Object.assign(allStats(31), set.ivs || {});
+}
+function leagueHelper(team, redraw, fmt) {
+  const filled = team.mons.filter(m => m.species).length, rules = team.rules || (team.rules = {});
+  const F = leagueFit(team, fmt), T = F.T;
+  const bare = team.mons.filter(m => m.species && !m.moves.some(Boolean));
+  const slotFor = () => { let m = team.mons.find(y => !y.species); if (!m) { m = blankMon(); team.mons.push(m); } return m; };
+  const add = c => { const m = slotFor(); putLeague(team, m, c.set); tb.slot = team.mons.indexOf(m); redraw(); };
+  const fillTeam = () => {
+    // the league team to fill from: the best-ranked one that holds the most of yours and keeps the rules; for an empty team one
+    // of the league's ten best (a new one on every tap)
+    const G = leagueFit(team, fmt), pool = filled ? G.okRows.slice(0, 1) : G.okRows.slice(0, 10);
+    const pick = pool.length ? pool[filled ? 0 : Math.floor(Math.random() * pool.length)] : null;
+    const have = new Set(G.have);
+    if (pick) pick.row.slice(0, 6).forEach((e, j) => {
+      const base = LEAGUE.mons[e][0];
+      if (have.has(base) || team.mons.filter(m => m.species).length >= 6) return;
+      putLeague(team, slotFor(), leagueSet(T, pick.row[6 + j])); have.add(base);
+    });
+    // members without moves: the set they play on that league team, else their own top league set, else the suggested one
+    const row = pick ? pick.row : G.top && G.top.row;
+    for (const m of team.mons) {
+      if (!m.species || m.moves.some(Boolean)) continue;
+      const id = (speciesByName(m.species) || {}).id, j = row ? row.slice(0, 6).findIndex(e => LEAGUE.mons[e][0] === id) : -1;
+      const set = j >= 0 ? leagueSet(T, row[6 + j]) : null;
+      if (set && (m.form || "") === (set.form || "")) { putLeague(team, m, set); continue; }
+      const lp = id && leaguePred(m.form || id, fmt);
+      if (lp && lp.sets.length) putLeague(team, m, Object.assign({}, lp.sets[0], {base: id, form: m.form || ""}));
+      else if (id) putSet(team, m, id);
+    }
+    // the whole team is that league team: its order, so the one the league leads with goes first (Origin sends no. 1 out)
+    const at = m => row ? row.slice(0, 6).findIndex(e => LEAGUE.mons[e][0] === (speciesByName(m.species) || {}).id) : -1;
+    if (row && team.mons.filter(m => m.species).length === 6 && team.mons.every(m => !m.species || at(m) >= 0)) team.mons.sort((a, b) => at(a) - at(b));
+    tb.slot = 0;
+    redraw();
+  };
+  const rowsShown = filled >= 6 ? [] : F.rows.slice(0, 8);
+  const typeSel = h("select", {"aria-label": "Only one type", onchange: ev => { rules.type = ev.target.value; redraw(); }},
+    h("option", {value: ""}, "any types"), DEX.types.map(t => h("option", {value: t, selected: rules.type === t ? "" : null}, "only " + t + " (monotype)")));
+  const legBox = h("label", {class: "sub"}, h("input", {type: "checkbox", checked: rules.noLegend ? "" : null, onchange: ev => { rules.noLegend = ev.target.checked; redraw(); }}), " no legendary or mythical");
+  const off = rules.type ? team.mons.filter(m => m.species && !monTypes(m).includes(rules.type)) : [];
+  const of = T.of ? T.of.toLocaleString("en") : "204,156";
+  const why = c => "team no. " + c.rank.toLocaleString("en") + (c.held ? " with " + c.mates.map(nameOf).join(" + ") : "") + " · " + c.set.item + " · " + c.set.moves.join(", ");
+  return h("div", {class: "treport"}, h("h2", {}, filled ? "Who fits this team?" : "Build a team"),
+    h("div", {class: "fitrules"}, typeSel, legBox,
+      filled < 6 || bare.length ? h("button", {type: "button", class: "hot", onclick: fillTeam, title: "Fill the empty places from the league's best team that has the most of yours, each with the set it plays there"},
+        filled < 6 ? (filled ? "FILL THE TEAM" : "BUILD ONE FOR ME") : "FILL IN THE MISSING SETS") : null),
+    off.length ? h("p", {class: "sub", style: "color:var(--warn)"}, "Not " + rules.type + ": " + off.map(m => nameOf(m.species)).join(", ") + ".") : null,
+    rowsShown.length ? [h("p", {class: "sub"}, (filled ? "What the league's best teams with yours play. " : "The league's best teams start with these. ") +
+        "Add = with the set it plays there (" + fmt + "); FILL = the rest of that team. No. 1 leads, as in the game."),
+      h("div", {class: "fits"}, rowsShown.map(c => { const sid = c.set.form || c.set.base, icon = (DEX.ds_sprites[sid] || DEX.ds_sprites[c.set.base] || {}).icon;
+        return h("div", {class: "fit"},
+          icon ? h("img", {class: "px", src: icon, alt: ""}) : null,
+          h("div", {class: "fitwho"}, h("button", {type: "button", class: "linkish", title: "Open " + nameOf(c.set.base) + "'s page", onclick: () => openDetail(byId.get(c.set.base))}, c.x.data.name),
+            " ", h("span", {class: "types"}, (c.x.data.types || []).map(typeChip)),
+            h("div", {class: "sub", title: c.n > 1 ? c.n + " of the league's best teams with yours have it" : ""}, why(c))),
+          h("button", {type: "button", class: "small", onclick: () => add(c)}, "Add")); }))]
+      : filled < 6 ? h("p", {class: "sub"}, "No league team fits these rules.") : null,
+    h("p", {class: "sub"}, "From the Sigma league: " + of + " teams that played each other in the game's own battles (round " + ((LEAGUE.epochs || {})[fmt] || "?") + ") and kept what won."));
+}
+
 // Teambuilder helper (30 Nov 2026) + autocomplete (1 Dec 2026, Arvind: "lage gode lag som også har begrensinger? slik som en
 // type eller ingen legendary/mythical mons ... folk kan endre på så mye de vil og hvis de ikke orker mer så kan du
 // autocomplete"). The list: who would fill this team's holes (resisting what it is weak to, hitting what it cannot hit
@@ -10127,7 +10252,10 @@ function putSet(team, m, sid) {
 // without moves get their suggested set too. Everything can be changed afterwards.
 function teamHelper(team, redraw) {
   const filled = team.mons.filter(m => m.species).length;
-  loadSets(redraw);                   // its suggested set goes in with it; the list works before the sets have loaded
+  // the league's teams when it has this format (18 Dec 2026); the old guesses below for a format it has not played yet
+  const lfmt = (battleFormat(team) || {}).fmt || setFormat;
+  if (!loadSets(redraw)) return h("div", {class: "treport"}, h("h2", {}, filled ? "Who fits this team?" : "Build a team"), h("p", {class: "sub"}, "Loading..."));
+  if (leagueTeams(lfmt)) return leagueHelper(team, redraw, lfmt);
   const rules = team.rules || (team.rules = {});
   const rows = filled >= 6 ? [] : fitRows(team).slice(0, 8);
   const bare = team.mons.filter(m => m.species && !m.moves.some(Boolean) && ((predOf((speciesByName(m.species) || {}).id) || {}).sets || []).length);
