@@ -52,11 +52,5 @@
     "species": "ability:psychic-puppeteer",
     "row": "new ability psychic-puppeteer (saved by Emil Venge-Kvamme)",
     "problem": "the name 'Psychic Puppeteer' is 17 characters, the game fits at most 16 (saved anyway; the game will show a shorter name)"
-  },
-  {
-    "id": 5032,
-    "species": "reorder",
-    "row": "reorder (saved by Arvind)",
-    "problem": "the dex changed while this new order was being made, so it was not used; open Change dex numbers again"
   }
 ]

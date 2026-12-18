@@ -1,5 +1,5 @@
 # Sigma Dex species file. What every field means: docs/DEX_DATA.md#field-guide
-dex: 237
+dex: 236
 name: Endermon
 
 credits:
@@ -10,7 +10,7 @@ types: [Psychic]         # 1 or 2 types, e.g. [Grass, Steel]
 
 # --- Pokedex page ---
 category: Void           # e.g. Seed  (shown in game as "Seed Pokemon"), max 12 characters
-description: |           # the Pokedex entry text: max 4 lines of about 40 characters
+description: |           # the Pokedex entry text: max 3 lines of about 40 characters (the game shows 3)
   It is very tall and silent. It teleports
   from place to place and gets angry if
   anyone looks it straight in the eyes.

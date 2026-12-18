@@ -51,10 +51,9 @@ A Pokemon is exported once it has base stats, a valid type, an ability and a lev
 - **Clut** needs: an ability that exists in the game
 - **Crabatoa** needs: a level-up move that exists in the game
 - **Mossodon** needs: an ability that exists in the game
-- **Vecrot** needs: an ability that exists in the game, a level-up move that exists in the game
 - **Basilikan** needs: base stats, an ability that exists in the game, a level-up move that exists in the game
+- **Vecrot** needs: an ability that exists in the game, a level-up move that exists in the game
 - **Dompap** needs: base stats, an ability that exists in the game, a level-up move that exists in the game
-- **Javeljar** needs: an ability that exists in the game
 - **Balleisk** needs: an ability that exists in the game
 - **Greation** needs: an ability that exists in the game
 - **Ultragon** needs: an ability that exists in the game
@@ -68,6 +67,7 @@ A Pokemon is exported once it has base stats, a valid type, an ability and a lev
 - **Moosus** needs: an ability that exists in the game
 - **Rockedeer** needs: an ability that exists in the game
 - **Withstar** needs: an ability that exists in the game
+- **Javeljar** needs: an ability that exists in the game
 - **Maagamad** needs: an ability that exists in the game
 - **Gravriel** needs: an ability that exists in the game
 - **Sabertann** needs: an ability that exists in the game

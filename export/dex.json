@@ -49633,6 +49633,87 @@
     },
     {
       "dex": 191,
+      "name": "Basilikan",
+      "credits": {
+        "designer": "Noora",
+        "artist": "Noora"
+      },
+      "types": [
+        "Water"
+      ],
+      "category": null,
+      "description": "A water gliding lizard that moves swiftly on its two hind legs. It uses its sharp tail as a whip to cause powerful blows. It's also shy of nature, and is covered from head to tail with spikes to puncture skin when approached unwanted.",
+      "height_m": 2.16,
+      "weight_kg": 40,
+      "body_color": "blue",
+      "abilities": {
+        "primary": null,
+        "secondary": null,
+        "hidden": null
+      },
+      "base_stats": {
+        "hp": null,
+        "attack": null,
+        "defense": null,
+        "sp_attack": null,
+        "sp_defense": null,
+        "speed": null
+      },
+      "ev_yield": null,
+      "catch_rate": 130,
+      "base_exp": null,
+      "growth_rate": null,
+      "base_friendship": null,
+      "gender": null,
+      "egg_groups": [],
+      "egg_cycles": null,
+      "held_items": {
+        "common": null,
+        "rare": null
+      },
+      "evolutions": [],
+      "forms": [],
+      "learnset": {
+        "level_up": [],
+        "tm_hm": [],
+        "tutor": [],
+        "egg": []
+      },
+      "encounters": [],
+      "design": {
+        "concept": "A water gliding lizard, standing on its two hind legs with not much use of its short arms. With sharp spikes from it's head to it's tail.",
+        "name_origin": "Name comes from the water gliding lizard \"Basilisk.\"",
+        "notes": null,
+        "wishes": "A quick Pokemon who walks on two legs.",
+        "claude_fill": true,
+        "filled_by_claude": [],
+        "body_shape": "an upright body on two legs with a tail",
+        "movement": "It walks upright on two legs.",
+        "look": "color is turquoise. With a long, spiked tail, and spikes from up its back to its head. It has shorter arms and long legs to carry itself on two legs."
+      },
+      "assets": {
+        "concept_art": "assets/concept-art/basilikan/8020.png",
+        "front_sprite": null,
+        "front_anim": null,
+        "back_sprite": null,
+        "icon": null,
+        "footprint": null,
+        "shiny_palette": "assets/shiny/basilikan.json",
+        "cry": "assets/cries/basilikan.json"
+      },
+      "engine": {
+        "no_flip": false,
+        "elevation": 0,
+        "front_y_offset": null,
+        "back_y_offset": null,
+        "icon_palette": null,
+        "safari_flee_rate": 0,
+        "anim_from": "Snorlax"
+      },
+      "id": "basilikan"
+    },
+    {
+      "dex": 192,
       "name": "Vecrot",
       "credits": {
         "designer": "Casper",
@@ -49713,7 +49794,7 @@
       "id": "vecrot"
     },
     {
-      "dex": 192,
+      "dex": 193,
       "name": "Beareter",
       "credits": {
         "designer": "Frøkk og Arvind",
@@ -49886,87 +49967,6 @@
       "id": "beareter"
     },
     {
-      "dex": 193,
-      "name": "Basilikan",
-      "credits": {
-        "designer": "Noora",
-        "artist": "Noora"
-      },
-      "types": [
-        "Water"
-      ],
-      "category": null,
-      "description": "A water gliding lizard that moves swiftly on its two hind legs. It uses its sharp tail as a whip to cause powerful blows. It's also shy of nature, and is covered from head to tail with spikes to puncture skin when approached unwanted.",
-      "height_m": 2.16,
-      "weight_kg": 40,
-      "body_color": "blue",
-      "abilities": {
-        "primary": null,
-        "secondary": null,
-        "hidden": null
-      },
-      "base_stats": {
-        "hp": null,
-        "attack": null,
-        "defense": null,
-        "sp_attack": null,
-        "sp_defense": null,
-        "speed": null
-      },
-      "ev_yield": null,
-      "catch_rate": 130,
-      "base_exp": null,
-      "growth_rate": null,
-      "base_friendship": null,
-      "gender": null,
-      "egg_groups": [],
-      "egg_cycles": null,
-      "held_items": {
-        "common": null,
-        "rare": null
-      },
-      "evolutions": [],
-      "forms": [],
-      "learnset": {
-        "level_up": [],
-        "tm_hm": [],
-        "tutor": [],
-        "egg": []
-      },
-      "encounters": [],
-      "design": {
-        "concept": "A water gliding lizard, standing on its two hind legs with not much use of its short arms. With sharp spikes from it's head to it's tail.",
-        "name_origin": "Name comes from the water gliding lizard \"Basilisk.\"",
-        "notes": null,
-        "wishes": "A quick Pokemon who walks on two legs.",
-        "claude_fill": true,
-        "filled_by_claude": [],
-        "body_shape": "an upright body on two legs with a tail",
-        "movement": "It walks upright on two legs.",
-        "look": "color is turquoise. With a long, spiked tail, and spikes from up its back to its head. It has shorter arms and long legs to carry itself on two legs."
-      },
-      "assets": {
-        "concept_art": "assets/concept-art/basilikan/8020.png",
-        "front_sprite": null,
-        "front_anim": null,
-        "back_sprite": null,
-        "icon": null,
-        "footprint": null,
-        "shiny_palette": "assets/shiny/basilikan.json",
-        "cry": "assets/cries/basilikan.json"
-      },
-      "engine": {
-        "no_flip": false,
-        "elevation": 0,
-        "front_y_offset": null,
-        "back_y_offset": null,
-        "icon_palette": null,
-        "safari_flee_rate": 0,
-        "anim_from": "Snorlax"
-      },
-      "id": "basilikan"
-    },
-    {
       "dex": 194,
       "name": "Dompap",
       "credits": {
@@ -50048,171 +50048,7 @@
       "id": "dumpap"
     },
     {
-      "dex": 200,
-      "name": "Javeljar",
-      "credits": {
-        "designer": "Casper",
-        "artist": "Casper"
-      },
-      "types": [
-        "Fire",
-        "Flying"
-      ],
-      "category": "Kristiansand",
-      "description": null,
-      "height_m": null,
-      "weight_kg": null,
-      "body_color": null,
-      "abilities": {
-        "primary": "Seraph's Blaze",
-        "secondary": null,
-        "hidden": null
-      },
-      "base_stats": {
-        "hp": 115,
-        "attack": 110,
-        "defense": 100,
-        "sp_attack": 140,
-        "sp_defense": 100,
-        "speed": 125
-      },
-      "ev_yield": {
-        "sp_attack": 3
-      },
-      "catch_rate": null,
-      "base_exp": null,
-      "growth_rate": null,
-      "base_friendship": null,
-      "gender": null,
-      "egg_groups": [],
-      "egg_cycles": null,
-      "held_items": {
-        "common": null,
-        "rare": null
-      },
-      "evolutions": [],
-      "forms": [],
-      "learnset": {
-        "level_up": [
-          {
-            "level": 1,
-            "move": "Morning Sun"
-          },
-          {
-            "level": 1,
-            "move": "Ember"
-          },
-          {
-            "level": 1,
-            "move": "Leer"
-          },
-          {
-            "level": 1,
-            "move": "Peck"
-          },
-          {
-            "level": 6,
-            "move": "Quick Attack"
-          },
-          {
-            "level": 12,
-            "move": "Flame Charge"
-          },
-          {
-            "level": 18,
-            "move": "Wing Attack"
-          },
-          {
-            "level": 24,
-            "move": "Sunny Day"
-          },
-          {
-            "level": 30,
-            "move": "Air Slash"
-          },
-          {
-            "level": 36,
-            "move": "Flamethrower"
-          },
-          {
-            "level": 42,
-            "move": "Roost"
-          },
-          {
-            "level": 48,
-            "move": "Solar Beam"
-          },
-          {
-            "level": 54,
-            "move": "Bitter Blade"
-          },
-          {
-            "level": 60,
-            "move": "Tailwind"
-          },
-          {
-            "level": 64,
-            "move": "Heat Wave"
-          },
-          {
-            "level": 70,
-            "move": "Hurricane"
-          },
-          {
-            "level": 78,
-            "move": "Fire Blast"
-          },
-          {
-            "level": 84,
-            "move": "Sky Attack"
-          },
-          {
-            "level": 90,
-            "move": "Overheat"
-          },
-          {
-            "level": 96,
-            "move": "Solar decree"
-          }
-        ],
-        "tm_hm": [],
-        "tutor": [],
-        "egg": []
-      },
-      "encounters": [],
-      "design": {
-        "concept": "Legendary solar pokemon guarding the great weather in krs, known to stop by fiskebrygga, known for its warm nature and being the steed of Kristian kvart.",
-        "name_origin": null,
-        "notes": null,
-        "wishes": null,
-        "claude_fill": true,
-        "filled_by_claude": [],
-        "body_shape": "a body with two or more pairs of wings",
-        "movement": "It walks on four legs.",
-        "look": "white-feathered griffin with a royal blue crest, a long golden beak covering its entire face and four clawed legs. Its four wings have golden and orange tips, with two halves of a sun on its upper wings that can form a sun. A glowing orange chest and a long white tail with a sleek golden dagger."
-      },
-      "assets": {
-        "concept_art": "assets/concept-art/javeljar/8091.webp",
-        "front_sprite": null,
-        "front_anim": null,
-        "back_sprite": null,
-        "icon": null,
-        "footprint": null,
-        "shiny_palette": null,
-        "cry": null
-      },
-      "engine": {
-        "no_flip": false,
-        "elevation": 0,
-        "front_y_offset": null,
-        "back_y_offset": null,
-        "icon_palette": null,
-        "safari_flee_rate": 0
-      },
-      "id": "javeljar"
-    },
-    {
-      "dex": 215,
+      "dex": 195,
       "name": "Mantrage",
       "credits": {
         "designer": "Casper",
@@ -50398,7 +50234,7 @@
       "id": "kvartide"
     },
     {
-      "dex": 216,
+      "dex": 215,
       "name": "Balleisk",
       "credits": {
         "designer": "Arvind",
@@ -50653,7 +50489,7 @@
       "id": "balleisk"
     },
     {
-      "dex": 217,
+      "dex": 216,
       "name": "Greation",
       "credits": {
         "designer": "Arvind",
@@ -50926,7 +50762,7 @@
       "id": "greation"
     },
     {
-      "dex": 218,
+      "dex": 217,
       "name": "Ultragon",
       "credits": {
         "designer": "Arvind",
@@ -51273,7 +51109,7 @@
       "id": "ultragon"
     },
     {
-      "dex": 219,
+      "dex": 218,
       "name": "Santrock",
       "credits": {
         "designer": "Casper",
@@ -51535,7 +51371,7 @@
       "id": "santrock"
     },
     {
-      "dex": 220,
+      "dex": 219,
       "name": "Cindreon",
       "credits": {
         "designer": "Casper",
@@ -51806,7 +51642,7 @@
       "id": "cindreon"
     },
     {
-      "dex": 221,
+      "dex": 220,
       "name": "Custodix",
       "credits": {
         "designer": "Casper",
@@ -52114,7 +51950,7 @@
       "id": "custodix"
     },
     {
-      "dex": 222,
+      "dex": 221,
       "name": "Primal Gem",
       "credits": {
         "designer": "Joar",
@@ -52342,7 +52178,7 @@
       "id": "primal-gem"
     },
     {
-      "dex": 223,
+      "dex": 222,
       "name": "Iron Bulb",
       "credits": {
         "designer": "Arvind",
@@ -52572,7 +52408,7 @@
       "id": "iron-wire"
     },
     {
-      "dex": 224,
+      "dex": 223,
       "name": "Wild Claws",
       "credits": {
         "designer": "Emil",
@@ -52814,7 +52650,7 @@
       "id": "wild-claws"
     },
     {
-      "dex": 225,
+      "dex": 224,
       "name": "Thooji",
       "credits": {
         "designer": "Arvind",
@@ -53041,7 +52877,7 @@
       "id": "thooji"
     },
     {
-      "dex": 226,
+      "dex": 225,
       "name": "Goatjo",
       "credits": {
         "designer": "Ruben",
@@ -53303,7 +53139,7 @@
       "id": "goatjo"
     },
     {
-      "dex": 227,
+      "dex": 226,
       "name": "Sukunomon",
       "credits": {
         "designer": "Ivar",
@@ -53553,7 +53389,7 @@
       "id": "sukunomon"
     },
     {
-      "dex": 228,
+      "dex": 227,
       "name": "Entrigon",
       "credits": {
         "designer": "Ivar",
@@ -53841,7 +53677,7 @@
       "id": "entrigon"
     },
     {
-      "dex": 229,
+      "dex": 228,
       "name": "Tsunamo",
       "credits": {
         "designer": "Ivar",
@@ -54109,7 +53945,7 @@
       "id": "tsunamo"
     },
     {
-      "dex": 230,
+      "dex": 229,
       "name": "Gravideity",
       "credits": {
         "designer": "Ruben",
@@ -54258,7 +54094,7 @@
       "id": "gravideity"
     },
     {
-      "dex": 231,
+      "dex": 230,
       "name": "Gingalaxy",
       "credits": {
         "designer": "Arvind",
@@ -54480,7 +54316,7 @@
       "id": "pegalaxy"
     },
     {
-      "dex": 232,
+      "dex": 231,
       "name": "Helldes",
       "credits": {
         "designer": "Ruben",
@@ -54714,7 +54550,7 @@
       "id": "helldes"
     },
     {
-      "dex": 233,
+      "dex": 232,
       "name": "Ledrake",
       "credits": {
         "designer": "Arvind",
@@ -54938,7 +54774,7 @@
       "id": "ledrake"
     },
     {
-      "dex": 234,
+      "dex": 233,
       "name": "Felk",
       "credits": {
         "designer": "Ruben",
@@ -55204,7 +55040,7 @@
       "id": "felk"
     },
     {
-      "dex": 235,
+      "dex": 234,
       "name": "Moosus",
       "credits": {
         "designer": "Arvind",
@@ -55470,7 +55306,7 @@
       "id": "moosus"
     },
     {
-      "dex": 236,
+      "dex": 235,
       "name": "Rockedeer",
       "credits": {
         "designer": "Ruben",
@@ -55724,7 +55560,7 @@
       "id": "rockedeer"
     },
     {
-      "dex": 237,
+      "dex": 236,
       "name": "Endermon",
       "credits": {
         "designer": "Arvind",
@@ -55981,7 +55817,7 @@
       "id": "endermon"
     },
     {
-      "dex": 238,
+      "dex": 237,
       "name": "Crepawmon",
       "credits": {
         "designer": "Arvind",
@@ -56259,7 +56095,7 @@
       "id": "crepawmon"
     },
     {
-      "dex": 239,
+      "dex": 238,
       "name": "Viltector",
       "credits": {
         "designer": "Arvind",
@@ -56484,7 +56320,7 @@
       "id": "viltector"
     },
     {
-      "dex": 240,
+      "dex": 239,
       "name": "Withstar",
       "credits": {
         "designer": "Arvind",
@@ -56738,7 +56574,406 @@
       "id": "withstar"
     },
     {
+      "dex": 240,
+      "name": "Javeljar",
+      "credits": {
+        "designer": "Casper",
+        "artist": "Casper"
+      },
+      "types": [
+        "Fire",
+        "Flying"
+      ],
+      "category": "Kristiansand",
+      "description": null,
+      "height_m": null,
+      "weight_kg": null,
+      "body_color": null,
+      "abilities": {
+        "primary": "Seraph's Blaze",
+        "secondary": null,
+        "hidden": null
+      },
+      "base_stats": {
+        "hp": 115,
+        "attack": 110,
+        "defense": 100,
+        "sp_attack": 140,
+        "sp_defense": 100,
+        "speed": 125
+      },
+      "ev_yield": {
+        "sp_attack": 3
+      },
+      "catch_rate": null,
+      "base_exp": null,
+      "growth_rate": null,
+      "base_friendship": null,
+      "gender": null,
+      "egg_groups": [],
+      "egg_cycles": null,
+      "held_items": {
+        "common": null,
+        "rare": null
+      },
+      "evolutions": [],
+      "forms": [],
+      "learnset": {
+        "level_up": [
+          {
+            "level": 1,
+            "move": "Morning Sun"
+          },
+          {
+            "level": 1,
+            "move": "Ember"
+          },
+          {
+            "level": 1,
+            "move": "Leer"
+          },
+          {
+            "level": 1,
+            "move": "Peck"
+          },
+          {
+            "level": 6,
+            "move": "Quick Attack"
+          },
+          {
+            "level": 12,
+            "move": "Flame Charge"
+          },
+          {
+            "level": 18,
+            "move": "Wing Attack"
+          },
+          {
+            "level": 24,
+            "move": "Sunny Day"
+          },
+          {
+            "level": 30,
+            "move": "Air Slash"
+          },
+          {
+            "level": 36,
+            "move": "Flamethrower"
+          },
+          {
+            "level": 42,
+            "move": "Roost"
+          },
+          {
+            "level": 48,
+            "move": "Solar Beam"
+          },
+          {
+            "level": 54,
+            "move": "Bitter Blade"
+          },
+          {
+            "level": 60,
+            "move": "Tailwind"
+          },
+          {
+            "level": 64,
+            "move": "Heat Wave"
+          },
+          {
+            "level": 70,
+            "move": "Hurricane"
+          },
+          {
+            "level": 78,
+            "move": "Fire Blast"
+          },
+          {
+            "level": 84,
+            "move": "Sky Attack"
+          },
+          {
+            "level": 90,
+            "move": "Overheat"
+          },
+          {
+            "level": 96,
+            "move": "Solar decree"
+          }
+        ],
+        "tm_hm": [],
+        "tutor": [],
+        "egg": []
+      },
+      "encounters": [],
+      "design": {
+        "concept": "Legendary solar pokemon guarding the great weather in krs, known to stop by fiskebrygga, known for its warm nature and being the steed of Kristian kvart.",
+        "name_origin": null,
+        "notes": null,
+        "wishes": null,
+        "claude_fill": true,
+        "filled_by_claude": [],
+        "body_shape": "a body with two or more pairs of wings",
+        "movement": "It walks on four legs.",
+        "look": "white-feathered griffin with a royal blue crest, a long golden beak covering its entire face and four clawed legs. Its four wings have golden and orange tips, with two halves of a sun on its upper wings that can form a sun. A glowing orange chest and a long white tail with a sleek golden dagger."
+      },
+      "assets": {
+        "concept_art": "assets/concept-art/javeljar/8091.webp",
+        "front_sprite": null,
+        "front_anim": null,
+        "back_sprite": null,
+        "icon": null,
+        "footprint": null,
+        "shiny_palette": null,
+        "cry": null
+      },
+      "engine": {
+        "no_flip": false,
+        "elevation": 0,
+        "front_y_offset": null,
+        "back_y_offset": null,
+        "icon_palette": null,
+        "safari_flee_rate": 0
+      },
+      "id": "javeljar"
+    },
+    {
       "dex": 241,
+      "name": "Bergflabb",
+      "credits": {
+        "designer": "Emil Venge-Kvamme",
+        "artist": null
+      },
+      "types": [
+        "Water",
+        "Ground"
+      ],
+      "category": "Bergen",
+      "description": "A rare Pokémon of the Bergen fjords.\nThe seven mountains on its back form a\nliving ecosystem.\n",
+      "height_m": 99,
+      "weight_kg": 9999,
+      "body_color": "brown",
+      "abilities": {
+        "primary": "Primordial Sea",
+        "secondary": null,
+        "hidden": null
+      },
+      "base_stats": {
+        "hp": 150,
+        "attack": 140,
+        "defense": 130,
+        "sp_attack": 110,
+        "sp_defense": 110,
+        "speed": 50
+      },
+      "ev_yield": {
+        "hp": 3
+      },
+      "catch_rate": 3,
+      "base_exp": 306,
+      "growth_rate": "slow",
+      "base_friendship": 0,
+      "gender": "genderless",
+      "egg_groups": [
+        "undiscovered"
+      ],
+      "egg_cycles": 120,
+      "held_items": {
+        "common": null,
+        "rare": null
+      },
+      "evolutions": [],
+      "forms": [],
+      "learnset": {
+        "level_up": [
+          {
+            "level": 1,
+            "move": "Ancient Power"
+          },
+          {
+            "level": 1,
+            "move": "Sand Tomb"
+          },
+          {
+            "level": 1,
+            "move": "Scary Face"
+          },
+          {
+            "level": 1,
+            "move": "Water Gun"
+          },
+          {
+            "level": 10,
+            "move": "Aqua Jet"
+          },
+          {
+            "level": 12,
+            "move": "Water Pulse"
+          },
+          {
+            "level": 12,
+            "move": "Bite"
+          },
+          {
+            "level": 20,
+            "move": "Bulldoze"
+          },
+          {
+            "level": 24,
+            "move": "Razor Shell"
+          },
+          {
+            "level": 33,
+            "move": "Liquidation"
+          },
+          {
+            "level": 39,
+            "move": "Earth Power"
+          },
+          {
+            "level": 42,
+            "move": "Crunch"
+          },
+          {
+            "level": 49,
+            "move": "Earthquake"
+          },
+          {
+            "level": 54,
+            "move": "Rest"
+          },
+          {
+            "level": 62,
+            "move": "Rain Dance"
+          },
+          {
+            "level": 65,
+            "move": "Muddy Water"
+          },
+          {
+            "level": 72,
+            "move": "Wave Crash"
+          }
+        ],
+        "tm_hm": [
+          "Water Pulse",
+          "Roar",
+          "Toxic",
+          "Hail",
+          "Hidden Power",
+          "Sunny Day",
+          "Ice Beam",
+          "Hyper Beam",
+          "Protect",
+          "Rain Dance",
+          "Frustration",
+          "Thunder",
+          "Earthquake",
+          "Return",
+          "Dig",
+          "Double Team",
+          "Rock Tomb",
+          "Facade",
+          "Secret Power",
+          "Rest",
+          "Endure",
+          "Giga Impact",
+          "Flash",
+          "Stone Edge",
+          "Stealth Rock",
+          "Rock Slide",
+          "Sleep Talk",
+          "Natural Gift",
+          "Swagger",
+          "Substitute",
+          "Heavy Slam",
+          "Scald",
+          "Bulldoze",
+          "High Horsepower",
+          "Liquidation",
+          "Body Press",
+          "Flip Turn",
+          "Surf",
+          "Strength",
+          "Whirlpool",
+          "Waterfall"
+        ],
+        "tutor": [
+          "Aqua Tail",
+          "Body Slam",
+          "Curse",
+          "Earth Power",
+          "Iron Head",
+          "Zen Headbutt"
+        ],
+        "egg": []
+      },
+      "encounters": [],
+      "design": {
+        "concept": "Legendary concept: a giant fish carrying Bergen's seven mountains, Bryggen and the Ulriken tower on its back.",
+        "name_origin": null,
+        "notes": "From Discord (#official-sigma-pokedex, Slothbaby, 29 Sep 2026, \"Legendary konsept\"): sketch and concept card. The card numbers it Nr. 1027; in our dex it is #99.",
+        "wishes": null,
+        "claude_fill": false,
+        "filled_by_claude": [
+          "body shape",
+          "movement",
+          "level-up moves",
+          "TM/HM moves",
+          "tutor moves",
+          "body color",
+          "EV yield",
+          "catch rate",
+          "base exp",
+          "growth rate",
+          "base friendship",
+          "gender",
+          "egg groups",
+          "egg cycles"
+        ],
+        "claude_sure": {
+          "body shape": 80,
+          "movement": 80,
+          "level-up moves": 58,
+          "TM/HM moves": 63,
+          "tutor moves": 53,
+          "body color": 80,
+          "EV yield": 85,
+          "catch rate": 90,
+          "base exp": 85,
+          "growth rate": 90,
+          "base friendship": 69,
+          "gender": 75,
+          "egg groups": 90,
+          "egg cycles": 90
+        },
+        "body_shape": "a body with fins",
+        "movement": "It floats in the air, swimming with its fins.",
+        "look": "It is a huge brown speckled bream-like fish with a wide mouth full of white teeth, a pale belly, and big fan-shaped pectoral fins and tail fin. Its back carries a forested green mountain range with grey peaks, A blue lake ,a row of colourful houses and a tall tower."
+      },
+      "assets": {
+        "concept_art": "assets/concept-art/bergflabbser/4.png",
+        "front_sprite": "assets/sprites/bergflabbser/front.png",
+        "front_anim": "assets/sprites/bergflabbser/anim_front.png",
+        "back_sprite": "assets/sprites/bergflabbser/back.png",
+        "icon": "assets/sprites/bergflabbser/icon.png",
+        "footprint": "hgss:382",
+        "shiny_palette": "assets/shiny/bergflabbser.json",
+        "cry": "assets/cries/bergflabbser.json"
+      },
+      "engine": {
+        "no_flip": false,
+        "elevation": 0,
+        "front_y_offset": 8,
+        "back_y_offset": 10,
+        "icon_palette": 5,
+        "safari_flee_rate": 0,
+        "anim_from": "Whiscash"
+      },
+      "id": "bergflabbser"
+    },
+    {
+      "dex": 242,
       "name": "Maagamad",
       "credits": {
         "designer": "Arvind",
@@ -56973,241 +57208,6 @@
         "anim_from": "Mewtwo"
       },
       "id": "maagamad"
-    },
-    {
-      "dex": 242,
-      "name": "Bergflabb",
-      "credits": {
-        "designer": "Emil Venge-Kvamme",
-        "artist": null
-      },
-      "types": [
-        "Water",
-        "Ground"
-      ],
-      "category": "Bergen",
-      "description": "A rare Pokémon of the Bergen fjords.\nThe seven mountains on its back form a\nliving ecosystem.\n",
-      "height_m": 99,
-      "weight_kg": 9999,
-      "body_color": "brown",
-      "abilities": {
-        "primary": "Primordial Sea",
-        "secondary": null,
-        "hidden": null
-      },
-      "base_stats": {
-        "hp": 150,
-        "attack": 140,
-        "defense": 130,
-        "sp_attack": 110,
-        "sp_defense": 110,
-        "speed": 50
-      },
-      "ev_yield": {
-        "hp": 3
-      },
-      "catch_rate": 3,
-      "base_exp": 306,
-      "growth_rate": "slow",
-      "base_friendship": 0,
-      "gender": "genderless",
-      "egg_groups": [
-        "undiscovered"
-      ],
-      "egg_cycles": 120,
-      "held_items": {
-        "common": null,
-        "rare": null
-      },
-      "evolutions": [],
-      "forms": [],
-      "learnset": {
-        "level_up": [
-          {
-            "level": 1,
-            "move": "Ancient Power"
-          },
-          {
-            "level": 1,
-            "move": "Sand Tomb"
-          },
-          {
-            "level": 1,
-            "move": "Scary Face"
-          },
-          {
-            "level": 1,
-            "move": "Water Gun"
-          },
-          {
-            "level": 10,
-            "move": "Aqua Jet"
-          },
-          {
-            "level": 12,
-            "move": "Water Pulse"
-          },
-          {
-            "level": 12,
-            "move": "Bite"
-          },
-          {
-            "level": 20,
-            "move": "Bulldoze"
-          },
-          {
-            "level": 24,
-            "move": "Razor Shell"
-          },
-          {
-            "level": 33,
-            "move": "Liquidation"
-          },
-          {
-            "level": 39,
-            "move": "Earth Power"
-          },
-          {
-            "level": 42,
-            "move": "Crunch"
-          },
-          {
-            "level": 49,
-            "move": "Earthquake"
-          },
-          {
-            "level": 54,
-            "move": "Rest"
-          },
-          {
-            "level": 62,
-            "move": "Rain Dance"
-          },
-          {
-            "level": 65,
-            "move": "Muddy Water"
-          },
-          {
-            "level": 72,
-            "move": "Wave Crash"
-          }
-        ],
-        "tm_hm": [
-          "Water Pulse",
-          "Roar",
-          "Toxic",
-          "Hail",
-          "Hidden Power",
-          "Sunny Day",
-          "Ice Beam",
-          "Hyper Beam",
-          "Protect",
-          "Rain Dance",
-          "Frustration",
-          "Thunder",
-          "Earthquake",
-          "Return",
-          "Dig",
-          "Double Team",
-          "Rock Tomb",
-          "Facade",
-          "Secret Power",
-          "Rest",
-          "Endure",
-          "Giga Impact",
-          "Flash",
-          "Stone Edge",
-          "Stealth Rock",
-          "Rock Slide",
-          "Sleep Talk",
-          "Natural Gift",
-          "Swagger",
-          "Substitute",
-          "Heavy Slam",
-          "Scald",
-          "Bulldoze",
-          "High Horsepower",
-          "Liquidation",
-          "Body Press",
-          "Flip Turn",
-          "Surf",
-          "Strength",
-          "Whirlpool",
-          "Waterfall"
-        ],
-        "tutor": [
-          "Aqua Tail",
-          "Body Slam",
-          "Curse",
-          "Earth Power",
-          "Iron Head",
-          "Zen Headbutt"
-        ],
-        "egg": []
-      },
-      "encounters": [],
-      "design": {
-        "concept": "Legendary concept: a giant fish carrying Bergen's seven mountains, Bryggen and the Ulriken tower on its back.",
-        "name_origin": null,
-        "notes": "From Discord (#official-sigma-pokedex, Slothbaby, 29 Sep 2026, \"Legendary konsept\"): sketch and concept card. The card numbers it Nr. 1027; in our dex it is #99.",
-        "wishes": null,
-        "claude_fill": false,
-        "filled_by_claude": [
-          "body shape",
-          "movement",
-          "level-up moves",
-          "TM/HM moves",
-          "tutor moves",
-          "body color",
-          "EV yield",
-          "catch rate",
-          "base exp",
-          "growth rate",
-          "base friendship",
-          "gender",
-          "egg groups",
-          "egg cycles"
-        ],
-        "claude_sure": {
-          "body shape": 80,
-          "movement": 80,
-          "level-up moves": 58,
-          "TM/HM moves": 63,
-          "tutor moves": 53,
-          "body color": 80,
-          "EV yield": 85,
-          "catch rate": 90,
-          "base exp": 85,
-          "growth rate": 90,
-          "base friendship": 69,
-          "gender": 75,
-          "egg groups": 90,
-          "egg cycles": 90
-        },
-        "body_shape": "a body with fins",
-        "movement": "It floats in the air, swimming with its fins.",
-        "look": "It is a huge brown speckled bream-like fish with a wide mouth full of white teeth, a pale belly, and big fan-shaped pectoral fins and tail fin. Its back carries a forested green mountain range with grey peaks, A blue lake ,a row of colourful houses and a tall tower."
-      },
-      "assets": {
-        "concept_art": "assets/concept-art/bergflabbser/4.png",
-        "front_sprite": "assets/sprites/bergflabbser/front.png",
-        "front_anim": "assets/sprites/bergflabbser/anim_front.png",
-        "back_sprite": "assets/sprites/bergflabbser/back.png",
-        "icon": "assets/sprites/bergflabbser/icon.png",
-        "footprint": "hgss:382",
-        "shiny_palette": "assets/shiny/bergflabbser.json",
-        "cry": "assets/cries/bergflabbser.json"
-      },
-      "engine": {
-        "no_flip": false,
-        "elevation": 0,
-        "front_y_offset": 8,
-        "back_y_offset": 10,
-        "icon_palette": 5,
-        "safari_flee_rate": 0,
-        "anim_from": "Whiscash"
-      },
-      "id": "bergflabbser"
     },
     {
       "dex": 243,
