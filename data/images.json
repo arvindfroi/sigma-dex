@@ -13769,23 +13769,16 @@
     "editor": "Thomas"
   },
   {
-    "id": 8185,
+    "id": 8189,
     "species": "pyrax",
-    "file": "assets/concept-art/pyrax/8185.jpg",
+    "file": "assets/concept-art/pyrax/8189.png",
     "caption": null,
     "editor": "Thomas"
   },
   {
-    "id": 8186,
+    "id": 8190,
     "species": "fusorax",
-    "file": "assets/concept-art/fusorax/8186.jpg",
-    "caption": null,
-    "editor": "Thomas"
-  },
-  {
-    "id": 8188,
-    "species": "fusorax",
-    "file": "assets/concept-art/fusorax/8188.jpg",
+    "file": "assets/concept-art/fusorax/8190.png",
     "caption": null,
     "editor": "Thomas"
   }
