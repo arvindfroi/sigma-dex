@@ -106,6 +106,12 @@ abilities:
     Defense boosts and the holder's own Attack drops. Battle Armor, Shell Armor, and Lucky Chant still
     block the crit. Mold Breaker does not affect it, since the trigger is the holder being hit.
   designer: Emil
+- id: feather-coat
+  name: Feather Coat
+  description: Halves damage from Ice-Type moves, restore hp when user eats a berry
+  effect: Halves damage from Ice-Type moves. When the holder eats a Berry, it restores 1/4 of its max
+    HP on top of the Berry's normal effect
+  designer: Emil
 - id: fog-of-war
   name: Fog Of War
   description: Shrouds the field in fog for 1 turn, raising all Pokémon's evasiveness

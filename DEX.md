@@ -202,7 +202,7 @@ What is still missing for each one: [TODO.md](TODO.md)
 | 191 | [Basilikan](data/species/basilikan.yaml) | Water |  |  |  | 38% |
 | 192 | [Vecrot](data/species/vecrot.yaml) | Grass / Ghost |  | 515 |  | 17% |
 | 193 | [Beareter](data/species/beareter.yaml) | Bug / Rock | Sniper, omnitolerance, Stakeout (H) | 444 |  | 66% |
-| 194 | [Dompap](data/species/dumpap.yaml) | Normal / Flying |  |  |  | 17% |
+| 194 | [Dompap](data/species/dumpap.yaml) | Normal / Flying | Feather Coat |  |  | 21% |
 | 195 | [Mantrage](data/species/kvartide.yaml) | Water / Ghost | Wandering Spirit, Water Absorb, Insomnia (H) | 489 |  | 76% |
 | 196 | [Staraxe](data/species/staraxe.yaml) | Fire / Dragon |  | 542 |  | 17% |
 | 197 | *open slot* | | | | | |
