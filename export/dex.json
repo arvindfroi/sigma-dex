@@ -45621,7 +45621,7 @@
         "concept": "Eivind, the gangster pokemon. Kjent for å stå opp for pokemoner som blir hakket på av andre",
         "name_origin": null,
         "notes": null,
-        "wishes": "Quick and tanky, but also fragile. Only physical moves, except elemental punches and kicks",
+        "wishes": "Quick and tanky, but also fragile. Only physical moves.",
         "claude_fill": true,
         "filled_by_claude": [
           "description",
@@ -45634,7 +45634,7 @@
           "description": 70
         },
         "body_shape": "a quadruped body",
-        "movement": "It walks on four legs.",
+        "movement": "Walks on its legs",
         "look": "A More human lucario"
       },
       "assets": {
@@ -50363,7 +50363,13 @@
         "common": null,
         "rare": null
       },
-      "evolutions": [],
+      "evolutions": [
+        {
+          "into": "fusorax",
+          "method": "level",
+          "level": 20
+        }
+      ],
       "forms": [],
       "learnset": {
         "level_up": [],
