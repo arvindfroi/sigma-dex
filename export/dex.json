@@ -50258,7 +50258,7 @@
       "weight_kg": null,
       "body_color": null,
       "abilities": {
-        "primary": null,
+        "primary": "Filter",
         "secondary": null,
         "hidden": null
       },
