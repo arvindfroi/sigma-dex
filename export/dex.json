@@ -50298,9 +50298,9 @@
         "wishes": null,
         "claude_fill": true,
         "filled_by_claude": [],
-        "body_shape": null,
-        "movement": null,
-        "look": null
+        "body_shape": "an upright body on two legs with a tail",
+        "movement": "Walks on two legs",
+        "look": "Nova is a bipedal, humanoid-postured dragon rendered in warm crimson and deep red tones"
       },
       "assets": {
         "concept_art": "assets/concept-art/staraxe/8177.jpg",
