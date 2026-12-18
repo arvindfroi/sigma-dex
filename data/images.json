@@ -13858,5 +13858,12 @@
     "file": "assets/concept-art/fusorax/8202.png",
     "caption": "[ds-back2] sprite #1484",
     "editor": "Thomas"
+  },
+  {
+    "id": 8203,
+    "species": "croakble",
+    "file": "assets/concept-art/croakble/8203.jpg",
+    "caption": null,
+    "editor": null
   }
 ]

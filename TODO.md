@@ -30,7 +30,7 @@ A Pokemon is complete when every item below is filled in. What each field means:
 | Moves | TM/HM moves | 227 / 238 |
 | Location | encounters | 1 / 238 |
 | Design | concept | 226 / 238 |
-| Art | concept art | 235 / 238 |
+| Art | concept art | 236 / 238 |
 | Art | front sprite | 4 / 238 |
 | Art | front animation frame | 4 / 238 |
 | Art | back sprite | 4 / 238 |
@@ -199,12 +199,12 @@ DS sprites for Origin HeartGold (approved in the sprite studio, not counted in t
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #31 [Croakble](data/species/croakble.yaml) - 62%
+### #31 [Croakble](data/species/croakble.yaml) - 66%
 
 - **Dex page:** category, description
 - **Location:** encounters
 - **Design:** concept
-- **Art:** concept art, front sprite, front animation frame, back sprite, icon, shiny palette, cry
+- **Art:** front sprite, front animation frame, back sprite, icon, shiny palette, cry
 
 ### #32 [Galfrogtom](data/species/galfrogtom.yaml) - 83%
 
