@@ -26,11 +26,11 @@ abilities:
 
 base_stats:              # each 1-255
   hp: 45
-  attack: 121
-  defense: 167
-  sp_attack: 142
-  sp_defense: 167
-  speed: 25
+  attack: 60
+  defense: 159
+  sp_attack: 123
+  sp_defense: 102
+  speed: 16
 
 ev_yield: {defense: 2, sp_defense: 1} # EVs given when defeated, 1-3 points total, e.g. {speed: 1}
 catch_rate: 45           # 3 (legendary) to 255 (very easy)

@@ -15924,11 +15924,11 @@
       },
       "base_stats": {
         "hp": 45,
-        "attack": 121,
-        "defense": 167,
-        "sp_attack": 142,
-        "sp_defense": 167,
-        "speed": 25
+        "attack": 60,
+        "defense": 159,
+        "sp_attack": 123,
+        "sp_defense": 102,
+        "speed": 16
       },
       "ev_yield": {
         "defense": 2,
@@ -50303,7 +50303,7 @@
         "look": null
       },
       "assets": {
-        "concept_art": "assets/concept-art/staraxe/8176.png",
+        "concept_art": "assets/concept-art/staraxe/8177.jpg",
         "front_sprite": null,
         "front_anim": null,
         "back_sprite": null,
