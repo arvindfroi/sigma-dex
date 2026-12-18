@@ -50254,9 +50254,9 @@
       ],
       "category": null,
       "description": null,
-      "height_m": null,
-      "weight_kg": null,
-      "body_color": null,
+      "height_m": 2.5,
+      "weight_kg": 200,
+      "body_color": "red",
       "abilities": {
         "primary": "Filter",
         "secondary": null,
@@ -50321,6 +50321,86 @@
         "safari_flee_rate": 0
       },
       "id": "staraxe"
+    },
+    {
+      "dex": 197,
+      "name": "Pyrax",
+      "credits": {
+        "designer": "Thomas",
+        "artist": "Thomas"
+      },
+      "types": [
+        "Fire"
+      ],
+      "category": null,
+      "description": null,
+      "height_m": null,
+      "weight_kg": null,
+      "body_color": null,
+      "abilities": {
+        "primary": null,
+        "secondary": null,
+        "hidden": null
+      },
+      "base_stats": {
+        "hp": null,
+        "attack": null,
+        "defense": null,
+        "sp_attack": null,
+        "sp_defense": null,
+        "speed": null
+      },
+      "ev_yield": null,
+      "catch_rate": null,
+      "base_exp": null,
+      "growth_rate": null,
+      "base_friendship": null,
+      "gender": null,
+      "egg_groups": [],
+      "egg_cycles": null,
+      "held_items": {
+        "common": null,
+        "rare": null
+      },
+      "evolutions": [],
+      "forms": [],
+      "learnset": {
+        "level_up": [],
+        "tm_hm": [],
+        "tutor": [],
+        "egg": []
+      },
+      "encounters": [],
+      "design": {
+        "concept": "Pyrax is a young dragon Pokémon born with a small, unstable energy core. It absorbs heat from its surroundings and stores the energy inside the glowing orb at the tip of its tail. Although still inexperienced, Pyrax has the potential to develop an incredibly powerful core. When excited, sparks of fire can be seen dancing around its body.",
+        "name_origin": null,
+        "notes": null,
+        "wishes": null,
+        "claude_fill": true,
+        "filled_by_claude": [],
+        "body_shape": null,
+        "movement": null,
+        "look": null
+      },
+      "assets": {
+        "concept_art": "assets/concept-art/pyrax/8185.jpg",
+        "front_sprite": null,
+        "front_anim": null,
+        "back_sprite": null,
+        "icon": null,
+        "footprint": null,
+        "shiny_palette": null,
+        "cry": null
+      },
+      "engine": {
+        "no_flip": false,
+        "elevation": 0,
+        "front_y_offset": null,
+        "back_y_offset": null,
+        "icon_palette": null,
+        "safari_flee_rate": 0
+      },
+      "id": "pyrax"
     },
     {
       "dex": 215,

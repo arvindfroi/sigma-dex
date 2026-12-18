@@ -13767,5 +13767,12 @@
     "file": "assets/concept-art/staraxe/8184.png",
     "caption": "[ds-back2] sprite #1482",
     "editor": "Thomas"
+  },
+  {
+    "id": 8185,
+    "species": "pyrax",
+    "file": "assets/concept-art/pyrax/8185.jpg",
+    "caption": null,
+    "editor": "Thomas"
   }
 ]
