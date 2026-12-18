@@ -104,11 +104,11 @@ learnset:
     - {level: 65, move: Volt Switch}
   # e.g. [Cut, Solar Beam] - only the game's TMs and HMs
   tm_hm: [Toxic, Hail, Hidden Power, Taunt, Ice Beam, Blizzard, Hyper Beam, Light Screen,
-          Protect, Rain Dance, Frustration, Thunderbolt, Thunder, Return, Double Team,
-          Shock Wave, Facade, Secret Power, Rest, Attract, Charge Beam, Endure, Giga Impact,
-          Flash, Avalanche, Thunder Wave, Sleep Talk, Natural Gift, Swagger, Substitute,
-          Electroweb, Eerie Impulse, Electric Terrain, Flash Cannon, Focus Blast,
-          Shadow Ball]
+          Protect, Rain Dance, Frustration, Thunderbolt, Thunder, Return, Shadow Ball,
+          Double Team, Shock Wave, Facade, Secret Power, Rest, Attract, Focus Blast,
+          Charge Beam, Endure, Giga Impact, Flash, Avalanche, Thunder Wave, Sleep Talk,
+          Natural Gift, Swagger, Substitute, Flash Cannon, Scald, Electroweb, Eerie Impulse,
+          Electric Terrain]
   # moves a move tutor can teach it
   tutor: [Body Slam, Icicle Spear, Icy Wind, Thunder Punch, Volt Switch, Weather Ball,
           Hyper Voice]
