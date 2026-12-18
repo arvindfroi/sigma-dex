@@ -13725,5 +13725,47 @@
     "file": "assets/concept-art/staraxe/8178.png",
     "caption": null,
     "editor": "Thomas"
+  },
+  {
+    "id": 8179,
+    "species": "staraxe",
+    "file": "assets/concept-art/staraxe/8179.png",
+    "caption": "[ds-front] sprite #1482",
+    "editor": "Thomas"
+  },
+  {
+    "id": 8180,
+    "species": "staraxe",
+    "file": "assets/concept-art/staraxe/8180.png",
+    "caption": "[ds-back] sprite #1482",
+    "editor": "Thomas"
+  },
+  {
+    "id": 8181,
+    "species": "staraxe",
+    "file": "assets/concept-art/staraxe/8181.png",
+    "caption": "[ds-icon] sprite #1482",
+    "editor": "Thomas"
+  },
+  {
+    "id": 8182,
+    "species": "staraxe",
+    "file": "assets/concept-art/staraxe/8182.png",
+    "caption": "[ds-follower] sprite #1482",
+    "editor": "Thomas"
+  },
+  {
+    "id": 8183,
+    "species": "staraxe",
+    "file": "assets/concept-art/staraxe/8183.png",
+    "caption": "[ds-front2] sprite #1482",
+    "editor": "Thomas"
+  },
+  {
+    "id": 8184,
+    "species": "staraxe",
+    "file": "assets/concept-art/staraxe/8184.png",
+    "caption": "[ds-back2] sprite #1482",
+    "editor": "Thomas"
   }
 ]
