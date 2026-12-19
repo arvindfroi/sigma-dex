@@ -3,14 +3,16 @@
 # A Pokemon that is not listed here is judged from its stats and its design text ("legendary" in the concept).
 # Earlier stages of a legendary (like Cosmog) count as part of a legendary line.
 
-legendary: [bergflabbser, maagamad, sabertann, gravriel, rockedeer, moosus, felk, tusksir, ledrake, pegalaxy, thooji, goatjo, sukunomon]   # last six: Arvind 7 Dec 2026
-mythical: [sandrema]
+legendary: [bergflabbser, maagamad, sabertann, gravriel, rockedeer, moosus, felk, tusksir, ledrake, pegalaxy, thooji, goatjo, sukunomon, draugaz, quiboasis, entrigon, tsunamo]   # thooji..sukunomon: Arvind 7 Dec 2026; draugaz..tsunamo: Arvind 19 Dec 2026
+mythical: [sandrema, zyzzfu]   # Mew and Celebi roles (Arvind 19 Dec 2026)
 
 # Groups that belong together (they get matching numbers).
 trios:
   - [rockedeer, moosus, felk]
   - [sabertann, gravriel]          # the two mascots: Sabertann = Ho-Oh's role (Glory), Gravriel = Lugia's (Grave)
   - [thooji, goatjo, sukunomon]    # the lake trio (Uxie, Mesprit, Azelf roles; Arvind 7 Dec 2026)
+  - [draugaz, quiboasis]           # the climate duo: Latios/Latias roles (Arvind 19 Dec 2026)
+  - [entrigon, tsunamo]            # the fox pair: Darkrai/Cresselia roles (Arvind 19 Dec 2026)
 
 # Not decided yet: treated as ordinary Pokemon until they are moved to legendary or mythical above.
 undecided: [santrock, cindreon, custodix]   # the Custodix line
