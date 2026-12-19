@@ -13942,5 +13942,47 @@
     "file": "assets/concept-art/javeljar/8265.png",
     "caption": "[ds-back2] sprite #1495",
     "editor": "Arvind"
+  },
+  {
+    "id": 8266,
+    "species": "draugaz",
+    "file": "assets/concept-art/draugaz/8266.png",
+    "caption": "[ds-front] sprite #1496",
+    "editor": "Arvind"
+  },
+  {
+    "id": 8267,
+    "species": "draugaz",
+    "file": "assets/concept-art/draugaz/8267.png",
+    "caption": "[ds-back] sprite #1496",
+    "editor": "Arvind"
+  },
+  {
+    "id": 8268,
+    "species": "draugaz",
+    "file": "assets/concept-art/draugaz/8268.png",
+    "caption": "[ds-icon] sprite #1496",
+    "editor": "Arvind"
+  },
+  {
+    "id": 8269,
+    "species": "draugaz",
+    "file": "assets/concept-art/draugaz/8269.png",
+    "caption": "[ds-follower] sprite #1496",
+    "editor": "Arvind"
+  },
+  {
+    "id": 8270,
+    "species": "draugaz",
+    "file": "assets/concept-art/draugaz/8270.png",
+    "caption": "[ds-front2] sprite #1496",
+    "editor": "Arvind"
+  },
+  {
+    "id": 8271,
+    "species": "draugaz",
+    "file": "assets/concept-art/draugaz/8271.png",
+    "caption": "[ds-back2] sprite #1496",
+    "editor": "Arvind"
   }
 ]
