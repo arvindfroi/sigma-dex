@@ -14047,5 +14047,19 @@
     "file": "assets/concept-art/dompap-evo/8280.jpg",
     "caption": null,
     "editor": null
+  },
+  {
+    "id": 8281,
+    "species": "dompap-evo",
+    "file": "assets/concept-art/dompap-evo/8281.png",
+    "caption": "[ds-front] sprite #1498",
+    "editor": null
+  },
+  {
+    "id": 8282,
+    "species": "dompap-evo",
+    "file": "assets/concept-art/dompap-evo/8282.png",
+    "caption": "[ds-back] sprite #1498",
+    "editor": null
   }
 ]
