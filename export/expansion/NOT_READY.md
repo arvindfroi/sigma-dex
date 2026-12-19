@@ -69,9 +69,9 @@ A Pokemon is exported once it has base stats, a valid type, an ability and a lev
 - **Felk** needs: an ability that exists in the game
 - **Moosus** needs: an ability that exists in the game
 - **Rockedeer** needs: an ability that exists in the game
-- **Draugaz** needs: an ability that exists in the game, a level-up move that exists in the game
-- **Quiboasis** needs: base stats, an ability that exists in the game, a level-up move that exists in the game
 - **Withstar** needs: an ability that exists in the game
+- **Draugaz** needs: an ability that exists in the game, a level-up move that exists in the game
+- **Quiboasis** needs: an ability that exists in the game, a level-up move that exists in the game
 - **Javeljar** needs: an ability that exists in the game
 - **Maagamad** needs: an ability that exists in the game
 - **Gravriel** needs: an ability that exists in the game

@@ -16,8 +16,8 @@ A Pokemon is complete when every item below is filled in. What each field means:
 | Dex page | height | 233 / 240 |
 | Dex page | weight | 233 / 240 |
 | Dex page | body color | 234 / 240 |
-| Stats | base stats | 238 / 240 |
-| Stats | ability | 238 / 240 |
+| Stats | base stats | 239 / 240 |
+| Stats | ability | 239 / 240 |
 | Stats | EV yield | 237 / 240 |
 | Stats | catch rate | 230 / 240 |
 | Stats | base exp | 229 / 240 |
@@ -1213,7 +1213,12 @@ DS sprites for Origin HeartGold (approved in the sprite studio, not counted in t
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon, shiny palette, cry
 
-### #237 [Draugaz](data/species/draugaz.yaml) - 24%
+### #237 [Withstar](data/species/withstar.yaml) - 83%
+
+- **Location:** encounters
+- **Art:** front sprite, front animation frame, back sprite, icon
+
+### #238 [Draugaz](data/species/draugaz.yaml) - 24%
 
 - **Dex page:** category, height, weight
 - **Stats:** EV yield, catch rate, base exp, growth rate, base friendship
@@ -1223,20 +1228,15 @@ DS sprites for Origin HeartGold (approved in the sprite studio, not counted in t
 - **Design:** concept
 - **Art:** front sprite, front animation frame, back sprite, icon, footprint, shiny palette, cry
 
-### #238 [Quiboasis](data/species/quiboasis.yaml) - 10%
+### #239 [Quiboasis](data/species/quiboasis.yaml) - 17%
 
 - **Dex page:** category, description, height, weight, body color
-- **Stats:** base stats, ability, EV yield, catch rate, base exp, growth rate, base friendship
+- **Stats:** EV yield, catch rate, base exp, growth rate, base friendship
 - **Breeding:** gender, egg groups, egg cycles
 - **Moves:** level-up moves, TM/HM moves
 - **Location:** encounters
 - **Design:** concept
 - **Art:** front sprite, front animation frame, back sprite, icon, footprint, shiny palette, cry
-
-### #239 [Withstar](data/species/withstar.yaml) - 83%
-
-- **Location:** encounters
-- **Art:** front sprite, front animation frame, back sprite, icon
 
 ### #240 [Javeljar](data/species/javeljar.yaml) - 34%
 
