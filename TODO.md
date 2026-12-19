@@ -30,7 +30,7 @@ A Pokemon is complete when every item below is filled in. What each field means:
 | Moves | TM/HM moves | 230 / 240 |
 | Location | encounters | 1 / 240 |
 | Design | concept | 226 / 240 |
-| Art | concept art | 238 / 240 |
+| Art | concept art | 239 / 240 |
 | Art | front sprite | 4 / 240 |
 | Art | front animation frame | 4 / 240 |
 | Art | back sprite | 4 / 240 |
@@ -43,9 +43,9 @@ DS sprites for Origin HeartGold (approved in the sprite studio, not counted in t
 
 | Item | Approved |
 |------|---------:|
-| DS front sprite 80x80 | 236 / 240 |
-| DS back sprite 80x80 | 236 / 240 |
-| DS icon 32x32 | 236 / 240 |
+| DS front sprite 80x80 | 237 / 240 |
+| DS back sprite 80x80 | 237 / 240 |
+| DS icon 32x32 | 237 / 240 |
 
 ## Open dex slots (14)
 
@@ -1048,7 +1048,7 @@ DS sprites for Origin HeartGold (approved in the sprite studio, not counted in t
 - **Design:** concept
 - **Art:** front sprite, front animation frame, back sprite, icon, footprint
 
-### #194 [dompap evo](data/species/dompap-evo.yaml) - 3%
+### #194 [dompap evo](data/species/dompap-evo.yaml) - 7%
 
 - **Identity:** types
 - **Dex page:** category, description, height, weight, body color
@@ -1057,7 +1057,7 @@ DS sprites for Origin HeartGold (approved in the sprite studio, not counted in t
 - **Moves:** level-up moves, TM/HM moves
 - **Location:** encounters
 - **Design:** concept
-- **Art:** concept art, front sprite, front animation frame, back sprite, icon, footprint, shiny palette, cry
+- **Art:** front sprite, front animation frame, back sprite, icon, footprint, shiny palette, cry
 
 ### #195 [Mantrage](data/species/kvartide.yaml) - 76%
 

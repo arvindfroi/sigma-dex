@@ -50027,7 +50027,7 @@
         "look": null
       },
       "assets": {
-        "concept_art": null,
+        "concept_art": "assets/concept-art/dompap-evo/8278.png",
         "front_sprite": null,
         "front_anim": null,
         "back_sprite": null,
@@ -57122,7 +57122,7 @@
         "attack": 123,
         "defense": 141,
         "sp_attack": 115,
-        "sp_defense": 144,
+        "sp_defense": 134,
         "speed": 77
       },
       "ev_yield": {

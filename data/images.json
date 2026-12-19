@@ -13984,5 +13984,54 @@
     "file": "assets/concept-art/draugaz/8271.png",
     "caption": "[ds-back2] sprite #1496",
     "editor": "Arvind"
+  },
+  {
+    "id": 8272,
+    "species": "quiboasis",
+    "file": "assets/concept-art/quiboasis/8272.png",
+    "caption": "[ds-front] sprite #1497",
+    "editor": "Arvind"
+  },
+  {
+    "id": 8273,
+    "species": "quiboasis",
+    "file": "assets/concept-art/quiboasis/8273.png",
+    "caption": "[ds-back] sprite #1497",
+    "editor": "Arvind"
+  },
+  {
+    "id": 8274,
+    "species": "quiboasis",
+    "file": "assets/concept-art/quiboasis/8274.png",
+    "caption": "[ds-icon] sprite #1497",
+    "editor": "Arvind"
+  },
+  {
+    "id": 8275,
+    "species": "quiboasis",
+    "file": "assets/concept-art/quiboasis/8275.png",
+    "caption": "[ds-follower] sprite #1497",
+    "editor": "Arvind"
+  },
+  {
+    "id": 8276,
+    "species": "quiboasis",
+    "file": "assets/concept-art/quiboasis/8276.png",
+    "caption": "[ds-front2] sprite #1497",
+    "editor": "Arvind"
+  },
+  {
+    "id": 8277,
+    "species": "quiboasis",
+    "file": "assets/concept-art/quiboasis/8277.png",
+    "caption": "[ds-back2] sprite #1497",
+    "editor": "Arvind"
+  },
+  {
+    "id": 8278,
+    "species": "dompap-evo",
+    "file": "assets/concept-art/dompap-evo/8278.png",
+    "caption": null,
+    "editor": "Arvind"
   }
 ]
