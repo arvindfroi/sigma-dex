@@ -13678,13 +13678,6 @@
     "editor": "Casper"
   },
   {
-    "id": 8138,
-    "species": "vecrot",
-    "file": "assets/concept-art/vecrot/8138.png",
-    "caption": "[ds-back2] sprite #1477",
-    "editor": "Casper"
-  },
-  {
     "id": 8155,
     "species": "dumpap",
     "file": "assets/concept-art/dumpap/8155.png",
@@ -13907,5 +13900,12 @@
     "file": "assets/concept-art/vecrot/8246.png",
     "caption": "[ds-back] sprite #1493",
     "editor": null
+  },
+  {
+    "id": 8256,
+    "species": "vecrot",
+    "file": "assets/concept-art/vecrot/8256.png",
+    "caption": "[ds-back2] sprite #1494",
+    "editor": "Arvind"
   }
 ]

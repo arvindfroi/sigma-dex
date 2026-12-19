@@ -17310,9 +17310,9 @@
         "hp": 105,
         "attack": 140,
         "defense": 95,
-        "sp_attack": 48,
+        "sp_attack": 50,
         "sp_defense": 67,
-        "speed": 50
+        "speed": 48
       },
       "ev_yield": {
         "attack": 3
@@ -50278,7 +50278,7 @@
         {
           "into": "fusorax",
           "method": "level",
-          "level": 20
+          "level": 25
         }
       ],
       "forms": [],

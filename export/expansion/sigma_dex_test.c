@@ -1439,8 +1439,8 @@ TEST("Sigma dex: Conqrilla has the data from its species file")
     EXPECT_EQ(info->baseHP, 105);
     EXPECT_EQ(info->baseAttack, 140);
     EXPECT_EQ(info->baseDefense, 95);
-    EXPECT_EQ(info->baseSpeed, 50);
-    EXPECT_EQ(info->baseSpAttack, 48);
+    EXPECT_EQ(info->baseSpeed, 48);
+    EXPECT_EQ(info->baseSpAttack, 50);
     EXPECT_EQ(info->baseSpDefense, 67);
     EXPECT_EQ(info->types[0], TYPE_FIGHTING);
     EXPECT_EQ(info->types[1], TYPE_STEEL);
