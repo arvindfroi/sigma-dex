@@ -8429,6 +8429,7 @@
           "Toxic",
           "Hail",
           "Hidden Power",
+          "Taunt",
           "Ice Beam",
           "Blizzard",
           "Hyper Beam",
@@ -8437,6 +8438,7 @@
           "Frustration",
           "Return",
           "Double Team",
+          "Sludge Bomb",
           "Facade",
           "Secret Power",
           "Rest",
@@ -8445,14 +8447,18 @@
           "Brine",
           "Endure",
           "Giga Impact",
+          "Swords Dance",
           "Captivate",
           "Sleep Talk",
           "Natural Gift",
           "Swagger",
+          "U-turn",
           "Substitute",
           "Scald",
+          "Play Rough",
           "Liquidation",
           "Flip Turn",
+          "Triple Axel",
           "Surf",
           "Whirlpool",
           "Waterfall"
@@ -8462,7 +8468,9 @@
           "Body Slam",
           "Ice Punch",
           "Icy Wind",
-          "Hyper Voice"
+          "Hyper Voice",
+          "Wave Crash",
+          "Weather Ball"
         ],
         "egg": []
       },
@@ -8505,7 +8513,7 @@
         },
         "body_shape": "an upright body on two legs without a tail",
         "movement": "It walks upright on two legs.",
-        "look": "A frog diver that uses water bubbles"
+        "look": "A frog diver that uses water bubbles. no tail. wearing a water bubble helmet and googles"
       },
       "assets": {
         "concept_art": "assets/concept-art/croakble/8203.jpg",
@@ -50220,9 +50228,9 @@
       "weight_kg": 20,
       "body_color": "red",
       "abilities": {
-        "primary": "Adaptability",
-        "secondary": null,
-        "hidden": null
+        "primary": "Flame Body",
+        "secondary": "Turboblaze",
+        "hidden": "Dragon's Maw"
       },
       "base_stats": {
         "hp": 50,
@@ -50232,7 +50240,9 @@
         "sp_defense": 45,
         "speed": 42
       },
-      "ev_yield": null,
+      "ev_yield": {
+        "attack": 1
+      },
       "catch_rate": null,
       "base_exp": null,
       "growth_rate": null,
@@ -50306,9 +50316,9 @@
       "weight_kg": 67,
       "body_color": "red",
       "abilities": {
-        "primary": "Blaze",
-        "secondary": null,
-        "hidden": null
+        "primary": "Flame Body",
+        "secondary": "Turboblaze",
+        "hidden": "Dragon's Maw"
       },
       "base_stats": {
         "hp": 67,
@@ -50318,7 +50328,9 @@
         "sp_defense": 70,
         "speed": 70
       },
-      "ev_yield": null,
+      "ev_yield": {
+        "sp_attack": 2
+      },
       "catch_rate": null,
       "base_exp": null,
       "growth_rate": null,

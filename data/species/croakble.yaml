@@ -89,12 +89,13 @@ learnset:
     - {level: 57, move: Hydro Pump}
     - {level: 62, move: Double-Edge}
   # e.g. [Cut, Solar Beam] - only the game's TMs and HMs
-  tm_hm: [Water Pulse, Toxic, Hail, Hidden Power, Ice Beam, Blizzard, Hyper Beam, Protect,
-          Rain Dance, Frustration, Return, Double Team, Facade, Secret Power, Rest, Attract,
-          Thief, Brine, Endure, Giga Impact, Captivate, Sleep Talk, Natural Gift, Swagger,
-          Substitute, Scald, Liquidation, Flip Turn, Surf, Whirlpool, Waterfall]
+  tm_hm: [Water Pulse, Toxic, Hail, Hidden Power, Taunt, Ice Beam, Blizzard, Hyper Beam,
+          Protect, Rain Dance, Frustration, Return, Double Team, Sludge Bomb, Facade,
+          Secret Power, Rest, Attract, Thief, Brine, Endure, Giga Impact, Swords Dance,
+          Captivate, Sleep Talk, Natural Gift, Swagger, U-turn, Substitute, Scald,
+          Play Rough, Liquidation, Flip Turn, Triple Axel, Surf, Whirlpool, Waterfall]
   # moves a move tutor can teach it
-  tutor: [Aqua Tail, Body Slam, Ice Punch, Icy Wind, Hyper Voice]
+  tutor: [Aqua Tail, Body Slam, Ice Punch, Icy Wind, Hyper Voice, Wave Crash, Weather Ball]
   egg: []                # only needed for the first stage of an evolution line
 
 # --- Where it is found ---
@@ -127,7 +128,7 @@ design:
     weight: 45
   body_shape: an upright body on two legs without a tail
   movement: It walks upright on two legs.
-  look: A frog diver that uses water bubbles
+  look: A frog diver that uses water bubbles. no tail. wearing a water bubble helmet and googles
 
 # --- Assets (paths inside this repo, leave empty until the file exists) ---
 assets:

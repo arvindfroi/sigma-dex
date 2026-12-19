@@ -13881,10 +13881,31 @@
     "editor": null
   },
   {
-    "id": 8206,
+    "id": 8213,
     "species": "croakble",
-    "file": "assets/concept-art/croakble/8206.png",
-    "caption": "[ds-icon] sprite #1485",
+    "file": "assets/concept-art/croakble/8213.png",
+    "caption": "[ds-front2] sprite #1491",
+    "editor": null
+  },
+  {
+    "id": 8214,
+    "species": "croakble",
+    "file": "assets/concept-art/croakble/8214.png",
+    "caption": "[ds-back2] sprite #1491",
+    "editor": null
+  },
+  {
+    "id": 8218,
+    "species": "croakble",
+    "file": "assets/concept-art/croakble/8218.png",
+    "caption": "[ds-follower] sprite #1491",
+    "editor": null
+  },
+  {
+    "id": 8229,
+    "species": "croakble",
+    "file": "assets/concept-art/croakble/8229.png",
+    "caption": "[ds-icon] sprite #1491",
     "editor": null
   }
 ]
