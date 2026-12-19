@@ -1427,9 +1427,9 @@
         "hp": 80,
         "attack": 120,
         "defense": 75,
-        "sp_attack": 72,
+        "sp_attack": 75,
         "sp_defense": 75,
-        "speed": 108
+        "speed": 105
       },
       "ev_yield": {
         "attack": 2,
@@ -1461,9 +1461,9 @@
             "hp": 80,
             "attack": 145,
             "defense": 90,
-            "sp_attack": 97,
+            "sp_attack": 100,
             "sp_defense": 90,
-            "speed": 128
+            "speed": 125
           },
           "sid": "warrallier-form-mega-warrallier"
         }

@@ -236,9 +236,9 @@ moves:
   pp: 10
   target: one opponent
   contact: true
-  effect: A sneaky heel kick with a hidden spur. Always lands a critical hit and has a 30% chance to badly
+  effect: A sneaky heel kick with a hidden spur. Always lands a critical hit and has a 10% chance to badly
     poison.
-  effect_chance: 30
+  effect_chance: 10
   designer: Emil
 - id: hiv-og-hoi
   name: Hiv og Hoi
