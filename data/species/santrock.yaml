@@ -98,7 +98,7 @@ learnset:
           Strength, Rock Smash]
   # moves a move tutor can teach it
   tutor: [Ancient Power, Body Slam, Earth Power, Endeavor, Fire Fang, Flare Blitz,
-          Heat Wave, Iron Head, Power Gem]
+          Heat Wave, Iron Head, Power Gem, Haboob]
   egg: []                # only needed for the first stage of an evolution line
 
 # --- Where it is found ---
@@ -116,18 +116,18 @@ design:
                      base exp, growth rate, base friendship, egg cycles, gender, egg groups,
                      evolutions, footprint]
   claude_sure:             # how sure Claude is about each field it filled in, 0-100 (docs/DEX_DATA.md#letting-claude-fill-in-a-pokemon)
-    level-up moves: 61
-    "TM/HM moves": 66
-    tutor moves: 56
-    egg moves: 56
-    catch rate: 90
     base exp: 55
-    growth rate: 90
-    base friendship: 55
-    egg cycles: 90
-    evolutions: 70
+    egg moves: 56
     footprint: 60
+    catch rate: 90
+    egg cycles: 90
     egg groups: 85
+    evolutions: 70
+    "TM/HM moves": 66
+    growth rate: 90
+    tutor moves: 56
+    level-up moves: 61
+    base friendship: 55
   body_shape: a head and legs # for the sprite studio, e.g. a quadruped body (docs/ART.md#the-sprite-studio)
   movement: It walks on four legs. # e.g. It walks on four legs. / It floats in the air.
   look: "Santrock is a small, sand-colored lion cub with bright eyes and a spiky red-orange mane. A single rounded rock covers each shoulder, and its long, slender tail ends in a lively flame. It has large paws and small, pointed fangs."

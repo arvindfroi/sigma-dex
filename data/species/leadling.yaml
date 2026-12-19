@@ -90,7 +90,7 @@ learnset:
           Sleep Talk, Natural Gift, Poison Jab, Swagger, Substitute, Venoshock, Acid Spray,
           Bulldoze, Meteor Beam, Rock Smash]
   # moves a move tutor can teach it
-  tutor: [Ancient Power, Body Slam, Curse, Earth Power, Power Gem]
+  tutor: [Ancient Power, Body Slam, Curse, Earth Power, Power Gem, Haboob]
   # only needed for the first stage of an evolution line
   egg: [Curse, Head Smash, Smog, Sludge, Toxic Spikes, Haze]
 
@@ -110,24 +110,24 @@ design:
                      base friendship, gender, egg groups, egg cycles, category, description,
                      concept]
   claude_sure:             # how sure Claude is about each field it filled in, 0-100 (docs/DEX_DATA.md#letting-claude-fill-in-a-pokemon)
-    body shape: 80
     look: 80
+    gender: 65
+    concept: 75
+    base exp: 85
+    category: 90
     movement: 80
-    level-up moves: 56
-    "TM/HM moves": 61
-    tutor moves: 51
     egg moves: 51
     body color: 80
+    body shape: 80
     catch rate: 60
-    base exp: 85
-    growth rate: 60
-    base friendship: 90
-    gender: 65
-    egg groups: 49
     egg cycles: 65
-    category: 90
+    egg groups: 49
+    "TM/HM moves": 61
     description: 90
-    concept: 75
+    growth rate: 60
+    tutor moves: 51
+    level-up moves: 56
+    base friendship: 90
   body_shape: a head and legs # for the sprite studio, e.g. a quadruped body (docs/ART.md#the-sprite-studio)
   movement: It walks on its legs. # e.g. It walks on four legs. / It floats in the air.
   look: "It is a small round golem made of lumpy dark grey boulders, with a cream-white skull-shaped mask on its front that has two glowing purple teardrop eyes and a jagged mouth. It has round boulder feet and small rock chunks scattered around it."

@@ -98,7 +98,7 @@ learnset:
           Bulldoze, Draining Kiss, Play Rough, Mystical Fire, Meteor Beam, Scorching Sands]
   # moves a move tutor can teach it
   tutor: [Ancient Power, Body Slam, Charm, Dazzling Gleam, Earth Power, Endeavor, Heal Bell,
-          Power Gem]
+          Power Gem, Haboob]
   egg: []                # only needed for the first stage of an evolution line
 
 # --- Where it is found ---

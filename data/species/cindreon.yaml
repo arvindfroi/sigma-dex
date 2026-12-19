@@ -100,7 +100,7 @@ learnset:
           High Horsepower, Body Press, Meteor Beam, Strength, Rock Smash]
   # moves a move tutor can teach it
   tutor: [Ancient Power, Body Slam, Curse, Earth Power, Endeavor, Fire Fang, Fire Punch,
-          Flare Blitz, Heat Wave, Iron Head, Power Gem]
+          Flare Blitz, Heat Wave, Iron Head, Power Gem, Haboob]
   egg: []                # only needed for the first stage of an evolution line
 
 # --- Where it is found ---
@@ -118,17 +118,17 @@ design:
                      base exp, growth rate, base friendship, egg cycles, evolutions,
                      footprint]
   claude_sure:             # how sure Claude is about each field it filled in, 0-100 (docs/DEX_DATA.md#letting-claude-fill-in-a-pokemon)
-    level-up moves: 61
-    "TM/HM moves": 66
-    tutor moves: 56
     EV yield: 55
-    catch rate: 90
     base exp: 55
-    growth rate: 90
-    base friendship: 55
+    footprint: 60
+    catch rate: 90
     egg cycles: 90
     evolutions: 65
-    footprint: 60
+    "TM/HM moves": 66
+    growth rate: 90
+    tutor moves: 56
+    level-up moves: 61
+    base friendship: 55
   body_shape: an upright body on two legs with a tail
   movement: It walks on four legs. # e.g. It walks on four legs. / It floats in the air.
   look: "Cindreon is a muscular, sand-gold lion with a short red-orange mane and a flame-tipped tail. Large rocky plates cover its shoulders, each with a glowing furnace opening. Smaller stones run along its back and protect its legs, giving it a rugged, armored appearance."

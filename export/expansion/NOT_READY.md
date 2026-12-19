@@ -84,17 +84,21 @@ A Pokemon is exported once it has base stats, a valid type, an ability and a lev
 
 - Autuman: move 'Sun kissed technique' is not in the game yet, left out
 - Beareter: ability 'omnitolerance' is not in the game yet, left out
+- Beareter: move 'Haboob' is not in the game yet, left out
 - Beareter: move 'Nose scope' is not in the game yet, left out
 - Bergflabb: move 'Mountain Downpour' is not in the game yet, left out
 - Big musi: ability 'Heckler' is not in the game yet, left out
 - Blylem: ability 'Radiation Eater' is not in the game yet, left out
+- Blylem: move 'Haboob' is not in the game yet, left out
 - Brawleo: move 'Southpaw' is not in the game yet, left out
 - Bugmight: move 'Bugs Ultra' is not in the game yet, left out
 - Cabat: ability 'Heckler' is not in the game yet, left out
 - Chillalit: move 'Boiling Downpour' is not in the game yet, left out
+- Cindreon: move 'Haboob' is not in the game yet, left out
 - Cloudgnome: evolution into Cloudjester left out until that Pokemon is ready
 - Cobramp: ability 'Heckler' is not in the game yet, left out
 - Crysteel: evolution into Crystax left out until that Pokemon is ready
+- Custodix: move 'Haboob' is not in the game yet, left out
 - Diedo: evolution into Seraphinnen left out until that Pokemon is ready
 - Eivi: evolution into Eivdawg left out until that Pokemon is ready
 - Fleinar: evolution into Fleinmush needs custom code (level up with pokerus)
@@ -105,7 +109,9 @@ A Pokemon is exported once it has base stats, a valid type, an ability and a lev
 - Harpie: evolution into Smeatherace left out until that Pokemon is ready
 - Iron Bulb: move 'Sproutage' is not in the game yet, left out
 - Leadleak: ability 'Radiation Eater' is not in the game yet, left out
+- Leadleak: move 'Haboob' is not in the game yet, left out
 - Leadling: ability 'Radiation Eater' is not in the game yet, left out
+- Leadling: move 'Haboob' is not in the game yet, left out
 - Leafaxer: move 'Axe Swing' is not in the game yet, left out
 - Limulk: ability 'Heckler' is not in the game yet, left out
 - Monarkhan: move 'Siro Stream' is not in the game yet, left out
@@ -114,8 +120,10 @@ A Pokemon is exported once it has base stats, a valid type, an ability and a lev
 - Nukfae: move 'Poison Hug' is not in the game yet, left out
 - Octopearl: move 'Cosmic Shield' is not in the game yet, left out
 - Pipwi: evolution into Tropistrich left out until that Pokemon is ready
+- Primal Gem: move 'Haboob' is not in the game yet, left out
 - Primal Gem: move 'Infinity beam' is not in the game yet, left out
 - Razershell: evolution into Crabatoa left out until that Pokemon is ready
+- Santrock: move 'Haboob' is not in the game yet, left out
 - Sigmauler: move 'Rock Hammer' is not in the game yet, left out
 - Skiirtle: evolution into McSkiirtle left out until that Pokemon is ready
 - Slothbaby: evolution into Slothku left out until that Pokemon is ready
@@ -129,6 +137,7 @@ A Pokemon is exported once it has base stats, a valid type, an ability and a lev
 - Tbur: evolution into Nebur left out until that Pokemon is ready
 - Terratyson: move 'Emerging Uppercut' is not in the game yet, left out
 - Tortoplasm: evolution into Fossitoise left out until that Pokemon is ready
+- Tortoplasm: move 'Haboob' is not in the game yet, left out
 - Toxiren: ability 'Toxic Voice' is not in the game yet, left out
 - Toxiren: move 'Poison Hug' is not in the game yet, left out
 - Toxiren: move 'Toxic Love' is not in the game yet, left out

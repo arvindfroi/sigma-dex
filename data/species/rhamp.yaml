@@ -107,7 +107,7 @@ learnset:
           Psychic Fangs, Expanding Force, Meteor Beam, Rock Smash]
   # moves a move tutor can teach it
   tutor: [Ancient Power, Body Slam, Earth Power, Power Gem, Zen Headbutt, Teleport, Curse,
-          Volt Switch, Crunch, Fire Fang, Thunder Fang, Ice Fang]
+          Volt Switch, Crunch, Fire Fang, Thunder Fang, Ice Fang, Haboob]
   egg: []                # only needed for the first stage of an evolution line
 
 # --- Where it is found ---
@@ -125,23 +125,23 @@ design:
                      catch rate, base exp, growth rate, base friendship, gender, egg groups,
                      egg cycles, category, description, concept, footprint]
   claude_sure:             # how sure Claude is about each field it filled in, 0-100 (docs/DEX_DATA.md#letting-claude-fill-in-a-pokemon)
-    level-up moves: 53
-    "TM/HM moves": 58
-    tutor moves: 48
+    gender: 60
     height: 55
     weight: 35
+    concept: 75
+    base exp: 85
+    category: 70
+    footprint: 60
     body color: 90
     catch rate: 60
-    base exp: 85
-    growth rate: 47
-    base friendship: 90
-    gender: 60
-    egg groups: 45
     egg cycles: 65
-    category: 70
+    egg groups: 45
+    "TM/HM moves": 58
     description: 70
-    concept: 75
-    footprint: 60
+    growth rate: 47
+    tutor moves: 48
+    level-up moves: 53
+    base friendship: 90
   body_shape: a body with fins # for the sprite studio, e.g. a quadruped body (docs/ART.md#the-sprite-studio)
   movement: "It floats in the air, swimming with its fins."
   look: "Its a rock pokemon using its psycic powers to make sparks with rocks, wich project an electric shark over itself."

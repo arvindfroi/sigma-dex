@@ -85,11 +85,12 @@ learnset:
     - {level: 41, move: Dragon Rush}
     - {level: 42, move: Dragon Pulse}
     - {level: 49, move: Earth Power}
-    - {level: 56, move: Stealth Rock}
-    - {level: 63, move: Stone Edge}
+    - {level: 54, move: Stealth Rock}
+    - {level: 58, move: Stone Edge}
+    - {level: 63, move: Head Smash}
     - {level: 68, move: Shore Up}
     - {level: 72, move: Earthquake}
-    - {level: 77, move: Head Smash}
+    - {level: 76, move: Haboob}
     - {level: 80, move: Outrage}
   # e.g. [Cut, Solar Beam] - only the game's TMs and HMs
   tm_hm: [Dragon Claw, Roar, Toxic, Hidden Power, Sunny Day, Hyper Beam, Protect,
@@ -100,7 +101,7 @@ learnset:
           Body Press, Meteor Beam, Scorching Sands, Strength, Rock Smash]
   # moves a move tutor can teach it
   tutor: [Ancient Power, Body Slam, Draco Meteor, Earth Power, Iron Head, Outrage,
-          Power Gem, Fire Fang]
+          Power Gem, Fire Fang, Haboob]
   egg: []                # only needed for the first stage of an evolution line
 
 # --- Where it is found ---

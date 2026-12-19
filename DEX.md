@@ -246,7 +246,7 @@ What is still missing for each one: [TODO.md](TODO.md)
 | 235 | [Crepawmon](data/species/crepawmon.yaml) | Normal / Grass | Lightning Rod | 680 |  | 79% |
 | 236 | [Viltector](data/species/viltector.yaml) | Steel | Sap Sipper | 680 |  | 76% |
 | 237 | [Withstar](data/species/withstar.yaml) | Ground / Ghost | Channeling | 720 |  | 83% |
-| 238 | [Draugaz](data/species/draugaz.yaml) | Ice / Ghost | Cryogenian Age | 680 |  | 66% |
+| 238 | [Draugaz](data/species/draugaz.yaml) | Ice / Ghost | Cryonic Glacier | 680 |  | 66% |
 | 239 | [Quiboasis](data/species/quiboasis.yaml) | Rock / Dragon | Barren Dunes | 690 |  | 62% |
 | 240 | [Javeljar](data/species/javeljar.yaml) | Fire / Flying | Seraph's Blaze | 690 |  | 34% |
 | 241 | [Bergflabb](data/species/bergflabbser.yaml) | Water / Ground | Primordial Sea | 690 |  | 97% |

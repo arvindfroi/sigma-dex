@@ -19941,7 +19941,8 @@
           "Body Slam",
           "Curse",
           "Earth Power",
-          "Power Gem"
+          "Power Gem",
+          "Haboob"
         ],
         "egg": [
           "Curse",
@@ -19980,24 +19981,24 @@
           "concept"
         ],
         "claude_sure": {
-          "body shape": 80,
           "look": 80,
+          "gender": 65,
+          "concept": 75,
+          "base exp": 85,
+          "category": 90,
           "movement": 80,
-          "level-up moves": 56,
-          "TM/HM moves": 61,
-          "tutor moves": 51,
           "egg moves": 51,
           "body color": 80,
+          "body shape": 80,
           "catch rate": 60,
-          "base exp": 85,
-          "growth rate": 60,
-          "base friendship": 90,
-          "gender": 65,
-          "egg groups": 49,
           "egg cycles": 65,
-          "category": 90,
+          "egg groups": 49,
+          "TM/HM moves": 61,
           "description": 90,
-          "concept": 75
+          "growth rate": 60,
+          "tutor moves": 51,
+          "level-up moves": 56,
+          "base friendship": 90
         },
         "body_shape": "a head and legs",
         "movement": "It walks on its legs.",
@@ -20212,7 +20213,8 @@
           "Earth Power",
           "Leaf Storm",
           "Magical Leaf",
-          "Power Gem"
+          "Power Gem",
+          "Haboob"
         ],
         "egg": []
       },
@@ -20245,25 +20247,25 @@
           "concept"
         ],
         "claude_sure": {
-          "level-up moves": 59,
-          "TM/HM moves": 64,
-          "tutor moves": 54,
-          "body color": 35,
-          "catch rate": 55,
-          "base exp": 85,
-          "growth rate": 60,
-          "base friendship": 90,
+          "look": 80,
           "gender": 65,
-          "egg groups": 49,
-          "egg cycles": 65,
           "height": 65,
           "weight": 65,
+          "concept": 75,
+          "base exp": 85,
           "category": 70,
-          "description": 70,
-          "look": 80,
-          "body shape": 80,
           "movement": 80,
-          "concept": 75
+          "body color": 35,
+          "body shape": 80,
+          "catch rate": 55,
+          "egg cycles": 65,
+          "egg groups": 49,
+          "TM/HM moves": 64,
+          "description": 70,
+          "growth rate": 60,
+          "tutor moves": 54,
+          "level-up moves": 59,
+          "base friendship": 90
         },
         "body_shape": "an upright body on two legs without a tail",
         "movement": "It walks upright on two legs.",
@@ -20515,7 +20517,8 @@
           "Armor Cannon",
           "Zap Cannon",
           "Shadow Bone",
-          "Destiny Bond"
+          "Destiny Bond",
+          "Haboob"
         ],
         "egg": []
       },
@@ -20544,21 +20547,21 @@
           "concept"
         ],
         "claude_sure": {
-          "body shape": 80,
           "look": 80,
-          "movement": 80,
-          "level-up moves": 57,
-          "TM/HM moves": 62,
-          "tutor moves": 52,
-          "body color": 80,
-          "catch rate": 60,
-          "base exp": 85,
-          "growth rate": 60,
-          "base friendship": 90,
           "gender": 65,
-          "egg groups": 49,
+          "concept": 75,
+          "base exp": 85,
+          "movement": 80,
+          "body color": 80,
+          "body shape": 80,
+          "catch rate": 60,
           "egg cycles": 65,
-          "concept": 75
+          "egg groups": 49,
+          "TM/HM moves": 62,
+          "growth rate": 60,
+          "tutor moves": 52,
+          "level-up moves": 57,
+          "base friendship": 90
         },
         "body_shape": "an upright body on two legs without a tail",
         "movement": "It walks upright on two legs.",
@@ -26329,7 +26332,8 @@
           "Crunch",
           "Fire Fang",
           "Thunder Fang",
-          "Ice Fang"
+          "Ice Fang",
+          "Haboob"
         ],
         "egg": []
       },
@@ -26360,23 +26364,23 @@
           "footprint"
         ],
         "claude_sure": {
-          "level-up moves": 53,
-          "TM/HM moves": 58,
-          "tutor moves": 48,
+          "gender": 60,
           "height": 55,
           "weight": 35,
+          "concept": 75,
+          "base exp": 85,
+          "category": 70,
+          "footprint": 60,
           "body color": 90,
           "catch rate": 60,
-          "base exp": 85,
-          "growth rate": 47,
-          "base friendship": 90,
-          "gender": 60,
-          "egg groups": 45,
           "egg cycles": 65,
-          "category": 70,
+          "egg groups": 45,
+          "TM/HM moves": 58,
           "description": 70,
-          "concept": 75,
-          "footprint": 60
+          "growth rate": 47,
+          "tutor moves": 48,
+          "level-up moves": 53,
+          "base friendship": 90
         },
         "body_shape": "a body with fins",
         "movement": "It floats in the air, swimming with its fins.",
@@ -26565,7 +26569,8 @@
           "Curse",
           "Earth Power",
           "Poltergeist",
-          "Power Gem"
+          "Power Gem",
+          "Haboob"
         ],
         "egg": [
           "Rollout",
@@ -26606,26 +26611,26 @@
           "concept"
         ],
         "claude_sure": {
-          "body shape": 80,
           "look": 80,
-          "movement": 80,
-          "level-up moves": 60,
-          "TM/HM moves": 65,
-          "tutor moves": 55,
-          "egg moves": 55,
-          "body color": 80,
-          "catch rate": 60,
-          "base exp": 85,
-          "growth rate": 62,
-          "base friendship": 90,
           "gender": 57,
-          "egg groups": 43,
-          "egg cycles": 65,
           "height": 65,
           "weight": 65,
+          "concept": 75,
+          "base exp": 85,
           "category": 70,
+          "movement": 80,
+          "egg moves": 55,
+          "body color": 80,
+          "body shape": 80,
+          "catch rate": 60,
+          "egg cycles": 65,
+          "egg groups": 43,
+          "TM/HM moves": 65,
           "description": 70,
-          "concept": 75
+          "growth rate": 62,
+          "tutor moves": 55,
+          "level-up moves": 60,
+          "base friendship": 90
         },
         "body_shape": "a quadruped body",
         "movement": "It walks on four legs.",
@@ -26828,7 +26833,8 @@
           "Earth Power",
           "Poltergeist",
           "Power Gem",
-          "Shadow Sneak"
+          "Shadow Sneak",
+          "Haboob"
         ],
         "egg": []
       },
@@ -26859,23 +26865,23 @@
           "concept"
         ],
         "claude_sure": {
-          "level-up moves": 57,
-          "TM/HM moves": 62,
-          "tutor moves": 52,
-          "body color": 35,
-          "catch rate": 60,
-          "base exp": 85,
-          "growth rate": 62,
-          "base friendship": 90,
+          "look": 80,
           "gender": 57,
-          "egg groups": 43,
-          "egg cycles": 65,
           "height": 65,
           "weight": 65,
+          "concept": 75,
+          "base exp": 85,
           "category": 70,
+          "body color": 35,
+          "catch rate": 60,
+          "egg cycles": 65,
+          "egg groups": 43,
+          "TM/HM moves": 62,
           "description": 70,
-          "look": 80,
-          "concept": 75
+          "growth rate": 62,
+          "tutor moves": 52,
+          "level-up moves": 57,
+          "base friendship": 90
         },
         "body_shape": "a body with fins",
         "movement": "It floats in the air, swimming with its fins.",
@@ -49843,7 +49849,8 @@
         ],
         "tutor": [
           "Earth Power",
-          "Body Slam"
+          "Body Slam",
+          "Haboob"
         ],
         "egg": []
       },
@@ -51558,7 +51565,8 @@
           "Flare Blitz",
           "Heat Wave",
           "Iron Head",
-          "Power Gem"
+          "Power Gem",
+          "Haboob"
         ],
         "egg": []
       },
@@ -51585,18 +51593,18 @@
           "footprint"
         ],
         "claude_sure": {
-          "level-up moves": 61,
-          "TM/HM moves": 66,
-          "tutor moves": 56,
-          "egg moves": 56,
-          "catch rate": 90,
           "base exp": 55,
-          "growth rate": 90,
-          "base friendship": 55,
-          "egg cycles": 90,
-          "evolutions": 70,
+          "egg moves": 56,
           "footprint": 60,
-          "egg groups": 85
+          "catch rate": 90,
+          "egg cycles": 90,
+          "egg groups": 85,
+          "evolutions": 70,
+          "TM/HM moves": 66,
+          "growth rate": 90,
+          "tutor moves": 56,
+          "level-up moves": 61,
+          "base friendship": 55
         },
         "body_shape": "a head and legs",
         "movement": "It walks on four legs.",
@@ -51833,7 +51841,8 @@
           "Flare Blitz",
           "Heat Wave",
           "Iron Head",
-          "Power Gem"
+          "Power Gem",
+          "Haboob"
         ],
         "egg": []
       },
@@ -51858,17 +51867,17 @@
           "footprint"
         ],
         "claude_sure": {
-          "level-up moves": 61,
-          "TM/HM moves": 66,
-          "tutor moves": 56,
           "EV yield": 55,
-          "catch rate": 90,
           "base exp": 55,
-          "growth rate": 90,
-          "base friendship": 55,
+          "footprint": 60,
+          "catch rate": 90,
           "egg cycles": 90,
           "evolutions": 65,
-          "footprint": 60
+          "TM/HM moves": 66,
+          "growth rate": 90,
+          "tutor moves": 56,
+          "level-up moves": 61,
+          "base friendship": 55
         },
         "body_shape": "an upright body on two legs with a tail",
         "movement": "It walks on four legs.",
@@ -52139,7 +52148,8 @@
           "Iron Head",
           "Power Gem",
           "Curse",
-          "Endeavor"
+          "Endeavor",
+          "Haboob"
         ],
         "egg": []
       },
@@ -52165,17 +52175,17 @@
           "footprint"
         ],
         "claude_sure": {
-          "level-up moves": 62,
-          "TM/HM moves": 67,
-          "tutor moves": 57,
           "EV yield": 85,
-          "catch rate": 90,
           "base exp": 85,
-          "growth rate": 90,
-          "base friendship": 90,
-          "egg cycles": 90,
           "footprint": 60,
-          "egg groups": 85
+          "catch rate": 90,
+          "egg cycles": 90,
+          "egg groups": 85,
+          "TM/HM moves": 67,
+          "growth rate": 90,
+          "tutor moves": 57,
+          "level-up moves": 62,
+          "base friendship": 90
         },
         "body_shape": "an upright body on two legs with a tail",
         "movement": "It walks on four legs.",
@@ -52384,7 +52394,8 @@
           "Earth Power",
           "Endeavor",
           "Heal Bell",
-          "Power Gem"
+          "Power Gem",
+          "Haboob"
         ],
         "egg": []
       },
@@ -56843,7 +56854,7 @@
       "weight_kg": 116.4,
       "body_color": "blue",
       "abilities": {
-        "primary": "Cryogenian Age",
+        "primary": "Cryonic Glacier",
         "secondary": null,
         "hidden": null
       },
@@ -57207,12 +57218,16 @@
             "move": "Earth Power"
           },
           {
-            "level": 56,
+            "level": 54,
             "move": "Stealth Rock"
           },
           {
-            "level": 63,
+            "level": 58,
             "move": "Stone Edge"
+          },
+          {
+            "level": 63,
+            "move": "Head Smash"
           },
           {
             "level": 68,
@@ -57223,8 +57238,8 @@
             "move": "Earthquake"
           },
           {
-            "level": 77,
-            "move": "Head Smash"
+            "level": 76,
+            "move": "Haboob"
           },
           {
             "level": 80,
@@ -57281,7 +57296,8 @@
           "Iron Head",
           "Outrage",
           "Power Gem",
-          "Fire Fang"
+          "Fire Fang",
+          "Haboob"
         ],
         "egg": []
       },

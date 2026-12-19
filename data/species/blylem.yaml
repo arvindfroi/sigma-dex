@@ -108,7 +108,7 @@ learnset:
           Acid Spray, Bulldoze, Body Press, Meteor Beam, Strength, Rock Smash]
   # moves a move tutor can teach it
   tutor: [Ancient Power, Body Slam, Curse, Earth Power, Power Gem, Flash Cannon,
-          Armor Cannon, Zap Cannon, Shadow Bone, Destiny Bond]
+          Armor Cannon, Zap Cannon, Shadow Bone, Destiny Bond, Haboob]
   egg: []                # only needed for the first stage of an evolution line
 
 # --- Where it is found ---
@@ -126,21 +126,21 @@ design:
                      body color, catch rate, base exp, growth rate, base friendship, gender,
                      egg groups, egg cycles, concept]
   claude_sure:             # how sure Claude is about each field it filled in, 0-100 (docs/DEX_DATA.md#letting-claude-fill-in-a-pokemon)
-    body shape: 80
     look: 80
-    movement: 80
-    level-up moves: 57
-    "TM/HM moves": 62
-    tutor moves: 52
-    body color: 80
-    catch rate: 60
-    base exp: 85
-    growth rate: 60
-    base friendship: 90
     gender: 65
-    egg groups: 49
-    egg cycles: 65
     concept: 75
+    base exp: 85
+    movement: 80
+    body color: 80
+    body shape: 80
+    catch rate: 60
+    egg cycles: 65
+    egg groups: 49
+    "TM/HM moves": 62
+    growth rate: 60
+    tutor moves: 52
+    level-up moves: 57
+    base friendship: 90
   body_shape: an upright body on two legs without a tail
   movement: It walks upright on two legs.
   look: "It is a large golem with a body of grey pebbly rock covered in cream-coloured bones, ribs and spikes. It has a bone skull for a head with glowing purple eyes, and its fists are bone-rimmed cannon-like holes leaking purple smoke."

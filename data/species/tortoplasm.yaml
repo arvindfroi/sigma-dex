@@ -90,7 +90,7 @@ learnset:
           Attract, Endure, Will-O-Wisp, Rock Polish, Stone Edge, Stealth Rock, Captivate,
           Rock Slide, Sleep Talk, Natural Gift, Swagger, Substitute, Bulldoze, Rock Smash]
   # moves a move tutor can teach it
-  tutor: [Ancient Power, Body Slam, Curse, Earth Power, Poltergeist, Power Gem]
+  tutor: [Ancient Power, Body Slam, Curse, Earth Power, Poltergeist, Power Gem, Haboob]
   # only needed for the first stage of an evolution line
   egg: [Rollout, Shadow Sneak, Wide Guard, Disable, Grudge, Acid Armor]
 
@@ -110,26 +110,26 @@ design:
                      base friendship, gender, egg groups, egg cycles, height, weight,
                      category, description, concept]
   claude_sure:             # how sure Claude is about each field it filled in, 0-100 (docs/DEX_DATA.md#letting-claude-fill-in-a-pokemon)
-    body shape: 80
     look: 80
-    movement: 80
-    level-up moves: 60
-    "TM/HM moves": 65
-    tutor moves: 55
-    egg moves: 55
-    body color: 80
-    catch rate: 60
-    base exp: 85
-    growth rate: 62
-    base friendship: 90
     gender: 57
-    egg groups: 43
-    egg cycles: 65
     height: 65
     weight: 65
-    category: 70
-    description: 70
     concept: 75
+    base exp: 85
+    category: 70
+    movement: 80
+    egg moves: 55
+    body color: 80
+    body shape: 80
+    catch rate: 60
+    egg cycles: 65
+    egg groups: 43
+    "TM/HM moves": 65
+    description: 70
+    growth rate: 62
+    tutor moves: 55
+    level-up moves: 60
+    base friendship: 90
   body_shape: a quadruped body # for the sprite studio, e.g. a quadruped body (docs/ART.md#the-sprite-studio)
   movement: It walks on four legs. # e.g. It walks on four legs. / It floats in the air.
   look: "It is a turtle with a big dark charcoal-grey rock-like shell marked with pale cracks and small angular holes, a cream underside, and a translucent light blue ghostly head, neck and four flipper-like legs."

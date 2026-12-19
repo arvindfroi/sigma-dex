@@ -31,7 +31,19 @@ abilities:
     3. Geological Conversion: Ground-type moves brukt av Rock-type Pokémon blir konvertert til Rock-type
     moves.
 
-    4. Water Suppression: Water-type moves gjør 0.5x damage.'
+    4. Water Suppression: Water-type moves gjør 0.5x damage.
+
+    5. Sterkt vær: starter når Pokémonen kommer inn og varer til ingen Pokémon med evnen er på banen (som
+    Primordial Sea). Regn, sol, sand og snø kan ikke erstatte det; bare de andre sterke værene og Climate
+    change kan.
+
+    6. Teller som Sandstorm for alt annet: Sand Rush, Sand Force og Sand Veil virker, Shore Up healer
+    2/3, Weather Ball blir Rock, Haboob bommer aldri.
+
+    7. Skade per runde som Sandstorm: alle som ikke er Rock, Ground eller Steel mister 1/16 av maks HP
+    hver runde (Overcoat, Magic Guard og Safety Goggles beskytter).'
+  notes: 'Regler 5-7: Arvind 19 Dec 2026 (sand gjør chip-skade som vanlig Sandstorm). Ikke bygget inn
+    i spillet ennå.'
 - id: better-late
   name: Better Late
   description: Has gotten ready
@@ -63,7 +75,7 @@ abilities:
 
     If rain/primordial sea it becomes drought/desolate land
 
-    If in other extreme weather (wither storm or delta stream or Cryogenic Glacier or Barron Dunes ) it
+    If in other extreme weather (wither storm or delta stream or Cryonic Glacier or Barren Dunes ) it
     randomly spawns extremely harsh sunlight OR heavy rain to replace the current weather
 
     If snow, sand, or no weather it randomly spawns sunlight OR rain'
@@ -88,7 +100,17 @@ abilities:
 
     3. Frozen Conversion: Water-type moves brukt av Ice-type Pokémon blir konvertert til Ice-type moves.
 
-    4. Fire Suppression: Fire-type moves gjør 0.5x damage.'
+    4. Fire Suppression: Fire-type moves gjør 0.5x damage.
+
+    5. Sterkt vær: starter når Pokémonen kommer inn og varer til ingen Pokémon med evnen er på banen (som
+    Primordial Sea). Regn, sol, sand og snø kan ikke erstatte det; bare de andre sterke værene og Climate
+    change kan.
+
+    6. Teller som Snow for alt annet: Blizzard bommer aldri, Aurora Veil kan brukes, Slush Rush, Ice Body
+    og Snow Cloak virker, Weather Ball blir Ice.
+
+    7. Ingen skade per runde.'
+  notes: 'Regler 5-7: Arvind 19 Dec 2026. Ikke bygget inn i spillet ennå.'
 - id: crystal-body
   name: Crystal Body
   description: Prevents its stats from being lowered, immune to status conditions.

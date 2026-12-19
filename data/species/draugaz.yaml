@@ -17,7 +17,7 @@ body_color: blue         # red blue yellow green black brown purple gray white p
 
 # --- Battle data ---
 abilities:
-  primary: Cryogenian Age
+  primary: Cryonic Glacier
   secondary:             # optional
   hidden:                # optional
 

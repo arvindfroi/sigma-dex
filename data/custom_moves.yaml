@@ -163,6 +163,22 @@ moves:
   target: one opponent
   effect: A desperate last-ditch shot. Always lands a critical hit, needs to be in second amendment form
   designer: Emil
+- id: haboob
+  name: Haboob
+  type: Rock
+  category: special
+  power: 110
+  accuracy: 70
+  pp: 5
+  target: all opponents
+  effect: A wall of sand and stones hits all opponents and may lower their accuracy. It never misses in
+    a sandstorm or in Barren Dunes (like Blizzard in snow and Hurricane in rain).
+  effect_chance: 10
+  similar_to: Blizzard
+  notes: 'Arvind 19 Dec 2026: the sand version of Blizzard and Hurricane, for most of the game''s Rock
+    special attackers. Name, numbers and the accuracy drop are Claude''s draft. Haboob = a desert sandstorm
+    wall.'
+  designer: Arvind
 - id: hades-drive
   name: Hades Drive
   type: Fire
