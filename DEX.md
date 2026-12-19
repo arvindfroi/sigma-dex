@@ -3,7 +3,7 @@
 
 # Council of the Sigmas Pokedex
 
-**239 / 254** slots have a Pokemon - **0** are fully complete - average completeness **79%**.
+**240 / 254** slots have a Pokemon - **0** are fully complete - average completeness **78%**.
 
 What is still missing for each one: [TODO.md](TODO.md)
 
@@ -221,32 +221,32 @@ What is still missing for each one: [TODO.md](TODO.md)
 | 210 | *open slot* | | | | | |
 | 211 | *open slot* | | | | | |
 | 212 | *open slot* | | | | | |
-| 213 | *open slot* | | | | | |
-| 214 | [Balleisk](data/species/balleisk.yaml) | Dragon / Bug | Catch Master, Shield Dust (H) | 300 | Greation (Lv 30) | 83% |
-| 215 | [Greation](data/species/greation.yaml) | Dragon / Bug | Catch Master, Shield Dust (H) | 420 | Ultragon (Lv 55) | 83% |
-| 216 | [Ultragon](data/species/ultragon.yaml) | Dragon / Bug | Catch Master, Shield Dust (H) | 600 |  | 83% |
-| 217 | [Santrock](data/species/santrock.yaml) | Fire / Rock | Fire Mane, Flame Body, Solar Power (H) | 300 | Cindreon (Lv 30) | 79% |
-| 218 | [Cindreon](data/species/cindreon.yaml) | Fire / Rock | Fire Mane, Flame Body, Solar Power (H) | 420 | Custodix (Lv 55) | 79% |
-| 219 | [Custodix](data/species/custodix.yaml) | Fire / Rock | Fire Mane, Drought, Solar Power (H) | 600 |  | 79% |
-| 220 | [Primal Gem](data/species/primal-gem.yaml) | Rock / Fairy | Protosynthesis | 570 |  | 79% |
-| 221 | [Iron Bulb](data/species/iron-wire.yaml) | Electric | Quark Drive | 570 |  | 83% |
-| 222 | [Wild Claws](data/species/wild-claws.yaml) | Ice / Fire | Protosynthesis | 570 |  | 76% |
-| 223 | [Thooji](data/species/thooji.yaml) | Fighting | Heavenly Pact | 600 |  | 76% |
-| 224 | [Goatjo](data/species/goatjo.yaml) | Psychic / Dragon | Wonder Guard | 600 |  | 79% |
-| 225 | [Sukunomon](data/species/sukunomon.yaml) | Fire / Dark | MalevolentShrine | 600 |  | 79% |
-| 226 | [Entrigon](data/species/entrigon.yaml) | Electric / Fire | Galvanize, Motor Drive (H) | 600 |  | 83% |
-| 227 | [Tsunamo](data/species/tsunamo.yaml) | Ice / Water | Refrigerate, Frost Absorb (H) | 600 |  | 83% |
-| 228 | [Gravideity](data/species/gravideity.yaml) | Steel | Spinner, Stance Change (H) | 580 |  | 72% |
-| 229 | [Gingalaxy](data/species/pegalaxy.yaml) | Flying | Spinner, Chilling Neigh (H) | 580 |  | 79% |
-| 230 | [Helldes](data/species/helldes.yaml) | Fire | Spinner, Bad Dreams (H) | 580 |  | 76% |
-| 231 | [Ledrake](data/species/ledrake.yaml) | Dragon | Spinner, Regenerator (H) | 580 |  | 79% |
-| 232 | [Felk](data/species/felk.yaml) | Grass / Flying | Wind Master | 600 |  | 83% |
-| 233 | [Moosus](data/species/moosus.yaml) | Ice / Fairy | Aurora Dancer | 600 |  | 83% |
-| 234 | [Rockedeer](data/species/rockedeer.yaml) | Fire / Psychic | Rocket Science | 600 |  | 79% |
-| 235 | [Endermon](data/species/endermon.yaml) | Psychic | Anger Point | 680 |  | 79% |
-| 236 | [Crepawmon](data/species/crepawmon.yaml) | Normal / Grass | Lightning Rod | 680 |  | 79% |
-| 237 | [Viltector](data/species/viltector.yaml) | Steel | Sap Sipper | 680 |  | 76% |
-| 238 | [Draugaz](data/species/draugaz.yaml) | Ice / Ghost | Cryogenian Age | 680 |  | 24% |
+| 213 | [Balleisk](data/species/balleisk.yaml) | Dragon / Bug | Catch Master, Shield Dust (H) | 300 | Greation (Lv 30) | 83% |
+| 214 | [Greation](data/species/greation.yaml) | Dragon / Bug | Catch Master, Shield Dust (H) | 420 | Ultragon (Lv 55) | 83% |
+| 215 | [Ultragon](data/species/ultragon.yaml) | Dragon / Bug | Catch Master, Shield Dust (H) | 600 |  | 83% |
+| 216 | [Santrock](data/species/santrock.yaml) | Fire / Rock | Fire Mane, Flame Body, Solar Power (H) | 300 | Cindreon (Lv 30) | 79% |
+| 217 | [Cindreon](data/species/cindreon.yaml) | Fire / Rock | Fire Mane, Flame Body, Solar Power (H) | 420 | Custodix (Lv 55) | 79% |
+| 218 | [Custodix](data/species/custodix.yaml) | Fire / Rock | Fire Mane, Drought, Solar Power (H) | 600 |  | 79% |
+| 219 | [Primal Gem](data/species/primal-gem.yaml) | Rock / Fairy | Protosynthesis | 570 |  | 79% |
+| 220 | [Iron Bulb](data/species/iron-wire.yaml) | Electric | Quark Drive | 570 |  | 83% |
+| 221 | [Wild Claws](data/species/wild-claws.yaml) | Ice / Fire | Protosynthesis | 570 |  | 76% |
+| 222 | [Thooji](data/species/thooji.yaml) | Fighting | Heavenly Pact | 600 |  | 76% |
+| 223 | [Goatjo](data/species/goatjo.yaml) | Psychic / Dragon | Wonder Guard | 600 |  | 79% |
+| 224 | [Sukunomon](data/species/sukunomon.yaml) | Fire / Dark | MalevolentShrine | 600 |  | 79% |
+| 225 | [Entrigon](data/species/entrigon.yaml) | Electric / Fire | Galvanize, Motor Drive (H) | 600 |  | 83% |
+| 226 | [Tsunamo](data/species/tsunamo.yaml) | Ice / Water | Refrigerate, Frost Absorb (H) | 600 |  | 83% |
+| 227 | [Gravideity](data/species/gravideity.yaml) | Steel | Spinner, Stance Change (H) | 580 |  | 72% |
+| 228 | [Gingalaxy](data/species/pegalaxy.yaml) | Flying | Spinner, Chilling Neigh (H) | 580 |  | 79% |
+| 229 | [Helldes](data/species/helldes.yaml) | Fire | Spinner, Bad Dreams (H) | 580 |  | 76% |
+| 230 | [Ledrake](data/species/ledrake.yaml) | Dragon | Spinner, Regenerator (H) | 580 |  | 79% |
+| 231 | [Felk](data/species/felk.yaml) | Grass / Flying | Wind Master | 600 |  | 83% |
+| 232 | [Moosus](data/species/moosus.yaml) | Ice / Fairy | Aurora Dancer | 600 |  | 83% |
+| 233 | [Rockedeer](data/species/rockedeer.yaml) | Fire / Psychic | Rocket Science | 600 |  | 79% |
+| 234 | [Endermon](data/species/endermon.yaml) | Psychic | Anger Point | 680 |  | 79% |
+| 235 | [Crepawmon](data/species/crepawmon.yaml) | Normal / Grass | Lightning Rod | 680 |  | 79% |
+| 236 | [Viltector](data/species/viltector.yaml) | Steel | Sap Sipper | 680 |  | 76% |
+| 237 | [Draugaz](data/species/draugaz.yaml) | Ice / Ghost | Cryogenian Age | 680 |  | 24% |
+| 238 | [Quiboasis](data/species/quiboasis.yaml) | Rock / Dragon |  |  |  | 10% |
 | 239 | [Withstar](data/species/withstar.yaml) | Ground / Ghost | Channeling | 720 |  | 83% |
 | 240 | [Javeljar](data/species/javeljar.yaml) | Fire / Flying | Seraph's Blaze | 690 |  | 34% |
 | 241 | [Bergflabb](data/species/bergflabbser.yaml) | Water / Ground | Primordial Sea | 690 |  | 97% |

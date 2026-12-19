@@ -9,47 +9,47 @@ A Pokemon is complete when every item below is filled in. What each field means:
 
 | Area | Item | Filled in |
 |------|------|----------:|
-| Identity | types | 238 / 239 |
-| Identity | designer credit | 238 / 239 |
-| Dex page | category | 224 / 239 |
-| Dex page | description | 225 / 239 |
-| Dex page | height | 233 / 239 |
-| Dex page | weight | 233 / 239 |
-| Dex page | body color | 234 / 239 |
-| Stats | base stats | 238 / 239 |
-| Stats | ability | 238 / 239 |
-| Stats | EV yield | 237 / 239 |
-| Stats | catch rate | 230 / 239 |
-| Stats | base exp | 229 / 239 |
-| Stats | growth rate | 229 / 239 |
-| Stats | base friendship | 229 / 239 |
-| Breeding | gender | 229 / 239 |
-| Breeding | egg groups | 229 / 239 |
-| Breeding | egg cycles | 229 / 239 |
-| Moves | level-up moves | 230 / 239 |
-| Moves | TM/HM moves | 228 / 239 |
-| Location | encounters | 1 / 239 |
-| Design | concept | 226 / 239 |
-| Art | concept art | 237 / 239 |
-| Art | front sprite | 4 / 239 |
-| Art | front animation frame | 4 / 239 |
-| Art | back sprite | 4 / 239 |
-| Art | icon | 4 / 239 |
-| Art | footprint | 221 / 239 |
-| Art | shiny palette | 161 / 239 |
-| Art | cry | 187 / 239 |
+| Identity | types | 239 / 240 |
+| Identity | designer credit | 239 / 240 |
+| Dex page | category | 224 / 240 |
+| Dex page | description | 225 / 240 |
+| Dex page | height | 233 / 240 |
+| Dex page | weight | 233 / 240 |
+| Dex page | body color | 234 / 240 |
+| Stats | base stats | 238 / 240 |
+| Stats | ability | 238 / 240 |
+| Stats | EV yield | 237 / 240 |
+| Stats | catch rate | 230 / 240 |
+| Stats | base exp | 229 / 240 |
+| Stats | growth rate | 229 / 240 |
+| Stats | base friendship | 229 / 240 |
+| Breeding | gender | 229 / 240 |
+| Breeding | egg groups | 229 / 240 |
+| Breeding | egg cycles | 229 / 240 |
+| Moves | level-up moves | 230 / 240 |
+| Moves | TM/HM moves | 228 / 240 |
+| Location | encounters | 1 / 240 |
+| Design | concept | 226 / 240 |
+| Art | concept art | 238 / 240 |
+| Art | front sprite | 4 / 240 |
+| Art | front animation frame | 4 / 240 |
+| Art | back sprite | 4 / 240 |
+| Art | icon | 4 / 240 |
+| Art | footprint | 221 / 240 |
+| Art | shiny palette | 161 / 240 |
+| Art | cry | 187 / 240 |
 
 DS sprites for Origin HeartGold (approved in the sprite studio, not counted in the percentages):
 
 | Item | Approved |
 |------|---------:|
-| DS front sprite 80x80 | 235 / 239 |
-| DS back sprite 80x80 | 235 / 239 |
-| DS icon 32x32 | 235 / 239 |
+| DS front sprite 80x80 | 235 / 240 |
+| DS back sprite 80x80 | 235 / 240 |
+| DS icon 32x32 | 235 / 240 |
 
-## Open dex slots (15)
+## Open dex slots (14)
 
-#199, #200, #201, #202, #203, #204, #205, #206, #207, #208, #209, #210, #211, #212, #213
+#199, #200, #201, #202, #203, #204, #205, #206, #207, #208, #209, #210, #211, #212
 
 ## Missing per Pokemon
 
@@ -1091,132 +1091,142 @@ DS sprites for Origin HeartGold (approved in the sprite studio, not counted in t
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon, footprint, shiny palette, cry
 
-### #214 [Balleisk](data/species/balleisk.yaml) - 83%
+### #213 [Balleisk](data/species/balleisk.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #215 [Greation](data/species/greation.yaml) - 83%
+### #214 [Greation](data/species/greation.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #216 [Ultragon](data/species/ultragon.yaml) - 83%
+### #215 [Ultragon](data/species/ultragon.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #217 [Santrock](data/species/santrock.yaml) - 79%
+### #216 [Santrock](data/species/santrock.yaml) - 79%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon, shiny palette
 
-### #218 [Cindreon](data/species/cindreon.yaml) - 79%
+### #217 [Cindreon](data/species/cindreon.yaml) - 79%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon, shiny palette
 
-### #219 [Custodix](data/species/custodix.yaml) - 79%
+### #218 [Custodix](data/species/custodix.yaml) - 79%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon, shiny palette
 
-### #220 [Primal Gem](data/species/primal-gem.yaml) - 79%
+### #219 [Primal Gem](data/species/primal-gem.yaml) - 79%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon, footprint
 
-### #221 [Iron Bulb](data/species/iron-wire.yaml) - 83%
+### #220 [Iron Bulb](data/species/iron-wire.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #222 [Wild Claws](data/species/wild-claws.yaml) - 76%
+### #221 [Wild Claws](data/species/wild-claws.yaml) - 76%
 
 - **Location:** encounters
 - **Design:** concept
 - **Art:** front sprite, front animation frame, back sprite, icon, cry
 
-### #223 [Thooji](data/species/thooji.yaml) - 76%
+### #222 [Thooji](data/species/thooji.yaml) - 76%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon, shiny palette, cry
 
-### #224 [Goatjo](data/species/goatjo.yaml) - 79%
+### #223 [Goatjo](data/species/goatjo.yaml) - 79%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon, shiny palette
 
-### #225 [Sukunomon](data/species/sukunomon.yaml) - 79%
+### #224 [Sukunomon](data/species/sukunomon.yaml) - 79%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon, shiny palette
 
-### #226 [Entrigon](data/species/entrigon.yaml) - 83%
+### #225 [Entrigon](data/species/entrigon.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #227 [Tsunamo](data/species/tsunamo.yaml) - 83%
+### #226 [Tsunamo](data/species/tsunamo.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #228 [Gravideity](data/species/gravideity.yaml) - 72%
+### #227 [Gravideity](data/species/gravideity.yaml) - 72%
 
 - **Moves:** TM/HM moves
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon, shiny palette, cry
 
-### #229 [Gingalaxy](data/species/pegalaxy.yaml) - 79%
+### #228 [Gingalaxy](data/species/pegalaxy.yaml) - 79%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon, cry
 
-### #230 [Helldes](data/species/helldes.yaml) - 76%
+### #229 [Helldes](data/species/helldes.yaml) - 76%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon, shiny palette, cry
 
-### #231 [Ledrake](data/species/ledrake.yaml) - 79%
+### #230 [Ledrake](data/species/ledrake.yaml) - 79%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon, cry
 
-### #232 [Felk](data/species/felk.yaml) - 83%
+### #231 [Felk](data/species/felk.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #233 [Moosus](data/species/moosus.yaml) - 83%
+### #232 [Moosus](data/species/moosus.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #234 [Rockedeer](data/species/rockedeer.yaml) - 79%
+### #233 [Rockedeer](data/species/rockedeer.yaml) - 79%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon, shiny palette
 
-### #235 [Endermon](data/species/endermon.yaml) - 79%
+### #234 [Endermon](data/species/endermon.yaml) - 79%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon, cry
 
-### #236 [Crepawmon](data/species/crepawmon.yaml) - 79%
+### #235 [Crepawmon](data/species/crepawmon.yaml) - 79%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon, cry
 
-### #237 [Viltector](data/species/viltector.yaml) - 76%
+### #236 [Viltector](data/species/viltector.yaml) - 76%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon, shiny palette, cry
 
-### #238 [Draugaz](data/species/draugaz.yaml) - 24%
+### #237 [Draugaz](data/species/draugaz.yaml) - 24%
 
 - **Dex page:** category, height, weight
 - **Stats:** EV yield, catch rate, base exp, growth rate, base friendship
+- **Breeding:** gender, egg groups, egg cycles
+- **Moves:** level-up moves, TM/HM moves
+- **Location:** encounters
+- **Design:** concept
+- **Art:** front sprite, front animation frame, back sprite, icon, footprint, shiny palette, cry
+
+### #238 [Quiboasis](data/species/quiboasis.yaml) - 10%
+
+- **Dex page:** category, description, height, weight, body color
+- **Stats:** base stats, ability, EV yield, catch rate, base exp, growth rate, base friendship
 - **Breeding:** gender, egg groups, egg cycles
 - **Moves:** level-up moves, TM/HM moves
 - **Location:** encounters

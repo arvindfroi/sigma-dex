@@ -50487,7 +50487,7 @@
       "id": "fusorax"
     },
     {
-      "dex": 214,
+      "dex": 213,
       "name": "Balleisk",
       "credits": {
         "designer": "Arvind",
@@ -50742,7 +50742,7 @@
       "id": "balleisk"
     },
     {
-      "dex": 215,
+      "dex": 214,
       "name": "Greation",
       "credits": {
         "designer": "Arvind",
@@ -51015,7 +51015,7 @@
       "id": "greation"
     },
     {
-      "dex": 216,
+      "dex": 215,
       "name": "Ultragon",
       "credits": {
         "designer": "Arvind",
@@ -51362,7 +51362,7 @@
       "id": "ultragon"
     },
     {
-      "dex": 217,
+      "dex": 216,
       "name": "Santrock",
       "credits": {
         "designer": "Casper",
@@ -51624,7 +51624,7 @@
       "id": "santrock"
     },
     {
-      "dex": 218,
+      "dex": 217,
       "name": "Cindreon",
       "credits": {
         "designer": "Casper",
@@ -51895,7 +51895,7 @@
       "id": "cindreon"
     },
     {
-      "dex": 219,
+      "dex": 218,
       "name": "Custodix",
       "credits": {
         "designer": "Casper",
@@ -52203,7 +52203,7 @@
       "id": "custodix"
     },
     {
-      "dex": 220,
+      "dex": 219,
       "name": "Primal Gem",
       "credits": {
         "designer": "Joar",
@@ -52431,7 +52431,7 @@
       "id": "primal-gem"
     },
     {
-      "dex": 221,
+      "dex": 220,
       "name": "Iron Bulb",
       "credits": {
         "designer": "Arvind",
@@ -52661,7 +52661,7 @@
       "id": "iron-wire"
     },
     {
-      "dex": 222,
+      "dex": 221,
       "name": "Wild Claws",
       "credits": {
         "designer": "Emil",
@@ -52903,7 +52903,7 @@
       "id": "wild-claws"
     },
     {
-      "dex": 223,
+      "dex": 222,
       "name": "Thooji",
       "credits": {
         "designer": "Arvind",
@@ -53130,7 +53130,7 @@
       "id": "thooji"
     },
     {
-      "dex": 224,
+      "dex": 223,
       "name": "Goatjo",
       "credits": {
         "designer": "Ruben",
@@ -53392,7 +53392,7 @@
       "id": "goatjo"
     },
     {
-      "dex": 225,
+      "dex": 224,
       "name": "Sukunomon",
       "credits": {
         "designer": "Ivar",
@@ -53642,7 +53642,7 @@
       "id": "sukunomon"
     },
     {
-      "dex": 226,
+      "dex": 225,
       "name": "Entrigon",
       "credits": {
         "designer": "Ivar",
@@ -53930,7 +53930,7 @@
       "id": "entrigon"
     },
     {
-      "dex": 227,
+      "dex": 226,
       "name": "Tsunamo",
       "credits": {
         "designer": "Ivar",
@@ -54198,7 +54198,7 @@
       "id": "tsunamo"
     },
     {
-      "dex": 228,
+      "dex": 227,
       "name": "Gravideity",
       "credits": {
         "designer": "Ruben",
@@ -54347,7 +54347,7 @@
       "id": "gravideity"
     },
     {
-      "dex": 229,
+      "dex": 228,
       "name": "Gingalaxy",
       "credits": {
         "designer": "Arvind",
@@ -54569,7 +54569,7 @@
       "id": "pegalaxy"
     },
     {
-      "dex": 230,
+      "dex": 229,
       "name": "Helldes",
       "credits": {
         "designer": "Ruben",
@@ -54803,7 +54803,7 @@
       "id": "helldes"
     },
     {
-      "dex": 231,
+      "dex": 230,
       "name": "Ledrake",
       "credits": {
         "designer": "Arvind",
@@ -55027,7 +55027,7 @@
       "id": "ledrake"
     },
     {
-      "dex": 232,
+      "dex": 231,
       "name": "Felk",
       "credits": {
         "designer": "Ruben",
@@ -55293,7 +55293,7 @@
       "id": "felk"
     },
     {
-      "dex": 233,
+      "dex": 232,
       "name": "Moosus",
       "credits": {
         "designer": "Arvind",
@@ -55559,7 +55559,7 @@
       "id": "moosus"
     },
     {
-      "dex": 234,
+      "dex": 233,
       "name": "Rockedeer",
       "credits": {
         "designer": "Ruben",
@@ -55813,7 +55813,7 @@
       "id": "rockedeer"
     },
     {
-      "dex": 235,
+      "dex": 234,
       "name": "Endermon",
       "credits": {
         "designer": "Arvind",
@@ -56070,7 +56070,7 @@
       "id": "endermon"
     },
     {
-      "dex": 236,
+      "dex": 235,
       "name": "Crepawmon",
       "credits": {
         "designer": "Arvind",
@@ -56348,7 +56348,7 @@
       "id": "crepawmon"
     },
     {
-      "dex": 237,
+      "dex": 236,
       "name": "Viltector",
       "credits": {
         "designer": "Arvind",
@@ -56573,7 +56573,7 @@
       "id": "viltector"
     },
     {
-      "dex": 238,
+      "dex": 237,
       "name": "Draugaz",
       "credits": {
         "designer": "Lucas",
@@ -56652,6 +56652,87 @@
         "safari_flee_rate": 0
       },
       "id": "draugaz"
+    },
+    {
+      "dex": 238,
+      "name": "Quiboasis",
+      "credits": {
+        "designer": "Arvind",
+        "artist": "Arvind"
+      },
+      "types": [
+        "Rock",
+        "Dragon"
+      ],
+      "category": null,
+      "description": null,
+      "height_m": null,
+      "weight_kg": null,
+      "body_color": null,
+      "abilities": {
+        "primary": null,
+        "secondary": null,
+        "hidden": null
+      },
+      "base_stats": {
+        "hp": null,
+        "attack": null,
+        "defense": null,
+        "sp_attack": null,
+        "sp_defense": null,
+        "speed": null
+      },
+      "ev_yield": null,
+      "catch_rate": null,
+      "base_exp": null,
+      "growth_rate": null,
+      "base_friendship": null,
+      "gender": null,
+      "egg_groups": [],
+      "egg_cycles": null,
+      "held_items": {
+        "common": null,
+        "rare": null
+      },
+      "evolutions": [],
+      "forms": [],
+      "learnset": {
+        "level_up": [],
+        "tm_hm": [],
+        "tutor": [],
+        "egg": []
+      },
+      "encounters": [],
+      "design": {
+        "concept": null,
+        "name_origin": null,
+        "notes": null,
+        "wishes": null,
+        "claude_fill": false,
+        "filled_by_claude": [],
+        "body_shape": null,
+        "movement": null,
+        "look": null
+      },
+      "assets": {
+        "concept_art": "assets/concept-art/quiboasis/8258.webp",
+        "front_sprite": null,
+        "front_anim": null,
+        "back_sprite": null,
+        "icon": null,
+        "footprint": null,
+        "shiny_palette": null,
+        "cry": null
+      },
+      "engine": {
+        "no_flip": false,
+        "elevation": 0,
+        "front_y_offset": null,
+        "back_y_offset": null,
+        "icon_palette": null,
+        "safari_flee_rate": 0
+      },
+      "id": "quiboasis"
     },
     {
       "dex": 239,
