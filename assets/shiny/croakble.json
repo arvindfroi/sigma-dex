@@ -1,0 +1,140 @@
+{
+ "map": {
+  "#00010e": "#00010e",
+  "#005da0": "#486800",
+  "#0074bf": "#588000",
+  "#00a7f4": "#90b000",
+  "#021531": "#021531",
+  "#03a0db": "#98a000",
+  "#03b7f0": "#b0b000",
+  "#052f4e": "#283800",
+  "#0780b7": "#708000",
+  "#0874b0": "#607800",
+  "#091b24": "#091b24",
+  "#0a5f7e": "#606000",
+  "#0b2c3d": "#283000",
+  "#0b384e": "#383800",
+  "#0f4863": "#484800",
+  "#104b71": "#405000",
+  "#14d6f5": "#e8c000",
+  "#17d5fd": "#e0c000",
+  "#366a32": "#486078",
+  "#420e15": "#420e15",
+  "#426e28": "#406078",
+  "#549d99": "#549d99",
+  "#6c1d25": "#6c1d25",
+  "#8af0fd": "#8af0fd",
+  "#9c9d93": "#88b038",
+  "#b2c9ba": "#a8d060",
+  "#c06c66": "#c06c66",
+  "#c8f8f7": "#c8f8f7",
+  "#d8c816": "#80d0e0",
+  "#f7fbf1": "#f7fbf1"
+ },
+ "follower": {},
+ "sliders": [
+  {
+   "adj": {
+    "hue": -120,
+    "sat": 0.21,
+    "light": 0.02
+   },
+   "keep": false,
+   "colours": [
+    "#0b2c3d",
+    "#052f4e",
+    "#0b384e",
+    "#0f4863",
+    "#104b71",
+    "#0a5f7e",
+    "#005da0",
+    "#0874b0",
+    "#0074bf",
+    "#0780b7",
+    "#03a0db",
+    "#00a7f4",
+    "#03b7f0",
+    "#14d6f5",
+    "#17d5fd"
+   ]
+  },
+  {
+   "adj": null,
+   "keep": false,
+   "colours": [
+    "#549d99",
+    "#8af0fd",
+    "#c8f8f7"
+   ]
+  },
+  {
+   "adj": {
+    "hue": 106,
+    "sat": -0.53,
+    "light": -0.01
+   },
+   "keep": false,
+   "colours": [
+    "#366a32",
+    "#426e28"
+   ]
+  },
+  {
+   "adj": null,
+   "keep": false,
+   "colours": [
+    "#420e15",
+    "#6c1d25",
+    "#c06c66"
+   ]
+  },
+  {
+   "adj": {
+    "hue": 108,
+    "sat": -0.52,
+    "light": 0
+   },
+   "keep": false,
+   "colours": [
+    "#d8c816"
+   ]
+  },
+  {
+   "adj": null,
+   "keep": false,
+   "colours": [
+    "#00010e"
+   ]
+  },
+  {
+   "adj": {
+    "hue": 126,
+    "sat": 1,
+    "tint": true,
+    "light": 0.01
+   },
+   "keep": false,
+   "colours": [
+    "#9c9d93",
+    "#b2c9ba"
+   ]
+  },
+  {
+   "adj": null,
+   "keep": true,
+   "colours": [
+    "#f7fbf1"
+   ]
+  }
+ ],
+ "v": 2,
+ "over": {},
+ "outline": [
+  "#021531",
+  "#091b24"
+ ],
+ "why": "Follows the shiny of Wispole, so the line matches",
+ "front": "https://hlkabnevaljtrbldgeqm.supabase.co/storage/v1/object/public/art/tries/croakble/5954-2-76b6900a-image.png",
+ "by": "",
+ "at": "2026-12-19T00:14:43.799Z"
+}

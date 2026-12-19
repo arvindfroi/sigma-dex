@@ -13865,5 +13865,26 @@
     "file": "assets/concept-art/croakble/8203.jpg",
     "caption": null,
     "editor": null
+  },
+  {
+    "id": 8204,
+    "species": "croakble",
+    "file": "assets/concept-art/croakble/8204.png",
+    "caption": "[ds-front] sprite #1485",
+    "editor": null
+  },
+  {
+    "id": 8205,
+    "species": "croakble",
+    "file": "assets/concept-art/croakble/8205.png",
+    "caption": "[ds-back] sprite #1485",
+    "editor": null
+  },
+  {
+    "id": 8206,
+    "species": "croakble",
+    "file": "assets/concept-art/croakble/8206.png",
+    "caption": "[ds-icon] sprite #1485",
+    "editor": null
   }
 ]
