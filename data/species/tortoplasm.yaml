@@ -90,7 +90,7 @@ learnset:
           Attract, Endure, Will-O-Wisp, Rock Polish, Stone Edge, Stealth Rock, Captivate,
           Rock Slide, Sleep Talk, Natural Gift, Swagger, Substitute, Bulldoze, Rock Smash]
   # moves a move tutor can teach it
-  tutor: [Ancient Power, Body Slam, Curse, Earth Power, Poltergeist, Power Gem, Haboob]
+  tutor: [Ancient Power, Body Slam, Curse, Earth Power, Poltergeist, Power Gem, Dust Devil]
   # only needed for the first stage of an evolution line
   egg: [Rollout, Shadow Sneak, Wide Guard, Disable, Grudge, Acid Armor]
 

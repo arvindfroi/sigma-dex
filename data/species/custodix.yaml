@@ -113,7 +113,7 @@ learnset:
           Scorching Sands, Strength, Rock Smash]
   # moves a move tutor can teach it
   tutor: [Ancient Power, Body Slam, Earth Power, Fire Fang, Fire Punch, Flare Blitz,
-          Heat Wave, Iron Head, Power Gem, Curse, Endeavor, Haboob]
+          Heat Wave, Iron Head, Power Gem, Curse, Endeavor, Dust Devil]
   egg: []                # only needed for the first stage of an evolution line
 
 # --- Where it is found ---

@@ -19940,7 +19940,7 @@
           "Curse",
           "Earth Power",
           "Power Gem",
-          "Haboob"
+          "Dust Devil"
         ],
         "egg": [
           "Curse",
@@ -20212,7 +20212,7 @@
           "Leaf Storm",
           "Magical Leaf",
           "Power Gem",
-          "Haboob"
+          "Dust Devil"
         ],
         "egg": []
       },
@@ -20516,7 +20516,7 @@
           "Zap Cannon",
           "Shadow Bone",
           "Destiny Bond",
-          "Haboob"
+          "Dust Devil"
         ],
         "egg": []
       },
@@ -26331,7 +26331,7 @@
           "Fire Fang",
           "Thunder Fang",
           "Ice Fang",
-          "Haboob"
+          "Dust Devil"
         ],
         "egg": []
       },
@@ -26568,7 +26568,7 @@
           "Earth Power",
           "Poltergeist",
           "Power Gem",
-          "Haboob"
+          "Dust Devil"
         ],
         "egg": [
           "Rollout",
@@ -26832,7 +26832,7 @@
           "Poltergeist",
           "Power Gem",
           "Shadow Sneak",
-          "Haboob"
+          "Dust Devil"
         ],
         "egg": []
       },
@@ -49848,7 +49848,7 @@
         "tutor": [
           "Earth Power",
           "Body Slam",
-          "Haboob"
+          "Dust Devil"
         ],
         "egg": []
       },
@@ -51564,7 +51564,7 @@
           "Heat Wave",
           "Iron Head",
           "Power Gem",
-          "Haboob"
+          "Dust Devil"
         ],
         "egg": []
       },
@@ -51840,7 +51840,7 @@
           "Heat Wave",
           "Iron Head",
           "Power Gem",
-          "Haboob"
+          "Dust Devil"
         ],
         "egg": []
       },
@@ -52147,7 +52147,7 @@
           "Power Gem",
           "Curse",
           "Endeavor",
-          "Haboob"
+          "Dust Devil"
         ],
         "egg": []
       },
@@ -52393,7 +52393,7 @@
           "Endeavor",
           "Heal Bell",
           "Power Gem",
-          "Haboob"
+          "Dust Devil"
         ],
         "egg": []
       },
@@ -56976,6 +56976,10 @@
           {
             "level": 80,
             "move": "Icicle Crash"
+          },
+          {
+            "level": 80,
+            "move": "Water Spout"
           }
         ],
         "tm_hm": [
@@ -57237,7 +57241,7 @@
           },
           {
             "level": 76,
-            "move": "Haboob"
+            "move": "Dust Devil"
           },
           {
             "level": 80,
@@ -57295,7 +57299,7 @@
           "Outrage",
           "Power Gem",
           "Fire Fang",
-          "Haboob"
+          "Dust Devil"
         ],
         "egg": []
       },
@@ -58626,25 +58630,25 @@
         "hidden": null
       },
       "base_stats": {
-        "hp": 125,
-        "attack": 75,
-        "defense": 75,
-        "sp_attack": 115,
-        "sp_defense": 110,
-        "speed": 100
+        "hp": 110,
+        "attack": 65,
+        "defense": 70,
+        "sp_attack": 105,
+        "sp_defense": 95,
+        "speed": 80
       },
       "ev_yield": {
-        "hp": 3
+        "hp": 2
       },
-      "catch_rate": 3,
-      "base_exp": 270,
-      "growth_rate": "slow",
-      "base_friendship": 35,
-      "gender": "genderless",
+      "catch_rate": 45,
+      "base_exp": 184,
+      "growth_rate": "medium_fast",
+      "base_friendship": 70,
+      "gender": 50,
       "egg_groups": [
-        "undiscovered"
+        "dragon"
       ],
-      "egg_cycles": 120,
+      "egg_cycles": 20,
       "held_items": {
         "common": null,
         "rare": null
@@ -58796,13 +58800,23 @@
           "footprint",
           "level-up moves",
           "TM/HM moves",
-          "tutor moves"
+          "tutor moves",
+          "base stats",
+          "catch rate",
+          "base exp",
+          "growth rate",
+          "base friendship",
+          "gender",
+          "egg groups",
+          "egg cycles",
+          "EV yield"
         ],
         "claude_sure": {
           "look": 80,
           "category": 60,
           "movement": 80,
           "footprint": 60,
+          "base stats": 60,
           "body color": 55,
           "body shape": 80,
           "TM/HM moves": 62,
@@ -58856,26 +58870,26 @@
         "hidden": null
       },
       "base_stats": {
-        "hp": 85,
-        "attack": 90,
-        "defense": 85,
-        "sp_attack": 135,
-        "sp_defense": 85,
-        "speed": 120
+        "hp": 80,
+        "attack": 80,
+        "defense": 70,
+        "sp_attack": 120,
+        "sp_defense": 75,
+        "speed": 100
       },
       "ev_yield": {
         "attack": 2,
         "speed": 1
       },
-      "catch_rate": 3,
-      "base_exp": 270,
-      "growth_rate": "slow",
-      "base_friendship": 0,
-      "gender": "genderless",
+      "catch_rate": 45,
+      "base_exp": 184,
+      "growth_rate": "medium_slow",
+      "base_friendship": 70,
+      "gender": 50,
       "egg_groups": [
-        "undiscovered"
+        "field"
       ],
-      "egg_cycles": 120,
+      "egg_cycles": 20,
       "held_items": {
         "common": null,
         "rare": null
@@ -59044,25 +59058,27 @@
           "look",
           "body shape",
           "concept",
-          "footprint"
+          "footprint",
+          "base stats"
         ],
         "claude_sure": {
+          "look": 80,
+          "gender": 75,
           "height": 90,
           "weight": 90,
-          "body color": 90,
-          "catch rate": 90,
-          "base exp": 85,
-          "growth rate": 90,
-          "base friendship": 81,
-          "gender": 75,
-          "egg groups": 90,
-          "egg cycles": 90,
-          "category": 90,
-          "description": 90,
-          "look": 80,
-          "body shape": 80,
           "concept": 75,
-          "footprint": 60
+          "base exp": 85,
+          "category": 90,
+          "footprint": 60,
+          "base stats": 60,
+          "body color": 90,
+          "body shape": 80,
+          "catch rate": 90,
+          "egg cycles": 90,
+          "egg groups": 90,
+          "description": 90,
+          "growth rate": 90,
+          "base friendship": 81
         },
         "body_shape": "a body with one pair of wings",
         "movement": "It walks on four legs.",

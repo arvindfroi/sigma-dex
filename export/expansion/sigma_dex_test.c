@@ -4516,12 +4516,12 @@ SINGLE_BATTLE_TEST("Sigma dex: Bergflabb can use its first move in battle")
 TEST("Sigma dex: Voraxia has the data from its species file")
 {
     const struct SpeciesInfo *info = &gSpeciesInfo[SPECIES_VORAXIA];
-    EXPECT_EQ(info->baseHP, 125);
-    EXPECT_EQ(info->baseAttack, 75);
-    EXPECT_EQ(info->baseDefense, 75);
-    EXPECT_EQ(info->baseSpeed, 100);
-    EXPECT_EQ(info->baseSpAttack, 115);
-    EXPECT_EQ(info->baseSpDefense, 110);
+    EXPECT_EQ(info->baseHP, 110);
+    EXPECT_EQ(info->baseAttack, 65);
+    EXPECT_EQ(info->baseDefense, 70);
+    EXPECT_EQ(info->baseSpeed, 80);
+    EXPECT_EQ(info->baseSpAttack, 105);
+    EXPECT_EQ(info->baseSpDefense, 95);
     EXPECT_EQ(info->types[0], TYPE_GHOST);
     EXPECT_EQ(info->types[1], TYPE_FLYING);
     EXPECT_EQ(info->abilities[0], ABILITY_SHADOW_SHIELD);
@@ -4544,12 +4544,12 @@ SINGLE_BATTLE_TEST("Sigma dex: Voraxia can use its first move in battle")
 TEST("Sigma dex: Tenebravis has the data from its species file")
 {
     const struct SpeciesInfo *info = &gSpeciesInfo[SPECIES_TENEBRAVIS];
-    EXPECT_EQ(info->baseHP, 85);
-    EXPECT_EQ(info->baseAttack, 90);
-    EXPECT_EQ(info->baseDefense, 85);
-    EXPECT_EQ(info->baseSpeed, 120);
-    EXPECT_EQ(info->baseSpAttack, 135);
-    EXPECT_EQ(info->baseSpDefense, 85);
+    EXPECT_EQ(info->baseHP, 80);
+    EXPECT_EQ(info->baseAttack, 80);
+    EXPECT_EQ(info->baseDefense, 70);
+    EXPECT_EQ(info->baseSpeed, 100);
+    EXPECT_EQ(info->baseSpAttack, 120);
+    EXPECT_EQ(info->baseSpDefense, 75);
     EXPECT_EQ(info->types[0], TYPE_DARK);
     EXPECT_EQ(info->types[1], TYPE_DARK);
     EXPECT_EQ(info->abilities[0], ABILITY_GRIM_NEIGH);

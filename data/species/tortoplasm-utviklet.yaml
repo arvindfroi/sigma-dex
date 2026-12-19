@@ -98,7 +98,7 @@ learnset:
           Meteor Beam, Rock Smash]
   # moves a move tutor can teach it
   tutor: [Ancient Power, Body Slam, Curse, Earth Power, Poltergeist, Power Gem,
-          Shadow Sneak, Haboob]
+          Shadow Sneak, Dust Devil]
   egg: []                # only needed for the first stage of an evolution line
 
 # --- Where it is found ---

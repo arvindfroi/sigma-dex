@@ -89,6 +89,7 @@ learnset:
     - {level: 70, move: Blizzard}
     - {level: 76, move: Phantom Force}
     - {level: 80, move: Icicle Crash}
+    - {level: 80, move: Water Spout}
   # e.g. [Cut, Solar Beam] - only the game's TMs and HMs
   tm_hm: [Calm Mind, Toxic, Hail, Hidden Power, Sunny Day, Taunt, Ice Beam, Blizzard,
           Hyper Beam, Light Screen, Protect, Rain Dance, Frustration, Return, Psychic,

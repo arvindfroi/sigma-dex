@@ -90,7 +90,7 @@ learnset:
           Sleep Talk, Natural Gift, Poison Jab, Swagger, Substitute, Venoshock, Acid Spray,
           Bulldoze, Meteor Beam, Rock Smash]
   # moves a move tutor can teach it
-  tutor: [Ancient Power, Body Slam, Curse, Earth Power, Power Gem, Haboob]
+  tutor: [Ancient Power, Body Slam, Curse, Earth Power, Power Gem, Dust Devil]
   # only needed for the first stage of an evolution line
   egg: [Curse, Head Smash, Smog, Sludge, Toxic Spikes, Haze]
 

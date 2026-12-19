@@ -96,7 +96,7 @@ learnset:
           Heavy Slam, Acid Spray, Bulldoze, Body Press, Meteor Beam, Rock Smash]
   # moves a move tutor can teach it
   tutor: [Ancient Power, Body Slam, Curse, Earth Power, Leaf Storm, Magical Leaf, Power Gem,
-          Haboob]
+          Dust Devil]
   egg: []                # only needed for the first stage of an evolution line
 
 # --- Where it is found ---

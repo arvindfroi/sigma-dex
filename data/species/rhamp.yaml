@@ -107,7 +107,7 @@ learnset:
           Psychic Fangs, Expanding Force, Meteor Beam, Rock Smash]
   # moves a move tutor can teach it
   tutor: [Ancient Power, Body Slam, Earth Power, Power Gem, Zen Headbutt, Teleport, Curse,
-          Volt Switch, Crunch, Fire Fang, Thunder Fang, Ice Fang, Haboob]
+          Volt Switch, Crunch, Fire Fang, Thunder Fang, Ice Fang, Dust Devil]
   egg: []                # only needed for the first stage of an evolution line
 
 # --- Where it is found ---

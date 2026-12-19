@@ -25,23 +25,23 @@ abilities:
   hidden:                # optional
 
 base_stats:              # each 1-255
-  hp: 125
-  attack: 75
-  defense: 75
-  sp_attack: 115
-  sp_defense: 110
-  speed: 100
+  hp: 110
+  attack: 65
+  defense: 70
+  sp_attack: 105
+  sp_defense: 95
+  speed: 80
 
-ev_yield: {hp: 3}        # EVs given when defeated, 1-3 points total, e.g. {speed: 1}
-catch_rate: 3            # 3 (legendary) to 255 (very easy)
-base_exp: 270            # exp yield when defeated, e.g. 64
-growth_rate: slow        # erratic fast medium_fast medium_slow slow fluctuating
-base_friendship: 35      # 70 is the standard value
+ev_yield: {hp: 2}        # EVs given when defeated, 1-3 points total, e.g. {speed: 1}
+catch_rate: 45           # 3 (legendary) to 255 (very easy)
+base_exp: 184            # exp yield when defeated, e.g. 64
+growth_rate: medium_fast # erratic fast medium_fast medium_slow slow fluctuating
+base_friendship: 70      # 70 is the standard value
 
 # --- Breeding ---
-gender: genderless       # percent male: 0, 12.5, 25, 50, 75, 87.5, 100 - or genderless
-egg_groups: [undiscovered] # 1 or 2, e.g. [field, grass]
-egg_cycles: 120          # hatch time, 20 is typical
+gender: 50               # percent male: 0, 12.5, 25, 50, 75, 87.5, 100 - or genderless
+egg_groups: [dragon]     # 1 or 2, e.g. [field, grass]
+egg_cycles: 20           # hatch time, 20 is typical
 
 held_items:              # items wild ones can hold (optional)
   common:
@@ -112,12 +112,15 @@ design:
   claude_fill: true      # true = Claude may fill in what is missing
   # fields Claude filled in (people can change them)
   filled_by_claude: [category, description, look, body shape, movement, body color,
-                     footprint, level-up moves, "TM/HM moves", tutor moves]
+                     footprint, level-up moves, "TM/HM moves", tutor moves, base stats,
+                     catch rate, base exp, growth rate, base friendship, gender, egg groups,
+                     egg cycles, EV yield]
   claude_sure:             # how sure Claude is about each field it filled in, 0-100 (docs/DEX_DATA.md#letting-claude-fill-in-a-pokemon)
     look: 80
     category: 60
     movement: 80
     footprint: 60
+    base stats: 60
     body color: 55
     body shape: 80
     "TM/HM moves": 62

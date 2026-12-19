@@ -108,7 +108,7 @@ learnset:
           Acid Spray, Bulldoze, Body Press, Meteor Beam, Strength, Rock Smash]
   # moves a move tutor can teach it
   tutor: [Ancient Power, Body Slam, Curse, Earth Power, Power Gem, Flash Cannon,
-          Armor Cannon, Zap Cannon, Shadow Bone, Destiny Bond, Haboob]
+          Armor Cannon, Zap Cannon, Shadow Bone, Destiny Bond, Dust Devil]
   egg: []                # only needed for the first stage of an evolution line
 
 # --- Where it is found ---

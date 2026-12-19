@@ -86,7 +86,8 @@ learnset:
           Rock Tomb, Facade, Secret Power, Rest, Endure, Silver Wind, Giga Impact,
           Stone Edge, Stealth Rock, Captivate, Rock Slide, Sleep Talk, Swagger, Substitute,
           Meteor Beam]
-  tutor: [Earth Power, Body Slam, Haboob]
+  # moves a move tutor can teach it
+  tutor: [Earth Power, Body Slam, Dust Devil]
   egg: []                # only needed for the first stage of an evolution line
 
 # --- Where it is found ---
