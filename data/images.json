@@ -13573,13 +13573,6 @@
     "editor": "Noora"
   },
   {
-    "id": 8100,
-    "species": "basilikan",
-    "file": "assets/concept-art/basilikan/8100.png",
-    "caption": "[ds-icon] sprite #1471",
-    "editor": "Noora"
-  },
-  {
     "id": 8101,
     "species": "basilikan",
     "file": "assets/concept-art/basilikan/8101.png",
@@ -14068,5 +14061,12 @@
     "file": "assets/concept-art/dompap-evo/8285.png",
     "caption": "[ds-icon] sprite #1499",
     "editor": null
+  },
+  {
+    "id": 8288,
+    "species": "basilikan",
+    "file": "assets/concept-art/basilikan/8288.png",
+    "caption": "[ds-icon] sprite #1500",
+    "editor": "Noora"
   }
 ]
