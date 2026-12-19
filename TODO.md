@@ -1048,7 +1048,7 @@ DS sprites for Origin HeartGold (approved in the sprite studio, not counted in t
 - **Design:** concept
 - **Art:** front sprite, front animation frame, back sprite, icon, footprint
 
-### #194 [dompap evo](data/species/dompap-evo.yaml) - 21%
+### #194 [Dompompous](data/species/dompap-evo.yaml) - 21%
 
 - **Dex page:** category, description, height, weight, body color
 - **Stats:** catch rate, base exp, growth rate, base friendship

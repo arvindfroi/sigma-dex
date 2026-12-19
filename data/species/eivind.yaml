@@ -70,12 +70,37 @@ learnset:
   # e.g. [{level: 1, move: Tackle}, {level: 7, move: Vine Whip}]; level 0 = learned when evolving into this Pokemon
   level_up:
     - {level: 0, move: Foot Ball}
+    - {level: 1, move: Growl}
+    - {level: 1, move: Leer}
+    - {level: 1, move: Pound}
+    - {level: 1, move: Tackle}
+    - {level: 8, move: Quick Attack}
+    - {level: 10, move: Sand Attack}
+    - {level: 11, move: Baby-Doll Eyes}
+    - {level: 16, move: Fury Swipes}
+    - {level: 17, move: Double Kick}
+    - {level: 26, move: Vital Throw}
+    - {level: 28, move: Bulk Up}
+    - {level: 29, move: Focus Energy}
+    - {level: 30, move: Crunch}
+    - {level: 31, move: Double Hit}
+    - {level: 32, move: Take Down}
+    - {level: 42, move: Nasty Plot}
+    - {level: 46, move: Close Combat}
+    - {level: 47, move: Play Rough}
+    - {level: 52, move: Dobble-}
   # e.g. [Cut, Solar Beam] - only the game's TMs and HMs
-  tm_hm: [Focus Punch, Calm Mind, Bulk Up, Protect, Return, Brick Break, Torment, Facade,
-          Rest, Attract, Thief, Snatch, False Swipe, Fling, Endure, Drain Punch, Flash,
-          Poison Jab, Pluck, Substitute, Heavy Slam, Low Sweep, Foul Play, Draining Kiss,
-          Play Rough, Brutal Swing, Body Press, Triple Axel, Cut, Strength, Rock Smash]
-  tutor: []              # moves a move tutor can teach it
+  tm_hm: [Focus Punch, Calm Mind, Toxic, Bulk Up, Hidden Power, Sunny Day, Taunt,
+          Hyper Beam, Protect, Rain Dance, Frustration, Iron Tail, Earthquake, Return, Dig,
+          Brick Break, Rock Tomb, Aerial Ace, Torment, Facade, Secret Power, Rest, Attract,
+          Thief, Snatch, Focus Blast, False Swipe, Fling, Endure, Drain Punch, Payback,
+          Giga Impact, Flash, Stone Edge, Thunder Wave, Swords Dance, Captivate, Rock Slide,
+          Sleep Talk, Poison Jab, Swagger, Pluck, U-turn, Substitute, Heavy Slam, Low Sweep,
+          Foul Play, Bulldoze, Draining Kiss, Play Rough, Brutal Swing, Body Press,
+          Coaching, Triple Axel, Cut, Strength, Rock Smash]
+  # moves a move tutor can teach it
+  tutor: [Fire Punch, Hyper Voice, Super Fang, Body Slam, Ice Punch, Thunder Punch,
+          Power-Up Punch, Endeavor, Counter, Zen Headbutt]
   egg: []                # only needed for the first stage of an evolution line
 
 # --- Where it is found ---

@@ -201,8 +201,8 @@ What is still missing for each one: [TODO.md](TODO.md)
 | 190 | [Basilikan](data/species/basilikan.yaml) | Water / Fairy | Misty Surfer, Hydration, Regenerator (H) | 500 |  | 52% |
 | 191 | [Vecrot](data/species/vecrot.yaml) | Grass / Ghost | Fog Of War, Leaf Guard, Harvest (H) | 515 |  | 24% |
 | 192 | [Beareter](data/species/beareter.yaml) | Bug / Rock | Sniper, Omnitolerance, Stakeout (H) | 444 |  | 66% |
-| 193 | [Dompap](data/species/dumpap.yaml) | Normal / Flying | Feather Coat, Gluttony, Cheek Pouch (H) | 280 | dompap evo (Lv 22) | 28% |
-| 194 | [dompap evo](data/species/dompap-evo.yaml) | Normal / Flying | Feather Coat, Gluttony, Cheek Pouch (H) | 465 |  | 21% |
+| 193 | [Dompap](data/species/dumpap.yaml) | Normal / Flying | Feather Coat, Gluttony, Cheek Pouch (H) | 280 | Dompompous (Lv 22) | 28% |
+| 194 | [Dompompous](data/species/dompap-evo.yaml) | Normal / Flying | Feather Coat, Gluttony, Cheek Pouch (H) | 470 |  | 21% |
 | 195 | [Mantrage](data/species/kvartide.yaml) | Water / Ghost | Wandering Spirit, Water Absorb, Insomnia (H) | 489 |  | 76% |
 | 196 | [Nova](data/species/staraxe.yaml) | Fire / Dragon | Flame Body, Turboblaze, Dragon's Maw (H) | 542 |  | 34% |
 | 197 | [Pyrax](data/species/pyrax.yaml) | Fire | Flame Body, Turboblaze, Dragon's Maw (H) | 287 | Fusorax (Lv 25) | 34% |

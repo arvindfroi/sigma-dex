@@ -45559,42 +45559,155 @@
           {
             "level": 0,
             "move": "Foot Ball"
+          },
+          {
+            "level": 1,
+            "move": "Growl"
+          },
+          {
+            "level": 1,
+            "move": "Leer"
+          },
+          {
+            "level": 1,
+            "move": "Pound"
+          },
+          {
+            "level": 1,
+            "move": "Tackle"
+          },
+          {
+            "level": 8,
+            "move": "Quick Attack"
+          },
+          {
+            "level": 10,
+            "move": "Sand Attack"
+          },
+          {
+            "level": 11,
+            "move": "Baby-Doll Eyes"
+          },
+          {
+            "level": 16,
+            "move": "Fury Swipes"
+          },
+          {
+            "level": 17,
+            "move": "Double Kick"
+          },
+          {
+            "level": 26,
+            "move": "Vital Throw"
+          },
+          {
+            "level": 28,
+            "move": "Bulk Up"
+          },
+          {
+            "level": 29,
+            "move": "Focus Energy"
+          },
+          {
+            "level": 30,
+            "move": "Crunch"
+          },
+          {
+            "level": 31,
+            "move": "Double Hit"
+          },
+          {
+            "level": 32,
+            "move": "Take Down"
+          },
+          {
+            "level": 42,
+            "move": "Nasty Plot"
+          },
+          {
+            "level": 46,
+            "move": "Close Combat"
+          },
+          {
+            "level": 47,
+            "move": "Play Rough"
+          },
+          {
+            "level": 52,
+            "move": "Dobble-"
           }
         ],
         "tm_hm": [
           "Focus Punch",
           "Calm Mind",
+          "Toxic",
           "Bulk Up",
+          "Hidden Power",
+          "Sunny Day",
+          "Taunt",
+          "Hyper Beam",
           "Protect",
+          "Rain Dance",
+          "Frustration",
+          "Iron Tail",
+          "Earthquake",
           "Return",
+          "Dig",
           "Brick Break",
+          "Rock Tomb",
+          "Aerial Ace",
           "Torment",
           "Facade",
+          "Secret Power",
           "Rest",
           "Attract",
           "Thief",
           "Snatch",
+          "Focus Blast",
           "False Swipe",
           "Fling",
           "Endure",
           "Drain Punch",
+          "Payback",
+          "Giga Impact",
           "Flash",
+          "Stone Edge",
+          "Thunder Wave",
+          "Swords Dance",
+          "Captivate",
+          "Rock Slide",
+          "Sleep Talk",
           "Poison Jab",
+          "Swagger",
           "Pluck",
+          "U-turn",
           "Substitute",
           "Heavy Slam",
           "Low Sweep",
           "Foul Play",
+          "Bulldoze",
           "Draining Kiss",
           "Play Rough",
           "Brutal Swing",
           "Body Press",
+          "Coaching",
           "Triple Axel",
           "Cut",
           "Strength",
           "Rock Smash"
         ],
-        "tutor": [],
+        "tutor": [
+          "Fire Punch",
+          "Hyper Voice",
+          "Super Fang",
+          "Body Slam",
+          "Ice Punch",
+          "Thunder Punch",
+          "Power-Up Punch",
+          "Endeavor",
+          "Counter",
+          "Zen Headbutt"
+        ],
         "egg": []
       },
       "encounters": [],
@@ -49978,7 +50091,7 @@
     },
     {
       "dex": 194,
-      "name": "dompap evo",
+      "name": "Dompompous",
       "credits": {
         "designer": "Arvind & Emil",
         "artist": "Arvind"
@@ -49998,12 +50111,12 @@
         "hidden": "Cheek Pouch"
       },
       "base_stats": {
-        "hp": 110,
-        "attack": 80,
-        "defense": 90,
+        "hp": 108,
+        "attack": 90,
+        "defense": 85,
         "sp_attack": 40,
         "sp_defense": 75,
-        "speed": 70
+        "speed": 72
       },
       "ev_yield": {
         "hp": 2
