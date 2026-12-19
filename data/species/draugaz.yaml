@@ -11,8 +11,8 @@ types: [Ice, Ghost]      # 1 or 2 types, e.g. [Grass, Steel]
 # --- Pokedex page ---
 category:                # e.g. Seed  (shown in game as "Seed Pokemon"), max 12 characters
 description: People have only seen this pokemon through a blizzard making only the eyes visible.
-height_m:                # e.g. 0.7
-weight_kg:               # e.g. 6.9
+height_m: 1.8            # e.g. 0.7
+weight_kg: 116.4         # e.g. 6.9
 body_color: blue         # red blue yellow green black brown purple gray white pink
 
 # --- Battle data ---
@@ -29,16 +29,16 @@ base_stats:              # each 1-255
   sp_defense: 100
   speed: 120
 
-ev_yield:                # EVs given when defeated, 1-3 points total, e.g. {speed: 1}
-catch_rate:              # 3 (legendary) to 255 (very easy)
-base_exp:                # exp yield when defeated, e.g. 64
-growth_rate:             # erratic fast medium_fast medium_slow slow fluctuating
-base_friendship:         # 70 is the standard value
+ev_yield: {attack: 1, sp_attack: 2} # EVs given when defeated, 1-3 points total, e.g. {speed: 1}
+catch_rate: 3            # 3 (legendary) to 255 (very easy)
+base_exp: 306            # exp yield when defeated, e.g. 64
+growth_rate: slow        # erratic fast medium_fast medium_slow slow fluctuating
+base_friendship: 0       # 70 is the standard value
 
 # --- Breeding ---
-gender:                  # percent male: 0, 12.5, 25, 50, 75, 87.5, 100 - or genderless
-egg_groups: []           # 1 or 2, e.g. [field, grass]
-egg_cycles:              # hatch time, 20 is typical
+gender: genderless       # percent male: 0, 12.5, 25, 50, 75, 87.5, 100 - or genderless
+egg_groups: [undiscovered] # 1 or 2, e.g. [field, grass]
+egg_cycles: 120          # hatch time, 20 is typical
 
 held_items:              # items wild ones can hold (optional)
   common:
@@ -64,9 +64,40 @@ forms: []
 
 # --- Moves ---
 learnset:
-  level_up: []           # e.g. [{level: 1, move: Tackle}, {level: 7, move: Vine Whip}]; level 0 = learned when evolving into this Pokemon
-  tm_hm: []              # e.g. [Cut, Solar Beam] - only the game's TMs and HMs
-  tutor: []              # moves a move tutor can teach it
+  # e.g. [{level: 1, move: Tackle}, {level: 7, move: Vine Whip}]; level 0 = learned when evolving into this Pokemon
+  level_up:
+    - {level: 1, move: Powder Snow}
+    - {level: 1, move: Astonish}
+    - {level: 1, move: Gust}
+    - {level: 1, move: Shadow Sneak}
+    - {level: 8, move: Ice Shard}
+    - {level: 10, move: Hex}
+    - {level: 15, move: Night Shade}
+    - {level: 16, move: Crunch}
+    - {level: 20, move: Confuse Ray}
+    - {level: 24, move: Freeze-Dry}
+    - {level: 25, move: Shadow Claw}
+    - {level: 30, move: Icy Wind}
+    - {level: 35, move: Hypnosis}
+    - {level: 36, move: Air Slash}
+    - {level: 40, move: Agility}
+    - {level: 44, move: Shadow Ball}
+    - {level: 48, move: Ice Beam}
+    - {level: 52, move: Avalanche}
+    - {level: 56, move: Calm Mind}
+    - {level: 64, move: Hurricane}
+    - {level: 70, move: Blizzard}
+    - {level: 76, move: Phantom Force}
+    - {level: 80, move: Icicle Crash}
+  # e.g. [Cut, Solar Beam] - only the game's TMs and HMs
+  tm_hm: [Calm Mind, Toxic, Hail, Hidden Power, Sunny Day, Taunt, Ice Beam, Blizzard,
+          Hyper Beam, Light Screen, Protect, Rain Dance, Frustration, Return, Psychic,
+          Shadow Ball, Double Team, Facade, Secret Power, Rest, Endure, Will-O-Wisp,
+          Shadow Claw, Giga Impact, Avalanche, Psych Up, Sleep Talk, Swagger, Substitute,
+          Focus Blast, Fly, Roost, Aerial Ace, Thunderbolt, Thunder]
+  # moves a move tutor can teach it
+  tutor: [Ice Fang, Icicle Spear, Icy Wind, Poltergeist, Zen Headbutt, Air Slash, Hurricane,
+          Brave Bird, Weather Ball]
   egg: []                # only needed for the first stage of an evolution line
 
 # --- Where it is found ---
@@ -79,7 +110,24 @@ design:
   notes:
   wishes:                # for Claude: how it should play, move ideas
   claude_fill: false     # true = Claude may fill in what is missing
-  filled_by_claude: []   # fields Claude filled in (people can change them)
+  # fields Claude filled in (people can change them)
+  filled_by_claude: [height, weight, EV yield, catch rate, base exp, growth rate,
+                     base friendship, gender, egg groups, egg cycles, level-up moves,
+                     "TM/HM moves", tutor moves]
+  claude_sure:             # how sure Claude is about each field it filled in, 0-100 (docs/DEX_DATA.md#letting-claude-fill-in-a-pokemon)
+    gender: 75
+    height: 45
+    weight: 35
+    EV yield: 85
+    base exp: 85
+    catch rate: 90
+    egg cycles: 90
+    egg groups: 90
+    "TM/HM moves": 62
+    growth rate: 90
+    tutor moves: 55
+    level-up moves: 60
+    base friendship: 64
   body_shape: a body with one pair of wings
   movement: "It flies, flapping its wings."
   look: "An armored raven-like storm bird with dark navy plumage, icy cyan-and-periwinkle wings, and a swirling frost-mist tail. It wears a riveted iron-and-gold Viking helmet with glowing cyan eyes, a patterned chest strap, and a spiked runic halo crackling with blue lightning."

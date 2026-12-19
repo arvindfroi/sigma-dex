@@ -56839,8 +56839,8 @@
       ],
       "category": null,
       "description": "People have only seen this pokemon through a blizzard making only the eyes visible.",
-      "height_m": null,
-      "weight_kg": null,
+      "height_m": 1.8,
+      "weight_kg": 116.4,
       "body_color": "blue",
       "abilities": {
         "primary": "Cryogenian Age",
@@ -56855,14 +56855,19 @@
         "sp_defense": 100,
         "speed": 120
       },
-      "ev_yield": null,
-      "catch_rate": null,
-      "base_exp": null,
-      "growth_rate": null,
-      "base_friendship": null,
-      "gender": null,
-      "egg_groups": [],
-      "egg_cycles": null,
+      "ev_yield": {
+        "attack": 1,
+        "sp_attack": 2
+      },
+      "catch_rate": 3,
+      "base_exp": 306,
+      "growth_rate": "slow",
+      "base_friendship": 0,
+      "gender": "genderless",
+      "egg_groups": [
+        "undiscovered"
+      ],
+      "egg_cycles": 120,
       "held_items": {
         "common": null,
         "rare": null
@@ -56870,9 +56875,148 @@
       "evolutions": [],
       "forms": [],
       "learnset": {
-        "level_up": [],
-        "tm_hm": [],
-        "tutor": [],
+        "level_up": [
+          {
+            "level": 1,
+            "move": "Powder Snow"
+          },
+          {
+            "level": 1,
+            "move": "Astonish"
+          },
+          {
+            "level": 1,
+            "move": "Gust"
+          },
+          {
+            "level": 1,
+            "move": "Shadow Sneak"
+          },
+          {
+            "level": 8,
+            "move": "Ice Shard"
+          },
+          {
+            "level": 10,
+            "move": "Hex"
+          },
+          {
+            "level": 15,
+            "move": "Night Shade"
+          },
+          {
+            "level": 16,
+            "move": "Crunch"
+          },
+          {
+            "level": 20,
+            "move": "Confuse Ray"
+          },
+          {
+            "level": 24,
+            "move": "Freeze-Dry"
+          },
+          {
+            "level": 25,
+            "move": "Shadow Claw"
+          },
+          {
+            "level": 30,
+            "move": "Icy Wind"
+          },
+          {
+            "level": 35,
+            "move": "Hypnosis"
+          },
+          {
+            "level": 36,
+            "move": "Air Slash"
+          },
+          {
+            "level": 40,
+            "move": "Agility"
+          },
+          {
+            "level": 44,
+            "move": "Shadow Ball"
+          },
+          {
+            "level": 48,
+            "move": "Ice Beam"
+          },
+          {
+            "level": 52,
+            "move": "Avalanche"
+          },
+          {
+            "level": 56,
+            "move": "Calm Mind"
+          },
+          {
+            "level": 64,
+            "move": "Hurricane"
+          },
+          {
+            "level": 70,
+            "move": "Blizzard"
+          },
+          {
+            "level": 76,
+            "move": "Phantom Force"
+          },
+          {
+            "level": 80,
+            "move": "Icicle Crash"
+          }
+        ],
+        "tm_hm": [
+          "Calm Mind",
+          "Toxic",
+          "Hail",
+          "Hidden Power",
+          "Sunny Day",
+          "Taunt",
+          "Ice Beam",
+          "Blizzard",
+          "Hyper Beam",
+          "Light Screen",
+          "Protect",
+          "Rain Dance",
+          "Frustration",
+          "Return",
+          "Psychic",
+          "Shadow Ball",
+          "Double Team",
+          "Facade",
+          "Secret Power",
+          "Rest",
+          "Endure",
+          "Will-O-Wisp",
+          "Shadow Claw",
+          "Giga Impact",
+          "Avalanche",
+          "Psych Up",
+          "Sleep Talk",
+          "Swagger",
+          "Substitute",
+          "Focus Blast",
+          "Fly",
+          "Roost",
+          "Aerial Ace",
+          "Thunderbolt",
+          "Thunder"
+        ],
+        "tutor": [
+          "Ice Fang",
+          "Icicle Spear",
+          "Icy Wind",
+          "Poltergeist",
+          "Zen Headbutt",
+          "Air Slash",
+          "Hurricane",
+          "Brave Bird",
+          "Weather Ball"
+        ],
         "egg": []
       },
       "encounters": [],
@@ -56882,7 +57026,36 @@
         "notes": null,
         "wishes": null,
         "claude_fill": false,
-        "filled_by_claude": [],
+        "filled_by_claude": [
+          "height",
+          "weight",
+          "EV yield",
+          "catch rate",
+          "base exp",
+          "growth rate",
+          "base friendship",
+          "gender",
+          "egg groups",
+          "egg cycles",
+          "level-up moves",
+          "TM/HM moves",
+          "tutor moves"
+        ],
+        "claude_sure": {
+          "gender": 75,
+          "height": 45,
+          "weight": 35,
+          "EV yield": 85,
+          "base exp": 85,
+          "catch rate": 90,
+          "egg cycles": 90,
+          "egg groups": 90,
+          "TM/HM moves": 62,
+          "growth rate": 90,
+          "tutor moves": 55,
+          "level-up moves": 60,
+          "base friendship": 64
+        },
         "body_shape": "a body with one pair of wings",
         "movement": "It flies, flapping its wings.",
         "look": "An armored raven-like storm bird with dark navy plumage, icy cyan-and-periwinkle wings, and a swirling frost-mist tail. It wears a riveted iron-and-gold Viking helmet with glowing cyan eyes, a patterned chest strap, and a spiked runic halo crackling with blue lightning."
@@ -56920,9 +57093,9 @@
       ],
       "category": null,
       "description": null,
-      "height_m": null,
-      "weight_kg": null,
-      "body_color": null,
+      "height_m": 2.2,
+      "weight_kg": 131.2,
+      "body_color": "pink",
       "abilities": {
         "primary": "Barren Dunes",
         "secondary": null,
@@ -56936,14 +57109,19 @@
         "sp_defense": 144,
         "speed": 77
       },
-      "ev_yield": null,
-      "catch_rate": null,
-      "base_exp": null,
-      "growth_rate": null,
-      "base_friendship": null,
-      "gender": null,
-      "egg_groups": [],
-      "egg_cycles": null,
+      "ev_yield": {
+        "defense": 1,
+        "sp_defense": 2
+      },
+      "catch_rate": 3,
+      "base_exp": 310,
+      "growth_rate": "slow",
+      "base_friendship": 0,
+      "gender": "genderless",
+      "egg_groups": [
+        "undiscovered"
+      ],
+      "egg_cycles": 120,
       "held_items": {
         "common": null,
         "rare": null
@@ -56951,9 +57129,160 @@
       "evolutions": [],
       "forms": [],
       "learnset": {
-        "level_up": [],
-        "tm_hm": [],
-        "tutor": [],
+        "level_up": [
+          {
+            "level": 1,
+            "move": "Bite"
+          },
+          {
+            "level": 1,
+            "move": "Sand Attack"
+          },
+          {
+            "level": 1,
+            "move": "Harden"
+          },
+          {
+            "level": 1,
+            "move": "Scary Face"
+          },
+          {
+            "level": 7,
+            "move": "Dragon Tail"
+          },
+          {
+            "level": 10,
+            "move": "Ancient Power"
+          },
+          {
+            "level": 14,
+            "move": "Sand Tomb"
+          },
+          {
+            "level": 18,
+            "move": "Stomp"
+          },
+          {
+            "level": 24,
+            "move": "Slash"
+          },
+          {
+            "level": 25,
+            "move": "Power Gem"
+          },
+          {
+            "level": 26,
+            "move": "Dragon Breath"
+          },
+          {
+            "level": 28,
+            "move": "Rock Tomb"
+          },
+          {
+            "level": 32,
+            "move": "Crunch"
+          },
+          {
+            "level": 35,
+            "move": "Rock Slide"
+          },
+          {
+            "level": 36,
+            "move": "Iron Defense"
+          },
+          {
+            "level": 40,
+            "move": "Dragon Claw"
+          },
+          {
+            "level": 41,
+            "move": "Dragon Rush"
+          },
+          {
+            "level": 42,
+            "move": "Dragon Pulse"
+          },
+          {
+            "level": 49,
+            "move": "Earth Power"
+          },
+          {
+            "level": 56,
+            "move": "Stealth Rock"
+          },
+          {
+            "level": 63,
+            "move": "Stone Edge"
+          },
+          {
+            "level": 68,
+            "move": "Shore Up"
+          },
+          {
+            "level": 72,
+            "move": "Earthquake"
+          },
+          {
+            "level": 77,
+            "move": "Head Smash"
+          },
+          {
+            "level": 80,
+            "move": "Outrage"
+          }
+        ],
+        "tm_hm": [
+          "Dragon Claw",
+          "Roar",
+          "Toxic",
+          "Hidden Power",
+          "Sunny Day",
+          "Hyper Beam",
+          "Protect",
+          "Rain Dance",
+          "Safeguard",
+          "Frustration",
+          "Earthquake",
+          "Return",
+          "Dig",
+          "Brick Break",
+          "Double Team",
+          "Flamethrower",
+          "Sandstorm",
+          "Fire Blast",
+          "Rock Tomb",
+          "Facade",
+          "Secret Power",
+          "Rest",
+          "Focus Blast",
+          "Endure",
+          "Dragon Pulse",
+          "Giga Impact",
+          "Rock Polish",
+          "Stone Edge",
+          "Stealth Rock",
+          "Rock Slide",
+          "Sleep Talk",
+          "Natural Gift",
+          "Swagger",
+          "Substitute",
+          "Bulldoze",
+          "Body Press",
+          "Meteor Beam",
+          "Strength",
+          "Rock Smash",
+          "Scorching Sands"
+        ],
+        "tutor": [
+          "Ancient Power",
+          "Body Slam",
+          "Draco Meteor",
+          "Earth Power",
+          "Iron Head",
+          "Outrage",
+          "Power Gem",
+          "Fire Fang"
+        ],
         "egg": []
       },
       "encounters": [],
@@ -56963,7 +57292,38 @@
         "notes": null,
         "wishes": null,
         "claude_fill": false,
-        "filled_by_claude": [],
+        "filled_by_claude": [
+          "height",
+          "weight",
+          "body color",
+          "EV yield",
+          "catch rate",
+          "base exp",
+          "growth rate",
+          "base friendship",
+          "gender",
+          "egg groups",
+          "egg cycles",
+          "level-up moves",
+          "TM/HM moves",
+          "tutor moves"
+        ],
+        "claude_sure": {
+          "gender": 75,
+          "height": 35,
+          "weight": 35,
+          "EV yield": 85,
+          "base exp": 85,
+          "body color": 60,
+          "catch rate": 90,
+          "egg cycles": 90,
+          "egg groups": 90,
+          "TM/HM moves": 62,
+          "growth rate": 90,
+          "tutor moves": 55,
+          "level-up moves": 60,
+          "base friendship": 56
+        },
         "body_shape": null,
         "movement": null,
         "look": null

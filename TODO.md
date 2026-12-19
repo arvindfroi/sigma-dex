@@ -13,21 +13,21 @@ A Pokemon is complete when every item below is filled in. What each field means:
 | Identity | designer credit | 239 / 240 |
 | Dex page | category | 224 / 240 |
 | Dex page | description | 225 / 240 |
-| Dex page | height | 233 / 240 |
-| Dex page | weight | 233 / 240 |
-| Dex page | body color | 234 / 240 |
+| Dex page | height | 235 / 240 |
+| Dex page | weight | 235 / 240 |
+| Dex page | body color | 235 / 240 |
 | Stats | base stats | 239 / 240 |
 | Stats | ability | 239 / 240 |
-| Stats | EV yield | 237 / 240 |
-| Stats | catch rate | 230 / 240 |
-| Stats | base exp | 229 / 240 |
-| Stats | growth rate | 229 / 240 |
-| Stats | base friendship | 229 / 240 |
-| Breeding | gender | 229 / 240 |
-| Breeding | egg groups | 229 / 240 |
-| Breeding | egg cycles | 229 / 240 |
-| Moves | level-up moves | 230 / 240 |
-| Moves | TM/HM moves | 228 / 240 |
+| Stats | EV yield | 239 / 240 |
+| Stats | catch rate | 232 / 240 |
+| Stats | base exp | 231 / 240 |
+| Stats | growth rate | 231 / 240 |
+| Stats | base friendship | 231 / 240 |
+| Breeding | gender | 231 / 240 |
+| Breeding | egg groups | 231 / 240 |
+| Breeding | egg cycles | 231 / 240 |
+| Moves | level-up moves | 232 / 240 |
+| Moves | TM/HM moves | 230 / 240 |
 | Location | encounters | 1 / 240 |
 | Design | concept | 226 / 240 |
 | Art | concept art | 238 / 240 |
@@ -1218,22 +1218,16 @@ DS sprites for Origin HeartGold (approved in the sprite studio, not counted in t
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #238 [Draugaz](data/species/draugaz.yaml) - 24%
+### #238 [Draugaz](data/species/draugaz.yaml) - 66%
 
-- **Dex page:** category, height, weight
-- **Stats:** EV yield, catch rate, base exp, growth rate, base friendship
-- **Breeding:** gender, egg groups, egg cycles
-- **Moves:** level-up moves, TM/HM moves
+- **Dex page:** category
 - **Location:** encounters
 - **Design:** concept
 - **Art:** front sprite, front animation frame, back sprite, icon, footprint, shiny palette, cry
 
-### #239 [Quiboasis](data/species/quiboasis.yaml) - 17%
+### #239 [Quiboasis](data/species/quiboasis.yaml) - 62%
 
-- **Dex page:** category, description, height, weight, body color
-- **Stats:** EV yield, catch rate, base exp, growth rate, base friendship
-- **Breeding:** gender, egg groups, egg cycles
-- **Moves:** level-up moves, TM/HM moves
+- **Dex page:** category, description
 - **Location:** encounters
 - **Design:** concept
 - **Art:** front sprite, front animation frame, back sprite, icon, footprint, shiny palette, cry
