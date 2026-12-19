@@ -97,7 +97,7 @@ learnset:
           Double Team, Flamethrower, Sandstorm, Fire Blast, Rock Tomb, Facade, Secret Power,
           Rest, Focus Blast, Endure, Dragon Pulse, Giga Impact, Rock Polish, Stone Edge,
           Stealth Rock, Rock Slide, Sleep Talk, Natural Gift, Swagger, Substitute, Bulldoze,
-          Body Press, Meteor Beam, Strength, Rock Smash, Scorching Sands]
+          Body Press, Meteor Beam, Scorching Sands, Strength, Rock Smash]
   # moves a move tutor can teach it
   tutor: [Ancient Power, Body Slam, Draco Meteor, Earth Power, Iron Head, Outrage,
           Power Gem, Fire Fang]
