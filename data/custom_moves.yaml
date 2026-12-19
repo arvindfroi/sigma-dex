@@ -356,6 +356,17 @@ moves:
   pp: 15
   target: one opponent
   effect: priority +1, 10 percent burn chance
+- id: pixie-rush
+  name: Pixie Rush
+  type: Fairy
+  category: physical
+  power: 70
+  accuracy: 100
+  pp: 20
+  target: one opponent
+  contact: true
+  effect: Doubles in power if the target is standing on Misty Terrain.
+  designer: Emil
 - id: poison-hug
   name: Poison Hug
   type: Poison

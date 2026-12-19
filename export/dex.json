@@ -22955,7 +22955,7 @@
       "body_color": "brown",
       "abilities": {
         "primary": "Fog Of War",
-        "secondary": null,
+        "secondary": "Battle Armor",
         "hidden": "Neutralizing Gas"
       },
       "base_stats": {
@@ -49577,6 +49577,10 @@
           {
             "level": 42,
             "move": "Shed Tail"
+          },
+          {
+            "level": 46,
+            "move": "Pixie Rush"
           }
         ],
         "tm_hm": [],
@@ -49634,7 +49638,7 @@
       "body_color": null,
       "abilities": {
         "primary": "Fog Of War",
-        "secondary": null,
+        "secondary": "Leaf Guard",
         "hidden": "Harvest"
       },
       "base_stats": {
@@ -57252,7 +57256,7 @@
           },
           {
             "level": 1,
-            "move": "Oily Arsenal"
+            "move": "Equinor"
           },
           {
             "level": 10,

@@ -18,7 +18,7 @@ body_color:              # red blue yellow green black brown purple gray white p
 # --- Battle data ---
 abilities:
   primary: Fog Of War
-  secondary:             # optional
+  secondary: Leaf Guard  # optional
   hidden: Harvest        # optional
 
 base_stats:              # each 1-255
