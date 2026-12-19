@@ -102,8 +102,8 @@ What is still missing for each one: [TODO.md](TODO.md)
 | 91 | [Dragem](data/species/dragem.yaml) | Dragon / Rock | Sand Stream, Rough Skin, Multiscale (H) | 515 |  | 83% |
 | 92 | [Quimsy](data/species/quimsy.yaml) | Normal / Psychic | Nerd out, Download (H) | 415 |  | 83% |
 | 93 | [ROKU](data/species/roku.yaml) | Ground / Psychic | Magician, Power Spot, Purifying Salt (H) | 530 |  | 79% |
-| 94 | [Skiirtle](data/species/skiirtle.yaml) | Fire | Speed Boost, Reckless (H) | 350 | McSkiirtle (Thunder Stone) | 83% |
-| 95 | [McSkiirtle](data/species/mcskiirtle.yaml) | Fire / Electric | Better Late, Reckless (H) | 485 |  | 83% |
+| 94 | [Skiirtle](data/species/skiirtle.yaml) | Fire | Better Late, Speed Boost, Reckless (H) | 350 | McSkiirtle (Thunder Stone) | 83% |
+| 95 | [McSkiirtle](data/species/mcskiirtle.yaml) | Fire / Electric | Better Late, Speed Boost, Reckless (H) | 485 |  | 83% |
 | 96 | [ambuger](data/species/ambuger.yaml) | Rock / Bug | Shell Armor, Overcoat, Infiltrator (H) | 350 | Ambrr (Lv 40) | 83% |
 | 97 | [Ambrr](data/species/ambcoptr.yaml) | Rock / Bug | Stealth Chopper, Overcoat, Infiltrator (H) | 495 |  | 83% |
 | 98 | [Rhamp](data/species/rhamp.yaml) | Psychic / Rock | Psychic Puppeteer, Electromorphosis, Transistor (H) | 515 |  | 76% |
@@ -149,7 +149,7 @@ What is still missing for each one: [TODO.md](TODO.md)
 | 138 | [Strawboo](data/species/strawboo.yaml) | Water | Lightning Rod, Enticing Lure, Marvel Scale (H) | 240 | Wreckingbo (Lv 30) | 83% |
 | 139 | [Wreckingbo](data/species/wreckingboo.yaml) | Water | Lightning Rod, Enticing Lure, Marvel Scale (H) | 340 | Wreckdrake (Lv 48) | 79% |
 | 140 | [Wreckdrake](data/species/wreckingdrake.yaml) | Water / Dragon | Lightning Rod, Enticing Lure, Marvel Scale (H) | 540 |  | 79% |
-| 141 | [Rosie](data/species/rosie.yaml) | Grass / Psychic | Serene Grace, Trace | 410 | Rosievoir (Lv 40) | 79% |
+| 141 | [Rosie](data/species/rosie.yaml) | Grass / Psychic | Serene Grace, Trace | 330 | Rosievoir (Lv 40) | 79% |
 | 142 | [Rosievoir](data/species/rosievoir.yaml) | Grass / Psychic | Serene Grace, Trace | 505 |  | 83% |
 | 143 | [Sealma](data/species/whaldrill0.yaml) | Ice / Ground | Slush Rush, Sand Rush, Thick Fat (H) | 280 | Narburr (Lv 25) | 83% |
 | 144 | [Narburr](data/species/whaldrill.yaml) | Ice / Ground | Comatose, Oblivious, Thick Fat (H) | 450 | Whaldrill (Lv 42) | 83% |

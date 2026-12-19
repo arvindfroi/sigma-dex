@@ -2021,34 +2021,6 @@ SINGLE_BATTLE_TEST("Sigma dex: ROKU can use its first move in battle")
     }
 }
 
-TEST("Sigma dex: Skiirtle has the data from its species file")
-{
-    const struct SpeciesInfo *info = &gSpeciesInfo[SPECIES_SKIIRTLE];
-    EXPECT_EQ(info->baseHP, 40);
-    EXPECT_EQ(info->baseAttack, 70);
-    EXPECT_EQ(info->baseDefense, 80);
-    EXPECT_EQ(info->baseSpeed, 50);
-    EXPECT_EQ(info->baseSpAttack, 30);
-    EXPECT_EQ(info->baseSpDefense, 80);
-    EXPECT_EQ(info->types[0], TYPE_FIRE);
-    EXPECT_EQ(info->types[1], TYPE_FIRE);
-    EXPECT_EQ(info->abilities[0], ABILITY_SPEED_BOOST);
-    EXPECT_EQ(info->levelUpLearnset[0].move, MOVE_EMBER);
-    EXPECT_EQ(GetSpeciesName(SPECIES_SKIIRTLE)[0], CHAR_S);
-}
-
-SINGLE_BATTLE_TEST("Sigma dex: Skiirtle can use its first move in battle")
-{
-    GIVEN {
-        PLAYER(SPECIES_SKIIRTLE) { Moves(MOVE_EMBER); }
-        OPPONENT(SPECIES_WOBBUFFET);
-    } WHEN {
-        TURN { MOVE(player, MOVE_EMBER); }
-    } SCENE {
-        ANIMATION(ANIM_TYPE_MOVE, MOVE_EMBER, player);
-    }
-}
-
 TEST("Sigma dex: ambuger has the data from its species file")
 {
     const struct SpeciesInfo *info = &gSpeciesInfo[SPECIES_AMBUGER];
@@ -3088,12 +3060,12 @@ SINGLE_BATTLE_TEST("Sigma dex: Wreckdrake can use its first move in battle")
 TEST("Sigma dex: Rosie has the data from its species file")
 {
     const struct SpeciesInfo *info = &gSpeciesInfo[SPECIES_ROSIE];
-    EXPECT_EQ(info->baseHP, 100);
-    EXPECT_EQ(info->baseAttack, 60);
-    EXPECT_EQ(info->baseDefense, 55);
-    EXPECT_EQ(info->baseSpeed, 70);
-    EXPECT_EQ(info->baseSpAttack, 70);
-    EXPECT_EQ(info->baseSpDefense, 55);
+    EXPECT_EQ(info->baseHP, 80);
+    EXPECT_EQ(info->baseAttack, 50);
+    EXPECT_EQ(info->baseDefense, 45);
+    EXPECT_EQ(info->baseSpeed, 50);
+    EXPECT_EQ(info->baseSpAttack, 60);
+    EXPECT_EQ(info->baseSpDefense, 45);
     EXPECT_EQ(info->types[0], TYPE_GRASS);
     EXPECT_EQ(info->types[1], TYPE_PSYCHIC);
     EXPECT_EQ(info->abilities[0], ABILITY_SERENE_GRACE);

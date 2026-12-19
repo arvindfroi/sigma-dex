@@ -352,15 +352,6 @@ static const u16 sDragemEggMoveLearnset[] = {
     MOVE_UNAVAILABLE,
 };
 
-static const u16 sSkiirtleEggMoveLearnset[] = {
-    MOVE_HEAT_WAVE,
-    MOVE_FIRE_SPIN,
-    MOVE_ROLLOUT,
-    MOVE_YAWN,
-    MOVE_THRASH,
-    MOVE_UNAVAILABLE,
-};
-
 static const u16 sAmbugerEggMoveLearnset[] = {
     MOVE_CURSE,
     MOVE_IRON_DEFENSE,

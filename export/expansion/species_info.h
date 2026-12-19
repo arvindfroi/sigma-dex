@@ -3678,57 +3678,6 @@
         FOOTPRINT(QuestionMark)
     },
 
-    [SPECIES_SKIIRTLE] =
-    {
-        .baseHP = 40,
-        .baseAttack = 70,
-        .baseDefense = 80,
-        .baseSpeed = 50,
-        .baseSpAttack = 30,
-        .baseSpDefense = 80,
-        .types = MON_TYPES(TYPE_FIRE),
-        .catchRate = 120,
-        .expYield = 70,
-        .evYield_Defense = 1,
-        .genderRatio = PERCENT_FEMALE(50),
-        .eggCycles = 20,
-        .friendship = STANDARD_FRIENDSHIP,
-        .growthRate = GROWTH_MEDIUM_FAST,
-        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD),
-        .abilities = { ABILITY_SPEED_BOOST, ABILITY_NONE, ABILITY_RECKLESS },
-        .bodyColor = BODY_COLOR_PINK,
-        .speciesName = _("Skiirtle"),
-        .cryId = CRY_NONE,
-        .natDexNum = NATIONAL_DEX_SKIIRTLE,
-        .categoryName = _("Hot Rod"),
-        .height = 5,
-        .weight = 120,
-        .description = COMPOUND_STRING(
-            "Flames roar out of the back of its shell\n"
-            "when it gets excited. It loves speed\n"
-            "and races anything that moves."),
-        .pokemonScale = 256,
-        .pokemonOffset = 0,
-        .trainerScale = 256,
-        .trainerOffset = 0,
-        .frontPic = gMonFrontPic_CircledQuestionMark,
-        .frontPicSize = MON_COORDS_SIZE(64, 64),
-        .frontPicYOffset = 0,
-        .frontAnimFrames = sAnims_SingleFramePlaceHolder,
-        .backPic = gMonBackPic_CircledQuestionMark,
-        .backPicSize = MON_COORDS_SIZE(64, 64),
-        .backPicYOffset = 7,
-        .backAnimId = BACK_ANIM_NONE,
-        .palette = gMonPalette_CircledQuestionMark,
-        .shinyPalette = gMonShinyPalette_CircledQuestionMark,
-        .iconSprite = gMonIcon_QuestionMark,
-        .iconPalIndex = 0,
-        .levelUpLearnset = sSkiirtleLevelUpLearnset,
-        .teachableLearnset = sSkiirtleTeachableLearnset,
-        .eggMoveLearnset = sSkiirtleEggMoveLearnset,
-        FOOTPRINT(QuestionMark)
-    },
-
     [SPECIES_AMBUGER] =
     {
         .baseHP = 45,
@@ -5620,12 +5569,12 @@
 
     [SPECIES_ROSIE] =
     {
-        .baseHP = 100,
-        .baseAttack = 60,
-        .baseDefense = 55,
-        .baseSpeed = 70,
-        .baseSpAttack = 70,
-        .baseSpDefense = 55,
+        .baseHP = 80,
+        .baseAttack = 50,
+        .baseDefense = 45,
+        .baseSpeed = 50,
+        .baseSpAttack = 60,
+        .baseSpDefense = 45,
         .types = MON_TYPES(TYPE_GRASS, TYPE_PSYCHIC),
         .catchRate = 190,
         .expYield = 82,
