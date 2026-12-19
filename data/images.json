@@ -13524,13 +13524,6 @@
     "editor": "Casper"
   },
   {
-    "id": 8092,
-    "species": "javeljar",
-    "file": "assets/concept-art/javeljar/8092.png",
-    "caption": "[ds-front] sprite #1468",
-    "editor": "Casper"
-  },
-  {
     "id": 8093,
     "species": "javeljar",
     "file": "assets/concept-art/javeljar/8093.png",
@@ -13927,6 +13920,27 @@
     "species": "javeljar",
     "file": "assets/concept-art/javeljar/8259.webp",
     "caption": "pasted",
+    "editor": "Arvind"
+  },
+  {
+    "id": 8260,
+    "species": "javeljar",
+    "file": "assets/concept-art/javeljar/8260.png",
+    "caption": "[ds-front] sprite #1495",
+    "editor": "Arvind"
+  },
+  {
+    "id": 8264,
+    "species": "javeljar",
+    "file": "assets/concept-art/javeljar/8264.png",
+    "caption": "[ds-front2] sprite #1495",
+    "editor": "Arvind"
+  },
+  {
+    "id": 8265,
+    "species": "javeljar",
+    "file": "assets/concept-art/javeljar/8265.png",
+    "caption": "[ds-back2] sprite #1495",
     "editor": "Arvind"
   }
 ]
