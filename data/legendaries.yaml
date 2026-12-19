@@ -16,3 +16,6 @@ trios:
 
 # Not decided yet: treated as ordinary Pokemon until they are moved to legendary or mythical above.
 undecided: [santrock, cindreon, custodix]   # the Custodix line
+
+# Ordinary on purpose, whatever their stats or design text say (the tools follow this list first).
+ordinary: [tenebravis, voraxia]   # were the Darkrai/Cresselia roles; normal single-stage mons since Arvind 19 Dec 2026
