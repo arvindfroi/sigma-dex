@@ -16,9 +16,9 @@ A Pokemon is complete when every item below is filled in. What each field means:
 | Dex page | height | 235 / 240 |
 | Dex page | weight | 235 / 240 |
 | Dex page | body color | 235 / 240 |
-| Stats | base stats | 239 / 240 |
+| Stats | base stats | 240 / 240 |
 | Stats | ability | 240 / 240 |
-| Stats | EV yield | 239 / 240 |
+| Stats | EV yield | 240 / 240 |
 | Stats | catch rate | 232 / 240 |
 | Stats | base exp | 231 / 240 |
 | Stats | growth rate | 231 / 240 |
@@ -1048,10 +1048,10 @@ DS sprites for Origin HeartGold (approved in the sprite studio, not counted in t
 - **Design:** concept
 - **Art:** front sprite, front animation frame, back sprite, icon, footprint
 
-### #194 [dompap evo](data/species/dompap-evo.yaml) - 14%
+### #194 [dompap evo](data/species/dompap-evo.yaml) - 21%
 
 - **Dex page:** category, description, height, weight, body color
-- **Stats:** base stats, EV yield, catch rate, base exp, growth rate, base friendship
+- **Stats:** catch rate, base exp, growth rate, base friendship
 - **Breeding:** gender, egg groups, egg cycles
 - **Moves:** level-up moves, TM/HM moves
 - **Location:** encounters
