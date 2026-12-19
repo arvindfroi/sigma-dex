@@ -50,7 +50,7 @@ A Pokemon is exported once it has base stats, a valid type, an ability and a lev
 - **Clut** needs: an ability that exists in the game
 - **Crabatoa** needs: a level-up move that exists in the game
 - **Mossodon** needs: an ability that exists in the game
-- **Basilikan** needs: base stats, a level-up move that exists in the game
+- **Basilikan** needs: an ability that exists in the game, a level-up move that exists in the game
 - **Vecrot** needs: an ability that exists in the game, a level-up move that exists in the game
 - **Dompap** needs: base stats, an ability that exists in the game, a level-up move that exists in the game
 - **Nova** needs: a level-up move that exists in the game

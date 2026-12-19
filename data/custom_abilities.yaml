@@ -218,6 +218,11 @@ abilities:
     by Steel, while Fairy-type moves gain super effectiveness against types normally resisted by Fairy.
     In return the pokemon loses these resistances and immunities and they become 2x weaknesses (for each
     type)'
+- id: misty-surfer
+  name: Misty Surfer
+  description: Doubles speed in Misty Terrain
+  effect: User’s speed stat is doubled if misty terrain is active
+  designer: Emil
 - id: ol-no-reliable
   name: Ol' No Reliable
   description: Changes form when HP is above 25%

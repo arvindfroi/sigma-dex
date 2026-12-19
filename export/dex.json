@@ -49535,7 +49535,8 @@
         "artist": "Noora"
       },
       "types": [
-        "Water"
+        "Water",
+        "Fairy"
       ],
       "category": null,
       "description": "A water gliding lizard that moves swiftly on its two hind legs. It uses its sharp tail as a whip to cause powerful blows. It's also shy of nature, and is covered from head to tail with spikes to puncture skin when approached unwanted.",
@@ -49543,19 +49544,21 @@
       "weight_kg": 40,
       "body_color": "blue",
       "abilities": {
-        "primary": "Marvel Scale",
+        "primary": "Misty Surfer",
         "secondary": "Hydration",
-        "hidden": null
+        "hidden": "Marvel Scale"
       },
       "base_stats": {
-        "hp": null,
-        "attack": null,
-        "defense": null,
-        "sp_attack": null,
-        "sp_defense": null,
-        "speed": null
+        "hp": 93,
+        "attack": 90,
+        "defense": 67,
+        "sp_attack": 65,
+        "sp_defense": 67,
+        "speed": 118
       },
-      "ev_yield": null,
+      "ev_yield": {
+        "speed": 3
+      },
       "catch_rate": 130,
       "base_exp": null,
       "growth_rate": null,
