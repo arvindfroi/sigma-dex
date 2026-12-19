@@ -22,10 +22,10 @@ abilities:
   hidden:                # optional
 
 base_stats:              # each 1-255
-  hp: 53
+  hp: 67
   attack: 70
   defense: 65
-  sp_attack: 84
+  sp_attack: 79
   sp_defense: 70
   speed: 70
 

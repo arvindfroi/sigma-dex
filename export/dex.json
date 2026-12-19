@@ -8523,7 +8523,8 @@
         "front_y_offset": null,
         "back_y_offset": null,
         "icon_palette": null,
-        "safari_flee_rate": 0
+        "safari_flee_rate": 0,
+        "anim_from": "Ludicolo"
       },
       "id": "croakble"
     },
@@ -50137,9 +50138,9 @@
       "weight_kg": 200,
       "body_color": "red",
       "abilities": {
-        "primary": "Filter",
+        "primary": "Flame Body",
         "secondary": "Turboblaze",
-        "hidden": null
+        "hidden": "Dragon's Maw"
       },
       "base_stats": {
         "hp": 85,
@@ -50149,7 +50150,9 @@
         "sp_defense": 85,
         "speed": 84
       },
-      "ev_yield": null,
+      "ev_yield": {
+        "sp_attack": 3
+      },
       "catch_rate": null,
       "base_exp": null,
       "growth_rate": null,
@@ -50308,10 +50311,10 @@
         "hidden": null
       },
       "base_stats": {
-        "hp": 53,
+        "hp": 67,
         "attack": 70,
         "defense": 65,
-        "sp_attack": 84,
+        "sp_attack": 79,
         "sp_defense": 70,
         "speed": 70
       },
