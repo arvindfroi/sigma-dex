@@ -133,7 +133,7 @@ design:
     tutor moves: 55
     level-up moves: 60
     base friendship: 56
-  body_shape:            # for the sprite studio, e.g. a quadruped body (docs/ART.md#the-sprite-studio)
+  body_shape: an upright body on two legs with a tail
   movement:              # e.g. It walks on four legs. / It floats in the air.
   look:                  # what it looks like, a few plain sentences: It is a ...
 

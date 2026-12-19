@@ -57342,7 +57342,7 @@
           "level-up moves": 60,
           "base friendship": 56
         },
-        "body_shape": null,
+        "body_shape": "an upright body on two legs with a tail",
         "movement": null,
         "look": null
       },
@@ -59736,15 +59736,15 @@
         "attack": 2,
         "sp_attack": 1
       },
-      "catch_rate": 45,
-      "base_exp": 184,
-      "growth_rate": "medium_slow",
-      "base_friendship": 70,
-      "gender": 50,
+      "catch_rate": 3,
+      "base_exp": 270,
+      "growth_rate": "slow",
+      "base_friendship": 0,
+      "gender": "genderless",
       "egg_groups": [
-        "field"
+        "undiscovered"
       ],
-      "egg_cycles": 20,
+      "egg_cycles": 120,
       "held_items": {
         "common": null,
         "rare": null
@@ -59975,24 +59975,24 @@
           "concept"
         ],
         "claude_sure": {
-          "body shape": 80,
           "look": 80,
+          "gender": 55,
+          "concept": 75,
+          "base exp": 55,
+          "category": 70,
           "movement": 80,
-          "level-up moves": 61,
-          "TM/HM moves": 66,
-          "tutor moves": 56,
           "egg moves": 56,
           "body color": 80,
+          "body shape": 80,
           "catch rate": 55,
-          "base exp": 55,
-          "growth rate": 55,
-          "base friendship": 55,
-          "gender": 55,
-          "egg groups": 55,
           "egg cycles": 55,
-          "category": 70,
+          "egg groups": 55,
+          "TM/HM moves": 66,
           "description": 70,
-          "concept": 75
+          "growth rate": 55,
+          "tutor moves": 56,
+          "level-up moves": 61,
+          "base friendship": 55
         },
         "body_shape": "an upright body on two legs with a tail",
         "movement": "It walks upright on two legs.",
