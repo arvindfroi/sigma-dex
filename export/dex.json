@@ -50127,15 +50127,15 @@
         "hidden": "Cheek Pouch"
       },
       "base_stats": {
-        "hp": 108,
+        "hp": 112,
         "attack": 90,
-        "defense": 85,
+        "defense": 81,
         "sp_attack": 40,
         "sp_defense": 75,
         "speed": 72
       },
       "ev_yield": {
-        "hp": 2
+        "hp": 3
       },
       "catch_rate": null,
       "base_exp": null,

@@ -22,14 +22,14 @@ abilities:
   hidden: Cheek Pouch    # optional
 
 base_stats:              # each 1-255
-  hp: 108
+  hp: 112
   attack: 90
-  defense: 85
+  defense: 81
   sp_attack: 40
   sp_defense: 75
   speed: 72
 
-ev_yield: {hp: 2}        # EVs given when defeated, 1-3 points total, e.g. {speed: 1}
+ev_yield: {hp: 3}        # EVs given when defeated, 1-3 points total, e.g. {speed: 1}
 catch_rate:              # 3 (legendary) to 255 (very easy)
 base_exp:                # exp yield when defeated, e.g. 64
 growth_rate:             # erratic fast medium_fast medium_slow slow fluctuating
