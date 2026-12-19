@@ -10318,81 +10318,97 @@ function loadSurrogate(fmt) {
 const recState = new Map();                // team -> {key, busy, res, err}
 function recKey(team, fmt) {
   const r = team.rules || {};
-  return [fmt, r.type || "", r.noLegend ? 1 : 0].concat(team.mons.filter(m => m.species).map(m => [m.species, m.form || "", m.ability, m.item, (m.moves || []).join("/")].join("|"))).join(";");
+  return [fmt, r.type || "", r.noLegend ? 1 : 0, r.strat == null ? "auto" : r.strat].concat(team.mons.filter(m => m.species).map(m => [m.species, m.form || "", m.ability, m.item, (m.moves || []).join("/")].join("|"))).join(";");
+}
+// 19 Dec 2026 v3 (Arvind: "anbefale gode lag og autocomplete de til å ha en tydelig strategi" + "bruk det vi har"): the recommendation is
+// a REAL league team: one of the teams league v2 played, ranked by its own results (a rating from every battle it played), the best
+// one that holds your Pokémon and keeps your rules. One team per strategy (weather, terrain, Trick Room): the best real team with a
+// Pokémon that starts it. Only when no tested team holds all of yours does the model come in, for a small change: your missing
+// Pokémon take the place it misses least (that is then an estimate, not a result). League v2 rule: at most 2 restricted Pokémon.
+const STRAT_NAME = {sun: "Sun", harshsun: "Harsh sun", rain: "Rain", heavyrain: "Heavy rain", sand: "Sand", snow: "Snow",
+  eterrain: "Electric Terrain", gterrain: "Grassy Terrain", pterrain: "Psychic Terrain", mterrain: "Misty Terrain", trickroom: "Trick Room"};
+const STRAT_AB = {"Drought": "sun", "Seraph's Blaze": "harshsun", "Drizzle": "rain", "Primordial Sea": "heavyrain", "Sand Stream": "sand", "Snow Warning": "snow",
+  "Electric Surge": "eterrain", "Grassy Surge": "gterrain", "Psychic Surge": "pterrain", "Misty Surge": "mterrain"};
+const STRAT_USE = {sun: ["Fire", ["Chlorophyll", "Solar Power", "Flower Gift", "Protosynthesis", "Leaf Guard"]], rain: ["Water", ["Swift Swim", "Rain Dish", "Hydration", "Dry Skin"]],
+  sand: ["Rock", ["Sand Rush", "Sand Force", "Sand Veil"]], snow: ["Ice", ["Slush Rush", "Ice Body", "Snow Cloak"]], eterrain: ["Electric", ["Surge Surfer", "Quark Drive"]],
+  gterrain: ["Grass", []], pterrain: ["Psychic", []], mterrain: ["Fairy", []]};
+STRAT_USE.harshsun = STRAT_USE.sun; STRAT_USE.heavyrain = STRAT_USE.rain;
+const setKinds = s => { const out = []; if (s && STRAT_AB[s.ability]) out.push(STRAT_AB[s.ability]); if (s && (s.moves || []).includes("Trick Room")) out.push("trickroom"); return out; };
+function stratUsers(kind, rows) {                // who on the team profits (shown only)
+  const out = [];
+  for (const x of rows) {
+    if (x.starter) continue;
+    const s = x.set || {}, sp = leagueMon(x.e), nm = sp ? sp.data.name : "?";
+    if (kind === "trickroom") { const spe = ((sp && sp.data.base_stats) || {}).speed; if (spe != null && spe <= 60) out.push(nm + " (Speed " + spe + ")"); continue; }
+    const [type, abs] = STRAT_USE[kind] || [];
+    if (abs && abs.includes(s.ability)) out.push(nm + " (" + s.ability + ")");
+    else if (type && (s.moves || []).some(mv => { const i = moveInfo(mv); return i && i.type === type && i.category !== "Status"; })) out.push(nm + " (" + type + " attacks)");
+  }
+  return out;
 }
 async function recommend(team, fmt) {
-  const S = await loadSurrogate(fmt), rules = team.rules || {}, legs = rules.noLegend ? legendSet() : null;
+  const T = leagueTeams(fmt), rules = team.rules || {}, legs = rules.noLegend ? legendSet() : null;
+  if (!T) throw new Error("no league teams for " + fmt);
+  let S = null; try { S = await loadSurrogate(fmt); } catch (err) { S = null; }
+  const restr = e => !!(S && S.restricted && S.restricted[e]), maxR = S && S.max_restricted != null ? S.max_restricted : 6;
   const members = team.mons.filter(m => m.species);
-  const locked = [];
-  for (const m of members) {
-    const ids = modelIds(m); if (!ids) throw new Error(nameOf(m.species) + " is not in the league yet");
-    const id = (speciesByName(m.species) || {}).id, p = leaguePred(m.form || id, fmt), s0 = p && p.sets && p.sets[0];
-    const own = m.moves.some(Boolean);
-    locked.push({e: ids[0], base: id, form: m.form || "", ids: own || !s0 ? ids : s0.ids, set: own || !s0 ? null : Object.assign({}, s0, {base: id, form: m.form || ""}), m, own});
-  }
-  if (locked.length > 6) throw new Error("more than six");
-  const E = LEAGUE.mons.length, mega = e => LEAGUE.model.mega[e], baseOf = e => LEAGUE.mons[e][0];
-  const ok1 = e => { const x = leagueMon(e); if (!x || !leaguePred(LEAGUE.mons[e][1] || baseOf(e), fmt)) return false;
-    return (!rules.type || (x.data.types || []).includes(rules.type)) && !(legs && legs.has(baseOf(e))); };
-  const cand = []; for (let e = 0; e < E; e++) if (ok1(e)) cand.push(e);
-  const pv = (a, b) => S.pair[a][b];
-  // beam search over which mons fill the free places (order free); score = sum mon + sum pairs (+ the best lead at the end)
-  const L0 = locked.map(x => x.e);
-  const base0 = L0.reduce((s, e, i) => s + S.mon[e] + L0.slice(0, i).reduce((t, f) => t + pv(e, f), 0), 0);
-  let beam = [{ents: L0.slice(), score: base0}];
-  for (let step = L0.length; step < 6; step++) {
-    const next = new Map();
-    for (const st of beam) {
-      const bases = new Set(st.ents.map(baseOf)), hasMega = st.ents.some(mega);
-      for (const e of cand) {
-        if (bases.has(baseOf(e)) || (mega(e) && hasMega)) continue;
-        const ents = st.ents.concat([e]), key = ents.slice(L0.length).sort((a, b) => a - b).join(",");
-        if (next.has(key)) continue;
-        next.set(key, {ents, score: st.score + S.mon[e] + st.ents.reduce((t, f) => t + pv(e, f), 0)});
-      }
-    }
-    beam = [...next.values()].sort((a, b) => b.score - a.score).slice(0, 300);
-  }
-  // each team's lead: the member the model likes most in front
-  const lead = ents => ents.reduce((b, e) => S.lead[e] > S.lead[b] ? e : b, ents[0]);
-  const top = beam.map(st => ({ents: st.ents, score: st.score + S.lead[lead(st.ents)], lead: lead(st.ents)})).sort((a, b) => b.score - a.score).slice(0, 20);
-  const setOf = (e, k) => { const [b, f] = LEAGUE.mons[e], p = leaguePred(f || b, fmt); const s = p && p.sets[k || 0]; return s ? Object.assign({}, s, {base: b, form: f}) : null; };
-  const rowsOf = t => { const order = [t.lead].concat(t.ents.filter(e => e !== t.lead));
-    return order.map(e => { const l = locked.find(x => x.e === e); return l ? {e, ids: l.ids, set: l.set, locked: l} : {e, ids: setOf(e).ids, set: setOf(e)}; }); };
+  if (members.length > 6) throw new Error("more than six");
+  const locked = members.map(m => { const base = (speciesByName(m.species) || {}).id, own = m.moves.some(Boolean), ids = modelIds(m);
+    const p = leaguePred(m.form || base, fmt), s0 = p && p.sets && p.sets[0];
+    return {m, base, form: m.form || "", own, ids: own || !s0 ? ids : s0.ids, set: own ? {ability: m.ability, moves: m.moves, item: m.item} : s0 ? Object.assign({}, s0, {base, form: m.form || ""}) : null}; });
+  for (const l of locked) if (!l.ids) throw new Error(nameOf(l.m.species) + " is not in the league yet");
+  const okMon = e => { const x = leagueMon(e); return !!x && (!rules.type || (x.data.types || []).includes(rules.type)) && !(legs && legs.has(LEAGUE.mons[e][0])); };
+  const memberRows = row => row.slice(0, 6).map((e, j) => { const k = row[6 + j], s = leagueSet(T, k); return {e, ids: T.sets[k].slice(10, 21), set: s}; });
   let M = null;
-  try { M = await modelPool(fmt); } catch (err) { M = null; }
-  const exact = async teams => M ? M.score(teams.map(rs => rs.map(x => x.ids)), 0) : teams.map(() => null);
-  const R = top.map(rowsOf), v = await exact(R);
-  let bi = 0; if (M) v.forEach((x, i) => { if (x > v[bi]) bi = i; });
-  let best = R[bi], bestV = v[bi];
-  // its sets: each free mon tries its other league sets (the full model decides)
-  if (M) for (let j = 0; j < 6; j++) {
-    const x = best[j]; if (x.locked && (x.locked.own)) continue;
-    const tries = [1, 2].map(k => setOf(x.e, k)).filter(Boolean).map(s => { const r = best.slice(); r[j] = Object.assign({}, x, {ids: s.ids, set: s}); return r; });
-    if (!tries.length) continue;
-    const tv = await exact(tries); tv.forEach((q, i) => { if (q > bestV + 0.002) { bestV = q; best = tries[i]; } });
+  const model = async () => { if (M === null) { try { M = await modelPool(fmt); } catch (err) { M = false; } } return M; };
+  // every league team: which of yours it holds (same species, any form) and where
+  const cands = [];
+  for (const row of T.rows) {
+    if (!row.slice(0, 6).every(okMon)) continue;
+    const rs = memberRows(row), used = new Set(), miss = [];
+    locked.forEach(l => { const j = rs.findIndex((x, i) => !used.has(i) && LEAGUE.mons[x.e][0] === l.base); if (j >= 0) { used.add(j); rs[j] = Object.assign({}, rs[j], {locked: l}); } else miss.push(l); });
+    cands.push({rs, miss, p: row.length > 13 ? row[13] / 1000 : null, games: row[14] || 0, rank: row[12]});
   }
-  // the alternatives for each free place: the 3 best other mons by the table (and, in a Mega's place, the other Megas), scored by
-  // the full model; when one of them beats the team, it goes in and the places are looked at again
-  let alts = [];
-  for (let pass = 0; pass < 5; pass++) {
-    alts = []; let swap = null;
-    for (let j = 0; j < 6; j++) {
-      const x = best[j]; if (x.locked) { alts.push([]); continue; }
-      const others = best.filter((_, i) => i !== j).map(y => y.e), bases = new Set(others.map(baseOf)), hasMega = others.some(mega);
-      const fits = cand.filter(e => e !== x.e && !bases.has(baseOf(e)) && !(mega(e) && hasMega));
-      const val = e => S.mon[e] + others.reduce((t, f) => t + pv(e, f), 0);
-      let sc = fits.map(e => [e, val(e)]).sort((a, b) => b[1] - a[1]).slice(0, 3);
-      if (mega(x.e)) sc = sc.concat(fits.filter(e => mega(e) && !sc.some(q => q[0] === e)).map(e => [e, val(e)]).sort((a, b) => b[1] - a[1]).slice(0, 2));
-      const rs = sc.map(([e]) => { const r = best.slice(); r[j] = {e, ids: setOf(e).ids, set: setOf(e)}; return r; });
-      const av = await exact(rs);
-      alts.push(sc.map(([e], i) => ({e, v: av[i]})));
-      av.forEach((q, i) => { if (q != null && q > bestV + 0.002 && (!swap || q > swap.v)) swap = {v: q, rows: rs[i]}; });
+  const fewest = Math.min(...cands.map(c => c.miss.length));
+  let pool = cands.filter(c => c.miss.length === fewest).sort((a, b) => (b.p || 0) - (a.p || 0) || a.rank - b.rank).slice(0, fewest ? 30 : 4000);
+  // your sets: a member of yours with its own moves plays them (the model says what that changes); a missing one comes in where the
+  // team misses its member least
+  const ownIn = pool.some(c => c.rs.some(x => x.locked && x.locked.own));
+  if (fewest || ownIn) {
+    const Mo = await model();
+    if (!Mo) throw new Error("the league's teams do not hold all of yours, and the model did not load");
+    const next = [];
+    for (const c of pool) {
+      let rs = c.rs.map(x => x.locked && x.locked.own ? Object.assign({}, x, {ids: x.locked.ids, set: x.locked.set}) : x);
+      for (const l of c.miss) {
+        const free = rs.map((x, j) => j).filter(j => !rs[j].locked && !(restr(l.ids[0]) && rs.filter((y, i) => i !== j && restr(y.e)).length >= maxR) &&
+          !(LEAGUE.model.mega[l.ids[0]] && rs.some((y, i) => i !== j && LEAGUE.model.mega[y.e])));
+        if (!free.length) { rs = null; break; }
+        const tries = free.map(j => { const r2 = rs.slice(); r2[j] = {e: l.ids[0], ids: l.ids, set: l.set, locked: l}; return r2; });
+        const v = await Mo.score(tries.map(r2 => r2.map(x => x.ids)), 0); let bi = 0; v.forEach((q, i) => { if (q > v[bi]) bi = i; });
+        rs = tries[bi];
+      }
+      if (!rs) continue;
+      const [v0, v1] = await Mo.score([c.rs.map(x => x.ids), rs.map(x => x.ids)], 0);
+      next.push(Object.assign({}, c, {rs, est: true, p: Math.max(0.01, Math.min(0.99, (c.p || 0) + v1 - v0))}));
     }
-    if (!swap) break;
-    best = swap.rows; bestV = swap.v;
+    pool = next;
   }
-  return {rows: best, v: bestV, alts, sur: S, exact: !!M};
+  if (!pool.length) throw new Error("no team fits these rules");
+  // the strategies: the best team (by its results) with a Pokémon that starts each one
+  const kindsOf = c => { const out = new Map(); c.rs.forEach((x, j) => setKinds(x.set).forEach(k => { if (!out.has(k)) out.set(k, j); })); return out; };
+  const byKind = new Map([["", pool[0]]]);
+  for (const c of pool) {
+    if ((c.p || 0) > (byKind.get("").p || 0)) byKind.set("", c);
+    for (const k of kindsOf(c).keys()) if (!byKind.has(k) || (c.p || 0) > (byKind.get(k).p || 0)) byKind.set(k, c);
+  }
+  const mineKinds = locked.flatMap(l => setKinds(l.set));
+  const mine = [...byKind.keys()].filter(k => k && mineKinds.includes(k)).sort((a, b) => byKind.get(b).p - byKind.get(a).p)[0];
+  const kind = rules.strat != null && byKind.has(rules.strat) ? rules.strat : mine || "";
+  const c = byKind.get(kind), at = kind ? kindsOf(c).get(kind) : -1;
+  const rows = c.rs.map((x, j) => j === at ? Object.assign({}, x, {starter: true}) : x);
+  return {rows, v: c.p, est: !!c.est, games: c.games, kind, alts: [], exact: true, real: true,
+    options: [...byKind.entries()].map(([k, o]) => ({kind: k, v: o.p}))};
 }
 function useRecommendation(team, res) {
   const out = res.rows.map(x => {
@@ -10424,16 +10440,26 @@ function leagueHelper(team, redraw, fmt) {
       res && changes ? h("button", {type: "button", class: "hot", onclick: () => { useRecommendation(team, res); tb.slot = 0; redraw(); },
         title: "Put this team in: the free places get these Pokémon with these sets, and no. 1 leads"}, filled < 6 ? "USE THIS TEAM" : "USE THIS ORDER AND THESE SETS") : null),
     off.length ? h("p", {class: "sub", style: "color:var(--warn)"}, "Not " + rules.type + ": " + off.map(m => nameOf(m.species)).join(", ") + ".") : null,
+    res && (res.options || []).length > 1 ? h("div", {class: "fitrules"}, h("span", {class: "sub"}, "Strategy:"),
+      res.options.slice().sort((p, q) => (p.kind ? 1 : 0) - (q.kind ? 1 : 0) || (q.v || 0) - (p.v || 0)).map(o =>
+        h("button", {type: "button", class: o.kind === res.kind ? "hot" : null, title: o.kind ? "A team built around a Pokémon that starts " + (STRAT_NAME[o.kind] || o.kind) : "The best team, any strategy",
+          onclick: () => { rules.strat = o.kind; redraw(); }}, (o.kind ? STRAT_NAME[o.kind] || o.kind : "Best") + (o.v != null ? " " + pc(o.v) : "")))) : null,
+    res && res.kind ? (() => { const st0 = res.rows.find(x => x.starter), nm = st0 && leagueMon(st0.e) ? leagueMon(st0.e).data.name : "?", us = stratUsers(res.kind, res.rows);
+      return h("p", {class: "sub"}, h("b", {}, STRAT_NAME[res.kind] || res.kind), ": " + nm + " starts it" + (us.length ? "; " + us.join(", ") + " make use of it" : "") +
+        (res.kind === "heavyrain" || res.kind === "harshsun" ? ". It lasts only while " + nm + " is in battle." : ".")); })() : null,
     st.busy ? h("p", {class: "sub"}, "Working it out…") : st.err ? h("p", {class: "sub"}, "No recommendation: " + st.err + ".") : null,
-    res ? [h("p", {class: "sub"}, (res.exact ? "Wins " + pc(res.v) + " against the league's 32 best teams (the model's estimate). " : "") +
-        "Every Pokémon was considered for every free place; yours are locked. No. 1 leads, as in the game."),
+    res ? [h("p", {class: "sub"}, res.real ? (res.est ? "About " + pc(res.v) + " against the league's 32 best teams: a tested league team with yours put in (the model's estimate for the change). " :
+        "Won " + pc(res.v) + " against the league's 32 best teams, rated from its own " + (res.games || 0).toLocaleString("en") + " battles. ") :
+        (res.exact ? "Wins " + pc(res.v) + " against the league's 32 best teams (the model's estimate). " : "") +
+        (res.real ? "A team the league really played, in its order; yours are locked. " : "Every Pokémon was considered for every free place; yours are locked. ") + (((LEAGUE.surrogate_leads || {})[fmt] || (fmt === "doubles" ? 2 : 1)) === 2 ? "No. 1 and 2 lead, as in the game." : "No. 1 leads, as in the game.")),
       h("div", {class: "fits"}, res.rows.map((x, j) => { const sp = leagueMon(x.e), s = x.set || {};
         return h("div", {class: "fit"}, icon(x.e),
           h("div", {class: "fitwho"}, h("b", {}, (j === 0 ? "1 · " : "") + (sp ? sp.data.name : "?")), x.locked ? h("span", {class: "sub"}, " · yours") : null,
+            x.starter && res.kind ? h("span", {class: "sub"}, " · starts " + (STRAT_NAME[res.kind] || res.kind)) : null,
             " ", h("span", {class: "types"}, ((sp && sp.data.types) || []).map(typeChip)),
             x.locked && x.locked.own ? h("div", {class: "sub"}, "your set") : h("div", {class: "sub"}, [s.item, s.ability].filter(Boolean).join(" · ") + (s.moves ? " · " + s.moves.join(", ") : "")),
             (res.alts[j] || []).length ? h("div", {class: "sub"}, "or: " + res.alts[j].map(a => (leagueMon(a.e) || {data: {name: "?"}}).data.name + (a.v != null ? " " + pc(a.v) : "")).join(" · ")) : null)); }))] : null,
-    h("p", {class: "sub"}, "The Sigma league's model: trained on " + (((LEAGUE.teams || {})[fmt] || {}).of || 204156).toLocaleString("en") + " teams that played each other in the game's own battles (round " +
+    h("p", {class: "sub"}, LEAGUE.made_from_short ? "The Sigma league's model: " + LEAGUE.made_from_short + "." : "The Sigma league's model: trained on " + (((LEAGUE.teams || {})[fmt] || {}).of || 204156).toLocaleString("en") + " teams that played each other in the game's own battles (round " +
       ((LEAGUE.epochs || {})[fmt] || "?") + ")."));
 }
 

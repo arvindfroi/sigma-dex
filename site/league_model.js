@@ -122,6 +122,7 @@
       const d = this.d, x = new Float32Array(6 * d), lead = this.w("lead");
       sets.forEach((f, j) => x.set(this.setTok(f), j * d));
       for (let i = 0; i < d; i++) x[i] += lead[i];
+      if (this.W.lead2) { const l2 = this.w("lead2"); for (let i = 0; i < d; i++) x[d + i] += l2[i]; }   // doubles: slot 2 leads too
       let y = x;
       for (let l = 0; l < this.layers; l++) y = this.selfBlock("enc." + l, y);
       const T = {x: y};
@@ -203,6 +204,26 @@
       return out;
     }
     p(A, B) { return 1 / (1 + Math.exp(-(this.z(A, B) + this.w("seat")[0]))); }
+    // the team-strength AI (dex/sim/run/team_strength.py, 19 Dec 2026): ONE team -> {v: its value, g: the sum of its sets' own values}
+    // v - g = what the team adds together (synergy); P(A beats B) = sigmoid(vA - vB + seat)
+    value(sets) {
+      const d = this.d, x = new Float32Array(6 * d), G = this.P["g"];
+      sets.forEach((f, j) => x.set(this.setTok(f), j * d));
+      let g = 0;
+      for (let j = 0; j < 6; j++) { let s = G.b[0]; for (let i = 0; i < d; i++) s += G.W[i] * x[j * d + i]; g += s; }
+      const lead = this.w("lead"); for (let i = 0; i < d; i++) x[i] += lead[i];
+      if (this.W.lead2) { const l2 = this.w("lead2"); for (let i = 0; i < d; i++) x[d + i] += l2[i]; }
+      let y = x;
+      for (let l = 0; l < this.layers; l++) y = this.selfBlock("enc." + l, y);
+      const z = new Float32Array(2 * d);
+      for (let i = 0; i < d; i++) { let m = 0, mx = -Infinity; for (let j = 0; j < 6; j++) { const t = y[j * d + i]; m += t / 6; if (t > mx) mx = t; } z[i] = m; z[d + i] = mx; }
+      const zn = new Float32Array(2 * d), h1 = new Float32Array(d);
+      this.ln(z, 0, this.P["h.0"], 2 * d, zn, 0);
+      this.lin(zn, 0, this.P["h.1"], 2 * d, d, h1, 0);
+      for (let i = 0; i < d; i++) h1[i] = gelu(h1[i]);
+      const H3 = this.P["h.3"]; let h = H3.b[0]; for (let i = 0; i < d; i++) h += H3.W[i] * h1[i];
+      return {v: g + h, g};
+    }
     // mean win chance of a team against foes (team objects)
     vs(A, foes) { let s = 0; for (const B of foes) s += this.p(A, B); return s / foes.length; }
   }
