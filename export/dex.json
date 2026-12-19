@@ -49546,7 +49546,7 @@
       "abilities": {
         "primary": "Misty Surfer",
         "secondary": "Hydration",
-        "hidden": "Marvel Scale"
+        "hidden": "Regenerator"
       },
       "base_stats": {
         "hp": 93,
@@ -49633,9 +49633,9 @@
       "weight_kg": null,
       "body_color": null,
       "abilities": {
-        "primary": null,
+        "primary": "Fog Of War",
         "secondary": null,
-        "hidden": null
+        "hidden": "Harvest"
       },
       "base_stats": {
         "hp": 90,

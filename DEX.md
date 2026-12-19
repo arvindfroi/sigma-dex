@@ -199,8 +199,8 @@ What is still missing for each one: [TODO.md](TODO.md)
 | 188 | [Razershell](data/species/razershell.yaml) | Bug / Water | Hyper Cutter, Tera Shell, Sheer Force (H) | 420 | Crabatoa (Shiny Stone) | 69% |
 | 189 | [Crabatoa](data/species/crabatoa.yaml) | Bug / Water | Good as Gold, Tera Shell, Sheer Force (H) | 520 |  | 59% |
 | 190 | [Mossodon](data/species/mossodon.yaml) | Grass / Dragon | Root Runner, Quick Feet, Regenerator (H) | 500 |  | 69% |
-| 191 | [Basilikan](data/species/basilikan.yaml) | Water / Fairy | Misty Surfer, Hydration, Marvel Scale (H) | 500 |  | 52% |
-| 192 | [Vecrot](data/species/vecrot.yaml) | Grass / Ghost |  | 515 |  | 21% |
+| 191 | [Basilikan](data/species/basilikan.yaml) | Water / Fairy | Misty Surfer, Hydration, Regenerator (H) | 500 |  | 52% |
+| 192 | [Vecrot](data/species/vecrot.yaml) | Grass / Ghost | Fog Of War, Harvest (H) | 515 |  | 24% |
 | 193 | [Beareter](data/species/beareter.yaml) | Bug / Rock | Sniper, omnitolerance, Stakeout (H) | 444 |  | 66% |
 | 194 | [Dompap](data/species/dumpap.yaml) | Normal / Flying | Feather Coat, Gluttony, Cheek Pouch (H) | 280 |  | 28% |
 | 195 | [Mantrage](data/species/kvartide.yaml) | Water / Ghost | Wandering Spirit, Water Absorb, Insomnia (H) | 489 |  | 76% |

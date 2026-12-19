@@ -82,6 +82,27 @@ moves:
 
 
     Move is in the new spinner category'
+- id: equinor
+  name: Equinor
+  type: Poison
+  category: status
+  accuracy: 100
+  pp: 10
+  target: one opponent
+  effect: 'This move has 3 versions and it changes based on the weather.
+
+
+    1. no weather condition met: summons rain or sunlight at random
+
+    2. any form of sunlight: 60 x 2 move physical move (gets the same boost fire moves do in that sunlight
+    that the condition is met in)
+
+    3. Any form of rain: 40 x 3 special move (gets the same boost fire moves do in that rain that the
+    condition is met in)
+
+
+    all are 100& accurate'
+  notes: Like weather ball i guess. I dont know what category to use since it fits all
 - id: flirt-punch
   name: Flirty Punch
   type: Fairy

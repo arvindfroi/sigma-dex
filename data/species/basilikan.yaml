@@ -19,7 +19,7 @@ body_color: blue         # red blue yellow green black brown purple gray white p
 abilities:
   primary: Misty Surfer
   secondary: Hydration   # optional
-  hidden: Marvel Scale   # optional
+  hidden: Regenerator    # optional
 
 base_stats:              # each 1-255
   hp: 93
