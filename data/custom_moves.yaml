@@ -293,6 +293,18 @@ moves:
   notes: The point is that nothing on the oppentes side can negate any damage. It can still miss if accuracy
     is lowered
   designer: Arvind
+- id: mountain-downpour
+  name: Mountain Downpour
+  type: Ground
+  category: physical
+  power: 150
+  accuracy: 100
+  pp: 5
+  target: all opponents
+  effect: 'Power increases by 1.5x if rain is active
+
+    User Must Recharge next turn'
+  designer: Emil
 - id: nose-scope
   name: Nose scope
   type: Rock

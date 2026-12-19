@@ -22959,12 +22959,12 @@
         "hidden": "Neutralizing Gas"
       },
       "base_stats": {
-        "hp": 85,
+        "hp": 95,
         "attack": 125,
         "defense": 130,
         "sp_attack": 120,
         "sp_defense": 70,
-        "speed": 50
+        "speed": 40
       },
       "ev_yield": {
         "defense": 3

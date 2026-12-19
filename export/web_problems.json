@@ -52,5 +52,11 @@
     "species": "ability:psychic-puppeteer",
     "row": "new ability psychic-puppeteer (saved by Emil Venge-Kvamme)",
     "problem": "the name 'Psychic Puppeteer' is 17 characters, the game fits at most 16 (saved anyway; the game will show a shorter name)"
+  },
+  {
+    "id": 5233,
+    "species": "move:mountain-downpour",
+    "row": "new move mountain-downpour (saved by someone)",
+    "problem": "the name 'Mountain Downpour' is 17 characters, the game fits at most 16 (saved anyway; the game will show a shorter name)"
   }
 ]
