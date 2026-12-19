@@ -90,7 +90,7 @@ What is still missing for each one: [TODO.md](TODO.md)
 | 79 | [Furamire](data/species/furamire.yaml) | Normal / Fairy | Cute Charm, Competitive, Serene Grace (H) | 480 |  | 83% |
 | 80 | [Ciggiti](data/species/ciggiti.yaml) | Ghost | Smoked Up | 310 | Chuchar (Other: level up while knowing the move cigar puff), Parahaunt (Other: level up while learning the move operatic blow) | 79% |
 | 81 | [Chuchar](data/species/chuchar.yaml) | Ghost | Smoked Up | 567 |  | 79% |
-| 82 | [Parahaunt](data/species/parahaunt.yaml) | Ghost | Smoked Up | 557 |  | 79% |
+| 82 | [Parahaunt](data/species/parahaunt.yaml) | Ghost | Smoked Up | 567 |  | 79% |
 | 83 | [Puptive](data/species/darkgonark.yaml) | Normal | Pickup, Keen Eye, Download (H) | 317 | Detepup (Lv 20) | 76% |
 | 84 | [Detepup](data/species/detecup.yaml) | Normal | Pickup, Keen Eye, Download (H) | 462 |  | 79% |
 | 85 | [Snownin](data/species/snownin.yaml) | Ice | Snow Warning, Snow Cloak, Levitate (H) | 475 |  | 79% |

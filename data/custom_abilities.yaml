@@ -81,6 +81,10 @@ abilities:
     status such as Rest. Confusion, flinching, Leech Seed, and other volatile conditions still work normally.
     Mold Breaker and similar effects bypass the protection.
   designer: Emil
+- id: diver
+  name: Diver
+  description: In rain become immune to Flying-Type moves
+  effect: In rain become immune to Flying-Type moves
 - id: drunken-rage
   name: Drunken Rage
   description: Raises Attack by two stages upon entering battle, but become confused
@@ -222,6 +226,11 @@ abilities:
   name: Misty Surfer
   description: Doubles speed in Misty Terrain
   effect: User’s speed stat is doubled if misty terrain is active
+  designer: Emil
+- id: nerd-out
+  name: Nerd out
+  description: Opponents Item and Ability is revealed
+  effect: Opponents Item and Ability is revealed
   designer: Emil
 - id: ol-no-reliable
   name: Ol' No Reliable
