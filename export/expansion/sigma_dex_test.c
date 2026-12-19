@@ -4100,8 +4100,8 @@ TEST("Sigma dex: Beareter has the data from its species file")
     EXPECT_EQ(info->baseAttack, 44);
     EXPECT_EQ(info->baseDefense, 74);
     EXPECT_EQ(info->baseSpeed, 24);
-    EXPECT_EQ(info->baseSpAttack, 124);
-    EXPECT_EQ(info->baseSpDefense, 84);
+    EXPECT_EQ(info->baseSpAttack, 134);
+    EXPECT_EQ(info->baseSpDefense, 74);
     EXPECT_EQ(info->types[0], TYPE_BUG);
     EXPECT_EQ(info->types[1], TYPE_ROCK);
     EXPECT_EQ(info->abilities[0], ABILITY_SNIPER);

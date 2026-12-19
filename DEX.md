@@ -200,7 +200,7 @@ What is still missing for each one: [TODO.md](TODO.md)
 | 189 | [Mossodon](data/species/mossodon.yaml) | Grass / Dragon | Root Runner, Quick Feet, Regenerator (H) | 500 |  | 69% |
 | 190 | [Basilikan](data/species/basilikan.yaml) | Water / Fairy | Misty Surfer, Hydration, Regenerator (H) | 500 |  | 52% |
 | 191 | [Vecrot](data/species/vecrot.yaml) | Grass / Ghost | Fog Of War, Leaf Guard, Harvest (H) | 515 |  | 24% |
-| 192 | [Beareter](data/species/beareter.yaml) | Bug / Rock | Sniper, omnitolerance, Stakeout (H) | 444 |  | 66% |
+| 192 | [Beareter](data/species/beareter.yaml) | Bug / Rock | Sniper, Omnitolerance, Stakeout (H) | 444 |  | 66% |
 | 193 | [Dompap](data/species/dumpap.yaml) | Normal / Flying | Feather Coat, Gluttony, Cheek Pouch (H) | 280 |  | 28% |
 | 194 | [dompap evo](data/species/dompap-evo.yaml) |  |  |  |  | 7% |
 | 195 | [Mantrage](data/species/kvartide.yaml) | Water / Ghost | Wandering Spirit, Water Absorb, Insomnia (H) | 489 |  | 76% |
@@ -246,8 +246,8 @@ What is still missing for each one: [TODO.md](TODO.md)
 | 235 | [Crepawmon](data/species/crepawmon.yaml) | Normal / Grass | Lightning Rod | 680 |  | 79% |
 | 236 | [Viltector](data/species/viltector.yaml) | Steel | Sap Sipper | 680 |  | 76% |
 | 237 | [Withstar](data/species/withstar.yaml) | Ground / Ghost | Channeling | 720 |  | 83% |
-| 238 | [Draugaz](data/species/draugaz.yaml) | Ice / Ghost | Cryonic Glacier | 680 |  | 69% |
-| 239 | [Quiboasis](data/species/quiboasis.yaml) | Rock / Dragon | Barren Dunes | 680 |  | 69% |
+| 238 | [Draugaz](data/species/draugaz.yaml) | Ice / Ghost | Cryonic Glacier | 690 |  | 69% |
+| 239 | [Quiboasis](data/species/quiboasis.yaml) | Rock / Dragon | Barren Dunes | 690 |  | 69% |
 | 240 | [Javeljar](data/species/javeljar.yaml) | Fire / Flying | Seraph's Blaze | 690 |  | 34% |
 | 241 | [Bergflabb](data/species/bergflabbser.yaml) | Water / Ground | Primordial Sea | 690 |  | 97% |
 | 242 | [Maagamad](data/species/maagamad.yaml) | Fighting / Poison | Climate change, Technician (H) | 690 |  | 83% |

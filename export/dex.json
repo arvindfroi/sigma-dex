@@ -49729,15 +49729,15 @@
       "body_color": "green",
       "abilities": {
         "primary": "Sniper",
-        "secondary": "omnitolerance",
+        "secondary": "Omnitolerance",
         "hidden": "Stakeout"
       },
       "base_stats": {
         "hp": 94,
         "attack": 44,
         "defense": 74,
-        "sp_attack": 124,
-        "sp_defense": 84,
+        "sp_attack": 134,
+        "sp_defense": 74,
         "speed": 24
       },
       "ev_yield": {
@@ -56862,7 +56862,7 @@
         "defense": 100,
         "sp_attack": 135,
         "sp_defense": 100,
-        "speed": 120
+        "speed": 130
       },
       "ev_yield": {
         "attack": 1,
@@ -56996,13 +56996,18 @@
           "Protect",
           "Rain Dance",
           "Frustration",
+          "Thunderbolt",
+          "Thunder",
           "Return",
           "Psychic",
           "Shadow Ball",
           "Double Team",
+          "Aerial Ace",
           "Facade",
           "Secret Power",
           "Rest",
+          "Roost",
+          "Focus Blast",
           "Endure",
           "Will-O-Wisp",
           "Shadow Claw",
@@ -57012,12 +57017,7 @@
           "Sleep Talk",
           "Swagger",
           "Substitute",
-          "Focus Blast",
-          "Fly",
-          "Roost",
-          "Aerial Ace",
-          "Thunderbolt",
-          "Thunder"
+          "Fly"
         ],
         "tutor": [
           "Ice Fang",
@@ -57118,7 +57118,7 @@
         "hidden": null
       },
       "base_stats": {
-        "hp": 90,
+        "hp": 100,
         "attack": 123,
         "defense": 141,
         "sp_attack": 115,

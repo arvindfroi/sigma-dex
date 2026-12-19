@@ -84,7 +84,7 @@ A Pokemon is exported once it has base stats, a valid type, an ability and a lev
 ## Left out of exported Pokemon
 
 - Autuman: move 'Sun kissed technique' is not in the game yet, left out
-- Beareter: ability 'omnitolerance' is not in the game yet, left out
+- Beareter: ability 'Omnitolerance' is not in the game yet, left out
 - Beareter: move 'Dust Devil' is not in the game yet, left out
 - Beareter: move 'Nose scope' is not in the game yet, left out
 - Bergflabb: move 'Mountain Downpour' is not in the game yet, left out
