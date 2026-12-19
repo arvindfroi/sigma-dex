@@ -50063,7 +50063,7 @@
         {
           "into": "dompap-evo",
           "method": "level",
-          "level": 22
+          "level": 30
         }
       ],
       "forms": [],
@@ -50116,8 +50116,8 @@
         "Normal",
         "Flying"
       ],
-      "category": null,
-      "description": null,
+      "category": "Opera Bird",
+      "description": "Dompompous is a proud Pokémon that believes its voice to be the finest in the world. It puffs out its enormous chest and sings grand operatic melodies to announce its presence. Its exceptionally thick layer of feathers keeps it warm through even the harshest winters.",
       "height_m": null,
       "weight_kg": null,
       "body_color": null,
@@ -50129,10 +50129,10 @@
       "base_stats": {
         "hp": 112,
         "attack": 60,
-        "defense": 81,
+        "defense": 80,
         "sp_attack": 90,
-        "sp_defense": 75,
-        "speed": 72
+        "sp_defense": 80,
+        "speed": 73
       },
       "ev_yield": {
         "hp": 3
