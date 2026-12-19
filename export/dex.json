@@ -50039,9 +50039,9 @@
       },
       "base_stats": {
         "hp": 70,
-        "attack": 40,
-        "defense": 55,
-        "sp_attack": 25,
+        "attack": 35,
+        "defense": 45,
+        "sp_attack": 40,
         "sp_defense": 35,
         "speed": 55
       },
@@ -50128,9 +50128,9 @@
       },
       "base_stats": {
         "hp": 112,
-        "attack": 90,
+        "attack": 60,
         "defense": 81,
-        "sp_attack": 40,
+        "sp_attack": 90,
         "sp_defense": 75,
         "speed": 72
       },
@@ -50153,8 +50153,20 @@
       "learnset": {
         "level_up": [
           {
+            "level": 0,
+            "move": "Hyper Voice"
+          },
+          {
             "level": 30,
             "move": "Bulk Up"
+          },
+          {
+            "level": 34,
+            "move": "Alluring Voice"
+          },
+          {
+            "level": 67,
+            "move": "Boomburst"
           }
         ],
         "tm_hm": [],

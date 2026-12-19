@@ -23,9 +23,9 @@ abilities:
 
 base_stats:              # each 1-255
   hp: 112
-  attack: 90
+  attack: 60
   defense: 81
-  sp_attack: 40
+  sp_attack: 90
   sp_defense: 75
   speed: 72
 
@@ -66,7 +66,10 @@ forms: []
 learnset:
   # e.g. [{level: 1, move: Tackle}, {level: 7, move: Vine Whip}]; level 0 = learned when evolving into this Pokemon
   level_up:
+    - {level: 0, move: Hyper Voice}
     - {level: 30, move: Bulk Up}
+    - {level: 34, move: Alluring Voice}
+    - {level: 67, move: Boomburst}
   tm_hm: []              # e.g. [Cut, Solar Beam] - only the game's TMs and HMs
   tutor: []              # moves a move tutor can teach it
   egg: []                # only needed for the first stage of an evolution line
