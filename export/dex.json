@@ -46681,87 +46681,6 @@
     },
     {
       "dex": 178,
-      "name": "Draugaz",
-      "credits": {
-        "designer": "Lucas",
-        "artist": "lucas"
-      },
-      "types": [
-        "Ice",
-        "Ghost"
-      ],
-      "category": null,
-      "description": "People have only seen this pokemon through a blizzard making only the eyes visible.",
-      "height_m": null,
-      "weight_kg": null,
-      "body_color": "blue",
-      "abilities": {
-        "primary": "Cryogenian Age",
-        "secondary": null,
-        "hidden": null
-      },
-      "base_stats": {
-        "hp": 95,
-        "attack": 130,
-        "defense": 100,
-        "sp_attack": 135,
-        "sp_defense": 100,
-        "speed": 120
-      },
-      "ev_yield": null,
-      "catch_rate": null,
-      "base_exp": null,
-      "growth_rate": null,
-      "base_friendship": null,
-      "gender": null,
-      "egg_groups": [],
-      "egg_cycles": null,
-      "held_items": {
-        "common": null,
-        "rare": null
-      },
-      "evolutions": [],
-      "forms": [],
-      "learnset": {
-        "level_up": [],
-        "tm_hm": [],
-        "tutor": [],
-        "egg": []
-      },
-      "encounters": [],
-      "design": {
-        "concept": null,
-        "name_origin": null,
-        "notes": null,
-        "wishes": null,
-        "claude_fill": false,
-        "filled_by_claude": [],
-        "body_shape": "a body with one pair of wings",
-        "movement": "It flies, flapping its wings.",
-        "look": "An armored raven-like storm bird with dark navy plumage, icy cyan-and-periwinkle wings, and a swirling frost-mist tail. It wears a riveted iron-and-gold Viking helmet with glowing cyan eyes, a patterned chest strap, and a spiked runic halo crackling with blue lightning."
-      },
-      "assets": {
-        "concept_art": "assets/concept-art/draugaz/8257.webp",
-        "front_sprite": null,
-        "front_anim": null,
-        "back_sprite": null,
-        "icon": null,
-        "footprint": null,
-        "shiny_palette": null,
-        "cry": null
-      },
-      "engine": {
-        "no_flip": false,
-        "elevation": 0,
-        "front_y_offset": null,
-        "back_y_offset": null,
-        "icon_palette": null,
-        "safari_flee_rate": 0
-      },
-      "id": "draugaz"
-    },
-    {
-      "dex": 179,
       "name": "Leo",
       "credits": {
         "designer": "Ludvig",
@@ -47000,7 +46919,7 @@
       "id": "leo"
     },
     {
-      "dex": 180,
+      "dex": 179,
       "name": "Leorime",
       "credits": {
         "designer": "Ludvig",
@@ -47270,7 +47189,7 @@
       "id": "leorime"
     },
     {
-      "dex": 181,
+      "dex": 180,
       "name": "Leothrax",
       "credits": {
         "designer": "Ludvig",
@@ -47524,7 +47443,7 @@
       "id": "leothrax"
     },
     {
-      "dex": 182,
+      "dex": 181,
       "name": "Ghurtling",
       "credits": {
         "designer": "Noora",
@@ -47772,7 +47691,7 @@
       "id": "ghurtling"
     },
     {
-      "dex": 183,
+      "dex": 182,
       "name": "Ghurtle",
       "credits": {
         "designer": "Noora",
@@ -48102,7 +48021,7 @@
       "id": "ghurtle"
     },
     {
-      "dex": 184,
+      "dex": 183,
       "name": "Ghortoise",
       "credits": {
         "designer": "Noora",
@@ -48426,7 +48345,7 @@
       "id": "ghortoise"
     },
     {
-      "dex": 185,
+      "dex": 184,
       "name": "Clut",
       "credits": {
         "designer": "Frøkk",
@@ -48639,7 +48558,7 @@
       "id": "clut"
     },
     {
-      "dex": 186,
+      "dex": 185,
       "name": "Frankline",
       "credits": {
         "designer": "Morten",
@@ -48830,7 +48749,7 @@
       "id": "franklin"
     },
     {
-      "dex": 187,
+      "dex": 186,
       "name": "Franklion",
       "credits": {
         "designer": "Morten",
@@ -49071,7 +48990,7 @@
       "id": "franklion"
     },
     {
-      "dex": 188,
+      "dex": 187,
       "name": "Razershell",
       "credits": {
         "designer": "Ludvig",
@@ -49291,7 +49210,7 @@
       "id": "razershell"
     },
     {
-      "dex": 189,
+      "dex": 188,
       "name": "Crabatoa",
       "credits": {
         "designer": "Emil",
@@ -49379,7 +49298,7 @@
       "id": "crabatoa"
     },
     {
-      "dex": 190,
+      "dex": 189,
       "name": "Mossodon",
       "credits": {
         "designer": "Ludvig",
@@ -49613,7 +49532,7 @@
       "id": "mossodon"
     },
     {
-      "dex": 191,
+      "dex": 190,
       "name": "Basilikan",
       "credits": {
         "designer": "Noora",
@@ -49706,7 +49625,7 @@
       "id": "basilikan"
     },
     {
-      "dex": 192,
+      "dex": 191,
       "name": "Vecrot",
       "credits": {
         "designer": "Casper",
@@ -49789,7 +49708,7 @@
       "id": "vecrot"
     },
     {
-      "dex": 193,
+      "dex": 192,
       "name": "Beareter",
       "credits": {
         "designer": "Frøkk og Arvind",
@@ -49962,7 +49881,7 @@
       "id": "beareter"
     },
     {
-      "dex": 194,
+      "dex": 193,
       "name": "Dompap",
       "credits": {
         "designer": "Ludvig",
@@ -50045,7 +49964,7 @@
       "id": "dumpap"
     },
     {
-      "dex": 195,
+      "dex": 194,
       "name": "dompap evo",
       "credits": {
         "designer": "Albert",
@@ -50123,7 +50042,7 @@
       "id": "dompap-evo"
     },
     {
-      "dex": 196,
+      "dex": 195,
       "name": "Mantrage",
       "credits": {
         "designer": "Casper",
@@ -50309,7 +50228,7 @@
       "id": "kvartide"
     },
     {
-      "dex": 197,
+      "dex": 196,
       "name": "Nova",
       "credits": {
         "designer": "Thomas",
@@ -50392,7 +50311,7 @@
       "id": "staraxe"
     },
     {
-      "dex": 198,
+      "dex": 197,
       "name": "Pyrax",
       "credits": {
         "designer": "Thomas",
@@ -50480,7 +50399,7 @@
       "id": "pyrax"
     },
     {
-      "dex": 199,
+      "dex": 198,
       "name": "Fusorax",
       "credits": {
         "designer": "Thomas",
@@ -50568,7 +50487,7 @@
       "id": "fusorax"
     },
     {
-      "dex": 215,
+      "dex": 214,
       "name": "Balleisk",
       "credits": {
         "designer": "Arvind",
@@ -50823,7 +50742,7 @@
       "id": "balleisk"
     },
     {
-      "dex": 216,
+      "dex": 215,
       "name": "Greation",
       "credits": {
         "designer": "Arvind",
@@ -51096,7 +51015,7 @@
       "id": "greation"
     },
     {
-      "dex": 217,
+      "dex": 216,
       "name": "Ultragon",
       "credits": {
         "designer": "Arvind",
@@ -51443,7 +51362,7 @@
       "id": "ultragon"
     },
     {
-      "dex": 218,
+      "dex": 217,
       "name": "Santrock",
       "credits": {
         "designer": "Casper",
@@ -51705,7 +51624,7 @@
       "id": "santrock"
     },
     {
-      "dex": 219,
+      "dex": 218,
       "name": "Cindreon",
       "credits": {
         "designer": "Casper",
@@ -51976,7 +51895,7 @@
       "id": "cindreon"
     },
     {
-      "dex": 220,
+      "dex": 219,
       "name": "Custodix",
       "credits": {
         "designer": "Casper",
@@ -52284,7 +52203,7 @@
       "id": "custodix"
     },
     {
-      "dex": 221,
+      "dex": 220,
       "name": "Primal Gem",
       "credits": {
         "designer": "Joar",
@@ -52512,7 +52431,7 @@
       "id": "primal-gem"
     },
     {
-      "dex": 222,
+      "dex": 221,
       "name": "Iron Bulb",
       "credits": {
         "designer": "Arvind",
@@ -52742,7 +52661,7 @@
       "id": "iron-wire"
     },
     {
-      "dex": 223,
+      "dex": 222,
       "name": "Wild Claws",
       "credits": {
         "designer": "Emil",
@@ -52984,7 +52903,7 @@
       "id": "wild-claws"
     },
     {
-      "dex": 224,
+      "dex": 223,
       "name": "Thooji",
       "credits": {
         "designer": "Arvind",
@@ -53211,7 +53130,7 @@
       "id": "thooji"
     },
     {
-      "dex": 225,
+      "dex": 224,
       "name": "Goatjo",
       "credits": {
         "designer": "Ruben",
@@ -53473,7 +53392,7 @@
       "id": "goatjo"
     },
     {
-      "dex": 226,
+      "dex": 225,
       "name": "Sukunomon",
       "credits": {
         "designer": "Ivar",
@@ -53723,7 +53642,7 @@
       "id": "sukunomon"
     },
     {
-      "dex": 227,
+      "dex": 226,
       "name": "Entrigon",
       "credits": {
         "designer": "Ivar",
@@ -54011,7 +53930,7 @@
       "id": "entrigon"
     },
     {
-      "dex": 228,
+      "dex": 227,
       "name": "Tsunamo",
       "credits": {
         "designer": "Ivar",
@@ -54279,7 +54198,7 @@
       "id": "tsunamo"
     },
     {
-      "dex": 229,
+      "dex": 228,
       "name": "Gravideity",
       "credits": {
         "designer": "Ruben",
@@ -54428,7 +54347,7 @@
       "id": "gravideity"
     },
     {
-      "dex": 230,
+      "dex": 229,
       "name": "Gingalaxy",
       "credits": {
         "designer": "Arvind",
@@ -54650,7 +54569,7 @@
       "id": "pegalaxy"
     },
     {
-      "dex": 231,
+      "dex": 230,
       "name": "Helldes",
       "credits": {
         "designer": "Ruben",
@@ -54884,7 +54803,7 @@
       "id": "helldes"
     },
     {
-      "dex": 232,
+      "dex": 231,
       "name": "Ledrake",
       "credits": {
         "designer": "Arvind",
@@ -55108,7 +55027,7 @@
       "id": "ledrake"
     },
     {
-      "dex": 233,
+      "dex": 232,
       "name": "Felk",
       "credits": {
         "designer": "Ruben",
@@ -55374,7 +55293,7 @@
       "id": "felk"
     },
     {
-      "dex": 234,
+      "dex": 233,
       "name": "Moosus",
       "credits": {
         "designer": "Arvind",
@@ -55640,7 +55559,7 @@
       "id": "moosus"
     },
     {
-      "dex": 235,
+      "dex": 234,
       "name": "Rockedeer",
       "credits": {
         "designer": "Ruben",
@@ -55894,7 +55813,7 @@
       "id": "rockedeer"
     },
     {
-      "dex": 236,
+      "dex": 235,
       "name": "Endermon",
       "credits": {
         "designer": "Arvind",
@@ -56151,7 +56070,7 @@
       "id": "endermon"
     },
     {
-      "dex": 237,
+      "dex": 236,
       "name": "Crepawmon",
       "credits": {
         "designer": "Arvind",
@@ -56429,7 +56348,7 @@
       "id": "crepawmon"
     },
     {
-      "dex": 238,
+      "dex": 237,
       "name": "Viltector",
       "credits": {
         "designer": "Arvind",
@@ -56652,6 +56571,87 @@
         "safari_flee_rate": 0
       },
       "id": "viltector"
+    },
+    {
+      "dex": 238,
+      "name": "Draugaz",
+      "credits": {
+        "designer": "Lucas",
+        "artist": "lucas"
+      },
+      "types": [
+        "Ice",
+        "Ghost"
+      ],
+      "category": null,
+      "description": "People have only seen this pokemon through a blizzard making only the eyes visible.",
+      "height_m": null,
+      "weight_kg": null,
+      "body_color": "blue",
+      "abilities": {
+        "primary": "Cryogenian Age",
+        "secondary": null,
+        "hidden": null
+      },
+      "base_stats": {
+        "hp": 95,
+        "attack": 130,
+        "defense": 100,
+        "sp_attack": 135,
+        "sp_defense": 100,
+        "speed": 120
+      },
+      "ev_yield": null,
+      "catch_rate": null,
+      "base_exp": null,
+      "growth_rate": null,
+      "base_friendship": null,
+      "gender": null,
+      "egg_groups": [],
+      "egg_cycles": null,
+      "held_items": {
+        "common": null,
+        "rare": null
+      },
+      "evolutions": [],
+      "forms": [],
+      "learnset": {
+        "level_up": [],
+        "tm_hm": [],
+        "tutor": [],
+        "egg": []
+      },
+      "encounters": [],
+      "design": {
+        "concept": null,
+        "name_origin": null,
+        "notes": null,
+        "wishes": null,
+        "claude_fill": false,
+        "filled_by_claude": [],
+        "body_shape": "a body with one pair of wings",
+        "movement": "It flies, flapping its wings.",
+        "look": "An armored raven-like storm bird with dark navy plumage, icy cyan-and-periwinkle wings, and a swirling frost-mist tail. It wears a riveted iron-and-gold Viking helmet with glowing cyan eyes, a patterned chest strap, and a spiked runic halo crackling with blue lightning."
+      },
+      "assets": {
+        "concept_art": "assets/concept-art/draugaz/8257.webp",
+        "front_sprite": null,
+        "front_anim": null,
+        "back_sprite": null,
+        "icon": null,
+        "footprint": null,
+        "shiny_palette": null,
+        "cry": null
+      },
+      "engine": {
+        "no_flip": false,
+        "elevation": 0,
+        "front_y_offset": null,
+        "back_y_offset": null,
+        "icon_palette": null,
+        "safari_flee_rate": 0
+      },
+      "id": "draugaz"
     },
     {
       "dex": 239,

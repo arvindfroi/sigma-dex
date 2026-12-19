@@ -22,6 +22,16 @@ abilities:
   description: Increases critical hit ratio of ball type moves
   effect: Increases critical hit ratio of ball type moves by two stages
   designer: Arvind
+- id: barren-dunes
+  name: Barren Dunes
+  effect: '1. Rock Power: Rock-type moves får 1.5x power.
+
+    2. Stone Resilience: Rock-type Pokémon får 1.5x Special Defense.
+
+    3. Geological Conversion: Ground-type moves brukt av Rock-type Pokémon blir konvertert til Rock-type
+    moves.
+
+    4. Water Suppression: Water-type moves gjør 0.5x damage.'
 - id: better-late
   name: Better Late
   description: Has gotten ready
@@ -70,6 +80,15 @@ abilities:
     field, its Attack rises by one stage. This happens once per Snowscape activation. If the snow ends
     and a new one starts, it triggers again. The boost is a normal stat stage, so Intimidate, Haze, and
     switching out remove it.
+- id: cryonic-glacier
+  name: Cryonic Glacier
+  effect: '1. Ice Power: Ice-type moves får 1.5x power.
+
+    2. Frozen Resilience: Ice-type Pokémon får 1.5x Defense.
+
+    3. Frozen Conversion: Water-type moves brukt av Ice-type Pokémon blir konvertert til Ice-type moves.
+
+    4. Fire Suppression: Fire-type moves gjør 0.5x damage.'
 - id: crystal-body
   name: Crystal Body
   description: Prevents its stats from being lowered, immune to status conditions.
