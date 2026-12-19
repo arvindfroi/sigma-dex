@@ -12,10 +12,10 @@ A Pokemon is complete when every item below is filled in. What each field means:
 | Identity | types | 238 / 238 |
 | Identity | designer credit | 237 / 238 |
 | Dex page | category | 224 / 238 |
-| Dex page | description | 224 / 238 |
+| Dex page | description | 225 / 238 |
 | Dex page | height | 233 / 238 |
 | Dex page | weight | 233 / 238 |
-| Dex page | body color | 233 / 238 |
+| Dex page | body color | 234 / 238 |
 | Stats | base stats | 237 / 238 |
 | Stats | ability | 237 / 238 |
 | Stats | EV yield | 237 / 238 |
@@ -30,7 +30,7 @@ A Pokemon is complete when every item below is filled in. What each field means:
 | Moves | TM/HM moves | 228 / 238 |
 | Location | encounters | 1 / 238 |
 | Design | concept | 226 / 238 |
-| Art | concept art | 236 / 238 |
+| Art | concept art | 237 / 238 |
 | Art | front sprite | 4 / 238 |
 | Art | front animation frame | 4 / 238 |
 | Art | back sprite | 4 / 238 |
@@ -944,15 +944,15 @@ DS sprites for Origin HeartGold (approved in the sprite studio, not counted in t
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon, shiny palette, cry
 
-### #178 [Draugaz](data/species/draugaz.yaml) - 7%
+### #178 [Draugaz](data/species/draugaz.yaml) - 17%
 
-- **Dex page:** category, description, height, weight, body color
+- **Dex page:** category, height, weight
 - **Stats:** base stats, ability, EV yield, catch rate, base exp, growth rate, base friendship
 - **Breeding:** gender, egg groups, egg cycles
 - **Moves:** level-up moves, TM/HM moves
 - **Location:** encounters
 - **Design:** concept
-- **Art:** concept art, front sprite, front animation frame, back sprite, icon, footprint, shiny palette, cry
+- **Art:** front sprite, front animation frame, back sprite, icon, footprint, shiny palette, cry
 
 ### #179 [Leo](data/species/leo.yaml) - 83%
 

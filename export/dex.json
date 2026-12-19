@@ -46691,10 +46691,10 @@
         "Ghost"
       ],
       "category": null,
-      "description": null,
+      "description": "People have only seen this pokemon through a blizzard making only the eyes visible.",
       "height_m": null,
       "weight_kg": null,
-      "body_color": null,
+      "body_color": "blue",
       "abilities": {
         "primary": null,
         "secondary": null,
@@ -46736,12 +46736,12 @@
         "wishes": null,
         "claude_fill": false,
         "filled_by_claude": [],
-        "body_shape": null,
-        "movement": null,
-        "look": null
+        "body_shape": "a body with one pair of wings",
+        "movement": "It flies, flapping its wings.",
+        "look": "An armored raven-like storm bird with dark navy plumage, icy cyan-and-periwinkle wings, and a swirling frost-mist tail. It wears a riveted iron-and-gold Viking helmet with glowing cyan eyes, a patterned chest strap, and a spiked runic halo crackling with blue lightning."
       },
       "assets": {
-        "concept_art": null,
+        "concept_art": "assets/concept-art/draugaz/8257.webp",
         "front_sprite": null,
         "front_anim": null,
         "back_sprite": null,
