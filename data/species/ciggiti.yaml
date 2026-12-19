@@ -51,10 +51,10 @@ held_items:              # items wild ones can hold (optional)
 evolutions:
   - into: chuchar
     method: other
-    note: level up while knowing the move cigar puff
+    note: "Level 30 if Special Attack > Speed"
   - into: parahaunt
     method: other
-    note: level up while learning the move operatic blow
+    note: "Level 30 if Speed > Special Attack"
 
 # --- Forms: other forms of this Pokemon (only what differs from the normal form) ---
 forms: []
