@@ -4,7 +4,7 @@
 # Earlier stages of a legendary (like Cosmog) count as part of a legendary line.
 
 legendary: [bergflabbser, maagamad, sabertann, gravriel, rockedeer, moosus, felk, tusksir, ledrake, pegalaxy, thooji, goatjo, sukunomon, draugaz, quiboasis, entrigon, tsunamo]   # thooji..sukunomon: Arvind 7 Dec 2026; draugaz..tsunamo: Arvind 19 Dec 2026
-mythical: [sandrema, zyzzfu]   # Mew and Celebi roles (Arvind 19 Dec 2026)
+mythical: [sandrema, zyzzfu]   # Celebi's role = Sandrema, Mew's role = Zyzzfu (Arvind 20 Dec 2026)
 
 # Groups that belong together (they get matching numbers).
 trios:

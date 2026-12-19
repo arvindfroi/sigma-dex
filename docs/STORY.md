@@ -318,7 +318,7 @@ Pikachu story and the wild Viridian Forest Pikachu to the Water starter.)
 | Origin Pokémon | Where it matters | Our candidate | Status |
 |---|---|---|---|
 | Meowth / Persian (52-53) | Team Rocket's **talking Meowth** (Jessie and James's trio); text 200 | — | **new**: a cat-like, mono Normal Rocket sidekick (mono Normal is a gap). Arvind 2026-11-12: Meowth is a man in a costume (Meowthscot); the rest is in the private story notes |
-| Mew (151) | Team Rocket closes Mt. Moon to catch it (early Kanto story); gift on Five Island; text 95 | Sandrema (mythic, Fairy/Ground) | partly: Sandrema could be "the Mew" or "the Celebi", not both |
+| Mew (151) | Team Rocket closes Mt. Moon to catch it (early Kanto story); gift on Five Island; text 95 | Zyzzfu (mythic, Electric/Fighting) | yes (Arvind 20 Dec 2026) |
 | Mewtwo (150) | Gift at Indigo Plateau; Giovanni's ace; text 85 | Cryoblade (Dark/Ice, 605, "Frozen Executioner") | partly: as Team Rocket's lab-made weapon. Otherwise **new**. Arvind 2026-11-12: taken by our own mon (private story notes) |
 | Slowpoke / Slowbro / Slowking (79, 80, 199) | Slowpoke Well, Team Rocket cutting tails; 21 Slowpoke figures in Azalea; text 82 | Saucerl → Abyssys / Octopearl (Psychic/Water) | partly: same types, but the designers must accept the "slow, tail gets cut" story |
 | Magikarp / Gyarados (129-130) | Red Gyarados at Lake of Rage; Lance, Clair, Cyrus; text 69 + 99 | — | **new**: a useless fish that turns fearsome (Magikarp-like is a gap) |
@@ -353,7 +353,7 @@ Pikachu story and the wild Viridian Forest Pikachu to the Water starter.)
 | Raikou / Entei / Suicune (243-245) | Burned Tower, Eusine chasing Suicune, static battles at level 90; text 89 / 201 / 190 | Rockedeer + Moosus + Felk (the deer trio) | settled: the deer trio takes the beasts (Sabertann and Gravriel moved to Ho-Oh/Lugia on 2026-11-15) |
 | Ho-Oh (250) | Bell Tower cutscene, gift at level 95, Archer's ace, **title screen**; text 205 | Sabertann | settled 2026-11-15 (Pokémon Glory's mascot). The title model is real-time 3D (see below) |
 | Lugia (249) | Whirl Islands cutscene and battle, Lawrence's ace | Gravriel | settled 2026-11-15 (Pokémon Grave's mascot) |
-| Celebi (251) | Ilex Forest shrine, gift, time-travel cutscene; text 80 | Sandrema | partly (see Mew) |
+| Celebi (251) | Ilex Forest shrine, gift, time-travel cutscene; text 80 | Sandrema (mythic, Fairy/Ground) | yes (Arvind 20 Dec 2026) |
 | Articuno / Zapdos / Moltres | Static battles, Rocket executives' aces | — | keep real for now, or a **new** bird trio later |
 | Arceus (493) | Sinjoh Ruins, Giovanni's ace; text 84 | Darkgonark ("when its song ends the universe is remade")? | keep real: the slot has 17 type forms |
 | Dialga / Palkia / Giratina | Sinjoh, Cyrus, Charon, Giovanni | — | keep real (Sinnoh guests; Giratina has forms) |
@@ -379,8 +379,7 @@ Obsidog gets that role.
 
 Mew (Team Rocket's Mt. Moon chase, Five Island gift, text 95) and Celebi (Ilex Forest, text 80)
 are the two the story leans on; Manaphy (Alto Mare, text 54) and Jirachi are smaller, Arceus has
-forms. With Sandrema taking one of Mew or Celebi, **at least one new mythical** is needed for the
-other.
+forms. Since 20 Dec 2026 Sandrema takes Celebi's role and Zyzzfu takes Mew's.
 
 ### 2. Types the trainers need
 
@@ -431,7 +430,7 @@ Each one fills a story role and, where possible, a gap from DEX_ANALYSIS.
 9. **Cave bat** (Poison/Flying or Dark/Flying): Zubat's place in every cave.
 10. **Sigmanian Eevee + nine Eeveelutions** (Arvind's idea, see above).
 11. **A Tyranitar-like pseudo-legendary** (Rock/Dark), unless Obsidog takes the role.
-12. **A second mythical** (Mew or Celebi, whichever Sandrema does not take).
+12. ~~A second mythical~~ done: Zyzzfu takes Mew's role, Sandrema Celebi's (Arvind 20 Dec 2026).
 13. ~~A cover legendary for Ho-Oh and one for Lugia~~ done: Sabertann (Glory) and Gravriel (Grave).
 14. Later: a **bird trio**, a **Rocket-made legendary** (if Cryoblade is not it).
 
