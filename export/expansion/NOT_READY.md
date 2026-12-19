@@ -82,6 +82,7 @@ A Pokemon is exported once it has base stats, a valid type, an ability and a lev
 - Autuman: move 'Sun kissed technique' is not in the game yet, left out
 - Beareter: ability 'omnitolerance' is not in the game yet, left out
 - Beareter: move 'Nose scope' is not in the game yet, left out
+- Bergflabb: move 'Mountain Downpour' is not in the game yet, left out
 - Big musi: ability 'Heckler' is not in the game yet, left out
 - Blylem: ability 'Radiation Eater' is not in the game yet, left out
 - Brawleo: move 'Southpaw' is not in the game yet, left out

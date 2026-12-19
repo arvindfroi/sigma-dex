@@ -56804,6 +56804,10 @@
             "move": "Wing Attack"
           },
           {
+            "level": 20,
+            "move": "Air Cutter"
+          },
+          {
             "level": 24,
             "move": "Sunny Day"
           },
@@ -56822,6 +56826,10 @@
           {
             "level": 48,
             "move": "Solar Beam"
+          },
+          {
+            "level": 49,
+            "move": "Lava Plume"
           },
           {
             "level": 54,
@@ -56856,8 +56864,40 @@
             "move": "Solar decree"
           }
         ],
-        "tm_hm": [],
-        "tutor": [],
+        "tm_hm": [
+          "Calm Mind",
+          "Toxic",
+          "Hidden Power",
+          "Taunt",
+          "Hyper Beam",
+          "Protect",
+          "Rain Dance",
+          "Frustration",
+          "Return",
+          "Aerial Ace",
+          "Facade",
+          "Secret Power",
+          "Rest",
+          "Attract",
+          "Thief",
+          "Endure",
+          "Will-O-Wisp",
+          "Giga Impact",
+          "Captivate",
+          "Sleep Talk",
+          "Swagger",
+          "Pluck",
+          "U-turn",
+          "Substitute",
+          "Dual Wingbeat",
+          "Fly"
+        ],
+        "tutor": [
+          "Flare Blitz",
+          "Brave Bird",
+          "Flare Blitz",
+          "Body Slam"
+        ],
         "egg": []
       },
       "encounters": [],
@@ -57008,6 +57048,10 @@
           {
             "level": 72,
             "move": "Wave Crash"
+          },
+          {
+            "level": 76,
+            "move": "Mountain Downpour"
           }
         ],
         "tm_hm": [

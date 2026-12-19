@@ -315,7 +315,7 @@ moves:
   similar_to: Explosion
   designer: Emil
 - id: operatic-blow
-  name: operatic blow
+  name: Operatic blow
   type: Ghost
   category: special
   power: 40
@@ -469,7 +469,7 @@ moves:
     If uses outside of terrain it only hit 1 opponent (like expanding force) May paralize the targets'
   effect_chance: 10
 - id: stardust-drive
-  name: stardust drive
+  name: Stardust drive
   type: Flying
   category: physical
   power: 70

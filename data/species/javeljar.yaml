@@ -73,11 +73,13 @@ learnset:
     - {level: 6, move: Quick Attack}
     - {level: 12, move: Flame Charge}
     - {level: 18, move: Wing Attack}
+    - {level: 20, move: Air Cutter}
     - {level: 24, move: Sunny Day}
     - {level: 30, move: Air Slash}
     - {level: 36, move: Flamethrower}
     - {level: 42, move: Roost}
     - {level: 48, move: Solar Beam}
+    - {level: 49, move: Lava Plume}
     - {level: 54, move: Bitter Blade}
     - {level: 60, move: Tailwind}
     - {level: 64, move: Heat Wave}
@@ -86,8 +88,13 @@ learnset:
     - {level: 84, move: Sky Attack}
     - {level: 90, move: Overheat}
     - {level: 96, move: Solar decree}
-  tm_hm: []              # e.g. [Cut, Solar Beam] - only the game's TMs and HMs
-  tutor: []              # moves a move tutor can teach it
+  # e.g. [Cut, Solar Beam] - only the game's TMs and HMs
+  tm_hm: [Calm Mind, Toxic, Hidden Power, Taunt, Hyper Beam, Protect, Rain Dance,
+          Frustration, Return, Aerial Ace, Facade, Secret Power, Rest, Attract, Thief,
+          Endure, Will-O-Wisp, Giga Impact, Captivate, Sleep Talk, Swagger, Pluck, U-turn,
+          Substitute, Dual Wingbeat, Fly]
+  # moves a move tutor can teach it
+  tutor: [Flare Blitz, Brave Bird, Flare Blitz, Body Slam]
   egg: []                # only needed for the first stage of an evolution line
 
 # --- Where it is found ---
