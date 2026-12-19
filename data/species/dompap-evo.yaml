@@ -3,10 +3,10 @@ dex: 194
 name: dompap evo
 
 credits:
-  designer: Albert       # who came up with it (Discord name)
-  artist: Albert         # who drew the concept art
+  designer: "Arvind & Emil" # who came up with it (Discord name)
+  artist: Arvind         # who drew the concept art
 
-types: []                # 1 or 2 types, e.g. [Grass, Steel]
+types: [Normal, Flying]  # 1 or 2 types, e.g. [Grass, Steel]
 
 # --- Pokedex page ---
 category:                # e.g. Seed  (shown in game as "Seed Pokemon"), max 12 characters
@@ -17,9 +17,9 @@ body_color:              # red blue yellow green black brown purple gray white p
 
 # --- Battle data ---
 abilities:
-  primary:
-  secondary:             # optional
-  hidden:                # optional
+  primary: Feather Coat
+  secondary: Gluttony    # optional
+  hidden: Cheek Pouch    # optional
 
 base_stats:              # each 1-255
   hp:

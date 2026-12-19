@@ -49930,7 +49930,13 @@
         "common": null,
         "rare": null
       },
-      "evolutions": [],
+      "evolutions": [
+        {
+          "into": "dompap-evo",
+          "method": "level",
+          "level": 22
+        }
+      ],
       "forms": [],
       "learnset": {
         "level_up": [],
@@ -49974,19 +49980,22 @@
       "dex": 194,
       "name": "dompap evo",
       "credits": {
-        "designer": "Albert",
-        "artist": "Albert"
+        "designer": "Arvind & Emil",
+        "artist": "Arvind"
       },
-      "types": [],
+      "types": [
+        "Normal",
+        "Flying"
+      ],
       "category": null,
       "description": null,
       "height_m": null,
       "weight_kg": null,
       "body_color": null,
       "abilities": {
-        "primary": null,
-        "secondary": null,
-        "hidden": null
+        "primary": "Feather Coat",
+        "secondary": "Gluttony",
+        "hidden": "Cheek Pouch"
       },
       "base_stats": {
         "hp": null,
