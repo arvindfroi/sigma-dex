@@ -2112,8 +2112,8 @@ TEST("Sigma dex: Terratyson has the data from its species file")
     EXPECT_EQ(info->baseAttack, 130);
     EXPECT_EQ(info->baseDefense, 81);
     EXPECT_EQ(info->baseSpeed, 67);
-    EXPECT_EQ(info->baseSpAttack, 50);
-    EXPECT_EQ(info->baseSpDefense, 70);
+    EXPECT_EQ(info->baseSpAttack, 67);
+    EXPECT_EQ(info->baseSpDefense, 73);
     EXPECT_EQ(info->types[0], TYPE_GROUND);
     EXPECT_EQ(info->types[1], TYPE_FIGHTING);
     EXPECT_EQ(info->abilities[0], ABILITY_IRON_FIST);

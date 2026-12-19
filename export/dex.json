@@ -27485,8 +27485,8 @@
         "hp": 110,
         "attack": 130,
         "defense": 81,
-        "sp_attack": 50,
-        "sp_defense": 70,
+        "sp_attack": 67,
+        "sp_defense": 73,
         "speed": 67
       },
       "ev_yield": {
@@ -45529,10 +45529,10 @@
         "hidden": "Skill Link"
       },
       "base_stats": {
-        "hp": 92,
+        "hp": 77,
         "attack": 110,
-        "defense": 87,
-        "sp_attack": 73,
+        "defense": 72,
+        "sp_attack": 90,
         "sp_defense": 71,
         "speed": 105
       },
@@ -45634,7 +45634,15 @@
           },
           {
             "level": 52,
-            "move": "Dobble-"
+            "move": "Double-Edge"
+          },
+          {
+            "level": 56,
+            "move": "Pyro Ball"
+          },
+          {
+            "level": 60,
+            "move": "Giga Impact"
           }
         ],
         "tm_hm": [
@@ -45706,7 +45714,15 @@
           "Power-Up Punch",
           "Endeavor",
           "Counter",
-          "Zen Headbutt"
+          "Zen Headbutt",
+          "Electro Ball",
+          "Shadow Ball",
+          "Energy Ball",
+          "Gyro Ball",
+          "Ice Ball",
+          "Mist Ball",
+          "Pyro Ball",
+          "Weather Ball"
         ],
         "egg": []
       },

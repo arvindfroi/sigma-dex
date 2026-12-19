@@ -25,10 +25,10 @@ abilities:
   hidden: Skill Link     # optional
 
 base_stats:              # each 1-255
-  hp: 92
+  hp: 77
   attack: 110
-  defense: 87
-  sp_attack: 73
+  defense: 72
+  sp_attack: 90
   sp_defense: 71
   speed: 105
 
@@ -88,7 +88,9 @@ learnset:
     - {level: 42, move: Nasty Plot}
     - {level: 46, move: Close Combat}
     - {level: 47, move: Play Rough}
-    - {level: 52, move: Dobble-}
+    - {level: 52, move: Double-Edge}
+    - {level: 56, move: Pyro Ball}
+    - {level: 60, move: Giga Impact}
   # e.g. [Cut, Solar Beam] - only the game's TMs and HMs
   tm_hm: [Focus Punch, Calm Mind, Toxic, Bulk Up, Hidden Power, Sunny Day, Taunt,
           Hyper Beam, Protect, Rain Dance, Frustration, Iron Tail, Earthquake, Return, Dig,
@@ -100,7 +102,8 @@ learnset:
           Coaching, Triple Axel, Cut, Strength, Rock Smash]
   # moves a move tutor can teach it
   tutor: [Fire Punch, Hyper Voice, Super Fang, Body Slam, Ice Punch, Thunder Punch,
-          Power-Up Punch, Endeavor, Counter, Zen Headbutt]
+          Power-Up Punch, Endeavor, Counter, Zen Headbutt, Electro Ball, Shadow Ball,
+          Energy Ball, Gyro Ball, Ice Ball, Mist Ball, Pyro Ball, Weather Ball]
   egg: []                # only needed for the first stage of an evolution line
 
 # --- Where it is found ---
