@@ -46696,17 +46696,17 @@
       "weight_kg": null,
       "body_color": "blue",
       "abilities": {
-        "primary": null,
+        "primary": "Ice Age",
         "secondary": null,
         "hidden": null
       },
       "base_stats": {
-        "hp": null,
-        "attack": null,
-        "defense": null,
-        "sp_attack": null,
-        "sp_defense": null,
-        "speed": null
+        "hp": 95,
+        "attack": 130,
+        "defense": 100,
+        "sp_attack": 135,
+        "sp_defense": 100,
+        "speed": 120
       },
       "ev_yield": null,
       "catch_rate": null,

@@ -43,7 +43,7 @@ A Pokemon is exported once it has base stats, a valid type, an ability and a lev
 - **Eivdawg** needs: an ability that exists in the game, a level-up move that exists in the game
 - **Cicadj** needs: a level-up move that exists in the game
 - **Nebur** needs: an ability that exists in the game
-- **Draugaz** needs: base stats, an ability that exists in the game, a level-up move that exists in the game
+- **Draugaz** needs: an ability that exists in the game, a level-up move that exists in the game
 - **Leo** needs: an ability that exists in the game
 - **Leorime** needs: an ability that exists in the game
 - **Leothrax** needs: an ability that exists in the game
