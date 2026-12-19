@@ -26,9 +26,9 @@ abilities:
 
 base_stats:              # each 1-255
   hp: 69
-  attack: 42
+  attack: 47
   defense: 67
-  sp_attack: 100
+  sp_attack: 95
   sp_defense: 96
   speed: 106
 
