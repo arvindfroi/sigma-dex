@@ -91,10 +91,10 @@ learnset:
   # e.g. [Cut, Solar Beam] - only the game's TMs and HMs
   tm_hm: [Water Pulse, Roar, Toxic, Hail, Hidden Power, Sunny Day, Taunt, Ice Beam,
           Blizzard, Hyper Beam, Light Screen, Protect, Rain Dance, Frustration, Iron Tail,
-          Return, Shadow Ball, Double Team, Facade, Secret Power, Rest, Attract,
-          Focus Blast, Endure, Dragon Pulse, Giga Impact, Avalanche, Dark Pulse, Sleep Talk,
-          Swagger, Substitute, Play Rough, Psychic Fangs, Liquidation, Flip Turn, Surf,
-          Whirlpool, Waterfall]
+          Return, Shadow Ball, Double Team, Flamethrower, Fire Blast, Facade, Secret Power,
+          Rest, Attract, Focus Blast, Endure, Dragon Pulse, Giga Impact, Avalanche,
+          Dark Pulse, Sleep Talk, Swagger, Substitute, Play Rough, Psychic Fangs,
+          Liquidation, Flip Turn, Surf, Whirlpool, Waterfall]
   # moves a move tutor can teach it
   tutor: [Body Slam, Draco Meteor, Dragon Dance, Heat Wave, Hyper Voice, Icicle Spear,
           Icy Wind, Outrage, Aqua Jet, Chilling Water, Water Pledge, Hydro Cannon,
