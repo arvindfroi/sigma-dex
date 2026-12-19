@@ -2471,19 +2471,19 @@
           },
           {
             "level": 54,
-            "move": "Inferno"
-          },
-          {
-            "level": 58,
             "move": "Fire Blast"
           },
           {
-            "level": 62,
+            "level": 58,
             "move": "Overheat"
           },
           {
-            "level": 66,
+            "level": 62,
             "move": "Hurricane"
+          },
+          {
+            "level": 67,
+            "move": "Blast Burn"
           }
         ],
         "tm_hm": [
@@ -8503,9 +8503,9 @@
           "height": 55,
           "weight": 45
         },
-        "body_shape": null,
-        "movement": null,
-        "look": null
+        "body_shape": "an upright body on two legs without a tail",
+        "movement": "It walks upright on two legs.",
+        "look": "A frog diver that uses water bubbles"
       },
       "assets": {
         "concept_art": "assets/concept-art/croakble/8203.jpg",

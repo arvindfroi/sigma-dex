@@ -97,10 +97,10 @@ learnset:
     - {level: 43, move: Acrobatics}
     - {level: 46, move: Fire Spin}
     - {level: 50, move: Roost}
-    - {level: 54, move: Inferno}
-    - {level: 58, move: Fire Blast}
-    - {level: 62, move: Overheat}
-    - {level: 66, move: Hurricane}
+    - {level: 54, move: Fire Blast}
+    - {level: 58, move: Overheat}
+    - {level: 62, move: Hurricane}
+    - {level: 67, move: Blast Burn}
   # e.g. [Cut, Solar Beam] - only the game's TMs and HMs
   tm_hm: [Dragon Claw, Roar, Toxic, Hidden Power, Sunny Day, Taunt, Hyper Beam, Protect,
           Rain Dance, Frustration, Solar Beam, Iron Tail, Return, Shadow Ball, Double Team,
