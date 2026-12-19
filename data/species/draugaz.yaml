@@ -9,7 +9,7 @@ credits:
 types: [Ice, Ghost]      # 1 or 2 types, e.g. [Grass, Steel]
 
 # --- Pokedex page ---
-category:                # e.g. Seed  (shown in game as "Seed Pokemon"), max 12 characters
+category: Frost Raven    # e.g. Seed  (shown in game as "Seed Pokemon"), max 12 characters
 description: People have only seen this pokemon through a blizzard making only the eyes visible.
 height_m: 1.8            # e.g. 0.7
 weight_kg: 116.4         # e.g. 6.9
@@ -114,13 +114,14 @@ design:
   # fields Claude filled in (people can change them)
   filled_by_claude: [height, weight, EV yield, catch rate, base exp, growth rate,
                      base friendship, gender, egg groups, egg cycles, level-up moves,
-                     "TM/HM moves", tutor moves]
+                     "TM/HM moves", tutor moves, category]
   claude_sure:             # how sure Claude is about each field it filled in, 0-100 (docs/DEX_DATA.md#letting-claude-fill-in-a-pokemon)
     gender: 75
     height: 45
     weight: 35
     EV yield: 85
     base exp: 85
+    category: 60
     catch rate: 90
     egg cycles: 90
     egg groups: 90

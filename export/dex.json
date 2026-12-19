@@ -56846,7 +56846,7 @@
         "Ice",
         "Ghost"
       ],
-      "category": null,
+      "category": "Frost Raven",
       "description": "People have only seen this pokemon through a blizzard making only the eyes visible.",
       "height_m": 1.8,
       "weight_kg": 116.4,
@@ -57052,7 +57052,8 @@
           "egg cycles",
           "level-up moves",
           "TM/HM moves",
-          "tutor moves"
+          "tutor moves",
+          "category"
         ],
         "claude_sure": {
           "gender": 75,
@@ -57060,6 +57061,7 @@
           "weight": 35,
           "EV yield": 85,
           "base exp": 85,
+          "category": 60,
           "catch rate": 90,
           "egg cycles": 90,
           "egg groups": 90,
@@ -57104,8 +57106,8 @@
         "Rock",
         "Dragon"
       ],
-      "category": null,
-      "description": null,
+      "category": "Oasis",
+      "description": "Sandstorms follow it across the desert.\nWhere it finally rests, an oasis springs\nup, and the dunes stop moving.\n",
       "height_m": 2.2,
       "weight_kg": 131.2,
       "body_color": "pink",
@@ -57324,27 +57326,35 @@
           "egg cycles",
           "level-up moves",
           "TM/HM moves",
-          "tutor moves"
+          "tutor moves",
+          "movement",
+          "look",
+          "category",
+          "description"
         ],
         "claude_sure": {
+          "look": 80,
           "gender": 75,
           "height": 35,
           "weight": 35,
           "EV yield": 85,
           "base exp": 85,
+          "category": 60,
+          "movement": 70,
           "body color": 60,
           "catch rate": 90,
           "egg cycles": 90,
           "egg groups": 90,
           "TM/HM moves": 62,
+          "description": 60,
           "growth rate": 90,
           "tutor moves": 55,
           "level-up moves": 60,
           "base friendship": 56
         },
         "body_shape": "an upright body on two legs with a tail",
-        "movement": null,
-        "look": null
+        "movement": "It walks upright on two legs.",
+        "look": "It is a big hunched desert beast with shaggy pale peach fur that hangs down its sides in long strands, streaked with teal and blue drip-like marks. Its head sits low on its chest: an orange hooked bird beak, open wide, round red eyes, and a spiky teal-and-blue crest around its face with a magenta patch on top. Its two long front arms are magenta sandworm-like limbs lined inside with rows of white teeth, ending in orange three-toed talons. It stands on two short blue-purple legs with orange talons, and a long magenta tail with a row of white teeth arches up over its back and curls above its head."
       },
       "assets": {
         "concept_art": "assets/concept-art/quiboasis/8258.webp",

@@ -11,8 +11,8 @@ A Pokemon is complete when every item below is filled in. What each field means:
 |------|------|----------:|
 | Identity | types | 239 / 240 |
 | Identity | designer credit | 239 / 240 |
-| Dex page | category | 224 / 240 |
-| Dex page | description | 225 / 240 |
+| Dex page | category | 226 / 240 |
+| Dex page | description | 226 / 240 |
 | Dex page | height | 235 / 240 |
 | Dex page | weight | 235 / 240 |
 | Dex page | body color | 235 / 240 |
@@ -1218,16 +1218,14 @@ DS sprites for Origin HeartGold (approved in the sprite studio, not counted in t
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #238 [Draugaz](data/species/draugaz.yaml) - 66%
+### #238 [Draugaz](data/species/draugaz.yaml) - 69%
 
-- **Dex page:** category
 - **Location:** encounters
 - **Design:** concept
 - **Art:** front sprite, front animation frame, back sprite, icon, footprint, shiny palette, cry
 
-### #239 [Quiboasis](data/species/quiboasis.yaml) - 62%
+### #239 [Quiboasis](data/species/quiboasis.yaml) - 69%
 
-- **Dex page:** category, description
 - **Location:** encounters
 - **Design:** concept
 - **Art:** front sprite, front animation frame, back sprite, icon, footprint, shiny palette, cry
