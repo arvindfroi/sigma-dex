@@ -26,7 +26,7 @@ A Pokemon is complete when every item below is filled in. What each field means:
 | Breeding | gender | 231 / 240 |
 | Breeding | egg groups | 231 / 240 |
 | Breeding | egg cycles | 231 / 240 |
-| Moves | level-up moves | 232 / 240 |
+| Moves | level-up moves | 233 / 240 |
 | Moves | TM/HM moves | 230 / 240 |
 | Location | encounters | 1 / 240 |
 | Design | concept | 226 / 240 |
@@ -1048,12 +1048,12 @@ DS sprites for Origin HeartGold (approved in the sprite studio, not counted in t
 - **Design:** concept
 - **Art:** front sprite, front animation frame, back sprite, icon, footprint
 
-### #194 [Dompompous](data/species/dompap-evo.yaml) - 24%
+### #194 [Dompompous](data/species/dompap-evo.yaml) - 28%
 
 - **Dex page:** category, description, height, weight, body color
 - **Stats:** catch rate, base exp, growth rate, base friendship
 - **Breeding:** gender, egg groups, egg cycles
-- **Moves:** level-up moves, TM/HM moves
+- **Moves:** TM/HM moves
 - **Location:** encounters
 - **Design:** concept
 - **Art:** front sprite, front animation frame, back sprite, icon, footprint, shiny palette

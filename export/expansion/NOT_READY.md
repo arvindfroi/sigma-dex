@@ -54,7 +54,7 @@ A Pokemon is exported once it has base stats, a valid type, an ability and a lev
 - **Basilikan** needs: an ability that exists in the game
 - **Vecrot** needs: an ability that exists in the game, a level-up move that exists in the game
 - **Dompap** needs: an ability that exists in the game, a level-up move that exists in the game
-- **Dompompous** needs: an ability that exists in the game, a level-up move that exists in the game
+- **Dompompous** needs: an ability that exists in the game
 - **Nova** needs: a level-up move that exists in the game
 - **Pyrax** needs: a level-up move that exists in the game
 - **Fusorax** needs: a level-up move that exists in the game

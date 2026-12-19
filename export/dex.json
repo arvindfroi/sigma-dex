@@ -50151,7 +50151,12 @@
       "evolutions": [],
       "forms": [],
       "learnset": {
-        "level_up": [],
+        "level_up": [
+          {
+            "level": 30,
+            "move": "Bulk Up"
+          }
+        ],
         "tm_hm": [],
         "tutor": [],
         "egg": []
