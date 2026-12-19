@@ -50138,7 +50138,7 @@
       "body_color": "red",
       "abilities": {
         "primary": "Filter",
-        "secondary": null,
+        "secondary": "Turboblaze",
         "hidden": null
       },
       "base_stats": {
