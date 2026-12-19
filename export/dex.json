@@ -3307,6 +3307,10 @@
           {
             "level": 54,
             "move": "Double-Edge"
+          },
+          {
+            "level": 58,
+            "move": "Sky Attack"
           }
         ],
         "tm_hm": [
