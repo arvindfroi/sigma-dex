@@ -9,47 +9,47 @@ A Pokemon is complete when every item below is filled in. What each field means:
 
 | Area | Item | Filled in |
 |------|------|----------:|
-| Identity | types | 238 / 238 |
-| Identity | designer credit | 237 / 238 |
-| Dex page | category | 224 / 238 |
-| Dex page | description | 225 / 238 |
-| Dex page | height | 233 / 238 |
-| Dex page | weight | 233 / 238 |
-| Dex page | body color | 234 / 238 |
-| Stats | base stats | 238 / 238 |
-| Stats | ability | 238 / 238 |
-| Stats | EV yield | 237 / 238 |
-| Stats | catch rate | 230 / 238 |
-| Stats | base exp | 229 / 238 |
-| Stats | growth rate | 229 / 238 |
-| Stats | base friendship | 229 / 238 |
-| Breeding | gender | 229 / 238 |
-| Breeding | egg groups | 229 / 238 |
-| Breeding | egg cycles | 229 / 238 |
-| Moves | level-up moves | 230 / 238 |
-| Moves | TM/HM moves | 228 / 238 |
-| Location | encounters | 1 / 238 |
-| Design | concept | 226 / 238 |
-| Art | concept art | 237 / 238 |
-| Art | front sprite | 4 / 238 |
-| Art | front animation frame | 4 / 238 |
-| Art | back sprite | 4 / 238 |
-| Art | icon | 4 / 238 |
-| Art | footprint | 221 / 238 |
-| Art | shiny palette | 161 / 238 |
-| Art | cry | 187 / 238 |
+| Identity | types | 238 / 239 |
+| Identity | designer credit | 238 / 239 |
+| Dex page | category | 224 / 239 |
+| Dex page | description | 225 / 239 |
+| Dex page | height | 233 / 239 |
+| Dex page | weight | 233 / 239 |
+| Dex page | body color | 234 / 239 |
+| Stats | base stats | 238 / 239 |
+| Stats | ability | 238 / 239 |
+| Stats | EV yield | 237 / 239 |
+| Stats | catch rate | 230 / 239 |
+| Stats | base exp | 229 / 239 |
+| Stats | growth rate | 229 / 239 |
+| Stats | base friendship | 229 / 239 |
+| Breeding | gender | 229 / 239 |
+| Breeding | egg groups | 229 / 239 |
+| Breeding | egg cycles | 229 / 239 |
+| Moves | level-up moves | 230 / 239 |
+| Moves | TM/HM moves | 228 / 239 |
+| Location | encounters | 1 / 239 |
+| Design | concept | 226 / 239 |
+| Art | concept art | 237 / 239 |
+| Art | front sprite | 4 / 239 |
+| Art | front animation frame | 4 / 239 |
+| Art | back sprite | 4 / 239 |
+| Art | icon | 4 / 239 |
+| Art | footprint | 221 / 239 |
+| Art | shiny palette | 161 / 239 |
+| Art | cry | 187 / 239 |
 
 DS sprites for Origin HeartGold (approved in the sprite studio, not counted in the percentages):
 
 | Item | Approved |
 |------|---------:|
-| DS front sprite 80x80 | 235 / 238 |
-| DS back sprite 80x80 | 235 / 238 |
-| DS icon 32x32 | 235 / 238 |
+| DS front sprite 80x80 | 235 / 239 |
+| DS back sprite 80x80 | 235 / 239 |
+| DS icon 32x32 | 235 / 239 |
 
-## Open dex slots (16)
+## Open dex slots (15)
 
-#199, #200, #201, #202, #203, #204, #205, #206, #207, #208, #209, #210, #211, #212, #213, #214
+#200, #201, #202, #203, #204, #205, #206, #207, #208, #209, #210, #211, #212, #213, #214
 
 ## Missing per Pokemon
 
@@ -1058,12 +1058,23 @@ DS sprites for Origin HeartGold (approved in the sprite studio, not counted in t
 - **Design:** concept
 - **Art:** front sprite, front animation frame, back sprite, icon, footprint
 
-### #195 [Mantrage](data/species/kvartide.yaml) - 76%
+### #195 [dompap evo](data/species/dompap-evo.yaml) - 3%
+
+- **Identity:** types
+- **Dex page:** category, description, height, weight, body color
+- **Stats:** base stats, ability, EV yield, catch rate, base exp, growth rate, base friendship
+- **Breeding:** gender, egg groups, egg cycles
+- **Moves:** level-up moves, TM/HM moves
+- **Location:** encounters
+- **Design:** concept
+- **Art:** concept art, front sprite, front animation frame, back sprite, icon, footprint, shiny palette, cry
+
+### #196 [Mantrage](data/species/kvartide.yaml) - 76%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon, footprint, cry
 
-### #196 [Nova](data/species/staraxe.yaml) - 34%
+### #197 [Nova](data/species/staraxe.yaml) - 34%
 
 - **Dex page:** category, description
 - **Stats:** catch rate, base exp, growth rate, base friendship
@@ -1072,7 +1083,7 @@ DS sprites for Origin HeartGold (approved in the sprite studio, not counted in t
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon, footprint, shiny palette, cry
 
-### #197 [Pyrax](data/species/pyrax.yaml) - 34%
+### #198 [Pyrax](data/species/pyrax.yaml) - 34%
 
 - **Dex page:** category, description
 - **Stats:** catch rate, base exp, growth rate, base friendship
@@ -1081,7 +1092,7 @@ DS sprites for Origin HeartGold (approved in the sprite studio, not counted in t
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon, footprint, shiny palette, cry
 
-### #198 [Fusorax](data/species/fusorax.yaml) - 34%
+### #199 [Fusorax](data/species/fusorax.yaml) - 34%
 
 - **Dex page:** category, description
 - **Stats:** catch rate, base exp, growth rate, base friendship
