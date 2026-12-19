@@ -270,8 +270,8 @@ abilities:
   designer: Emil
 - id: nerd-out
   name: Nerd out
-  description: Opponents Item and Ability is revealed
-  effect: Opponents Item and Ability is revealed
+  description: Reveal opponents Item and Ability
+  effect: On switch in reveal opponents Item and Ability
   designer: Emil
 - id: ol-no-reliable
   name: Ol' No Reliable
