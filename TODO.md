@@ -36,7 +36,7 @@ A Pokemon is complete when every item below is filled in. What each field means:
 | Art | back sprite | 4 / 240 |
 | Art | icon | 4 / 240 |
 | Art | footprint | 221 / 240 |
-| Art | shiny palette | 161 / 240 |
+| Art | shiny palette | 162 / 240 |
 | Art | cry | 188 / 240 |
 
 DS sprites for Origin HeartGold (approved in the sprite studio, not counted in the percentages):
@@ -45,7 +45,7 @@ DS sprites for Origin HeartGold (approved in the sprite studio, not counted in t
 |------|---------:|
 | DS front sprite 80x80 | 238 / 240 |
 | DS back sprite 80x80 | 238 / 240 |
-| DS icon 32x32 | 237 / 240 |
+| DS icon 32x32 | 238 / 240 |
 
 ## Open dex slots (14)
 
@@ -1048,7 +1048,7 @@ DS sprites for Origin HeartGold (approved in the sprite studio, not counted in t
 - **Design:** concept
 - **Art:** front sprite, front animation frame, back sprite, icon, footprint
 
-### #194 [Dompompous](data/species/dompap-evo.yaml) - 34%
+### #194 [Dompompous](data/species/dompap-evo.yaml) - 38%
 
 - **Dex page:** height, weight, body color
 - **Stats:** catch rate, base exp, growth rate, base friendship
@@ -1056,7 +1056,7 @@ DS sprites for Origin HeartGold (approved in the sprite studio, not counted in t
 - **Moves:** TM/HM moves
 - **Location:** encounters
 - **Design:** concept
-- **Art:** front sprite, front animation frame, back sprite, icon, footprint, shiny palette
+- **Art:** front sprite, front animation frame, back sprite, icon, footprint
 
 ### #195 [Mantrage](data/species/kvartide.yaml) - 76%
 

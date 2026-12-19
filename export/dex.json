@@ -50183,7 +50183,7 @@
         "filled_by_claude": [],
         "body_shape": null,
         "movement": null,
-        "look": "orange fethers on chest grey fethers on its back"
+        "look": "spreads wings"
       },
       "assets": {
         "concept_art": "assets/concept-art/dompap-evo/8278.png",
@@ -50192,7 +50192,7 @@
         "back_sprite": null,
         "icon": null,
         "footprint": null,
-        "shiny_palette": null,
+        "shiny_palette": "assets/shiny/dompap-evo.json",
         "cry": "assets/cries/dompap-evo.json"
       },
       "engine": {
