@@ -49699,12 +49699,15 @@
         "speed": 3
       },
       "catch_rate": 130,
-      "base_exp": null,
-      "growth_rate": null,
-      "base_friendship": null,
-      "gender": null,
-      "egg_groups": [],
-      "egg_cycles": null,
+      "base_exp": 175,
+      "growth_rate": "medium_fast",
+      "base_friendship": 60,
+      "gender": 50,
+      "egg_groups": [
+        "fairy",
+        "water_1"
+      ],
+      "egg_cycles": 20,
       "held_items": {
         "common": null,
         "rare": null
@@ -49733,7 +49736,16 @@
         "notes": null,
         "wishes": "A quick Pokemon who walks on two legs.",
         "claude_fill": true,
-        "filled_by_claude": [],
+        "filled_by_claude": [
+          "base exp",
+          "growth rate",
+          "egg cycles"
+        ],
+        "claude_sure": {
+          "base exp": 85,
+          "egg cycles": 65,
+          "growth rate": 50
+        },
         "body_shape": "an upright body on two legs with a tail",
         "movement": "It walks upright on two legs.",
         "look": "color is turquoise. With a long, spiked tail, and spikes from up its back to its head. It has shorter arms and long legs to carry itself on two legs."

@@ -20,12 +20,12 @@ A Pokemon is complete when every item below is filled in. What each field means:
 | Stats | ability | 240 / 240 |
 | Stats | EV yield | 240 / 240 |
 | Stats | catch rate | 232 / 240 |
-| Stats | base exp | 231 / 240 |
-| Stats | growth rate | 231 / 240 |
-| Stats | base friendship | 231 / 240 |
-| Breeding | gender | 231 / 240 |
-| Breeding | egg groups | 231 / 240 |
-| Breeding | egg cycles | 231 / 240 |
+| Stats | base exp | 232 / 240 |
+| Stats | growth rate | 232 / 240 |
+| Stats | base friendship | 232 / 240 |
+| Breeding | gender | 232 / 240 |
+| Breeding | egg groups | 232 / 240 |
+| Breeding | egg cycles | 232 / 240 |
 | Moves | level-up moves | 233 / 240 |
 | Moves | TM/HM moves | 230 / 240 |
 | Location | encounters | 1 / 240 |
@@ -1013,11 +1013,9 @@ DS sprites for Origin HeartGold (approved in the sprite studio, not counted in t
 - **Design:** concept
 - **Art:** front sprite, front animation frame, back sprite, icon, footprint
 
-### #190 [Basilikan](data/species/basilikan.yaml) - 52%
+### #190 [Basilikan](data/species/basilikan.yaml) - 72%
 
 - **Dex page:** category
-- **Stats:** base exp, growth rate, base friendship
-- **Breeding:** gender, egg groups, egg cycles
 - **Moves:** TM/HM moves
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon, footprint
