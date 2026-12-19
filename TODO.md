@@ -16,9 +16,9 @@ A Pokemon is complete when every item below is filled in. What each field means:
 | Dex page | height | 233 / 237 |
 | Dex page | weight | 233 / 237 |
 | Dex page | body color | 233 / 237 |
-| Stats | base stats | 236 / 237 |
+| Stats | base stats | 237 / 237 |
 | Stats | ability | 236 / 237 |
-| Stats | EV yield | 236 / 237 |
+| Stats | EV yield | 237 / 237 |
 | Stats | catch rate | 230 / 237 |
 | Stats | base exp | 229 / 237 |
 | Stats | growth rate | 229 / 237 |
@@ -26,7 +26,7 @@ A Pokemon is complete when every item below is filled in. What each field means:
 | Breeding | gender | 229 / 237 |
 | Breeding | egg groups | 229 / 237 |
 | Breeding | egg cycles | 229 / 237 |
-| Moves | level-up moves | 229 / 237 |
+| Moves | level-up moves | 230 / 237 |
 | Moves | TM/HM moves | 228 / 237 |
 | Location | encounters | 1 / 237 |
 | Design | concept | 226 / 237 |
@@ -1013,12 +1013,12 @@ DS sprites for Origin HeartGold (approved in the sprite studio, not counted in t
 - **Design:** concept
 - **Art:** front sprite, front animation frame, back sprite, icon, footprint
 
-### #191 [Basilikan](data/species/basilikan.yaml) - 48%
+### #191 [Basilikan](data/species/basilikan.yaml) - 52%
 
 - **Dex page:** category
 - **Stats:** base exp, growth rate, base friendship
 - **Breeding:** gender, egg groups, egg cycles
-- **Moves:** level-up moves, TM/HM moves
+- **Moves:** TM/HM moves
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon, footprint
 
@@ -1038,10 +1038,10 @@ DS sprites for Origin HeartGold (approved in the sprite studio, not counted in t
 - **Design:** concept
 - **Art:** front sprite, front animation frame, back sprite, icon, footprint, cry
 
-### #194 [Dompap](data/species/dumpap.yaml) - 21%
+### #194 [Dompap](data/species/dumpap.yaml) - 28%
 
 - **Dex page:** category, description, height, weight, body color
-- **Stats:** base stats, EV yield, catch rate, base exp, growth rate, base friendship
+- **Stats:** catch rate, base exp, growth rate, base friendship
 - **Breeding:** gender, egg groups, egg cycles
 - **Moves:** level-up moves, TM/HM moves
 - **Location:** encounters

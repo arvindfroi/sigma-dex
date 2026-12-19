@@ -49573,7 +49573,12 @@
       "evolutions": [],
       "forms": [],
       "learnset": {
-        "level_up": [],
+        "level_up": [
+          {
+            "level": 42,
+            "move": "Shed Tail"
+          }
+        ],
         "tm_hm": [],
         "tutor": [],
         "egg": []
@@ -49885,18 +49890,20 @@
       "body_color": null,
       "abilities": {
         "primary": "Feather Coat",
-        "secondary": null,
-        "hidden": null
+        "secondary": "Gluttony",
+        "hidden": "Cheek Pouch"
       },
       "base_stats": {
-        "hp": null,
-        "attack": null,
-        "defense": null,
-        "sp_attack": null,
-        "sp_defense": null,
-        "speed": null
+        "hp": 65,
+        "attack": 30,
+        "defense": 35,
+        "sp_attack": 40,
+        "sp_defense": 55,
+        "speed": 55
       },
-      "ev_yield": null,
+      "ev_yield": {
+        "hp": 1
+      },
       "catch_rate": null,
       "base_exp": null,
       "growth_rate": null,
@@ -57195,7 +57202,7 @@
       "abilities": {
         "primary": "Climate change",
         "secondary": null,
-        "hidden": null
+        "hidden": "Technician"
       },
       "base_stats": {
         "hp": 120,
@@ -57206,7 +57213,9 @@
         "speed": 100
       },
       "ev_yield": {
-        "attack": 3
+        "hp": 1,
+        "attack": 1,
+        "sp_defense": 1
       },
       "catch_rate": 3,
       "base_exp": 306,
@@ -57240,6 +57249,10 @@
           {
             "level": 1,
             "move": "Whirlwind"
+          },
+          {
+            "level": 1,
+            "move": "Oily Arsenal"
           },
           {
             "level": 10,
@@ -57286,16 +57299,16 @@
             "move": "Fly"
           },
           {
+            "level": 66,
+            "move": "Gunk Shot"
+          },
+          {
             "level": 72,
             "move": "Brave Bird"
           },
           {
             "level": 75,
             "move": "Poison Jab"
-          },
-          {
-            "level": 99,
-            "move": "Gunk Shot"
           }
         ],
         "tm_hm": [
@@ -57360,7 +57373,6 @@
           "TM/HM moves",
           "tutor moves",
           "body color",
-          "EV yield",
           "catch rate",
           "base exp",
           "growth rate",
@@ -57378,7 +57390,6 @@
           "TM/HM moves": 70,
           "tutor moves": 60,
           "body color": 80,
-          "EV yield": 85,
           "catch rate": 90,
           "base exp": 85,
           "growth rate": 90,
