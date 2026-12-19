@@ -50166,7 +50166,7 @@
         "filled_by_claude": [],
         "body_shape": null,
         "movement": null,
-        "look": null
+        "look": "big bird flying"
       },
       "assets": {
         "concept_art": "assets/concept-art/dompap-evo/8278.png",
@@ -50176,7 +50176,7 @@
         "icon": null,
         "footprint": null,
         "shiny_palette": null,
-        "cry": null
+        "cry": "assets/cries/dompap-evo.json"
       },
       "engine": {
         "no_flip": false,

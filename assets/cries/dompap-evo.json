@@ -1,0 +1,35 @@
+{
+ "v": 1,
+ "seed": 99787458,
+ "layers": [
+  {
+   "dex": 441,
+   "semi": 0.91,
+   "gain": 1.0,
+   "at": 0.0,
+   "rev": false
+  },
+  {
+   "dex": 17,
+   "semi": 1.54,
+   "gain": 0.33,
+   "at": 0.12,
+   "rev": false
+  }
+ ],
+ "stretch": 0.87,
+ "sweep": -0.3,
+ "tone": 0.01,
+ "drive": 0.0,
+ "len": 1.6,
+ "vib": null,
+ "ring": null,
+ "echo": null,
+ "reasons": [
+  "Keeps the sound of Dompap's cry, 3 steps lower, because it is one stage further",
+  "Its pitch falls a little more",
+  "Changed by hand: pitch -3"
+ ],
+ "by": "Ludvig",
+ "at": "2026-12-19T22:08:25.030Z"
+}
