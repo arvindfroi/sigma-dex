@@ -47704,7 +47704,7 @@
       "body_color": "purple",
       "abilities": {
         "primary": "Anger Shell",
-        "secondary": null,
+        "secondary": "Hydration",
         "hidden": "Dry Skin"
       },
       "base_stats": {
@@ -48034,7 +48034,7 @@
       "body_color": "purple",
       "abilities": {
         "primary": "Anger Shell",
-        "secondary": null,
+        "secondary": "Overcoat",
         "hidden": "Sand Rush"
       },
       "base_stats": {
@@ -49543,8 +49543,8 @@
       "weight_kg": 40,
       "body_color": "blue",
       "abilities": {
-        "primary": null,
-        "secondary": null,
+        "primary": "Marvel Scale",
+        "secondary": "Hydration",
         "hidden": null
       },
       "base_stats": {

@@ -21,7 +21,7 @@ body_color: purple       # red blue yellow green black brown purple gray white p
 # --- Battle data ---
 abilities:
   primary: Anger Shell
-  secondary:             # optional
+  secondary: Hydration   # optional
   hidden: Dry Skin       # optional
 
 base_stats:              # each 1-255

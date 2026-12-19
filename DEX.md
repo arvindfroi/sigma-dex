@@ -191,15 +191,15 @@ What is still missing for each one: [TODO.md](TODO.md)
 | 180 | [Leorime](data/species/leorime.yaml) | Ice / Water | Arctic Swimmer, Oblivious, Thick Fat (H) | 450 | Leothrax (Lv 42) | 83% |
 | 181 | [Leothrax](data/species/leothrax.yaml) | Ice / Dragon | Arctic Swimmer, Marvel Scale, Thick Fat (H) | 530 |  | 83% |
 | 182 | [Ghurtling](data/species/ghurtling.yaml) | Normal / Poison | Egg Armor, Run Away (H) | 240 | Ghurtle (Lv 25), Ghortoise (Lv 25) | 83% |
-| 183 | [Ghurtle](data/species/ghurtle.yaml) | Poison / Ghost | Anger Shell, Dry Skin (H) | 480 |  | 83% |
-| 184 | [Ghortoise](data/species/ghortoise.yaml) | Ghost / Poison | Anger Shell, Sand Rush (H) | 480 |  | 83% |
+| 183 | [Ghurtle](data/species/ghurtle.yaml) | Poison / Ghost | Anger Shell, Hydration, Dry Skin (H) | 480 |  | 83% |
+| 184 | [Ghortoise](data/species/ghortoise.yaml) | Ghost / Poison | Anger Shell, Overcoat, Sand Rush (H) | 480 |  | 83% |
 | 185 | [Clut](data/species/clut.yaml) | Ground / Poison | Super Simple | 220 |  | 79% |
 | 186 | [Frankline](data/species/franklin.yaml) | Steel / Fairy | Cute Charm, Unburden, Hustle (H) | 327 | Franklion (Lv 28) | 72% |
 | 187 | [Franklion](data/species/franklion.yaml) | Steel / Fairy | Cute Charm, Unburden, Maneo el maneo (H) | 485 |  | 72% |
 | 188 | [Razershell](data/species/razershell.yaml) | Bug / Water | Hyper Cutter, Tera Shell, Sheer Force (H) | 420 | Crabatoa (Shiny Stone) | 69% |
 | 189 | [Crabatoa](data/species/crabatoa.yaml) | Bug / Water | Good as Gold, Tera Shell, Sheer Force (H) | 520 |  | 59% |
 | 190 | [Mossodon](data/species/mossodon.yaml) | Grass / Dragon | Root Runner, Quick Feet, Regenerator (H) | 500 |  | 69% |
-| 191 | [Basilikan](data/species/basilikan.yaml) | Water |  |  |  | 38% |
+| 191 | [Basilikan](data/species/basilikan.yaml) | Water | Marvel Scale, Hydration |  |  | 41% |
 | 192 | [Vecrot](data/species/vecrot.yaml) | Grass / Ghost |  | 515 |  | 21% |
 | 193 | [Beareter](data/species/beareter.yaml) | Bug / Rock | Sniper, omnitolerance, Stakeout (H) | 444 |  | 66% |
 | 194 | [Dompap](data/species/dumpap.yaml) | Normal / Flying | Feather Coat |  |  | 21% |
