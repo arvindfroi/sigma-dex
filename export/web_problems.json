@@ -26,7 +26,7 @@
   {
     "id": 3060,
     "species": "move:inverted-bite-of-heaven",
-    "row": "new move inverted-bite-of-heaven (saved by Emil Venge-Kvamme)",
+    "row": "new move inverted-bite-of-heaven (saved by Emil)",
     "problem": "the name 'Inverted Bite of Heaven' is 23 characters, the game fits at most 16 (saved anyway; the game will show a shorter name)"
   },
   {
@@ -44,13 +44,13 @@
   {
     "id": 4568,
     "species": "move:emerging-uppercut",
-    "row": "new move emerging-uppercut (saved by Emil Venge-Kvamme)",
+    "row": "new move emerging-uppercut (saved by Emil)",
     "problem": "the name 'Emerging Uppercut' is 17 characters, the game fits at most 16 (saved anyway; the game will show a shorter name)"
   },
   {
     "id": 4586,
     "species": "ability:psychic-puppeteer",
-    "row": "new ability psychic-puppeteer (saved by Emil Venge-Kvamme)",
+    "row": "new ability psychic-puppeteer (saved by Emil)",
     "problem": "the name 'Psychic Puppeteer' is 17 characters, the game fits at most 16 (saved anyway; the game will show a shorter name)"
   },
   {

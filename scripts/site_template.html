@@ -1627,7 +1627,9 @@ function blurPic(src) {
   const f = picFolder(src);
   return !!f && personFolder(f) && !NOSPOIL.shown.has(f) && !ownFolder(f);
 }
-const me = () => document.getElementById("me").value.trim();   // optional: saving never needs a name (Arvind, 15 Nov 2026); only claiming a trainer asks for one
+// "Emil Something" -> "Emil": a name of two or more capitalised words is a full name; the site keeps only the first one.
+const shortName = n => { const s = String(n || "").trim(); return /^\p{Lu}[\p{L}'\u2019-]*(?:\s+\p{Lu}[\p{L}'\u2019-]*)+$/u.test(s) ? s.split(/\s+/)[0] : s; };
+const me = () => shortName(document.getElementById("me").value);   // optional: saving never needs a name (Arvind, 15 Nov 2026); only claiming a trainer asks for one
 let bySlot, byId;
 function index() { bySlot = new Map(DEX.species.map(s => [s.data.dex, s])); byId = new Map(DEX.species.map(s => [s.id, s])); }
 
@@ -1684,13 +1686,14 @@ function stageOf(s) {
   return !evolves && !prevo ? "single" : !prevo ? "first" : evolves ? "middle" : "final";
 }
 const designerOf = s => String(((s.data.credits || {}).designer) || "").trim();
-// The group's names, written one way: "arvind" counts as "Arvind" and "Emil" as "Emil Venge-Kvamme" when that is
-// the only full name starting with it. Credits like "Emil & Arvind" count for both people.
+// The group's names, written one way: "arvind" counts as "Arvind". A full name (first name and surname) shows as the first name
+// only (2026-12-20, Arvind: no full names on the website, just the first name), and counts as the same person as that first name.
+// Credits like "Emil & Arvind" count for both people.
 const splitNames = text => String(text || "").split(/\s*(?:&|,|\+|\bog\b|\band\b)\s*/i).map(x => x.trim()).filter(Boolean);
 let personMap = new Map();
 function learnPeople(extra) {
   const seen = new Map();
-  const add = n => { const k = n.toLowerCase(); const o = seen.get(k) || new Map(); o.set(n, (o.get(n) || 0) + 1); seen.set(k, o); };
+  const add = n => { n = shortName(n); const k = n.toLowerCase(); const o = seen.get(k) || new Map(); o.set(n, (o.get(n) || 0) + 1); seen.set(k, o); };
   DEX.species.forEach(s => ["designer", "artist"].forEach(k => splitNames((s.data.credits || {})[k]).forEach(add)));
   (extra || []).forEach(n => splitNames(n).forEach(add));
   const best = new Map([...seen].map(([k, o]) => [k, [...o].sort((a, b) => (/^[A-Z]/.test(b[0]) - /^[A-Z]/.test(a[0])) || b[1] - a[1])[0][0]]));
@@ -1702,7 +1705,7 @@ function learnPeople(extra) {
 }
 // The same person under another name (Arvind, 2026-11-12): BUST is Magnus, johadelet is Johannes.
 const PERSON_ALIASES = {bust: "Magnus", johadelet: "Johannes"};
-const person = n => { const k = String(n || "").trim().toLowerCase(); return personMap.get((PERSON_ALIASES[k] || "").toLowerCase()) || PERSON_ALIASES[k] || personMap.get(k) || String(n || "").trim(); };
+const person = n => { const s = shortName(n), k = s.toLowerCase(); return personMap.get((PERSON_ALIASES[k] || "").toLowerCase()) || PERSON_ALIASES[k] || personMap.get(k) || s; };
 const people = () => [...new Set(personMap.values())].sort((a, b) => a.localeCompare(b));
 const designersOf = s => splitNames((s.data.credits || {}).designer).map(person);
 
@@ -5809,7 +5812,10 @@ const roleNpc = cl => (!cl.by && cl.npc && npcs.get(cl.npc)) || null;
 // funke slik som i spillene. hvis jeg velger pinky blir rivalen sunniva og hvis jeg velger sunniva blir rivalen pinky"): the
 // claim's `npc` plays one version and `npc2` the other (pair.npc / pair.npc2 say which); one story team for both.
 const roleNpc2 = (c, cl) => (c && c.pair && !cl.by && cl.npc && cl.npc2 && npcs.get(cl.npc2)) || null;
-const npcRole = id => (DEX.characters || []).find(c => { const cl = claimOf(c.id); return !cl.by && (cl.npc === id || (c.pair && cl.npc && cl.npc2 === id)); }) || null;
+// One NPC may play more than one role (2026-12-20, Arvind: Lucas plays Silver and the Fire gym leader): npcRoles lists them all,
+// npcRole is the first (used where one is enough: "is this NPC free?").
+const npcRoles = id => (DEX.characters || []).filter(c => { const cl = claimOf(c.id); return !cl.by && (cl.npc === id || (c.pair && cl.npc && cl.npc2 === id)); });
+const npcRole = id => npcRoles(id)[0] || null;
 // One person's trainers merged into one (2026-11-26, Arvind: "hvis man har claimet 2 eller mer karakterer så kan man liksom
 // merge de til 1 og/eller kopiere sprites. Da kan de ha 2 story lag hvis de vil med samme sprites"). A claim with same_as =
 // <main role id> is the same trainer as the main one: its name and sprites come from the main, and so does its story team
@@ -5829,7 +5835,9 @@ const charById = id => (DEX.characters || []).find(c => c.id === id) || {id, cod
 // that person, and only they may claim it, put an NPC in it or change its story team. The site has no log-in, so it is
 // hidden on the page, not secret (the data is in the page's source).
 const ownerOk = c => !c || !c.owner || person(me()) === person(c.owner);
-const npcRoleShown = id => { const r = npcRole(id); return r && ownerOk(r) ? r : null; };
+const npcRoleShown = id => { const r = npcRoles(id).find(ownerOk); return r || null; };
+const npcRolesShown = id => npcRoles(id).filter(ownerOk);
+const rolesText = list => list.map(charName).join(" and ");
 const ownedRoles = who => { const p = person(who); return p ? (DEX.characters || []).filter(c => { const cl = claimOf(c.id); return cl.by && person(cl.by) === p; }) : []; };
 // Pairs of roles that meet (data/role_pairs.json, ~/sigma-origin/tools/role_merge, 2026-11-23): 'conflict' = in one scene,
 // so one person cannot be both; 'unsure' = they may meet. A merge checks every role of both groups.
@@ -6153,7 +6161,7 @@ function roleKeys(c) {
   return ["trainer-" + c.id, "trainer-" + mainOf(c.id), ...foldersIn(lookOf(c.id).sprite), ...(trainerPics.get(c.id) || []).map(p => picFolder(p.src)),
     ...(npc ? [npc.id, ...foldersIn(npc.sprite)] : [])].filter(personFolder);
 }
-function npcKeys(n) { const role = npcRole(n.id); return [n.id, ...foldersIn(n.sprite), role ? "trainer-" + role.id : ""].filter(personFolder); }
+function npcKeys(n) { return [n.id, ...foldersIn(n.sprite), ...npcRoles(n.id).map(r => "trainer-" + r.id)].filter(personFolder); }
 function showSecret(keys) { keys.forEach(k => NOSPOIL.shown.add(k)); saveShown(); }
 function hideSecret(keys) { keys.forEach(k => NOSPOIL.shown.delete(k)); saveShown(); }
 const SECRET_TEXT = {all: "Who this is, the name and the pictures are hidden.", pics: "The pictures are blurred."};
@@ -6276,7 +6284,7 @@ function renderCharacterPage(c) {
       const go = () => {
         const n = box.value.trim();
         if (!n) { note.textContent = "Write your Discord name, so the group knows who this trainer is."; box.focus(); return; }
-        document.getElementById("me").value = n; remember.set("editor", n);
+        document.getElementById("me").value = shortName(n); remember.set("editor", shortName(n));
         claimNow(note);
       };
       box.addEventListener("keydown", ev => { if (ev.key === "Enter") go(); });
@@ -8185,14 +8193,14 @@ function renderNpcPage(n) {
   about.addEventListener("change", () => save({about: about.value.trim().slice(0, 300)}));
   const bar = h("div", {class: "tbar charbar"}, h("button", {type: "button", onclick: closeNpc}, "◀ All characters"), h("b", {class: "charname"}, n.name || "NPC"),
     h("span", {class: "grow"}), h("span", {class: "badge"}, "NPC" + (n.by ? " by " + person(n.by) : "")));
-  const role = npcRoleShown(n.id), hiddenRole = !role && !!npcRole(n.id), sp = n.sprite || null;
+  const role = npcRoleShown(n.id), shownRoles = npcRolesShown(n.id), hiddenRole = !role && !!npcRole(n.id), sp = n.sprite || null;
   const studioOpts = {kind: "npc", name: n.name, pics: [], current: n.sprite, onPick: async sprite => { await saveNpc(n, {sprite}); n = npcs.get(n.id); },
     onClose: () => { if (npcOpen === n.id) renderNpcPage(npcs.get(n.id) || n); }};
   const openStudio = () => openTrainerStudio(n.id, studioOpts);
   const toTab = id => { npcTab = id; renderNpcPage(npcs.get(n.id) || n); const el = document.getElementById("char-tabs"); if (el) el.scrollIntoView({block: "start"}); };
   const hero = h("div", {class: "charhero"}, heroPicture(sp, null), h("div", {class: "herotext"},
     h("div", {class: "heroname"}, n.name || "NPC"),
-    h("div", {class: "sub"}, ["NPC" + (n.by ? " made by " + person(n.by) : ""), role ? "plays " + charName(role) + " (" + roughBattles(role.battles || 0) + ")" : hiddenRole ? "plays a trainer" : "in no battle yet"].join(" · ")),
+    h("div", {class: "sub"}, ["NPC" + (n.by ? " made by " + person(n.by) : ""), role ? "plays " + shownRoles.map(r => charName(r) + " (" + roughBattles(r.battles || 0) + ")").join(" and ") : hiddenRole ? "plays a trainer" : "in no battle yet"].join(" · ")),
     n.about ? h("div", {class: "sub"}, n.about) : null,
     h("div", {class: "herosteps"}, h("label", {class: "heroedit"}, h("span", {class: "sub"}, "Name"), nameBox),
       heroStep(!!(sp && sp.image), "sprites", openStudio), heroStep(!!role || hiddenRole, role || hiddenRole ? "battle role" : "no battle role yet", () => toTab("battles"))),
@@ -8210,7 +8218,7 @@ function renderNpcPage(n) {
     trainerShowcase(sp, n.name) || h("div", {class: "empty", style: "margin-top:10px"}, "No sprites yet: make them in the trainer studio."));
   const aboutTab = h("div", {class: "charabout"},
     h("div", {class: "charside"}, h("div", {class: "factrows"}, h("div", {}, h("span", {}, "Name"), n.name || "NPC"), h("div", {}, h("span", {}, "Made by"), n.by ? person(n.by) : "someone"),
-        h("div", {}, h("span", {}, "Battles"), role ? h("button", {type: "button", class: "linkish", onclick: () => openCharacter(role)}, charName(role)) : "none yet")),
+        h("div", {}, h("span", {}, "Battles"), role ? shownRoles.map((r, i) => [i ? " and " : "", h("button", {type: "button", class: "linkish", onclick: () => openCharacter(r)}, charName(r))]).flat() : "none yet")),
       h("div", {style: "margin-top:8px"}, h("span", {class: "sub"}, "Who is this? Where do you meet them?"), about),
       // Anyone may delete an NPC (2026-11-24, Arvind: "jeg klarer ikke å slette npcs": the button showed only for the person who
       // made it, and another member had made the NPC). Deleting writes a new row with deleted: true, so it can be undone from the history.
@@ -8233,12 +8241,10 @@ function npcBattles(n, status) {
   const role = npcRoleShown(n.id);
   if (!role && npcRole(n.id)) return h("div", {class: "box", style: "margin-top:14px"}, h("h3", {style: "margin-top:0"}, "Battles"),
     h("div", {}, (n.name || "This NPC") + " already plays a trainer."));
-  if (role) {
-    const cl = claimOf(role.id);
-    return h("div", {class: "box", style: "margin-top:14px"}, h("h3", {style: "margin-top:0"}, "Battles"),
-      h("div", {}, (n.name || "This NPC") + " plays ", h("button", {type: "button", class: "link", onclick: () => openCharacter(role, "team")}, charName(role)),
-        " (" + (role.battles || 0) + " battles)" + (cl.assigned_by ? ", put there by " + person(cl.assigned_by) : "") + ". Its story team is built on that page; anyone can change it."));
-  }
+  if (role) return h("div", {class: "box", style: "margin-top:14px"}, h("h3", {style: "margin-top:0"}, "Battles"),
+    npcRolesShown(n.id).map(r => { const cl = claimOf(r.id);
+      return h("div", {}, (n.name || "This NPC") + " plays ", h("button", {type: "button", class: "link", onclick: () => openCharacter(r, "team")}, charName(r)),
+        " (" + (r.battles || 0) + " battles)" + (cl.assigned_by ? ", put there by " + person(cl.assigned_by) : "") + ". Its story team is built on that page; anyone can change it."); }));
   if (claims === null) { loadClaims().then(() => { if (npcOpen === n.id) renderNpcPage(npcs.get(n.id) || n); }).catch(() => {}); return h("div", {class: "sub"}, "Loading the roles..."); }
   const free = (DEX.characters || []).filter(c => { const cl = claimOf(c.id); return !cl.by && !cl.npc && ownerOk(c); });
   const roleSel = h("select", {"aria-label": "Role"}, h("option", {value: ""}, "Choose a trainer nobody has claimed"),
@@ -8261,11 +8267,11 @@ function npcSection(test, withCreate) {
   if (!list.length && !withCreate) return null;
   return h("div", {}, h("h3", {}, "NPCs"),
     h("div", {class: "sub"}, "Characters the group made for the game. Tap one to see its sprites, change it or make its sprite."),
-    list.length ? h("div", {class: "chargrid"}, list.map(n => { const role = npcRole(n.id), secret = npcSecret(n), noNames = secret === "all";
+    list.length ? h("div", {class: "chargrid"}, list.map(n => { const role = npcRole(n.id), shownRoles = npcRolesShown(n.id), secret = npcSecret(n), noNames = secret === "all";
       return h("button", {type: "button", class: "card charcard" + (secret ? " spoilcard" : ""), onclick: secret ? () => { showSecret(npcKeys(n)); renderCharacters(); } : () => openNpc(n.id)},
         charPreview(n.sprite, null), h("div", {class: "charinfo"},
         h("b", {}, noNames ? "An NPC" : n.name || "NPC"), n.by && !noNames ? h("div", {class: "sub"}, "by " + person(n.by)) : null,
-        role && !noNames ? h("span", {class: "badge taken"}, ownerOk(role) ? "plays " + charName(role) : "plays a trainer") : null,
+        role && !noNames ? h("span", {class: "badge taken"}, shownRoles.length ? "plays " + rolesText(shownRoles) : "plays a trainer") : null,
         secret ? h("span", {class: "spoiltap"}, noNames ? "TAP TO SHOW WHO" : "TAP TO SHOW THE PICTURE") : null)); })) : h("div", {class: "sub"}, "No NPCs yet."),
     withCreate === false ? null : createNpcBox());
 }
@@ -11778,7 +11784,8 @@ if (NOSPOIL.names) {
   maskNode(document.body);
 }
 const meBox = document.getElementById("me");
-meBox.value = remember.get("editor");
+meBox.value = shortName(remember.get("editor"));     // a full name saved before 20 Dec 2026 becomes the first name
+if (meBox.value !== String(remember.get("editor") || "").trim()) remember.set("editor", meBox.value);
 let meRedraw = null;
 meBox.addEventListener("input", () => { remember.set("editor", meBox.value.trim());
   clearTimeout(meRedraw); meRedraw = setTimeout(drawWelcome, 500); });
