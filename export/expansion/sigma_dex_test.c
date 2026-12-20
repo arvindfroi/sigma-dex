@@ -2021,7 +2021,7 @@ SINGLE_BATTLE_TEST("Sigma dex: ROKU can use its first move in battle")
     }
 }
 
-TEST("Sigma dex: ambuger has the data from its species file")
+TEST("Sigma dex: Ambuger has the data from its species file")
 {
     const struct SpeciesInfo *info = &gSpeciesInfo[SPECIES_AMBUGER];
     EXPECT_EQ(info->baseHP, 45);
@@ -2037,7 +2037,7 @@ TEST("Sigma dex: ambuger has the data from its species file")
     EXPECT_EQ(GetSpeciesName(SPECIES_AMBUGER)[0], CHAR_A);
 }
 
-SINGLE_BATTLE_TEST("Sigma dex: ambuger can use its first move in battle")
+SINGLE_BATTLE_TEST("Sigma dex: Ambuger can use its first move in battle")
 {
     GIVEN {
         PLAYER(SPECIES_AMBUGER) { Moves(MOVE_FURY_CUTTER); }
@@ -3701,7 +3701,7 @@ SINGLE_BATTLE_TEST("Sigma dex: Fleinmush can use its first move in battle")
     }
 }
 
-TEST("Sigma dex: duntoday has the data from its species file")
+TEST("Sigma dex: Duntoday has the data from its species file")
 {
     const struct SpeciesInfo *info = &gSpeciesInfo[SPECIES_DUNTODAY];
     EXPECT_EQ(info->baseHP, 20);
@@ -3717,7 +3717,7 @@ TEST("Sigma dex: duntoday has the data from its species file")
     EXPECT_EQ(GetSpeciesName(SPECIES_DUNTODAY)[0], CHAR_D);
 }
 
-SINGLE_BATTLE_TEST("Sigma dex: duntoday can use its first move in battle")
+SINGLE_BATTLE_TEST("Sigma dex: Duntoday can use its first move in battle")
 {
     GIVEN {
         PLAYER(SPECIES_DUNTODAY) { Moves(MOVE_GROWL); }
@@ -3729,7 +3729,7 @@ SINGLE_BATTLE_TEST("Sigma dex: duntoday can use its first move in battle")
     }
 }
 
-TEST("Sigma dex: plumbuzzz has the data from its species file")
+TEST("Sigma dex: Plumbuzzz has the data from its species file")
 {
     const struct SpeciesInfo *info = &gSpeciesInfo[SPECIES_PLUMBUZZZ];
     EXPECT_EQ(info->baseHP, 60);
@@ -3745,7 +3745,7 @@ TEST("Sigma dex: plumbuzzz has the data from its species file")
     EXPECT_EQ(GetSpeciesName(SPECIES_PLUMBUZZZ)[0], CHAR_P);
 }
 
-SINGLE_BATTLE_TEST("Sigma dex: plumbuzzz can use its first move in battle")
+SINGLE_BATTLE_TEST("Sigma dex: Plumbuzzz can use its first move in battle")
 {
     GIVEN {
         PLAYER(SPECIES_PLUMBUZZZ) { Moves(MOVE_REST); }

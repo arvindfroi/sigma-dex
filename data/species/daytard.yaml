@@ -1,6 +1,6 @@
 # Sigma Dex species file. What every field means: docs/DEX_DATA.md#field-guide
 dex: 165
-name: duntoday
+name: Duntoday
 
 credits:
   designer: Arvind       # who came up with it (Discord name)

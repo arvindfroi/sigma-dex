@@ -526,7 +526,7 @@ DS sprites for Origin HeartGold (approved in the sprite studio, not counted in t
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #96 [ambuger](data/species/ambuger.yaml) - 83%
+### #96 [Ambuger](data/species/ambuger.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
@@ -873,12 +873,12 @@ DS sprites for Origin HeartGold (approved in the sprite studio, not counted in t
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon, shiny palette, cry
 
-### #165 [duntoday](data/species/daytard.yaml) - 76%
+### #165 [Duntoday](data/species/daytard.yaml) - 76%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon, shiny palette, cry
 
-### #166 [plumbuzzz](data/species/plumbuzzz.yaml) - 76%
+### #166 [Plumbuzzz](data/species/plumbuzzz.yaml) - 76%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon, shiny palette, cry

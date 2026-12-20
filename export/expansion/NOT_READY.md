@@ -2,7 +2,7 @@
 
 # Game export status
 
-**170** Pokemon are written as game code: Leaflet, Leafling, Leafaxer, Waffy, Wealther, Warrallier, Torchbat, Princinder, Monarkhan, Erobi, Harpie, Bolthook, Wump, Twemp, Florantula, Pipwi, Blutie, Coatail, Cowfin, Mooceon, Lapper, Brawleo, Snobbit, Bulbtle, Bulbtoise, Wispole, Croakble, Galfrogtom, Cloudgnome, Nukfae, Toxiren, Stonma, Sigmauler, Tinky, Motinky, Gortiki, Chebbi, Devampry, Chillalit, Zapana, Ampeel, Beatld, Fleuroom, Sporeshade, Docuphant, Razox, Unknighted, Nucloid, Nuclobyl, Apeshii, Julius, Conqrilla, Gorambe, Anjane, Janenon, Saucerl, Abyssys, Octopearl, Roostasaur, Leadling, Leadleak, Blylem, Globzar, Iglomodo, Furamire, Puptive, Detepup, Snownin, Vires, Flurina, Dragem, ROKU, ambuger, Tortoplasm, Slothbaby, Terratyson, Obsidog, Geronimok, Slamquake, Limulk, Mortbulk, Big musi, Phantomb, Phantail, Oraclaw, Minimonk, Aminimonk, Sparktera, Zapitera, Shadeem, Shadrove, Autuman, Bugmight, Jawie, Jawbreaker, Dreadipede, Dreadfang, Aquat, Aquway, Grincho, Charcadet, Glacépée, Diedo, Seraphinen, Riftbloom, riftlees, G-Circuit, Strawboo, Wreckingbo, Wreckdrake, Rosie, Rosievoir, Sealma, Narburr, Whaldrill, Venofrib, Vendepiede, Venorax, Paradoxia, Crysteel, Whyrmshade, Abysspero, Aqualoom, Cabat, Cobramp, Horaxigon, Horaxander, Dinoactyl, Steinar, Steinarur, Fleinar, Fleinmush, duntoday, plumbuzzz, Demetiscet, Racedent, Ratpid, S.Rotom, Eivi, Subwooca, Ibur, Tbur, Ghurtle, Ghortoise, Frankline, Franklion, Razershell, Crabatoa, Beareter, Mantrage, Santrock, Cindreon, Custodix, Primal Gem, Iron Bulb, Wild Claws, Goatjo, Entrigon, Tsunamo, Endermon, Crepawmon, Viltector, Bergflabb, Voraxia, Tenebravis, Solidedge, Everdark, Zyzzfu, gb vance, de es lite
+**170** Pokemon are written as game code: Leaflet, Leafling, Leafaxer, Waffy, Wealther, Warrallier, Torchbat, Princinder, Monarkhan, Erobi, Harpie, Bolthook, Wump, Twemp, Florantula, Pipwi, Blutie, Coatail, Cowfin, Mooceon, Lapper, Brawleo, Snobbit, Bulbtle, Bulbtoise, Wispole, Croakble, Galfrogtom, Cloudgnome, Nukfae, Toxiren, Stonma, Sigmauler, Tinky, Motinky, Gortiki, Chebbi, Devampry, Chillalit, Zapana, Ampeel, Beatld, Fleuroom, Sporeshade, Docuphant, Razox, Unknighted, Nucloid, Nuclobyl, Apeshii, Julius, Conqrilla, Gorambe, Anjane, Janenon, Saucerl, Abyssys, Octopearl, Roostasaur, Leadling, Leadleak, Blylem, Globzar, Iglomodo, Furamire, Puptive, Detepup, Snownin, Vires, Flurina, Dragem, ROKU, Ambuger, Tortoplasm, Slothbaby, Terratyson, Obsidog, Geronimok, Slamquake, Limulk, Mortbulk, Big musi, Phantomb, Phantail, Oraclaw, Minimonk, Aminimonk, Sparktera, Zapitera, Shadeem, Shadrove, Autuman, Bugmight, Jawie, Jawbreaker, Dreadipede, Dreadfang, Aquat, Aquway, Grincho, Charcadet, Glacépée, Diedo, Seraphinen, Riftbloom, riftlees, G-Circuit, Strawboo, Wreckingbo, Wreckdrake, Rosie, Rosievoir, Sealma, Narburr, Whaldrill, Venofrib, Vendepiede, Venorax, Paradoxia, Crysteel, Whyrmshade, Abysspero, Aqualoom, Cabat, Cobramp, Horaxigon, Horaxander, Dinoactyl, Steinar, Steinarur, Fleinar, Fleinmush, Duntoday, Plumbuzzz, Demetiscet, Racedent, Ratpid, S.Rotom, Eivi, Subwooca, Ibur, Tbur, Ghurtle, Ghortoise, Frankline, Franklion, Razershell, Crabatoa, Beareter, Mantrage, Santrock, Cindreon, Custodix, Primal Gem, Iron Bulb, Wild Claws, Goatjo, Entrigon, Tsunamo, Endermon, Crepawmon, Viltector, Bergflabb, Voraxia, Tenebravis, Solidedge, Everdark, Zyzzfu, gb vance, de es lite
 
 ## Not exported yet (70)
 
@@ -81,6 +81,7 @@ A Pokemon is exported once it has base stats, a valid type, an ability and a lev
 
 ## Left out of exported Pokemon
 
+- Ambuger: evolution into Ambrr left out until that Pokemon is ready
 - Autuman: move 'Sun kissed technique' is not in the game yet, left out
 - Beareter: ability 'Omnitolerance' is not in the game yet, left out
 - Beareter: move 'Dust Devil' is not in the game yet, left out
@@ -144,5 +145,4 @@ A Pokemon is exported once it has base stats, a valid type, an ability and a lev
 - Wreckdrake: ability 'Enticing Lure' is not in the game yet, left out
 - Wreckingbo: ability 'Enticing Lure' is not in the game yet, left out
 - Zapitera: move 'Heat Laser Gaze' is not in the game yet, left out
-- ambuger: evolution into Ambrr left out until that Pokemon is ready
 

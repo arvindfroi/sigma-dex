@@ -25620,7 +25620,7 @@
     },
     {
       "dex": 96,
-      "name": "ambuger",
+      "name": "Ambuger",
       "credits": {
         "designer": "Arvind",
         "artist": "Arvind"
@@ -43898,7 +43898,7 @@
     },
     {
       "dex": 165,
-      "name": "duntoday",
+      "name": "Duntoday",
       "credits": {
         "designer": "Arvind",
         "artist": "Arvind"
@@ -44097,7 +44097,7 @@
     },
     {
       "dex": 166,
-      "name": "plumbuzzz",
+      "name": "Plumbuzzz",
       "credits": {
         "designer": "Arvind",
         "artist": "Arvind"
@@ -44211,28 +44211,28 @@
           }
         ],
         "tm_hm": [
-          "Thief",
-          "U-turn",
-          "Protect",
-          "Substitute",
-          "Facade",
-          "Endure",
-          "Swagger",
-          "Return",
-          "Frustration",
-          "Attract",
-          "Hidden Power",
           "Toxic",
-          "Secret Power",
-          "Lunge",
+          "Hidden Power",
           "Sunny Day",
-          "Aerial Ace",
+          "Protect",
           "Rain Dance",
-          "Rock Smash",
           "Giga Drain",
+          "Frustration",
+          "Solar Beam",
+          "Return",
           "Brick Break",
+          "Aerial Ace",
+          "Facade",
+          "Secret Power",
+          "Attract",
+          "Thief",
+          "Endure",
           "Flash",
-          "Solar Beam"
+          "Swagger",
+          "U-turn",
+          "Substitute",
+          "Lunge",
+          "Rock Smash"
         ],
         "tutor": [],
         "egg": []
