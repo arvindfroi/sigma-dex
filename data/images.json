@@ -14126,13 +14126,6 @@
     "editor": "Emil"
   },
   {
-    "id": 8378,
-    "species": "subwocada",
-    "file": "assets/concept-art/subwocada/8378.png",
-    "caption": "[ds-icon] sprite #1520",
-    "editor": "Emil"
-  },
-  {
     "id": 8387,
     "species": "subwocada",
     "file": "assets/concept-art/subwocada/8387.png",
@@ -14151,6 +14144,34 @@
     "species": "subwocada",
     "file": "assets/concept-art/subwocada/8391.png",
     "caption": "[ds-follower] sprite #1522",
+    "editor": "Emil"
+  },
+  {
+    "id": 8398,
+    "species": "subwocada",
+    "file": "assets/concept-art/subwocada/8398.png",
+    "caption": "[ds-back2] sprite #1526",
+    "editor": "Emil"
+  },
+  {
+    "id": 8413,
+    "species": "subwocada",
+    "file": "assets/concept-art/subwocada/8413.png",
+    "caption": "[ds-icon] sprite #1526",
+    "editor": "Emil"
+  },
+  {
+    "id": 8417,
+    "species": "cicadj",
+    "file": "assets/concept-art/cicadj/8417.jpg",
+    "caption": null,
+    "editor": "Emil"
+  },
+  {
+    "id": 8418,
+    "species": "cicadj",
+    "file": "assets/concept-art/cicadj/8418.png",
+    "caption": null,
     "editor": "Emil"
   }
 ]

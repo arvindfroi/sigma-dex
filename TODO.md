@@ -30,7 +30,7 @@ A Pokemon is complete when every item below is filled in. What each field means:
 | Moves | TM/HM moves | 237 / 240 |
 | Location | encounters | 1 / 240 |
 | Design | concept | 226 / 240 |
-| Art | concept art | 239 / 240 |
+| Art | concept art | 240 / 240 |
 | Art | front sprite | 4 / 240 |
 | Art | front animation frame | 4 / 240 |
 | Art | back sprite | 4 / 240 |
@@ -918,14 +918,14 @@ DS sprites for Origin HeartGold (approved in the sprite studio, not counted in t
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon, shiny palette, cry
 
-### #174 [Cicadj](data/species/cicadj.yaml) - 28%
+### #174 [Cicadj](data/species/cicadj.yaml) - 31%
 
 - **Dex page:** category, description, height, weight, body color
 - **Stats:** catch rate, base exp, growth rate, base friendship
 - **Breeding:** gender, egg groups, egg cycles
 - **Location:** encounters
 - **Design:** concept
-- **Art:** concept art, front sprite, front animation frame, back sprite, icon, shiny palette, cry
+- **Art:** front sprite, front animation frame, back sprite, icon, shiny palette, cry
 
 ### #175 [Ibur](data/species/ibur.yaml) - 76%
 
