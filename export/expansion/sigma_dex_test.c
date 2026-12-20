@@ -4572,7 +4572,7 @@ SINGLE_BATTLE_TEST("Sigma dex: Voraxia can use its first move in battle")
 TEST("Sigma dex: Tenebravis has the data from its species file")
 {
     const struct SpeciesInfo *info = &gSpeciesInfo[SPECIES_TENEBRAVIS];
-    EXPECT_EQ(info->baseHP, 85);
+    EXPECT_EQ(info->baseHP, 80);
     EXPECT_EQ(info->baseAttack, 80);
     EXPECT_EQ(info->baseDefense, 70);
     EXPECT_EQ(info->baseSpeed, 100);

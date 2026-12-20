@@ -254,7 +254,7 @@ What is still missing for each one: [TODO.md](TODO.md)
 | 243 | [Gravriel](data/species/gravriel.yaml) | Ghost / Grass | Sea Ghost Emperor | 700 |  | 83% |
 | 244 | [Sabertann](data/species/sabertann.yaml) | Dark / Water | King of the Sea | 700 |  | 83% |
 | 245 | [Voraxia](data/species/voraxia.yaml) | Ghost / Flying | Shadow Shield | 525 |  | 83% |
-| 246 | [Tenebravis](data/species/tenebravis.yaml) | Dark | Grim Neigh | 525 |  | 79% |
+| 246 | [Tenebravis](data/species/tenebravis.yaml) | Dark | Grim Neigh | 520 |  | 79% |
 | 247 | [Solidedge](data/species/solidedge.yaml) | Bug / Psychic | Beast Boost | 600 |  | 83% |
 | 248 | [Everdark](data/species/everdark.yaml) | Dark / Psychic | Armor Tail, Dark Aura (H) | 680 |  | 83% |
 | 249 | [Zyzzfu](data/species/zyzzfu.yaml) | Electric / Fighting | Unseen Fist, Surge Surfer (H) | 600 |  | 83% |

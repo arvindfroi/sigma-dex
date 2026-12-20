@@ -8313,7 +8313,7 @@
 
     [SPECIES_TENEBRAVIS] =
     {
-        .baseHP = 85,
+        .baseHP = 80,
         .baseAttack = 80,
         .baseDefense = 70,
         .baseSpeed = 100,
