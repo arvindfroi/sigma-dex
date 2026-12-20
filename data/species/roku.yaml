@@ -22,7 +22,7 @@ body_color: brown        # red blue yellow green black brown purple gray white p
 abilities:
   primary: Magician
   secondary: Power Spot  # optional
-  hidden: Purifying Salt # optional
+  hidden: Quick Draw     # optional
 
 base_stats:              # each 1-255
   hp: 100

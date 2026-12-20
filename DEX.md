@@ -101,7 +101,7 @@ What is still missing for each one: [TODO.md](TODO.md)
 | 90 | [Flurina](data/species/flurina.yaml) | Fairy | Mirror Armor, Symbiosis, Hospitality (H) | 490 |  | 79% |
 | 91 | [Dragem](data/species/dragem.yaml) | Dragon / Rock | Sand Stream, Rough Skin, Multiscale (H) | 515 |  | 83% |
 | 92 | [Quimsy](data/species/quimsy.yaml) | Normal / Psychic | Nerd out, Download (H) | 415 |  | 83% |
-| 93 | [ROKU](data/species/roku.yaml) | Ground / Psychic | Magician, Power Spot, Purifying Salt (H) | 530 |  | 79% |
+| 93 | [ROKU](data/species/roku.yaml) | Ground / Psychic | Magician, Power Spot, Quick Draw (H) | 530 |  | 79% |
 | 94 | [Skiirtle](data/species/skiirtle.yaml) | Fire | Better Late, Speed Boost, Reckless (H) | 350 | McSkiirtle (Thunder Stone) | 83% |
 | 95 | [McSkiirtle](data/species/mcskiirtle.yaml) | Fire / Electric | Better Late, Speed Boost, Reckless (H) | 485 |  | 83% |
 | 96 | [ambuger](data/species/ambuger.yaml) | Rock / Bug | Shell Armor, Overcoat, Infiltrator (H) | 350 | Ambrr (Lv 40) | 83% |

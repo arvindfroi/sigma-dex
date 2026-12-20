@@ -3645,7 +3645,7 @@
         .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_FAST,
         .eggGroups = MON_EGG_GROUPS(EGG_GROUP_MINERAL),
-        .abilities = { ABILITY_MAGICIAN, ABILITY_POWER_SPOT, ABILITY_PURIFYING_SALT },
+        .abilities = { ABILITY_MAGICIAN, ABILITY_POWER_SPOT, ABILITY_QUICK_DRAW },
         .bodyColor = BODY_COLOR_BROWN,
         .speciesName = _("ROKU"),
         .cryId = CRY_NONE,
