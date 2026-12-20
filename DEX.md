@@ -168,7 +168,7 @@ What is still missing for each one: [TODO.md](TODO.md)
 | 157 | [Horaxigon](data/species/horaxigon.yaml) | Steel / Dragon | Bulletproof, Download, Sheer Force (H) | 340 | Horaxander (Lv 45) | 83% |
 | 158 | [Horaxander](data/species/horaxander.yaml) | Steel / Dragon | Bulletproof, Download, Sheer Force (H) | 540 |  | 83% |
 | 159 | [Dinoactyl](data/species/dinoactyl.yaml) | Dragon / Ground | Rough Skin, Compound Eyes | 515 |  | 76% |
-| 160 | [Wondertusk](data/species/tusksir.yaml) | Normal / Fire | Heat Vocoder, Vocal Virtuoso (H) | 525 |  | 76% |
+| 160 | [Wondertusk](data/species/tusksir.yaml) | Normal / Fire | Heat Vocoder, Vocal Virtuoso (H) | 515 |  | 76% |
 | 161 | [Steinar](data/species/steinar.yaml) | Rock / Poison | Sturdy, Rock Head, Simple (H) | 420 | Steinarur (Other: level up with pokerus) | 76% |
 | 162 | [Steinarur](data/species/steinarur.yaml) | Rock / Poison | Sturdy, Rock Head, Simple (H) | 420 |  | 76% |
 | 163 | [Fleinar](data/species/fleinar.yaml) | Poison / Psychic | Curious Medicine, Effect Spore, Contrary (H) | 420 | Fleinmush (Other: level up with pokerus) | 76% |

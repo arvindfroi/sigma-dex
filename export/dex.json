@@ -42698,7 +42698,7 @@
         "defense": 70,
         "sp_attack": 125,
         "sp_defense": 85,
-        "speed": 60
+        "speed": 50
       },
       "ev_yield": {
         "sp_attack": 3
