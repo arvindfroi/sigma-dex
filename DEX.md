@@ -205,8 +205,8 @@ What is still missing for each one: [TODO.md](TODO.md)
 | 194 | [Dompompous](data/species/dompap-evo.yaml) | Normal / Flying | Feather Coat, Vocal Virtuoso, Cud Chew (H) | 495 |  | 41% |
 | 195 | [Mantrage](data/species/kvartide.yaml) | Water / Ghost | Wandering Spirit, Water Absorb, Insomnia (H) | 489 |  | 76% |
 | 196 | [Nova](data/species/staraxe.yaml) | Fire / Dragon | Flame Body, Turboblaze, Dragon's Maw (H) | 542 |  | 41% |
-| 197 | [Pyrax](data/species/pyrax.yaml) | Fire | Flame Body, Turboblaze, Dragon's Maw (H) | 287 | Fusorax (Lv 25) | 34% |
-| 198 | [Fusorax](data/species/fusorax.yaml) | Fire | Flame Body, Turboblaze, Dragon's Maw (H) | 421 | Nova (Lv 40) | 34% |
+| 197 | [Pyrax](data/species/pyrax.yaml) | Fire | Flame Body, Turboblaze, Dragon's Maw (H) | 287 | Fusorax (Lv 25) | 41% |
+| 198 | [Fusorax](data/species/fusorax.yaml) | Fire | Flame Body, Turboblaze, Dragon's Maw (H) | 421 | Nova (Lv 40) | 41% |
 | 199 | *open slot* | | | | | |
 | 200 | *open slot* | | | | | |
 | 201 | *open slot* | | | | | |

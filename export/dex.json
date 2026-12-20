@@ -49736,7 +49736,7 @@
           },
           {
             "level": 30,
-            "move": "Slam"
+            "move": "Leech Seed"
           },
           {
             "level": 32,
@@ -51001,9 +51001,92 @@
       ],
       "forms": [],
       "learnset": {
-        "level_up": [],
-        "tm_hm": [],
-        "tutor": [],
+        "level_up": [
+          {
+            "level": 1,
+            "move": "Growl"
+          },
+          {
+            "level": 1,
+            "move": "Leer"
+          },
+          {
+            "level": 5,
+            "move": "Ember"
+          },
+          {
+            "level": 10,
+            "move": "Tackle"
+          },
+          {
+            "level": 12,
+            "move": "Bite"
+          },
+          {
+            "level": 15,
+            "move": "Focus Energy"
+          },
+          {
+            "level": 16,
+            "move": "Flame Charge"
+          },
+          {
+            "level": 17,
+            "move": "Flame Wheel"
+          },
+          {
+            "level": 18,
+            "move": "Will-O-Wisp"
+          },
+          {
+            "level": 22,
+            "move": "Fire Fang"
+          },
+          {
+            "level": 32,
+            "move": "Fire Spin"
+          },
+          {
+            "level": 33,
+            "move": "Crunch"
+          },
+          {
+            "level": 40,
+            "move": "Flamethrower"
+          },
+          {
+            "level": 41,
+            "move": "Flare Blitz"
+          }
+        ],
+        "tm_hm": [
+          "Roar",
+          "Toxic",
+          "Hidden Power",
+          "Sunny Day",
+          "Taunt",
+          "Protect",
+          "Frustration",
+          "Solar Beam",
+          "Return",
+          "Fire Blast",
+          "Facade",
+          "Secret Power",
+          "Rest",
+          "Attract",
+          "Thief",
+          "Overheat",
+          "Endure",
+          "Captivate",
+          "Sleep Talk",
+          "Swagger",
+          "Substitute",
+          "Rock Smash"
+        ],
+        "tutor": [
+          "Heat Wave",
+          "Body Slam"
+        ],
         "egg": []
       },
       "encounters": [],
@@ -51089,9 +51172,98 @@
       ],
       "forms": [],
       "learnset": {
-        "level_up": [],
-        "tm_hm": [],
-        "tutor": [],
+        "level_up": [
+          {
+            "level": 1,
+            "move": "Ember"
+          },
+          {
+            "level": 1,
+            "move": "Growl"
+          },
+          {
+            "level": 1,
+            "move": "Leer"
+          },
+          {
+            "level": 1,
+            "move": "Tackle"
+          },
+          {
+            "level": 8,
+            "move": "Thunder Wave"
+          },
+          {
+            "level": 9,
+            "move": "Bite"
+          },
+          {
+            "level": 15,
+            "move": "Flame Charge"
+          },
+          {
+            "level": 17,
+            "move": "Agility"
+          },
+          {
+            "level": 19,
+            "move": "Flame Wheel"
+          },
+          {
+            "level": 36,
+            "move": "Take Down"
+          },
+          {
+            "level": 38,
+            "move": "Lava Plume"
+          },
+          {
+            "level": 44,
+            "move": "Fire Lash"
+          },
+          {
+            "level": 48,
+            "move": "Inferno"
+          },
+          {
+            "level": 54,
+            "move": "Flare Blitz"
+          }
+        ],
+        "tm_hm": [
+          "Roar",
+          "Toxic",
+          "Hidden Power",
+          "Sunny Day",
+          "Taunt",
+          "Protect",
+          "Frustration",
+          "Solar Beam",
+          "Return",
+          "Flamethrower",
+          "Fire Blast",
+          "Facade",
+          "Secret Power",
+          "Rest",
+          "Attract",
+          "Thief",
+          "Overheat",
+          "Endure",
+          "Will-O-Wisp",
+          "Captivate",
+          "Sleep Talk",
+          "Swagger",
+          "Substitute",
+          "Scorching Sands",
+          "Strength",
+          "Rock Smash"
+        ],
+        "tutor": [
+          "Heat Wave",
+          "Body Slam",
+          "Fire Fang",
+          "Fire Punch"
+        ],
         "egg": []
       },
       "encounters": [],

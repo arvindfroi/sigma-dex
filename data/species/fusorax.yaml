@@ -61,9 +61,29 @@ forms: []
 
 # --- Moves ---
 learnset:
-  level_up: []           # e.g. [{level: 1, move: Tackle}, {level: 7, move: Vine Whip}]; level 0 = learned when evolving into this Pokemon
-  tm_hm: []              # e.g. [Cut, Solar Beam] - only the game's TMs and HMs
-  tutor: []              # moves a move tutor can teach it
+  # e.g. [{level: 1, move: Tackle}, {level: 7, move: Vine Whip}]; level 0 = learned when evolving into this Pokemon
+  level_up:
+    - {level: 1, move: Ember}
+    - {level: 1, move: Growl}
+    - {level: 1, move: Leer}
+    - {level: 1, move: Tackle}
+    - {level: 8, move: Thunder Wave}
+    - {level: 9, move: Bite}
+    - {level: 15, move: Flame Charge}
+    - {level: 17, move: Agility}
+    - {level: 19, move: Flame Wheel}
+    - {level: 36, move: Take Down}
+    - {level: 38, move: Lava Plume}
+    - {level: 44, move: Fire Lash}
+    - {level: 48, move: Inferno}
+    - {level: 54, move: Flare Blitz}
+  # e.g. [Cut, Solar Beam] - only the game's TMs and HMs
+  tm_hm: [Roar, Toxic, Hidden Power, Sunny Day, Taunt, Protect, Frustration, Solar Beam,
+          Return, Flamethrower, Fire Blast, Facade, Secret Power, Rest, Attract, Thief,
+          Overheat, Endure, Will-O-Wisp, Captivate, Sleep Talk, Swagger, Substitute,
+          Scorching Sands, Strength, Rock Smash]
+  # moves a move tutor can teach it
+  tutor: [Heat Wave, Body Slam, Fire Fang, Fire Punch]
   egg: []                # only needed for the first stage of an evolution line
 
 # --- Where it is found ---
