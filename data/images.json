@@ -12796,13 +12796,6 @@
     "editor": "Arvind"
   },
   {
-    "id": 7619,
-    "species": "obsidog-utvikling",
-    "file": "assets/concept-art/obsidog-utvikling/7619.png",
-    "caption": "[ds-front] sprite #1381",
-    "editor": "Casper"
-  },
-  {
     "id": 7620,
     "species": "obsidog-utvikling",
     "file": "assets/concept-art/obsidog-utvikling/7620.png",
@@ -14088,6 +14081,13 @@
     "species": "kvartide",
     "file": "assets/concept-art/kvartide/8340.png",
     "caption": "[ds-front] sprite #1511",
+    "editor": "Ludvig"
+  },
+  {
+    "id": 8346,
+    "species": "obsidog-utvikling",
+    "file": "assets/concept-art/obsidog-utvikling/8346.png",
+    "caption": "[ds-front] sprite #1512",
     "editor": "Ludvig"
   }
 ]
