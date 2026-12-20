@@ -5314,9 +5314,9 @@
     [SPECIES_RIFTBLOOM] =
     {
         .baseHP = 10,
-        .baseAttack = 25,
+        .baseAttack = 20,
         .baseDefense = 25,
-        .baseSpeed = 105,
+        .baseSpeed = 110,
         .baseSpAttack = 55,
         .baseSpDefense = 45,
         .types = MON_TYPES(TYPE_GHOST, TYPE_PSYCHIC),
@@ -5366,9 +5366,9 @@
     [SPECIES_RIFTLEES] =
     {
         .baseHP = 35,
-        .baseAttack = 50,
+        .baseAttack = 40,
         .baseDefense = 50,
-        .baseSpeed = 120,
+        .baseSpeed = 130,
         .baseSpAttack = 100,
         .baseSpDefense = 70,
         .types = MON_TYPES(TYPE_GHOST, TYPE_PSYCHIC),

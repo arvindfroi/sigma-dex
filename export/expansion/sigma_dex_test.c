@@ -2921,9 +2921,9 @@ TEST("Sigma dex: Riftbloom has the data from its species file")
 {
     const struct SpeciesInfo *info = &gSpeciesInfo[SPECIES_RIFTBLOOM];
     EXPECT_EQ(info->baseHP, 10);
-    EXPECT_EQ(info->baseAttack, 25);
+    EXPECT_EQ(info->baseAttack, 20);
     EXPECT_EQ(info->baseDefense, 25);
-    EXPECT_EQ(info->baseSpeed, 105);
+    EXPECT_EQ(info->baseSpeed, 110);
     EXPECT_EQ(info->baseSpAttack, 55);
     EXPECT_EQ(info->baseSpDefense, 45);
     EXPECT_EQ(info->types[0], TYPE_GHOST);
@@ -2949,9 +2949,9 @@ TEST("Sigma dex: riftlees has the data from its species file")
 {
     const struct SpeciesInfo *info = &gSpeciesInfo[SPECIES_RIFTLEES];
     EXPECT_EQ(info->baseHP, 35);
-    EXPECT_EQ(info->baseAttack, 50);
+    EXPECT_EQ(info->baseAttack, 40);
     EXPECT_EQ(info->baseDefense, 50);
-    EXPECT_EQ(info->baseSpeed, 120);
+    EXPECT_EQ(info->baseSpeed, 130);
     EXPECT_EQ(info->baseSpAttack, 100);
     EXPECT_EQ(info->baseSpDefense, 70);
     EXPECT_EQ(info->types[0], TYPE_GHOST);

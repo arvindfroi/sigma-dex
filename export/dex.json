@@ -29518,7 +29518,15 @@
           "level": 40
         }
       ],
-      "forms": [],
+      "forms": [
+        {
+          "name": "Unmasked",
+          "changes": "battle",
+          "how": "Disguise: the first hit knocks its mask off and it turns into this form (like Mimikyu's Busted form). It wears the mask again after the battle.",
+          "look": "Its mask has fallen off. Under the white hood with black and white stripes there is only a black void with two small glowing red eyes. Its cloth is greyer and grainy, as if it has gone dirty, and its long wavy striped tail tapers to a point.",
+          "sid": "phantomb-form-unmasked"
+        }
+      ],
       "learnset": {
         "level_up": [
           {
@@ -29760,7 +29768,15 @@
         "rare": null
       },
       "evolutions": [],
-      "forms": [],
+      "forms": [
+        {
+          "name": "Unmasked",
+          "changes": "battle",
+          "how": "Disguise: the first hit knocks its mask off and it turns into this form (like Mimikyu's Busted form). It wears the mask again after the battle.",
+          "look": "Its mask has fallen off: under the hood of its grey, grainy cloak there is only a black void with two small glowing red eyes. Two wide ragged cloak wings spread from its sides, it has two black clawed hands and a long striped tail.",
+          "sid": "sjef-form-unmasked"
+        }
+      ],
       "learnset": {
         "level_up": [
           {
@@ -36124,11 +36140,11 @@
       },
       "base_stats": {
         "hp": 10,
-        "attack": 25,
+        "attack": 20,
         "defense": 25,
         "sp_attack": 55,
         "sp_defense": 45,
-        "speed": 105
+        "speed": 110
       },
       "ev_yield": {
         "speed": 1
@@ -36387,11 +36403,11 @@
       },
       "base_stats": {
         "hp": 35,
-        "attack": 50,
+        "attack": 40,
         "defense": 50,
         "sp_attack": 100,
         "sp_defense": 70,
-        "speed": 120
+        "speed": 130
       },
       "ev_yield": {
         "speed": 2

@@ -24,26 +24,24 @@ abilities:
   designer: Arvind
 - id: barren-dunes
   name: Barren Dunes
-  effect: '1. Rock Power: Rock-type moves får 1.5x power.
+  description: Calls a fierce sandstorm that hurts more, and Rock moves ignore abilities.
+  effect: '1. Sterkt vær: starter når Pokémonen kommer inn og varer til ingen Pokémon med evnen er på
+    banen (som Primordial Sea). Regn, sol, sand og snø kan ikke erstatte det; bare andre sterke vær (Primordial
+    Sea, Desolate Land, Delta Stream, Wither Storm og den andre av Cryonic Glacier / Barren Dunes) og
+    Climate change kan. Den som kommer inn sist, bestemmer.
 
-    2. Stone Resilience: Rock-type Pokémon får 1.5x Special Defense.
+    2. Alt Sandstorm gjør: Rock-type Pokémon får 1.5x Special Defense, Sand Rush, Sand Force og Sand Veil
+    virker, Shore Up healer 2/3, Weather Ball blir Rock, Dust Devil bommer aldri.
 
-    3. Geological Conversion: Ground-type moves brukt av Rock-type Pokémon blir konvertert til Rock-type
-    moves.
+    3. Hardere sand: alle som ikke er Rock, Ground eller Steel mister 1/10 av maks HP hver runde (vanlig
+    Sandstorm: 1/16). Gjelder alle på banen, også egen makker. Overcoat, Magic Guard og Safety Goggles
+    beskytter.
 
-    4. Water Suppression: Water-type moves gjør 0.5x damage.
-
-    5. Sterkt vær: starter når Pokémonen kommer inn og varer til ingen Pokémon med evnen er på banen (som
-    Primordial Sea). Regn, sol, sand og snø kan ikke erstatte det; bare de andre sterke værene og Climate
-    change kan.
-
-    6. Teller som Sandstorm for alt annet: Sand Rush, Sand Force og Sand Veil virker, Shore Up healer
-    2/3, Weather Ball blir Rock, Dust Devil bommer aldri.
-
-    7. Skade per runde som Sandstorm: alle som ikke er Rock, Ground eller Steel mister 1/16 av maks HP
-    hver runde (Overcoat, Magic Guard og Safety Goggles beskytter).'
-  notes: 'Regler 5-7: Arvind 19 Dec 2026 (sand gjør chip-skade som vanlig Sandstorm). Ikke bygget inn
-    i spillet ennå.'
+    4. Steinbrudd: Rock-type moves ignorerer målets abilities (som Mold Breaker), uansett hvem som bruker
+    dem. Sturdy, Multiscale, Wonder Guard, Ice Scales, Disguise og Sand Veil stopper dem ikke, og Stealth
+    Rock går gjennom Magic Bounce.'
+  notes: 'Ny versjon: Arvind 20 Dec 2026 (erstatter 1.5x-boost, typebytte og Water-demping; skade 1/16
+    -> 1/10). Ikke bygget inn i spillet ennå.'
 - id: better-late
   name: Better Late
   description: Has gotten ready
@@ -94,23 +92,33 @@ abilities:
     switching out remove it.
 - id: cryonic-glacier
   name: Cryonic Glacier
-  effect: '1. Ice Power: Ice-type moves får 1.5x power.
+  description: Calls a glacier. Pokémon that aren't Ice-type freeze after 3 turns on the field.
+  effect: '1. Sterkt vær: starter når Pokémonen kommer inn og varer til ingen Pokémon med evnen er på
+    banen (som Primordial Sea). Regn, sol, sand og snø kan ikke erstatte det; bare andre sterke vær (Primordial
+    Sea, Desolate Land, Delta Stream, Wither Storm og den andre av Cryonic Glacier / Barren Dunes) og
+    Climate change kan. Den som kommer inn sist, bestemmer.
 
-    2. Frozen Resilience: Ice-type Pokémon får 1.5x Defense.
+    2. Alt Snow gjør: Ice-type Pokémon får 1.5x Defense, Blizzard bommer aldri, Aurora Veil kan brukes,
+    Slush Rush, Ice Body og Snow Cloak virker, Weather Ball blir Ice. Ingen skade per runde.
 
-    3. Frozen Conversion: Water-type moves brukt av Ice-type Pokémon blir konvertert til Ice-type moves.
+    3. Isklokke: hver Pokémon som ikke er Ice-type får en klokke på 3 runder når den kommer inn på banen
+    (som Perish Song). Når klokken når 0 ved slutten av runden, blir den frozen. Gjelder alle på banen,
+    også egen makker, og også Fire-type Pokémon.
 
-    4. Fire Suppression: Fire-type moves gjør 0.5x damage.
+    4. Klokken starter på nytt når Pokémonen byttes ut og kommer inn igjen, og når den tiner.
 
-    5. Sterkt vær: starter når Pokémonen kommer inn og varer til ingen Pokémon med evnen er på banen (som
-    Primordial Sea). Regn, sol, sand og snø kan ikke erstatte det; bare de andre sterke værene og Climate
-    change kan.
+    5. Frysen trumfer annen status: burn, poison, sleep eller paralysis byttes ut med frozen, og den gamle
+    statusen kommer ikke tilbake.
 
-    6. Teller som Snow for alt annet: Blizzard bommer aldri, Aurora Veil kan brukes, Slush Rush, Ice Body
-    og Snow Cloak virker, Weather Ball blir Ice.
+    6. Beskyttet: Ice-type Pokémon, Safeguard, Misty Terrain og Pokémon som ikke kan få status (for eksempel
+    Comatose, Purifying Salt, Shields Down med skjoldet oppe, Crystal Body, Egg Armor, Feather Coat og
+    Magma Armor).
 
-    7. Ingen skade per runde.'
-  notes: 'Regler 5-7: Arvind 19 Dec 2026. Ikke bygget inn i spillet ennå.'
+    7. Tining som vanlig: sjansen hver runde, Lum Berry, Heal Bell, Aromatherapy, Natural Cure ved bytte
+    og å bli truffet av et Fire-trekk. All frys fra isbreen smelter når isbreen forsvinner (Pokémonen
+    med evnen går ut eller besvimer, eller et annet sterkt vær tar over).'
+  notes: 'Ny versjon: Arvind 20 Dec 2026 (erstatter 1.5x-boost, typebytte og Fire-demping). Ikke bygget
+    inn i spillet ennå.'
 - id: crystal-body
   name: Crystal Body
   description: Prevents its stats from being lowered, immune to status conditions.

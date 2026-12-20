@@ -57,13 +57,12 @@ evolutions: []
 #     note:              # anything else worth knowing
 
 # --- Forms: other forms of this Pokemon (only what differs from the normal form) ---
-forms: []
-# forms:
-#   - name: Winter form    # what the form is called
-#     changes: looks       # looks = only its pictures | battle = its type, stats or ability too
-#     how: It turns white when it snows.   # how and when it changes form
-#     types: [Ice]         # only if they differ
-#     look: It is white with ...           # what it looks like in this form
+forms:
+  - name: Unmasked
+    changes: battle
+    how: "Disguise: the first hit knocks its mask off and it turns into this form (like Mimikyu's Busted form). It wears the mask again after the battle."
+    look: "Its mask has fallen off: under the hood of its grey, grainy cloak there is only a black void with two small glowing red eyes. Two wide ragged cloak wings spread from its sides, it has two black clawed hands and a long striped tail."
+    sid: sjef-form-unmasked
 
 # --- Moves ---
 learnset:
