@@ -114,11 +114,14 @@ abilities:
     Comatose, Purifying Salt, Shields Down med skjoldet oppe, Crystal Body, Egg Armor, Feather Coat og
     Magma Armor).
 
-    7. Tining som vanlig: sjansen hver runde, Lum Berry, Heal Bell, Aromatherapy, Natural Cure ved bytte
+    7. Aurora Veil: klokken står stille for Pokémonene på den siden mens sløret er oppe (5 runder, 8 med
+    Light Clay), og går videre når sløret faller. Sløret tiner ikke dem som allerede er frosne.
+
+    8. Tining som vanlig: sjansen hver runde, Lum Berry, Heal Bell, Aromatherapy, Natural Cure ved bytte
     og å bli truffet av et Fire-trekk. All frys fra isbreen smelter når isbreen forsvinner (Pokémonen
     med evnen går ut eller besvimer, eller et annet sterkt vær tar over).'
-  notes: 'Ny versjon: Arvind 20 Dec 2026 (erstatter 1.5x-boost, typebytte og Fire-demping). Ikke bygget
-    inn i spillet ennå.'
+  notes: 'Ny versjon: Arvind 20 Dec 2026 (erstatter 1.5x-boost, typebytte og Fire-demping). Aurora Veil-regelen:
+    Arvind 20 Dec. Ikke bygget inn i spillet ennå.'
 - id: crystal-body
   name: Crystal Body
   description: Prevents its stats from being lowered, immune to status conditions.
