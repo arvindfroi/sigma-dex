@@ -45896,15 +45896,15 @@
         "hidden": "Compound Eyes"
       },
       "base_stats": {
-        "hp": 30,
-        "attack": 35,
-        "defense": 53,
+        "hp": 25,
+        "attack": 30,
+        "defense": 43,
         "sp_attack": 43,
-        "sp_defense": 67,
-        "speed": 67
+        "sp_defense": 52,
+        "speed": 57
       },
       "ev_yield": {
-        "sp_defense": 1
+        "speed": 1
       },
       "catch_rate": 190,
       "base_exp": 64,
@@ -45923,7 +45923,7 @@
         {
           "into": "cicadj",
           "method": "level",
-          "level": 28
+          "level": 20
         }
       ],
       "forms": [],
@@ -45992,6 +45992,22 @@
           {
             "level": 41,
             "move": "Thunderbolt"
+          },
+          {
+            "level": 46,
+            "move": "Hyper Voice"
+          },
+          {
+            "level": 50,
+            "move": "Thunder"
+          },
+          {
+            "level": 56,
+            "move": "Overdrive"
+          },
+          {
+            "level": 60,
+            "move": "Boomburst"
           }
         ],
         "tm_hm": [

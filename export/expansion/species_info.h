@@ -7104,16 +7104,16 @@
 
     [SPECIES_SUBWOOCA] =
     {
-        .baseHP = 30,
-        .baseAttack = 35,
-        .baseDefense = 53,
-        .baseSpeed = 67,
+        .baseHP = 25,
+        .baseAttack = 30,
+        .baseDefense = 43,
+        .baseSpeed = 57,
         .baseSpAttack = 43,
-        .baseSpDefense = 67,
+        .baseSpDefense = 52,
         .types = MON_TYPES(TYPE_BUG, TYPE_ELECTRIC),
         .catchRate = 190,
         .expYield = 64,
-        .evYield_SpDefense = 1,
+        .evYield_Speed = 1,
         .genderRatio = PERCENT_FEMALE(50),
         .eggCycles = 20,
         .friendship = STANDARD_FRIENDSHIP,
@@ -7150,7 +7150,7 @@
         .levelUpLearnset = sSubwoocaLevelUpLearnset,
         .teachableLearnset = sSubwoocaTeachableLearnset,
         .eggMoveLearnset = sSubwoocaEggMoveLearnset,
-        .evolutions = EVOLUTION({EVO_LEVEL, 28, SPECIES_CICADJ}),
+        .evolutions = EVOLUTION({EVO_LEVEL, 20, SPECIES_CICADJ}),
         FOOTPRINT(QuestionMark)
     },
 

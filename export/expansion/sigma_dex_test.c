@@ -3900,12 +3900,12 @@ SINGLE_BATTLE_TEST("Sigma dex: Eivi can use its first move in battle")
 TEST("Sigma dex: Subwooca has the data from its species file")
 {
     const struct SpeciesInfo *info = &gSpeciesInfo[SPECIES_SUBWOOCA];
-    EXPECT_EQ(info->baseHP, 30);
-    EXPECT_EQ(info->baseAttack, 35);
-    EXPECT_EQ(info->baseDefense, 53);
-    EXPECT_EQ(info->baseSpeed, 67);
+    EXPECT_EQ(info->baseHP, 25);
+    EXPECT_EQ(info->baseAttack, 30);
+    EXPECT_EQ(info->baseDefense, 43);
+    EXPECT_EQ(info->baseSpeed, 57);
     EXPECT_EQ(info->baseSpAttack, 43);
-    EXPECT_EQ(info->baseSpDefense, 67);
+    EXPECT_EQ(info->baseSpDefense, 52);
     EXPECT_EQ(info->types[0], TYPE_BUG);
     EXPECT_EQ(info->types[1], TYPE_ELECTRIC);
     EXPECT_EQ(info->abilities[0], ABILITY_SWARM);
