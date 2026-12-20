@@ -25,8 +25,8 @@ abilities:
   hidden: Transistor     # optional
 
 base_stats:              # each 1-255
-  hp: 65
-  attack: 60
+  hp: 60
+  attack: 65
   defense: 120
   sp_attack: 130
   sp_defense: 120
