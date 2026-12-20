@@ -29181,7 +29181,7 @@
     },
     {
       "dex": 109,
-      "name": "Big musi",
+      "name": "Big Musi",
       "credits": {
         "designer": "Arvind",
         "artist": "Arvind"
@@ -60749,7 +60749,7 @@
     },
     {
       "dex": 251,
-      "name": "de es lite",
+      "name": "De es lite",
       "credits": {
         "designer": "Arvind",
         "artist": "Arvind"
@@ -60880,7 +60880,9 @@
           "Frustration",
           "Thunderbolt",
           "Thunder",
+          "Earthquake",
           "Return",
+          "Brick Break",
           "Double Team",
           "Facade",
           "Rest",
@@ -60893,9 +60895,7 @@
           "Substitute",
           "Electroweb",
           "Eerie Impulse",
-          "Electric Terrain",
-          "Brick Break",
-          "Earthquake"
+          "Electric Terrain"
         ],
         "tutor": [
           "Body Slam",

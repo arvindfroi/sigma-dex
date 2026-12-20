@@ -116,8 +116,8 @@ What is still missing for each one: [TODO.md](TODO.md)
 | 105 | [Geronimok](data/species/obsidog-utvikling.yaml) | Dark / Rock | Guard Dog, Intimidate, Rough Skin (H) | 555 |  | 76% |
 | 106 | [Slamquake](data/species/slamquake.yaml) | Steel / Ground | Flash Fire, Steam Engine, Sand Force (H) | 500 |  | 83% |
 | 107 | [Limulk](data/species/limulk.yaml) | Fighting | Anger Point, Heckler, Soundproof (H) | 369 | Mortbulk (Lv 35) | 83% |
-| 108 | [Mortbulk](data/species/mortbulk.yaml) | Fighting | Anger Point, Heckler, Soundproof (H) | 485 | Big musi (Lv 55) | 83% |
-| 109 | [Big musi](data/species/big-musi.yaml) | Fighting | Fluffy, Heckler, Soundproof (H) | 545 |  | 79% |
+| 108 | [Mortbulk](data/species/mortbulk.yaml) | Fighting | Anger Point, Heckler, Soundproof (H) | 485 | Big Musi (Lv 55) | 83% |
+| 109 | [Big Musi](data/species/big-musi.yaml) | Fighting | Fluffy, Heckler, Soundproof (H) | 545 |  | 79% |
 | 110 | [Phantomb](data/species/phantomb.yaml) | Ghost / Flying | Disguise | 280 | Phantail (Lv 40) | 83% |
 | 111 | [Phantail](data/species/sjef.yaml) | Ghost / Flying | Disguise | 480 |  | 83% |
 | 112 | [Oraclet](data/species/oraclet.yaml) | Psychic | Egg Armor, Magic Guard (H) | 300 | Oraclaw (Lv 38) | 83% |
@@ -259,7 +259,7 @@ What is still missing for each one: [TODO.md](TODO.md)
 | 248 | [Everdark](data/species/everdark.yaml) | Dark / Psychic | Armor Tail, Dark Aura (H) | 680 |  | 83% |
 | 249 | [Zyzzfu](data/species/zyzzfu.yaml) | Electric / Fighting | Unseen Fist, Surge Surfer (H) | 600 |  | 83% |
 | 250 | [gb vance](data/species/gb-vance.yaml) | Electric | Download, Analytic | 480 |  | 76% |
-| 251 | [de es lite](data/species/de-es-lite.yaml) | Electric | Download, Analytic | 600 |  | 76% |
+| 251 | [De es lite](data/species/de-es-lite.yaml) | Electric | Download, Analytic | 600 |  | 76% |
 | 252 | [Malenio](data/species/malenio.yaml) | Bug / Steel | Scarlet Rot | 580 |  | 83% |
 | 253 | [Sandrema](data/species/sandrema.yaml) | Fairy / Ground | Lullaby | 600 |  | 83% |
 | 254 | [Meowthscot](data/species/meowthwo.yaml) | Normal | Second Amendment | 300 |  | 83% |

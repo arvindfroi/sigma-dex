@@ -2273,7 +2273,7 @@ SINGLE_BATTLE_TEST("Sigma dex: Mortbulk can use its first move in battle")
     }
 }
 
-TEST("Sigma dex: Big musi has the data from its species file")
+TEST("Sigma dex: Big Musi has the data from its species file")
 {
     const struct SpeciesInfo *info = &gSpeciesInfo[SPECIES_BIG_MUSI];
     EXPECT_EQ(info->baseHP, 115);
@@ -2289,7 +2289,7 @@ TEST("Sigma dex: Big musi has the data from its species file")
     EXPECT_EQ(GetSpeciesName(SPECIES_BIG_MUSI)[0], CHAR_B);
 }
 
-SINGLE_BATTLE_TEST("Sigma dex: Big musi can use its first move in battle")
+SINGLE_BATTLE_TEST("Sigma dex: Big Musi can use its first move in battle")
 {
     GIVEN {
         PLAYER(SPECIES_BIG_MUSI) { Moves(MOVE_FOCUS_ENERGY); }
@@ -4737,7 +4737,7 @@ SINGLE_BATTLE_TEST("Sigma dex: gb vance can use its first move in battle")
     }
 }
 
-TEST("Sigma dex: de es lite has the data from its species file")
+TEST("Sigma dex: De es lite has the data from its species file")
 {
     const struct SpeciesInfo *info = &gSpeciesInfo[SPECIES_DE_ES_LITE];
     EXPECT_EQ(info->baseHP, 100);
@@ -4753,7 +4753,7 @@ TEST("Sigma dex: de es lite has the data from its species file")
     EXPECT_EQ(GetSpeciesName(SPECIES_DE_ES_LITE)[0], CHAR_D);
 }
 
-SINGLE_BATTLE_TEST("Sigma dex: de es lite can use its first move in battle")
+SINGLE_BATTLE_TEST("Sigma dex: De es lite can use its first move in battle")
 {
     GIVEN {
         PLAYER(SPECIES_DE_ES_LITE) { Moves(MOVE_FAKE_OUT); }

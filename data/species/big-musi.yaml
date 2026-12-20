@@ -1,6 +1,6 @@
 # Sigma Dex species file. What every field means: docs/DEX_DATA.md#field-guide
 dex: 109
-name: Big musi
+name: Big Musi
 
 credits:
   designer: Arvind       # who came up with it (Discord name)
@@ -10,7 +10,7 @@ types: [Fighting]        # 1 or 2 types, e.g. [Grass, Steel]
 
 # --- Pokedex page ---
 category: Big Fist       # e.g. Seed  (shown in game as "Seed Pokemon"), max 12 characters
-description: |           # the Pokedex entry text: max 4 lines of about 40 characters
+description: |           # the Pokedex entry text: max 3 lines of about 40 characters (the game shows 3)
   Its fur is so thick that punches bounce
   right off it. It rarely moves, but when
   it does, its fists can flatten a house.

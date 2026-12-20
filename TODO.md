@@ -591,7 +591,7 @@ DS sprites for Origin HeartGold (approved in the sprite studio, not counted in t
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #109 [Big musi](data/species/big-musi.yaml) - 79%
+### #109 [Big Musi](data/species/big-musi.yaml) - 79%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon, cry
@@ -1282,7 +1282,7 @@ DS sprites for Origin HeartGold (approved in the sprite studio, not counted in t
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon, shiny palette, cry
 
-### #251 [de es lite](data/species/de-es-lite.yaml) - 76%
+### #251 [De es lite](data/species/de-es-lite.yaml) - 76%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon, shiny palette, cry

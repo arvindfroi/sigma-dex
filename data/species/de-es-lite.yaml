@@ -1,6 +1,6 @@
 # Sigma Dex species file. What every field means: docs/DEX_DATA.md#field-guide
 dex: 251
-name: de es lite
+name: De es lite
 
 credits:
   designer: Arvind       # who came up with it (Discord name)
@@ -89,9 +89,9 @@ learnset:
     - {level: 72, move: Thunder}
   # e.g. [Cut, Solar Beam] - only the game's TMs and HMs
   tm_hm: [Toxic, Hidden Power, Sunny Day, Hyper Beam, Light Screen, Protect, Rain Dance,
-          Frustration, Thunderbolt, Thunder, Return, Double Team, Facade, Rest, Charge Beam,
-          Endure, Giga Impact, Thunder Wave, Sleep Talk, Swagger, Substitute, Electroweb,
-          Eerie Impulse, Electric Terrain, Brick Break, Earthquake]
+          Frustration, Thunderbolt, Thunder, Earthquake, Return, Brick Break, Double Team,
+          Facade, Rest, Charge Beam, Endure, Giga Impact, Thunder Wave, Sleep Talk, Swagger,
+          Substitute, Electroweb, Eerie Impulse, Electric Terrain]
   # moves a move tutor can teach it
   tutor: [Body Slam, Thunder Fang, Thunder Punch, Volt Switch]
   egg: []                # only needed for the first stage of an evolution line
