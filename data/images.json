@@ -14117,5 +14117,33 @@
     "file": "assets/concept-art/subwocada/8375.jpg",
     "caption": null,
     "editor": "Emil"
+  },
+  {
+    "id": 8376,
+    "species": "subwocada",
+    "file": "assets/concept-art/subwocada/8376.png",
+    "caption": "[ds-front] sprite #1520",
+    "editor": "Emil"
+  },
+  {
+    "id": 8377,
+    "species": "subwocada",
+    "file": "assets/concept-art/subwocada/8377.png",
+    "caption": "[ds-back] sprite #1520",
+    "editor": "Emil"
+  },
+  {
+    "id": 8378,
+    "species": "subwocada",
+    "file": "assets/concept-art/subwocada/8378.png",
+    "caption": "[ds-icon] sprite #1520",
+    "editor": "Emil"
+  },
+  {
+    "id": 8379,
+    "species": "subwocada",
+    "file": "assets/concept-art/subwocada/8379.png",
+    "caption": "[ds-front2] sprite #1520",
+    "editor": "Emil"
   }
 ]
