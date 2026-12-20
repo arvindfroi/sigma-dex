@@ -32,6 +32,8 @@
 # Trainer H ('Koga (Elite Four)') was merged into Trainer M the same day: trainer 703 is Agatha's second team (same
 # room, same trainer class and picture, and Agatha speaks just before the battle, also in the Chinese original).
 # Koga is only the Fuchsia gym leader in Origin. The code H is not used again.
+# Trainer M is Water since 2026-12-20 (was Ghost; Arvind: "ja"). Joar holds it merged with the Water gym, her room in
+# Origin is HGSS Koga's (no ghost room), and the Ghost gym keeps Ghost.
 # gym-bug is a Fairy gym in our game (Arvind, 2026-11-17: "vi vil gjøre bug gym til en fairy gym"); the id stays so
 # claims keep working. Its rule becomes: no Poison or Steel Pokemon (the types strong against Fairy).
 # Trainer AA (Janine) added 2026-11-17 (Arvind: "du kan legge hun til ja det er gøy. skriv at denne personen er
@@ -300,7 +302,7 @@
   - {lv: 93, size: 6, side: against, original: 'Abomasnow 92, Glaceon 92, Jynx 93, Baxcalibur 93, Cloyster 92, Slowbro 93', iv: 30, fmt: both}
 - id: trainer-m
   group: Important trainer
-  type: Ghost
+  type: Water
   place: you meet them a couple of times
   code: Trainer M
   battles: 2

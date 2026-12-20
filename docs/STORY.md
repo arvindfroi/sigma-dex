@@ -697,7 +697,7 @@ Found while counting dialogue (scripts/character_dialogue.py) and checking claim
 GutnDin's idea (he has claimed the role). Arvind: "vi vil gjøre bug gym til en fairy gym". On the website the role
 (id gym-bug, so claims keep working) is Fairy since 2026-11-17. It is the only gym that changes type. With it, the
 gyms cover 15 types: Bug now has no gym, and Ground and Dark have none either (as before; they are only among the
-villains: Giovanni, Ariana, Petrel). The Elite Four (Ice, Fighting, Ghost, Dragon) repeat gym types.
+villains: Giovanni, Ariana, Petrel). The Elite Four (Ice, Fighting, Water, Dragon; Agatha was Ghost until 2026-12-20) repeat gym types.
 
 - **The rule: DONE in a test ROM** ("holy shit. broken på denne gymen. vi går for det"). Azalea Gym's script (file
   866, L393 on) is 203 `PlayerHasSpecies` checks in a row; Bugsy refuses if any party Pokemon is on the list. Now the
