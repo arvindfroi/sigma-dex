@@ -13,29 +13,29 @@
   "#59605b": "#59605b",
   "#635e61": "#635e61",
   "#6e7776": "#6e7776",
-  "#700f00": "#c09038",
+  "#700f00": "#b89838",
   "#778799": "#778799",
-  "#911615": "#d89828",
-  "#a71501": "#e0a000",
+  "#911615": "#d09820",
+  "#a71501": "#d8a000",
   "#a7ad9f": "#a7ad9f",
-  "#ab1a18": "#e8a808",
+  "#ab1a18": "#e0a000",
   "#bfaa96": "#bfaa96",
   "#ccbc9a": "#ccbc9a",
-  "#d3360f": "#f0b000",
+  "#d3360f": "#e8b800",
   "#d3c6b4": "#d3c6b4",
-  "#dd2406": "#f8b808",
+  "#dd2406": "#e8b000",
   "#f1ebc2": "#f1ebc2",
-  "#fa5135": "#f8c028",
-  "#fa6012": "#f8c800",
+  "#fa5135": "#f8c808",
+  "#fa6012": "#f0c800",
   "#fd4a17": "#f8c000",
   "#fdfdee": "#fdfdee",
-  "#fe8f1d": "#e0e058"
+  "#fe8f1d": "#d8e060"
  },
  "follower": {},
  "sliders": [
   {
    "adj": {
-    "hue": 50,
+    "hue": 55,
     "sat": -0.11,
     "light": 0.52
    },
@@ -109,7 +109,7 @@
   "#0f0b0a"
  ],
  "why": "Follows the shiny of Dompap, so the line matches",
- "front": "https://hlkabnevaljtrbldgeqm.supabase.co/storage/v1/object/public/art/tries/dompap-evo/6018-4-169eb975-image.png",
- "by": "",
- "at": "2026-12-19T23:26:36.312Z"
+ "front": "https://hlkabnevaljtrbldgeqm.supabase.co/storage/v1/object/public/art/tries/dompap-evo/drawn-15930-753f7f94.png",
+ "by": "Emil Venge-Kvamme",
+ "at": "2026-12-20T02:06:33.285Z"
 }
