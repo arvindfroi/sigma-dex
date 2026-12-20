@@ -87,18 +87,21 @@ learnset:
     - {level: 37, move: Scary Face}
     - {level: 42, move: Ice Beam}
     - {level: 48, move: Swords Dance}
+    - {level: 49, move: Foul Play}
     - {level: 50, move: Ice Hammer}
     - {level: 51, move: Icicle Crash}
     - {level: 55, move: Double-Edge}
     - {level: 58, move: Mountain Gale}
   # e.g. [Cut, Solar Beam] - only the game's TMs and HMs
-  tm_hm: [Toxic, Hail, Hidden Power, Taunt, Ice Beam, Hyper Beam, Protect, Rain Dance,
-          Frustration, Earthquake, Return, Dig, Brick Break, Double Team, Rock Tomb, Facade,
-          Secret Power, Rest, Attract, Endure, Giga Impact, Stone Edge, Avalanche,
-          Swords Dance, Rock Slide, Sleep Talk, Swagger, Substitute, Heavy Slam, Bulldoze,
-          Play Rough, Liquidation, Body Press, Strength, Rock Smash]
+  tm_hm: [Toxic, Hail, Hidden Power, Sunny Day, Taunt, Ice Beam, Blizzard, Hyper Beam,
+          Protect, Rain Dance, Frustration, Iron Tail, Earthquake, Return, Dig, Brick Break,
+          Double Team, Rock Tomb, Aerial Ace, Torment, Facade, Secret Power, Rest, Attract,
+          Thief, Endure, Payback, Giga Impact, Stone Edge, Avalanche, Swords Dance,
+          Dark Pulse, Rock Slide, Sleep Talk, Swagger, Substitute, Heavy Slam, Bulldoze,
+          Play Rough, Brutal Swing, Liquidation, Body Press, Strength, Rock Smash]
   # moves a move tutor can teach it
-  tutor: [Body Slam, Close Combat, Curse, Ice Fang, Ice Punch, Icicle Spear, Iron Head]
+  tutor: [Body Slam, Close Combat, Curse, Ice Fang, Ice Punch, Icicle Spear, Iron Head,
+          Icy Wind, Snarl, Zen Headbutt, Sucker Punch, Knock Off, Darkest Lariat]
   egg: []                # only needed for the first stage of an evolution line
 
 # --- Where it is found ---
