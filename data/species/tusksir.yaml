@@ -90,7 +90,9 @@ learnset:
     - {level: 49, move: Flamethrower}
     - {level: 50, move: Torch Song}
     - {level: 57, move: Inferno}
-    - {level: 78, move: Flare Blitz}
+    - {level: 60, move: Flare Blitz}
+    - {level: 67, move: Overheat}
+    - {level: 72, move: Boomburst}
   # e.g. [Cut, Solar Beam] - only the game's TMs and HMs
   tm_hm: [Hidden Power, Sunny Day, Hyper Beam, Protect, Rain Dance, Flamethrower,
           Fire Blast, Facade, Rest, Overheat, Endure, Will-O-Wisp, Giga Impact, Sleep Talk,

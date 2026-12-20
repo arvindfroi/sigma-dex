@@ -42770,8 +42770,16 @@
             "move": "Inferno"
           },
           {
-            "level": 78,
+            "level": 60,
             "move": "Flare Blitz"
+          },
+          {
+            "level": 67,
+            "move": "Overheat"
+          },
+          {
+            "level": 72,
+            "move": "Boomburst"
           }
         ],
         "tm_hm": [
