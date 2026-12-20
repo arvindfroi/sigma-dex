@@ -15931,7 +15931,7 @@
       "abilities": {
         "primary": "Broken Swivel",
         "secondary": null,
-        "hidden": null
+        "hidden": "Grass Pelt"
       },
       "base_stats": {
         "hp": 45,
@@ -42655,7 +42655,7 @@
       "abilities": {
         "primary": "Heat Vocoder",
         "secondary": null,
-        "hidden": null
+        "hidden": "Vocal Virtuoso"
       },
       "base_stats": {
         "hp": 105,

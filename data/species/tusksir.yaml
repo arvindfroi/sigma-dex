@@ -22,7 +22,7 @@ body_color: red          # red blue yellow green black brown purple gray white p
 abilities:
   primary: Heat Vocoder
   secondary:             # optional
-  hidden:                # optional
+  hidden: Vocal Virtuoso # optional
 
 base_stats:              # each 1-255
   hp: 105

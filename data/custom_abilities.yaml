@@ -158,7 +158,9 @@ abilities:
   description: Halves damage from Ice-Type moves, freeze immune
   effect: 'Halves damage from Ice-Type moves.
 
-    Can’t be frozen. If user gains this ability while frozen it thaws out'
+    Can’t be frozen. If user gains this ability while frozen it thaws out.
+
+    Immune to hail.'
   designer: Emil
 - id: fog-of-war
   name: Fog Of War

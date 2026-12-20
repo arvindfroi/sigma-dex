@@ -22,7 +22,7 @@ body_color: brown        # red blue yellow green black brown purple gray white p
 abilities:
   primary: Broken Swivel
   secondary:             # optional
-  hidden:                # optional
+  hidden: Grass Pelt     # optional
 
 base_stats:              # each 1-255
   hp: 45

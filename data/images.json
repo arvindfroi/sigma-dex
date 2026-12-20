@@ -14049,13 +14049,6 @@
     "editor": "Noora"
   },
   {
-    "id": 8296,
-    "species": "dompap-evo",
-    "file": "assets/concept-art/dompap-evo/8296.png",
-    "caption": "[ds-front] sprite #1504",
-    "editor": "Emil Venge-Kvamme"
-  },
-  {
     "id": 8299,
     "species": "dompap-evo",
     "file": "assets/concept-art/dompap-evo/8299.png",
@@ -14081,6 +14074,13 @@
     "species": "dompap-evo",
     "file": "assets/concept-art/dompap-evo/8320.png",
     "caption": "[ds-icon] sprite #1507",
+    "editor": "Emil Venge-Kvamme"
+  },
+  {
+    "id": 8323,
+    "species": "dompap-evo",
+    "file": "assets/concept-art/dompap-evo/8323.png",
+    "caption": "[ds-front] sprite #1508",
     "editor": "Emil Venge-Kvamme"
   }
 ]
