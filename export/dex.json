@@ -45898,10 +45898,10 @@
       "base_stats": {
         "hp": 30,
         "attack": 35,
-        "defense": 60,
-        "sp_attack": 65,
-        "sp_defense": 70,
-        "speed": 60
+        "defense": 53,
+        "sp_attack": 43,
+        "sp_defense": 67,
+        "speed": 67
       },
       "ev_yield": {
         "sp_defense": 1
