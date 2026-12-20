@@ -99,6 +99,7 @@ learnset:
     - {level: 55, move: Close Combat}
     - {level: 59, move: Hammer Arm}
     - {level: 66, move: Double-Edge}
+    - {level: 70, move: Knock Off}
     - {level: 79, move: Pain Split}
   # e.g. [Cut, Solar Beam] - only the game's TMs and HMs
   tm_hm: [Focus Punch, Toxic, Bulk Up, Hidden Power, Sunny Day, Taunt, Hyper Beam, Protect,

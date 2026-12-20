@@ -29353,6 +29353,10 @@
             "move": "Double-Edge"
           },
           {
+            "level": 70,
+            "move": "Knock Off"
+          },
+          {
             "level": 79,
             "move": "Pain Split"
           }
