@@ -50775,9 +50775,147 @@
       "evolutions": [],
       "forms": [],
       "learnset": {
-        "level_up": [],
-        "tm_hm": [],
-        "tutor": [],
+        "level_up": [
+          {
+            "level": 1,
+            "move": "Ember"
+          },
+          {
+            "level": 1,
+            "move": "Leer"
+          },
+          {
+            "level": 1,
+            "move": "Scratch"
+          },
+          {
+            "level": 1,
+            "move": "Smokescreen"
+          },
+          {
+            "level": 1,
+            "move": "Tackle"
+          },
+          {
+            "level": 8,
+            "move": "Thunder Wave"
+          },
+          {
+            "level": 12,
+            "move": "Dragon Breath"
+          },
+          {
+            "level": 16,
+            "move": "Bite"
+          },
+          {
+            "level": 17,
+            "move": "Howl"
+          },
+          {
+            "level": 20,
+            "move": "Dragon Tail"
+          },
+          {
+            "level": 23,
+            "move": "Quick Attack"
+          },
+          {
+            "level": 27,
+            "move": "Incinerate"
+          },
+          {
+            "level": 34,
+            "move": "Lava Plume"
+          },
+          {
+            "level": 36,
+            "move": "Take Down"
+          },
+          {
+            "level": 40,
+            "move": "Dragon Pulse"
+          },
+          {
+            "level": 47,
+            "move": "Fire Lash"
+          },
+          {
+            "level": 55,
+            "move": "Inferno"
+          },
+          {
+            "level": 58,
+            "move": "Flare Blitz"
+          },
+          {
+            "level": 62,
+            "move": "Draco Meteor"
+          },
+          {
+            "level": 67,
+            "move": "Dragon Energy"
+          }
+        ],
+        "tm_hm": [
+          "Focus Punch",
+          "Dragon Claw",
+          "Roar",
+          "Toxic",
+          "Hidden Power",
+          "Sunny Day",
+          "Taunt",
+          "Hyper Beam",
+          "Protect",
+          "Rain Dance",
+          "Frustration",
+          "Solar Beam",
+          "Iron Tail",
+          "Earthquake",
+          "Return",
+          "Dig",
+          "Brick Break",
+          "Flamethrower",
+          "Fire Blast",
+          "Rock Tomb",
+          "Facade",
+          "Secret Power",
+          "Rest",
+          "Attract",
+          "Thief",
+          "Overheat",
+          "Focus Blast",
+          "Endure",
+          "Will-O-Wisp",
+          "Giga Impact",
+          "Captivate",
+          "Rock Slide",
+          "Sleep Talk",
+          "Swagger",
+          "Substitute",
+          "Flame Charge",
+          "Bulldoze",
+          "Mystical Fire",
+          "Cut",
+          "Strength",
+          "Rock Smash"
+        ],
+        "tutor": [
+          "Curse",
+          "Power-Up Punch",
+          "Thunder Punch",
+          "Outrage",
+          "Body Slam",
+          "Heat Wave",
+          "Draco Meteor",
+          "Fire Fang",
+          "Dragon Dance",
+          "Fire Punch",
+          "Draco Meteor",
+          "Flare Blitz",
+          "Outrage",
+          "Dragon Dance"
+        ],
         "egg": []
       },
       "encounters": [],

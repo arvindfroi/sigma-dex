@@ -4205,6 +4205,34 @@ SINGLE_BATTLE_TEST("Sigma dex: Mantrage can use its first move in battle")
     }
 }
 
+TEST("Sigma dex: Nova has the data from its species file")
+{
+    const struct SpeciesInfo *info = &gSpeciesInfo[SPECIES_NOVA];
+    EXPECT_EQ(info->baseHP, 85);
+    EXPECT_EQ(info->baseAttack, 96);
+    EXPECT_EQ(info->baseDefense, 92);
+    EXPECT_EQ(info->baseSpeed, 84);
+    EXPECT_EQ(info->baseSpAttack, 100);
+    EXPECT_EQ(info->baseSpDefense, 85);
+    EXPECT_EQ(info->types[0], TYPE_FIRE);
+    EXPECT_EQ(info->types[1], TYPE_DRAGON);
+    EXPECT_EQ(info->abilities[0], ABILITY_FLAME_BODY);
+    EXPECT_EQ(info->levelUpLearnset[0].move, MOVE_EMBER);
+    EXPECT_EQ(GetSpeciesName(SPECIES_NOVA)[0], CHAR_N);
+}
+
+SINGLE_BATTLE_TEST("Sigma dex: Nova can use its first move in battle")
+{
+    GIVEN {
+        PLAYER(SPECIES_NOVA) { Moves(MOVE_EMBER); }
+        OPPONENT(SPECIES_WOBBUFFET);
+    } WHEN {
+        TURN { MOVE(player, MOVE_EMBER); }
+    } SCENE {
+        ANIMATION(ANIM_TYPE_MOVE, MOVE_EMBER, player);
+    }
+}
+
 TEST("Sigma dex: Santrock has the data from its species file")
 {
     const struct SpeciesInfo *info = &gSpeciesInfo[SPECIES_SANTROCK];
