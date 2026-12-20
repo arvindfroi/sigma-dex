@@ -36,7 +36,7 @@ A Pokemon is complete when every item below is filled in. What each field means:
 | Art | back sprite | 4 / 240 |
 | Art | icon | 4 / 240 |
 | Art | footprint | 221 / 240 |
-| Art | shiny palette | 162 / 240 |
+| Art | shiny palette | 164 / 240 |
 | Art | cry | 188 / 240 |
 
 DS sprites for Origin HeartGold (approved in the sprite studio, not counted in the percentages):
@@ -1214,17 +1214,17 @@ DS sprites for Origin HeartGold (approved in the sprite studio, not counted in t
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #238 [Draugaz](data/species/draugaz.yaml) - 69%
+### #238 [Draugaz](data/species/draugaz.yaml) - 72%
 
 - **Location:** encounters
 - **Design:** concept
-- **Art:** front sprite, front animation frame, back sprite, icon, footprint, shiny palette, cry
+- **Art:** front sprite, front animation frame, back sprite, icon, footprint, cry
 
-### #239 [Quiboasis](data/species/quiboasis.yaml) - 69%
+### #239 [Quiboasis](data/species/quiboasis.yaml) - 72%
 
 - **Location:** encounters
 - **Design:** concept
-- **Art:** front sprite, front animation frame, back sprite, icon, footprint, shiny palette, cry
+- **Art:** front sprite, front animation frame, back sprite, icon, footprint, cry
 
 ### #240 [Javeljar](data/species/javeljar.yaml) - 34%
 

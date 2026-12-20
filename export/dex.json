@@ -42693,10 +42693,10 @@
         "hidden": "Vocal Virtuoso"
       },
       "base_stats": {
-        "hp": 120,
+        "hp": 125,
         "attack": 65,
         "defense": 70,
-        "sp_attack": 125,
+        "sp_attack": 120,
         "sp_defense": 85,
         "speed": 50
       },
@@ -57410,7 +57410,7 @@
         "back_sprite": null,
         "icon": null,
         "footprint": null,
-        "shiny_palette": null,
+        "shiny_palette": "assets/shiny/draugaz.json",
         "cry": null
       },
       "engine": {
@@ -57692,7 +57692,7 @@
         "back_sprite": null,
         "icon": null,
         "footprint": null,
-        "shiny_palette": null,
+        "shiny_palette": "assets/shiny/quiboasis.json",
         "cry": null
       },
       "engine": {

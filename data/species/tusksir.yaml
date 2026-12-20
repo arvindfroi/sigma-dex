@@ -25,10 +25,10 @@ abilities:
   hidden: Vocal Virtuoso # optional
 
 base_stats:              # each 1-255
-  hp: 120
+  hp: 125
   attack: 65
   defense: 70
-  sp_attack: 125
+  sp_attack: 120
   sp_defense: 85
   speed: 50
 
