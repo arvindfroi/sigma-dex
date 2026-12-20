@@ -19,7 +19,7 @@ body_color:              # red blue yellow green black brown purple gray white p
 abilities:
   primary: Feather Coat
   secondary: Vocal Virtuoso # optional
-  hidden: Cheek Pouch    # optional
+  hidden: Cud Chew       # optional
 
 base_stats:              # each 1-255
   hp: 112

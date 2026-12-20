@@ -189,7 +189,7 @@ What is still missing for each one: [TODO.md](TODO.md)
 | 178 | [Leo](data/species/leo.yaml) | Ice / Water | Arctic Swimmer, Oblivious, Thick Fat (H) | 280 | Leorime (Lv 25) | 83% |
 | 179 | [Leorime](data/species/leorime.yaml) | Ice / Water | Arctic Swimmer, Oblivious, Thick Fat (H) | 450 | Leothrax (Lv 42) | 83% |
 | 180 | [Leothrax](data/species/leothrax.yaml) | Ice / Dragon | Arctic Swimmer, Marvel Scale, Thick Fat (H) | 530 |  | 83% |
-| 181 | [Ghurtling](data/species/ghurtling.yaml) | Normal / Poison | Egg Armor, Run Away (H) | 240 | Ghurtle (Lv 25), Ghortoise (Lv 25) | 83% |
+| 181 | [Ghurtling](data/species/ghurtling.yaml) | Normal / Poison | Egg Armor, Weak Armor, Run Away (H) | 240 | Ghurtle (Lv 25), Ghortoise (Lv 25) | 83% |
 | 182 | [Ghurtle](data/species/ghurtle.yaml) | Poison / Ghost | Anger Shell, Hydration, Dry Skin (H) | 480 |  | 83% |
 | 183 | [Ghortoise](data/species/ghortoise.yaml) | Ghost / Poison | Anger Shell, Overcoat, Sand Rush (H) | 480 |  | 83% |
 | 184 | [Clut](data/species/clut.yaml) | Ground / Poison | Super Simple | 220 |  | 79% |
@@ -201,8 +201,8 @@ What is still missing for each one: [TODO.md](TODO.md)
 | 190 | [Basilikan](data/species/basilikan.yaml) | Water / Fairy | Misty Surfer, Hydration, Regenerator (H) | 500 |  | 72% |
 | 191 | [Vecrot](data/species/vecrot.yaml) | Grass / Ghost | Fog Of War, Leaf Guard, Harvest (H) | 515 |  | 24% |
 | 192 | [Beareter](data/species/beareter.yaml) | Bug / Rock | Sniper, Omnitolerance, Stakeout (H) | 444 |  | 66% |
-| 193 | [Dompap](data/species/dumpap.yaml) | Normal / Flying | Feather Coat, Gluttony, Cheek Pouch (H) | 280 | Dompompous (Lv 30) | 28% |
-| 194 | [Dompompous](data/species/dompap-evo.yaml) | Normal / Flying | Feather Coat, Vocal Virtuoso, Cheek Pouch (H) | 495 |  | 38% |
+| 193 | [Dompap](data/species/dumpap.yaml) | Normal / Flying | Feather Coat, Gluttony, Cud Chew (H) | 280 | Dompompous (Lv 30) | 28% |
+| 194 | [Dompompous](data/species/dompap-evo.yaml) | Normal / Flying | Feather Coat, Vocal Virtuoso, Cud Chew (H) | 495 |  | 38% |
 | 195 | [Mantrage](data/species/kvartide.yaml) | Water / Ghost | Wandering Spirit, Water Absorb, Insomnia (H) | 489 |  | 76% |
 | 196 | [Nova](data/species/staraxe.yaml) | Fire / Dragon | Flame Body, Turboblaze, Dragon's Maw (H) | 542 |  | 34% |
 | 197 | [Pyrax](data/species/pyrax.yaml) | Fire | Flame Body, Turboblaze, Dragon's Maw (H) | 287 | Fusorax (Lv 25) | 34% |

@@ -47595,7 +47595,7 @@
       "body_color": "purple",
       "abilities": {
         "primary": "Egg Armor",
-        "secondary": null,
+        "secondary": "Weak Armor",
         "hidden": "Run Away"
       },
       "base_stats": {
@@ -50047,7 +50047,7 @@
       "abilities": {
         "primary": "Feather Coat",
         "secondary": "Gluttony",
-        "hidden": "Cheek Pouch"
+        "hidden": "Cud Chew"
       },
       "base_stats": {
         "hp": 70,
@@ -50136,7 +50136,7 @@
       "abilities": {
         "primary": "Feather Coat",
         "secondary": "Vocal Virtuoso",
-        "hidden": "Cheek Pouch"
+        "hidden": "Cud Chew"
       },
       "base_stats": {
         "hp": 112,
