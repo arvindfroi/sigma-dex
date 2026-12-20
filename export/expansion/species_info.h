@@ -1233,8 +1233,8 @@
     [SPECIES_BULBTOISE] =
     {
         .baseHP = 70,
-        .baseAttack = 67,
-        .baseDefense = 98,
+        .baseAttack = 60,
+        .baseDefense = 90,
         .baseSpeed = 25,
         .baseSpAttack = 85,
         .baseSpDefense = 140,

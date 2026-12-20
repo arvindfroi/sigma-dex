@@ -26,8 +26,8 @@ abilities:
 
 base_stats:              # each 1-255
   hp: 70
-  attack: 67
-  defense: 98
+  attack: 60
+  defense: 90
   sp_attack: 85
   sp_defense: 140
   speed: 25
@@ -90,11 +90,13 @@ learnset:
     - {level: 33, move: Curse}
     - {level: 35, move: Drill Run}
     - {level: 38, move: Shell Smash}
+    - {level: 38, move: Dig}
     - {level: 40, move: Earth Power}
     - {level: 42, move: Thunderbolt}
     - {level: 45, move: Discharge}
     - {level: 50, move: Flail}
     - {level: 54, move: Thunder}
+    - {level: 60, move: Rising Voltage}
   # e.g. [Cut, Solar Beam] - only the game's TMs and HMs
   tm_hm: [Toxic, Hidden Power, Sunny Day, Hyper Beam, Light Screen, Protect, Rain Dance,
           Frustration, Thunderbolt, Thunder, Earthquake, Return, Dig, Double Team,
@@ -102,7 +104,7 @@ learnset:
           Attract, Charge Beam, Endure, Giga Impact, Flash, Stone Edge, Thunder Wave,
           Stealth Rock, Captivate, Rock Slide, Sleep Talk, Natural Gift, Swagger,
           Substitute, Flash Cannon, Bulldoze, Electroweb, Eerie Impulse, Electric Terrain,
-          High Horsepower]
+          High Horsepower, Strength, Rock Smash]
   # moves a move tutor can teach it
   tutor: [Body Slam, Curse, Earth Power, Endeavor, Volt Switch]
   egg: []                # only needed for the first stage of an evolution line

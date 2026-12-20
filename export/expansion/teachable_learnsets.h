@@ -1267,6 +1267,8 @@ static const u16 sBulbtoiseTeachableLearnset[] = {
     MOVE_EERIE_IMPULSE,
     MOVE_ELECTRIC_TERRAIN,
     MOVE_HIGH_HORSEPOWER,
+    MOVE_STRENGTH,
+    MOVE_ROCK_SMASH,
     MOVE_BODY_SLAM,
     MOVE_CURSE,
     MOVE_EARTH_POWER,
