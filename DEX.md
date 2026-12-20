@@ -196,7 +196,7 @@ What is still missing for each one: [TODO.md](TODO.md)
 | 185 | [Frankline](data/species/franklin.yaml) | Steel / Fairy | Cute Charm, Unburden, Hustle (H) | 327 | Franklion (Lv 28) | 72% |
 | 186 | [Franklion](data/species/franklion.yaml) | Steel / Fairy | Cute Charm, Unburden, Maneo el maneo (H) | 485 |  | 72% |
 | 187 | [Razershell](data/species/razershell.yaml) | Bug / Water | Hyper Cutter, Tera Shell, Sheer Force (H) | 420 | Crabatoa (Shiny Stone) | 69% |
-| 188 | [Crabatoa](data/species/crabatoa.yaml) | Bug / Water | Good as Gold, Tera Shell, Sheer Force (H) | 520 |  | 59% |
+| 188 | [Crabatoa](data/species/crabatoa.yaml) | Bug / Water | Good as Gold, Tera Shell, Sheer Force (H) | 520 |  | 66% |
 | 189 | [Mossodon](data/species/mossodon.yaml) | Grass / Dragon | Root Runner, Quick Feet, Regenerator (H) | 500 |  | 69% |
 | 190 | [Basilikan](data/species/basilikan.yaml) | Water / Fairy | Misty Surfer, Hydration, Regenerator (H) | 500 |  | 72% |
 | 191 | [Vecrot](data/species/vecrot.yaml) | Grass / Ghost | Fog Of War, Leaf Guard, Harvest (H) | 515 |  | 24% |

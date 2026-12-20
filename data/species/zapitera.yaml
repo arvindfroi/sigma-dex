@@ -99,6 +99,7 @@ learnset:
     - {level: 60, move: Brave Bird}
     - {level: 62, move: Steel Beam}
     - {level: 67, move: Zap Cannon}
+    - {level: 70, move: Shift Gear}
   # e.g. [Cut, Solar Beam] - only the game's TMs and HMs
   tm_hm: [Toxic, Hidden Power, Sunny Day, Hyper Beam, Light Screen, Protect, Rain Dance,
           Frustration, Iron Tail, Thunderbolt, Thunder, Return, Psychic, Shadow Ball,

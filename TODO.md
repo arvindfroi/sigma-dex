@@ -26,8 +26,8 @@ A Pokemon is complete when every item below is filled in. What each field means:
 | Breeding | gender | 232 / 240 |
 | Breeding | egg groups | 232 / 240 |
 | Breeding | egg cycles | 232 / 240 |
-| Moves | level-up moves | 233 / 240 |
-| Moves | TM/HM moves | 231 / 240 |
+| Moves | level-up moves | 234 / 240 |
+| Moves | TM/HM moves | 232 / 240 |
 | Location | encounters | 1 / 240 |
 | Design | concept | 226 / 240 |
 | Art | concept art | 239 / 240 |
@@ -998,10 +998,9 @@ DS sprites for Origin HeartGold (approved in the sprite studio, not counted in t
 - **Design:** concept
 - **Art:** front sprite, front animation frame, back sprite, icon, footprint
 
-### #188 [Crabatoa](data/species/crabatoa.yaml) - 59%
+### #188 [Crabatoa](data/species/crabatoa.yaml) - 66%
 
 - **Dex page:** category, description
-- **Moves:** level-up moves, TM/HM moves
 - **Location:** encounters
 - **Design:** concept
 - **Art:** front sprite, front animation frame, back sprite, icon, footprint, cry

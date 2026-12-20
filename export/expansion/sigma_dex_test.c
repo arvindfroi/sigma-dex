@@ -4121,6 +4121,34 @@ SINGLE_BATTLE_TEST("Sigma dex: Razershell can use its first move in battle")
     }
 }
 
+TEST("Sigma dex: Crabatoa has the data from its species file")
+{
+    const struct SpeciesInfo *info = &gSpeciesInfo[SPECIES_CRABATOA];
+    EXPECT_EQ(info->baseHP, 76);
+    EXPECT_EQ(info->baseAttack, 136);
+    EXPECT_EQ(info->baseDefense, 120);
+    EXPECT_EQ(info->baseSpeed, 40);
+    EXPECT_EQ(info->baseSpAttack, 48);
+    EXPECT_EQ(info->baseSpDefense, 100);
+    EXPECT_EQ(info->types[0], TYPE_BUG);
+    EXPECT_EQ(info->types[1], TYPE_WATER);
+    EXPECT_EQ(info->abilities[0], ABILITY_GOOD_AS_GOLD);
+    EXPECT_EQ(info->levelUpLearnset[0].move, MOVE_CRABHAMMER);
+    EXPECT_EQ(GetSpeciesName(SPECIES_CRABATOA)[0], CHAR_C);
+}
+
+SINGLE_BATTLE_TEST("Sigma dex: Crabatoa can use its first move in battle")
+{
+    GIVEN {
+        PLAYER(SPECIES_CRABATOA) { Moves(MOVE_CRABHAMMER); }
+        OPPONENT(SPECIES_WOBBUFFET);
+    } WHEN {
+        TURN { MOVE(player, MOVE_CRABHAMMER); }
+    } SCENE {
+        ANIMATION(ANIM_TYPE_MOVE, MOVE_CRABHAMMER, player);
+    }
+}
+
 TEST("Sigma dex: Beareter has the data from its species file")
 {
     const struct SpeciesInfo *info = &gSpeciesInfo[SPECIES_BEARETER];

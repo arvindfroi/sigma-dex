@@ -31573,6 +31573,10 @@
           {
             "level": 67,
             "move": "Zap Cannon"
+          },
+          {
+            "level": 70,
+            "move": "Shift Gear"
           }
         ],
         "tm_hm": [
@@ -49456,9 +49460,136 @@
       "evolutions": [],
       "forms": [],
       "learnset": {
-        "level_up": [],
-        "tm_hm": [],
-        "tutor": [],
+        "level_up": [
+          {
+            "level": 1,
+            "move": "Crabhammer"
+          },
+          {
+            "level": 1,
+            "move": "Harden"
+          },
+          {
+            "level": 1,
+            "move": "Leer"
+          },
+          {
+            "level": 4,
+            "move": "Tackle"
+          },
+          {
+            "level": 6,
+            "move": "Water Gun"
+          },
+          {
+            "level": 10,
+            "move": "Withdraw"
+          },
+          {
+            "level": 16,
+            "move": "Bite"
+          },
+          {
+            "level": 20,
+            "move": "Bug Bite"
+          },
+          {
+            "level": 25,
+            "move": "Flail"
+          },
+          {
+            "level": 33,
+            "move": "Razor Shell"
+          },
+          {
+            "level": 34,
+            "move": "Crunch"
+          },
+          {
+            "level": 40,
+            "move": "X-Scissor"
+          },
+          {
+            "level": 47,
+            "move": "Crush Claw"
+          },
+          {
+            "level": 51,
+            "move": "Hydro Pump"
+          },
+          {
+            "level": 54,
+            "move": "Crush Grip"
+          },
+          {
+            "level": 57,
+            "move": "Wave Crash"
+          },
+          {
+            "level": 60,
+            "move": "Shell Smash"
+          },
+          {
+            "level": 67,
+            "move": "Guillotine"
+          }
+        ],
+        "tm_hm": [
+          "Water Pulse",
+          "Toxic",
+          "Hidden Power",
+          "Sunny Day",
+          "Ice Beam",
+          "Hyper Beam",
+          "Protect",
+          "Rain Dance",
+          "Frustration",
+          "Earthquake",
+          "Return",
+          "Dig",
+          "Brick Break",
+          "Rock Tomb",
+          "Facade",
+          "Secret Power",
+          "Rest",
+          "Attract",
+          "Thief",
+          "Endure",
+          "Payback",
+          "Giga Impact",
+          "Rock Polish",
+          "Avalanche",
+          "Swords Dance",
+          "Captivate",
+          "Rock Slide",
+          "X-Scissor",
+          "Sleep Talk",
+          "Swagger",
+          "Substitute",
+          "Heavy Slam",
+          "Scald",
+          "Struggle Bug",
+          "Bulldoze",
+          "Play Rough",
+          "High Horsepower",
+          "Lunge",
+          "Liquidation",
+          "Body Press",
+          "Flip Turn",
+          "Cut",
+          "Surf",
+          "Strength",
+          "Whirlpool",
+          "Rock Smash",
+          "Waterfall"
+        ],
+        "tutor": [
+          "Body Slam",
+          "Aqua Tail",
+          "First Impression",
+          "Leech Life",
+          "Aqua Jet"
+        ],
         "egg": []
       },
       "encounters": [],
