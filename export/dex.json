@@ -11592,6 +11592,10 @@
           {
             "level": 64,
             "move": "Weather Ball"
+          },
+          {
+            "level": 67,
+            "move": "Quiver Dance"
           }
         ],
         "tm_hm": [
