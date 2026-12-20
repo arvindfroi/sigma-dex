@@ -34928,7 +34928,7 @@
           },
           {
             "level": 13,
-            "move": "Fury Swipes"
+            "move": "Encore"
           },
           {
             "level": 16,
@@ -34977,6 +34977,14 @@
           {
             "level": 50,
             "move": "Double-Edge"
+          },
+          {
+            "level": 54,
+            "move": "Pain Split"
+          },
+          {
+            "level": 58,
+            "move": "Poltergeist"
           }
         ],
         "tm_hm": [
