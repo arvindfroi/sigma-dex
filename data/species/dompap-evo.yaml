@@ -87,6 +87,7 @@ learnset:
     - {level: 50, move: Tri Attack}
     - {level: 54, move: Hurricane}
     - {level: 58, move: Brave Bird}
+    - {level: 63, move: Chatter}
     - {level: 67, move: Boomburst}
   # e.g. [Cut, Solar Beam] - only the game's TMs and HMs
   tm_hm: [Toxic, Hidden Power, Sunny Day, Taunt, Hyper Beam, Protect, Rain Dance,
@@ -95,7 +96,8 @@ learnset:
           Captivate, Sleep Talk, Swagger, Pluck, U-turn, Substitute, Dual Wingbeat, Fly]
   # moves a move tutor can teach it
   tutor: [Brave Bird, Seed Bomb, Hurricane, Sky Attack, Heat Wave, Body Slam, Tailwind,
-          Hurricane, Heat Wave, Perish Song, Snarl, Torch Song, Psychic Noise]
+          Hurricane, Heat Wave, Perish Song, Snarl, Torch Song, Psychic Noise, Work Up,
+          Encore]
   egg: []                # only needed for the first stage of an evolution line
 
 # --- Where it is found ---

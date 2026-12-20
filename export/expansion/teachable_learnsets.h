@@ -6808,6 +6808,7 @@ static const u16 sSubwoocaTeachableLearnset[] = {
 };
 
 static const u16 sCicadjTeachableLearnset[] = {
+    MOVE_FOCUS_PUNCH,
     MOVE_TOXIC,
     MOVE_HIDDEN_POWER,
     MOVE_SUNNY_DAY,

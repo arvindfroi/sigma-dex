@@ -12152,6 +12152,14 @@
           },
           {
             "level": 58,
+            "move": "Chatter"
+          },
+          {
+            "level": 63,
+            "move": "Perish Song"
+          },
+          {
+            "level": 67,
             "move": "Boomburst"
           }
         ],
@@ -46131,9 +46139,9 @@
         "hp": 55,
         "attack": 60,
         "defense": 90,
-        "sp_attack": 85,
-        "sp_defense": 105,
-        "speed": 80
+        "sp_attack": 76,
+        "sp_defense": 102,
+        "speed": 67
       },
       "ev_yield": {
         "sp_defense": 2
@@ -46216,9 +46224,34 @@
           {
             "level": 41,
             "move": "Bug Buzz"
+          },
+          {
+            "level": 46,
+            "move": "Overdrive"
+          },
+          {
+            "level": 50,
+            "move": "Thunderbolt"
+          },
+          {
+            "level": 56,
+            "move": "Hyper Voice"
+          },
+          {
+            "level": 60,
+            "move": "Thunder"
+          },
+          {
+            "level": 63,
+            "move": "Chatter"
+          },
+          {
+            "level": 67,
+            "move": "Boomburst"
           }
         ],
         "tm_hm": [
+          "Focus Punch",
           "Toxic",
           "Hidden Power",
           "Sunny Day",
@@ -50688,6 +50721,10 @@
             "move": "Brave Bird"
           },
           {
+            "level": 63,
+            "move": "Chatter"
+          },
+          {
             "level": 67,
             "move": "Boomburst"
           }
@@ -50737,7 +50774,9 @@
           "Perish Song",
           "Snarl",
           "Torch Song",
-          "Psychic Noise"
+          "Psychic Noise",
+          "Work Up",
+          "Encore"
         ],
         "egg": []
       },
