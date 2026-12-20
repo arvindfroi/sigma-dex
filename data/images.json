@@ -14082,5 +14082,12 @@
     "file": "assets/concept-art/dompap-evo/8323.png",
     "caption": "[ds-front] sprite #1508",
     "editor": "Emil Venge-Kvamme"
+  },
+  {
+    "id": 8333,
+    "species": "dompap-evo",
+    "file": "assets/concept-art/dompap-evo/8333.png",
+    "caption": "[ds-back2] sprite #1510",
+    "editor": "Emil Venge-Kvamme"
   }
 ]

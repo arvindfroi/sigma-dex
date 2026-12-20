@@ -85,12 +85,17 @@ learnset:
     - {level: 40, move: Body Slam}
     - {level: 45, move: Dragon Rush}
     - {level: 48, move: Outrage}
-    - {level: 50, move: Thrash}
-    - {level: 51, move: Double-Edge}
+    - {level: 51, move: Thrash}
+    - {level: 54, move: Double-Edge}
+    - {level: 57, move: Brave Bird}
+    - {level: 60, move: Close Combat}
+    - {level: 64, move: Dragon Ascent}
+    - {level: 67, move: Glaive Rush}
+    - {level: 70, move: Extreme Speed}
   # e.g. [Cut, Solar Beam] - only the game's TMs and HMs
-  tm_hm: [Focus Punch, Dragon Claw, Toxic, Hidden Power, Sunny Day, Taunt, Hyper Beam,
-          Protect, Rain Dance, Frustration, Iron Tail, Earthquake, Return, Brick Break,
-          Double Team, Flamethrower, Fire Blast, Rock Tomb, Aerial Ace, Facade,
+  tm_hm: [Focus Punch, Dragon Claw, Toxic, Bulk Up, Hidden Power, Sunny Day, Taunt,
+          Hyper Beam, Protect, Rain Dance, Frustration, Iron Tail, Earthquake, Return,
+          Brick Break, Double Team, Flamethrower, Fire Blast, Rock Tomb, Aerial Ace, Facade,
           Secret Power, Rest, Attract, Thief, Roost, Endure, Dragon Pulse, Shadow Claw,
           Giga Impact, Stone Edge, Swords Dance, Rock Slide, Sleep Talk, Natural Gift,
           Swagger, U-turn, Substitute, Play Rough, Cut, Fly, Strength, Rock Smash]

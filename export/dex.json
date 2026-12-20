@@ -19627,18 +19627,39 @@
             "move": "Outrage"
           },
           {
-            "level": 50,
+            "level": 51,
             "move": "Thrash"
           },
           {
-            "level": 51,
+            "level": 54,
             "move": "Double-Edge"
+          },
+          {
+            "level": 57,
+            "move": "Brave Bird"
+          },
+          {
+            "level": 60,
+            "move": "Close Combat"
+          },
+          {
+            "level": 64,
+            "move": "Dragon Ascent"
+          },
+          {
+            "level": 67,
+            "move": "Glaive Rush"
+          },
+          {
+            "level": 70,
+            "move": "Extreme Speed"
           }
         ],
         "tm_hm": [
           "Focus Punch",
           "Dragon Claw",
           "Toxic",
+          "Bulk Up",
           "Hidden Power",
           "Sunny Day",
           "Taunt",
@@ -42659,11 +42680,11 @@
       },
       "base_stats": {
         "hp": 105,
-        "attack": 60,
+        "attack": 65,
         "defense": 80,
         "sp_attack": 125,
         "sp_defense": 90,
-        "speed": 65
+        "speed": 60
       },
       "ev_yield": {
         "sp_attack": 3

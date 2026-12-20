@@ -2940,6 +2940,7 @@ static const u16 sRoostasaurTeachableLearnset[] = {
     MOVE_FOCUS_PUNCH,
     MOVE_DRAGON_CLAW,
     MOVE_TOXIC,
+    MOVE_BULK_UP,
     MOVE_HIDDEN_POWER,
     MOVE_SUNNY_DAY,
     MOVE_TAUNT,
