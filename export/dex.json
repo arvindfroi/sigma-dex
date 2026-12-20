@@ -26020,7 +26020,6 @@
           "Rain Dance",
           "Frustration",
           "Iron Tail",
-          "Earthquake",
           "Return",
           "Dig",
           "Brick Break",
@@ -26044,7 +26043,6 @@
           "Stealth Rock",
           "Captivate",
           "Rock Slide",
-          "X-Scissor",
           "Sleep Talk",
           "Natural Gift",
           "Swagger",
@@ -26068,7 +26066,8 @@
           "Body Slam",
           "Bug Bite",
           "Earth Power",
-          "Head Smash"
+          "Head Smash",
+          "Brave Bird"
         ],
         "egg": []
       },
