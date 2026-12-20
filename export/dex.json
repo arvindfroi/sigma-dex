@@ -16465,8 +16465,8 @@
       },
       "base_stats": {
         "hp": 90,
-        "attack": 59,
-        "defense": 103,
+        "attack": 60,
+        "defense": 102,
         "sp_attack": 108,
         "sp_defense": 120,
         "speed": 38
@@ -35779,7 +35779,7 @@
     },
     {
       "dex": 134,
-      "name": "Seraphinnen",
+      "name": "Seraphinen",
       "credits": {
         "designer": "Magnus",
         "artist": "Magnus"
@@ -42457,7 +42457,7 @@
         "Ground"
       ],
       "category": "Primal",
-      "description": "It was the top predator of its time. It\nruns on six legs and spreads its rainbow\nwings to glide down on prey from cliffs.\n",
+      "description": "The top predator of its time. It\nruns on six legs and spreads its rainbow\nwings to glide down on prey from cliffs.\n",
       "height_m": 3.5,
       "weight_kg": 280,
       "body_color": "green",
@@ -42561,34 +42561,34 @@
           }
         ],
         "tm_hm": [
-          "Protect",
-          "Sleep Talk",
-          "Substitute",
-          "Rest",
-          "Endure",
-          "Facade",
-          "Sunny Day",
-          "Attract",
-          "Hyper Beam",
-          "Rain Dance",
+          "Toxic",
           "Hidden Power",
-          "Swagger",
+          "Sunny Day",
+          "Hyper Beam",
+          "Protect",
+          "Rain Dance",
+          "Frustration",
           "Earthquake",
           "Return",
-          "Toxic",
-          "Bulldoze",
-          "Giga Impact",
-          "Stealth Rock",
           "Dig",
           "Sandstorm",
-          "Frustration",
-          "Secret Power",
           "Rock Tomb",
-          "Rock Slide",
-          "Stone Edge",
-          "Scorching Sands",
+          "Facade",
+          "Secret Power",
+          "Rest",
+          "Attract",
           "Focus Blast",
-          "High Horsepower"
+          "Endure",
+          "Giga Impact",
+          "Stone Edge",
+          "Stealth Rock",
+          "Rock Slide",
+          "Sleep Talk",
+          "Swagger",
+          "Substitute",
+          "Bulldoze",
+          "High Horsepower",
+          "Scorching Sands"
         ],
         "tutor": [],
         "egg": []
@@ -42602,7 +42602,6 @@
         "claude_fill": false,
         "filled_by_claude": [
           "category",
-          "description",
           "footprint",
           "height",
           "weight",
@@ -42620,7 +42619,6 @@
           "height": 45,
           "weight": 45,
           "category": 70,
-          "description": 70,
           "footprint": 60,
           "catch rate": 60,
           "base exp": 85,
@@ -57164,7 +57162,7 @@
         "Ice",
         "Ghost"
       ],
-      "category": "Frost Raven",
+      "category": "Vinland",
       "description": "People have only seen this pokemon through a blizzard making only the eyes visible.",
       "height_m": 1.8,
       "weight_kg": 116.4,
@@ -57176,15 +57174,15 @@
       },
       "base_stats": {
         "hp": 95,
-        "attack": 130,
+        "attack": 120,
         "defense": 100,
-        "sp_attack": 135,
+        "sp_attack": 145,
         "sp_defense": 100,
         "speed": 130
       },
       "ev_yield": {
-        "attack": 1,
-        "sp_attack": 2
+        "sp_attack": 2,
+        "speed": 1
       },
       "catch_rate": 3,
       "base_exp": 306,
@@ -57360,7 +57358,6 @@
         "filled_by_claude": [
           "height",
           "weight",
-          "EV yield",
           "catch rate",
           "base exp",
           "growth rate",
@@ -57370,16 +57367,13 @@
           "egg cycles",
           "level-up moves",
           "TM/HM moves",
-          "tutor moves",
-          "category"
+          "tutor moves"
         ],
         "claude_sure": {
           "gender": 75,
           "height": 45,
           "weight": 35,
-          "EV yield": 85,
           "base exp": 85,
-          "category": 60,
           "catch rate": 90,
           "egg cycles": 90,
           "egg groups": 90,

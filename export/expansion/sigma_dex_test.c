@@ -1353,8 +1353,8 @@ TEST("Sigma dex: Nuclobyl has the data from its species file")
 {
     const struct SpeciesInfo *info = &gSpeciesInfo[SPECIES_NUCLOBYL];
     EXPECT_EQ(info->baseHP, 90);
-    EXPECT_EQ(info->baseAttack, 59);
-    EXPECT_EQ(info->baseDefense, 103);
+    EXPECT_EQ(info->baseAttack, 60);
+    EXPECT_EQ(info->baseDefense, 102);
     EXPECT_EQ(info->baseSpeed, 38);
     EXPECT_EQ(info->baseSpAttack, 108);
     EXPECT_EQ(info->baseSpDefense, 120);
@@ -2886,6 +2886,34 @@ SINGLE_BATTLE_TEST("Sigma dex: Diedo can use its first move in battle")
         TURN { MOVE(player, MOVE_CELEBRATE); }
     } SCENE {
         ANIMATION(ANIM_TYPE_MOVE, MOVE_CELEBRATE, player);
+    }
+}
+
+TEST("Sigma dex: Seraphinen has the data from its species file")
+{
+    const struct SpeciesInfo *info = &gSpeciesInfo[SPECIES_SERAPHINEN];
+    EXPECT_EQ(info->baseHP, 81);
+    EXPECT_EQ(info->baseAttack, 60);
+    EXPECT_EQ(info->baseDefense, 79);
+    EXPECT_EQ(info->baseSpeed, 95);
+    EXPECT_EQ(info->baseSpAttack, 125);
+    EXPECT_EQ(info->baseSpDefense, 100);
+    EXPECT_EQ(info->types[0], TYPE_FLYING);
+    EXPECT_EQ(info->types[1], TYPE_FLYING);
+    EXPECT_EQ(info->abilities[0], ABILITY_SOUL_HEART);
+    EXPECT_EQ(info->levelUpLearnset[0].move, MOVE_AIR_SLASH);
+    EXPECT_EQ(GetSpeciesName(SPECIES_SERAPHINEN)[0], CHAR_S);
+}
+
+SINGLE_BATTLE_TEST("Sigma dex: Seraphinen can use its first move in battle")
+{
+    GIVEN {
+        PLAYER(SPECIES_SERAPHINEN) { Moves(MOVE_AIR_SLASH); }
+        OPPONENT(SPECIES_WOBBUFFET);
+    } WHEN {
+        TURN { MOVE(player, MOVE_AIR_SLASH); }
+    } SCENE {
+        ANIMATION(ANIM_TYPE_MOVE, MOVE_AIR_SLASH, player);
     }
 }
 

@@ -718,7 +718,7 @@ DS sprites for Origin HeartGold (approved in the sprite studio, not counted in t
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #134 [Seraphinnen](data/species/seraphinnen.yaml) - 83%
+### #134 [Seraphinen](data/species/seraphinnen.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon

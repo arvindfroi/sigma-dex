@@ -11,7 +11,7 @@ types: [Dragon, Ground]  # 1 or 2 types, e.g. [Grass, Steel]
 # --- Pokedex page ---
 category: Primal         # e.g. Seed  (shown in game as "Seed Pokemon"), max 12 characters
 description: |           # the Pokedex entry text: max 3 lines of about 40 characters (the game shows 3)
-  It was the top predator of its time. It
+  The top predator of its time. It
   runs on six legs and spreads its rainbow
   wings to glide down on prey from cliffs.
 height_m: 3.5            # e.g. 0.7
@@ -86,10 +86,10 @@ learnset:
     - {level: 49, move: Outrage}
     - {level: 70, move: Dragon Rush}
   # e.g. [Cut, Solar Beam] - only the game's TMs and HMs
-  tm_hm: [Protect, Sleep Talk, Substitute, Rest, Endure, Facade, Sunny Day, Attract,
-          Hyper Beam, Rain Dance, Hidden Power, Swagger, Earthquake, Return, Toxic,
-          Bulldoze, Giga Impact, Stealth Rock, Dig, Sandstorm, Frustration, Secret Power,
-          Rock Tomb, Rock Slide, Stone Edge, Scorching Sands, Focus Blast, High Horsepower]
+  tm_hm: [Toxic, Hidden Power, Sunny Day, Hyper Beam, Protect, Rain Dance, Frustration,
+          Earthquake, Return, Dig, Sandstorm, Rock Tomb, Facade, Secret Power, Rest,
+          Attract, Focus Blast, Endure, Giga Impact, Stone Edge, Stealth Rock, Rock Slide,
+          Sleep Talk, Swagger, Substitute, Bulldoze, High Horsepower, Scorching Sands]
   tutor: []              # moves a move tutor can teach it
   egg: []                # only needed for the first stage of an evolution line
 
@@ -104,14 +104,13 @@ design:
   wishes:                # for Claude: how it should play, move ideas
   claude_fill: false     # true = Claude may fill in what is missing
   # fields Claude filled in (people can change them)
-  filled_by_claude: [category, description, footprint, height, weight, catch rate, base exp,
-                     growth rate, base friendship, gender, egg groups, egg cycles,
-                     level-up moves, "TM/HM moves"]
+  filled_by_claude: [category, footprint, height, weight, catch rate, base exp, growth rate,
+                     base friendship, gender, egg groups, egg cycles, level-up moves,
+                     "TM/HM moves"]
   claude_sure:             # how sure Claude is about each field it filled in, 0-100 (docs/DEX_DATA.md#letting-claude-fill-in-a-pokemon)
     height: 45
     weight: 45
     category: 70
-    description: 70
     footprint: 60
     catch rate: 60
     base exp: 85

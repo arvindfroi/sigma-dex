@@ -2454,8 +2454,8 @@
     [SPECIES_NUCLOBYL] =
     {
         .baseHP = 90,
-        .baseAttack = 59,
-        .baseDefense = 103,
+        .baseAttack = 60,
+        .baseDefense = 102,
         .baseSpeed = 38,
         .baseSpAttack = 108,
         .baseSpDefense = 120,
@@ -5257,6 +5257,57 @@
         .levelUpLearnset = sDiedoLevelUpLearnset,
         .teachableLearnset = sDiedoTeachableLearnset,
         .eggMoveLearnset = sDiedoEggMoveLearnset,
+        .evolutions = EVOLUTION({EVO_LEVEL, 20, SPECIES_SERAPHINEN}),
+        FOOTPRINT(QuestionMark)
+    },
+
+    [SPECIES_SERAPHINEN] =
+    {
+        .baseHP = 81,
+        .baseAttack = 60,
+        .baseDefense = 79,
+        .baseSpeed = 95,
+        .baseSpAttack = 125,
+        .baseSpDefense = 100,
+        .types = MON_TYPES(TYPE_FLYING),
+        .catchRate = 45,
+        .expYield = 189,
+        .evYield_SpAttack = 3,
+        .genderRatio = PERCENT_FEMALE(50),
+        .eggCycles = 20,
+        .friendship = STANDARD_FRIENDSHIP,
+        .growthRate = GROWTH_MEDIUM_FAST,
+        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FLYING, EGG_GROUP_FAIRY),
+        .abilities = { ABILITY_SOUL_HEART, ABILITY_MINDS_EYE, ABILITY_AERILATE },
+        .bodyColor = BODY_COLOR_YELLOW,
+        .speciesName = _("Seraphinen"),
+        .cryId = CRY_NONE,
+        .natDexNum = NATIONAL_DEX_SERAPHINEN,
+        .categoryName = _("Angel"),
+        .height = 14,
+        .weight = 250,
+        .description = COMPOUND_STRING(
+            "A ring of eyes watches every direction\n"
+            "at once. It is said to appear over\n"
+            "those in danger, in golden light."),
+        .pokemonScale = 256,
+        .pokemonOffset = 0,
+        .trainerScale = 256,
+        .trainerOffset = 0,
+        .frontPic = gMonFrontPic_CircledQuestionMark,
+        .frontPicSize = MON_COORDS_SIZE(64, 64),
+        .frontPicYOffset = 0,
+        .frontAnimFrames = sAnims_SingleFramePlaceHolder,
+        .backPic = gMonBackPic_CircledQuestionMark,
+        .backPicSize = MON_COORDS_SIZE(64, 64),
+        .backPicYOffset = 7,
+        .backAnimId = BACK_ANIM_NONE,
+        .palette = gMonPalette_CircledQuestionMark,
+        .shinyPalette = gMonShinyPalette_CircledQuestionMark,
+        .iconSprite = gMonIcon_QuestionMark,
+        .iconPalIndex = 0,
+        .levelUpLearnset = sSeraphinenLevelUpLearnset,
+        .teachableLearnset = sSeraphinenTeachableLearnset,
         FOOTPRINT(QuestionMark)
     },
 
@@ -6466,7 +6517,7 @@
         .height = 35,
         .weight = 2800,
         .description = COMPOUND_STRING(
-            "It was the top predator of its time. It\n"
+            "The top predator of its time. It\n"
             "runs on six legs and spreads its rainbow\n"
             "wings to glide down on prey from cliffs."),
         .pokemonScale = 256,

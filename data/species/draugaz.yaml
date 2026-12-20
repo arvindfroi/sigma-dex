@@ -9,7 +9,7 @@ credits:
 types: [Ice, Ghost]      # 1 or 2 types, e.g. [Grass, Steel]
 
 # --- Pokedex page ---
-category: Frost Raven    # e.g. Seed  (shown in game as "Seed Pokemon"), max 12 characters
+category: Vinland        # e.g. Seed  (shown in game as "Seed Pokemon"), max 12 characters
 description: People have only seen this pokemon through a blizzard making only the eyes visible.
 height_m: 1.8            # e.g. 0.7
 weight_kg: 116.4         # e.g. 6.9
@@ -23,13 +23,13 @@ abilities:
 
 base_stats:              # each 1-255
   hp: 95
-  attack: 130
+  attack: 120
   defense: 100
-  sp_attack: 135
+  sp_attack: 145
   sp_defense: 100
   speed: 130
 
-ev_yield: {attack: 1, sp_attack: 2} # EVs given when defeated, 1-3 points total, e.g. {speed: 1}
+ev_yield: {sp_attack: 2, speed: 1} # EVs given when defeated, 1-3 points total, e.g. {speed: 1}
 catch_rate: 3            # 3 (legendary) to 255 (very easy)
 base_exp: 306            # exp yield when defeated, e.g. 64
 growth_rate: slow        # erratic fast medium_fast medium_slow slow fluctuating
@@ -112,16 +112,14 @@ design:
   wishes:                # for Claude: how it should play, move ideas
   claude_fill: false     # true = Claude may fill in what is missing
   # fields Claude filled in (people can change them)
-  filled_by_claude: [height, weight, EV yield, catch rate, base exp, growth rate,
-                     base friendship, gender, egg groups, egg cycles, level-up moves,
-                     "TM/HM moves", tutor moves, category]
+  filled_by_claude: [height, weight, catch rate, base exp, growth rate, base friendship,
+                     gender, egg groups, egg cycles, level-up moves, "TM/HM moves",
+                     tutor moves]
   claude_sure:             # how sure Claude is about each field it filled in, 0-100 (docs/DEX_DATA.md#letting-claude-fill-in-a-pokemon)
     gender: 75
     height: 45
     weight: 35
-    EV yield: 85
     base exp: 85
-    category: 60
     catch rate: 90
     egg cycles: 90
     egg groups: 90
