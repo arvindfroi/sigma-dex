@@ -46077,7 +46077,6 @@
           "egg cycles",
           "category",
           "description",
-          "look",
           "body shape",
           "movement",
           "concept",
@@ -46100,7 +46099,6 @@
           "egg cycles": 65,
           "category": 90,
           "description": 90,
-          "look": 80,
           "body shape": 80,
           "movement": 80,
           "concept": 75,
@@ -46108,7 +46106,7 @@
         },
         "body_shape": "an insect body with a hard shell",
         "movement": "It crawls along the ground on its legs.",
-        "look": "It is a round black cicada-like bug with gold stripes, big round dark blue eyes and two long thin antennae. A round black speaker sits on its back, and it has six pointed black and gold legs."
+        "look": null
       },
       "assets": {
         "concept_art": "assets/concept-art/subwocada/2771.jpg",

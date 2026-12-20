@@ -108,8 +108,8 @@ design:
   # fields Claude filled in (people can change them)
   filled_by_claude: [level-up moves, "TM/HM moves", tutor moves, egg moves, height, weight,
                      body color, catch rate, base exp, growth rate, base friendship, gender,
-                     egg groups, egg cycles, category, description, look, body shape,
-                     movement, concept, footprint]
+                     egg groups, egg cycles, category, description, body shape, movement,
+                     concept, footprint]
   claude_sure:             # how sure Claude is about each field it filled in, 0-100 (docs/DEX_DATA.md#letting-claude-fill-in-a-pokemon)
     level-up moves: 79
     "TM/HM moves": 84
@@ -127,14 +127,13 @@ design:
     egg cycles: 65
     category: 90
     description: 90
-    look: 80
     body shape: 80
     movement: 80
     concept: 75
     footprint: 60
   body_shape: an insect body with a hard shell
   movement: It crawls along the ground on its legs.
-  look: "It is a round black cicada-like bug with gold stripes, big round dark blue eyes and two long thin antennae. A round black speaker sits on its back, and it has six pointed black and gold legs."
+  look:                  # what it looks like, a few plain sentences: It is a ...
 
 # --- Assets (paths inside this repo, leave empty until the file exists) ---
 assets:
