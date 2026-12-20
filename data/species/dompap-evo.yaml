@@ -81,10 +81,12 @@ learnset:
     - {level: 35, move: Air Slash}
     - {level: 37, move: Roost}
     - {level: 40, move: Agility}
+    - {level: 42, move: Echoed Voice}
     - {level: 45, move: Tailwind}
-    - {level: 46, move: Tri Attack}
-    - {level: 50, move: Hurricane}
-    - {level: 54, move: Brave Bird}
+    - {level: 47, move: Relic Song}
+    - {level: 50, move: Tri Attack}
+    - {level: 54, move: Hurricane}
+    - {level: 58, move: Brave Bird}
     - {level: 67, move: Boomburst}
   # e.g. [Cut, Solar Beam] - only the game's TMs and HMs
   tm_hm: [Toxic, Hidden Power, Sunny Day, Taunt, Hyper Beam, Protect, Rain Dance,
@@ -93,7 +95,7 @@ learnset:
           Captivate, Sleep Talk, Swagger, Pluck, U-turn, Substitute, Dual Wingbeat, Fly]
   # moves a move tutor can teach it
   tutor: [Brave Bird, Seed Bomb, Hurricane, Sky Attack, Heat Wave, Body Slam, Tailwind,
-          Hurricane, Heat Wave]
+          Hurricane, Heat Wave, Perish Song, Snarl, Torch Song, Psychic Noise]
   egg: []                # only needed for the first stage of an evolution line
 
 # --- Where it is found ---
@@ -130,3 +132,4 @@ engine:
   back_y_offset:         # pixels the back sprite is moved down
   icon_palette:          # 0, 1 or 2 - which shared icon palette fits best
   safari_flee_rate: 0
+  anim_from: Staraptor   # the official Pokemon whose battle animation it borrows

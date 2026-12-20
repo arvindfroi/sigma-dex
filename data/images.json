@@ -14042,20 +14042,6 @@
     "editor": null
   },
   {
-    "id": 8282,
-    "species": "dompap-evo",
-    "file": "assets/concept-art/dompap-evo/8282.png",
-    "caption": "[ds-back] sprite #1498",
-    "editor": null
-  },
-  {
-    "id": 8285,
-    "species": "dompap-evo",
-    "file": "assets/concept-art/dompap-evo/8285.png",
-    "caption": "[ds-icon] sprite #1499",
-    "editor": null
-  },
-  {
     "id": 8288,
     "species": "basilikan",
     "file": "assets/concept-art/basilikan/8288.png",
@@ -14074,6 +14060,27 @@
     "species": "dompap-evo",
     "file": "assets/concept-art/dompap-evo/8299.png",
     "caption": "[ds-front2] sprite #1504",
+    "editor": "Emil Venge-Kvamme"
+  },
+  {
+    "id": 8309,
+    "species": "dompap-evo",
+    "file": "assets/concept-art/dompap-evo/8309.png",
+    "caption": "[ds-back] sprite #1507",
+    "editor": "Emil Venge-Kvamme"
+  },
+  {
+    "id": 8311,
+    "species": "dompap-evo",
+    "file": "assets/concept-art/dompap-evo/8311.png",
+    "caption": "[ds-follower] sprite #1507",
+    "editor": "Emil Venge-Kvamme"
+  },
+  {
+    "id": 8320,
+    "species": "dompap-evo",
+    "file": "assets/concept-art/dompap-evo/8320.png",
+    "caption": "[ds-icon] sprite #1507",
     "editor": "Emil Venge-Kvamme"
   }
 ]

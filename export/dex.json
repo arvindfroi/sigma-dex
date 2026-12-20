@@ -50225,19 +50225,27 @@
             "move": "Agility"
           },
           {
+            "level": 42,
+            "move": "Echoed Voice"
+          },
+          {
             "level": 45,
             "move": "Tailwind"
           },
           {
-            "level": 46,
-            "move": "Tri Attack"
+            "level": 47,
+            "move": "Relic Song"
           },
           {
             "level": 50,
-            "move": "Hurricane"
+            "move": "Tri Attack"
           },
           {
             "level": 54,
+            "move": "Hurricane"
+          },
+          {
+            "level": 58,
             "move": "Brave Bird"
           },
           {
@@ -50286,7 +50294,11 @@
           "Body Slam",
           "Tailwind",
           "Hurricane",
-          "Heat Wave"
+          "Heat Wave",
+          "Perish Song",
+          "Snarl",
+          "Torch Song",
+          "Psychic Noise"
         ],
         "egg": []
       },
@@ -50318,7 +50330,8 @@
         "front_y_offset": null,
         "back_y_offset": null,
         "icon_palette": null,
-        "safari_flee_rate": 0
+        "safari_flee_rate": 0,
+        "anim_from": "Staraptor"
       },
       "id": "dompap-evo"
     },
