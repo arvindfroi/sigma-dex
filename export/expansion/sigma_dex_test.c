@@ -2473,10 +2473,10 @@ TEST("Sigma dex: Zapitera has the data from its species file")
 {
     const struct SpeciesInfo *info = &gSpeciesInfo[SPECIES_ZAPITERA];
     EXPECT_EQ(info->baseHP, 67);
-    EXPECT_EQ(info->baseAttack, 55);
-    EXPECT_EQ(info->baseDefense, 85);
+    EXPECT_EQ(info->baseAttack, 60);
+    EXPECT_EQ(info->baseDefense, 80);
     EXPECT_EQ(info->baseSpeed, 113);
-    EXPECT_EQ(info->baseSpAttack, 90);
+    EXPECT_EQ(info->baseSpAttack, 105);
     EXPECT_EQ(info->baseSpDefense, 70);
     EXPECT_EQ(info->types[0], TYPE_STEEL);
     EXPECT_EQ(info->types[1], TYPE_ELECTRIC);

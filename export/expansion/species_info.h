@@ -4499,10 +4499,10 @@
     [SPECIES_ZAPITERA] =
     {
         .baseHP = 67,
-        .baseAttack = 55,
-        .baseDefense = 85,
+        .baseAttack = 60,
+        .baseDefense = 80,
         .baseSpeed = 113,
-        .baseSpAttack = 90,
+        .baseSpAttack = 105,
         .baseSpDefense = 70,
         .types = MON_TYPES(TYPE_STEEL, TYPE_ELECTRIC),
         .catchRate = 60,
