@@ -133,7 +133,7 @@ design:
     footprint: 60
   body_shape: an insect body with a hard shell
   movement: It crawls along the ground on its legs.
-  look:                  # what it looks like, a few plain sentences: It is a ...
+  look: "The creature has a warm, earthy color palette dominated by golden yellow, sandy beige and burnt orange, with dark blue accents for contrast."
 
 # --- Assets (paths inside this repo, leave empty until the file exists) ---
 assets:

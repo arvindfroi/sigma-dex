@@ -46106,7 +46106,7 @@
         },
         "body_shape": "an insect body with a hard shell",
         "movement": "It crawls along the ground on its legs.",
-        "look": null
+        "look": "The creature has a warm, earthy color palette dominated by golden yellow, sandy beige and burnt orange, with dark blue accents for contrast."
       },
       "assets": {
         "concept_art": "assets/concept-art/subwocada/2771.jpg",
