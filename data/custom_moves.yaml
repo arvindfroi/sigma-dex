@@ -69,7 +69,9 @@ moves:
   effect_chance: 10
   similar_to: Blizzard
   notes: 'Arvind 19 Dec 2026: the sand version of Blizzard and Hurricane, for most of the game''s Rock
-    special attackers; he picked the name Dust Devil. Numbers and the accuracy drop are Claude''s draft.'
+    special attackers; he picked the name Dust Devil. Numbers and the accuracy drop are Claude''s draft.
+    Built and emulator-tested 20 Dec 2026 (never missed in a sandstorm or Barren Dunes, hits both foes
+    in a double battle, sand-coloured Blizzard animation); not in a game build yet.'
   designer: Arvind
 - id: emerging-uppercut
   name: Emerging Uppercut
