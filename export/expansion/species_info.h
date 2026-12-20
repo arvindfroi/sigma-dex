@@ -8313,12 +8313,12 @@
 
     [SPECIES_TENEBRAVIS] =
     {
-        .baseHP = 80,
+        .baseHP = 85,
         .baseAttack = 80,
         .baseDefense = 70,
         .baseSpeed = 100,
         .baseSpAttack = 120,
-        .baseSpDefense = 75,
+        .baseSpDefense = 70,
         .types = MON_TYPES(TYPE_DARK),
         .catchRate = 45,
         .expYield = 184,
