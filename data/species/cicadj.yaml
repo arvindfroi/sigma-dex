@@ -3,7 +3,7 @@ dex: 174
 name: Cicadj
 
 credits:
-  designer:              # who came up with it (Discord name)
+  designer: Emil         # who came up with it (Discord name)
   artist:                # who drew the concept art
 
 types: [Bug, Electric]   # 1 or 2 types, e.g. [Grass, Steel]
