@@ -43810,6 +43810,14 @@
           {
             "level": 51,
             "move": "Future Sight"
+          },
+          {
+            "level": 56,
+            "move": "Leaf Storm"
+          },
+          {
+            "level": 60,
+            "move": "Synchronoise"
           }
         ],
         "tm_hm": [

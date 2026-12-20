@@ -86,6 +86,8 @@ learnset:
     - {level: 41, move: Psychic}
     - {level: 50, move: Sludge Wave}
     - {level: 51, move: Future Sight}
+    - {level: 56, move: Leaf Storm}
+    - {level: 60, move: Synchronoise}
   # e.g. [Cut, Solar Beam] - only the game's TMs and HMs
   tm_hm: [Calm Mind, Toxic, Hidden Power, Sunny Day, Hyper Beam, Light Screen, Protect,
           Rain Dance, Safeguard, Frustration, Return, Shadow Ball, Reflect, Sludge Bomb,
