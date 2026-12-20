@@ -27,7 +27,7 @@ A Pokemon is complete when every item below is filled in. What each field means:
 | Breeding | egg groups | 232 / 240 |
 | Breeding | egg cycles | 232 / 240 |
 | Moves | level-up moves | 237 / 240 |
-| Moves | TM/HM moves | 235 / 240 |
+| Moves | TM/HM moves | 236 / 240 |
 | Location | encounters | 1 / 240 |
 | Design | concept | 226 / 240 |
 | Art | concept art | 239 / 240 |
@@ -1012,10 +1012,9 @@ DS sprites for Origin HeartGold (approved in the sprite studio, not counted in t
 - **Design:** concept
 - **Art:** front sprite, front animation frame, back sprite, icon, footprint
 
-### #190 [Basilikan](data/species/basilikan.yaml) - 72%
+### #190 [Basilikan](data/species/basilikan.yaml) - 76%
 
 - **Dex page:** category
-- **Moves:** TM/HM moves
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon, footprint
 

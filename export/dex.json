@@ -49925,16 +49925,124 @@
       "learnset": {
         "level_up": [
           {
+            "level": 1,
+            "move": "Growl"
+          },
+          {
+            "level": 1,
+            "move": "Tackle"
+          },
+          {
+            "level": 5,
+            "move": "Water Gun"
+          },
+          {
+            "level": 12,
+            "move": "Aqua Jet"
+          },
+          {
+            "level": 13,
+            "move": "Baby-Doll Eyes"
+          },
+          {
+            "level": 20,
+            "move": "Charm"
+          },
+          {
+            "level": 23,
+            "move": "Aqua Ring"
+          },
+          {
+            "level": 25,
+            "move": "Bubble Beam"
+          },
+          {
+            "level": 26,
+            "move": "Aqua Cutter"
+          },
+          {
+            "level": 27,
+            "move": "Flail"
+          },
+          {
+            "level": 33,
+            "move": "Aqua Tail"
+          },
+          {
+            "level": 36,
+            "move": "Flirty Punch"
+          },
+          {
             "level": 42,
             "move": "Shed Tail"
           },
           {
+            "level": 44,
+            "move": "Play Rough"
+          },
+          {
             "level": 46,
             "move": "Pixie Rush"
+          },
+          {
+            "level": 47,
+            "move": "Hydro Pump"
+          },
+          {
+            "level": 55,
+            "move": "Moonblast"
+          },
+          {
+            "level": 58,
+            "move": "Wave Crash"
           }
         ],
-        "tm_hm": [],
-        "tutor": [],
+        "tm_hm": [
+          "Water Pulse",
+          "Calm Mind",
+          "Toxic",
+          "Hail",
+          "Hidden Power",
+          "Sunny Day",
+          "Taunt",
+          "Ice Beam",
+          "Blizzard",
+          "Hyper Beam",
+          "Light Screen",
+          "Protect",
+          "Rain Dance",
+          "Safeguard",
+          "Frustration",
+          "Return",
+          "Facade",
+          "Secret Power",
+          "Rest",
+          "Attract",
+          "Thief",
+          "Brine",
+          "Endure",
+          "Giga Impact",
+          "Psych Up",
+          "Sleep Talk",
+          "Swagger",
+          "Substitute",
+          "Scald",
+          "Draining Kiss",
+          "Misty Terrain",
+          "Play Rough",
+          "Liquidation",
+          "Flip Turn",
+          "Surf",
+          "Whirlpool",
+          "Waterfall"
+        ],
+        "tutor": [
+          "Body Slam",
+          "Icy Wind",
+          "Dazzling Gleam",
+          "Aqua Jet",
+          "Moonblast"
+        ],
         "egg": []
       },
       "encounters": [],
