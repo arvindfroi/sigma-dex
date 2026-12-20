@@ -14063,17 +14063,17 @@
     "editor": "Noora"
   },
   {
-    "id": 8292,
+    "id": 8296,
     "species": "dompap-evo",
-    "file": "assets/concept-art/dompap-evo/8292.png",
-    "caption": "[ds-front] sprite #1501",
-    "editor": null
+    "file": "assets/concept-art/dompap-evo/8296.png",
+    "caption": "[ds-front] sprite #1504",
+    "editor": "Emil Venge-Kvamme"
   },
   {
-    "id": 8295,
+    "id": 8299,
     "species": "dompap-evo",
-    "file": "assets/concept-art/dompap-evo/8295.png",
-    "caption": "[ds-front2] sprite #1501",
-    "editor": null
+    "file": "assets/concept-art/dompap-evo/8299.png",
+    "caption": "[ds-front2] sprite #1504",
+    "editor": "Emil Venge-Kvamme"
   }
 ]

@@ -466,6 +466,11 @@ abilities:
     Poison type Pokémon also gain STAB from those moves.'
   similar_to: Liquid Voice
   designer: Emil
+- id: vocal-virtuoso
+  name: Vocal Virtuoso
+  description: After using a sound-based move, this Pokémon's Special Attack rises by
+  effect: After using a sound-based move, this Pokémon's Special Attack rises by one stage. Once per switch-in
+  designer: Emil
 - id: wind-master
   name: Wind Master
   description: Draws in Flying type moves & raises its speed instead of hurting it

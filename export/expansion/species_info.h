@@ -1909,7 +1909,7 @@
         .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_FAST,
         .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD),
-        .abilities = { ABILITY_SOUNDPROOF, ABILITY_GLUTTONY, ABILITY_PUNK_ROCK },
+        .abilities = { ABILITY_SOUNDPROOF, ABILITY_NONE, ABILITY_PUNK_ROCK },
         .bodyColor = BODY_COLOR_GRAY,
         .speciesName = _("Devampry"),
         .cryId = CRY_NONE,

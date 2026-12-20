@@ -100,6 +100,7 @@ A Pokemon is exported once it has base stats, a valid type, an ability and a lev
 - Cobramp: ability 'Heckler' is not in the game yet, left out
 - Crysteel: evolution into Crystax left out until that Pokemon is ready
 - Custodix: move 'Dust Devil' is not in the game yet, left out
+- Devampry: ability 'Vocal Virtuoso' is not in the game yet, left out
 - Diedo: evolution into Seraphinnen left out until that Pokemon is ready
 - Eivi: evolution into Eivdawg left out until that Pokemon is ready
 - Fleinar: evolution into Fleinmush needs custom code (level up with pokerus)
