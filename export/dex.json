@@ -46152,9 +46152,114 @@
       "evolutions": [],
       "forms": [],
       "learnset": {
-        "level_up": [],
-        "tm_hm": [],
-        "tutor": [],
+        "level_up": [
+          {
+            "level": 1,
+            "move": "Absorb"
+          },
+          {
+            "level": 1,
+            "move": "Charge"
+          },
+          {
+            "level": 1,
+            "move": "Fury Cutter"
+          },
+          {
+            "level": 1,
+            "move": "Struggle Bug"
+          },
+          {
+            "level": 1,
+            "move": "Supersonic"
+          },
+          {
+            "level": 1,
+            "move": "Thunder Shock"
+          },
+          {
+            "level": 10,
+            "move": "Withdraw"
+          },
+          {
+            "level": 16,
+            "move": "Electro Ball"
+          },
+          {
+            "level": 20,
+            "move": "Bug Bite"
+          },
+          {
+            "level": 22,
+            "move": "Sucker Punch"
+          },
+          {
+            "level": 25,
+            "move": "Slash"
+          },
+          {
+            "level": 30,
+            "move": "Agility"
+          },
+          {
+            "level": 35,
+            "move": "Screech"
+          },
+          {
+            "level": 39,
+            "move": "Gastro Acid"
+          },
+          {
+            "level": 40,
+            "move": "Discharge"
+          },
+          {
+            "level": 41,
+            "move": "Bug Buzz"
+          }
+        ],
+        "tm_hm": [
+          "Toxic",
+          "Hidden Power",
+          "Sunny Day",
+          "Hyper Beam",
+          "Light Screen",
+          "Protect",
+          "Rain Dance",
+          "Giga Drain",
+          "Frustration",
+          "Thunderbolt",
+          "Thunder",
+          "Return",
+          "Shock Wave",
+          "Facade",
+          "Secret Power",
+          "Rest",
+          "Attract",
+          "Thief",
+          "Charge Beam",
+          "Endure",
+          "Silver Wind",
+          "Giga Impact",
+          "Flash",
+          "Thunder Wave",
+          "Captivate",
+          "X-Scissor",
+          "Sleep Talk",
+          "Swagger",
+          "U-turn",
+          "Substitute",
+          "Electroweb",
+          "Sticky Web",
+          "Eerie Impulse",
+          "Electric Terrain",
+          "Lunge"
+        ],
+        "tutor": [
+          "Volt Switch",
+          "Bug Buzz",
+          "Volt Switch"
+        ],
         "egg": []
       },
       "encounters": [],

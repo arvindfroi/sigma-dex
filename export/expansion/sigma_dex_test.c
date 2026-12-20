@@ -3925,6 +3925,34 @@ SINGLE_BATTLE_TEST("Sigma dex: Subwooca can use its first move in battle")
     }
 }
 
+TEST("Sigma dex: Cicadj has the data from its species file")
+{
+    const struct SpeciesInfo *info = &gSpeciesInfo[SPECIES_CICADJ];
+    EXPECT_EQ(info->baseHP, 55);
+    EXPECT_EQ(info->baseAttack, 60);
+    EXPECT_EQ(info->baseDefense, 90);
+    EXPECT_EQ(info->baseSpeed, 80);
+    EXPECT_EQ(info->baseSpAttack, 85);
+    EXPECT_EQ(info->baseSpDefense, 105);
+    EXPECT_EQ(info->types[0], TYPE_BUG);
+    EXPECT_EQ(info->types[1], TYPE_ELECTRIC);
+    EXPECT_EQ(info->abilities[0], ABILITY_SWARM);
+    EXPECT_EQ(info->levelUpLearnset[0].move, MOVE_ABSORB);
+    EXPECT_EQ(GetSpeciesName(SPECIES_CICADJ)[0], CHAR_C);
+}
+
+SINGLE_BATTLE_TEST("Sigma dex: Cicadj can use its first move in battle")
+{
+    GIVEN {
+        PLAYER(SPECIES_CICADJ) { Moves(MOVE_ABSORB); }
+        OPPONENT(SPECIES_WOBBUFFET);
+    } WHEN {
+        TURN { MOVE(player, MOVE_ABSORB); }
+    } SCENE {
+        ANIMATION(ANIM_TYPE_MOVE, MOVE_ABSORB, player);
+    }
+}
+
 TEST("Sigma dex: Ibur has the data from its species file")
 {
     const struct SpeciesInfo *info = &gSpeciesInfo[SPECIES_IBUR];
