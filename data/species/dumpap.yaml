@@ -9,11 +9,14 @@ credits:
 types: [Normal, Flying]  # 1 or 2 types, e.g. [Grass, Steel]
 
 # --- Pokedex page ---
-category:                # e.g. Seed  (shown in game as "Seed Pokemon"), max 12 characters
-description:             # the Pokedex entry text: max 3 lines of about 40 characters (the game shows 3)
-height_m:                # e.g. 0.7
-weight_kg:               # e.g. 6.9
-body_color:              # red blue yellow green black brown purple gray white pink
+category: Bullfinch      # e.g. Seed  (shown in game as "Seed Pokemon"), max 12 characters
+description: |           # the Pokedex entry text: max 3 lines of about 40 characters (the game shows 3)
+  It puffs up its red chest to stay warm
+  in the snow. Its soft whistle is heard
+  on cold winter mornings.
+height_m: 0.3            # e.g. 0.7
+weight_kg: 2.4           # e.g. 6.9
+body_color: red          # red blue yellow green black brown purple gray white pink
 
 # --- Battle data ---
 abilities:
@@ -30,15 +33,15 @@ base_stats:              # each 1-255
   speed: 55
 
 ev_yield: {hp: 1}        # EVs given when defeated, 1-3 points total, e.g. {speed: 1}
-catch_rate:              # 3 (legendary) to 255 (very easy)
-base_exp:                # exp yield when defeated, e.g. 64
-growth_rate:             # erratic fast medium_fast medium_slow slow fluctuating
-base_friendship:         # 70 is the standard value
+catch_rate: 255          # 3 (legendary) to 255 (very easy)
+base_exp: 56             # exp yield when defeated, e.g. 64
+growth_rate: medium_fast # erratic fast medium_fast medium_slow slow fluctuating
+base_friendship: 70      # 70 is the standard value
 
 # --- Breeding ---
-gender:                  # percent male: 0, 12.5, 25, 50, 75, 87.5, 100 - or genderless
-egg_groups: []           # 1 or 2, e.g. [field, grass]
-egg_cycles:              # hatch time, 20 is typical
+gender: 50               # percent male: 0, 12.5, 25, 50, 75, 87.5, 100 - or genderless
+egg_groups: [flying]     # 1 or 2, e.g. [field, grass]
+egg_cycles: 15           # hatch time, 20 is typical
 
 held_items:              # items wild ones can hold (optional)
   common:
@@ -61,10 +64,37 @@ forms: []
 
 # --- Moves ---
 learnset:
-  level_up: []           # e.g. [{level: 1, move: Tackle}, {level: 7, move: Vine Whip}]; level 0 = learned when evolving into this Pokemon
-  tm_hm: []              # e.g. [Cut, Solar Beam] - only the game's TMs and HMs
-  tutor: []              # moves a move tutor can teach it
-  egg: []                # only needed for the first stage of an evolution line
+  # e.g. [{level: 1, move: Tackle}, {level: 7, move: Vine Whip}]; level 0 = learned when evolving into this Pokemon
+  level_up:
+    - {level: 1, move: Growl}
+    - {level: 1, move: Tackle}
+    - {level: 9, move: Echoed Voice}
+    - {level: 9, move: Focus Energy}
+    - {level: 10, move: Peck}
+    - {level: 11, move: Quick Attack}
+    - {level: 15, move: Gust}
+    - {level: 18, move: Air Cutter}
+    - {level: 22, move: Defog}
+    - {level: 24, move: Slash}
+    - {level: 25, move: Tri Attack}
+    - {level: 34, move: Hyper Voice}
+    - {level: 35, move: Air Slash}
+    - {level: 37, move: Agility}
+    - {level: 40, move: Roost}
+    - {level: 41, move: Body Slam}
+    - {level: 42, move: Tailwind}
+    - {level: 49, move: Hurricane}
+  # e.g. [Cut, Solar Beam] - only the game's TMs and HMs
+  tm_hm: [Toxic, Hidden Power, Sunny Day, Protect, Rain Dance, Frustration, Iron Tail,
+          Return, Dig, Double Team, Aerial Ace, Facade, Secret Power, Rest, Attract, Thief,
+          Steel Wing, Roost, Endure, Captivate, Sleep Talk, Natural Gift, Swagger, Pluck,
+          U-turn, Substitute, Dual Wingbeat, Fly]
+  # moves a move tutor can teach it
+  tutor: [Air Slash, Body Slam, Brave Bird, Endeavor, Heat Wave, Hurricane, Hyper Voice,
+          Seed Bomb, Sky Attack]
+  # only needed for the first stage of an evolution line
+  egg: [Sky Attack, Last Resort, Brave Bird, Wing Attack, Flail, Mirror Move, Endeavor,
+        Whirlwind, Feint Attack, Feather Dance]
 
 # --- Where it is found ---
 encounters: []           # e.g. [{location: Route 1, method: grass, levels: 2-4, rate: 20}]
@@ -76,7 +106,27 @@ design:
   notes:
   wishes:                # for Claude: how it should play, move ideas
   claude_fill: false     # true = Claude may fill in what is missing
-  filled_by_claude: []   # fields Claude filled in (people can change them)
+  # fields Claude filled in (people can change them)
+  filled_by_claude: [category, description, height, weight, body color, catch rate,
+                     base exp, growth rate, base friendship, gender, egg groups, egg cycles,
+                     level-up moves, "TM/HM moves", tutor moves, egg moves]
+  claude_sure:             # how sure Claude is about each field it filled in, 0-100 (docs/DEX_DATA.md#letting-claude-fill-in-a-pokemon)
+    gender: 75
+    height: 70
+    weight: 65
+    base exp: 85
+    category: 75
+    egg moves: 54
+    body color: 90
+    catch rate: 60
+    egg cycles: 65
+    egg groups: 59
+    "TM/HM moves": 64
+    description: 75
+    growth rate: 56
+    tutor moves: 54
+    level-up moves: 59
+    base friendship: 90
   body_shape:            # for the sprite studio, e.g. a quadruped body (docs/ART.md#the-sprite-studio)
   movement: Spreads wings # e.g. It walks on four legs. / It floats in the air.
   look: Opens beak and spreads wings # what it looks like, a few plain sentences: It is a ...

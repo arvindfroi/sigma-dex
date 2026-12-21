@@ -11,23 +11,23 @@ A Pokemon is complete when every item below is filled in. What each field means:
 |------|------|----------:|
 | Identity | types | 240 / 240 |
 | Identity | designer credit | 240 / 240 |
-| Dex page | category | 227 / 240 |
-| Dex page | description | 227 / 240 |
-| Dex page | height | 235 / 240 |
-| Dex page | weight | 235 / 240 |
-| Dex page | body color | 235 / 240 |
+| Dex page | category | 239 / 240 |
+| Dex page | description | 239 / 240 |
+| Dex page | height | 239 / 240 |
+| Dex page | weight | 239 / 240 |
+| Dex page | body color | 239 / 240 |
 | Stats | base stats | 240 / 240 |
 | Stats | ability | 240 / 240 |
 | Stats | EV yield | 240 / 240 |
-| Stats | catch rate | 232 / 240 |
-| Stats | base exp | 232 / 240 |
-| Stats | growth rate | 232 / 240 |
-| Stats | base friendship | 232 / 240 |
-| Breeding | gender | 232 / 240 |
-| Breeding | egg groups | 232 / 240 |
-| Breeding | egg cycles | 232 / 240 |
-| Moves | level-up moves | 238 / 240 |
-| Moves | TM/HM moves | 237 / 240 |
+| Stats | catch rate | 239 / 240 |
+| Stats | base exp | 239 / 240 |
+| Stats | growth rate | 239 / 240 |
+| Stats | base friendship | 239 / 240 |
+| Breeding | gender | 239 / 240 |
+| Breeding | egg groups | 239 / 240 |
+| Breeding | egg cycles | 239 / 240 |
+| Moves | level-up moves | 240 / 240 |
+| Moves | TM/HM moves | 239 / 240 |
 | Location | encounters | 1 / 240 |
 | Design | concept | 226 / 240 |
 | Art | concept art | 240 / 240 |
@@ -199,9 +199,8 @@ DS sprites for Origin HeartGold (approved in the sprite studio, not counted in t
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #31 [Croakble](data/species/croakble.yaml) - 69%
+### #31 [Croakble](data/species/croakble.yaml) - 76%
 
-- **Dex page:** category, description
 - **Location:** encounters
 - **Design:** concept
 - **Art:** front sprite, front animation frame, back sprite, icon, cry
@@ -641,9 +640,8 @@ DS sprites for Origin HeartGold (approved in the sprite studio, not counted in t
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #119 [Scarmane](data/species/viridub-utvikling.yaml) - 69%
+### #119 [Scarmane](data/species/viridub-utvikling.yaml) - 76%
 
-- **Dex page:** category, description
 - **Location:** encounters
 - **Design:** concept
 - **Art:** front sprite, front animation frame, back sprite, icon, cry
@@ -989,64 +987,48 @@ DS sprites for Origin HeartGold (approved in the sprite studio, not counted in t
 - **Design:** concept
 - **Art:** front sprite, front animation frame, back sprite, icon, footprint, cry
 
-### #187 [Razershell](data/species/razershell.yaml) - 69%
+### #187 [Razershell](data/species/razershell.yaml) - 76%
 
-- **Dex page:** category, description
 - **Location:** encounters
 - **Design:** concept
 - **Art:** front sprite, front animation frame, back sprite, icon, footprint
 
-### #188 [Crabatoa](data/species/crabatoa.yaml) - 66%
+### #188 [Crabatoa](data/species/crabatoa.yaml) - 72%
 
-- **Dex page:** category, description
 - **Location:** encounters
 - **Design:** concept
 - **Art:** front sprite, front animation frame, back sprite, icon, footprint, cry
 
-### #189 [Mossodon](data/species/mossodon.yaml) - 69%
+### #189 [Mossodon](data/species/mossodon.yaml) - 76%
 
-- **Dex page:** category, description
 - **Location:** encounters
 - **Design:** concept
 - **Art:** front sprite, front animation frame, back sprite, icon, footprint
 
-### #190 [Basilikan](data/species/basilikan.yaml) - 76%
+### #190 [Basilikan](data/species/basilikan.yaml) - 79%
 
-- **Dex page:** category
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon, footprint
 
-### #191 [Vecrot](data/species/vecrot.yaml) - 24%
+### #191 [Vecrot](data/species/vecrot.yaml) - 72%
 
-- **Dex page:** category, description, height, weight, body color
-- **Stats:** catch rate, base exp, growth rate, base friendship
-- **Breeding:** gender, egg groups, egg cycles
-- **Moves:** level-up moves, TM/HM moves
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon, footprint, shiny palette, cry
 
-### #192 [Beareter](data/species/beareter.yaml) - 66%
+### #192 [Beareter](data/species/beareter.yaml) - 72%
 
-- **Dex page:** category, description
 - **Location:** encounters
 - **Design:** concept
 - **Art:** front sprite, front animation frame, back sprite, icon, footprint, cry
 
-### #193 [Dompap](data/species/dumpap.yaml) - 28%
+### #193 [Dompap](data/species/dumpap.yaml) - 76%
 
-- **Dex page:** category, description, height, weight, body color
-- **Stats:** catch rate, base exp, growth rate, base friendship
-- **Breeding:** gender, egg groups, egg cycles
-- **Moves:** level-up moves, TM/HM moves
 - **Location:** encounters
 - **Design:** concept
 - **Art:** front sprite, front animation frame, back sprite, icon, footprint
 
-### #194 [Dompompous](data/species/dompap-evo.yaml) - 41%
+### #194 [Dompompous](data/species/dompap-evo.yaml) - 76%
 
-- **Dex page:** height, weight, body color
-- **Stats:** catch rate, base exp, growth rate, base friendship
-- **Breeding:** gender, egg groups, egg cycles
 - **Location:** encounters
 - **Design:** concept
 - **Art:** front sprite, front animation frame, back sprite, icon, footprint
@@ -1056,27 +1038,18 @@ DS sprites for Origin HeartGold (approved in the sprite studio, not counted in t
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon, footprint, cry
 
-### #196 [Nova](data/species/staraxe.yaml) - 41%
+### #196 [Nova](data/species/staraxe.yaml) - 72%
 
-- **Dex page:** category, description
-- **Stats:** catch rate, base exp, growth rate, base friendship
-- **Breeding:** gender, egg groups, egg cycles
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon, footprint, shiny palette, cry
 
-### #197 [Pyrax](data/species/pyrax.yaml) - 41%
+### #197 [Pyrax](data/species/pyrax.yaml) - 72%
 
-- **Dex page:** category, description
-- **Stats:** catch rate, base exp, growth rate, base friendship
-- **Breeding:** gender, egg groups, egg cycles
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon, footprint, shiny palette, cry
 
-### #198 [Fusorax](data/species/fusorax.yaml) - 41%
+### #198 [Fusorax](data/species/fusorax.yaml) - 72%
 
-- **Dex page:** category, description
-- **Stats:** catch rate, base exp, growth rate, base friendship
-- **Breeding:** gender, egg groups, egg cycles
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon, footprint, shiny palette, cry
 
@@ -1219,11 +1192,8 @@ DS sprites for Origin HeartGold (approved in the sprite studio, not counted in t
 - **Design:** concept
 - **Art:** front sprite, front animation frame, back sprite, icon, footprint, cry
 
-### #240 [Javeljar](data/species/javeljar.yaml) - 34%
+### #240 [Javeljar](data/species/javeljar.yaml) - 72%
 
-- **Dex page:** description, height, weight, body color
-- **Stats:** catch rate, base exp, growth rate, base friendship
-- **Breeding:** gender, egg groups, egg cycles
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon, footprint, shiny palette, cry
 

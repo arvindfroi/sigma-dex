@@ -3,7 +3,7 @@
 
 # Council of the Sigmas Pokedex
 
-**240 / 254** slots have a Pokemon - **0** are fully complete - average completeness **79%**.
+**240 / 254** slots have a Pokemon - **0** are fully complete - average completeness **81%**.
 
 What is still missing for each one: [TODO.md](TODO.md)
 
@@ -39,7 +39,7 @@ What is still missing for each one: [TODO.md](TODO.md)
 | 28 | [Bulbtle](data/species/bulbtle.yaml) | Ground / Electric | Shell Armor, Earth Eater, Electric Surge (H) | 280 | Bulbtoise (Lv 30) | 83% |
 | 29 | [Bulbtoise](data/species/bulbtoise.yaml) | Ground / Electric | Shell Armor, Earth Eater, Electric Surge (H) | 470 |  | 83% |
 | 30 | [Wispole](data/species/wispole.yaml) | Water | Swift Swim, Water Veil, Water Bubble (H) | 230 | Galfrogtom (Thunder Stone), Croakble (Lv 30) | 83% |
-| 31 | [Croakble](data/species/croakble.yaml) | Water | Swift Swim, Liquid Voice, Water Bubble (H) | 504 |  | 69% |
+| 31 | [Croakble](data/species/croakble.yaml) | Water | Swift Swim, Liquid Voice, Water Bubble (H) | 504 |  | 76% |
 | 32 | [Galfrogtom](data/species/galfrogtom.yaml) | Ghost / Electric | Cursed Body, Lightning Rod, Galvanize (H) | 504 |  | 83% |
 | 33 | [Cloudgnome](data/species/cloudgnome.yaml) | Fairy / Flying | Prankster | 278 | Cloudjester (Lv 25) | 83% |
 | 34 | [Cloudjester](data/species/cloudjester.yaml) | Fairy / Flying | Prankster | 478 |  | 83% |
@@ -127,7 +127,7 @@ What is still missing for each one: [TODO.md](TODO.md)
 | 116 | [Sparktera](data/species/zapitera-mindre-utv.yaml) | Steel / Electric | Volt Absorb, Magnet Pull, Steely Spirit (H) | 305 | Zapitera (Lv 35) | 79% |
 | 117 | [Zapitera](data/species/zapitera.yaml) | Steel / Electric | Levitate, Magnet Pull, Stalwart (H) | 495 |  | 83% |
 | 118 | [Viridub](data/species/viridub.yaml) | Grass | Leaf Mane, Grass Pelt, Chlorophyll (H) | 355 | Scarmane (Leaf Stone) | 83% |
-| 119 | [Scarmane](data/species/viridub-utvikling.yaml) | Grass / Dark | Leaf Mane, Grass Pelt, Chlorophyll (H) | 510 |  | 69% |
+| 119 | [Scarmane](data/species/viridub-utvikling.yaml) | Grass / Dark | Leaf Mane, Grass Pelt, Chlorophyll (H) | 510 |  | 76% |
 | 120 | [Shadeem](data/species/shadeem.yaml) | Dark | Illusion | 330 | Shadrove (Dusk Stone) | 83% |
 | 121 | [Shadrove](data/species/shadrove.yaml) | Dark | Illusion | 510 |  | 83% |
 | 122 | [Autuman](data/species/autuman.yaml) | Grass / Fighting | Justified, Guts, Wind Rider (H) | 500 |  | 83% |
@@ -195,18 +195,18 @@ What is still missing for each one: [TODO.md](TODO.md)
 | 184 | [Clut](data/species/clut.yaml) | Ground / Poison | Super Simple | 220 |  | 79% |
 | 185 | [Frankline](data/species/franklin.yaml) | Steel / Fairy | Cute Charm, Unburden, Hustle (H) | 327 | Franklion (Lv 28) | 72% |
 | 186 | [Franklion](data/species/franklion.yaml) | Steel / Fairy | Cute Charm, Unburden, Maneo el maneo (H) | 485 |  | 72% |
-| 187 | [Razershell](data/species/razershell.yaml) | Bug / Water | Hyper Cutter, Tera Shell, Sheer Force (H) | 420 | Crabatoa (Shiny Stone) | 69% |
-| 188 | [Crabatoa](data/species/crabatoa.yaml) | Bug / Water | Good as Gold, Tera Shell, Sheer Force (H) | 520 |  | 66% |
-| 189 | [Mossodon](data/species/mossodon.yaml) | Grass / Dragon | Root Runner, Quick Feet, Regenerator (H) | 500 |  | 69% |
-| 190 | [Basilikan](data/species/basilikan.yaml) | Water / Fairy | Misty Surfer, Hydration, Regenerator (H) | 500 |  | 76% |
-| 191 | [Vecrot](data/species/vecrot.yaml) | Grass / Ghost | Fog Of War, Leaf Guard, Harvest (H) | 515 |  | 24% |
-| 192 | [Beareter](data/species/beareter.yaml) | Bug / Rock | Sniper, Omnitolerance, Stakeout (H) | 444 |  | 66% |
-| 193 | [Dompap](data/species/dumpap.yaml) | Normal / Flying | Feather Coat, Gluttony, Cud Chew (H) | 280 | Dompompous (Lv 30) | 28% |
-| 194 | [Dompompous](data/species/dompap-evo.yaml) | Normal / Flying | Feather Coat, Vocal Virtuoso, Cud Chew (H) | 495 |  | 41% |
+| 187 | [Razershell](data/species/razershell.yaml) | Bug / Water | Hyper Cutter, Tera Shell, Sheer Force (H) | 420 | Crabatoa (Shiny Stone) | 76% |
+| 188 | [Crabatoa](data/species/crabatoa.yaml) | Bug / Water | Good as Gold, Tera Shell, Sheer Force (H) | 520 |  | 72% |
+| 189 | [Mossodon](data/species/mossodon.yaml) | Grass / Dragon | Root Runner, Quick Feet, Regenerator (H) | 500 |  | 76% |
+| 190 | [Basilikan](data/species/basilikan.yaml) | Water / Fairy | Misty Surfer, Hydration, Regenerator (H) | 500 |  | 79% |
+| 191 | [Vecrot](data/species/vecrot.yaml) | Grass / Ghost | Fog Of War, Leaf Guard, Harvest (H) | 515 |  | 72% |
+| 192 | [Beareter](data/species/beareter.yaml) | Bug / Rock | Sniper, Omnitolerance, Stakeout (H) | 444 |  | 72% |
+| 193 | [Dompap](data/species/dumpap.yaml) | Normal / Flying | Feather Coat, Gluttony, Cud Chew (H) | 280 | Dompompous (Lv 30) | 76% |
+| 194 | [Dompompous](data/species/dompap-evo.yaml) | Normal / Flying | Feather Coat, Vocal Virtuoso, Cud Chew (H) | 495 |  | 76% |
 | 195 | [Mantrage](data/species/kvartide.yaml) | Water / Ghost | Wandering Spirit, Water Absorb, Insomnia (H) | 489 |  | 76% |
-| 196 | [Nova](data/species/staraxe.yaml) | Fire / Dragon | Flame Body, Turboblaze, Dragon's Maw (H) | 542 |  | 41% |
-| 197 | [Pyrax](data/species/pyrax.yaml) | Fire | Flame Body, Turboblaze, Dragon's Maw (H) | 287 | Fusorax (Lv 25) | 41% |
-| 198 | [Fusorax](data/species/fusorax.yaml) | Fire | Flame Body, Turboblaze, Dragon's Maw (H) | 421 | Nova (Lv 40) | 41% |
+| 196 | [Nova](data/species/staraxe.yaml) | Fire / Dragon | Flame Body, Turboblaze, Dragon's Maw (H) | 542 |  | 72% |
+| 197 | [Pyrax](data/species/pyrax.yaml) | Fire | Flame Body, Turboblaze, Dragon's Maw (H) | 287 | Fusorax (Lv 25) | 72% |
+| 198 | [Fusorax](data/species/fusorax.yaml) | Fire | Flame Body, Turboblaze, Dragon's Maw (H) | 421 | Nova (Lv 40) | 72% |
 | 199 | *open slot* | | | | | |
 | 200 | *open slot* | | | | | |
 | 201 | *open slot* | | | | | |
@@ -248,7 +248,7 @@ What is still missing for each one: [TODO.md](TODO.md)
 | 237 | [Withstar](data/species/withstar.yaml) | Ground / Ghost | Channeling | 720 |  | 83% |
 | 238 | [Draugaz](data/species/draugaz.yaml) | Ice / Ghost | Cryonic Glacier | 690 |  | 72% |
 | 239 | [Quiboasis](data/species/quiboasis.yaml) | Rock / Dragon | Barren Dunes | 690 |  | 72% |
-| 240 | [Javeljar](data/species/javeljar.yaml) | Fire / Flying | Seraph's Blaze | 690 |  | 34% |
+| 240 | [Javeljar](data/species/javeljar.yaml) | Fire / Flying | Seraph's Blaze | 690 |  | 72% |
 | 241 | [Bergflabb](data/species/bergflabbser.yaml) | Water / Ground | Primordial Sea | 690 |  | 97% |
 | 242 | [Maagamad](data/species/maagamad.yaml) | Fighting / Poison | Climate change, Technician (H) | 690 |  | 83% |
 | 243 | [Gravriel](data/species/gravriel.yaml) | Ghost / Grass | Sea Ghost Emperor | 700 |  | 83% |

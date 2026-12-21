@@ -9,8 +9,11 @@ credits:
 types: [Water]           # 1 or 2 types, e.g. [Grass, Steel]
 
 # --- Pokedex page ---
-category:                # e.g. Seed  (shown in game as "Seed Pokemon"), max 12 characters
-description:             # the Pokedex entry text: max 3 lines of about 40 characters (the game shows 3)
+category: Frog Diver     # e.g. Seed  (shown in game as "Seed Pokemon"), max 12 characters
+description: |           # the Pokedex entry text: max 3 lines of about 40 characters (the game shows 3)
+  Its bubble helmet lets it stay under
+  water for hours. It flicks the spare
+  bubbles on its toes at its foes.
 height_m: 1.2            # e.g. 0.7
 weight_kg: 38.2          # e.g. 6.9
 body_color: brown        # red blue yellow green black brown purple gray white pink
@@ -111,21 +114,23 @@ design:
   # fields Claude filled in (people can change them)
   filled_by_claude: [level-up moves, "TM/HM moves", tutor moves, body color, catch rate,
                      base exp, growth rate, base friendship, gender, egg groups, egg cycles,
-                     height, weight]
+                     height, weight, category, description]
   claude_sure:             # how sure Claude is about each field it filled in, 0-100 (docs/DEX_DATA.md#letting-claude-fill-in-a-pokemon)
-    level-up moves: 68
-    "TM/HM moves": 73
-    tutor moves: 63
-    body color: 35
-    catch rate: 60
-    base exp: 85
-    growth rate: 51
-    base friendship: 90
     gender: 75
-    egg groups: 49
-    egg cycles: 65
     height: 55
     weight: 45
+    base exp: 85
+    category: 70
+    body color: 35
+    catch rate: 60
+    egg cycles: 65
+    egg groups: 49
+    "TM/HM moves": 73
+    description: 70
+    growth rate: 51
+    tutor moves: 63
+    level-up moves: 68
+    base friendship: 90
   body_shape: an upright body on two legs without a tail
   movement: It walks upright on two legs.
   look: A frog diver that uses water bubbles. no tail. wearing a water bubble helmet and googles

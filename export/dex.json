@@ -8309,8 +8309,8 @@
       "types": [
         "Water"
       ],
-      "category": null,
-      "description": null,
+      "category": "Frog Diver",
+      "description": "Its bubble helmet lets it stay under\nwater for hours. It flicks the spare\nbubbles on its toes at its foes.\n",
       "height_m": 1.2,
       "weight_kg": 38.2,
       "body_color": "brown",
@@ -8506,22 +8506,26 @@
           "egg groups",
           "egg cycles",
           "height",
-          "weight"
+          "weight",
+          "category",
+          "description"
         ],
         "claude_sure": {
-          "level-up moves": 68,
-          "TM/HM moves": 73,
-          "tutor moves": 63,
+          "gender": 75,
+          "height": 55,
+          "weight": 45,
+          "base exp": 85,
+          "category": 70,
           "body color": 35,
           "catch rate": 60,
-          "base exp": 85,
-          "growth rate": 51,
-          "base friendship": 90,
-          "gender": 75,
-          "egg groups": 49,
           "egg cycles": 65,
-          "height": 55,
-          "weight": 45
+          "egg groups": 49,
+          "TM/HM moves": 73,
+          "description": 70,
+          "growth rate": 51,
+          "tutor moves": 63,
+          "level-up moves": 68,
+          "base friendship": 90
         },
         "body_shape": "an upright body on two legs without a tail",
         "movement": "It walks upright on two legs.",
@@ -31970,8 +31974,8 @@
         "Grass",
         "Dark"
       ],
-      "category": null,
-      "description": null,
+      "category": "Nightmane",
+      "description": "When Scarmane walks through the\nforest, the only sound is the rustle\nof a single leaf.\n",
       "height_m": 1.3,
       "weight_kg": 55,
       "body_color": "green",
@@ -32205,22 +32209,26 @@
           "egg groups",
           "egg cycles",
           "height",
-          "weight"
+          "weight",
+          "category",
+          "description"
         ],
         "claude_sure": {
-          "level-up moves": 62,
-          "TM/HM moves": 67,
-          "tutor moves": 57,
+          "gender": 56,
+          "height": 65,
+          "weight": 65,
+          "base exp": 85,
+          "category": 90,
           "body color": 35,
           "catch rate": 60,
-          "base exp": 85,
-          "growth rate": 56,
-          "base friendship": 90,
-          "gender": 56,
-          "egg groups": 50,
           "egg cycles": 65,
-          "height": 65,
-          "weight": 65
+          "egg groups": 50,
+          "TM/HM moves": 67,
+          "description": 90,
+          "growth rate": 56,
+          "tutor moves": 57,
+          "level-up moves": 62,
+          "base friendship": 90
         },
         "body_shape": null,
         "movement": null,
@@ -49386,8 +49394,8 @@
         "Bug",
         "Water"
       ],
-      "category": null,
-      "description": null,
+      "category": "Blade Crab",
+      "description": "Its oversized claw can slice through\nboulders. It pins foes with its spines,\nthen strikes with blinding speed.\n",
       "height_m": 20,
       "weight_kg": 2007,
       "body_color": "red",
@@ -49570,7 +49578,14 @@
         "notes": null,
         "wishes": null,
         "claude_fill": false,
-        "filled_by_claude": [],
+        "filled_by_claude": [
+          "category",
+          "description"
+        ],
+        "claude_sure": {
+          "category": 90,
+          "description": 90
+        },
         "body_shape": "an insect body with a hard shell",
         "movement": "It crawls along the ground on its many legs.",
         "look": "big crab with a round big shell with his claws out"
@@ -49606,8 +49621,8 @@
         "Bug",
         "Water"
       ],
-      "category": null,
-      "description": null,
+      "category": "King Crab",
+      "description": "It wears the treasure of sunken ships\nas a crown. It crushes anyone who\nreaches for its pearls.\n",
       "height_m": 15.2,
       "weight_kg": 1500,
       "body_color": "purple",
@@ -49784,7 +49799,14 @@
         "notes": null,
         "wishes": null,
         "claude_fill": false,
-        "filled_by_claude": [],
+        "filled_by_claude": [
+          "category",
+          "description"
+        ],
+        "claude_sure": {
+          "category": 70,
+          "description": 70
+        },
         "body_shape": "an insect body with a hard shell",
         "movement": "It crawls along the ground on its many legs.",
         "look": null
@@ -49821,8 +49843,8 @@
         "Grass",
         "Dragon"
       ],
-      "category": null,
-      "description": null,
+      "category": "Moss Raptor",
+      "description": "Moss grows on its back as it naps in\nthe jungle. When it roars, birds flee\nthe treetops for miles around.\n",
       "height_m": 1.5,
       "weight_kg": 55.4,
       "body_color": "green",
@@ -50011,11 +50033,15 @@
           "level-up moves",
           "TM/HM moves",
           "tutor moves",
-          "egg moves"
+          "egg moves",
+          "category",
+          "description"
         ],
         "claude_sure": {
+          "category": 65,
           "egg moves": 51,
           "TM/HM moves": 61,
+          "description": 65,
           "tutor moves": 51,
           "level-up moves": 56
         },
@@ -50055,7 +50081,7 @@
         "Water",
         "Fairy"
       ],
-      "category": null,
+      "category": "Water Runner",
       "description": "A water gliding lizard that moves swiftly on its two hind legs. It uses its sharp tail as a whip to cause powerful blows. It's also shy of nature, and is covered from head to tail with spikes to puncture skin when approached unwanted.",
       "height_m": 2.16,
       "weight_kg": 40,
@@ -50225,10 +50251,12 @@
         "filled_by_claude": [
           "base exp",
           "growth rate",
-          "egg cycles"
+          "egg cycles",
+          "category"
         ],
         "claude_sure": {
           "base exp": 85,
+          "category": 80,
           "egg cycles": 65,
           "growth rate": 50
         },
@@ -50268,11 +50296,11 @@
         "Grass",
         "Ghost"
       ],
-      "category": null,
-      "description": null,
-      "height_m": null,
-      "weight_kg": null,
-      "body_color": null,
+      "category": "Rot Knight",
+      "description": "A spirit took over this rotting trunk.\nIt hides behind its leafy shield and\nlashes out with thorny vines.\n",
+      "height_m": 1.5,
+      "weight_kg": 62.8,
+      "body_color": "brown",
       "abilities": {
         "primary": "Fog Of War",
         "secondary": "Leaf Guard",
@@ -50289,13 +50317,15 @@
       "ev_yield": {
         "sp_defense": 3
       },
-      "catch_rate": null,
-      "base_exp": null,
-      "growth_rate": null,
-      "base_friendship": null,
-      "gender": null,
-      "egg_groups": [],
-      "egg_cycles": null,
+      "catch_rate": 60,
+      "base_exp": 180,
+      "growth_rate": "medium_fast",
+      "base_friendship": 70,
+      "gender": 50,
+      "egg_groups": [
+        "grass"
+      ],
+      "egg_cycles": 20,
       "held_items": {
         "common": null,
         "rare": null
@@ -50303,10 +50333,134 @@
       "evolutions": [],
       "forms": [],
       "learnset": {
-        "level_up": [],
-        "tm_hm": [],
-        "tutor": [],
-        "egg": []
+        "level_up": [
+          {
+            "level": 1,
+            "move": "Astonish"
+          },
+          {
+            "level": 1,
+            "move": "Leech Seed"
+          },
+          {
+            "level": 1,
+            "move": "Vine Whip"
+          },
+          {
+            "level": 5,
+            "move": "Poison Powder"
+          },
+          {
+            "level": 9,
+            "move": "Shadow Sneak"
+          },
+          {
+            "level": 13,
+            "move": "Bullet Seed"
+          },
+          {
+            "level": 16,
+            "move": "Hex"
+          },
+          {
+            "level": 19,
+            "move": "Confuse Ray"
+          },
+          {
+            "level": 23,
+            "move": "Synthesis"
+          },
+          {
+            "level": 26,
+            "move": "Shadow Claw"
+          },
+          {
+            "level": 30,
+            "move": "Horn Leech"
+          },
+          {
+            "level": 33,
+            "move": "Poison Jab"
+          },
+          {
+            "level": 36,
+            "move": "Curse"
+          },
+          {
+            "level": 39,
+            "move": "Toxic"
+          },
+          {
+            "level": 42,
+            "move": "Ingrain"
+          },
+          {
+            "level": 45,
+            "move": "Phantom Force"
+          },
+          {
+            "level": 48,
+            "move": "Spiky Shield"
+          },
+          {
+            "level": 52,
+            "move": "Wood Hammer"
+          },
+          {
+            "level": 56,
+            "move": "Forest's Curse"
+          },
+          {
+            "level": 60,
+            "move": "Power Whip"
+          }
+        ],
+        "tm_hm": [
+          "Toxic",
+          "Bullet Seed",
+          "Hidden Power",
+          "Sunny Day",
+          "Hyper Beam",
+          "Protect",
+          "Rain Dance",
+          "Giga Drain",
+          "Safeguard",
+          "Frustration",
+          "Solar Beam",
+          "Return",
+          "Shadow Ball",
+          "Double Team",
+          "Facade",
+          "Secret Power",
+          "Rest",
+          "Attract",
+          "Energy Ball",
+          "Endure",
+          "Will-O-Wisp",
+          "Giga Impact",
+          "Swords Dance",
+          "Psych Up",
+          "Sleep Talk",
+          "Grass Knot",
+          "Swagger",
+          "Substitute",
+          "Grassy Terrain",
+          "Shadow Claw",
+          "Poison Jab",
+          "Sludge Bomb"
+        ],
+        "tutor": [
+          "Curse",
+          "Leaf Storm",
+          "Magical Leaf",
+          "Poltergeist",
+          "Seed Bomb",
+          "Synthesis",
+          "Dazzling Gleam"
+        ],
+        "egg": [
+          "Leaf Storm"
+        ]
       },
       "encounters": [],
       "design": {
@@ -50315,7 +50469,42 @@
         "notes": null,
         "wishes": "A slow, bulky physical tank with strong Defense, good Attack and decent Special Defense. It uses its leafy shield to withstand attacks, thorny vines to punish physical contact and poisonous mushrooms to inflict status conditions. It sustains itself through draining moves and gradually wears down opponents.\n\nAbilities: Effect Spore / Harvest\nHidden Ability: Poison Touch\n\nSuggested BST: 515\nHP: 95\nAttack: 110\nDefense: 115\nSp. Attack: 65\nSp. Defense: 90\nSpeed: 40\n\nShould learn Vine Whip, Leech Seed, Astonish, Poison Powder, Shadow Sneak, Ingrain, Hex, Poison Jab, Shadow Claw, Spiky Shield, Horn Leech, Toxic, Power Whip, Phantom Force, Forest's Curse and Wood Hammer.\n\nFocus on physical Grass and Ghost attacks, defensive utility, health recovery and Poison-type coverage. Avoid excessive elemental coverage. Should feel like an ancient, stubborn forest guardian that becomes increasingly difficult to defeat the longer it remains in battle.",
         "claude_fill": true,
-        "filled_by_claude": [],
+        "filled_by_claude": [
+          "category",
+          "description",
+          "height",
+          "weight",
+          "body color",
+          "catch rate",
+          "base exp",
+          "growth rate",
+          "base friendship",
+          "gender",
+          "egg groups",
+          "egg cycles",
+          "level-up moves",
+          "TM/HM moves",
+          "tutor moves",
+          "egg moves"
+        ],
+        "claude_sure": {
+          "gender": 71,
+          "height": 55,
+          "weight": 45,
+          "base exp": 85,
+          "category": 80,
+          "egg moves": 55,
+          "body color": 90,
+          "catch rate": 60,
+          "egg cycles": 65,
+          "egg groups": 59,
+          "TM/HM moves": 65,
+          "description": 80,
+          "growth rate": 52,
+          "tutor moves": 55,
+          "level-up moves": 85,
+          "base friendship": 90
+        },
         "body_shape": "an upright body on two legs without a tail",
         "movement": "It walks upright on two legs.",
         "look": null
@@ -50351,8 +50540,8 @@
         "Bug",
         "Rock"
       ],
-      "category": null,
-      "description": null,
+      "category": "Water Bear",
+      "description": "It survives boiling heat, deep ice and\neven space. It aims with the lens on\nits back and fires from its mouth.\n",
       "height_m": 1.1,
       "weight_kg": 78,
       "body_color": "green",
@@ -50488,7 +50677,14 @@
         "notes": null,
         "wishes": null,
         "claude_fill": false,
-        "filled_by_claude": [],
+        "filled_by_claude": [
+          "category",
+          "description"
+        ],
+        "claude_sure": {
+          "category": 70,
+          "description": 70
+        },
         "body_shape": "tentacles or many legs",
         "movement": "It crawls along the ground on its many legs.",
         "look": "Tardigrade"
@@ -50525,11 +50721,11 @@
         "Normal",
         "Flying"
       ],
-      "category": null,
-      "description": null,
-      "height_m": null,
-      "weight_kg": null,
-      "body_color": null,
+      "category": "Bullfinch",
+      "description": "It puffs up its red chest to stay warm\nin the snow. Its soft whistle is heard\non cold winter mornings.\n",
+      "height_m": 0.3,
+      "weight_kg": 2.4,
+      "body_color": "red",
       "abilities": {
         "primary": "Feather Coat",
         "secondary": "Gluttony",
@@ -50546,13 +50742,15 @@
       "ev_yield": {
         "hp": 1
       },
-      "catch_rate": null,
-      "base_exp": null,
-      "growth_rate": null,
-      "base_friendship": null,
-      "gender": null,
-      "egg_groups": [],
-      "egg_cycles": null,
+      "catch_rate": 255,
+      "base_exp": 56,
+      "growth_rate": "medium_fast",
+      "base_friendship": 70,
+      "gender": 50,
+      "egg_groups": [
+        "flying"
+      ],
+      "egg_cycles": 15,
       "held_items": {
         "common": null,
         "rare": null
@@ -50566,10 +50764,133 @@
       ],
       "forms": [],
       "learnset": {
-        "level_up": [],
-        "tm_hm": [],
-        "tutor": [],
-        "egg": []
+        "level_up": [
+          {
+            "level": 1,
+            "move": "Growl"
+          },
+          {
+            "level": 1,
+            "move": "Tackle"
+          },
+          {
+            "level": 9,
+            "move": "Echoed Voice"
+          },
+          {
+            "level": 9,
+            "move": "Focus Energy"
+          },
+          {
+            "level": 10,
+            "move": "Peck"
+          },
+          {
+            "level": 11,
+            "move": "Quick Attack"
+          },
+          {
+            "level": 15,
+            "move": "Gust"
+          },
+          {
+            "level": 18,
+            "move": "Air Cutter"
+          },
+          {
+            "level": 22,
+            "move": "Defog"
+          },
+          {
+            "level": 24,
+            "move": "Slash"
+          },
+          {
+            "level": 25,
+            "move": "Tri Attack"
+          },
+          {
+            "level": 34,
+            "move": "Hyper Voice"
+          },
+          {
+            "level": 35,
+            "move": "Air Slash"
+          },
+          {
+            "level": 37,
+            "move": "Agility"
+          },
+          {
+            "level": 40,
+            "move": "Roost"
+          },
+          {
+            "level": 41,
+            "move": "Body Slam"
+          },
+          {
+            "level": 42,
+            "move": "Tailwind"
+          },
+          {
+            "level": 49,
+            "move": "Hurricane"
+          }
+        ],
+        "tm_hm": [
+          "Toxic",
+          "Hidden Power",
+          "Sunny Day",
+          "Protect",
+          "Rain Dance",
+          "Frustration",
+          "Iron Tail",
+          "Return",
+          "Dig",
+          "Double Team",
+          "Aerial Ace",
+          "Facade",
+          "Secret Power",
+          "Rest",
+          "Attract",
+          "Thief",
+          "Steel Wing",
+          "Roost",
+          "Endure",
+          "Captivate",
+          "Sleep Talk",
+          "Natural Gift",
+          "Swagger",
+          "Pluck",
+          "U-turn",
+          "Substitute",
+          "Dual Wingbeat",
+          "Fly"
+        ],
+        "tutor": [
+          "Air Slash",
+          "Body Slam",
+          "Brave Bird",
+          "Endeavor",
+          "Heat Wave",
+          "Hurricane",
+          "Hyper Voice",
+          "Seed Bomb",
+          "Sky Attack"
+        ],
+        "egg": [
+          "Sky Attack",
+          "Last Resort",
+          "Brave Bird",
+          "Wing Attack",
+          "Flail",
+          "Mirror Move",
+          "Endeavor",
+          "Whirlwind",
+          "Feint Attack",
+          "Feather Dance"
+        ]
       },
       "encounters": [],
       "design": {
@@ -50578,7 +50899,42 @@
         "notes": null,
         "wishes": null,
         "claude_fill": false,
-        "filled_by_claude": [],
+        "filled_by_claude": [
+          "category",
+          "description",
+          "height",
+          "weight",
+          "body color",
+          "catch rate",
+          "base exp",
+          "growth rate",
+          "base friendship",
+          "gender",
+          "egg groups",
+          "egg cycles",
+          "level-up moves",
+          "TM/HM moves",
+          "tutor moves",
+          "egg moves"
+        ],
+        "claude_sure": {
+          "gender": 75,
+          "height": 70,
+          "weight": 65,
+          "base exp": 85,
+          "category": 75,
+          "egg moves": 54,
+          "body color": 90,
+          "catch rate": 60,
+          "egg cycles": 65,
+          "egg groups": 59,
+          "TM/HM moves": 64,
+          "description": 75,
+          "growth rate": 56,
+          "tutor moves": 54,
+          "level-up moves": 59,
+          "base friendship": 90
+        },
         "body_shape": null,
         "movement": "Spreads wings",
         "look": "Opens beak and spreads wings"
@@ -50616,9 +50972,9 @@
       ],
       "category": "Opera Bird",
       "description": "Dompompous is a proud Pokémon that believes its voice to be the finest in the world. It puffs out its enormous chest and sings grand operatic melodies to announce its presence. Its exceptionally thick layer of feathers keeps it warm through even the harshest winters.",
-      "height_m": null,
-      "weight_kg": null,
-      "body_color": null,
+      "height_m": 1.6,
+      "weight_kg": 43.2,
+      "body_color": "red",
       "abilities": {
         "primary": "Feather Coat",
         "secondary": "Vocal Virtuoso",
@@ -50635,13 +50991,15 @@
       "ev_yield": {
         "hp": 3
       },
-      "catch_rate": null,
-      "base_exp": null,
-      "growth_rate": null,
-      "base_friendship": null,
-      "gender": null,
-      "egg_groups": [],
-      "egg_cycles": null,
+      "catch_rate": 60,
+      "base_exp": 173,
+      "growth_rate": "medium_fast",
+      "base_friendship": 70,
+      "gender": 50,
+      "egg_groups": [
+        "flying"
+      ],
+      "egg_cycles": 15,
       "held_items": {
         "common": null,
         "rare": null
@@ -50801,7 +51159,30 @@
         "notes": null,
         "wishes": null,
         "claude_fill": false,
-        "filled_by_claude": [],
+        "filled_by_claude": [
+          "height",
+          "weight",
+          "body color",
+          "catch rate",
+          "base exp",
+          "growth rate",
+          "base friendship",
+          "gender",
+          "egg groups",
+          "egg cycles"
+        ],
+        "claude_sure": {
+          "gender": 75,
+          "height": 45,
+          "weight": 35,
+          "base exp": 85,
+          "body color": 90,
+          "catch rate": 60,
+          "egg cycles": 65,
+          "egg groups": 59,
+          "growth rate": 56,
+          "base friendship": 90
+        },
         "body_shape": null,
         "movement": null,
         "look": "spreads wings"
@@ -51024,8 +51405,8 @@
         "Fire",
         "Dragon"
       ],
-      "category": null,
-      "description": null,
+      "category": "Star Dragon",
+      "description": "A fusion reaction burns in its chest\nlike the core of a star. Its wings vent\nthe extra heat as a dull red glow.\n",
       "height_m": 2.5,
       "weight_kg": 200,
       "body_color": "red",
@@ -51045,13 +51426,16 @@
       "ev_yield": {
         "sp_attack": 3
       },
-      "catch_rate": null,
-      "base_exp": null,
-      "growth_rate": null,
-      "base_friendship": null,
-      "gender": null,
-      "egg_groups": [],
-      "egg_cycles": null,
+      "catch_rate": 45,
+      "base_exp": 244,
+      "growth_rate": "medium_slow",
+      "base_friendship": 70,
+      "gender": 50,
+      "egg_groups": [
+        "monster",
+        "dragon"
+      ],
+      "egg_cycles": 40,
       "held_items": {
         "common": null,
         "rare": null
@@ -51209,7 +51593,28 @@
         "notes": null,
         "wishes": null,
         "claude_fill": true,
-        "filled_by_claude": [],
+        "filled_by_claude": [
+          "category",
+          "description",
+          "catch rate",
+          "base exp",
+          "growth rate",
+          "base friendship",
+          "gender",
+          "egg groups",
+          "egg cycles"
+        ],
+        "claude_sure": {
+          "gender": 70,
+          "base exp": 85,
+          "category": 85,
+          "catch rate": 65,
+          "egg cycles": 70,
+          "egg groups": 75,
+          "description": 85,
+          "growth rate": 57,
+          "base friendship": 90
+        },
         "body_shape": "an upright body on two legs with a tail",
         "movement": "Walks on two legs",
         "look": "Nova is a bipedal, humanoid-postured dragon rendered in warm crimson and deep red tones"
@@ -51244,8 +51649,8 @@
       "types": [
         "Fire"
       ],
-      "category": null,
-      "description": null,
+      "category": "Ember Drake",
+      "description": "It stores heat in the glowing orb on\nits tail. When it gets excited, sparks\ndance all around its body.\n",
       "height_m": 0.7,
       "weight_kg": 20,
       "body_color": "red",
@@ -51265,13 +51670,16 @@
       "ev_yield": {
         "attack": 1
       },
-      "catch_rate": null,
-      "base_exp": null,
-      "growth_rate": null,
-      "base_friendship": null,
-      "gender": null,
-      "egg_groups": [],
-      "egg_cycles": null,
+      "catch_rate": 75,
+      "base_exp": 57,
+      "growth_rate": "medium_slow",
+      "base_friendship": 70,
+      "gender": 50,
+      "egg_groups": [
+        "monster",
+        "dragon"
+      ],
+      "egg_cycles": 40,
       "held_items": {
         "common": null,
         "rare": null
@@ -51380,7 +51788,28 @@
         "notes": null,
         "wishes": null,
         "claude_fill": true,
-        "filled_by_claude": [],
+        "filled_by_claude": [
+          "category",
+          "description",
+          "catch rate",
+          "base exp",
+          "growth rate",
+          "base friendship",
+          "gender",
+          "egg groups",
+          "egg cycles"
+        ],
+        "claude_sure": {
+          "gender": 70,
+          "base exp": 85,
+          "category": 85,
+          "catch rate": 65,
+          "egg cycles": 70,
+          "egg groups": 75,
+          "description": 85,
+          "growth rate": 57,
+          "base friendship": 90
+        },
         "body_shape": "a body with two or more pairs of wings",
         "movement": "It walks on four legs",
         "look": null
@@ -51415,8 +51844,8 @@
       "types": [
         "Fire"
       ],
-      "category": null,
-      "description": null,
+      "category": "Fusion Drake",
+      "description": "Its core has moved from its tail to its\nchest. It controls fierce heat and\nflies at incredible speeds.\n",
       "height_m": 1.5,
       "weight_kg": 67,
       "body_color": "red",
@@ -51436,13 +51865,16 @@
       "ev_yield": {
         "sp_attack": 2
       },
-      "catch_rate": null,
-      "base_exp": null,
-      "growth_rate": null,
-      "base_friendship": null,
-      "gender": null,
-      "egg_groups": [],
-      "egg_cycles": null,
+      "catch_rate": 60,
+      "base_exp": 147,
+      "growth_rate": "medium_slow",
+      "base_friendship": 70,
+      "gender": 50,
+      "egg_groups": [
+        "monster",
+        "dragon"
+      ],
+      "egg_cycles": 40,
       "held_items": {
         "common": null,
         "rare": null
@@ -51557,7 +51989,28 @@
         "notes": null,
         "wishes": null,
         "claude_fill": true,
-        "filled_by_claude": [],
+        "filled_by_claude": [
+          "category",
+          "description",
+          "catch rate",
+          "base exp",
+          "growth rate",
+          "base friendship",
+          "gender",
+          "egg groups",
+          "egg cycles"
+        ],
+        "claude_sure": {
+          "gender": 70,
+          "base exp": 85,
+          "category": 85,
+          "catch rate": 65,
+          "egg cycles": 70,
+          "egg groups": 75,
+          "description": 85,
+          "growth rate": 57,
+          "base friendship": 90
+        },
         "body_shape": "a body with two or more pairs of wings",
         "movement": null,
         "look": null
@@ -58476,10 +58929,10 @@
         "Flying"
       ],
       "category": "Kristiansand",
-      "description": null,
-      "height_m": null,
-      "weight_kg": null,
-      "body_color": null,
+      "description": "It brings fair weather to Kristiansand\nand is seen resting at Fiskebrygga.\nIt was the steed of Christian IV.\n",
+      "height_m": 2,
+      "weight_kg": 60,
+      "body_color": "white",
       "abilities": {
         "primary": "Seraph's Blaze",
         "secondary": null,
@@ -58496,13 +58949,15 @@
       "ev_yield": {
         "sp_attack": 3
       },
-      "catch_rate": null,
-      "base_exp": null,
-      "growth_rate": null,
-      "base_friendship": null,
-      "gender": null,
-      "egg_groups": [],
-      "egg_cycles": null,
+      "catch_rate": 3,
+      "base_exp": 310,
+      "growth_rate": "slow",
+      "base_friendship": 35,
+      "gender": "genderless",
+      "egg_groups": [
+        "undiscovered"
+      ],
+      "egg_cycles": 120,
       "held_items": {
         "common": null,
         "rare": null
@@ -58643,7 +59098,32 @@
         "notes": null,
         "wishes": null,
         "claude_fill": true,
-        "filled_by_claude": [],
+        "filled_by_claude": [
+          "description",
+          "height",
+          "weight",
+          "body color",
+          "catch rate",
+          "base exp",
+          "growth rate",
+          "base friendship",
+          "gender",
+          "egg groups",
+          "egg cycles"
+        ],
+        "claude_sure": {
+          "gender": 75,
+          "height": 35,
+          "weight": 35,
+          "base exp": 85,
+          "body color": 80,
+          "catch rate": 90,
+          "egg cycles": 90,
+          "egg groups": 90,
+          "description": 85,
+          "growth rate": 90,
+          "base friendship": 54
+        },
         "body_shape": "a body with two or more pairs of wings",
         "movement": "It walks on four legs.",
         "look": "white-feathered griffin with a royal blue crest, a long golden beak covering its entire face and four clawed legs. Its four wings have golden and orange tips, with two halves of a sun on its upper wings that can form a sun. A glowing orange chest and a long white tail with a sleek golden dagger."
