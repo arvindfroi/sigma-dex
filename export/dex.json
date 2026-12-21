@@ -45896,12 +45896,12 @@
         "hidden": "Compound Eyes"
       },
       "base_stats": {
-        "hp": 25,
+        "hp": 23,
         "attack": 30,
-        "defense": 43,
+        "defense": 35,
         "sp_attack": 43,
         "sp_defense": 52,
-        "speed": 57
+        "speed": 67
       },
       "ev_yield": {
         "speed": 1
@@ -46152,10 +46152,10 @@
       "base_stats": {
         "hp": 55,
         "attack": 60,
-        "defense": 90,
+        "defense": 67,
         "sp_attack": 76,
         "sp_defense": 102,
-        "speed": 67
+        "speed": 90
       },
       "ev_yield": {
         "sp_defense": 2

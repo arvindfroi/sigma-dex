@@ -25,12 +25,12 @@ abilities:
   hidden: Compound Eyes  # optional
 
 base_stats:              # each 1-255
-  hp: 25
+  hp: 23
   attack: 30
-  defense: 43
+  defense: 35
   sp_attack: 43
   sp_defense: 52
-  speed: 57
+  speed: 67
 
 ev_yield: {speed: 1}     # EVs given when defeated, 1-3 points total, e.g. {speed: 1}
 catch_rate: 190          # 3 (legendary) to 255 (very easy)

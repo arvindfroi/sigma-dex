@@ -7104,10 +7104,10 @@
 
     [SPECIES_SUBWOOCA] =
     {
-        .baseHP = 25,
+        .baseHP = 23,
         .baseAttack = 30,
-        .baseDefense = 43,
-        .baseSpeed = 57,
+        .baseDefense = 35,
+        .baseSpeed = 67,
         .baseSpAttack = 43,
         .baseSpDefense = 52,
         .types = MON_TYPES(TYPE_BUG, TYPE_ELECTRIC),
@@ -7158,8 +7158,8 @@
     {
         .baseHP = 55,
         .baseAttack = 60,
-        .baseDefense = 90,
-        .baseSpeed = 67,
+        .baseDefense = 67,
+        .baseSpeed = 90,
         .baseSpAttack = 76,
         .baseSpDefense = 102,
         .types = MON_TYPES(TYPE_BUG, TYPE_ELECTRIC),
