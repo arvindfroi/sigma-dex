@@ -1,0 +1,121 @@
+{
+ "v": 2,
+ "map": {
+  "#806927": "#806927",
+  "#9b7014": "#9b7014",
+  "#b68a1b": "#b68a1b",
+  "#bf8815": "#bf8815",
+  "#cf991d": "#cf991d",
+  "#e69a1c": "#e69a1c",
+  "#f3a30d": "#f3a30d",
+  "#e3ad0a": "#e3ad0a",
+  "#e5af26": "#e5af26",
+  "#f4bd0a": "#f4bd0a",
+  "#fec42f": "#fec42f",
+  "#f0d70f": "#f0d70f",
+  "#ec7872": "#ec7872",
+  "#000000": "#202838",
+  "#040402": "#384048",
+  "#0c080b": "#404058",
+  "#212021": "#505868",
+  "#232618": "#506060",
+  "#2c2b2a": "#586070",
+  "#474935": "#474935",
+  "#5f695e": "#5f695e",
+  "#727384": "#727384",
+  "#79897b": "#79897b",
+  "#a8b9ab": "#a8b9ab",
+  "#cac5cb": "#cac5cb",
+  "#dcd8dc": "#dcd8dc",
+  "#f2f0f0": "#f2f0f0",
+  "#edf3f5": "#edf3f5"
+ },
+ "follower": {
+  "#de9901": "#de9901",
+  "#eaad06": "#eaad06",
+  "#060504": "#384050",
+  "#161815": "#485060",
+  "#a98602": "#a98602",
+  "#cf7e8d": "#cf7e8d",
+  "#262922": "#506068",
+  "#38422f": "#38422f",
+  "#ce712b": "#ce712b",
+  "#839083": "#839083",
+  "#a0a8a2": "#a0a8a2",
+  "#2f3329": "#586870",
+  "#736005": "#736005",
+  "#da8510": "#da8510",
+  "#eff2f3": "#eff2f3"
+ },
+ "sliders": [
+  {
+   "colours": [
+    "#806927",
+    "#9b7014",
+    "#b68a1b",
+    "#bf8815",
+    "#cf991d",
+    "#e69a1c",
+    "#f3a30d",
+    "#e3ad0a",
+    "#e5af26",
+    "#f4bd0a",
+    "#fec42f",
+    "#f0d70f"
+   ],
+   "keep": false,
+   "adj": null
+  },
+  {
+   "colours": [
+    "#ec7872"
+   ],
+   "keep": false,
+   "adj": null
+  },
+  {
+   "colours": [
+    "#000000",
+    "#040402",
+    "#0c080b",
+    "#212021",
+    "#232618",
+    "#2c2b2a"
+   ],
+   "keep": false,
+   "adj": {
+    "tint": true,
+    "hue": 265,
+    "sat": 0.2,
+    "light": 0.28
+   }
+  },
+  {
+   "colours": [
+    "#474935",
+    "#5f695e",
+    "#727384",
+    "#79897b",
+    "#a8b9ab",
+    "#cac5cb",
+    "#dcd8dc"
+   ],
+   "keep": false,
+   "adj": null
+  },
+  {
+   "colours": [
+    "#f2f0f0",
+    "#edf3f5"
+   ],
+   "keep": true,
+   "adj": null
+  }
+ ],
+ "over": {},
+ "outline": [],
+ "why": "The dark parts turn into a lighter grey. The orange stays",
+ "front": "https://hlkabnevaljtrbldgeqm.supabase.co/storage/v1/object/public/art/tries/bulgarian-unown/drawn-5151-08d3e4c6.png",
+ "at": "2026-12-21T13:18:10.000Z",
+ "by": "Claude (automatic shiny)"
+}

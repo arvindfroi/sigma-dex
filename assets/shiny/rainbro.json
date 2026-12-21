@@ -1,0 +1,175 @@
+{
+ "v": 2,
+ "map": {
+  "#060504": "#060504",
+  "#99e69b": "#d8c8f8",
+  "#ace9b8": "#e0d0f8",
+  "#d8f9c4": "#e8e8f8",
+  "#f2b83c": "#80d0f8",
+  "#fdd660": "#c0e0f8",
+  "#d2e596": "#d0d8f8",
+  "#fcda5c": "#b8d8f0",
+  "#eeed95": "#d8e8f8",
+  "#8dd2db": "#8dd2db",
+  "#70d5f5": "#70d5f5",
+  "#946542": "#008898",
+  "#e99c61": "#00c8e0",
+  "#9c80f9": "#c89800",
+  "#b09cd1": "#c0a860",
+  "#d599f8": "#c8c000",
+  "#c9a0b6": "#c8a0b0",
+  "#f29cd5": "#f898d0",
+  "#fd939a": "#00d8a8",
+  "#32322c": "#32322c",
+  "#3a323b": "#3a323b",
+  "#404a40": "#404a40",
+  "#62585c": "#62585c",
+  "#5d766e": "#5d766e",
+  "#8c7f7e": "#8c7f7e",
+  "#809d92": "#809d92",
+  "#c1c0d1": "#c1c0d1",
+  "#d5d3e7": "#d5d3e7",
+  "#f7f9fc": "#f7f9fc",
+  "#f6fbf9": "#f6fbf9"
+ },
+ "follower": {
+  "#080608": "#080608",
+  "#85ec95": "#d8c8f8",
+  "#2a4e2b": "#2a4e2b",
+  "#47c1ba": "#47c1ba",
+  "#366d4f": "#366d4f",
+  "#4ec25c": "#4ec25c",
+  "#e6d23a": "#b0d8f8",
+  "#c87c02": "#00a8c8",
+  "#fbfefd": "#fbfefd",
+  "#a24c22": "#008080",
+  "#bd6685": "#bd6685",
+  "#7a4916": "#006878",
+  "#3f283b": "#3f283b",
+  "#7759bb": "#7759bb",
+  "#acaacf": "#c8b080"
+ },
+ "sliders": [
+  {
+   "colours": [
+    "#99e69b",
+    "#ace9b8",
+    "#d8f9c4"
+   ],
+   "keep": false,
+   "adj": {
+    "hue": 153,
+    "sat": 0.09,
+    "light": 0.05
+   }
+  },
+  {
+   "colours": [
+    "#f2b83c",
+    "#fdd660",
+    "#d2e596",
+    "#fcda5c",
+    "#eeed95"
+   ],
+   "keep": false,
+   "adj": {
+    "hue": 153,
+    "sat": 0.09,
+    "light": 0.05
+   }
+  },
+  {
+   "colours": [
+    "#8dd2db",
+    "#70d5f5"
+   ],
+   "keep": false,
+   "adj": null
+  },
+  {
+   "colours": [
+    "#946542",
+    "#e99c61"
+   ],
+   "keep": false,
+   "adj": {
+    "hue": 153,
+    "sat": 0.09,
+    "light": 0.05
+   }
+  },
+  {
+   "colours": [
+    "#9c80f9",
+    "#b09cd1",
+    "#d599f8"
+   ],
+   "keep": false,
+   "adj": {
+    "hue": 153,
+    "sat": 0.09,
+    "light": 0.05
+   }
+  },
+  {
+   "colours": [
+    "#c9a0b6",
+    "#f29cd5"
+   ],
+   "keep": false,
+   "adj": {
+    "hue": 6,
+    "sat": 0,
+    "light": 0
+   }
+  },
+  {
+   "colours": [
+    "#fd939a"
+   ],
+   "keep": false,
+   "adj": {
+    "hue": 153,
+    "sat": 0.09,
+    "light": 0.05
+   }
+  },
+  {
+   "colours": [
+    "#32322c",
+    "#3a323b"
+   ],
+   "keep": false,
+   "adj": null
+  },
+  {
+   "colours": [
+    "#404a40",
+    "#62585c",
+    "#5d766e",
+    "#8c7f7e",
+    "#809d92",
+    "#c1c0d1",
+    "#d5d3e7"
+   ],
+   "keep": false,
+   "adj": null
+  },
+  {
+   "colours": [
+    "#f7f9fc",
+    "#f6fbf9"
+   ],
+   "keep": true,
+   "adj": null
+  }
+ ],
+ "over": {},
+ "outline": [
+  "#060504"
+ ],
+ "why": "The green turns purple. The teal stays",
+ "front": "https://hlkabnevaljtrbldgeqm.supabase.co/storage/v1/object/public/art/tries/rainbro/123-4-6e47a1c9-image.png",
+ "at": "2026-12-21T13:18:10.000Z",
+ "by": "Claude (automatic shiny)"
+}

@@ -1,0 +1,130 @@
+{
+ "v": 2,
+ "map": {
+  "#0c0c0d": "#0c0c0d",
+  "#171916": "#171916",
+  "#886c8c": "#b08040",
+  "#8e6d96": "#b88030",
+  "#b576c1": "#d89000",
+  "#af82b7": "#e09000",
+  "#c58ccd": "#f0a000",
+  "#bd99c4": "#e0a858",
+  "#d1a1d8": "#f8b038",
+  "#c6b1d2": "#e8b888",
+  "#e0bbe6": "#f8c878",
+  "#28361d": "#28361d",
+  "#506638": "#506638",
+  "#638b35": "#638b35",
+  "#8eac54": "#8eac54",
+  "#94c052": "#94c052",
+  "#9ac35a": "#9ac35a",
+  "#b4db75": "#b4db75",
+  "#afe261": "#afe261",
+  "#bef972": "#bef972",
+  "#cdf692": "#cdf692",
+  "#201e20": "#201e20",
+  "#242722": "#242722",
+  "#342c35": "#342c35",
+  "#585350": "#887030",
+  "#d0b9bb": "#e8c888",
+  "#e1d6eb": "#f8e0a8",
+  "#f9e2fa": "#f9e2fa",
+  "#fafbfe": "#fafbfe",
+  "#fcfcfe": "#fcfcfe"
+ },
+ "follower": {
+  "#010101": "#010101",
+  "#0f120c": "#0f120c",
+  "#27311d": "#27311d",
+  "#e9e9f3": "#e9e9f3",
+  "#ddd4ed": "#f8e0a8",
+  "#bab5c9": "#e0b8a8",
+  "#d1c9df": "#f0d0b8",
+  "#46721d": "#46721d",
+  "#53881b": "#53881b",
+  "#989396": "#a8a098",
+  "#84cb39": "#84cb39",
+  "#b4f76e": "#b4f76e",
+  "#70ad2b": "#70ad2b",
+  "#5e6c58": "#908038",
+  "#97c36c": "#97c36c"
+ },
+ "sliders": [
+  {
+   "colours": [
+    "#886c8c",
+    "#8e6d96",
+    "#b576c1",
+    "#af82b7",
+    "#c58ccd",
+    "#bd99c4",
+    "#d1a1d8",
+    "#c6b1d2",
+    "#e0bbe6"
+   ],
+   "keep": false,
+   "adj": {
+    "hue": 112,
+    "sat": 0.22,
+    "light": 0.15
+   }
+  },
+  {
+   "colours": [
+    "#28361d",
+    "#506638",
+    "#638b35",
+    "#8eac54",
+    "#94c052",
+    "#9ac35a",
+    "#b4db75",
+    "#afe261",
+    "#bef972",
+    "#cdf692"
+   ],
+   "keep": false,
+   "adj": null
+  },
+  {
+   "colours": [
+    "#201e20",
+    "#242722",
+    "#342c35"
+   ],
+   "keep": false,
+   "adj": null
+  },
+  {
+   "colours": [
+    "#585350",
+    "#d0b9bb",
+    "#e1d6eb"
+   ],
+   "keep": false,
+   "adj": {
+    "tint": true,
+    "hue": 92,
+    "sat": 0.55,
+    "light": 0.19
+   }
+  },
+  {
+   "colours": [
+    "#f9e2fa",
+    "#fafbfe",
+    "#fcfcfe"
+   ],
+   "keep": true,
+   "adj": null
+  }
+ ],
+ "over": {},
+ "outline": [
+  "#0c0c0d",
+  "#171916"
+ ],
+ "why": "Follows the shiny of Duntoday, so the line matches",
+ "front": "https://hlkabnevaljtrbldgeqm.supabase.co/storage/v1/object/public/art/tries/plumbuzzz/3163-1-7d2c5d5b-image.png",
+ "at": "2026-12-21T13:18:10.000Z",
+ "by": "Claude (automatic shiny)"
+}

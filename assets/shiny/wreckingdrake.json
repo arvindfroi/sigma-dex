@@ -1,0 +1,159 @@
+{
+ "v": 2,
+ "map": {
+  "#010002": "#010002",
+  "#040204": "#040204",
+  "#1e0616": "#001808",
+  "#390614": "#002020",
+  "#400132": "#002808",
+  "#76062b": "#004840",
+  "#6d036b": "#185000",
+  "#7b5865": "#007850",
+  "#015225": "#504048",
+  "#015735": "#584850",
+  "#04823c": "#786870",
+  "#03a94f": "#a08098",
+  "#00cc63": "#c0a0b0",
+  "#00d66d": "#c8a8c0",
+  "#37e8c5": "#e0c0c8",
+  "#2c1057": "#2c1057",
+  "#621aa0": "#621aa0",
+  "#f1e042": "#f1e042",
+  "#fdff70": "#fdff70",
+  "#0336b2": "#0336b2",
+  "#034994": "#034994",
+  "#227dd1": "#227dd1",
+  "#1c91e8": "#1c91e8",
+  "#5fdecd": "#5fdecd",
+  "#890508": "#890508",
+  "#2a2b2b": "#2a2b2b",
+  "#7c8687": "#7c8687",
+  "#b9bbc1": "#b9bbc1",
+  "#b7d8c7": "#b7d8c7",
+  "#dce0e0": "#dce0e0"
+ },
+ "follower": {
+  "#030202": "#030202",
+  "#ebe957": "#ebe957",
+  "#8f293b": "#006058",
+  "#0ab75e": "#b090a0",
+  "#086a4a": "#685858",
+  "#08351c": "#08351c",
+  "#441d5f": "#441d5f",
+  "#300c1c": "#002018",
+  "#47153f": "#003800",
+  "#1546bf": "#1546bf",
+  "#732980": "#732980",
+  "#0bdc84": "#d0b0c0",
+  "#520d0f": "#003030",
+  "#1a9cdb": "#1a9cdb",
+  "#eae5e8": "#eae5e8"
+ },
+ "sliders": [
+  {
+   "colours": [
+    "#1e0616",
+    "#390614",
+    "#400132",
+    "#76062b",
+    "#6d036b",
+    "#7b5865"
+   ],
+   "keep": false,
+   "adj": {
+    "hue": 169,
+    "sat": 1,
+    "light": 0
+   }
+  },
+  {
+   "colours": [
+    "#015225",
+    "#015735",
+    "#04823c",
+    "#03a94f",
+    "#00cc63",
+    "#00d66d",
+    "#37e8c5"
+   ],
+   "keep": false,
+   "adj": {
+    "hue": -169,
+    "sat": -0.75,
+    "light": 0
+   }
+  },
+  {
+   "colours": [
+    "#2c1057",
+    "#621aa0"
+   ],
+   "keep": false,
+   "adj": null
+  },
+  {
+   "colours": [
+    "#f1e042",
+    "#fdff70"
+   ],
+   "keep": false,
+   "adj": null
+  },
+  {
+   "colours": [
+    "#0336b2",
+    "#034994",
+    "#227dd1",
+    "#1c91e8"
+   ],
+   "keep": false,
+   "adj": null
+  },
+  {
+   "colours": [
+    "#5fdecd"
+   ],
+   "keep": false,
+   "adj": null
+  },
+  {
+   "colours": [
+    "#890508"
+   ],
+   "keep": false,
+   "adj": null
+  },
+  {
+   "colours": [
+    "#2a2b2b"
+   ],
+   "keep": false,
+   "adj": null
+  },
+  {
+   "colours": [
+    "#7c8687",
+    "#b9bbc1",
+    "#b7d8c7"
+   ],
+   "keep": false,
+   "adj": null
+  },
+  {
+   "colours": [
+    "#dce0e0"
+   ],
+   "keep": true,
+   "adj": null
+  }
+ ],
+ "over": {},
+ "outline": [
+  "#010002",
+  "#040204"
+ ],
+ "why": "The pink and the green swap places. The purple and the yellow and the blue stay",
+ "front": "https://hlkabnevaljtrbldgeqm.supabase.co/storage/v1/object/public/art/tries/wreckingdrake/drawn-6395-48194e2b.png",
+ "at": "2026-12-21T13:18:10.000Z",
+ "by": "Claude (automatic shiny)"
+}

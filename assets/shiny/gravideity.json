@@ -1,0 +1,107 @@
+{
+ "v": 2,
+ "map": {
+  "#581f5c": "#004040",
+  "#5f116e": "#004840",
+  "#593c54": "#185050",
+  "#7c1e8f": "#006050",
+  "#743498": "#006850",
+  "#8540a0": "#007060",
+  "#8440bf": "#007858",
+  "#955695": "#008078",
+  "#9957d2": "#009068",
+  "#b875db": "#00a888",
+  "#cc8ce7": "#00c0a0",
+  "#d362a1": "#d362a1",
+  "#e96741": "#e86060",
+  "#000000": "#000000",
+  "#908489": "#908489",
+  "#d1bda5": "#d1bda5",
+  "#e7d2e4": "#e7d2e4",
+  "#ffffff": "#ffffff"
+ },
+ "follower": {
+  "#664097": "#006840",
+  "#6b3f88": "#006050",
+  "#3b1443": "#3b1443",
+  "#542f5b": "#542f5b",
+  "#d296e8": "#30c8a8",
+  "#fbc2ff": "#fbc2ff",
+  "#a32acf": "#008068",
+  "#ec6bf5": "#00c0b0",
+  "#7e2e84": "#006058",
+  "#555b40": "#685060",
+  "#beb379": "#beb379",
+  "#f2db8c": "#f2db8c"
+ },
+ "sliders": [
+  {
+   "colours": [
+    "#581f5c",
+    "#5f116e",
+    "#593c54",
+    "#7c1e8f",
+    "#743498",
+    "#8540a0",
+    "#8440bf",
+    "#955695",
+    "#9957d2",
+    "#b875db",
+    "#cc8ce7"
+   ],
+   "keep": false,
+   "adj": {
+    "hue": -140,
+    "sat": -0.03,
+    "light": -0.02
+   }
+  },
+  {
+   "colours": [
+    "#d362a1"
+   ],
+   "keep": false,
+   "adj": null
+  },
+  {
+   "colours": [
+    "#e96741"
+   ],
+   "keep": false,
+   "adj": {
+    "hue": -13,
+    "sat": 0,
+    "light": 0
+   }
+  },
+  {
+   "colours": [
+    "#000000"
+   ],
+   "keep": false,
+   "adj": null
+  },
+  {
+   "colours": [
+    "#908489",
+    "#d1bda5",
+    "#e7d2e4"
+   ],
+   "keep": false,
+   "adj": null
+  },
+  {
+   "colours": [
+    "#ffffff"
+   ],
+   "keep": true,
+   "adj": null
+  }
+ ],
+ "over": {},
+ "outline": [],
+ "why": "The purple turns teal",
+ "front": "https://hlkabnevaljtrbldgeqm.supabase.co/storage/v1/object/public/art/tries/gravideity/drawn-12559-5a187f7e.png",
+ "at": "2026-12-21T13:18:10.000Z",
+ "by": "Claude (automatic shiny)"
+}

@@ -1,0 +1,137 @@
+{
+ "v": 2,
+ "map": {
+  "#1d1b18": "#1d1b18",
+  "#20232a": "#20232a",
+  "#09343a": "#481028",
+  "#0a3e42": "#501038",
+  "#155b64": "#782050",
+  "#44849f": "#b04058",
+  "#479eb5": "#d04878",
+  "#64bbda": "#f86088",
+  "#8bd1db": "#f088b8",
+  "#8dd6de": "#f888c0",
+  "#94daee": "#f890b0",
+  "#ade6f4": "#f8a8c0",
+  "#a1eee7": "#f8a0f0",
+  "#365582": "#365582",
+  "#3e6696": "#3e6696",
+  "#447b9e": "#447b9e",
+  "#5783c0": "#5783c0",
+  "#ac7928": "#ac7928",
+  "#ba881b": "#ba881b",
+  "#d9a701": "#d9a701",
+  "#fbea08": "#fbea08",
+  "#07362a": "#07362a",
+  "#044436": "#044436",
+  "#f26913": "#f26913",
+  "#0b0c0a": "#0b0c0a",
+  "#181918": "#181918",
+  "#1f261f": "#1f261f",
+  "#342e2b": "#342e2b",
+  "#ccf5f1": "#ccf5f1",
+  "#fbfcfc": "#fbfcfc"
+ },
+ "follower": {
+  "#051f2c": "#051f2c",
+  "#0d2532": "#0d2532",
+  "#8ae5f4": "#f898c0",
+  "#164c6d": "#780010",
+  "#63bcdc": "#f86080",
+  "#367c8a": "#367c8a",
+  "#3c8ca0": "#b84068",
+  "#050605": "#050605",
+  "#0c3a46": "#501028",
+  "#fad632": "#fad632",
+  "#599b8e": "#a860a8",
+  "#dc8505": "#dc8505",
+  "#ae9b1b": "#ae9b1b",
+  "#996201": "#996201",
+  "#f5fcfe": "#f5fcfe"
+ },
+ "sliders": [
+  {
+   "colours": [
+    "#09343a",
+    "#0a3e42",
+    "#155b64",
+    "#44849f",
+    "#479eb5",
+    "#64bbda",
+    "#8bd1db",
+    "#8dd6de",
+    "#94daee",
+    "#ade6f4",
+    "#a1eee7"
+   ],
+   "keep": false,
+   "adj": {
+    "hue": 145,
+    "sat": 0.31,
+    "light": -0.08
+   }
+  },
+  {
+   "colours": [
+    "#365582",
+    "#3e6696",
+    "#447b9e",
+    "#5783c0"
+   ],
+   "keep": false,
+   "adj": null
+  },
+  {
+   "colours": [
+    "#ac7928",
+    "#ba881b",
+    "#d9a701",
+    "#fbea08"
+   ],
+   "keep": false,
+   "adj": null
+  },
+  {
+   "colours": [
+    "#07362a",
+    "#044436"
+   ],
+   "keep": false,
+   "adj": null
+  },
+  {
+   "colours": [
+    "#f26913"
+   ],
+   "keep": false,
+   "adj": null
+  },
+  {
+   "colours": [
+    "#0b0c0a",
+    "#181918",
+    "#1f261f",
+    "#342e2b"
+   ],
+   "keep": false,
+   "adj": null
+  },
+  {
+   "colours": [
+    "#ccf5f1",
+    "#fbfcfc"
+   ],
+   "keep": true,
+   "adj": null
+  }
+ ],
+ "over": {},
+ "outline": [
+  "#20232a",
+  "#1d1b18"
+ ],
+ "why": "A pink shiny. The blue and the yellow stay",
+ "front": "https://hlkabnevaljtrbldgeqm.supabase.co/storage/v1/object/public/art/tries/eiscue/drawn-10877-d2b78264.png",
+ "at": "2026-12-21T13:18:10.000Z",
+ "by": "Claude (automatic shiny)"
+}

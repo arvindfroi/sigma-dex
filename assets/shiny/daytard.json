@@ -1,0 +1,131 @@
+{
+ "v": 2,
+ "map": {
+  "#000000": "#000000",
+  "#030302": "#030302",
+  "#5b3c4c": "#686020",
+  "#764f6d": "#907008",
+  "#7e6072": "#908048",
+  "#8e6678": "#908840",
+  "#ac6da3": "#c09000",
+  "#aa869b": "#b0a060",
+  "#c38fb9": "#d8a830",
+  "#d591ce": "#e8a800",
+  "#d5b1cb": "#e0c880",
+  "#e5b3df": "#f8c858",
+  "#efcbeb": "#f8d890",
+  "#4a4912": "#4a4912",
+  "#746d35": "#746d35",
+  "#7f872a": "#7f872a",
+  "#a6b14d": "#a6b14d",
+  "#a8c759": "#a8c759",
+  "#c1e381": "#c1e381",
+  "#ccf691": "#ccf691",
+  "#e3f9c6": "#e3f9c6",
+  "#e6feb7": "#e6feb7",
+  "#c4314e": "#c4314e",
+  "#1b1d0d": "#1b1d0d",
+  "#2b2a26": "#2b2a26",
+  "#d6c1d8": "#d6c1d8",
+  "#f2dfef": "#f2dfef",
+  "#f9e5f6": "#f9e5f6",
+  "#f8f4fc": "#f8f4fc",
+  "#fcf9fc": "#fcf9fc"
+ },
+ "follower": {
+  "#010001": "#010001",
+  "#c9f696": "#c9f696",
+  "#b0df7f": "#b0df7f",
+  "#2d2929": "#2d2929",
+  "#699231": "#699231",
+  "#92c861": "#92c861",
+  "#505c22": "#505c22",
+  "#373d41": "#605058",
+  "#f4f3fc": "#f4f3fc",
+  "#d1c5de": "#d1c5de",
+  "#a39fb5": "#d0a898",
+  "#c9e7b3": "#c9e7b3",
+  "#8c8a9f": "#b89088",
+  "#b07779": "#80a858",
+  "#753637": "#407800"
+ },
+ "sliders": [
+  {
+   "colours": [
+    "#5b3c4c",
+    "#764f6d",
+    "#7e6072",
+    "#8e6678",
+    "#ac6da3",
+    "#aa869b",
+    "#c38fb9",
+    "#d591ce",
+    "#d5b1cb",
+    "#e5b3df",
+    "#efcbeb"
+   ],
+   "keep": false,
+   "adj": {
+    "hue": 112,
+    "sat": 0.22,
+    "light": 0.15
+   }
+  },
+  {
+   "colours": [
+    "#4a4912",
+    "#746d35",
+    "#7f872a",
+    "#a6b14d",
+    "#a8c759",
+    "#c1e381",
+    "#ccf691",
+    "#e3f9c6",
+    "#e6feb7"
+   ],
+   "keep": false,
+   "adj": null
+  },
+  {
+   "colours": [
+    "#c4314e"
+   ],
+   "keep": false,
+   "adj": null
+  },
+  {
+   "colours": [
+    "#1b1d0d",
+    "#2b2a26"
+   ],
+   "keep": false,
+   "adj": null
+  },
+  {
+   "colours": [
+    "#d6c1d8"
+   ],
+   "keep": false,
+   "adj": null
+  },
+  {
+   "colours": [
+    "#f2dfef",
+    "#f9e5f6",
+    "#f8f4fc",
+    "#fcf9fc"
+   ],
+   "keep": true,
+   "adj": null
+  }
+ ],
+ "over": {},
+ "outline": [
+  "#000000",
+  "#030302"
+ ],
+ "why": "A gold shiny. The yellow stays",
+ "front": "https://hlkabnevaljtrbldgeqm.supabase.co/storage/v1/object/public/art/tries/daytard/drawn-6678-90440258.png",
+ "at": "2026-12-21T13:18:10.000Z",
+ "by": "Claude (automatic shiny)"
+}

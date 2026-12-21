@@ -1,0 +1,135 @@
+{
+ "v": 2,
+ "map": {
+  "#3f3a41": "#3f3a41",
+  "#383d40": "#383d40",
+  "#3a5178": "#784830",
+  "#4561ae": "#a05800",
+  "#4972c5": "#b06018",
+  "#587fd9": "#c87018",
+  "#5a8ce0": "#d07838",
+  "#6a9df1": "#e08848",
+  "#82b1f8": "#e8a070",
+  "#a0c7f5": "#f0b8a0",
+  "#99cefa": "#f8b8a8",
+  "#b7d4f5": "#f0c8b8",
+  "#aebe7a": "#aebe7a",
+  "#d4d9ad": "#d4d9ad",
+  "#f6ebc8": "#f6ebc8",
+  "#174d35": "#583858",
+  "#427b71": "#886078",
+  "#5c4f7e": "#705828",
+  "#594e56": "#594e56",
+  "#62655d": "#62655d",
+  "#7e7a6a": "#7e7a6a",
+  "#9e958f": "#9e958f",
+  "#b5a58f": "#b5a58f",
+  "#cbc0ad": "#cbc0ad",
+  "#d3e6f3": "#d3e6f3",
+  "#cbe8f9": "#cbe8f9",
+  "#f2f1ef": "#f2f1ef",
+  "#f9fdde": "#f9fdde"
+ },
+ "follower": {
+  "#120f13": "#120f13",
+  "#f3f1d3": "#f3f1d3",
+  "#2a2c51": "#2a2c51",
+  "#465581": "#785030",
+  "#d4d7aa": "#d4d7aa",
+  "#5b725d": "#5b725d",
+  "#26322f": "#26322f",
+  "#344aa4": "#804800",
+  "#97afb5": "#97afb5",
+  "#828478": "#828478",
+  "#75b4e6": "#e89888",
+  "#a1d8fa": "#f8c0b8",
+  "#5d99d9": "#d08060",
+  "#c1b082": "#c1b082",
+  "#295caf": "#984800"
+ },
+ "sliders": [
+  {
+   "colours": [
+    "#3a5178",
+    "#4561ae",
+    "#4972c5",
+    "#587fd9",
+    "#5a8ce0",
+    "#6a9df1",
+    "#82b1f8",
+    "#a0c7f5",
+    "#99cefa",
+    "#b7d4f5"
+   ],
+   "keep": false,
+   "adj": {
+    "hue": 152,
+    "sat": -0.02,
+    "light": 0.03
+   }
+  },
+  {
+   "colours": [
+    "#aebe7a",
+    "#d4d9ad",
+    "#f6ebc8"
+   ],
+   "keep": false,
+   "adj": null
+  },
+  {
+   "colours": [
+    "#174d35",
+    "#427b71"
+   ],
+   "keep": false,
+   "adj": {
+    "hue": 161,
+    "sat": -0.04,
+    "light": 0.02
+   }
+  },
+  {
+   "colours": [
+    "#5c4f7e"
+   ],
+   "keep": false,
+   "adj": {
+    "hue": 153,
+    "sat": -0.01,
+    "light": 0.03
+   }
+  },
+  {
+   "colours": [
+    "#594e56",
+    "#62655d",
+    "#7e7a6a",
+    "#9e958f",
+    "#b5a58f",
+    "#cbc0ad"
+   ],
+   "keep": false,
+   "adj": null
+  },
+  {
+   "colours": [
+    "#d3e6f3",
+    "#cbe8f9",
+    "#f2f1ef",
+    "#f9fdde"
+   ],
+   "keep": true,
+   "adj": null
+  }
+ ],
+ "over": {},
+ "outline": [
+  "#3f3a41",
+  "#383d40"
+ ],
+ "why": "Follows the shiny of Blutie, so the line matches",
+ "front": "https://hlkabnevaljtrbldgeqm.supabase.co/storage/v1/object/public/art/tries/coatail/drawn-699-dfef81be.png",
+ "at": "2026-12-21T13:18:10.000Z",
+ "by": "Claude (automatic shiny)"
+}

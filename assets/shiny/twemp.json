@@ -1,0 +1,143 @@
+{
+ "v": 2,
+ "map": {
+  "#17101d": "#17101d",
+  "#143e27": "#143e27",
+  "#0d8533": "#2088f8",
+  "#28b13b": "#68b0f8",
+  "#5ec33a": "#78c0f8",
+  "#ea371e": "#6800c0",
+  "#285fc7": "#688800",
+  "#953498": "#009088",
+  "#f1af1e": "#98d8c8",
+  "#99d7e5": "#907800",
+  "#665956": "#402850",
+  "#8f9189": "#585078",
+  "#b3afb3": "#706090",
+  "#dbdad7": "#9080a8",
+  "#fdfdfc": "#9898d0"
+ },
+ "follower": {
+  "#030009": "#030009",
+  "#0c3d18": "#0c3d18",
+  "#f7b513": "#98d8d0",
+  "#007220": "#0078e8",
+  "#1ab03e": "#68a8f8",
+  "#a46b00": "#709888",
+  "#1e1d30": "#1e1d30",
+  "#21ca52": "#88c0f8",
+  "#ff0505": "#6800c8",
+  "#fbf9fe": "#9898d0",
+  "#bbc5cb": "#7870a0",
+  "#8ae6d8": "#b06800",
+  "#6b8279": "#484868",
+  "#285138": "#285138",
+  "#5a73ca": "#60a000"
+ },
+ "sliders": [
+  {
+   "colours": [
+    "#0d8533",
+    "#28b13b",
+    "#5ec33a"
+   ],
+   "keep": false,
+   "adj": {
+    "hue": 108,
+    "sat": 0.09,
+    "light": 0.21
+   }
+  },
+  {
+   "colours": [
+    "#ea371e"
+   ],
+   "keep": false,
+   "adj": {
+    "hue": -93,
+    "sat": 0.45,
+    "light": -0.29
+   }
+  },
+  {
+   "colours": [
+    "#285fc7"
+   ],
+   "keep": false,
+   "adj": {
+    "hue": -138,
+    "sat": 0.38,
+    "light": 0.15
+   }
+  },
+  {
+   "colours": [
+    "#953498"
+   ],
+   "keep": false,
+   "adj": {
+    "hue": -138,
+    "sat": 0.38,
+    "light": 0.15
+   }
+  },
+  {
+   "colours": [
+    "#f1af1e"
+   ],
+   "keep": false,
+   "adj": {
+    "hue": 102,
+    "sat": -0.59,
+    "light": 0.16
+   }
+  },
+  {
+   "colours": [
+    "#99d7e5"
+   ],
+   "keep": false,
+   "adj": {
+    "hue": -118,
+    "sat": 0.46,
+    "light": -0.31
+   }
+  },
+  {
+   "colours": [
+    "#665956",
+    "#8f9189",
+    "#b3afb3",
+    "#dbdad7"
+   ],
+   "keep": false,
+   "adj": {
+    "tint": true,
+    "hue": 299,
+    "sat": 0.46,
+    "light": -0.3
+   }
+  },
+  {
+   "colours": [
+    "#fdfdfc"
+   ],
+   "keep": true,
+   "adj": {
+    "tint": true,
+    "hue": 284,
+    "sat": 0.54,
+    "light": -0.29
+   }
+  }
+ ],
+ "over": {},
+ "outline": [
+  "#143e27",
+  "#17101d"
+ ],
+ "why": "Follows the shiny of Wump, so the line matches",
+ "front": "https://hlkabnevaljtrbldgeqm.supabase.co/storage/v1/object/public/art/tries/twemp/drawn-89-0c3f3eb1.png",
+ "at": "2026-12-21T13:18:10.000Z",
+ "by": "Claude (automatic shiny)"
+}

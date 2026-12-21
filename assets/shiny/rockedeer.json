@@ -1,0 +1,131 @@
+{
+ "v": 2,
+ "map": {
+  "#020001": "#020001",
+  "#141128": "#808888",
+  "#1b1c45": "#889090",
+  "#1f2a4e": "#909098",
+  "#26266e": "#9098a0",
+  "#3a3c83": "#a0a0a8",
+  "#4433c1": "#a0a8b8",
+  "#4945c0": "#a8b0b8",
+  "#566bd7": "#b0c0c8",
+  "#6888cb": "#c0c8d0",
+  "#b2c6ee": "#e0e0e8",
+  "#57300b": "#57300b",
+  "#63270c": "#63270c",
+  "#893306": "#893306",
+  "#804405": "#804405",
+  "#a53e05": "#a53e05",
+  "#ab5802": "#ab5802",
+  "#d35503": "#d35503",
+  "#e97502": "#e97502",
+  "#fa7800": "#fa7800",
+  "#f98b00": "#f98b00",
+  "#cbaf90": "#cbaf90",
+  "#fea413": "#fea413",
+  "#fcb807": "#fcb807",
+  "#fae9c1": "#fae9c1",
+  "#db4071": "#db4071",
+  "#0d0f13": "#0d0f13",
+  "#bea795": "#bea795",
+  "#f9f1d2": "#f9f1d2",
+  "#fbfaf5": "#fbfaf5"
+ },
+ "follower": {
+  "#562c08": "#562c08",
+  "#b56c05": "#b56c05",
+  "#fbaa0d": "#fbaa0d",
+  "#e38a01": "#e38a01",
+  "#030303": "#030303",
+  "#121c49": "#889090",
+  "#283a85": "#98a0a8",
+  "#a0cdda": "#e0e0e8",
+  "#3a5bd3": "#a8b8c0",
+  "#3661b3": "#a8b0c0",
+  "#2f4ba0": "#a0a8b0",
+  "#ede9ac": "#ede9ac",
+  "#213d61": "#98a0a0",
+  "#f6faf8": "#f6faf8",
+  "#81816b": "#81816b"
+ },
+ "sliders": [
+  {
+   "colours": [
+    "#141128",
+    "#1b1c45",
+    "#1f2a4e",
+    "#26266e",
+    "#3a3c83",
+    "#4433c1",
+    "#4945c0",
+    "#566bd7",
+    "#6888cb",
+    "#b2c6ee"
+   ],
+   "keep": false,
+   "adj": {
+    "hue": -15,
+    "sat": -0.88,
+    "light": 0.52
+   }
+  },
+  {
+   "colours": [
+    "#57300b",
+    "#63270c",
+    "#893306",
+    "#804405",
+    "#a53e05",
+    "#ab5802",
+    "#d35503",
+    "#e97502",
+    "#fa7800",
+    "#f98b00",
+    "#cbaf90",
+    "#fea413",
+    "#fcb807",
+    "#fae9c1"
+   ],
+   "keep": false,
+   "adj": null
+  },
+  {
+   "colours": [
+    "#db4071"
+   ],
+   "keep": false,
+   "adj": null
+  },
+  {
+   "colours": [
+    "#0d0f13"
+   ],
+   "keep": false,
+   "adj": null
+  },
+  {
+   "colours": [
+    "#bea795"
+   ],
+   "keep": false,
+   "adj": null
+  },
+  {
+   "colours": [
+    "#f9f1d2",
+    "#fbfaf5"
+   ],
+   "keep": true,
+   "adj": null
+  }
+ ],
+ "over": {},
+ "outline": [
+  "#020001"
+ ],
+ "why": "A silver shiny. The orange stays",
+ "front": "https://hlkabnevaljtrbldgeqm.supabase.co/storage/v1/object/public/art/tries/rockedeer/mirrored-5725-9c0f7690.png",
+ "at": "2026-12-21T13:18:10.000Z",
+ "by": "Claude (automatic shiny)"
+}

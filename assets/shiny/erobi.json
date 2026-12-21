@@ -1,0 +1,125 @@
+{
+ "v": 2,
+ "map": {
+  "#1f1c1d": "#1f1c1d",
+  "#8a7546": "#5880a0",
+  "#edc502": "#a0d0f8",
+  "#e0cb8a": "#98c8f0",
+  "#fadd0d": "#c8e0f8",
+  "#fddd00": "#c0d8f0",
+  "#321e3c": "#303008",
+  "#222220": "#222220",
+  "#302c30": "#302c30",
+  "#2c2f2f": "#2c2f2f",
+  "#273625": "#273625",
+  "#413846": "#413846",
+  "#474140": "#474140",
+  "#47474f": "#47474f",
+  "#5a595d": "#5a595d",
+  "#515e55": "#515e55",
+  "#79817b": "#79817b",
+  "#8b807e": "#8b807e",
+  "#9b9f9d": "#9b9f9d",
+  "#adaaac": "#adaaac",
+  "#b8bbbd": "#b8bbbd",
+  "#c1bfc1": "#c1bfc1",
+  "#dbd7d7": "#dbd7d7",
+  "#dbdad6": "#dbdad6",
+  "#e8e6e6": "#e8e6e6",
+  "#f5f2e8": "#f5f2e8",
+  "#f9fbfa": "#f9fbfa",
+  "#fdfbf6": "#fdfbf6"
+ },
+ "follower": {
+  "#22292d": "#22292d",
+  "#353942": "#353942",
+  "#1d1823": "#1d1823",
+  "#f7f9fb": "#f7f9fb",
+  "#555c5f": "#555c5f",
+  "#768082": "#768082",
+  "#0a0808": "#0a0808",
+  "#d8dae3": "#d8dae3",
+  "#fcd901": "#c0e0f8",
+  "#181c17": "#181c17",
+  "#f0f2ce": "#f0f2ce",
+  "#4a4a1a": "#4a4a1a",
+  "#939b9f": "#939b9f",
+  "#bbbfcb": "#bbbfcb",
+  "#b7a800": "#70a8f8"
+ },
+ "sliders": [
+  {
+   "colours": [
+    "#8a7546",
+    "#edc502",
+    "#e0cb8a",
+    "#fadd0d",
+    "#fddd00"
+   ],
+   "keep": false,
+   "adj": {
+    "hue": 155,
+    "sat": -0.04,
+    "light": 0.02
+   }
+  },
+  {
+   "colours": [
+    "#321e3c"
+   ],
+   "keep": false,
+   "adj": {
+    "hue": 155,
+    "sat": -0.04,
+    "light": 0.02
+   }
+  },
+  {
+   "colours": [
+    "#222220",
+    "#302c30",
+    "#2c2f2f",
+    "#273625",
+    "#413846"
+   ],
+   "keep": false,
+   "adj": null
+  },
+  {
+   "colours": [
+    "#474140",
+    "#47474f",
+    "#5a595d",
+    "#515e55",
+    "#79817b",
+    "#8b807e",
+    "#9b9f9d",
+    "#adaaac",
+    "#b8bbbd",
+    "#c1bfc1",
+    "#dbd7d7",
+    "#dbdad6"
+   ],
+   "keep": false,
+   "adj": null
+  },
+  {
+   "colours": [
+    "#e8e6e6",
+    "#f5f2e8",
+    "#f9fbfa",
+    "#fdfbf6"
+   ],
+   "keep": true,
+   "adj": null
+  }
+ ],
+ "over": {},
+ "outline": [
+  "#1f1c1d"
+ ],
+ "why": "The yellow turns blue",
+ "front": "https://hlkabnevaljtrbldgeqm.supabase.co/storage/v1/object/public/art/tries/erobi/682-1-4eede361-image.png",
+ "at": "2026-12-21T13:18:10.000Z",
+ "by": "Claude (automatic shiny)"
+}

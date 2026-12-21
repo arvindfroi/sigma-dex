@@ -1,0 +1,123 @@
+{
+ "v": 2,
+ "map": {
+  "#030202": "#030202",
+  "#030404": "#030404",
+  "#272524": "#272524",
+  "#755814": "#486870",
+  "#d9a30e": "#88b8d0",
+  "#fbc501": "#a0d8f8",
+  "#fcc700": "#98d0f0",
+  "#5d0742": "#084800",
+  "#1a2019": "#1a2019",
+  "#3a2f3c": "#3a2f3c",
+  "#32343a": "#32343a",
+  "#383e2a": "#383e2a",
+  "#444245": "#444245",
+  "#4c5247": "#4c5247",
+  "#585351": "#585351",
+  "#657267": "#657267",
+  "#7c7671": "#7c7671",
+  "#939592": "#939592",
+  "#9e9996": "#9e9996",
+  "#b1adaa": "#b1adaa",
+  "#a9b4ad": "#a9b4ad",
+  "#c9c6c4": "#c9c6c4",
+  "#c6ccc8": "#c6ccc8",
+  "#dbd7d5": "#dbd7d5",
+  "#efedef": "#efedef",
+  "#f8f6f1": "#f8f6f1",
+  "#fafcfe": "#fafcfe"
+ },
+ "follower": {
+  "#251a2a": "#251a2a",
+  "#565a5c": "#565a5c",
+  "#040103": "#040103",
+  "#42413a": "#42413a",
+  "#f5f6f8": "#f5f6f8",
+  "#d9dde5": "#d9dde5",
+  "#5f385f": "#5f385f",
+  "#c2c8cf": "#c2c8cf",
+  "#7e8380": "#7e8380",
+  "#a4aab1": "#a4aab1",
+  "#e0e6cc": "#e0e6cc",
+  "#b5c5b6": "#b5c5b6",
+  "#f6d219": "#b0d8f8",
+  "#ab7c05": "#6890a0",
+  "#d3b203": "#90b8e0"
+ },
+ "sliders": [
+  {
+   "colours": [
+    "#755814",
+    "#d9a30e",
+    "#fbc501",
+    "#fcc700"
+   ],
+   "keep": false,
+   "adj": {
+    "hue": 150,
+    "sat": -0.56,
+    "light": 0.02
+   }
+  },
+  {
+   "colours": [
+    "#5d0742"
+   ],
+   "keep": false,
+   "adj": {
+    "hue": 156,
+    "sat": -0.03,
+    "light": 0.03
+   }
+  },
+  {
+   "colours": [
+    "#1a2019",
+    "#3a2f3c",
+    "#32343a",
+    "#383e2a"
+   ],
+   "keep": false,
+   "adj": null
+  },
+  {
+   "colours": [
+    "#444245",
+    "#4c5247",
+    "#585351",
+    "#657267",
+    "#7c7671",
+    "#939592",
+    "#9e9996",
+    "#b1adaa",
+    "#a9b4ad",
+    "#c9c6c4",
+    "#c6ccc8",
+    "#dbd7d5"
+   ],
+   "keep": false,
+   "adj": null
+  },
+  {
+   "colours": [
+    "#efedef",
+    "#f8f6f1",
+    "#fafcfe"
+   ],
+   "keep": true,
+   "adj": null
+  }
+ ],
+ "over": {},
+ "outline": [
+  "#272524",
+  "#030202",
+  "#030404"
+ ],
+ "why": "Follows the shiny of Erobi, so the line matches",
+ "front": "https://hlkabnevaljtrbldgeqm.supabase.co/storage/v1/object/public/art/tries/smeatherace/drawn-2653-2ac63ccc.png",
+ "at": "2026-12-21T13:18:10.000Z",
+ "by": "Claude (automatic shiny)"
+}

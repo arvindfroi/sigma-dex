@@ -1,0 +1,133 @@
+{
+ "v": 2,
+ "map": {
+  "#070713": "#070713",
+  "#0f0e12": "#0f0e12",
+  "#625686": "#b03888",
+  "#6b6483": "#a05888",
+  "#81799e": "#c068a0",
+  "#9c90c3": "#e870b8",
+  "#ae9dc7": "#f088b8",
+  "#612c3e": "#612c3e",
+  "#8a2325": "#8a2325",
+  "#7e4f60": "#7e4f60",
+  "#8e6164": "#8e6164",
+  "#cb231e": "#cb231e",
+  "#f12b1b": "#f12b1b",
+  "#b37a54": "#b37a54",
+  "#b6805c": "#b6805c",
+  "#c88d61": "#c88d61",
+  "#ce9f65": "#ce9f65",
+  "#756643": "#756643",
+  "#eac02b": "#eac02b",
+  "#f4d13a": "#f4d13a",
+  "#f7ecb6": "#f7ecb6",
+  "#f7efb6": "#f7efb6",
+  "#211e21": "#211e21",
+  "#271c32": "#271c32",
+  "#453c45": "#453c45",
+  "#c4bbda": "#c4bbda",
+  "#fafbfe": "#fafbfe",
+  "#fcfcfd": "#fcfcfd"
+ },
+ "follower": {
+  "#78371b": "#78371b",
+  "#16161e": "#16161e",
+  "#010108": "#010108",
+  "#ce2c15": "#ce2c15",
+  "#c99a5d": "#c99a5d",
+  "#474371": "#902880",
+  "#a47e45": "#a47e45",
+  "#b1a2df": "#f880d0",
+  "#5e4827": "#5e4827",
+  "#faf8fe": "#faf8fe",
+  "#f5f4b5": "#f5f4b5",
+  "#f0e037": "#f0e037",
+  "#958bc7": "#e868c0",
+  "#866430": "#866430",
+  "#d6d2e7": "#d6d2e7"
+ },
+ "sliders": [
+  {
+   "colours": [
+    "#625686",
+    "#6b6483",
+    "#81799e",
+    "#9c90c3",
+    "#ae9dc7"
+   ],
+   "keep": false,
+   "adj": {
+    "hue": 49,
+    "sat": 0.4,
+    "light": 0.1
+   }
+  },
+  {
+   "colours": [
+    "#612c3e",
+    "#8a2325",
+    "#7e4f60",
+    "#8e6164",
+    "#cb231e",
+    "#f12b1b"
+   ],
+   "keep": false,
+   "adj": null
+  },
+  {
+   "colours": [
+    "#b37a54",
+    "#b6805c",
+    "#c88d61",
+    "#ce9f65"
+   ],
+   "keep": false,
+   "adj": null
+  },
+  {
+   "colours": [
+    "#756643",
+    "#eac02b",
+    "#f4d13a",
+    "#f7ecb6",
+    "#f7efb6"
+   ],
+   "keep": false,
+   "adj": null
+  },
+  {
+   "colours": [
+    "#211e21",
+    "#271c32"
+   ],
+   "keep": false,
+   "adj": null
+  },
+  {
+   "colours": [
+    "#453c45",
+    "#c4bbda"
+   ],
+   "keep": false,
+   "adj": null
+  },
+  {
+   "colours": [
+    "#fafbfe",
+    "#fcfcfd"
+   ],
+   "keep": true,
+   "adj": null
+  }
+ ],
+ "over": {},
+ "outline": [
+  "#070713",
+  "#0f0e12"
+ ],
+ "why": "A pink shiny. The red and the orange and the yellow stay",
+ "front": "https://hlkabnevaljtrbldgeqm.supabase.co/storage/v1/object/public/art/tries/roostasaur/drawn-5804-c5436cd3.png",
+ "at": "2026-12-21T13:18:10.000Z",
+ "by": "Claude (automatic shiny)"
+}
