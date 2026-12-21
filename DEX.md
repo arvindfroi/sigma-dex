@@ -109,7 +109,7 @@ What is still missing for each one: [TODO.md](TODO.md)
 | 98 | [Rhamp](data/species/rhamp.yaml) | Psychic / Rock | Psychic Puppeteer, Electromorphosis, Transistor (H) | 515 |  | 76% |
 | 99 | [Tortoplasm](data/species/tortoplasm.yaml) | Rock / Ghost | Cursed Body, Weak Armor, Perish Body (H) | 350 | Fossitoise (Lv 40) | 83% |
 | 100 | [Fossitoise](data/species/tortoplasm-utviklet.yaml) | Rock / Ghost | Fossil Armor, Weak Armor, Perish Body (H) | 495 |  | 83% |
-| 101 | [Slothbaby](data/species/slothbaby.yaml) | Fire | Truant | 420 | Slothku (Lv 40) | 83% |
+| 101 | [Slothbaby](data/species/slothbaby.yaml) | Fire | Truant, Flame Body (H) | 420 | Slothku (Lv 40) | 83% |
 | 102 | [Slothku](data/species/slothbaby-utviklet.yaml) | Fire / Fighting | Sloth Combat, Flame Body (H) | 540 |  | 83% |
 | 103 | [Terratyson](data/species/gaiafinn.yaml) | Ground / Fighting | Iron Fist, Sand Force, Sand Rush (H) | 528 |  | 83% |
 | 104 | [Obsidog](data/species/obsidog.yaml) | Dark / Rock | Guard Dog, Intimidate, Rough Skin (H) | 340 | Geronimok (Dusk Stone) | 83% |

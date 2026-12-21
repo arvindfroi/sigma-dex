@@ -4571,13 +4571,6 @@
     "editor": "Emil"
   },
   {
-    "id": 1766,
-    "species": "devampry",
-    "file": "assets/concept-art/devampry/1766.png",
-    "caption": "[ds-back] sprite #308",
-    "editor": "Emil"
-  },
-  {
     "id": 1769,
     "species": "lapper",
     "file": "assets/concept-art/lapper/1769.webp",
@@ -7592,13 +7585,6 @@
     "species": "chillalit",
     "file": "assets/concept-art/chillalit/3224.png",
     "caption": "[ds-back2] sprite #626",
-    "editor": "Arvind"
-  },
-  {
-    "id": 3230,
-    "species": "devampry",
-    "file": "assets/concept-art/devampry/3230.png",
-    "caption": "[ds-back2] sprite #627",
     "editor": "Arvind"
   },
   {
@@ -14189,10 +14175,24 @@
     "editor": "Emil"
   },
   {
-    "id": 8423,
+    "id": 8425,
+    "species": "devampry",
+    "file": "assets/concept-art/devampry/8425.png",
+    "caption": "[ds-back] sprite #1529",
+    "editor": "Emil"
+  },
+  {
+    "id": 8429,
+    "species": "devampry",
+    "file": "assets/concept-art/devampry/8429.png",
+    "caption": "[ds-back2] sprite #1529",
+    "editor": "Emil"
+  },
+  {
+    "id": 8437,
     "species": "cicadj",
-    "file": "assets/concept-art/cicadj/8423.png",
-    "caption": "[ds-back] sprite #1527",
+    "file": "assets/concept-art/cicadj/8437.png",
+    "caption": "[ds-back] sprite #1531",
     "editor": "Emil"
   }
 ]
