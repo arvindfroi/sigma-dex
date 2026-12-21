@@ -23852,11 +23852,11 @@
         "hidden": "Hospitality"
       },
       "base_stats": {
-        "hp": 50,
-        "attack": 35,
+        "hp": 35,
+        "attack": 30,
         "defense": 80,
         "sp_attack": 55,
-        "sp_defense": 55,
+        "sp_defense": 60,
         "speed": 40
       },
       "ev_yield": {
@@ -23940,7 +23940,7 @@
           },
           {
             "level": 36,
-            "move": "Cotton Guard"
+            "move": "Iron Defense"
           },
           {
             "level": 39,
@@ -24087,12 +24087,12 @@
         "hidden": "Hospitality"
       },
       "base_stats": {
-        "hp": 80,
+        "hp": 65,
         "attack": 50,
         "defense": 115,
-        "sp_attack": 95,
-        "sp_defense": 90,
-        "speed": 60
+        "sp_attack": 85,
+        "sp_defense": 95,
+        "speed": 55
       },
       "ev_yield": {
         "defense": 2
@@ -24176,7 +24176,7 @@
           },
           {
             "level": 36,
-            "move": "Cotton Guard"
+            "move": "Iron Defense"
           },
           {
             "level": 36,
@@ -24187,8 +24187,32 @@
             "move": "Misty Terrain"
           },
           {
-            "level": 42,
+            "level": 40,
+            "move": "Strength Sap"
+          },
+          {
+            "level": 43,
             "move": "Endeavor"
+          },
+          {
+            "level": 47,
+            "move": "Recover"
+          },
+          {
+            "level": 50,
+            "move": "Misty Explosion"
+          },
+          {
+            "level": 54,
+            "move": "Heal Bell"
+          },
+          {
+            "level": 58,
+            "move": "Life Dew"
+          },
+          {
+            "level": 62,
+            "move": "Sparkly Swirl"
           }
         ],
         "tm_hm": [
@@ -24200,17 +24224,22 @@
           "Light Screen",
           "Protect",
           "Rain Dance",
+          "Giga Drain",
           "Safeguard",
           "Frustration",
           "Solar Beam",
+          "Thunderbolt",
           "Return",
           "Psychic",
+          "Shadow Ball",
           "Double Team",
           "Reflect",
+          "Flamethrower",
           "Facade",
           "Secret Power",
           "Rest",
           "Attract",
+          "Skill Swap",
           "Energy Ball",
           "Endure",
           "Giga Impact",
@@ -24218,13 +24247,14 @@
           "Thunder Wave",
           "Psych Up",
           "Sleep Talk",
+          "Grass Knot",
           "Swagger",
           "Substitute",
+          "Trick Room",
           "Psyshock",
           "Draining Kiss",
           "Misty Terrain",
-          "Play Rough",
-          "Flamethrower"
+          "Play Rough"
         ],
         "tutor": [
           "Charm",

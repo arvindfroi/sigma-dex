@@ -3632,12 +3632,12 @@
 
     [SPECIES_VIRES] =
     {
-        .baseHP = 50,
-        .baseAttack = 35,
+        .baseHP = 35,
+        .baseAttack = 30,
         .baseDefense = 80,
         .baseSpeed = 40,
         .baseSpAttack = 55,
-        .baseSpDefense = 55,
+        .baseSpDefense = 60,
         .types = MON_TYPES(TYPE_FAIRY),
         .catchRate = 200,
         .expYield = 63,
@@ -3684,12 +3684,12 @@
 
     [SPECIES_FLURINA] =
     {
-        .baseHP = 80,
+        .baseHP = 65,
         .baseAttack = 50,
         .baseDefense = 115,
-        .baseSpeed = 60,
-        .baseSpAttack = 95,
-        .baseSpDefense = 90,
+        .baseSpeed = 55,
+        .baseSpAttack = 85,
+        .baseSpDefense = 95,
         .types = MON_TYPES(TYPE_FAIRY),
         .catchRate = 90,
         .expYield = 172,

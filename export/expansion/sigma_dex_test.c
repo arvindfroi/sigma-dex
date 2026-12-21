@@ -1996,12 +1996,12 @@ SINGLE_BATTLE_TEST("Sigma dex: Snownin can use its first move in battle")
 TEST("Sigma dex: Vires has the data from its species file")
 {
     const struct SpeciesInfo *info = &gSpeciesInfo[SPECIES_VIRES];
-    EXPECT_EQ(info->baseHP, 50);
-    EXPECT_EQ(info->baseAttack, 35);
+    EXPECT_EQ(info->baseHP, 35);
+    EXPECT_EQ(info->baseAttack, 30);
     EXPECT_EQ(info->baseDefense, 80);
     EXPECT_EQ(info->baseSpeed, 40);
     EXPECT_EQ(info->baseSpAttack, 55);
-    EXPECT_EQ(info->baseSpDefense, 55);
+    EXPECT_EQ(info->baseSpDefense, 60);
     EXPECT_EQ(info->types[0], TYPE_FAIRY);
     EXPECT_EQ(info->types[1], TYPE_FAIRY);
     EXPECT_EQ(info->abilities[0], ABILITY_MIRROR_ARMOR);
@@ -2024,12 +2024,12 @@ SINGLE_BATTLE_TEST("Sigma dex: Vires can use its first move in battle")
 TEST("Sigma dex: Flurina has the data from its species file")
 {
     const struct SpeciesInfo *info = &gSpeciesInfo[SPECIES_FLURINA];
-    EXPECT_EQ(info->baseHP, 80);
+    EXPECT_EQ(info->baseHP, 65);
     EXPECT_EQ(info->baseAttack, 50);
     EXPECT_EQ(info->baseDefense, 115);
-    EXPECT_EQ(info->baseSpeed, 60);
-    EXPECT_EQ(info->baseSpAttack, 95);
-    EXPECT_EQ(info->baseSpDefense, 90);
+    EXPECT_EQ(info->baseSpeed, 55);
+    EXPECT_EQ(info->baseSpAttack, 85);
+    EXPECT_EQ(info->baseSpDefense, 95);
     EXPECT_EQ(info->types[0], TYPE_FAIRY);
     EXPECT_EQ(info->types[1], TYPE_FAIRY);
     EXPECT_EQ(info->abilities[0], ABILITY_MIRROR_ARMOR);

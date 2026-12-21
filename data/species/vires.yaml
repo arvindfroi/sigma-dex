@@ -25,11 +25,11 @@ abilities:
   hidden: Hospitality    # optional
 
 base_stats:              # each 1-255
-  hp: 50
-  attack: 35
+  hp: 35
+  attack: 30
   defense: 80
   sp_attack: 55
-  sp_defense: 55
+  sp_defense: 60
   speed: 40
 
 ev_yield: {defense: 1}   # EVs given when defeated, 1-3 points total, e.g. {speed: 1}
@@ -80,7 +80,7 @@ learnset:
     - {level: 30, move: Charm}
     - {level: 30, move: Wish}
     - {level: 33, move: Moonblast}
-    - {level: 36, move: Cotton Guard}
+    - {level: 36, move: Iron Defense}
     - {level: 39, move: Endeavor}
   # e.g. [Cut, Solar Beam] - only the game's TMs and HMs
   tm_hm: [Calm Mind, Toxic, Hidden Power, Sunny Day, Light Screen, Protect, Rain Dance,

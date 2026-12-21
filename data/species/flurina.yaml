@@ -25,12 +25,12 @@ abilities:
   hidden: Hospitality    # optional
 
 base_stats:              # each 1-255
-  hp: 80
+  hp: 65
   attack: 50
   defense: 115
-  sp_attack: 95
-  sp_defense: 90
-  speed: 60
+  sp_attack: 85
+  sp_defense: 95
+  speed: 55
 
 ev_yield: {defense: 2}   # EVs given when defeated, 1-3 points total, e.g. {speed: 1}
 catch_rate: 90           # 3 (legendary) to 255 (very easy)
@@ -84,16 +84,23 @@ learnset:
     - {level: 21, move: Round}
     - {level: 30, move: Wish}
     - {level: 35, move: Dazzling Gleam}
-    - {level: 36, move: Cotton Guard}
+    - {level: 36, move: Iron Defense}
     - {level: 36, move: Moonblast}
     - {level: 37, move: Misty Terrain}
-    - {level: 42, move: Endeavor}
+    - {level: 40, move: Strength Sap}
+    - {level: 43, move: Endeavor}
+    - {level: 47, move: Recover}
+    - {level: 50, move: Misty Explosion}
+    - {level: 54, move: Heal Bell}
+    - {level: 58, move: Life Dew}
+    - {level: 62, move: Sparkly Swirl}
   # e.g. [Cut, Solar Beam] - only the game's TMs and HMs
   tm_hm: [Calm Mind, Toxic, Hidden Power, Sunny Day, Hyper Beam, Light Screen, Protect,
-          Rain Dance, Safeguard, Frustration, Solar Beam, Return, Psychic, Double Team,
-          Reflect, Facade, Secret Power, Rest, Attract, Energy Ball, Endure, Giga Impact,
-          Flash, Thunder Wave, Psych Up, Sleep Talk, Swagger, Substitute, Psyshock,
-          Draining Kiss, Misty Terrain, Play Rough, Flamethrower]
+          Rain Dance, Giga Drain, Safeguard, Frustration, Solar Beam, Thunderbolt, Return,
+          Psychic, Shadow Ball, Double Team, Reflect, Flamethrower, Facade, Secret Power,
+          Rest, Attract, Skill Swap, Energy Ball, Endure, Giga Impact, Flash, Thunder Wave,
+          Psych Up, Sleep Talk, Grass Knot, Swagger, Substitute, Trick Room, Psyshock,
+          Draining Kiss, Misty Terrain, Play Rough]
   # moves a move tutor can teach it
   tutor: [Charm, Dazzling Gleam, Endeavor, Heal Bell, Power Gem]
   egg: []                # only needed for the first stage of an evolution line
