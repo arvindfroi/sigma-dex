@@ -85,6 +85,7 @@ learnset:
     - {level: 28, move: Magnet Rise}
     - {level: 30, move: Light Screen}
     - {level: 33, move: Screech}
+    - {level: 33, move: Metal Sound}
     - {level: 35, move: Crush Claw}
     - {level: 38, move: Discharge}
     - {level: 41, move: Bug Buzz}
@@ -98,14 +99,15 @@ learnset:
     - {level: 67, move: Boomburst}
   # e.g. [Cut, Solar Beam] - only the game's TMs and HMs
   tm_hm: [Focus Punch, Toxic, Hidden Power, Sunny Day, Hyper Beam, Light Screen, Protect,
-          Rain Dance, Giga Drain, Frustration, Thunderbolt, Thunder, Return, Shock Wave,
-          Facade, Secret Power, Rest, Attract, Thief, Energy Ball, Charge Beam, Endure,
-          Silver Wind, Giga Impact, Flash, Thunder Wave, Captivate, X-Scissor, Sleep Talk,
-          Poison Jab, Swagger, U-turn, Substitute, Struggle Bug, Electroweb, Sticky Web,
-          Eerie Impulse, Electric Terrain, Lunge, Dual Wingbeat, Cut, Fly]
+          Rain Dance, Giga Drain, Frustration, Thunderbolt, Thunder, Return, Dig,
+          Brick Break, Shock Wave, Facade, Secret Power, Rest, Attract, Thief, Energy Ball,
+          False Swipe, Charge Beam, Endure, Silver Wind, Giga Impact, Flash, Thunder Wave,
+          Captivate, X-Scissor, Sleep Talk, Poison Jab, Swagger, U-turn, Substitute,
+          Flash Cannon, Struggle Bug, Electroweb, Sticky Web, Eerie Impulse,
+          Electric Terrain, Lunge, Smart Strike, Dual Wingbeat, Cut, Fly]
   # moves a move tutor can teach it
   tutor: [Volt Switch, Bug Buzz, Volt Switch, First Impression, Leech Life, Wild Charge,
-          Thunder Punch, Supercell Slam, Shift Gear]
+          Thunder Punch, Supercell Slam, Shift Gear, Steel Wing, Metal Sound]
   egg: []                # only needed for the first stage of an evolution line
 
 # --- Where it is found ---

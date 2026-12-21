@@ -11588,6 +11588,10 @@
             "move": "Flame Charge"
           },
           {
+            "level": 35,
+            "move": "Trailblaze"
+          },
+          {
             "level": 48,
             "move": "Heat Wave"
           },
@@ -46266,6 +46270,10 @@
             "move": "Screech"
           },
           {
+            "level": 33,
+            "move": "Metal Sound"
+          },
+          {
             "level": 35,
             "move": "Crush Claw"
           },
@@ -46324,6 +46332,8 @@
           "Thunderbolt",
           "Thunder",
           "Return",
+          "Dig",
+          "Brick Break",
           "Shock Wave",
           "Facade",
           "Secret Power",
@@ -46331,6 +46341,7 @@
           "Attract",
           "Thief",
           "Energy Ball",
+          "False Swipe",
           "Charge Beam",
           "Endure",
           "Silver Wind",
@@ -46344,12 +46355,14 @@
           "Swagger",
           "U-turn",
           "Substitute",
+          "Flash Cannon",
           "Struggle Bug",
           "Electroweb",
           "Sticky Web",
           "Eerie Impulse",
           "Electric Terrain",
           "Lunge",
+          "Smart Strike",
           "Dual Wingbeat",
           "Cut",
           "Fly"
@@ -46363,7 +46376,9 @@
           "Wild Charge",
           "Thunder Punch",
           "Supercell Slam",
-          "Shift Gear"
+          "Shift Gear",
+          "Steel Wing",
+          "Metal Sound"
         ],
         "egg": []
       },
@@ -52145,7 +52160,7 @@
         "wishes": null,
         "claude_fill": false,
         "filled_by_claude": [],
-        "body_shape": "a quadruped body",
+        "body_shape": "an upright body on two legs without a tail",
         "movement": "It walks on its legs.",
         "look": "A blue monster with excavator arms and hair"
       },
