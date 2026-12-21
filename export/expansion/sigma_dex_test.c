@@ -453,6 +453,34 @@ SINGLE_BATTLE_TEST("Sigma dex: Pipwi can use its first move in battle")
     }
 }
 
+TEST("Sigma dex: Tropstrich has the data from its species file")
+{
+    const struct SpeciesInfo *info = &gSpeciesInfo[SPECIES_TROPSTRICH];
+    EXPECT_EQ(info->baseHP, 78);
+    EXPECT_EQ(info->baseAttack, 100);
+    EXPECT_EQ(info->baseDefense, 67);
+    EXPECT_EQ(info->baseSpeed, 120);
+    EXPECT_EQ(info->baseSpAttack, 40);
+    EXPECT_EQ(info->baseSpDefense, 65);
+    EXPECT_EQ(info->types[0], TYPE_GRASS);
+    EXPECT_EQ(info->types[1], TYPE_FLYING);
+    EXPECT_EQ(info->abilities[0], ABILITY_EARLY_BIRD);
+    EXPECT_EQ(info->levelUpLearnset[0].move, MOVE_TROP_KICK);
+    EXPECT_EQ(GetSpeciesName(SPECIES_TROPSTRICH)[0], CHAR_T);
+}
+
+SINGLE_BATTLE_TEST("Sigma dex: Tropstrich can use its first move in battle")
+{
+    GIVEN {
+        PLAYER(SPECIES_TROPSTRICH) { Moves(MOVE_TROP_KICK); }
+        OPPONENT(SPECIES_WOBBUFFET);
+    } WHEN {
+        TURN { MOVE(player, MOVE_TROP_KICK); }
+    } SCENE {
+        ANIMATION(ANIM_TYPE_MOVE, MOVE_TROP_KICK, player);
+    }
+}
+
 TEST("Sigma dex: Blutie has the data from its species file")
 {
     const struct SpeciesInfo *info = &gSpeciesInfo[SPECIES_BLUTIE];
@@ -814,6 +842,34 @@ SINGLE_BATTLE_TEST("Sigma dex: Cloudgnome can use its first move in battle")
         TURN { MOVE(player, MOVE_DISARMING_VOICE); }
     } SCENE {
         ANIMATION(ANIM_TYPE_MOVE, MOVE_DISARMING_VOICE, player);
+    }
+}
+
+TEST("Sigma dex: Cloudjest has the data from its species file")
+{
+    const struct SpeciesInfo *info = &gSpeciesInfo[SPECIES_CLOUDJEST];
+    EXPECT_EQ(info->baseHP, 65);
+    EXPECT_EQ(info->baseAttack, 55);
+    EXPECT_EQ(info->baseDefense, 60);
+    EXPECT_EQ(info->baseSpeed, 121);
+    EXPECT_EQ(info->baseSpAttack, 87);
+    EXPECT_EQ(info->baseSpDefense, 90);
+    EXPECT_EQ(info->types[0], TYPE_FAIRY);
+    EXPECT_EQ(info->types[1], TYPE_FLYING);
+    EXPECT_EQ(info->abilities[0], ABILITY_PRANKSTER);
+    EXPECT_EQ(info->levelUpLearnset[0].move, MOVE_TAILWIND);
+    EXPECT_EQ(GetSpeciesName(SPECIES_CLOUDJEST)[0], CHAR_C);
+}
+
+SINGLE_BATTLE_TEST("Sigma dex: Cloudjest can use its first move in battle")
+{
+    GIVEN {
+        PLAYER(SPECIES_CLOUDJEST) { Moves(MOVE_TAILWIND); }
+        OPPONENT(SPECIES_WOBBUFFET);
+    } WHEN {
+        TURN { MOVE(player, MOVE_TAILWIND); }
+    } SCENE {
+        ANIMATION(ANIM_TYPE_MOVE, MOVE_TAILWIND, player);
     }
 }
 

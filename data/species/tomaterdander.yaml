@@ -1,6 +1,6 @@
 # Sigma Dex species file. What every field means: docs/DEX_DATA.md#field-guide
 dex: 49
-name: Tomaternader
+name: Tomatnator
 
 credits:
   designer: Casper       # who came up with it (Discord name)
@@ -10,10 +10,7 @@ types: [Poison, Grass]   # 1 or 2 types, e.g. [Grass, Steel]
 
 # --- Pokedex page ---
 category: Toxic Burger   # e.g. Seed  (shown in game as "Seed Pokemon"), max 12 characters
-description: |           # the Pokedex entry text: max 3 lines of about 40 characters (the game shows 3)
-  An urban stealth specialist, often
-  hiding in bins and picnic leftovers. Its
-  leafy eyes reveal its mood.
+description: "An urban plain-sight stealth specialist, often found hiding in bins and picnic leftovers. Its leafy eyes reveal its mood."
 height_m: 0.8            # e.g. 0.7
 weight_kg: 24.5          # e.g. 6.9
 body_color: red          # red blue yellow green black brown purple gray white pink
@@ -110,22 +107,22 @@ design:
                      egg moves, body color, EV yield, catch rate, base exp, growth rate,
                      base friendship, gender, egg groups, egg cycles]
   claude_sure:             # how sure Claude is about each field it filled in, 0-100 (docs/DEX_DATA.md#letting-claude-fill-in-a-pokemon)
-    body shape: 80
     look: 80
+    gender: 74
+    EV yield: 85
+    base exp: 55
     movement: 80
-    level-up moves: 56
-    "TM/HM moves": 61
-    tutor moves: 51
     egg moves: 51
     body color: 90
-    EV yield: 85
+    body shape: 80
     catch rate: 55
-    base exp: 55
-    growth rate: 56
-    base friendship: 90
-    gender: 74
-    egg groups: 56
     egg cycles: 65
+    egg groups: 56
+    "TM/HM moves": 61
+    growth rate: 56
+    tutor moves: 51
+    level-up moves: 56
+    base friendship: 90
   body_shape: a head and arms # for the sprite studio, e.g. a quadruped body (docs/ART.md#the-sprite-studio)
   movement: It crawls along the ground on its legs.
   look: "It is a living hamburger with a sesame seed bun on top, lettuce, a red tomato face with angry yellow eyes, pickles, and melted yellow cheese dripping down. Two large curved purple onion rings stick out from the sides like claws."

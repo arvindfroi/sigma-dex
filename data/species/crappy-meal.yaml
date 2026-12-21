@@ -1,6 +1,6 @@
 # Sigma Dex species file. What every field means: docs/DEX_DATA.md#field-guide
 dex: 50
-name: Crappy Meal
+name: Crappymeal
 
 credits:
   designer: Casper       # who came up with it (Discord name)
@@ -10,10 +10,7 @@ types: [Poison, Grass]   # 1 or 2 types, e.g. [Grass, Steel]
 
 # --- Pokedex page ---
 category: Toxic Burger   # e.g. Seed  (shown in game as "Seed Pokemon"), max 12 characters
-description: |           # the Pokedex entry text: max 3 lines of about 40 characters (the game shows 3)
-  It hides among discarded takeaway
-  meals. The fries on its bun bristle when
-  it is threatened.
+description: "It hides among discarded takeaway meals. The fries on its bun bristle when threatened, while its leafy eyes reveal its mood."
 height_m: 1.1            # e.g. 0.7
 weight_kg: 42            # e.g. 6.9
 body_color: red          # red blue yellow green black brown purple gray white pink
@@ -122,21 +119,21 @@ design:
                      body color, EV yield, catch rate, base exp, growth rate,
                      base friendship, gender, egg groups, egg cycles]
   claude_sure:             # how sure Claude is about each field it filled in, 0-100 (docs/DEX_DATA.md#letting-claude-fill-in-a-pokemon)
-    body shape: 80
     look: 80
-    movement: 80
-    level-up moves: 55
-    "TM/HM moves": 60
-    tutor moves: 50
-    body color: 65
+    gender: 72
     EV yield: 85
-    catch rate: 60
     base exp: 55
-    growth rate: 56
-    base friendship: 90
-    gender: 74
-    egg groups: 56
+    movement: 80
+    body color: 65
+    body shape: 80
+    catch rate: 60
     egg cycles: 65
+    egg groups: 57
+    "TM/HM moves": 60
+    growth rate: 53
+    tutor moves: 50
+    level-up moves: 55
+    base friendship: 90
   body_shape: a quadruped body # for the sprite studio, e.g. a quadruped body (docs/ART.md#the-sprite-studio)
   movement: It crawls along the ground on its legs.
   look: "It is a wide hamburger-shaped creature with a sesame bun on top and a bun at the bottom, two meat patties, pickles and cheese in between. It has angry green pickle eyes, two curved purple onion tusks, many spiky french fries sticking out of its back, and dripping red ketchup and purple goo."

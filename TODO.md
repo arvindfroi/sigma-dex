@@ -11,8 +11,8 @@ A Pokemon is complete when every item below is filled in. What each field means:
 |------|------|----------:|
 | Identity | types | 240 / 240 |
 | Identity | designer credit | 240 / 240 |
-| Dex page | category | 239 / 240 |
-| Dex page | description | 239 / 240 |
+| Dex page | category | 238 / 240 |
+| Dex page | description | 238 / 240 |
 | Dex page | height | 239 / 240 |
 | Dex page | weight | 239 / 240 |
 | Dex page | body color | 239 / 240 |
@@ -29,7 +29,7 @@ A Pokemon is complete when every item below is filled in. What each field means:
 | Moves | level-up moves | 240 / 240 |
 | Moves | TM/HM moves | 239 / 240 |
 | Location | encounters | 1 / 240 |
-| Design | concept | 226 / 240 |
+| Design | concept | 225 / 240 |
 | Art | concept art | 240 / 240 |
 | Art | front sprite | 4 / 240 |
 | Art | front animation frame | 4 / 240 |
@@ -134,7 +134,7 @@ DS sprites for Origin HeartGold (approved in the sprite studio, not counted in t
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #18 [Tropistrich](data/species/pipwi-utv.yaml) - 83%
+### #18 [Tropstrich](data/species/pipwi-utv.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
@@ -215,9 +215,11 @@ DS sprites for Origin HeartGold (approved in the sprite studio, not counted in t
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #34 [Cloudjester](data/species/cloudjester.yaml) - 83%
+### #34 [Cloudjest](data/species/cloudjester.yaml) - 72%
 
+- **Dex page:** category, description
 - **Location:** encounters
+- **Design:** concept
 - **Art:** front sprite, front animation frame, back sprite, icon
 
 ### #35 [Sigmanian Eiscue](data/species/eiscue.yaml) - 79%
@@ -290,12 +292,12 @@ DS sprites for Origin HeartGold (approved in the sprite studio, not counted in t
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #49 [Tomaternader](data/species/tomaterdander.yaml) - 79%
+### #49 [Tomatnator](data/species/tomaterdander.yaml) - 79%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon, shiny palette
 
-### #50 [Crappy Meal](data/species/crappy-meal.yaml) - 83%
+### #50 [Crappymeal](data/species/crappy-meal.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon

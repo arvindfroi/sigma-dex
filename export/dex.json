@@ -4749,7 +4749,7 @@
     },
     {
       "dex": 18,
-      "name": "Tropistrich",
+      "name": "Tropstrich",
       "credits": {
         "designer": "Emil",
         "artist": null
@@ -4989,25 +4989,25 @@
           "concept"
         ],
         "claude_sure": {
-          "body shape": 80,
           "look": 80,
-          "movement": 80,
-          "level-up moves": 57,
-          "TM/HM moves": 62,
-          "tutor moves": 52,
-          "body color": 80,
-          "catch rate": 60,
-          "base exp": 85,
-          "growth rate": 55,
-          "base friendship": 90,
           "gender": 62,
-          "egg groups": 48,
-          "egg cycles": 65,
           "height": 65,
           "weight": 65,
+          "concept": 75,
+          "base exp": 85,
           "category": 70,
+          "movement": 80,
+          "body color": 80,
+          "body shape": 80,
+          "catch rate": 60,
+          "egg cycles": 65,
+          "egg groups": 48,
+          "TM/HM moves": 62,
           "description": 70,
-          "concept": 75
+          "growth rate": 55,
+          "tutor moves": 52,
+          "level-up moves": 57,
+          "base friendship": 90
         },
         "body_shape": "an upright body on two legs without a tail",
         "movement": "It walks upright on two legs.",
@@ -9117,7 +9117,7 @@
     },
     {
       "dex": 34,
-      "name": "Cloudjester",
+      "name": "Cloudjest",
       "credits": {
         "designer": "Michael",
         "artist": null
@@ -9126,8 +9126,8 @@
         "Fairy",
         "Flying"
       ],
-      "category": "Dreamjester",
-      "description": "It drifts through the skies playing\ntricks on dreamers. Its playful melodies\nare said to turn worries into dreams.\n",
+      "category": null,
+      "description": null,
       "height_m": 1.1,
       "weight_kg": 18.9,
       "body_color": "white",
@@ -9321,7 +9321,7 @@
       },
       "encounters": [],
       "design": {
-        "concept": "The evolution of Cloudgnome, a jester that rides a cloud and plays the trumpet.",
+        "concept": null,
         "name_origin": null,
         "notes": null,
         "wishes": null,
@@ -9338,37 +9338,25 @@
           "base friendship",
           "gender",
           "egg groups",
-          "egg cycles",
-          "category",
-          "description",
-          "look",
-          "body shape",
-          "movement",
-          "concept"
+          "egg cycles"
         ],
         "claude_sure": {
-          "level-up moves": 54,
-          "TM/HM moves": 59,
-          "tutor moves": 49,
+          "gender": 74,
+          "base exp": 85,
           "egg moves": 49,
           "body color": 90,
           "catch rate": 60,
-          "base exp": 85,
-          "growth rate": 62,
-          "base friendship": 90,
-          "gender": 74,
-          "egg groups": 42,
           "egg cycles": 65,
-          "category": 90,
-          "description": 90,
-          "look": 80,
-          "body shape": 80,
-          "movement": 80,
-          "concept": 75
+          "egg groups": 42,
+          "TM/HM moves": 59,
+          "growth rate": 62,
+          "tutor moves": 49,
+          "level-up moves": 54,
+          "base friendship": 90
         },
-        "body_shape": "a head and a base",
-        "movement": "It floats in the air.",
-        "look": "It is a pale jester-like creature with shaggy white hair and a huge grin, wearing a red and blue jester hat with gold bells and a long cream and red diamond-patterned robe with a fluffy collar. It sits on a big white cloud."
+        "body_shape": null,
+        "movement": null,
+        "look": null
       },
       "assets": {
         "concept_art": "assets/concept-art/cloudjester/1463.webp",
@@ -13125,7 +13113,7 @@
     },
     {
       "dex": 49,
-      "name": "Tomaternader",
+      "name": "Tomatnator",
       "credits": {
         "designer": "Casper",
         "artist": "Casper"
@@ -13135,7 +13123,7 @@
         "Grass"
       ],
       "category": "Toxic Burger",
-      "description": "An urban stealth specialist, often\nhiding in bins and picnic leftovers. Its\nleafy eyes reveal its mood.\n",
+      "description": "An urban plain-sight stealth specialist, often found hiding in bins and picnic leftovers. Its leafy eyes reveal its mood.",
       "height_m": 0.8,
       "weight_kg": 24.5,
       "body_color": "red",
@@ -13327,22 +13315,22 @@
           "egg cycles"
         ],
         "claude_sure": {
-          "body shape": 80,
           "look": 80,
+          "gender": 74,
+          "EV yield": 85,
+          "base exp": 55,
           "movement": 80,
-          "level-up moves": 56,
-          "TM/HM moves": 61,
-          "tutor moves": 51,
           "egg moves": 51,
           "body color": 90,
-          "EV yield": 85,
+          "body shape": 80,
           "catch rate": 55,
-          "base exp": 55,
-          "growth rate": 56,
-          "base friendship": 90,
-          "gender": 74,
+          "egg cycles": 65,
           "egg groups": 56,
-          "egg cycles": 65
+          "TM/HM moves": 61,
+          "growth rate": 56,
+          "tutor moves": 51,
+          "level-up moves": 56,
+          "base friendship": 90
         },
         "body_shape": "a head and arms",
         "movement": "It crawls along the ground on its legs.",
@@ -13371,7 +13359,7 @@
     },
     {
       "dex": 50,
-      "name": "Crappy Meal",
+      "name": "Crappymeal",
       "credits": {
         "designer": "Casper",
         "artist": "Casper"
@@ -13381,7 +13369,7 @@
         "Grass"
       ],
       "category": "Toxic Burger",
-      "description": "It hides among discarded takeaway\nmeals. The fries on its bun bristle when\nit is threatened.\n",
+      "description": "It hides among discarded takeaway meals. The fries on its bun bristle when threatened, while its leafy eyes reveal its mood.",
       "height_m": 1.1,
       "weight_kg": 42,
       "body_color": "red",
@@ -13599,21 +13587,21 @@
           "egg cycles"
         ],
         "claude_sure": {
-          "body shape": 80,
           "look": 80,
-          "movement": 80,
-          "level-up moves": 55,
-          "TM/HM moves": 60,
-          "tutor moves": 50,
-          "body color": 65,
+          "gender": 72,
           "EV yield": 85,
-          "catch rate": 60,
           "base exp": 55,
-          "growth rate": 56,
-          "base friendship": 90,
-          "gender": 74,
-          "egg groups": 56,
-          "egg cycles": 65
+          "movement": 80,
+          "body color": 65,
+          "body shape": 80,
+          "catch rate": 60,
+          "egg cycles": 65,
+          "egg groups": 57,
+          "TM/HM moves": 60,
+          "growth rate": 53,
+          "tutor moves": 50,
+          "level-up moves": 55,
+          "base friendship": 90
         },
         "body_shape": "a quadruped body",
         "movement": "It crawls along the ground on its legs.",

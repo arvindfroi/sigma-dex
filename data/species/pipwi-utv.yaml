@@ -1,6 +1,6 @@
 # Sigma Dex species file. What every field means: docs/DEX_DATA.md#field-guide
 dex: 18
-name: Tropistrich
+name: Tropstrich
 
 credits:
   designer: Emil         # who came up with it (Discord name)
@@ -123,25 +123,25 @@ design:
                      body color, catch rate, base exp, growth rate, base friendship, gender,
                      egg groups, egg cycles, height, weight, category, description, concept]
   claude_sure:             # how sure Claude is about each field it filled in, 0-100 (docs/DEX_DATA.md#letting-claude-fill-in-a-pokemon)
-    body shape: 80
     look: 80
-    movement: 80
-    level-up moves: 57
-    "TM/HM moves": 62
-    tutor moves: 52
-    body color: 80
-    catch rate: 60
-    base exp: 85
-    growth rate: 55
-    base friendship: 90
     gender: 62
-    egg groups: 48
-    egg cycles: 65
     height: 65
     weight: 65
-    category: 70
-    description: 70
     concept: 75
+    base exp: 85
+    category: 70
+    movement: 80
+    body color: 80
+    body shape: 80
+    catch rate: 60
+    egg cycles: 65
+    egg groups: 48
+    "TM/HM moves": 62
+    description: 70
+    growth rate: 55
+    tutor moves: 52
+    level-up moves: 57
+    base friendship: 90
   body_shape: an upright body on two legs without a tail
   movement: It walks upright on two legs.
   look: "It is a tall ostrich-like bird with a round fluffy brown body with a green leaf-shaped patch on its side, a long thin brown segmented neck and two long brown legs with pink feet and black claws. Its small brown fluffy head has a green kiwi-slice face, a long pale beak and a crown of long green leaves."
