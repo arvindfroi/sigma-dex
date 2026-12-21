@@ -10,7 +10,10 @@ types: [Poison, Grass]   # 1 or 2 types, e.g. [Grass, Steel]
 
 # --- Pokedex page ---
 category: Toxic Burger   # e.g. Seed  (shown in game as "Seed Pokemon"), max 12 characters
-description: "It hides among discarded takeaway meals. The fries on its bun bristle when threatened, while its leafy eyes reveal its mood."
+description: |           # the Pokedex entry text: max 3 lines of about 40 characters (the game shows 3)
+  It hides among discarded takeaway
+  meals. The fries on its bun bristle when
+  it is threatened.
 height_m: 1.1            # e.g. 0.7
 weight_kg: 42            # e.g. 6.9
 body_color: red          # red blue yellow green black brown purple gray white pink
@@ -120,7 +123,7 @@ design:
                      base friendship, gender, egg groups, egg cycles]
   claude_sure:             # how sure Claude is about each field it filled in, 0-100 (docs/DEX_DATA.md#letting-claude-fill-in-a-pokemon)
     look: 80
-    gender: 72
+    gender: 74
     EV yield: 85
     base exp: 55
     movement: 80
@@ -128,9 +131,9 @@ design:
     body shape: 80
     catch rate: 60
     egg cycles: 65
-    egg groups: 57
+    egg groups: 56
     "TM/HM moves": 60
-    growth rate: 53
+    growth rate: 56
     tutor moves: 50
     level-up moves: 55
     base friendship: 90

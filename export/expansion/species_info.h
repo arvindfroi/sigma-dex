@@ -1556,11 +1556,13 @@
         .speciesName = _("Cloudjest"),
         .cryId = CRY_NONE,
         .natDexNum = NATIONAL_DEX_CLOUDJEST,
-        .categoryName = _("Unknown"),
+        .categoryName = _("Dreamjester"),
         .height = 11,
         .weight = 189,
         .description = COMPOUND_STRING(
-            "This Pokemon has no Pokedex entry yet."),
+            "It drifts through the skies playing\n"
+            "tricks on dreamers. Its playful melodies\n"
+            "are said to turn worries into dreams."),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,

@@ -9126,8 +9126,8 @@
         "Fairy",
         "Flying"
       ],
-      "category": null,
-      "description": null,
+      "category": "Dreamjester",
+      "description": "It drifts through the skies playing\ntricks on dreamers. Its playful melodies\nare said to turn worries into dreams.\n",
       "height_m": 1.1,
       "weight_kg": 18.9,
       "body_color": "white",
@@ -9321,7 +9321,7 @@
       },
       "encounters": [],
       "design": {
-        "concept": null,
+        "concept": "The evolution of Cloudgnome, a jester that rides a cloud and plays the trumpet.",
         "name_origin": null,
         "notes": null,
         "wishes": null,
@@ -9338,25 +9338,37 @@
           "base friendship",
           "gender",
           "egg groups",
-          "egg cycles"
+          "egg cycles",
+          "category",
+          "description",
+          "look",
+          "body shape",
+          "movement",
+          "concept"
         ],
         "claude_sure": {
+          "look": 80,
           "gender": 74,
+          "concept": 75,
           "base exp": 85,
+          "category": 90,
+          "movement": 80,
           "egg moves": 49,
           "body color": 90,
+          "body shape": 80,
           "catch rate": 60,
           "egg cycles": 65,
           "egg groups": 42,
           "TM/HM moves": 59,
+          "description": 90,
           "growth rate": 62,
           "tutor moves": 49,
           "level-up moves": 54,
           "base friendship": 90
         },
-        "body_shape": null,
-        "movement": null,
-        "look": null
+        "body_shape": "a head and a base",
+        "movement": "It floats in the air.",
+        "look": "It is a pale jester-like creature with shaggy white hair and a huge grin, wearing a red and blue jester hat with gold bells and a long cream and red diamond-patterned robe with a fluffy collar. It sits on a big white cloud."
       },
       "assets": {
         "concept_art": "assets/concept-art/cloudjester/1463.webp",
@@ -13123,7 +13135,7 @@
         "Grass"
       ],
       "category": "Toxic Burger",
-      "description": "An urban plain-sight stealth specialist, often found hiding in bins and picnic leftovers. Its leafy eyes reveal its mood.",
+      "description": "An urban stealth specialist, often\nhiding in bins and picnic leftovers. Its\nleafy eyes reveal its mood.\n",
       "height_m": 0.8,
       "weight_kg": 24.5,
       "body_color": "red",
@@ -13369,7 +13381,7 @@
         "Grass"
       ],
       "category": "Toxic Burger",
-      "description": "It hides among discarded takeaway meals. The fries on its bun bristle when threatened, while its leafy eyes reveal its mood.",
+      "description": "It hides among discarded takeaway\nmeals. The fries on its bun bristle when\nit is threatened.\n",
       "height_m": 1.1,
       "weight_kg": 42,
       "body_color": "red",
@@ -13588,7 +13600,7 @@
         ],
         "claude_sure": {
           "look": 80,
-          "gender": 72,
+          "gender": 74,
           "EV yield": 85,
           "base exp": 55,
           "movement": 80,
@@ -13596,9 +13608,9 @@
           "body shape": 80,
           "catch rate": 60,
           "egg cycles": 65,
-          "egg groups": 57,
+          "egg groups": 56,
           "TM/HM moves": 60,
-          "growth rate": 53,
+          "growth rate": 56,
           "tutor moves": 50,
           "level-up moves": 55,
           "base friendship": 90
