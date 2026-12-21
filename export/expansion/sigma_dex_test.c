@@ -3988,8 +3988,8 @@ TEST("Sigma dex: Subwooca has the data from its species file")
     EXPECT_EQ(info->baseAttack, 47);
     EXPECT_EQ(info->baseDefense, 35);
     EXPECT_EQ(info->baseSpeed, 62);
-    EXPECT_EQ(info->baseSpAttack, 43);
-    EXPECT_EQ(info->baseSpDefense, 40);
+    EXPECT_EQ(info->baseSpAttack, 38);
+    EXPECT_EQ(info->baseSpDefense, 45);
     EXPECT_EQ(info->types[0], TYPE_BUG);
     EXPECT_EQ(info->types[1], TYPE_ELECTRIC);
     EXPECT_EQ(info->abilities[0], ABILITY_SWARM);

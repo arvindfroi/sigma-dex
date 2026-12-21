@@ -46069,7 +46069,7 @@
         "Bug",
         "Electric"
       ],
-      "category": "Subwoofer",
+      "category": "Cicada",
       "description": "It sends sound waves from the speaker on\nits back. The bass can be felt from far\naway and makes the ground shake.\n",
       "height_m": 1,
       "weight_kg": 18.5,
@@ -46083,8 +46083,8 @@
         "hp": 23,
         "attack": 47,
         "defense": 35,
-        "sp_attack": 43,
-        "sp_defense": 40,
+        "sp_attack": 38,
+        "sp_defense": 45,
         "speed": 62
       },
       "ev_yield": {
@@ -46167,14 +46167,14 @@
           },
           {
             "level": 36,
-            "move": "Gastro Acid"
+            "move": "Dig"
           },
           {
             "level": 40,
             "move": "Bug Buzz"
           },
           {
-            "level": 41,
+            "level": 43,
             "move": "Thunderbolt"
           },
           {
@@ -46263,7 +46263,6 @@
           "gender",
           "egg groups",
           "egg cycles",
-          "category",
           "description",
           "body shape",
           "movement",
@@ -46285,7 +46284,6 @@
           "gender": 80,
           "egg groups": 68,
           "egg cycles": 65,
-          "category": 60,
           "description": 60,
           "body shape": 80,
           "movement": 80,
