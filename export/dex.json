@@ -42897,10 +42897,10 @@
         "Normal",
         "Fire"
       ],
-      "category": "Key Of Life",
-      "description": "It charges with its great striped\ntusks. The swirl on its head spins when\nit is angry and can hypnotize foes.\n",
-      "height_m": 1.3,
-      "weight_kg": 120,
+      "category": "Wonder Song",
+      "description": "Despite being unable to see, it can perceive the world in remarkable detail through sound. Its soulful melodies are said to carry the emotions of all living things, and its songs are described as being in the key of life.",
+      "height_m": 2.8,
+      "weight_kg": 1976,
       "body_color": "red",
       "abilities": {
         "primary": "Heat Vocoder",
@@ -43064,13 +43064,10 @@
         "wishes": null,
         "claude_fill": false,
         "filled_by_claude": [
-          "description",
           "look",
           "concept",
           "body color",
           "footprint",
-          "height",
-          "weight",
           "catch rate",
           "base exp",
           "growth rate",
@@ -43081,13 +43078,10 @@
           "level-up moves"
         ],
         "claude_sure": {
-          "description": 60,
           "look": 80,
           "concept": 60,
           "body color": 55,
           "footprint": 60,
-          "height": 65,
-          "weight": 65,
           "catch rate": 90,
           "base exp": 55,
           "growth rate": 90,
