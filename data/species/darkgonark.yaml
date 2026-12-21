@@ -70,6 +70,7 @@ learnset:
     - {level: 1, move: Tackle}
     - {level: 3, move: Scratch}
     - {level: 8, move: Quick Attack}
+    - {level: 11, move: Odor Sleuth}
     - {level: 12, move: Bite}
     - {level: 13, move: Fury Swipes}
     - {level: 16, move: Charm}

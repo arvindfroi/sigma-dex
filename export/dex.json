@@ -5420,6 +5420,10 @@
             "move": "Take Down"
           },
           {
+            "level": 22,
+            "move": "Stuff Cheeks"
+          },
+          {
             "level": 23,
             "move": "Acrobatics"
           },
@@ -7100,6 +7104,10 @@
           {
             "level": 18,
             "move": "Flail"
+          },
+          {
+            "level": 18,
+            "move": "Bounce"
           },
           {
             "level": 19,
@@ -9236,6 +9244,10 @@
             "move": "Air Slash"
           },
           {
+            "level": 30,
+            "move": "Teeter Dance"
+          },
+          {
             "level": 33,
             "move": "Dream Eater"
           },
@@ -9507,6 +9519,10 @@
           {
             "level": 30,
             "move": "Ice Fang"
+          },
+          {
+            "level": 33,
+            "move": "Metronome"
           },
           {
             "level": 36,
@@ -11340,6 +11356,10 @@
             "move": "Inferno"
           },
           {
+            "level": 38,
+            "move": "Fiery Dance"
+          },
+          {
             "level": 41,
             "move": "Flamethrower"
           },
@@ -12166,6 +12186,10 @@
           {
             "level": 45,
             "move": "Dark Pulse"
+          },
+          {
+            "level": 46,
+            "move": "Overdrive"
           },
           {
             "level": 48,
@@ -13244,6 +13268,10 @@
             "move": "Razor Leaf"
           },
           {
+            "level": 20,
+            "move": "Swallow"
+          },
+          {
             "level": 22,
             "move": "Poison Sting"
           },
@@ -13544,6 +13572,10 @@
             "move": "Power Whip"
           },
           {
+            "level": 48,
+            "move": "Belch"
+          },
+          {
             "level": 56,
             "move": "Spiky Shield"
           }
@@ -13742,6 +13774,10 @@
             "move": "Reflect"
           },
           {
+            "level": 12,
+            "move": "Sing"
+          },
+          {
             "level": 15,
             "move": "Psybeam"
           },
@@ -13752,6 +13788,10 @@
           {
             "level": 24,
             "move": "Light Screen"
+          },
+          {
+            "level": 24,
+            "move": "Round"
           },
           {
             "level": 29,
@@ -14290,6 +14330,10 @@
             "move": "Giga Drain"
           },
           {
+            "level": 32,
+            "move": "Rage Powder"
+          },
+          {
             "level": 38,
             "move": "Dazzling Gleam"
           },
@@ -14533,6 +14577,10 @@
           {
             "level": 16,
             "move": "Rock Tomb"
+          },
+          {
+            "level": 16,
+            "move": "Yawn"
           },
           {
             "level": 24,
@@ -19677,6 +19725,10 @@
             "move": "Bite"
           },
           {
+            "level": 26,
+            "move": "Wake-Up Slap"
+          },
+          {
             "level": 35,
             "move": "Take Down"
           },
@@ -21843,6 +21895,10 @@
             "move": "Sucker Punch"
           },
           {
+            "level": 34,
+            "move": "Clear Smog"
+          },
+          {
             "level": 36,
             "move": "Curse"
           },
@@ -22084,6 +22140,10 @@
             "move": "Night Shade"
           },
           {
+            "level": 34,
+            "move": "Haze"
+          },
+          {
             "level": 35,
             "move": "Pain Split"
           },
@@ -22292,6 +22352,10 @@
           {
             "level": 8,
             "move": "Quick Attack"
+          },
+          {
+            "level": 11,
+            "move": "Odor Sleuth"
           },
           {
             "level": 12,
@@ -22516,6 +22580,10 @@
           {
             "level": 0,
             "move": "Lock-On"
+          },
+          {
+            "level": 0,
+            "move": "Detect"
           },
           {
             "level": 1,
@@ -25531,6 +25599,10 @@
           {
             "level": 36,
             "move": "Iron Defense"
+          },
+          {
+            "level": 36,
+            "move": "Shift Gear"
           },
           {
             "level": 42,
@@ -32695,6 +32767,10 @@
           {
             "level": 34,
             "move": "Sucker Punch"
+          },
+          {
+            "level": 38,
+            "move": "Trick"
           },
           {
             "level": 40,
@@ -49198,6 +49274,10 @@
             "move": "Lick"
           },
           {
+            "level": 6,
+            "move": "Fake Out"
+          },
+          {
             "level": 8,
             "move": "Baby-Doll Eyes"
           },
@@ -63297,6 +63377,10 @@
           {
             "level": 8,
             "move": "Sand Attack"
+          },
+          {
+            "level": 10,
+            "move": "Pay Day"
           },
           {
             "level": 12,

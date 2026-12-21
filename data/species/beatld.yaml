@@ -76,9 +76,11 @@ learnset:
     - {level: 7, move: Struggle Bug}
     - {level: 10, move: Hypnosis}
     - {level: 10, move: Reflect}
+    - {level: 12, move: Sing}
     - {level: 15, move: Psybeam}
     - {level: 20, move: Psyshock}
     - {level: 24, move: Light Screen}
+    - {level: 24, move: Round}
     - {level: 29, move: Extrasensory}
     - {level: 32, move: Speed Swap}
     - {level: 35, move: Bug Buzz}
@@ -149,7 +151,7 @@ assets:
   front_anim:            # anim_front.png 64x128, two frames stacked
   back_sprite:           # back.png       64x64, same 16 colors as the front
   icon:                  # icon.png       32x64, two frames stacked
-  footprint: "hgss:122"
+  footprint: "hgss:122"  # footprint.png  16x16, black and white
   shiny_palette: "assets/shiny/beatld.json"
   cry: "assets/cries/beatld.json" # sound file
 

@@ -83,6 +83,7 @@ learnset:
     - {level: 20, move: Curse}
     - {level: 24, move: Hex}
     - {level: 30, move: Night Shade}
+    - {level: 34, move: Haze}
     - {level: 35, move: Pain Split}
     - {level: 35, move: Sucker Punch}
     - {level: 41, move: Agility}

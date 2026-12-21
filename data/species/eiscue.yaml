@@ -81,6 +81,7 @@ learnset:
     - {level: 24, move: Headbutt}
     - {level: 30, move: Amnesia}
     - {level: 30, move: Ice Fang}
+    - {level: 33, move: Metronome}
     - {level: 36, move: Freeze-Dry}
     - {level: 36, move: Present}
     - {level: 40, move: Icicle Crash}

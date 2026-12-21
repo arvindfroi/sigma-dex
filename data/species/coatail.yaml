@@ -89,6 +89,7 @@ learnset:
     - {level: 18, move: Rest}
     - {level: 21, move: Follow Me}
     - {level: 22, move: Take Down}
+    - {level: 22, move: Stuff Cheeks}
     - {level: 23, move: Acrobatics}
     - {level: 28, move: Slam}
     - {level: 28, move: Flail}

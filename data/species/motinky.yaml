@@ -92,6 +92,7 @@ learnset:
     - {level: 29, move: Smokescreen}
     - {level: 33, move: Lava Plume}
     - {level: 37, move: Inferno}
+    - {level: 38, move: Fiery Dance}
     - {level: 41, move: Flamethrower}
     - {level: 43, move: Fake Out}
     - {level: 49, move: Pain Split}

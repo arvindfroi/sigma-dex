@@ -85,6 +85,7 @@ learnset:
     - {level: 20, move: Moonlight}
     - {level: 27, move: Strength Sap}
     - {level: 32, move: Giga Drain}
+    - {level: 32, move: Rage Powder}
     - {level: 38, move: Dazzling Gleam}
     - {level: 41, move: Energy Ball}
     - {level: 43, move: Type beam}
@@ -152,7 +153,7 @@ assets:
   front_anim:            # anim_front.png 64x128, two frames stacked
   back_sprite:           # back.png       64x64, same 16 colors as the front
   icon:                  # icon.png       32x64, two frames stacked
-  footprint: "hgss:286"
+  footprint: "hgss:286"  # footprint.png  16x16, black and white
   shiny_palette: "assets/shiny/fleuroom-utvikling.json"
   cry: "assets/cries/fleuroom-utvikling.json"
 

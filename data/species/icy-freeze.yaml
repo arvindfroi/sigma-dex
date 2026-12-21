@@ -75,6 +75,7 @@ learnset:
     - {level: 15, move: Aurora Beam}
     - {level: 17, move: Slash}
     - {level: 18, move: Flail}
+    - {level: 18, move: Bounce}
     - {level: 19, move: Bite}
     - {level: 23, move: Ice Fang}
     - {level: 27, move: Avalanche}
@@ -136,7 +137,7 @@ assets:
   front_anim:            # anim_front.png 64x128, two frames stacked
   back_sprite:           # back.png       64x64, same 16 colors as the front
   icon:                  # icon.png       32x64, two frames stacked
-  footprint: "hgss:427"
+  footprint: "hgss:427"  # footprint.png  16x16, black and white
   shiny_palette: "assets/shiny/icy-freeze.json"
   cry: "assets/cries/icy-freeze.json" # sound file
 

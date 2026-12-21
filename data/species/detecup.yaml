@@ -70,6 +70,7 @@ learnset:
   # e.g. [{level: 1, move: Tackle}, {level: 7, move: Vine Whip}]; level 0 = learned when evolving into this Pokemon
   level_up:
     - {level: 0, move: Lock-On}
+    - {level: 0, move: Detect}
     - {level: 1, move: Growl}
     - {level: 1, move: Hyper Voice}
     - {level: 1, move: Leer}
