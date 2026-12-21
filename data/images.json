@@ -14182,24 +14182,10 @@
     "editor": "Emil"
   },
   {
-    "id": 8458,
-    "species": "cicadj",
-    "file": "assets/concept-art/cicadj/8458.png",
-    "caption": "[ds-front] sprite #1535",
-    "editor": "Emil"
-  },
-  {
     "id": 8460,
     "species": "cicadj",
     "file": "assets/concept-art/cicadj/8460.png",
     "caption": "[ds-icon] sprite #1535",
-    "editor": "Emil"
-  },
-  {
-    "id": 8461,
-    "species": "cicadj",
-    "file": "assets/concept-art/cicadj/8461.png",
-    "caption": "[ds-front2] sprite #1535",
     "editor": "Emil"
   },
   {
@@ -14210,17 +14196,31 @@
     "editor": "Emil"
   },
   {
-    "id": 8467,
+    "id": 8481,
     "species": "cicadj",
-    "file": "assets/concept-art/cicadj/8467.png",
-    "caption": "[ds-back2] sprite #1538",
+    "file": "assets/concept-art/cicadj/8481.png",
+    "caption": "[ds-back] sprite #1544",
     "editor": "Emil"
   },
   {
-    "id": 8475,
+    "id": 8491,
     "species": "cicadj",
-    "file": "assets/concept-art/cicadj/8475.png",
-    "caption": "[ds-back] sprite #1538",
+    "file": "assets/concept-art/cicadj/8491.png",
+    "caption": "[ds-back2] sprite #1544",
+    "editor": "Emil"
+  },
+  {
+    "id": 8498,
+    "species": "cicadj",
+    "file": "assets/concept-art/cicadj/8498.png",
+    "caption": "[ds-front] sprite #1544",
+    "editor": "Emil"
+  },
+  {
+    "id": 8508,
+    "species": "cicadj",
+    "file": "assets/concept-art/cicadj/8508.png",
+    "caption": "[ds-front2] sprite #1544",
     "editor": "Emil"
   }
 ]
