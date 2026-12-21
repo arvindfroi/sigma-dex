@@ -72,9 +72,9 @@ learnset:
     - {level: 6, move: Tackle}
     - {level: 7, move: Ember}
     - {level: 9, move: Quick Attack}
-    - {level: 14, move: Fire Spin}
-    - {level: 19, move: Flame Charge}
-    - {level: 20, move: Horn Attack}
+    - {level: 13, move: Fire Spin}
+    - {level: 16, move: Sing}
+    - {level: 22, move: Flame Charge}
     - {level: 26, move: Focus Energy}
     - {level: 27, move: Incinerate}
     - {level: 32, move: Hypnosis}
@@ -82,20 +82,25 @@ learnset:
     - {level: 36, move: Echoed Voice}
     - {level: 37, move: Tri Attack}
     - {level: 42, move: Take Down}
-    - {level: 47, move: Hyper Voice}
-    - {level: 48, move: Lava Plume}
+    - {level: 44, move: Hyper Voice}
+    - {level: 46, move: Lava Plume}
     - {level: 49, move: Flamethrower}
-    - {level: 50, move: Torch Song}
-    - {level: 57, move: Inferno}
-    - {level: 60, move: Flare Blitz}
+    - {level: 51, move: Torch Song}
+    - {level: 54, move: Inferno}
+    - {level: 56, move: Megahorn}
+    - {level: 59, move: Horn Leech}
+    - {level: 62, move: Flare Blitz}
     - {level: 67, move: Overheat}
     - {level: 72, move: Boomburst}
   # e.g. [Cut, Solar Beam] - only the game's TMs and HMs
-  tm_hm: [Hidden Power, Sunny Day, Hyper Beam, Protect, Rain Dance, Flamethrower,
-          Fire Blast, Facade, Rest, Overheat, Endure, Will-O-Wisp, Giga Impact, Sleep Talk,
-          Substitute]
+  tm_hm: [Calm Mind, Roar, Hidden Power, Sunny Day, Hyper Beam, Protect, Rain Dance,
+          Solar Beam, Earthquake, Return, Psychic, Shadow Ball, Flamethrower, Fire Blast,
+          Facade, Rest, Overheat, Focus Blast, Energy Ball, Endure, Will-O-Wisp,
+          Giga Impact, Swords Dance, Rock Slide, Sleep Talk, Substitute, Heavy Slam,
+          Flame Charge, Bulldoze, Play Rough, Mystical Fire, High Horsepower, Body Press,
+          Scorching Sands, Strength, Rock Smash]
   # moves a move tutor can teach it
-  tutor: [Heat Wave, Hyper Voice, Work Up]
+  tutor: [Heat Wave, Hyper Voice, Work Up, Snarl, Headlong Rush, Snarl]
   egg: []                # only needed for the first stage of an evolution line
 
 # --- Where it is found ---

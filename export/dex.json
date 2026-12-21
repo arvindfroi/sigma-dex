@@ -42960,16 +42960,16 @@
             "move": "Quick Attack"
           },
           {
-            "level": 14,
+            "level": 13,
             "move": "Fire Spin"
           },
           {
-            "level": 19,
-            "move": "Flame Charge"
+            "level": 16,
+            "move": "Sing"
           },
           {
-            "level": 20,
-            "move": "Horn Attack"
+            "level": 22,
+            "move": "Flame Charge"
           },
           {
             "level": 26,
@@ -43000,11 +43000,11 @@
             "move": "Take Down"
           },
           {
-            "level": 47,
+            "level": 44,
             "move": "Hyper Voice"
           },
           {
-            "level": 48,
+            "level": 46,
             "move": "Lava Plume"
           },
           {
@@ -43012,15 +43012,23 @@
             "move": "Flamethrower"
           },
           {
-            "level": 50,
+            "level": 51,
             "move": "Torch Song"
           },
           {
-            "level": 57,
+            "level": 54,
             "move": "Inferno"
           },
           {
-            "level": 60,
+            "level": 56,
+            "move": "Megahorn"
+          },
+          {
+            "level": 59,
+            "move": "Horn Leech"
+          },
+          {
+            "level": 62,
             "move": "Flare Blitz"
           },
           {
@@ -43033,26 +43041,50 @@
           }
         ],
         "tm_hm": [
+          "Calm Mind",
+          "Roar",
           "Hidden Power",
           "Sunny Day",
           "Hyper Beam",
           "Protect",
           "Rain Dance",
+          "Solar Beam",
+          "Earthquake",
+          "Return",
+          "Psychic",
+          "Shadow Ball",
           "Flamethrower",
           "Fire Blast",
           "Facade",
           "Rest",
           "Overheat",
+          "Focus Blast",
+          "Energy Ball",
           "Endure",
           "Will-O-Wisp",
           "Giga Impact",
+          "Swords Dance",
+          "Rock Slide",
           "Sleep Talk",
-          "Substitute"
+          "Substitute",
+          "Heavy Slam",
+          "Flame Charge",
+          "Bulldoze",
+          "Play Rough",
+          "Mystical Fire",
+          "High Horsepower",
+          "Body Press",
+          "Scorching Sands",
+          "Strength",
+          "Rock Smash"
         ],
         "tutor": [
           "Heat Wave",
           "Hyper Voice",
-          "Work Up"
+          "Work Up",
+          "Snarl",
+          "Headlong Rush",
+          "Snarl"
         ],
         "egg": []
       },
