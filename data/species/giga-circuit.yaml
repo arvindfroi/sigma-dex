@@ -132,9 +132,9 @@ design:
     egg cycles: 65
     height: 65
     weight: 65
-    category: 70
-    description: 70
-    concept: 75
+    category: 60
+    description: 60
+    concept: 60
   body_shape: an upright body on two legs without a tail
   movement: It walks upright on two legs.
   look: "It is a tall, thin figure with a glass light bulb for a head with a flame burning inside it. Its body is a coiled blue spring, with thin jointed brown metal arms and legs and big round orange shoes. Yellow sparks of electricity crackle around it."
@@ -146,7 +146,7 @@ assets:
   front_anim:            # anim_front.png 64x128, two frames stacked
   back_sprite:           # back.png       64x64, same 16 colors as the front
   icon:                  # icon.png       32x64, two frames stacked
-  footprint: "hgss:125"  # footprint.png  16x16, black and white
+  footprint: "hgss:125"
   shiny_palette: "assets/shiny/giga-circuit.json"
   cry: "assets/cries/giga-circuit.json" # sound file
 

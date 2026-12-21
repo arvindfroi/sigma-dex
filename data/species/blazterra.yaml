@@ -143,9 +143,9 @@ design:
     egg cycles: 90
     height: 65
     weight: 65
-    category: 70
-    description: 70
-    concept: 75
+    category: 60
+    description: 60
+    concept: 60
   body_shape: a body with one pair of wings
   movement: "It flies, flapping its wings."
   look: "It is a slender, bat-like dragon with red-orange scaly skin and a tan belly. It has two huge fire-patterned orange wings with yellow claws at the tips, large pointed ears with flames on top, a yellow crest on its head, two clawed legs and a long thin pointed tail."
@@ -157,7 +157,7 @@ assets:
   front_anim:            # anim_front.png 64x128, two frames stacked
   back_sprite:           # back.png       64x64, same 16 colors as the front
   icon:                  # icon.png       32x64, two frames stacked
-  footprint: "hgss:6"    # footprint.png  16x16, black and white
+  footprint: "hgss:6"
   shiny_palette: "assets/shiny/blazterra.json"
   cry: "assets/cries/blazterra.json" # sound file
 

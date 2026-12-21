@@ -127,20 +127,20 @@ design:
     body shape: 80
     look: 80
     movement: 80
-    level-up moves: 61
-    "TM/HM moves": 66
-    tutor moves: 56
+    level-up moves: 68
+    "TM/HM moves": 73
+    tutor moves: 63
     body color: 80
     catch rate: 60
-    base exp: 85
-    growth rate: 65
+    base exp: 55
+    growth rate: 69
     base friendship: 90
-    gender: 70
+    gender: 73
     egg groups: 45
     egg cycles: 65
     height: 65
     weight: 65
-    concept: 75
+    concept: 60
   body_shape: a quadruped body # for the sprite studio, e.g. a quadruped body (docs/ART.md#the-sprite-studio)
   movement: It walks on four legs. # e.g. It walks on four legs. / It floats in the air.
   look: "It is a stocky, four-legged tortoise with brown skin and thick legs ending in grey claws. It wears a yellow mining helmet with a lamp, has a glowing yellow bulb on its nose, a big translucent yellow glass-like shell on its back, and a grey drill tip at the rear."
@@ -152,7 +152,7 @@ assets:
   front_anim:            # anim_front.png 64x128, two frames stacked
   back_sprite:           # back.png       64x64, same 16 colors as the front
   icon:                  # icon.png       32x64, two frames stacked
-  footprint: "hgss:388"  # footprint.png  16x16, black and white
+  footprint: "hgss:388"
   shiny_palette: "assets/shiny/bulbtoise.json"
   cry: "assets/cries/bulbtoise.json" # sound file
 

@@ -111,7 +111,7 @@ design:
   filled_by_claude: [footprint, level-up moves]
   claude_sure:             # how sure Claude is about each field it filled in, 0-100 (docs/DEX_DATA.md#letting-claude-fill-in-a-pokemon)
     footprint: 60
-    level-up moves: 60
+    level-up moves: 53
   body_shape: only a head # for the sprite studio, e.g. a quadruped body (docs/ART.md#the-sprite-studio)
   movement: "It glides on the ground, and rolls for faster movement."
   look: "Wet, gross mud ball. Looks really sad and useless."
@@ -123,7 +123,7 @@ assets:
   front_anim:            # anim_front.png 64x128, two frames stacked
   back_sprite:           # back.png       64x64, same 16 colors as the front
   icon:                  # icon.png       32x64, two frames stacked
-  footprint: "hgss:88"   # footprint.png  16x16, black and white
+  footprint: "hgss:88"
   shiny_palette: "assets/shiny/clut.json"
   cry:                   # sound file
 

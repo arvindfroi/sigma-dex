@@ -123,22 +123,22 @@ design:
     body shape: 80
     look: 80
     movement: 80
-    level-up moves: 56
-    "TM/HM moves": 61
-    tutor moves: 51
+    level-up moves: 65
+    "TM/HM moves": 70
+    tutor moves: 60
     body color: 80
     catch rate: 60
-    base exp: 55
-    growth rate: 50
+    base exp: 85
+    growth rate: 65
     base friendship: 90
-    gender: 65
-    egg groups: 48
-    egg cycles: 65
+    gender: 73
+    egg groups: 55
+    egg cycles: 55
     height: 55
     weight: 55
-    category: 70
-    description: 70
-    concept: 75
+    category: 60
+    description: 60
+    concept: 60
   body_shape: an upright body on two legs with a tail
   movement: It walks upright on two legs.
   look: "It is a bright orange dragon-like lizard with a cream belly, red scale patches and two curved horns on its head. It has a long toothy mouth, long arms with large cream claws, a broken iron chain hanging from each wrist, two strong clawed legs and a long thick tail."
@@ -150,7 +150,7 @@ assets:
   front_anim:            # anim_front.png 64x128, two frames stacked
   back_sprite:           # back.png       64x64, same 16 colors as the front
   icon:                  # icon.png       32x64, two frames stacked
-  footprint: "hgss:409"  # footprint.png  16x16, black and white
+  footprint: "hgss:409"
   shiny_palette: "assets/shiny/jawbreaker.json"
   cry: "assets/cries/jawbreaker.json" # sound file
 

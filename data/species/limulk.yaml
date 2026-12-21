@@ -126,16 +126,16 @@ design:
     EV yield: 85
     catch rate: 60
     base exp: 85
-    growth rate: 54
+    growth rate: 63
     base friendship: 90
-    gender: 50
-    egg groups: 52
+    gender: 60
+    egg groups: 57
     egg cycles: 65
     height: 65
     weight: 65
-    category: 70
-    description: 70
-    concept: 75
+    category: 60
+    description: 60
+    concept: 60
   body_shape: an upright body on two legs without a tail
   movement: It walks upright on two legs.
   look: "It is a round, shaggy green creature covered in spiky fuzzy fur, with angry pink eyes and a moustache-like tuft on its face. It has two big round green fists on thin arms and two short legs with rounded feet."
@@ -147,7 +147,7 @@ assets:
   front_anim:            # anim_front.png 64x128, two frames stacked
   back_sprite:           # back.png       64x64, same 16 colors as the front
   icon:                  # icon.png       32x64, two frames stacked
-  footprint: "hgss:296"  # footprint.png  16x16, black and white
+  footprint: "hgss:296"
   shiny_palette: "assets/shiny/limulk.json"
   cry: "assets/cries/limulk.json" # sound file
 

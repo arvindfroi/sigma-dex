@@ -123,8 +123,8 @@ design:
     level-up moves: 79
     "TM/HM moves": 84
     tutor moves: 74
-    category: 70
-    description: 70
+    category: 60
+    description: 60
     footprint: 60
   body_shape: an upright body on two legs without a tail
   movement: It walks upright on two legs.
@@ -137,7 +137,7 @@ assets:
   front_anim:            # anim_front.png 64x128, two frames stacked
   back_sprite:           # back.png       64x64, same 16 colors as the front
   icon:                  # icon.png       32x64, two frames stacked
-  footprint: "hgss:70"   # footprint.png  16x16, black and white
+  footprint: "hgss:70"
   shiny_palette: "assets/shiny/iron-wire.json"
   cry: "assets/cries/iron-wire.json" # sound file
 

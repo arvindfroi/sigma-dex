@@ -134,9 +134,9 @@ design:
     egg cycles: 90
     height: 65
     weight: 65
-    category: 70
-    description: 70
-    concept: 75
+    category: 60
+    description: 60
+    concept: 60
   body_shape: a body with one pair of wings
   movement: "It flies, flapping its wings."
   look: "It is a round red-orange creature with a shaggy mop of dark navy hair covering its head and two thin arms carrying dark navy bat-like wings. It has a pale yellow zigzag-edged patch on its belly, two short legs and small orange flames floating around its head and body."
@@ -148,7 +148,7 @@ assets:
   front_anim:            # anim_front.png 64x128, two frames stacked
   back_sprite:           # back.png       64x64, same 16 colors as the front
   icon:                  # icon.png       32x64, two frames stacked
-  footprint: "hgss:5"    # footprint.png  16x16, black and white
+  footprint: "hgss:5"
   shiny_palette: "assets/shiny/heatbat.json"
   cry: "assets/cries/heatbat.json" # sound file
 

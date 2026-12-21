@@ -119,22 +119,22 @@ design:
     body shape: 80
     look: 80
     movement: 80
-    level-up moves: 61
-    "TM/HM moves": 66
-    tutor moves: 56
+    level-up moves: 71
+    "TM/HM moves": 76
+    tutor moves: 66
     body color: 80
     catch rate: 55
-    base exp: 85
-    growth rate: 54
+    base exp: 55
+    growth rate: 63
     base friendship: 90
-    gender: 50
-    egg groups: 52
+    gender: 60
+    egg groups: 57
     egg cycles: 65
     height: 65
     weight: 65
-    category: 70
-    description: 70
-    concept: 75
+    category: 60
+    description: 60
+    concept: 60
   body_shape: an upright body on two legs without a tail
   movement: It walks upright on two legs.
   look: "It is a bulky dark green creature with a huge muscular body, a small head with an angry white eye and a dark spiky green beard. It stands on one thin leg and kicks its other, giant leg high in the air, and has a round fist at its side."
@@ -146,7 +146,7 @@ assets:
   front_anim:            # anim_front.png 64x128, two frames stacked
   back_sprite:           # back.png       64x64, same 16 colors as the front
   icon:                  # icon.png       32x64, two frames stacked
-  footprint: "hgss:297"  # footprint.png  16x16, black and white
+  footprint: "hgss:297"
   shiny_palette: "assets/shiny/mortbulk.json"
   cry: "assets/cries/mortbulk.json" # sound file
 

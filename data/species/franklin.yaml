@@ -94,17 +94,18 @@ encounters: []           # e.g. [{location: Route 1, method: grass, levels: 2-4,
 
 # --- Design ---
 design:
-  concept:               # what is it? one or two sentences
+  concept: "A small, sweet farm kitten with white fur and silver and bronze markings."
   name_origin:
   notes:
   wishes:                # for Claude: how it should play, move ideas
   claude_fill: false     # true = Claude may fill in what is missing
   # fields Claude filled in (people can change them)
-  filled_by_claude: [level-up moves, "TM/HM moves", tutor moves]
+  filled_by_claude: [level-up moves, "TM/HM moves", tutor moves, concept, footprint]
   claude_sure:             # how sure Claude is about each field it filled in, 0-100 (docs/DEX_DATA.md#letting-claude-fill-in-a-pokemon)
     "TM/HM moves": 60
     tutor moves: 50
     level-up moves: 55
+    concept: 70
   body_shape: a quadruped body # for the sprite studio, e.g. a quadruped body (docs/ART.md#the-sprite-studio)
   movement: It walks on four legs. # e.g. It walks on four legs. / It floats in the air.
   look: "A small, cute feline Pokémon with smooth white fur, silver and bronze markings, a striped tail, and large yellow eyes with white sparkle pupils that keep it looking sweet and curious despite the piercing yellow hue. Its metallic-sheen markings blend naturally into soft, flowing fur rather than armor."
@@ -116,7 +117,7 @@ assets:
   front_anim:            # anim_front.png 64x128, two frames stacked
   back_sprite:           # back.png       64x64, same 16 colors as the front
   icon:                  # icon.png       32x64, two frames stacked
-  footprint:             # footprint.png  16x16, black and white
+  footprint: "hgss:431"  # footprint.png  16x16, black and white
   shiny_palette: "assets/shiny/franklin.json"
   cry:                   # sound file
 

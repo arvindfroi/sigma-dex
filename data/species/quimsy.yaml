@@ -133,9 +133,9 @@ design:
     gender: 71
     egg groups: 45
     egg cycles: 65
-    category: 90
-    description: 90
-    concept: 75
+    category: 60
+    description: 60
+    concept: 60
   body_shape: an upright body on two legs without a tail
   movement: It walks upright on two legs.
   look: "It is a small, round, pale cream creature with a large egg-shaped head and no neck, wearing round glasses. It has a small maroon beret-like cap with a curled stalk on top, thin arms with pink fingertips, a round belly, and short legs."
@@ -147,7 +147,7 @@ assets:
   front_anim:            # anim_front.png 64x128, two frames stacked
   back_sprite:           # back.png       64x64, same 16 colors as the front
   icon:                  # icon.png       32x64, two frames stacked
-  footprint: "hgss:63"   # footprint.png  16x16, black and white
+  footprint: "hgss:63"
   shiny_palette: "assets/shiny/quimsy.json"
   cry: "assets/cries/quimsy.json" # sound file
 

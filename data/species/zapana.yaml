@@ -113,19 +113,19 @@ design:
     body shape: 80
     look: 80
     movement: 80
-    level-up moves: 60
-    "TM/HM moves": 65
-    tutor moves: 55
-    egg moves: 55
+    level-up moves: 71
+    "TM/HM moves": 76
+    tutor moves: 66
+    egg moves: 66
     body color: 80
     catch rate: 60
     base exp: 85
-    growth rate: 56
+    growth rate: 55
     base friendship: 90
-    gender: 76
-    egg groups: 44
+    gender: 80
+    egg groups: 55
     egg cycles: 65
-    concept: 75
+    concept: 60
   body_shape: a body with fins # for the sprite studio, e.g. a quadruped body (docs/ART.md#the-sprite-studio)
   movement: "It floats in the air, swimming with its fins."
   look: "It is a small eel-like tadpole creature with a round white head and a long curved body that is pale yellow on top and white below. It has a large black eye with a gold ring, a wide open pink mouth, yellow lightning-bolt markings, a small dorsal fin and a leaf-shaped tail fin."
@@ -137,7 +137,7 @@ assets:
   front_anim:            # anim_front.png 64x128, two frames stacked
   back_sprite:           # back.png       64x64, same 16 colors as the front
   icon:                  # icon.png       32x64, two frames stacked
-  footprint: "hgss:265"  # footprint.png  16x16, black and white
+  footprint: "hgss:265"
   shiny_palette: "assets/shiny/zapana.json"
   cry: "assets/cries/zapana.json" # sound file
 

@@ -102,19 +102,19 @@ design:
                      catch rate, base exp, growth rate, base friendship, gender, egg groups,
                      egg cycles, level-up moves, "TM/HM moves"]
   claude_sure:             # how sure Claude is about each field it filled in, 0-100 (docs/DEX_DATA.md#letting-claude-fill-in-a-pokemon)
-    height: 45
-    weight: 45
-    category: 70
-    description: 70
+    category: 60
+    description: 60
     look: 80
-    body color: 90
+    body color: 80
     footprint: 60
+    height: 65
+    weight: 65
     catch rate: 60
     base exp: 85
     growth rate: 56
     base friendship: 90
     gender: 78
-    egg groups: 75
+    egg groups: 66
     egg cycles: 65
     level-up moves: 60
     "TM/HM moves": 65
@@ -129,7 +129,7 @@ assets:
   front_anim:            # anim_front.png 64x128, two frames stacked
   back_sprite:           # back.png       64x64, same 16 colors as the front
   icon:                  # icon.png       32x64, two frames stacked
-  footprint: "hgss:48"   # footprint.png  16x16, black and white
+  footprint: "hgss:48"
   shiny_palette:         # shiny.pal      the 16 colors of the shiny version
   cry:                   # sound file
 

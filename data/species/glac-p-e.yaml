@@ -136,15 +136,15 @@ design:
     body color: 80
     catch rate: 60
     base exp: 85
-    growth rate: 60
+    growth rate: 59
     base friendship: 90
     gender: 75
     egg groups: 55
     egg cycles: 65
     weight: 65
-    category: 90
-    description: 90
-    concept: 75
+    category: 60
+    description: 60
+    concept: 60
   body_shape: an upright body on two legs without a tail
   movement: It walks upright on two legs.
   look: "It is a tall, slim, smooth pale-blue humanoid figure with a black fencing mask with glowing blue eyes. It has crystal ice shoulder pads, ice crystal boots shaped like pointed cones, and a long thin ice sword in one hand."
@@ -156,7 +156,7 @@ assets:
   front_anim:            # anim_front.png 64x128, two frames stacked
   back_sprite:           # back.png       64x64, same 16 colors as the front
   icon:                  # icon.png       32x64, two frames stacked
-  footprint: "hgss:475"  # footprint.png  16x16, black and white
+  footprint: "hgss:475"
   shiny_palette: "assets/shiny/glac-p-e.json"
   cry: "assets/cries/glac-p-e.json" # sound file
 

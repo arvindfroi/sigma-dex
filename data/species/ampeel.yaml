@@ -131,18 +131,18 @@ design:
     body shape: 80
     look: 80
     movement: 80
-    level-up moves: 58
-    "TM/HM moves": 63
-    tutor moves: 53
+    level-up moves: 74
+    "TM/HM moves": 79
+    tutor moves: 69
     body color: 90
-    catch rate: 60
+    catch rate: 55
     base exp: 85
-    growth rate: 56
+    growth rate: 55
     base friendship: 90
-    gender: 76
-    egg groups: 44
+    gender: 80
+    egg groups: 55
     egg cycles: 65
-    concept: 75
+    concept: 60
   body_shape: a serpentine body # for the sprite studio, e.g. a quadruped body (docs/ART.md#the-sprite-studio)
   movement: It slithers along the ground.
   look: "It is a long, slender eel-like creature with a cream-white head and upper body that turns golden yellow toward a pointed, tapering tail. It has a smooth body bent into a hook shape, a small black eye, an open mouth, and yellow lightning-bolt markings on its head."
@@ -154,7 +154,7 @@ assets:
   front_anim:            # anim_front.png 64x128, two frames stacked
   back_sprite:           # back.png       64x64, same 16 colors as the front
   icon:                  # icon.png       32x64, two frames stacked
-  footprint: "hgss:290"  # footprint.png  16x16, black and white
+  footprint: "hgss:290"
   shiny_palette: "assets/shiny/ampeel.json"
   cry: "assets/cries/ampeel.json" # sound file
 

@@ -106,7 +106,7 @@ encounters: []           # e.g. [{location: Route 1, method: grass, levels: 2-4,
 
 # --- Design ---
 design:
-  concept:               # what is it? one or two sentences
+  concept: "An armoured raven spirit of the north in a Viking helm, whose icy wings bring an endless ice age."
   name_origin:
   notes:
   wishes:                # for Claude: how it should play, move ideas
@@ -114,20 +114,21 @@ design:
   # fields Claude filled in (people can change them)
   filled_by_claude: [height, weight, catch rate, base exp, growth rate, base friendship,
                      gender, egg groups, egg cycles, level-up moves, "TM/HM moves",
-                     tutor moves]
+                     tutor moves, concept, footprint]
   claude_sure:             # how sure Claude is about each field it filled in, 0-100 (docs/DEX_DATA.md#letting-claude-fill-in-a-pokemon)
-    gender: 75
-    height: 45
-    weight: 35
-    base exp: 85
+    height: 55
+    weight: 55
     catch rate: 90
-    egg cycles: 90
-    egg groups: 90
-    "TM/HM moves": 62
+    base exp: 55
     growth rate: 90
-    tutor moves: 55
-    level-up moves: 60
-    base friendship: 64
+    base friendship: 62
+    gender: 75
+    egg groups: 90
+    egg cycles: 90
+    level-up moves: 57
+    "TM/HM moves": 62
+    tutor moves: 52
+    concept: 70
   body_shape: a body with one pair of wings
   movement: "It flies, flapping its wings."
   look: "An armored raven-like storm bird with dark navy plumage, icy cyan-and-periwinkle wings, and a swirling frost-mist tail. It wears a riveted iron-and-gold Viking helmet with glowing cyan eyes, a patterned chest strap, and a spiked runic halo crackling with blue lightning."
@@ -139,7 +140,7 @@ assets:
   front_anim:            # anim_front.png 64x128, two frames stacked
   back_sprite:           # back.png       64x64, same 16 colors as the front
   icon:                  # icon.png       32x64, two frames stacked
-  footprint:             # footprint.png  16x16, black and white
+  footprint: "hgss:198"  # footprint.png  16x16, black and white
   shiny_palette: "assets/shiny/draugaz.json"
   cry:                   # sound file
 

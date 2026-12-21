@@ -133,9 +133,9 @@ design:
     gender: 55
     egg groups: 55
     egg cycles: 55
-    category: 70
-    description: 70
-    concept: 75
+    category: 60
+    description: 60
+    concept: 60
   body_shape: an upright body on two legs with a tail
   movement: It walks upright on two legs.
   look: "It is a slender upright dark maroon creature with red glowing vein lines and grey-lavender armour plates. Its head has a yellow slit eye and a crown of tube-like red-ringed tendrils; its hands have large curved grey claws with yellow eyes in the palms, and it has a long segmented scorpion-like tail ending in a claw."
@@ -147,7 +147,7 @@ assets:
   front_anim:            # anim_front.png 64x128, two frames stacked
   back_sprite:           # back.png       64x64, same 16 colors as the front
   icon:                  # icon.png       32x64, two frames stacked
-  footprint: "hgss:461"  # footprint.png  16x16, black and white
+  footprint: "hgss:461"
   shiny_palette: "assets/shiny/everdark.json"
   cry: "assets/cries/everdark.json" # sound file
 

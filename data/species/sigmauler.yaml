@@ -123,23 +123,23 @@ design:
   claude_sure:             # how sure Claude is about each field it filled in, 0-100 (docs/DEX_DATA.md#letting-claude-fill-in-a-pokemon)
     body shape: 80
     movement: 80
-    level-up moves: 57
-    "TM/HM moves": 62
-    tutor moves: 52
+    level-up moves: 79
+    "TM/HM moves": 84
+    tutor moves: 74
     body color: 80
-    EV yield: 85
+    EV yield: 55
     catch rate: 60
-    base exp: 85
-    growth rate: 52
+    base exp: 55
+    growth rate: 63
     base friendship: 90
-    gender: 71
-    egg groups: 65
-    egg cycles: 65
+    gender: 76
+    egg groups: 72
+    egg cycles: 55
     height: 65
     weight: 65
-    category: 90
-    description: 90
-    concept: 75
+    category: 60
+    description: 60
+    concept: 60
   body_shape: an upright body on two legs without a tail
   movement: It walks upright on two legs.
   look: "It is a huge golem made of tan stone blocks, each carved like a stone face with a heavy brow amd a thumbs up. It has a big stone head with a glowing yellow eye, broad shoulders, thick arms ending in large stone fists made of many faces, moss patches and orange swirl carvings. It does a thumbs up"
@@ -151,7 +151,7 @@ assets:
   front_anim:            # anim_front.png 64x128, two frames stacked
   back_sprite:           # back.png       64x64, same 16 colors as the front
   icon:                  # icon.png       32x64, two frames stacked
-  footprint: "hgss:76"   # footprint.png  16x16, black and white
+  footprint: "hgss:76"
   shiny_palette: "assets/shiny/sigmauler.json"
   cry: "assets/cries/sigmauler.json" # sound file
 

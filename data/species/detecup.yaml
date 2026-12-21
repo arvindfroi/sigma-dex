@@ -135,13 +135,13 @@ design:
     base exp: 85
     growth rate: 52
     base friendship: 90
-    gender: 68
+    gender: 69
     egg groups: 74
     egg cycles: 65
     height: 45
     weight: 35
-    category: 70
-    description: 70
+    category: 60
+    description: 60
   body_shape: an upright body on two legs with a tail
   movement: It walks upright on two legs.
   look: "It is a chubby tan dog-like creature standing upright, with one long black floppy ear and one upright tan ear, a black patch over one blue eye, a cream belly and a short black-tipped tail. It has pink claws and wears a brown checked deerstalker cap, plaid coat with bone buttons and a red tie, holding a magnifying glass."
@@ -153,7 +153,7 @@ assets:
   front_anim:            # anim_front.png 64x128, two frames stacked
   back_sprite:           # back.png       64x64, same 16 colors as the front
   icon:                  # icon.png       32x64, two frames stacked
-  footprint: "hgss:447"  # footprint.png  16x16, black and white
+  footprint: "hgss:447"
   shiny_palette:         # shiny.pal      the 16 colors of the shiny version
   cry: "assets/cries/detecup.json" # sound file
 

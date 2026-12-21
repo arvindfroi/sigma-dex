@@ -135,15 +135,15 @@ design:
     body color: 80
     catch rate: 60
     base exp: 85
-    growth rate: 53
+    growth rate: 52
     base friendship: 90
-    gender: 72
-    egg groups: 45
+    gender: 71
+    egg groups: 44
     egg cycles: 65
     height: 65
     weight: 65
-    category: 70
-    concept: 75
+    category: 60
+    concept: 60
   body_shape: an upright body on two legs with a tail
   movement: It walks upright on two legs.
   look: "It is a small bat-like creature with shaggy grey-brown fur, a messy mop of hair covering one green eye, and large round ears. It has dark purple bat wings, dark clawed hands and feet, a toothy grin, and a long tail ending in a black microphone-shaped tip."
@@ -155,7 +155,7 @@ assets:
   front_anim:            # anim_front.png 64x128, two frames stacked
   back_sprite:           # back.png       64x64, same 16 colors as the front
   icon:                  # icon.png       32x64, two frames stacked
-  footprint: "hgss:472"  # footprint.png  16x16, black and white
+  footprint: "hgss:472"
   shiny_palette: "assets/shiny/devampry.json"
   cry: "assets/cries/devampry.json" # sound file
 

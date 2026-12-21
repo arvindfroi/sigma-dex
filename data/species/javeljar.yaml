@@ -112,19 +112,20 @@ design:
   claude_fill: true      # true = Claude may fill in what is missing
   # fields Claude filled in (people can change them)
   filled_by_claude: [description, height, weight, body color, catch rate, base exp,
-                     growth rate, base friendship, gender, egg groups, egg cycles]
+                     growth rate, base friendship, gender, egg groups, egg cycles,
+                     footprint]
   claude_sure:             # how sure Claude is about each field it filled in, 0-100 (docs/DEX_DATA.md#letting-claude-fill-in-a-pokemon)
-    gender: 75
+    description: 60
     height: 35
     weight: 35
-    base exp: 85
     body color: 80
     catch rate: 90
-    egg cycles: 90
-    egg groups: 90
-    description: 85
+    base exp: 85
     growth rate: 90
     base friendship: 54
+    gender: 75
+    egg groups: 90
+    egg cycles: 90
   body_shape: a body with two or more pairs of wings
   movement: It walks on four legs. # e.g. It walks on four legs. / It floats in the air.
   look: "white-feathered griffin with a royal blue crest, a long golden beak covering its entire face and four clawed legs. Its four wings have golden and orange tips, with two halves of a sun on its upper wings that can form a sun. A glowing orange chest and a long white tail with a sleek golden dagger."
@@ -136,7 +137,7 @@ assets:
   front_anim:            # anim_front.png 64x128, two frames stacked
   back_sprite:           # back.png       64x64, same 16 colors as the front
   icon:                  # icon.png       32x64, two frames stacked
-  footprint:             # footprint.png  16x16, black and white
+  footprint: "hgss:383"  # footprint.png  16x16, black and white
   shiny_palette:         # shiny.pal      the 16 colors of the shiny version
   cry:                   # sound file
 

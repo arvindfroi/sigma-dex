@@ -111,20 +111,20 @@ design:
     body shape: 80
     look: 80
     movement: 80
-    level-up moves: 67
-    "TM/HM moves": 72
-    tutor moves: 62
-    egg moves: 62
+    level-up moves: 65
+    "TM/HM moves": 70
+    tutor moves: 60
+    egg moves: 60
     body color: 80
-    EV yield: 85
+    EV yield: 55
     catch rate: 60
     base exp: 85
-    growth rate: 53
+    growth rate: 55
     base friendship: 90
     gender: 81
-    egg groups: 60
+    egg groups: 61
     egg cycles: 65
-    concept: 75
+    concept: 60
   body_shape: an upright body on two legs without a tail
   movement: It walks upright on two legs.
   look: "It is a rabbit-like creature made of light blue faceted ice crystal, sitting upright with two tall crystal ears and big white front teeth. It wears a bowl-shaped golden-brown fur cap on its head, has large round paws and a small pink nose."
@@ -136,7 +136,7 @@ assets:
   front_anim:            # anim_front.png 64x128, two frames stacked
   back_sprite:           # back.png       64x64, same 16 colors as the front
   icon:                  # icon.png       32x64, two frames stacked
-  footprint: "hgss:427"  # footprint.png  16x16, black and white
+  footprint: "hgss:427"
   shiny_palette: "assets/shiny/icy-freeze.json"
   cry: "assets/cries/icy-freeze.json" # sound file
 

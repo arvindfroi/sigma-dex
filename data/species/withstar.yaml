@@ -119,18 +119,18 @@ design:
     "TM/HM moves": 59
     tutor moves: 49
     height: 35
-    weight: 35
+    weight: 55
     body color: 90
     catch rate: 90
     base exp: 85
     growth rate: 90
-    base friendship: 58
+    base friendship: 57
     gender: 75
     egg groups: 90
     egg cycles: 90
-    category: 70
-    description: 70
-    concept: 75
+    category: 60
+    description: 60
+    concept: 60
     footprint: 60
   body_shape: several bodies joined together
   movement: It floats in the air. # e.g. It walks on four legs. / It floats in the air.
@@ -143,7 +143,7 @@ assets:
   front_anim:            # anim_front.png 64x128, two frames stacked
   back_sprite:           # back.png       64x64, same 16 colors as the front
   icon:                  # icon.png       32x64, two frames stacked
-  footprint: "hgss:477"  # footprint.png  16x16, black and white
+  footprint: "hgss:477"
   shiny_palette: "assets/shiny/withstar.json"
   cry: "assets/cries/withstar.json" # sound file
 

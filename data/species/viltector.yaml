@@ -112,19 +112,19 @@ design:
                      base friendship, gender, egg groups, egg cycles, category, description,
                      concept, footprint]
   claude_sure:             # how sure Claude is about each field it filled in, 0-100 (docs/DEX_DATA.md#letting-claude-fill-in-a-pokemon)
-    height: 45
-    weight: 35
+    height: 55
+    weight: 55
     body color: 90
     catch rate: 90
     base exp: 85
     growth rate: 90
-    base friendship: 62
+    base friendship: 60
     gender: 75
     egg groups: 90
     egg cycles: 90
-    category: 70
-    description: 70
-    concept: 75
+    category: 60
+    description: 60
+    concept: 60
     footprint: 60
   body_shape: an upright body on two legs without a tail
   movement: It walks on four legs. # e.g. It walks on four legs. / It floats in the air.
@@ -137,7 +137,7 @@ assets:
   front_anim:            # anim_front.png 64x128, two frames stacked
   back_sprite:           # back.png       64x64, same 16 colors as the front
   icon:                  # icon.png       32x64, two frames stacked
-  footprint: "hgss:379"  # footprint.png  16x16, black and white
+  footprint: "hgss:379"
   shiny_palette:         # shiny.pal      the 16 colors of the shiny version
   cry:                   # sound file
 

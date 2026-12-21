@@ -123,9 +123,9 @@ design:
     body shape: 80
     look: 80
     movement: 80
-    level-up moves: 73
-    "TM/HM moves": 78
-    tutor moves: 68
+    level-up moves: 74
+    "TM/HM moves": 79
+    tutor moves: 69
     body color: 65
     EV yield: 85
     catch rate: 60
@@ -137,9 +137,9 @@ design:
     egg cycles: 65
     height: 35
     weight: 35
-    category: 70
-    description: 70
-    concept: 75
+    category: 60
+    description: 60
+    concept: 60
   body_shape: a head and a base # for the sprite studio, e.g. a quadruped body (docs/ART.md#the-sprite-studio)
   movement: It floats in the air. # e.g. It walks on four legs. / It floats in the air.
   look: "It is a plant-like creature with a thin grey stalk on a small webbed base, topped by a round green star-shaped crown filled with a white spider web. A small white cat-like face sits in the web, and big colourful bulbs (red, orange, yellow, green, blue, purple) ring the crown like holiday lights."
@@ -151,7 +151,7 @@ assets:
   front_anim:            # anim_front.png 64x128, two frames stacked
   back_sprite:           # back.png       64x64, same 16 colors as the front
   icon:                  # icon.png       32x64, two frames stacked
-  footprint: "hgss:69"   # footprint.png  16x16, black and white
+  footprint: "hgss:69"
   shiny_palette:         # shiny.pal      the 16 colors of the shiny version
   cry: "assets/cries/twemp.json" # sound file
 

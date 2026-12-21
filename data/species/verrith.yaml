@@ -119,23 +119,23 @@ design:
     body shape: 80
     look: 80
     movement: 80
-    level-up moves: 57
-    "TM/HM moves": 62
-    tutor moves: 52
-    egg moves: 52
+    level-up moves: 66
+    "TM/HM moves": 71
+    tutor moves: 61
+    egg moves: 61
     body color: 90
-    catch rate: 55
+    catch rate: 60
     base exp: 55
-    growth rate: 55
-    base friendship: 55
-    gender: 55
-    egg groups: 55
+    growth rate: 50
+    base friendship: 90
+    gender: 78
+    egg groups: 48
     egg cycles: 55
     height: 65
     weight: 65
-    category: 70
-    description: 70
-    concept: 75
+    category: 60
+    description: 60
+    concept: 60
   body_shape: an upright body on two legs without a tail
   movement: It walks upright on two legs.
   look: "It is a blocky stone golem made of grey and rusty-brown rock plates, with a bell-shaped helmet head with small spikes on top and a glowing teal diamond gem. One arm is a huge pointed blade, the other hand holds teal ghostly flames, and more teal gems glow on its knees and blade, with teal flames showing between its plates."
@@ -147,7 +147,7 @@ assets:
   front_anim:            # anim_front.png 64x128, two frames stacked
   back_sprite:           # back.png       64x64, same 16 colors as the front
   icon:                  # icon.png       32x64, two frames stacked
-  footprint: "hgss:67"   # footprint.png  16x16, black and white
+  footprint: "hgss:67"
   shiny_palette: "assets/shiny/verrith.json"
   cry: "assets/cries/verrith.json" # sound file
 

@@ -129,9 +129,9 @@ design:
     base friendship: 90
     height: 65
     weight: 65
-    category: 70
-    description: 70
-    concept: 75
+    category: 60
+    description: 60
+    concept: 60
   body_shape: a quadruped body # for the sprite studio, e.g. a quadruped body (docs/ART.md#the-sprite-studio)
   movement: It walks on four legs. # e.g. It walks on four legs. / It floats in the air.
   look: "It is a small green long-necked creature with a rounded body covered in overlapping green leaves, four short legs with white claws, and a curved tail ending in a grey blade. It has a smiling face with big brown eyes and a single leaf standing up on its head."
@@ -143,7 +143,7 @@ assets:
   front_anim: "assets/sprites/leafsteel/anim_front.png"
   back_sprite: "assets/sprites/leafsteel/back.png"
   icon: "assets/sprites/leafsteel/icon.png"
-  footprint: "hgss:2"    # footprint.png  16x16, black and white
+  footprint: "hgss:2"
   shiny_palette: "assets/shiny/leafsteel.json"
   cry: "assets/cries/leafsteel.json" # sound file
 

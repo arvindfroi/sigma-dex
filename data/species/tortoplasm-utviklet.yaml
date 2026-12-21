@@ -116,23 +116,23 @@ design:
                      base exp, growth rate, base friendship, gender, egg groups, egg cycles,
                      height, weight, category, description, look, concept]
   claude_sure:             # how sure Claude is about each field it filled in, 0-100 (docs/DEX_DATA.md#letting-claude-fill-in-a-pokemon)
-    look: 80
-    gender: 57
+    level-up moves: 71
+    "TM/HM moves": 76
+    tutor moves: 66
+    body color: 55
+    catch rate: 55
+    base exp: 55
+    growth rate: 54
+    base friendship: 55
+    gender: 64
+    egg groups: 55
+    egg cycles: 65
     height: 65
     weight: 65
-    concept: 75
-    base exp: 85
-    category: 70
-    body color: 35
-    catch rate: 60
-    egg cycles: 65
-    egg groups: 43
-    "TM/HM moves": 62
-    description: 70
-    growth rate: 62
-    tutor moves: 52
-    level-up moves: 57
-    base friendship: 90
+    category: 60
+    description: 60
+    look: 80
+    concept: 60
   body_shape: a body with fins # for the sprite studio, e.g. a quadruped body (docs/ART.md#the-sprite-studio)
   movement: "It floats in the air, swimming with its fins."
   look: "It is a large floating fossil skull of an ancient sea creature in pale bone and rocky brown, with hollow eye holes and long jagged bone spikes hanging below. A translucent light blue ghostly head and neck rise from the back of the skull, and glowing pale blue ghost flippers stick out from its sides."
@@ -144,7 +144,7 @@ assets:
   front_anim:            # anim_front.png 64x128, two frames stacked
   back_sprite:           # back.png       64x64, same 16 colors as the front
   icon:                  # icon.png       32x64, two frames stacked
-  footprint: "hgss:99"   # footprint.png  16x16, black and white
+  footprint: "hgss:99"
   shiny_palette: "assets/shiny/tortoplasm-utviklet.json"
   cry: "assets/cries/tortoplasm-utviklet.json"
 

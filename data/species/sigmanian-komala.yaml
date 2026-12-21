@@ -125,8 +125,8 @@ design:
     egg cycles: 65
     height: 65
     weight: 65
-    category: 90
-    description: 90
+    category: 60
+    description: 60
   body_shape: an upright body on two legs without a tail
   movement: It walks on its legs. # e.g. It walks on four legs. / It floats in the air.
   look: "It is a green koala-like creature with big rounded green ears with orange insides, a large dark grey oval nose, and X-shaped closed eyes. It sits hugging a cream bottle with a red band and white crosses, with dark round paw pads and a small white tail tuft."
@@ -138,7 +138,7 @@ assets:
   front_anim:            # anim_front.png 64x128, two frames stacked
   back_sprite:           # back.png       64x64, same 16 colors as the front
   icon:                  # icon.png       32x64, two frames stacked
-  footprint: "hgss:216"  # footprint.png  16x16, black and white
+  footprint: "hgss:216"
   shiny_palette:         # shiny.pal      the 16 colors of the shiny version
   cry: "assets/cries/sigmanian-komala.json"
 

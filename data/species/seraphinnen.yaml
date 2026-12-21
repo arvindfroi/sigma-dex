@@ -134,21 +134,21 @@ design:
   claude_sure:             # how sure Claude is about each field it filled in, 0-100 (docs/DEX_DATA.md#letting-claude-fill-in-a-pokemon)
     body shape: 80
     movement: 80
-    level-up moves: 60
-    "TM/HM moves": 65
-    tutor moves: 55
+    level-up moves: 66
+    "TM/HM moves": 71
+    tutor moves: 61
     body color: 80
     catch rate: 60
-    base exp: 85
-    growth rate: 59
+    base exp: 55
+    growth rate: 55
     base friendship: 90
-    gender: 77
-    egg groups: 55
+    gender: 74
+    egg groups: 56
     egg cycles: 65
-    height: 45
+    height: 55
     weight: 65
-    description: 70
-    concept: 75
+    description: 60
+    concept: 60
   body_shape: a body with two or more pairs of wings
   movement: It floats in the air. # e.g. It walks on four legs. / It floats in the air.
   look: "It is a floating golden ring with a row of small open eyes set around its rim, and a cream dove-shaped mark in the middle of the ring. Two pairs of white feathered wings, four in all, spread out from its sides, with a soft golden glow around it. It has a fire bird sprit behind it."
@@ -160,7 +160,7 @@ assets:
   front_anim:            # anim_front.png 64x128, two frames stacked
   back_sprite:           # back.png       64x64, same 16 colors as the front
   icon:                  # icon.png       32x64, two frames stacked
-  footprint: "hgss:468"  # footprint.png  16x16, black and white
+  footprint: "hgss:468"
   shiny_palette: "assets/shiny/seraphinnen.json"
   cry: "assets/cries/seraphinnen.json" # sound file
 

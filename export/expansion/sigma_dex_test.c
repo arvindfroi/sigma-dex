@@ -4401,6 +4401,34 @@ SINGLE_BATTLE_TEST("Sigma dex: Fusorax can use its first move in battle")
     }
 }
 
+TEST("Sigma dex: Recyclex has the data from its species file")
+{
+    const struct SpeciesInfo *info = &gSpeciesInfo[SPECIES_RECYCLEX];
+    EXPECT_EQ(info->baseHP, 75);
+    EXPECT_EQ(info->baseAttack, 90);
+    EXPECT_EQ(info->baseDefense, 80);
+    EXPECT_EQ(info->baseSpeed, 70);
+    EXPECT_EQ(info->baseSpAttack, 75);
+    EXPECT_EQ(info->baseSpDefense, 65);
+    EXPECT_EQ(info->types[0], TYPE_GROUND);
+    EXPECT_EQ(info->types[1], TYPE_GROUND);
+    EXPECT_EQ(info->abilities[0], ABILITY_THERMAL_EXCHANGE);
+    EXPECT_EQ(info->levelUpLearnset[0].move, MOVE_DEFENSE_CURL);
+    EXPECT_EQ(GetSpeciesName(SPECIES_RECYCLEX)[0], CHAR_R);
+}
+
+SINGLE_BATTLE_TEST("Sigma dex: Recyclex can use its first move in battle")
+{
+    GIVEN {
+        PLAYER(SPECIES_RECYCLEX) { Moves(MOVE_DEFENSE_CURL); }
+        OPPONENT(SPECIES_WOBBUFFET);
+    } WHEN {
+        TURN { MOVE(player, MOVE_DEFENSE_CURL); }
+    } SCENE {
+        ANIMATION(ANIM_TYPE_MOVE, MOVE_DEFENSE_CURL, player);
+    }
+}
+
 TEST("Sigma dex: Santrock has the data from its species file")
 {
     const struct SpeciesInfo *info = &gSpeciesInfo[SPECIES_SANTROCK];

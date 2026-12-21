@@ -130,20 +130,20 @@ design:
                      catch rate, base exp, growth rate, base friendship, gender, egg groups,
                      egg cycles, category, body shape, movement, footprint]
   claude_sure:             # how sure Claude is about each field it filled in, 0-100 (docs/DEX_DATA.md#letting-claude-fill-in-a-pokemon)
-    level-up moves: 55
-    "TM/HM moves": 60
-    tutor moves: 50
+    level-up moves: 56
+    "TM/HM moves": 61
+    tutor moves: 51
     height: 55
-    weight: 45
+    weight: 55
     body color: 90
     catch rate: 60
     base exp: 85
     growth rate: 62
     base friendship: 90
     gender: 74
-    egg groups: 43
+    egg groups: 55
     egg cycles: 65
-    category: 70
+    category: 60
     body shape: 80
     movement: 80
     footprint: 60
@@ -158,7 +158,7 @@ assets:
   front_anim:            # anim_front.png 64x128, two frames stacked
   back_sprite:           # back.png       64x64, same 16 colors as the front
   icon:                  # icon.png       32x64, two frames stacked
-  footprint: "hgss:8"    # footprint.png  16x16, black and white
+  footprint: "hgss:8"
   shiny_palette: "assets/shiny/ghurtle.json"
   cry: "assets/cries/ghurtle.json" # sound file
 

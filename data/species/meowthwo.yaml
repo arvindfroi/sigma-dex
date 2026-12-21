@@ -10,11 +10,10 @@ types: [Normal]          # 1 or 2 types, e.g. [Grass, Steel]
 
 # --- Pokedex page ---
 category: Costume        # e.g. Seed  (shown in game as "Seed Pokemon"), max 12 characters
-description: |           # the Pokedex entry text: max 4 lines of about 40 characters
-  It is said to be a person in a Meowth
-  costume. It works part time for a gang
-  of crooks, but it is always too sleepy
-  to get anything done.
+description: |           # the Pokedex entry text: max 3 lines of about 40 characters (the game shows 3)
+  Said to be a person in a Meowth suit. It
+  works part time for a gang of crooks,
+  but is always too sleepy to work.
 height_m: 1.6            # e.g. 0.7
 weight_kg: 60            # e.g. 6.9
 body_color: white        # red blue yellow green black brown purple gray white pink
@@ -117,13 +116,13 @@ design:
     EV yield: 85
     catch rate: 60
     base exp: 85
-    growth rate: 59
+    growth rate: 64
     base friendship: 90
-    gender: 63
-    egg groups: 56
+    gender: 66
+    egg groups: 64
     egg cycles: 65
-    category: 70
-    description: 70
+    category: 60
+    description: 60
     look: 80
     body shape: 80
     movement: 80
@@ -139,7 +138,7 @@ assets:
   front_anim:            # anim_front.png 64x128, two frames stacked
   back_sprite:           # back.png       64x64, same 16 colors as the front
   icon:                  # icon.png       32x64, two frames stacked
-  footprint: "hgss:52"   # footprint.png  16x16, black and white
+  footprint: "hgss:52"
   shiny_palette: "assets/shiny/meowthwo.json"
   cry: "assets/cries/meowthwo.json" # sound file
 

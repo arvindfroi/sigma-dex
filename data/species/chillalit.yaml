@@ -126,12 +126,12 @@ design:
     body color: 80
     catch rate: 60
     base exp: 85
-    growth rate: 56
+    growth rate: 54
     base friendship: 90
-    gender: 59
+    gender: 60
     egg groups: 46
     egg cycles: 65
-    concept: 75
+    concept: 60
   body_shape: an upright body on two legs without a tail
   movement: It walks upright on two legs.
   look: "It is a chubby penguin with a black and white body, orange beak and feet, and dark sunglasses. A tall crest of orange and yellow flames burns on top of its head, and it stands on a surfboard made of blue water."
@@ -143,7 +143,7 @@ assets:
   front_anim:            # anim_front.png 64x128, two frames stacked
   back_sprite:           # back.png       64x64, same 16 colors as the front
   icon:                  # icon.png       32x64, two frames stacked
-  footprint: "hgss:394"  # footprint.png  16x16, black and white
+  footprint: "hgss:394"
   shiny_palette: "assets/shiny/chillalit.json"
   cry: "assets/cries/chillalit.json" # sound file
 

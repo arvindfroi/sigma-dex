@@ -115,25 +115,25 @@ design:
                      height, weight, category, description, look, body shape, movement,
                      concept]
   claude_sure:             # how sure Claude is about each field it filled in, 0-100 (docs/DEX_DATA.md#letting-claude-fill-in-a-pokemon)
-    look: 80
-    gender: 65
+    level-up moves: 58
+    "TM/HM moves": 63
+    tutor moves: 53
+    body color: 55
+    catch rate: 60
+    base exp: 85
+    growth rate: 56
+    base friendship: 90
+    gender: 71
+    egg groups: 49
+    egg cycles: 65
     height: 65
     weight: 65
-    concept: 75
-    base exp: 85
-    category: 70
-    movement: 80
-    body color: 35
+    category: 60
+    description: 60
+    look: 80
     body shape: 80
-    catch rate: 55
-    egg cycles: 65
-    egg groups: 49
-    "TM/HM moves": 64
-    description: 70
-    growth rate: 60
-    tutor moves: 54
-    level-up moves: 59
-    base friendship: 90
+    movement: 80
+    concept: 60
   body_shape: an upright body on two legs without a tail
   movement: It walks upright on two legs.
   look: "It is a thin, bony grey-green golem with a cracked skull head with glowing purple eyes and a gas mask with purple filters over its mouth. Its body is made of crumbling grey lead plates over cream-coloured bones, with long thin bony arms and legs and clawed fingers."
@@ -145,7 +145,7 @@ assets:
   front_anim:            # anim_front.png 64x128, two frames stacked
   back_sprite:           # back.png       64x64, same 16 colors as the front
   icon:                  # icon.png       32x64, two frames stacked
-  footprint: "hgss:305"  # footprint.png  16x16, black and white
+  footprint: "hgss:305"
   shiny_palette: "assets/shiny/leadling-utvikling.json"
   cry: "assets/cries/leadling-utvikling.json"
 

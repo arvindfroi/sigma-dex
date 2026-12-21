@@ -131,13 +131,13 @@ design:
     growth rate: 48
     base friendship: 90
     gender: 71
-    egg groups: 50
+    egg groups: 59
     egg cycles: 65
     height: 35
     weight: 55
-    category: 70
-    description: 70
-    concept: 75
+    category: 60
+    description: 60
+    concept: 60
   body_shape: an upright body on two legs without a tail
   movement: It walks upright on two legs.
   look: "It is a round, blue, egg-shaped creature with a brown mop of hair, a brown moustache and pink spiral eyes on a small face. It has thin blue arms, jointed blue legs with small feet, a gold shoulder pad on each side, and a red circle with gold and purple stripes across its belly."
@@ -149,7 +149,7 @@ assets:
   front_anim:            # anim_front.png 64x128, two frames stacked
   back_sprite:           # back.png       64x64, same 16 colors as the front
   icon:                  # icon.png       32x64, two frames stacked
-  footprint: "hgss:122"  # footprint.png  16x16, black and white
+  footprint: "hgss:122"
   shiny_palette: "assets/shiny/beatld.json"
   cry: "assets/cries/beatld.json" # sound file
 

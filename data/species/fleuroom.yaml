@@ -126,9 +126,9 @@ design:
     egg groups: 65
     egg cycles: 65
     weight: 35
-    category: 90
-    description: 90
-    concept: 75
+    category: 60
+    description: 60
+    concept: 60
   body_shape: an upright body on two legs without a tail
   movement: It walks upright on two legs.
   look: "It is a small pale yellow rounded body with two stubby legs and small arms, big black oval eyes and a small round mouth. A big orange mushroom cap with cream spots and dark pores covers its head, decorated with pink flowers and green vines."
@@ -140,7 +140,7 @@ assets:
   front_anim:            # anim_front.png 64x128, two frames stacked
   back_sprite:           # back.png       64x64, same 16 colors as the front
   icon:                  # icon.png       32x64, two frames stacked
-  footprint: "hgss:285"  # footprint.png  16x16, black and white
+  footprint: "hgss:285"
   shiny_palette: "assets/shiny/fleuroom.json"
   cry: "assets/cries/fleuroom.json" # sound file
 

@@ -116,18 +116,17 @@ design:
                      base exp, growth rate, base friendship, egg cycles, gender, egg groups,
                      evolutions, footprint]
   claude_sure:             # how sure Claude is about each field it filled in, 0-100 (docs/DEX_DATA.md#letting-claude-fill-in-a-pokemon)
-    base exp: 55
-    egg moves: 56
-    footprint: 60
-    catch rate: 90
-    egg cycles: 90
-    egg groups: 85
-    evolutions: 70
-    "TM/HM moves": 66
-    growth rate: 90
-    tutor moves: 56
     level-up moves: 61
+    "TM/HM moves": 66
+    tutor moves: 56
+    egg moves: 56
+    catch rate: 90
+    base exp: 55
+    growth rate: 90
     base friendship: 55
+    egg cycles: 90
+    evolutions: 70
+    footprint: 60
   body_shape: a head and legs # for the sprite studio, e.g. a quadruped body (docs/ART.md#the-sprite-studio)
   movement: It walks on four legs. # e.g. It walks on four legs. / It floats in the air.
   look: "Santrock is a small, sand-colored lion cub with bright eyes and a spiky red-orange mane. A single rounded rock covers each shoulder, and its long, slender tail ends in a lively flame. It has large paws and small, pointed fangs."
@@ -139,7 +138,7 @@ assets:
   front_anim:            # anim_front.png 64x128, two frames stacked
   back_sprite:           # back.png       64x64, same 16 colors as the front
   icon:                  # icon.png       32x64, two frames stacked
-  footprint: "hgss:309"  # footprint.png  16x16, black and white
+  footprint: "hgss:309"
   shiny_palette:         # shiny.pal      the 16 colors of the shiny version
   cry: "assets/cries/santrock.json" # sound file
 

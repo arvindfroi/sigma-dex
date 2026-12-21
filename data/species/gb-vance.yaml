@@ -10,7 +10,7 @@ types: [Electric]        # 1 or 2 types, e.g. [Grass, Steel]
 
 # --- Pokedex page ---
 category: Handheld       # e.g. Seed  (shown in game as "Seed Pokemon"), max 12 characters
-description: |           # the Pokedex entry text: max 4 lines of about 40 characters
+description: |           # the Pokedex entry text: max 3 lines of about 40 characters (the game shows 3)
   It lived inside an old game console. It
   loves playing games and gets very sad
   when its batteries start to run low.
@@ -128,10 +128,10 @@ design:
     gender: 74
     egg groups: 50
     egg cycles: 65
-    category: 70
-    description: 70
+    category: 60
+    description: 60
     look: 80
-    concept: 75
+    concept: 60
     footprint: 60
   body_shape: a head and legs # for the sprite studio, e.g. a quadruped body (docs/ART.md#the-sprite-studio)
   movement: It walks upright on two legs.
@@ -144,7 +144,7 @@ assets:
   front_anim:            # anim_front.png 64x128, two frames stacked
   back_sprite:           # back.png       64x64, same 16 colors as the front
   icon:                  # icon.png       32x64, two frames stacked
-  footprint: "hgss:137"  # footprint.png  16x16, black and white
+  footprint: "hgss:137"
   shiny_palette:         # shiny.pal      the 16 colors of the shiny version
   cry:                   # sound file
 

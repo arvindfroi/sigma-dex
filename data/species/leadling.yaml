@@ -110,24 +110,24 @@ design:
                      base friendship, gender, egg groups, egg cycles, category, description,
                      concept]
   claude_sure:             # how sure Claude is about each field it filled in, 0-100 (docs/DEX_DATA.md#letting-claude-fill-in-a-pokemon)
-    look: 80
-    gender: 65
-    concept: 75
-    base exp: 85
-    category: 90
-    movement: 80
-    egg moves: 51
-    body color: 80
     body shape: 80
+    look: 80
+    movement: 80
+    level-up moves: 70
+    "TM/HM moves": 75
+    tutor moves: 65
+    egg moves: 65
+    body color: 80
     catch rate: 60
-    egg cycles: 65
+    base exp: 85
+    growth rate: 56
+    base friendship: 55
+    gender: 71
     egg groups: 49
-    "TM/HM moves": 61
-    description: 90
-    growth rate: 60
-    tutor moves: 51
-    level-up moves: 56
-    base friendship: 90
+    egg cycles: 65
+    category: 60
+    description: 60
+    concept: 60
   body_shape: a head and legs # for the sprite studio, e.g. a quadruped body (docs/ART.md#the-sprite-studio)
   movement: It walks on its legs. # e.g. It walks on four legs. / It floats in the air.
   look: "It is a small round golem made of lumpy dark grey boulders, with a cream-white skull-shaped mask on its front that has two glowing purple teardrop eyes and a jagged mouth. It has round boulder feet and small rock chunks scattered around it."
@@ -139,7 +139,7 @@ assets:
   front_anim:            # anim_front.png 64x128, two frames stacked
   back_sprite:           # back.png       64x64, same 16 colors as the front
   icon:                  # icon.png       32x64, two frames stacked
-  footprint: "hgss:304"  # footprint.png  16x16, black and white
+  footprint: "hgss:304"
   shiny_palette: "assets/shiny/leadling.json"
   cry: "assets/cries/leadling.json" # sound file
 

@@ -101,7 +101,7 @@ encounters: []           # e.g. [{location: Route 1, method: grass, levels: 2-4,
 
 # --- Design ---
 design:
-  concept:               # what is it? one or two sentences
+  concept: "A round bullfinch with a red chest, the songbird of cold winter mornings."
   name_origin:
   notes:
   wishes:                # for Claude: how it should play, move ideas
@@ -109,24 +109,26 @@ design:
   # fields Claude filled in (people can change them)
   filled_by_claude: [category, description, height, weight, body color, catch rate,
                      base exp, growth rate, base friendship, gender, egg groups, egg cycles,
-                     level-up moves, "TM/HM moves", tutor moves, egg moves]
+                     level-up moves, "TM/HM moves", tutor moves, egg moves, concept,
+                     footprint]
   claude_sure:             # how sure Claude is about each field it filled in, 0-100 (docs/DEX_DATA.md#letting-claude-fill-in-a-pokemon)
-    gender: 75
-    height: 70
-    weight: 65
-    base exp: 85
-    category: 75
-    egg moves: 54
-    body color: 90
+    category: 60
+    description: 60
+    height: 55
+    weight: 55
+    body color: 55
     catch rate: 60
-    egg cycles: 65
-    egg groups: 59
-    "TM/HM moves": 64
-    description: 75
+    base exp: 85
     growth rate: 56
-    tutor moves: 54
-    level-up moves: 59
     base friendship: 90
+    gender: 75
+    egg groups: 59
+    egg cycles: 65
+    level-up moves: 59
+    "TM/HM moves": 64
+    tutor moves: 54
+    egg moves: 54
+    concept: 70
   body_shape:            # for the sprite studio, e.g. a quadruped body (docs/ART.md#the-sprite-studio)
   movement: Spreads wings # e.g. It walks on four legs. / It floats in the air.
   look: Opens beak and spreads wings # what it looks like, a few plain sentences: It is a ...
@@ -138,7 +140,7 @@ assets:
   front_anim:            # anim_front.png 64x128, two frames stacked
   back_sprite:           # back.png       64x64, same 16 colors as the front
   icon:                  # icon.png       32x64, two frames stacked
-  footprint:             # footprint.png  16x16, black and white
+  footprint: "hgss:21"   # footprint.png  16x16, black and white
   shiny_palette: "assets/shiny/dumpap.json"
   cry: "assets/cries/dumpap.json" # sound file
 

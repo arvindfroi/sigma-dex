@@ -128,23 +128,23 @@ design:
                      base exp, growth rate, base friendship, gender, egg groups, egg cycles,
                      height, weight, category, description, look, concept]
   claude_sure:             # how sure Claude is about each field it filled in, 0-100 (docs/DEX_DATA.md#letting-claude-fill-in-a-pokemon)
-    level-up moves: 59
-    "TM/HM moves": 64
-    tutor moves: 54
-    body color: 35
-    catch rate: 60
+    level-up moves: 69
+    "TM/HM moves": 74
+    tutor moves: 64
+    body color: 55
+    catch rate: 55
     base exp: 85
-    growth rate: 63
+    growth rate: 66
     base friendship: 90
-    gender: 62
-    egg groups: 54
+    gender: 66
+    egg groups: 66
     egg cycles: 65
     height: 45
-    weight: 35
-    category: 70
-    description: 70
+    weight: 55
+    category: 60
+    description: 60
     look: 80
-    concept: 75
+    concept: 60
   body_shape: an upright body on two legs without a tail
   movement: It floats in the air. # e.g. It walks on four legs. / It floats in the air.
   look: "It is a tall, slender pale lilac-white figure shaped like a tall silver cone hat on top of another silver foil cone that forms its robe. It holds its hands together in prayer in front of its chest and stands on one thin white leg, with purple psychic rings swirling around it."
@@ -156,7 +156,7 @@ assets:
   front_anim:            # anim_front.png 64x128, two frames stacked
   back_sprite:           # back.png       64x64, same 16 colors as the front
   icon:                  # icon.png       32x64, two frames stacked
-  footprint: "hgss:308"  # footprint.png  16x16, black and white
+  footprint: "hgss:308"
   shiny_palette: "assets/shiny/alminimonk-utvikling.json"
   cry:                   # sound file
 

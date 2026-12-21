@@ -122,20 +122,20 @@ design:
     body shape: 80
     look: 80
     movement: 80
-    level-up moves: 67
-    "TM/HM moves": 72
-    tutor moves: 62
-    egg moves: 62
+    level-up moves: 57
+    "TM/HM moves": 62
+    tutor moves: 52
+    egg moves: 52
     body color: 80
-    catch rate: 60
-    base exp: 85
-    growth rate: 58
+    catch rate: 55
+    base exp: 55
+    growth rate: 47
     base friendship: 90
-    gender: 78
-    egg groups: 40
+    gender: 75
+    egg groups: 55
     egg cycles: 65
-    description: 90
-    concept: 75
+    description: 60
+    concept: 60
   body_shape: an upright body on two legs with a tail
   movement: It walks upright on two legs.
   look: "It is a pale blue-white ice creature with a spiky crown-shaped head, a diamond gem on its forehead and a wide mouth full of sharp teeth. It has a big rectangular block torso with blue diamond crystals, two long arms with dark-blue bands ending in crab-like ice claws, large ice spikes on its shoulders, thick legs with dark-blue knees and sharp claws, and a thin blue tail with an arrow tip."
@@ -147,7 +147,7 @@ assets:
   front_anim:            # anim_front.png 64x128, two frames stacked
   back_sprite:           # back.png       64x64, same 16 colors as the front
   icon:                  # icon.png       32x64, two frames stacked
-  footprint: "hgss:460"  # footprint.png  16x16, black and white
+  footprint: "hgss:460"
   shiny_palette: "assets/shiny/cryoblade.json"
   cry: "assets/cries/cryoblade.json" # sound file
 

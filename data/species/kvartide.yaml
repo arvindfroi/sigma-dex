@@ -104,7 +104,7 @@ design:
   notes:
   wishes:                # for Claude: how it should play, move ideas
   claude_fill: false     # true = Claude may fill in what is missing
-  filled_by_claude: []   # fields Claude filled in (people can change them)
+  filled_by_claude: [footprint] # fields Claude filled in (people can change them)
   body_shape: a body with fins # for the sprite studio, e.g. a quadruped body (docs/ART.md#the-sprite-studio)
   movement: "It floats in the air, swimming with its fins."
   look: "A broad, muscular manta ray with a black upper body, grey underside and glowing cyan edges. Large cyan eyes sit beneath swept-back, hornlike fins. Its curved jaws frame a dark-purple mouth containing small, jointed crustacean limbs. Three spikes line each outer wing, while two steering fins sit beneath its body. Its curved, cyan-edged tail ends in two translucent, leaf-shaped flukes."
@@ -116,7 +116,7 @@ assets:
   front_anim:            # anim_front.png 64x128, two frames stacked
   back_sprite:           # back.png       64x64, same 16 colors as the front
   icon:                  # icon.png       32x64, two frames stacked
-  footprint:             # footprint.png  16x16, black and white
+  footprint: "hgss:226"  # footprint.png  16x16, black and white
   shiny_palette: "assets/shiny/kvartide.json"
   cry:                   # sound file
 

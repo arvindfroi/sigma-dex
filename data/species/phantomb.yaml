@@ -118,16 +118,16 @@ design:
     body color: 80
     catch rate: 60
     base exp: 85
-    growth rate: 53
+    growth rate: 52
     base friendship: 90
     gender: 77
     egg groups: 45
     egg cycles: 65
     height: 35
     weight: 35
-    category: 70
-    description: 70
-    concept: 75
+    category: 60
+    description: 60
+    concept: 60
   body_shape: a serpentine body # for the sprite studio, e.g. a quadruped body (docs/ART.md#the-sprite-studio)
   movement: It floats in the air. # e.g. It walks on four legs. / It floats in the air.
   look: "It is a ghost with a white hood with black and white stripes and a long wavy striped tail that tapers to a point. Under the hood is an orange oval face with three black eyes with small red glowing pupils, a red triangle mark and a wide jagged mouth."
@@ -139,7 +139,7 @@ assets:
   front_anim:            # anim_front.png 64x128, two frames stacked
   back_sprite:           # back.png       64x64, same 16 colors as the front
   icon:                  # icon.png       32x64, two frames stacked
-  footprint: "hgss:353"  # footprint.png  16x16, black and white
+  footprint: "hgss:353"
   shiny_palette: "assets/shiny/phantomb.json"
   cry: "assets/cries/phantomb.json" # sound file
 

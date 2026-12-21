@@ -734,6 +734,11 @@ static const u16 sIburEggMoveLearnset[] = {
     MOVE_UNAVAILABLE,
 };
 
+static const u16 sRecyclexEggMoveLearnset[] = {
+    MOVE_CURSE,
+    MOVE_UNAVAILABLE,
+};
+
 static const u16 sGoatjoEggMoveLearnset[] = {
     MOVE_EXTRASENSORY,
     MOVE_STORED_POWER,

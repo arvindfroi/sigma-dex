@@ -119,23 +119,23 @@ design:
                      base friendship, gender, egg groups, egg cycles, level-up moves,
                      "TM/HM moves", tutor moves, category, description, look, concept]
   claude_sure:             # how sure Claude is about each field it filled in, 0-100 (docs/DEX_DATA.md#letting-claude-fill-in-a-pokemon)
-    height: 45
-    weight: 35
+    height: 55
+    weight: 55
     body color: 90
     catch rate: 55
     base exp: 85
-    growth rate: 54
+    growth rate: 62
     base friendship: 90
-    gender: 79
-    egg groups: 58
+    gender: 80
+    egg groups: 56
     egg cycles: 65
     level-up moves: 55
     "TM/HM moves": 60
     tutor moves: 50
-    category: 70
-    description: 70
+    category: 60
+    description: 60
     look: 80
-    concept: 75
+    concept: 60
   body_shape: a body with one pair of wings
   movement: "It flies, flapping its wings."
   look: "It is a dark purple bat with huge clawed wings, big yellow eyes and a wide mouth full of fangs that takes up most of its face. It has a fluffy purple chest with a white spot, two clawed legs and a long thin tail."

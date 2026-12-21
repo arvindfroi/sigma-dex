@@ -120,16 +120,16 @@ design:
     body color: 80
     catch rate: 60
     base exp: 85
-    growth rate: 57
+    growth rate: 56
     base friendship: 90
     gender: 74
     egg groups: 61
     egg cycles: 65
     height: 45
     weight: 35
-    category: 70
-    description: 70
-    concept: 75
+    category: 60
+    description: 60
+    concept: 60
   body_shape: an insect body with a hard shell
   movement: It crawls along the ground on its many legs.
   look: "It is a small green scorpion-like bug with a rounded green shell, a yellow diamond mark on its head, a yellow eye, two dark brown front pincers and several thin dark brown legs. It has a few clear insect wings on its back and a long curved green tail with a yellow diamond and a dark brown stinger."
@@ -141,7 +141,7 @@ assets:
   front_anim:            # anim_front.png 64x128, two frames stacked
   back_sprite:           # back.png       64x64, same 16 colors as the front
   icon:                  # icon.png       32x64, two frames stacked
-  footprint: "hgss:451"  # footprint.png  16x16, black and white
+  footprint: "hgss:451"
   shiny_palette:         # shiny.pal      the 16 colors of the shiny version
   cry: "assets/cries/dreadipede.json" # sound file
 

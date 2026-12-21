@@ -117,23 +117,23 @@ design:
     body shape: 80
     look: 80
     movement: 80
-    height: 45
+    height: 55
     weight: 55
     body color: 90
     catch rate: 60
     base exp: 85
-    growth rate: 50
-    base friendship: 90
-    gender: 65
-    egg groups: 48
-    egg cycles: 65
-    level-up moves: 59
-    "TM/HM moves": 64
-    tutor moves: 54
-    egg moves: 54
-    category: 70
-    description: 70
-    concept: 75
+    growth rate: 65
+    base friendship: 55
+    gender: 73
+    egg groups: 55
+    egg cycles: 55
+    level-up moves: 70
+    "TM/HM moves": 75
+    tutor moves: 65
+    egg moves: 65
+    category: 60
+    description: 60
+    concept: 60
   body_shape: an upright body on two legs with a tail
   movement: It walks upright on two legs.
   look: "It is a plump orange dragon-like creature with two large curved horns, a wide toothy grin, orange eyes and a big round cream belly. It wears an iron chain around its neck and has two short arms with cream claws, two clawed feet and a short curled tail with red scale patches."
@@ -145,7 +145,7 @@ assets:
   front_anim:            # anim_front.png 64x128, two frames stacked
   back_sprite:           # back.png       64x64, same 16 colors as the front
   icon:                  # icon.png       32x64, two frames stacked
-  footprint: "hgss:408"  # footprint.png  16x16, black and white
+  footprint: "hgss:408"
   shiny_palette: "assets/shiny/jawie.json"
   cry: "assets/cries/jawie.json" # sound file
 

@@ -122,26 +122,26 @@ design:
                      egg groups, egg cycles, category, description, look, body shape,
                      movement, concept]
   claude_sure:             # how sure Claude is about each field it filled in, 0-100 (docs/DEX_DATA.md#letting-claude-fill-in-a-pokemon)
-    level-up moves: 57
-    "TM/HM moves": 62
-    tutor moves: 52
-    height: 45
-    weight: 35
+    level-up moves: 56
+    "TM/HM moves": 61
+    tutor moves: 51
+    height: 55
+    weight: 55
     body color: 90
     EV yield: 85
     catch rate: 60
     base exp: 85
-    growth rate: 54
+    growth rate: 53
     base friendship: 90
-    gender: 70
-    egg groups: 45
+    gender: 77
+    egg groups: 55
     egg cycles: 65
-    category: 70
-    description: 70
+    category: 60
+    description: 60
     look: 80
     body shape: 80
     movement: 80
-    concept: 75
+    concept: 60
   body_shape: an upright body on two legs without a tail
   movement: It walks upright on two legs.
   look: "It is a tall, graceful humanoid with a pale green body, green leaf hair over one eye and a crown of pink lotus petals. It has a pink gem on its chest, thin arms wrapped in vines, and a long flowing gown of white and pink petals with green leaves."

@@ -116,15 +116,15 @@ design:
     body color: 80
     catch rate: 60
     base exp: 85
-    growth rate: 53
+    growth rate: 52
     base friendship: 90
-    gender: 72
-    egg groups: 45
+    gender: 71
+    egg groups: 44
     egg cycles: 65
     height: 65
     weight: 65
-    category: 70
-    concept: 75
+    category: 60
+    concept: 60
   body_shape: an upright body on two legs with a tail
   movement: It walks on its legs. # e.g. It walks on four legs. / It floats in the air.
   look: "It is a round, fuzzy purple-grey creature with a messy grey-brown mop of hair, big pointed ears and a wide toothy grin with black eyes. It has small dark bat wings on its sides, clawed hands and feet, and a thin tail ending in a black microphone."
@@ -136,7 +136,7 @@ assets:
   front_anim:            # anim_front.png 64x128, two frames stacked
   back_sprite:           # back.png       64x64, same 16 colors as the front
   icon:                  # icon.png       32x64, two frames stacked
-  footprint: "hgss:207"  # footprint.png  16x16, black and white
+  footprint: "hgss:207"
   shiny_palette:         # shiny.pal      the 16 colors of the shiny version
   cry: "assets/cries/chebbi.json" # sound file
 

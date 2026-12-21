@@ -116,17 +116,25 @@ design:
                      catch rate, base exp, growth rate, base friendship, gender, egg groups,
                      egg cycles, EV yield]
   claude_sure:             # how sure Claude is about each field it filled in, 0-100 (docs/DEX_DATA.md#letting-claude-fill-in-a-pokemon)
-    look: 80
     category: 60
-    movement: 80
-    footprint: 60
-    base stats: 60
-    body color: 55
-    body shape: 80
-    "TM/HM moves": 62
     description: 60
-    tutor moves: 52
-    level-up moves: 57
+    look: 80
+    body shape: 80
+    movement: 80
+    body color: 55
+    footprint: 60
+    level-up moves: 59
+    "TM/HM moves": 64
+    tutor moves: 54
+    base stats: 60
+    catch rate: 60
+    base exp: 85
+    growth rate: 47
+    base friendship: 90
+    gender: 66
+    egg groups: 42
+    egg cycles: 65
+    EV yield: 85
   body_shape: a body with one pair of wings
   movement: It floats in the air. # e.g. It walks on four legs. / It floats in the air.
   look: "It is a huge, slender dragon with a black body and long golden spikes and horns on its head, shoulders and limbs. It has two giant lavender wings with golden frames, a glowing red star-shaped core on its chest, red eyes and a long tail of black, red and golden spikes."
@@ -138,7 +146,7 @@ assets:
   front_anim:            # anim_front.png 64x128, two frames stacked
   back_sprite:           # back.png       64x64, same 16 colors as the front
   icon:                  # icon.png       32x64, two frames stacked
-  footprint: "hgss:487"  # footprint.png  16x16, black and white
+  footprint: "hgss:487"
   shiny_palette: "assets/shiny/voraxia.json"
   cry: "assets/cries/voraxia.json" # sound file
 

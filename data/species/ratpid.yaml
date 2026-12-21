@@ -114,9 +114,9 @@ design:
                      catch rate, base exp, growth rate, base friendship, gender, egg groups,
                      egg cycles, category, description, footprint, concept]
   claude_sure:             # how sure Claude is about each field it filled in, 0-100 (docs/DEX_DATA.md#letting-claude-fill-in-a-pokemon)
-    level-up moves: 71
-    "TM/HM moves": 76
-    tutor moves: 66
+    level-up moves: 70
+    "TM/HM moves": 75
+    tutor moves: 65
     height: 55
     weight: 55
     body color: 90
@@ -127,10 +127,10 @@ design:
     gender: 79
     egg groups: 80
     egg cycles: 65
-    category: 70
-    description: 70
+    category: 60
+    description: 60
     footprint: 60
-    concept: 75
+    concept: 60
   body_shape: a quadruped body # for the sprite studio, e.g. a quadruped body (docs/ART.md#the-sprite-studio)
   movement: It walks on four legs. # e.g. It walks on four legs. / It floats in the air.
   look: A rat with flag on tail # what it looks like, a few plain sentences: It is a ...
@@ -142,7 +142,7 @@ assets:
   front_anim:            # anim_front.png 64x128, two frames stacked
   back_sprite:           # back.png       64x64, same 16 colors as the front
   icon:                  # icon.png       32x64, two frames stacked
-  footprint: "hgss:20"   # footprint.png  16x16, black and white
+  footprint: "hgss:20"
   shiny_palette:         # shiny.pal      the 16 colors of the shiny version
   cry:                   # sound file
 

@@ -112,7 +112,7 @@ design:
   wishes: bulky special attacker. # for Claude: how it should play, move ideas
   claude_fill: true      # true = Claude may fill in what is missing
   # fields Claude filled in (people can change them)
-  filled_by_claude: [level-up moves, "TM/HM moves", tutor moves]
+  filled_by_claude: [level-up moves, "TM/HM moves", tutor moves, footprint]
   claude_sure:             # how sure Claude is about each field it filled in, 0-100 (docs/DEX_DATA.md#letting-claude-fill-in-a-pokemon)
     "TM/HM moves": 76
     tutor moves: 66
@@ -128,7 +128,7 @@ assets:
   front_anim:            # anim_front.png 64x128, two frames stacked
   back_sprite:           # back.png       64x64, same 16 colors as the front
   icon:                  # icon.png       32x64, two frames stacked
-  footprint:             # footprint.png  16x16, black and white
+  footprint: "hgss:95"   # footprint.png  16x16, black and white
   shiny_palette: "assets/shiny/primal-gem.json"
   cry: "assets/cries/primal-gem.json" # sound file
 

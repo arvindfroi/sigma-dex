@@ -122,13 +122,13 @@ design:
     growth rate: 90
     base friendship: 90
     gender: 90
-    egg groups: 47
+    egg groups: 46
     egg cycles: 90
     height: 65
     weight: 65
-    category: 70
-    description: 70
-    concept: 75
+    category: 60
+    description: 60
+    concept: 60
   body_shape: a quadruped body # for the sprite studio, e.g. a quadruped body (docs/ART.md#the-sprite-studio)
   movement: It walks on four legs. # e.g. It walks on four legs. / It floats in the air.
   look: "It is a small platypus-like creature with deep blue feathers, a small tuft on its head, a big yellow duck bill, and a white round belly. It has short legs with black webbed claws and a flat black beaver-like tail with a grid pattern."
@@ -140,7 +140,7 @@ assets:
   front_anim: "assets/sprites/waffy/anim_front.png"
   back_sprite: "assets/sprites/waffy/back.png"
   icon: "assets/sprites/waffy/icon.png" # icon.png       32x64, two frames stacked
-  footprint: "hgss:258"  # footprint.png  16x16, black and white
+  footprint: "hgss:258"
   shiny_palette: "assets/shiny/waffy.json"
   cry: "assets/cries/waffy.json" # sound file
 

@@ -141,7 +141,7 @@ design:
     base friendship: 90
     egg groups: 46
     egg cycles: 65
-    concept: 75
+    concept: 60
   body_shape: tentacles or many legs # for the sprite studio, e.g. a quadruped body (docs/ART.md#the-sprite-studio)
   movement: It slithers along the ground.
   look: "It is a slimy, translucent creature of glossy green goo with swirling rainbow pastel patches. It has a hooded head with long floppy lobes, a green face with pink eyes, two long tentacle-like arms with purple round spots, and a body that melts into a puddle at the base, dripping drops. sexy and curvy"
@@ -153,7 +153,7 @@ assets:
   front_anim:            # anim_front.png 64x128, two frames stacked
   back_sprite:           # back.png       64x64, same 16 colors as the front
   icon:                  # icon.png       32x64, two frames stacked
-  footprint: "hgss:423"  # footprint.png  16x16, black and white
+  footprint: "hgss:423"
   shiny_palette: "assets/shiny/toxiren.json"
   cry: "assets/cries/toxiren.json" # sound file
 

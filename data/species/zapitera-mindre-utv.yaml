@@ -121,12 +121,12 @@ design:
     base exp: 85
     growth rate: 68
     base friendship: 90
-    gender: 57
-    egg groups: 49
+    gender: 59
+    egg groups: 48
     egg cycles: 65
-    category: 90
-    description: 90
-    concept: 75
+    category: 60
+    description: 60
+    concept: 60
   body_shape: an upright body on two legs with a tail
   movement: It walks upright on two legs.
   look: "It is a small dark grey bird with a blue and yellow feather crest, a white-grey VR headset over its eyes with a yellow lightning bolt, yellow earpieces, and an orange beak. It has a yellow zigzag mark on its chest, two small silver-white wings, a short blue and yellow tail, and two thin legs with yellow claws."
@@ -138,7 +138,7 @@ assets:
   front_anim:            # anim_front.png 64x128, two frames stacked
   back_sprite:           # back.png       64x64, same 16 colors as the front
   icon:                  # icon.png       32x64, two frames stacked
-  footprint: "hgss:276"  # footprint.png  16x16, black and white
+  footprint: "hgss:276"
   shiny_palette:         # shiny.pal      the 16 colors of the shiny version
   cry: "assets/cries/zapitera-mindre-utv.json"
 

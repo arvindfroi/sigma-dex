@@ -128,15 +128,15 @@ design:
   filled_by_claude: [category, description, body color, footprint, height, weight,
                      level-up moves, "TM/HM moves", tutor moves]
   claude_sure:             # how sure Claude is about each field it filled in, 0-100 (docs/DEX_DATA.md#letting-claude-fill-in-a-pokemon)
+    category: 60
+    description: 60
+    body color: 55
+    footprint: 60
     height: 65
     weight: 65
-    category: 60
-    footprint: 60
-    body color: 55
-    "TM/HM moves": 68
-    description: 60
-    tutor moves: 58
-    level-up moves: 63
+    level-up moves: 62
+    "TM/HM moves": 67
+    tutor moves: 57
   body_shape: a body with one pair of wings
   movement: "It flies, flapping its wings."
   look: A muscely Snowman with a hat and a blue scarf standing on top of an eagle made of pure electricity. Make sure that the head of the snowman turns the same way as the head of the eagle
@@ -148,7 +148,7 @@ assets:
   front_anim:            # anim_front.png 64x128, two frames stacked
   back_sprite:           # back.png       64x64, same 16 colors as the front
   icon:                  # icon.png       32x64, two frames stacked
-  footprint: "hgss:145"  # footprint.png  16x16, black and white
+  footprint: "hgss:145"
   shiny_palette:         # shiny.pal      the 16 colors of the shiny version
   cry:                   # sound file
 

@@ -143,13 +143,13 @@ design:
     growth rate: 90
     base friendship: 90
     gender: 90
-    egg groups: 47
+    egg groups: 46
     egg cycles: 90
     height: 65
     weight: 65
-    category: 70
-    description: 70
-    concept: 75
+    category: 60
+    description: 60
+    concept: 60
   body_shape: an upright body on two legs with a tail
   movement: It walks upright on two legs.
   look: "It is a platypus-like creature with deep blue fur, a black chest stripe and a wide grey duck bill. It has black spiky crest feathers, a yellow eye, black clenched fists, black clawed feet with purple spurs on the heels and a flat black cross-hatched beaver tail."
@@ -161,7 +161,7 @@ assets:
   front_anim:            # anim_front.png 64x128, two frames stacked
   back_sprite:           # back.png       64x64, same 16 colors as the front
   icon:                  # icon.png       32x64, two frames stacked
-  footprint: "hgss:260"  # footprint.png  16x16, black and white
+  footprint: "hgss:260"
   shiny_palette: "assets/shiny/warrallier.json"
   cry: "assets/cries/warrallier.json" # sound file
 

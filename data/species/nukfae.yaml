@@ -122,10 +122,9 @@ design:
     base exp: 85
     growth rate: 59
     base friendship: 90
-    gender: 90
     egg groups: 46
     egg cycles: 65
-    concept: 75
+    concept: 60
   body_shape: a head and a base # for the sprite studio, e.g. a quadruped body (docs/ART.md#the-sprite-studio)
   movement: It slithers along the ground.
   look: "It is a smiling slime creature made of glossy lime-green sludge with rainbow oily swirls. It has a rounded face under a drooping hood-like head with two long floppy ear shapes, thin arms ending in curved tentacles with purple sucker spots, and a wide melting puddle-like base."
@@ -137,7 +136,7 @@ assets:
   front_anim:            # anim_front.png 64x128, two frames stacked
   back_sprite:           # back.png       64x64, same 16 colors as the front
   icon:                  # icon.png       32x64, two frames stacked
-  footprint: "hgss:422"  # footprint.png  16x16, black and white
+  footprint: "hgss:422"
   shiny_palette: "assets/shiny/nukfae.json"
   cry: "assets/cries/nukfae.json" # sound file
 

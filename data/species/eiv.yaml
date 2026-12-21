@@ -105,17 +105,17 @@ design:
   filled_by_claude: [category, description, look, body color, footprint, height, weight,
                      level-up moves, "TM/HM moves", tutor moves, egg moves]
   claude_sure:             # how sure Claude is about each field it filled in, 0-100 (docs/DEX_DATA.md#letting-claude-fill-in-a-pokemon)
+    category: 60
+    description: 60
     look: 80
+    body color: 80
+    footprint: 60
     height: 65
     weight: 65
-    category: 60
-    egg moves: 53
-    footprint: 60
-    body color: 80
-    "TM/HM moves": 63
-    description: 60
-    tutor moves: 53
-    level-up moves: 58
+    level-up moves: 61
+    "TM/HM moves": 66
+    tutor moves: 56
+    egg moves: 56
   body_shape: an upright body on two legs with a tail
   movement: It walks upright on two legs.
   look: "It is a small tan creature with a messy mop of brown spiky hair, closed smiling eyes and a cream face. It wears a big green hooded jacket and has a short green tail."
@@ -127,7 +127,7 @@ assets:
   front_anim:            # anim_front.png 64x128, two frames stacked
   back_sprite:           # back.png       64x64, same 16 colors as the front
   icon:                  # icon.png       32x64, two frames stacked
-  footprint: "hgss:66"   # footprint.png  16x16, black and white
+  footprint: "hgss:66"
   shiny_palette:         # shiny.pal      the 16 colors of the shiny version
   cry: "assets/cries/eiv.json" # sound file
 

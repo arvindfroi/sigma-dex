@@ -106,28 +106,28 @@ design:
                      base friendship, gender, egg groups, egg cycles, category, description,
                      look, body shape, movement, footprint, concept]
   claude_sure:             # how sure Claude is about each field it filled in, 0-100 (docs/DEX_DATA.md#letting-claude-fill-in-a-pokemon)
-    level-up moves: 58
-    "TM/HM moves": 63
-    tutor moves: 53
-    egg moves: 53
+    level-up moves: 80
+    "TM/HM moves": 85
+    tutor moves: 75
+    egg moves: 75
     height: 55
-    weight: 35
+    weight: 55
     body color: 90
     EV yield: 85
-    catch rate: 60
+    catch rate: 55
     base exp: 85
-    growth rate: 54
+    growth rate: 78
     base friendship: 90
-    gender: 65
-    egg groups: 44
+    gender: 81
+    egg groups: 48
     egg cycles: 65
-    category: 70
-    description: 70
+    category: 60
+    description: 60
     look: 80
     body shape: 80
     movement: 80
     footprint: 60
-    concept: 75
+    concept: 60
   body_shape: a body with fins # for the sprite studio, e.g. a quadruped body (docs/ART.md#the-sprite-studio)
   movement: It slithers along the ground.
   look: "It is a plump white seal pup with dark grey-blue spots, big blue eyes and a happy open mouth. It has clear light blue ice crystals on its flippers and tail fin."
@@ -139,7 +139,7 @@ assets:
   front_anim:            # anim_front.png 64x128, two frames stacked
   back_sprite:           # back.png       64x64, same 16 colors as the front
   icon:                  # icon.png       32x64, two frames stacked
-  footprint: "hgss:86"   # footprint.png  16x16, black and white
+  footprint: "hgss:86"
   shiny_palette: "assets/shiny/leo.json" # shiny.pal      the 16 colors of the shiny version
   cry: "assets/cries/leo.json" # sound file
 

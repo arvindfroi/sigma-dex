@@ -126,21 +126,21 @@ design:
                      body color, catch rate, base exp, growth rate, base friendship, gender,
                      egg groups, egg cycles, concept]
   claude_sure:             # how sure Claude is about each field it filled in, 0-100 (docs/DEX_DATA.md#letting-claude-fill-in-a-pokemon)
-    look: 80
-    gender: 65
-    concept: 75
-    base exp: 85
-    movement: 80
-    body color: 80
     body shape: 80
+    look: 80
+    movement: 80
+    level-up moves: 66
+    "TM/HM moves": 71
+    tutor moves: 61
+    body color: 80
     catch rate: 60
-    egg cycles: 65
-    egg groups: 49
-    "TM/HM moves": 62
-    growth rate: 60
-    tutor moves: 52
-    level-up moves: 57
+    base exp: 85
+    growth rate: 56
     base friendship: 90
+    gender: 71
+    egg groups: 49
+    egg cycles: 65
+    concept: 60
   body_shape: an upright body on two legs without a tail
   movement: It walks upright on two legs.
   look: "It is a large golem with a body of grey pebbly rock covered in cream-coloured bones, ribs and spikes. It has a bone skull for a head with glowing purple eyes, and its fists are bone-rimmed cannon-like holes leaking purple smoke."
@@ -152,7 +152,7 @@ assets:
   front_anim:            # anim_front.png 64x128, two frames stacked
   back_sprite:           # back.png       64x64, same 16 colors as the front
   icon:                  # icon.png       32x64, two frames stacked
-  footprint: "hgss:306"  # footprint.png  16x16, black and white
+  footprint: "hgss:306"
   shiny_palette: "assets/shiny/blylem.json"
   cry: "assets/cries/blylem.json" # sound file
 

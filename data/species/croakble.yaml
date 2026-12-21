@@ -106,7 +106,7 @@ encounters: []           # e.g. [{location: Route 1, method: grass, levels: 2-4,
 
 # --- Design ---
 design:
-  concept:               # what is it? one or two sentences
+  concept: A blue frog diver in a bubble helmet and goggles that fights with the spare bubbles on its toes.
   name_origin:
   notes:
   wishes:                # for Claude: how it should play, move ideas
@@ -114,23 +114,24 @@ design:
   # fields Claude filled in (people can change them)
   filled_by_claude: [level-up moves, "TM/HM moves", tutor moves, body color, catch rate,
                      base exp, growth rate, base friendship, gender, egg groups, egg cycles,
-                     height, weight, category, description]
+                     height, weight, category, description, concept]
   claude_sure:             # how sure Claude is about each field it filled in, 0-100 (docs/DEX_DATA.md#letting-claude-fill-in-a-pokemon)
-    gender: 75
-    height: 55
-    weight: 45
-    base exp: 85
-    category: 70
-    body color: 35
+    level-up moves: 64
+    "TM/HM moves": 69
+    tutor moves: 59
+    body color: 55
     catch rate: 60
-    egg cycles: 65
-    egg groups: 49
-    "TM/HM moves": 73
-    description: 70
-    growth rate: 51
-    tutor moves: 63
-    level-up moves: 68
+    base exp: 85
+    growth rate: 50
     base friendship: 90
+    gender: 74
+    egg groups: 50
+    egg cycles: 65
+    height: 55
+    weight: 55
+    category: 60
+    description: 60
+    concept: 70
   body_shape: an upright body on two legs without a tail
   movement: It walks upright on two legs.
   look: A frog diver that uses water bubbles. no tail. wearing a water bubble helmet and googles
@@ -142,7 +143,7 @@ assets:
   front_anim:            # anim_front.png 64x128, two frames stacked
   back_sprite:           # back.png       64x64, same 16 colors as the front
   icon:                  # icon.png       32x64, two frames stacked
-  footprint: "hgss:62"   # footprint.png  16x16, black and white
+  footprint: "hgss:62"
   shiny_palette: "assets/shiny/croakble.json"
   cry:                   # sound file
 

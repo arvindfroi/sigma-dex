@@ -137,16 +137,16 @@ design:
     EV yield: 85
     catch rate: 60
     base exp: 85
-    growth rate: 57
+    growth rate: 58
     base friendship: 90
     gender: 65
-    egg groups: 43
+    egg groups: 42
     egg cycles: 65
     height: 65
     weight: 65
-    category: 70
-    description: 70
-    concept: 75
+    category: 60
+    description: 60
+    concept: 60
   body_shape: a quadruped body # for the sprite studio, e.g. a quadruped body (docs/ART.md#the-sprite-studio)
   movement: It walks on four legs. # e.g. It walks on four legs. / It floats in the air.
   look: "It is a purple turtle with a smooth snout and dark sunglasses with frames, and a glossy red segmented shell trimmed with chrome and yellow lightning bolts. It has four stubby clawed legs and flames and electric sparks streaming from the back of its booster. Its tail is replaced with a turbo rocket booster"
@@ -158,7 +158,7 @@ assets:
   front_anim:            # anim_front.png 64x128, two frames stacked
   back_sprite:           # back.png       64x64, same 16 colors as the front
   icon:                  # icon.png       32x64, two frames stacked
-  footprint: "hgss:9"    # footprint.png  16x16, black and white
+  footprint: "hgss:9"
   shiny_palette: "assets/shiny/mcskiirtle.json"
   cry: "assets/cries/mcskiirtle.json" # sound file
 

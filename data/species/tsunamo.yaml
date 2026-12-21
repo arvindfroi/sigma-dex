@@ -126,19 +126,19 @@ design:
     catch rate: 90
     base exp: 85
     growth rate: 90
-    base friendship: 49
+    base friendship: 50
     gender: 75
     egg groups: 90
     egg cycles: 90
-    level-up moves: 60
-    "TM/HM moves": 65
-    tutor moves: 55
-    category: 70
-    description: 70
+    level-up moves: 62
+    "TM/HM moves": 67
+    tutor moves: 57
+    category: 60
+    description: 60
     look: 80
     body shape: 80
     movement: 80
-    concept: 75
+    concept: 60
   body_shape: a quadruped body # for the sprite studio, e.g. a quadruped body (docs/ART.md#the-sprite-studio)
   movement: It walks on four legs. # e.g. It walks on four legs. / It floats in the air.
   look: "It is a graceful pale blue and white fox-like creature with long pointed ears, blue markings on its face and chest and slim legs. It has many long flowing tails like waves of water, and it stands on rippling water."

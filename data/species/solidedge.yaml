@@ -140,10 +140,10 @@ design:
     gender: 75
     egg groups: 90
     egg cycles: 90
-    category: 70
-    description: 70
+    category: 60
+    description: 60
     look: 80
-    concept: 75
+    concept: 60
     footprint: 60
   body_shape: a serpentine body # for the sprite studio, e.g. a quadruped body (docs/ART.md#the-sprite-studio)
   movement: It slithers along the ground.
@@ -156,7 +156,7 @@ assets:
   front_anim:            # anim_front.png 64x128, two frames stacked
   back_sprite:           # back.png       64x64, same 16 colors as the front
   icon:                  # icon.png       32x64, two frames stacked
-  footprint: "hgss:73"   # footprint.png  16x16, black and white
+  footprint: "hgss:73"
   shiny_palette: "assets/shiny/solidedge.json"
   cry: "assets/cries/solidedge.json" # sound file
 

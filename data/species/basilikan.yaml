@@ -10,7 +10,10 @@ types: [Water, Fairy]    # 1 or 2 types, e.g. [Grass, Steel]
 
 # --- Pokedex page ---
 category: Water Runner   # e.g. Seed  (shown in game as "Seed Pokemon"), max 12 characters
-description: "A water gliding lizard that moves swiftly on its two hind legs. It uses its sharp tail as a whip to cause powerful blows. It's also shy of nature, and is covered from head to tail with spikes to puncture skin when approached unwanted."
+description: |           # the Pokedex entry text: max 3 lines of about 40 characters (the game shows 3)
+  This shy lizard runs across water on its
+  hind legs. It whips foes with its sharp
+  tail. Spikes cover it from head to tail.
 height_m: 2.16           # e.g. 0.7
 weight_kg: 40            # e.g. 6.9
 body_color: blue         # red blue yellow green black brown purple gray white pink
@@ -105,12 +108,12 @@ design:
   wishes: A quick Pokemon who walks on two legs.
   claude_fill: true      # true = Claude may fill in what is missing
   # fields Claude filled in (people can change them)
-  filled_by_claude: [base exp, growth rate, egg cycles, category]
+  filled_by_claude: [base exp, growth rate, egg cycles, category, footprint]
   claude_sure:             # how sure Claude is about each field it filled in, 0-100 (docs/DEX_DATA.md#letting-claude-fill-in-a-pokemon)
     base exp: 85
-    category: 80
+    growth rate: 55
     egg cycles: 65
-    growth rate: 50
+    category: 60
   body_shape: an upright body on two legs with a tail
   movement: It walks upright on two legs.
   look: "color is turquoise. With a long, spiked tail, and spikes from up its back to its head. It has shorter arms and long legs to carry itself on two legs."
@@ -122,7 +125,7 @@ assets:
   front_anim:            # anim_front.png 64x128, two frames stacked
   back_sprite:           # back.png       64x64, same 16 colors as the front
   icon:                  # icon.png       32x64, two frames stacked
-  footprint:             # footprint.png  16x16, black and white
+  footprint: "hgss:352"  # footprint.png  16x16, black and white
   shiny_palette: "assets/shiny/basilikan.json"
   cry: "assets/cries/basilikan.json" # sound file
 

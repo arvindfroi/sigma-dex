@@ -117,18 +117,18 @@ design:
     body shape: 80
     look: 80
     movement: 80
-    level-up moves: 65
-    "TM/HM moves": 70
-    tutor moves: 60
+    level-up moves: 59
+    "TM/HM moves": 64
+    tutor moves: 54
     body color: 80
     catch rate: 90
-    base exp: 85
+    base exp: 55
     growth rate: 90
-    base friendship: 75
+    base friendship: 74
     gender: 75
     egg groups: 90
     egg cycles: 90
-    concept: 75
+    concept: 60
   body_shape: an upright body on two legs with a tail
   movement: It walks on two legs with its wings folded.
   look: "It is a big, plump seagull-like bird with a white body and head, an orange beak and orange webbed feet. It has dark wings with a green and purple oily sheen, a grey sash across its chest holding three sheathed green-crossguard swords on its back, and a small anchor mark on one wing."
@@ -140,7 +140,7 @@ assets:
   front_anim:            # anim_front.png 64x128, two frames stacked
   back_sprite:           # back.png       64x64, same 16 colors as the front
   icon:                  # icon.png       32x64, two frames stacked
-  footprint: "hgss:279"  # footprint.png  16x16, black and white
+  footprint: "hgss:279"
   shiny_palette: "assets/shiny/maagamad.json"
   cry: "assets/cries/maagamad.json" # sound file
 

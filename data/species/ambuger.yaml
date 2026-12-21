@@ -128,8 +128,8 @@ design:
     egg cycles: 65
     height: 65
     weight: 65
-    category: 70
-    description: 70
+    category: 60
+    description: 60
   body_shape: an insect body with a hard shell
   movement: It crawls along the ground on its legs.
   look: "It is a mosquito-like bug with a glossy orange amber-coloured rounded body, two small pale-blue wings on its back, thin black legs, and big white eyes with black pupils. A long green spiral-tipped proboscis curls out in front and a green stinger points backward."
@@ -141,7 +141,7 @@ assets:
   front_anim:            # anim_front.png 64x128, two frames stacked
   back_sprite:           # back.png       64x64, same 16 colors as the front
   icon:                  # icon.png       32x64, two frames stacked
-  footprint: "hgss:193"  # footprint.png  16x16, black and white
+  footprint: "hgss:193"
   shiny_palette: "assets/shiny/ambuger.json"
   cry: "assets/cries/ambuger.json" # sound file
 

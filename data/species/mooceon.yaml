@@ -146,9 +146,9 @@ design:
     egg cycles: 65
     height: 65
     weight: 65
-    category: 70
-    description: 70
-    concept: 75
+    category: 60
+    description: 60
+    concept: 60
   body_shape: a quadruped body # for the sprite studio, e.g. a quadruped body (docs/ART.md#the-sprite-studio)
   movement: It walks on four legs. # e.g. It walks on four legs. / It floats in the air.
   look: "It is a large cow-like sea creature with pale blue skin marked with black fish-shaped spots, a pink snout, and pink-lined ears. It has flipper-like legs with black tips and a whale-like tail fluke instead of a normal tail."
@@ -160,7 +160,7 @@ assets:
   front_anim:            # anim_front.png 64x128, two frames stacked
   back_sprite:           # back.png       64x64, same 16 colors as the front
   icon:                  # icon.png       32x64, two frames stacked
-  footprint: "hgss:128"  # footprint.png  16x16, black and white
+  footprint: "hgss:128"
   shiny_palette: "assets/shiny/mooceon.json"
   cry: "assets/cries/mooceon.json" # sound file
 

@@ -116,20 +116,20 @@ design:
     body shape: 80
     look: 80
     movement: 80
-    level-up moves: 54
-    "TM/HM moves": 59
-    tutor moves: 49
-    egg moves: 49
+    level-up moves: 58
+    "TM/HM moves": 63
+    tutor moves: 53
+    egg moves: 53
     body color: 80
     catch rate: 60
     base exp: 85
     growth rate: 59
     base friendship: 90
-    gender: 67
-    egg groups: 45
+    gender: 70
+    egg groups: 55
     egg cycles: 65
     weight: 65
-    concept: 75
+    concept: 60
   body_shape: a head and a base # for the sprite studio, e.g. a quadruped body (docs/ART.md#the-sprite-studio)
   movement: It crawls along the ground on its legs.
   look: "It is a low, round, dome-shaped creature with a brown cracked shell-like top, half sunk in water. Long curtains of green swamp grass hang over both sides, and two sleepy cream-coloured eyes peek out from the dark gap under the dome."
@@ -141,7 +141,7 @@ assets:
   front_anim:            # anim_front.png 64x128, two frames stacked
   back_sprite:           # back.png       64x64, same 16 colors as the front
   icon:                  # icon.png       32x64, two frames stacked
-  footprint: "hgss:114"  # footprint.png  16x16, black and white
+  footprint: "hgss:114"
   shiny_palette: "assets/shiny/hairyen.json"
   cry: "assets/cries/hairyen.json" # sound file
 

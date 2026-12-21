@@ -130,14 +130,14 @@ design:
     body color: 90
     catch rate: 60
     base exp: 85
-    growth rate: 53
+    growth rate: 52
     base friendship: 90
-    gender: 77
+    gender: 76
     egg groups: 50
     egg cycles: 65
-    category: 90
-    description: 90
-    concept: 75
+    category: 60
+    description: 60
+    concept: 60
   body_shape: an upright body on two legs with a tail
   movement: It walks upright on two legs.
   look: "It is a tall, thin pale grey-white humanoid with very long thin arms and legs and large flat feet. It has a smooth rounded head with a small bump on top, two small black dot eyes and a huge wide grin full of white teeth, and a thin tail. It holds a small swirling dark purple orb in one hand."
@@ -149,7 +149,7 @@ assets:
   front_anim:            # anim_front.png 64x128, two frames stacked
   back_sprite:           # back.png       64x64, same 16 colors as the front
   icon:                  # icon.png       32x64, two frames stacked
-  footprint: "hgss:302"  # footprint.png  16x16, black and white
+  footprint: "hgss:302"
   shiny_palette: "assets/shiny/grincho.json"
   cry: "assets/cries/grincho.json" # sound file
 

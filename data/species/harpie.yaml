@@ -128,12 +128,12 @@ design:
     base exp: 85
     growth rate: 52
     base friendship: 90
-    gender: 76
+    gender: 77
     egg groups: 70
     egg cycles: 65
-    category: 90
-    description: 90
-    concept: 75
+    category: 60
+    description: 60
+    concept: 60
   body_shape: a body with one pair of wings
   movement: It walks on two legs with its wings folded.
   look: "It is a small, round, white fluffy bird with a long feathered tail, dark thin legs with sharp claws, and a black lightning-bolt mark on its wing. Its face is a bright yellow sunflower head with a ring of petals, a smile and a black band across it where the eyes would be."
@@ -145,7 +145,7 @@ assets:
   front_anim:            # anim_front.png 64x128, two frames stacked
   back_sprite:           # back.png       64x64, same 16 colors as the front
   icon:                  # icon.png       32x64, two frames stacked
-  footprint: "hgss:17"   # footprint.png  16x16, black and white
+  footprint: "hgss:17"
   shiny_palette:         # shiny.pal      the 16 colors of the shiny version
   cry: "assets/cries/harpie.json" # sound file
 

@@ -131,8 +131,8 @@ design:
     egg cycles: 65
     height: 45
     weight: 35
-    description: 90
-    concept: 75
+    description: 60
+    concept: 60
   body_shape: a quadruped body # for the sprite studio, e.g. a quadruped body (docs/ART.md#the-sprite-studio)
   movement: It walks on four legs. # e.g. It walks on four legs. / It floats in the air.
   look: "It is a shaggy dog-like creature with very long, thick dark-brown ears that cover its face and eyes, with only a pink tongue and a small dark nose showing. Its body is brown with cream and orange-speckled legs and chest, big cream paws and a short bushy tail with a cream tip."
@@ -144,7 +144,7 @@ assets:
   front_anim:            # anim_front.png 64x128, two frames stacked
   back_sprite:           # back.png       64x64, same 16 colors as the front
   icon:                  # icon.png       32x64, two frames stacked
-  footprint: "hgss:58"   # footprint.png  16x16, black and white
+  footprint: "hgss:58"
   shiny_palette: "assets/shiny/lapper.json"
   cry: "assets/cries/lapper.json" # sound file
 

@@ -111,23 +111,23 @@ design:
                      weight, catch rate, base exp, growth rate, base friendship, gender,
                      egg groups, egg cycles, level-up moves, "TM/HM moves"]
   claude_sure:             # how sure Claude is about each field it filled in, 0-100 (docs/DEX_DATA.md#letting-claude-fill-in-a-pokemon)
-    height: 55
-    weight: 55
-    category: 70
-    description: 70
+    category: 60
+    description: 60
     look: 80
-    concept: 75
-    body color: 90
+    concept: 60
+    body color: 80
     footprint: 60
+    height: 65
+    weight: 65
     catch rate: 60
     base exp: 85
-    growth rate: 54
+    growth rate: 55
     base friendship: 90
-    gender: 74
+    gender: 72
     egg groups: 60
     egg cycles: 65
-    level-up moves: 60
-    "TM/HM moves": 65
+    level-up moves: 61
+    "TM/HM moves": 66
   body_shape: an upright body on two legs without a tail
   movement: It walks upright on two legs.
   look: "It is a grey stone statue with a long carved face, a heavy brow, a long nose and two glowing green eyes. Its body is a diamond-shaped stone with patches of green moss, and it has thick stone arms raised up and short stone legs."
@@ -139,7 +139,7 @@ assets:
   front_anim:            # anim_front.png 64x128, two frames stacked
   back_sprite:           # back.png       64x64, same 16 colors as the front
   icon:                  # icon.png       32x64, two frames stacked
-  footprint: "hgss:299"  # footprint.png  16x16, black and white
+  footprint: "hgss:299"
   shiny_palette:         # shiny.pal      the 16 colors of the shiny version
   cry:                   # sound file
 

@@ -5898,6 +5898,134 @@
    "Endeavor"
   ]
  },
+ "cyclex": {
+  "_hash": "fcc9b36dcb87",
+  "egg": [
+   "Curse"
+  ],
+  "level_up": [
+   [
+    1,
+    "Defense Curl"
+   ],
+   [
+    1,
+    "Mud-Slap"
+   ],
+   [
+    1,
+    "Sand Attack"
+   ],
+   [
+    1,
+    "Tackle"
+   ],
+   [
+    4,
+    "Iron Defense"
+   ],
+   [
+    8,
+    "Mud Shot"
+   ],
+   [
+    9,
+    "Rollout"
+   ],
+   [
+    15,
+    "Bulldoze"
+   ],
+   [
+    15,
+    "Rapid Spin"
+   ],
+   [
+    24,
+    "Slam"
+   ],
+   [
+    31,
+    "Sand Tomb"
+   ],
+   [
+    31,
+    "Take Down"
+   ],
+   [
+    32,
+    "Dig"
+   ],
+   [
+    35,
+    "Sandstorm"
+   ],
+   [
+    35,
+    "Scary Face"
+   ],
+   [
+    40,
+    "Earth Power"
+   ],
+   [
+    44,
+    "Earthquake"
+   ],
+   [
+    51,
+    "Swords Dance"
+   ]
+  ],
+  "tm_hm": [
+   "Roar",
+   "Toxic",
+   "Hidden Power",
+   "Sunny Day",
+   "Hyper Beam",
+   "Protect",
+   "Rain Dance",
+   "Frustration",
+   "Iron Tail",
+   "Earthquake",
+   "Return",
+   "Dig",
+   "Brick Break",
+   "Double Team",
+   "Sandstorm",
+   "Rock Tomb",
+   "Facade",
+   "Secret Power",
+   "Rest",
+   "Attract",
+   "Thief",
+   "Fling",
+   "Endure",
+   "Giga Impact",
+   "Stone Edge",
+   "Stealth Rock",
+   "Captivate",
+   "Rock Slide",
+   "Sleep Talk",
+   "Natural Gift",
+   "Poison Jab",
+   "Swagger",
+   "Substitute",
+   "Bulldoze",
+   "High Horsepower",
+   "Body Press",
+   "Scorching Sands",
+   "Strength",
+   "Rock Smash"
+  ],
+  "tutor": [
+   "Body Slam",
+   "Curse",
+   "Earth Power",
+   "Endeavor",
+   "Iron Head"
+  ]
+ },
  "dahrugula": {
   "_hash": "4591384a161a",
   "level_up": [
@@ -11317,6 +11445,90 @@
    "Solar Blade",
    "Synthesis",
    "Charm"
+  ]
+ },
+ "gravideity": {
+  "_hash": "b92be4e8b81f",
+  "level_up": [
+   [
+    1,
+    "Harden"
+   ],
+   [
+    1,
+    "Headbutt"
+   ],
+   [
+    12,
+    "Bite"
+   ],
+   [
+    15,
+    "Stomp"
+   ],
+   [
+    33,
+    "Acid Armor"
+   ],
+   [
+    40,
+    "Iron Head"
+   ],
+   [
+    42,
+    "Crunch"
+   ],
+   [
+    48,
+    "Mega Punch"
+   ],
+   [
+    49,
+    "Metal Burst"
+   ],
+   [
+    56,
+    "Protect"
+   ],
+   [
+    65,
+    "Swords Dance"
+   ]
+  ],
+  "tm_hm": [
+   "Toxic",
+   "Hidden Power",
+   "Sunny Day",
+   "Hyper Beam",
+   "Protect",
+   "Frustration",
+   "Earthquake",
+   "Return",
+   "Brick Break",
+   "Double Team",
+   "Sandstorm",
+   "Rock Tomb",
+   "Facade",
+   "Rest",
+   "Endure",
+   "Giga Impact",
+   "Stone Edge",
+   "Thunder Wave",
+   "Gyro Ball",
+   "Rock Slide",
+   "Sleep Talk",
+   "Swagger",
+   "Substitute",
+   "Flash Cannon",
+   "Heavy Slam",
+   "Body Press"
+  ],
+  "tutor": [
+   "Body Slam",
+   "Iron Head",
+   "Metal Claw",
+   "Thunder Punch",
+   "Volt Switch"
   ]
  },
  "gravriel": {

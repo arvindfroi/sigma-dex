@@ -118,14 +118,14 @@ design:
     "TM/HM moves": 66
     tutor moves: 56
     egg moves: 56
-    catch rate: 55
+    catch rate: 60
     base exp: 55
-    growth rate: 50
+    growth rate: 52
     base friendship: 90
-    gender: 66
-    egg groups: 48
+    gender: 64
+    egg groups: 47
     egg cycles: 65
-    concept: 75
+    concept: 60
   body_shape: an upright body on two legs without a tail
   movement: It walks upright on two legs.
   look: "It is a small purple bird with a spiky crest, a sharp orange beak and a calm eye, emerging from a big cracked purple egg shell. The shell is covered in pale staring eyes, and the bird has long thin orange legs with big black claws."
@@ -137,7 +137,7 @@ assets:
   front_anim:            # anim_front.png 64x128, two frames stacked
   back_sprite:           # back.png       64x64, same 16 colors as the front
   icon:                  # icon.png       32x64, two frames stacked
-  footprint: "hgss:396"  # footprint.png  16x16, black and white
+  footprint: "hgss:396"
   shiny_palette: "assets/shiny/oraclet.json"
   cry: "assets/cries/oraclet.json" # sound file
 

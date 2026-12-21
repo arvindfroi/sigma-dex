@@ -127,20 +127,20 @@ design:
     body shape: 80
     look: 80
     movement: 80
-    level-up moves: 56
-    "TM/HM moves": 61
-    tutor moves: 51
+    level-up moves: 55
+    "TM/HM moves": 60
+    tutor moves: 50
     body color: 80
-    catch rate: 60
+    catch rate: 90
     base exp: 55
-    growth rate: 66
+    growth rate: 90
     base friendship: 90
-    gender: 57
-    egg groups: 42
-    egg cycles: 65
+    gender: 55
+    egg groups: 41
+    egg cycles: 90
     height: 65
     weight: 65
-    concept: 75
+    concept: 60
   body_shape: an upright body on two legs without a tail
   movement: It walks upright on two legs.
   look: "It is a brown gorilla-like creature with a wooden tiki-mask head with yellow triangle eyes and a burning flame on top, and a wide open fiery mouth with large white tusks. It has long brown arms, a green leaf skirt, a curled tail and holds a big wooden torch with a flame on top."
@@ -152,7 +152,7 @@ assets:
   front_anim:            # anim_front.png 64x128, two frames stacked
   back_sprite:           # back.png       64x64, same 16 colors as the front
   icon:                  # icon.png       32x64, two frames stacked
-  footprint: "hgss:392"  # footprint.png  16x16, black and white
+  footprint: "hgss:392"
   shiny_palette:         # shiny.pal      the 16 colors of the shiny version
   cry: "assets/cries/gortiki.json" # sound file
 

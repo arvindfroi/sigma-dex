@@ -139,15 +139,15 @@ design:
     body color: 80
     catch rate: 60
     base exp: 85
-    growth rate: 63
+    growth rate: 62
     base friendship: 90
     gender: 75
     egg groups: 47
     egg cycles: 65
     height: 65
-    category: 70
-    description: 70
-    concept: 75
+    category: 60
+    description: 60
+    concept: 60
   body_shape: an upright body on two legs with a tail
   movement: It walks upright on two legs.
   look: "It is a knight-like creature in a silver helmet with a green leaf plume and an orange visor slit, a grey ribbed armour collar and shoulder plates, and an orange brick belly with a glowing furnace grate of three flame slots. It has brown arms and two clawed bird-like legs, a big sword on its back and a long thin brown tail with a flame at the tip."
@@ -159,7 +159,7 @@ assets:
   front_anim:            # anim_front.png 64x128, two frames stacked
   back_sprite:           # back.png       64x64, same 16 colors as the front
   icon:                  # icon.png       32x64, two frames stacked
-  footprint: "hgss:68"   # footprint.png  16x16, black and white
+  footprint: "hgss:68"
   shiny_palette: "assets/shiny/slamquake.json"
   cry: "assets/cries/slamquake.json" # sound file
 

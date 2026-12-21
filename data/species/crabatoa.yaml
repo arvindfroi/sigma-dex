@@ -107,15 +107,17 @@ encounters: []           # e.g. [{location: Route 1, method: grass, levels: 2-4,
 
 # --- Design ---
 design:
-  concept:               # what is it? one or two sentences
+  concept: A purple king crab that wears sunken ships' treasure as a crown and guards its pearls with giant claws.
   name_origin:
   notes:
   wishes:                # for Claude: how it should play, move ideas
   claude_fill: false     # true = Claude may fill in what is missing
-  filled_by_claude: [category, description]
+  # fields Claude filled in (people can change them)
+  filled_by_claude: [category, description, concept, footprint]
   claude_sure:             # how sure Claude is about each field it filled in, 0-100 (docs/DEX_DATA.md#letting-claude-fill-in-a-pokemon)
-    category: 70
-    description: 70
+    category: 60
+    description: 60
+    concept: 70
   body_shape: an insect body with a hard shell
   movement: It crawls along the ground on its many legs.
   look:                  # what it looks like, a few plain sentences: It is a ...
@@ -127,7 +129,7 @@ assets:
   front_anim:            # anim_front.png 64x128, two frames stacked
   back_sprite:           # back.png       64x64, same 16 colors as the front
   icon:                  # icon.png       32x64, two frames stacked
-  footprint:             # footprint.png  16x16, black and white
+  footprint: "hgss:342"  # footprint.png  16x16, black and white
   shiny_palette: "assets/shiny/crabatoa.json"
   cry:                   # sound file
 

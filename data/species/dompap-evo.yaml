@@ -10,7 +10,10 @@ types: [Normal, Flying]  # 1 or 2 types, e.g. [Grass, Steel]
 
 # --- Pokedex page ---
 category: Opera Bird     # e.g. Seed  (shown in game as "Seed Pokemon"), max 12 characters
-description: "Dompompous is a proud Pokémon that believes its voice to be the finest in the world. It puffs out its enormous chest and sings grand operatic melodies to announce its presence. Its exceptionally thick layer of feathers keeps it warm through even the harshest winters."
+description: |           # the Pokedex entry text: max 3 lines of about 40 characters (the game shows 3)
+  It thinks its voice is the finest in the
+  world and sings opera to announce
+  itself. Thick feathers keep it warm.
 height_m: 1.6            # e.g. 0.7
 weight_kg: 43.2          # e.g. 6.9
 body_color: red          # red blue yellow green black brown purple gray white pink
@@ -105,25 +108,26 @@ encounters: []           # e.g. [{location: Route 1, method: grass, levels: 2-4,
 
 # --- Design ---
 design:
-  concept:               # what is it? one or two sentences
+  concept: Dompap grown into a puffed-up opera singer that sings to show off its enormous red chest.
   name_origin:
   notes:
   wishes:                # for Claude: how it should play, move ideas
   claude_fill: false     # true = Claude may fill in what is missing
   # fields Claude filled in (people can change them)
   filled_by_claude: [height, weight, body color, catch rate, base exp, growth rate,
-                     base friendship, gender, egg groups, egg cycles]
+                     base friendship, gender, egg groups, egg cycles, concept, footprint]
   claude_sure:             # how sure Claude is about each field it filled in, 0-100 (docs/DEX_DATA.md#letting-claude-fill-in-a-pokemon)
-    gender: 75
     height: 45
     weight: 35
-    base exp: 85
-    body color: 90
+    body color: 55
     catch rate: 60
-    egg cycles: 65
-    egg groups: 59
+    base exp: 85
     growth rate: 56
     base friendship: 90
+    gender: 75
+    egg groups: 59
+    egg cycles: 65
+    concept: 70
   body_shape:            # for the sprite studio, e.g. a quadruped body (docs/ART.md#the-sprite-studio)
   movement:              # e.g. It walks on four legs. / It floats in the air.
   look: spreads wings    # what it looks like, a few plain sentences: It is a ...
@@ -135,7 +139,7 @@ assets:
   front_anim:            # anim_front.png 64x128, two frames stacked
   back_sprite:           # back.png       64x64, same 16 colors as the front
   icon:                  # icon.png       32x64, two frames stacked
-  footprint:             # footprint.png  16x16, black and white
+  footprint: "hgss:22"   # footprint.png  16x16, black and white
   shiny_palette: "assets/shiny/dompap-evo.json"
   cry: "assets/cries/dompap-evo.json" # sound file
 

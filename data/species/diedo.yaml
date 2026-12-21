@@ -90,20 +90,20 @@ design:
     body shape: 80
     look: 80
     movement: 80
-    level-up moves: 58
-    "TM/HM moves": 63
-    tutor moves: 53
-    egg moves: 53
+    level-up moves: 57
+    "TM/HM moves": 62
+    tutor moves: 52
+    egg moves: 52
     body color: 90
     catch rate: 60
     base exp: 85
-    growth rate: 59
+    growth rate: 55
     base friendship: 90
-    gender: 77
-    egg groups: 55
+    gender: 74
+    egg groups: 56
     egg cycles: 65
-    category: 70
-    description: 70
+    category: 60
+    description: 60
   body_shape: a body with one pair of wings
   movement: "It flies, flapping its wings."
   look: "It is a small round grey and white bird with a pale belly, darker grey wings, a short dark pointed beak, one round black eye and thin black legs with three toes. A thin golden halo floats above its head."
@@ -115,7 +115,7 @@ assets:
   front_anim:            # anim_front.png 64x128, two frames stacked
   back_sprite:           # back.png       64x64, same 16 colors as the front
   icon:                  # icon.png       32x64, two frames stacked
-  footprint: "hgss:176"  # footprint.png  16x16, black and white
+  footprint: "hgss:176"
   shiny_palette: "assets/shiny/diedo.json"
   cry: "assets/cries/diedo.json" # sound file
 

@@ -134,7 +134,7 @@ design:
     gender: 65
     egg groups: 49
     egg cycles: 65
-    concept: 75
+    concept: 60
   body_shape: a head and arms # for the sprite studio, e.g. a quadruped body (docs/ART.md#the-sprite-studio)
   movement: It walks on its legs. # e.g. It walks on four legs. / It floats in the air.
   look: "It is a big, heavy robot-like creature with a grey metal domed head with two green glowing eyes. Its metal chest has a glowing green and yellow radiation symbol, and its huge arms are made of bundled black cables ending in spiked yellow and black striped cuffs, with green slime dripping from it."
@@ -146,7 +146,7 @@ assets:
   front_anim:            # anim_front.png 64x128, two frames stacked
   back_sprite:           # back.png       64x64, same 16 colors as the front
   icon:                  # icon.png       32x64, two frames stacked
-  footprint: "hgss:377"  # footprint.png  16x16, black and white
+  footprint: "hgss:377"
   shiny_palette: "assets/shiny/nuclobyl.json"
   cry: "assets/cries/nuclobyl.json" # sound file
 

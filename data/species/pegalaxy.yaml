@@ -110,22 +110,22 @@ design:
                      catch rate, base exp, growth rate, base friendship, gender, egg groups,
                      egg cycles, level-up moves, "TM/HM moves"]
   claude_sure:             # how sure Claude is about each field it filled in, 0-100 (docs/DEX_DATA.md#letting-claude-fill-in-a-pokemon)
-    height: 55
-    weight: 55
-    category: 70
-    description: 70
-    concept: 75
-    body color: 90
+    category: 60
+    description: 60
+    concept: 60
+    body color: 55
     footprint: 60
+    height: 65
+    weight: 65
     catch rate: 90
     base exp: 85
     growth rate: 90
-    base friendship: 66
-    gender: 80
+    base friendship: 69
+    gender: 55
     egg groups: 90
     egg cycles: 90
-    level-up moves: 60
-    "TM/HM moves": 65
+    level-up moves: 78
+    "TM/HM moves": 83
   body_shape: a quadruped body # for the sprite studio, e.g. a quadruped body (docs/ART.md#the-sprite-studio)
   movement: "It flies, flapping its wings."
   look: A pegasus        # what it looks like, a few plain sentences: It is a ...
@@ -137,7 +137,7 @@ assets:
   front_anim:            # anim_front.png 64x128, two frames stacked
   back_sprite:           # back.png       64x64, same 16 colors as the front
   icon:                  # icon.png       32x64, two frames stacked
-  footprint: "hgss:493"  # footprint.png  16x16, black and white
+  footprint: "hgss:493"
   shiny_palette: "assets/shiny/pegalaxy.json"
   cry:                   # sound file
 

@@ -123,22 +123,22 @@ design:
                      body color, EV yield, catch rate, base exp, growth rate,
                      base friendship, gender, egg groups, egg cycles, concept]
   claude_sure:             # how sure Claude is about each field it filled in, 0-100 (docs/DEX_DATA.md#letting-claude-fill-in-a-pokemon)
-    look: 80
-    gender: 76
-    concept: 75
-    EV yield: 85
-    base exp: 85
-    movement: 80
-    body color: 80
     body shape: 80
+    look: 80
+    movement: 80
+    level-up moves: 64
+    "TM/HM moves": 69
+    tutor moves: 59
+    body color: 80
+    EV yield: 85
     catch rate: 60
-    egg cycles: 65
-    egg groups: 70
-    "TM/HM moves": 70
+    base exp: 85
     growth rate: 52
-    tutor moves: 60
-    level-up moves: 65
     base friendship: 90
+    gender: 77
+    egg groups: 70
+    egg cycles: 65
+    concept: 60
   body_shape: a body with one pair of wings
   movement: "It flies, flapping its wings."
   look: "It is a large white tern-like bird with long narrow wings that have black zigzag lines, a long pointed beak, and a forked feathered tail. A yellow patch on its throat and chest shows a black smiley-face marking."
@@ -150,7 +150,7 @@ assets:
   front_anim:            # anim_front.png 64x128, two frames stacked
   back_sprite:           # back.png       64x64, same 16 colors as the front
   icon:                  # icon.png       32x64, two frames stacked
-  footprint: "hgss:18"   # footprint.png  16x16, black and white
+  footprint: "hgss:18"
   shiny_palette:         # shiny.pal      the 16 colors of the shiny version
   cry: "assets/cries/smeatherace.json" # sound file
 

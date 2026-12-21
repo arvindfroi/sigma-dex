@@ -123,14 +123,14 @@ design:
     base exp: 85
     growth rate: 90
     base friendship: 90
-    gender: 77
-    egg groups: 50
+    gender: 80
+    egg groups: 48
     egg cycles: 90
     height: 35
     weight: 35
-    category: 70
-    description: 70
-    concept: 75
+    category: 60
+    description: 60
+    concept: 60
   body_shape: an upright body on two legs with a tail
   movement: It walks upright on two legs.
   look: "It is a small, bright red dinosaur-like creature standing upright, with a big toothy open mouth, a hooked snout, small arms and a curved tail. A thin antenna with a small round tip sticks out from its head and a black zigzag mark runs down its chest. A thin cord runs from its tail to a red and white ball."
@@ -142,7 +142,7 @@ assets:
   front_anim:            # anim_front.png 64x128, two frames stacked
   back_sprite:           # back.png       64x64, same 16 colors as the front
   icon:                  # icon.png       32x64, two frames stacked
-  footprint: "hgss:371"  # footprint.png  16x16, black and white
+  footprint: "hgss:371"
   shiny_palette: "assets/shiny/balleisk.json"
   cry: "assets/cries/balleisk.json" # sound file
 

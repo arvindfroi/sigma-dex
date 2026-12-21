@@ -128,9 +128,9 @@ design:
     gender: 90
     egg groups: 48
     egg cycles: 90
-    category: 90
-    description: 90
-    concept: 75
+    category: 60
+    description: 60
+    concept: 60
   body_shape: a body with one pair of wings
   movement: "It flies, flapping its wings."
   look: "It is a small, round, red-orange creature with a cream belly patch, a cream pig-like snout with small fangs and big ears burning with flames. It has very long thin arms with white claws at the tips, small round feet and a long thin tail ending in a flame."
@@ -142,7 +142,7 @@ assets:
   front_anim: "assets/sprites/torchbat/anim_front.png"
   back_sprite: "assets/sprites/torchbat/back.png"
   icon: "assets/sprites/torchbat/icon.png"
-  footprint: "hgss:4"    # footprint.png  16x16, black and white
+  footprint: "hgss:4"
   shiny_palette: "assets/shiny/torchbat.json"
   cry: "assets/cries/torchbat.json" # sound file
 

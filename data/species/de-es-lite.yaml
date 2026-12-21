@@ -126,10 +126,10 @@ design:
     gender: 75
     egg groups: 90
     egg cycles: 90
-    category: 70
-    description: 70
+    category: 60
+    description: 60
     look: 80
-    concept: 75
+    concept: 60
     footprint: 60
   body_shape: an upright body on two legs without a tail
   movement: It walks upright on two legs.
@@ -142,7 +142,7 @@ assets:
   front_anim:            # anim_front.png 64x128, two frames stacked
   back_sprite:           # back.png       64x64, same 16 colors as the front
   icon:                  # icon.png       32x64, two frames stacked
-  footprint: "hgss:233"  # footprint.png  16x16, black and white
+  footprint: "hgss:233"
   shiny_palette:         # shiny.pal      the 16 colors of the shiny version
   cry:                   # sound file
 

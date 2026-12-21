@@ -129,9 +129,9 @@ design:
     gender: 75
     egg groups: 90
     egg cycles: 90
-    category: 90
-    description: 90
-    concept: 75
+    category: 60
+    description: 60
+    concept: 60
   body_shape: a quadruped body # for the sprite studio, e.g. a quadruped body (docs/ART.md#the-sprite-studio)
   movement: It walks on four legs. # e.g. It walks on four legs. / It floats in the air.
   look: "It is a slender deer-like creature with a deep-blue body, a cream face, chest and belly, white and orange lightning-shaped markings, and a white ring on its chest. It has antlers carrying four floating round dark-blue discs with flame rings, flame bursts around its hooves and a short tail trailing orange flame."
@@ -143,7 +143,7 @@ assets:
   front_anim:            # anim_front.png 64x128, two frames stacked
   back_sprite:           # back.png       64x64, same 16 colors as the front
   icon:                  # icon.png       32x64, two frames stacked
-  footprint: "hgss:78"   # footprint.png  16x16, black and white
+  footprint: "hgss:78"
   shiny_palette:         # shiny.pal      the 16 colors of the shiny version
   cry: "assets/cries/rockedeer.json" # sound file
 

@@ -119,22 +119,22 @@ design:
     body shape: 80
     look: 80
     movement: 80
-    level-up moves: 70
-    "TM/HM moves": 75
-    tutor moves: 65
+    level-up moves: 80
+    "TM/HM moves": 85
+    tutor moves: 75
     body color: 80
     catch rate: 90
     base exp: 55
     growth rate: 90
-    base friendship: 64
-    gender: 77
-    egg groups: 50
+    base friendship: 81
+    gender: 80
+    egg groups: 48
     egg cycles: 90
     height: 65
     weight: 65
-    category: 70
-    description: 70
-    concept: 75
+    category: 60
+    description: 60
+    concept: 60
   body_shape: a serpentine body # for the sprite studio, e.g. a quadruped body (docs/ART.md#the-sprite-studio)
   movement: It crawls along the ground on its legs.
   look: "It is a long blue lizard-like dragon with a heavy body, short clawed legs, and a long tail with a red stripe along its back and red spiky plates down the spine. It has a white horn on its snout, an angry eye and an open toothy mouth. A big ball with red and blue patches sits at the end of its tail."
@@ -146,7 +146,7 @@ assets:
   front_anim:            # anim_front.png 64x128, two frames stacked
   back_sprite:           # back.png       64x64, same 16 colors as the front
   icon:                  # icon.png       32x64, two frames stacked
-  footprint: "hgss:372"  # footprint.png  16x16, black and white
+  footprint: "hgss:372"
   shiny_palette: "assets/shiny/greation.json"
   cry: "assets/cries/greation.json" # sound file
 

@@ -116,22 +116,22 @@ design:
                      weight, catch rate, base exp, growth rate, base friendship, gender,
                      egg groups, egg cycles, level-up moves]
   claude_sure:             # how sure Claude is about each field it filled in, 0-100 (docs/DEX_DATA.md#letting-claude-fill-in-a-pokemon)
-    height: 50
-    weight: 50
-    category: 70
-    description: 70
+    category: 60
+    description: 60
     look: 80
-    concept: 75
-    body color: 90
+    concept: 60
+    body color: 55
     footprint: 60
+    height: 65
+    weight: 65
     catch rate: 90
-    base exp: 85
+    base exp: 55
     growth rate: 90
-    base friendship: 49
+    base friendship: 45
     gender: 75
     egg groups: 90
     egg cycles: 90
-    level-up moves: 60
+    level-up moves: 55
   body_shape: a quadruped body # for the sprite studio, e.g. a quadruped body (docs/ART.md#the-sprite-studio)
   movement: It walks on four legs. # e.g. It walks on four legs. / It floats in the air.
   look: "It is a stout brown four-legged creature with a big red and orange swirling heart-shaped head with two dark eyes. Two huge curved tusks, striped black and white, curl out from the sides of its head, and it has two small fangs and short legs."
@@ -143,7 +143,7 @@ assets:
   front_anim:            # anim_front.png 64x128, two frames stacked
   back_sprite:           # back.png       64x64, same 16 colors as the front
   icon:                  # icon.png       32x64, two frames stacked
-  footprint: "hgss:323"  # footprint.png  16x16, black and white
+  footprint: "hgss:323"
   shiny_palette: "assets/shiny/tusksir.json"
   cry:                   # sound file
 

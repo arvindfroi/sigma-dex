@@ -109,14 +109,15 @@ encounters: []           # e.g. [{location: Route 1, method: grass, levels: 2-4,
 
 # --- Design ---
 design:
-  concept:               # what is it? one or two sentences
+  concept: "An ancient, berserk beast with a crown of fire and claws of ice that never melt."
   name_origin:
   notes:
   wishes: "Make it learn all moves Weavile can learn, with added fire type moves"
   claude_fill: false     # true = Claude may fill in what is missing
-  filled_by_claude: [footprint] # fields Claude filled in (people can change them)
+  filled_by_claude: [footprint, concept] # fields Claude filled in (people can change them)
   claude_sure:             # how sure Claude is about each field it filled in, 0-100 (docs/DEX_DATA.md#letting-claude-fill-in-a-pokemon)
     footprint: 60
+    concept: 70
   body_shape:            # for the sprite studio, e.g. a quadruped body (docs/ART.md#the-sprite-studio)
   movement: It walks upright on two legs.
   look:                  # what it looks like, a few plain sentences: It is a ...
@@ -128,7 +129,7 @@ assets:
   front_anim:            # anim_front.png 64x128, two frames stacked
   back_sprite:           # back.png       64x64, same 16 colors as the front
   icon:                  # icon.png       32x64, two frames stacked
-  footprint: "hgss:136"  # footprint.png  16x16, black and white
+  footprint: "hgss:136"
   shiny_palette: "assets/shiny/wild-claws.json"
   cry:                   # sound file
 

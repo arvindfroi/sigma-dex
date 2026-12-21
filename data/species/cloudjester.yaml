@@ -120,24 +120,24 @@ design:
                      catch rate, base exp, growth rate, base friendship, gender, egg groups,
                      egg cycles, category, description, look, body shape, movement, concept]
   claude_sure:             # how sure Claude is about each field it filled in, 0-100 (docs/DEX_DATA.md#letting-claude-fill-in-a-pokemon)
-    look: 80
-    gender: 74
-    concept: 75
-    base exp: 85
-    category: 90
-    movement: 80
+    level-up moves: 54
+    "TM/HM moves": 59
+    tutor moves: 49
     egg moves: 49
     body color: 90
-    body shape: 80
     catch rate: 60
-    egg cycles: 65
-    egg groups: 42
-    "TM/HM moves": 59
-    description: 90
+    base exp: 85
     growth rate: 62
-    tutor moves: 49
-    level-up moves: 54
     base friendship: 90
+    gender: 74
+    egg groups: 42
+    egg cycles: 65
+    category: 60
+    description: 60
+    look: 80
+    body shape: 80
+    movement: 80
+    concept: 60
   body_shape: a head and a base # for the sprite studio, e.g. a quadruped body (docs/ART.md#the-sprite-studio)
   movement: It floats in the air. # e.g. It walks on four legs. / It floats in the air.
   look: "It is a pale jester-like creature with shaggy white hair and a huge grin, wearing a red and blue jester hat with gold bells and a long cream and red diamond-patterned robe with a fluffy collar. It sits on a big white cloud."

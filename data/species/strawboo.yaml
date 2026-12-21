@@ -120,14 +120,14 @@ design:
     body color: 90
     catch rate: 60
     base exp: 85
-    growth rate: 56
+    growth rate: 52
     base friendship: 90
-    gender: 56
-    egg groups: 40
+    gender: 55
+    egg groups: 55
     egg cycles: 65
-    category: 90
-    description: 90
-    concept: 75
+    category: 60
+    description: 60
+    concept: 60
     footprint: 60
   body_shape: a body with fins # for the sprite studio, e.g. a quadruped body (docs/ART.md#the-sprite-studio)
   movement: "It floats in the air, swimming with its fins."
@@ -140,7 +140,7 @@ assets:
   front_anim:            # anim_front.png 64x128, two frames stacked
   back_sprite:           # back.png       64x64, same 16 colors as the front
   icon:                  # icon.png       32x64, two frames stacked
-  footprint: "hgss:170"  # footprint.png  16x16, black and white
+  footprint: "hgss:170"
   shiny_palette: "assets/shiny/strawboo.json"
   cry: "assets/cries/strawboo.json" # sound file
 

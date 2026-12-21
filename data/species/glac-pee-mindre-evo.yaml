@@ -10,7 +10,7 @@ types: [Ice]             # 1 or 2 types, e.g. [Grass, Steel]
 
 # --- Pokedex page ---
 category: Ice Fencer     # e.g. Seed  (shown in game as "Seed Pokemon"), max 12 characters
-description: |           # the Pokedex entry text: max 4 lines of about 40 characters
+description: |           # the Pokedex entry text: max 3 lines of about 40 characters (the game shows 3)
   It practises fencing moves with its arms
   every day. The snowflake on its head
   grows bigger as its skill improves.
@@ -119,18 +119,18 @@ design:
     tutor moves: 71
     egg moves: 71
     body color: 90
-    catch rate: 60
+    catch rate: 55
     base exp: 85
     growth rate: 59
-    base friendship: 90
+    base friendship: 55
     gender: 75
-    egg groups: 42
+    egg groups: 55
     egg cycles: 65
-    category: 70
-    description: 70
+    category: 60
+    description: 60
     look: 80
     movement: 80
-    concept: 75
+    concept: 60
   body_shape: an upright body on two legs without a tail
   movement: It walks upright on two legs.
   look: "It is a small white and blue humanoid with a big rounded white helmet head with a dark slit and one blue eye, and a small snowflake on top. It has a white chest, blue arms with white gloves, blue legs and a light blue cape-like body."

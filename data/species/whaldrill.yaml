@@ -120,17 +120,17 @@ design:
     body color: 80
     catch rate: 60
     base exp: 85
-    growth rate: 69
+    growth rate: 57
     base friendship: 90
     gender: 80
-    egg groups: 61
+    egg groups: 57
     egg cycles: 65
-    category: 90
-    description: 90
+    category: 60
+    description: 60
     body shape: 80
     movement: 80
     footprint: 60
-    concept: 75
+    concept: 60
   body_shape: a body with fins # for the sprite studio, e.g. a quadruped body (docs/ART.md#the-sprite-studio)
   movement: It slithers along the ground.
   look: "It has a warm brown body with darker oval spots across its back and a creamy white belly. Its most distinctive feature is a long, pointed, segmented, spiral-like horn or tusk extending from the front of its head. It has small flippers on either side and a long, tapering rear body ending in a tail. Its appearance is unusual, gentle, and somewhat prehistoric."
@@ -142,7 +142,7 @@ assets:
   front_anim:            # anim_front.png 64x128, two frames stacked
   back_sprite:           # back.png       64x64, same 16 colors as the front
   icon:                  # icon.png       32x64, two frames stacked
-  footprint: "hgss:364"  # footprint.png  16x16, black and white
+  footprint: "hgss:364"
   shiny_palette: "assets/shiny/whaldrill.json"
   cry: "assets/cries/whaldrill.json" # sound file
 

@@ -125,16 +125,16 @@ design:
     body shape: 80
     look: 80
     movement: 80
-    level-up moves: 68
-    "TM/HM moves": 73
-    tutor moves: 63
+    level-up moves: 67
+    "TM/HM moves": 72
+    tutor moves: 62
     body color: 80
     catch rate: 60
     base exp: 85
-    growth rate: 53
+    growth rate: 55
     base friendship: 90
     gender: 81
-    egg groups: 60
+    egg groups: 61
     egg cycles: 65
   body_shape: an upright body on two legs with a tail
   movement: It walks upright on two legs.
@@ -147,7 +147,7 @@ assets:
   front_anim:            # anim_front.png 64x128, two frames stacked
   back_sprite:           # back.png       64x64, same 16 colors as the front
   icon:                  # icon.png       32x64, two frames stacked
-  footprint: "hgss:428"  # footprint.png  16x16, black and white
+  footprint: "hgss:428"
   shiny_palette: "assets/shiny/freezrick.json"
   cry: "assets/cries/freezrick.json" # sound file
 

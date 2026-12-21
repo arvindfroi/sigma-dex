@@ -138,12 +138,12 @@ design:
     body color: 90
     catch rate: 60
     base exp: 85
-    growth rate: 50
+    growth rate: 52
     base friendship: 90
-    gender: 66
-    egg groups: 48
+    gender: 64
+    egg groups: 47
     egg cycles: 65
-    concept: 75
+    concept: 60
   body_shape: a body with one pair of wings
   movement: "It flies, flapping its wings."
   look: "It is a large bird of prey with white head and chest, a pointed feather crest and a yellow hooked beak. Its huge wings and long tail feathers are purple and lilac with golden eye-shaped markings, and it has yellow legs with black claws. A ring of pink sparkles floats above its head."
@@ -155,7 +155,7 @@ assets:
   front_anim:            # anim_front.png 64x128, two frames stacked
   back_sprite:           # back.png       64x64, same 16 colors as the front
   icon:                  # icon.png       32x64, two frames stacked
-  footprint: "hgss:397"  # footprint.png  16x16, black and white
+  footprint: "hgss:397"
   shiny_palette: "assets/shiny/oraclaw.json"
   cry: "assets/cries/oraclaw.json" # sound file
 

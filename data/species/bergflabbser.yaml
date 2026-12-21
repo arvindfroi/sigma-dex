@@ -121,7 +121,7 @@ design:
     body color: 80
     EV yield: 85
     catch rate: 90
-    base exp: 85
+    base exp: 55
     growth rate: 90
     base friendship: 69
     gender: 75
@@ -138,7 +138,7 @@ assets:
   front_anim: "assets/sprites/bergflabbser/anim_front.png"
   back_sprite: "assets/sprites/bergflabbser/back.png"
   icon: "assets/sprites/bergflabbser/icon.png"
-  footprint: "hgss:382"  # footprint.png  16x16, black and white
+  footprint: "hgss:382"
   shiny_palette: "assets/shiny/bergflabbser.json"
   cry: "assets/cries/bergflabbser.json" # sound file
 

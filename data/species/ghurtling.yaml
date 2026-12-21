@@ -116,13 +116,13 @@ design:
   claude_sure:             # how sure Claude is about each field it filled in, 0-100 (docs/DEX_DATA.md#letting-claude-fill-in-a-pokemon)
     height: 45
     catch rate: 60
-    base exp: 85
+    base exp: 55
     growth rate: 62
     base friendship: 90
     gender: 74
-    egg groups: 43
+    egg groups: 55
     egg cycles: 65
-    category: 70
+    category: 60
     body shape: 80
     footprint: 60
   body_shape: a head and a base # for the sprite studio, e.g. a quadruped body (docs/ART.md#the-sprite-studio)
@@ -136,7 +136,7 @@ assets:
   front_anim:            # anim_front.png 64x128, two frames stacked
   back_sprite:           # back.png       64x64, same 16 colors as the front
   icon:                  # icon.png       32x64, two frames stacked
-  footprint: "hgss:175"  # footprint.png  16x16, black and white
+  footprint: "hgss:175"
   shiny_palette: "assets/shiny/ghurtling.json"
   cry: "assets/cries/ghurtling.json" # sound file
 

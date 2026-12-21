@@ -121,19 +121,19 @@ design:
     body shape: 80
     look: 80
     movement: 80
-    level-up moves: 59
-    "TM/HM moves": 64
-    tutor moves: 54
-    egg moves: 54
+    level-up moves: 60
+    "TM/HM moves": 65
+    tutor moves: 55
+    egg moves: 55
     body color: 90
     catch rate: 60
     base exp: 85
     growth rate: 50
     base friendship: 90
-    gender: 76
+    gender: 77
     egg groups: 60
     egg cycles: 65
-    concept: 75
+    concept: 60
   body_shape: a body with one pair of wings
   movement: It walks on two legs with its wings folded.
   look: "It is a large bird with slate-blue and grey feathers, a spiky crest and yellow eyes. It has an enormous cream-coloured hooked beak with a dark tip and a purple mouth, long dark clawed legs, and big wings with purple diamond markings."
@@ -145,7 +145,7 @@ assets:
   front_anim:            # anim_front.png 64x128, two frames stacked
   back_sprite:           # back.png       64x64, same 16 colors as the front
   icon:                  # icon.png       32x64, two frames stacked
-  footprint: "hgss:430"  # footprint.png  16x16, black and white
+  footprint: "hgss:430"
   shiny_palette: "assets/shiny/bolthook.json"
   cry: "assets/cries/bolthook.json" # sound file
 

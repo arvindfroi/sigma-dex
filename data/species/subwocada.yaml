@@ -112,25 +112,25 @@ design:
                      egg groups, egg cycles, category, description, body shape, movement,
                      concept, footprint]
   claude_sure:             # how sure Claude is about each field it filled in, 0-100 (docs/DEX_DATA.md#letting-claude-fill-in-a-pokemon)
-    level-up moves: 79
-    "TM/HM moves": 84
-    tutor moves: 74
-    egg moves: 74
-    height: 90
-    weight: 90
+    level-up moves: 70
+    "TM/HM moves": 75
+    tutor moves: 65
+    egg moves: 65
+    height: 65
+    weight: 65
     body color: 90
     catch rate: 60
-    base exp: 85
-    growth rate: 71
+    base exp: 55
+    growth rate: 74
     base friendship: 90
-    gender: 75
-    egg groups: 65
+    gender: 80
+    egg groups: 68
     egg cycles: 65
-    category: 90
-    description: 90
+    category: 60
+    description: 60
     body shape: 80
     movement: 80
-    concept: 75
+    concept: 60
     footprint: 60
   body_shape: an insect body with a hard shell
   movement: It crawls along the ground on its legs.
@@ -143,7 +143,7 @@ assets:
   front_anim:            # anim_front.png 64x128, two frames stacked
   back_sprite:           # back.png       64x64, same 16 colors as the front
   icon:                  # icon.png       32x64, two frames stacked
-  footprint: "hgss:401"  # footprint.png  16x16, black and white
+  footprint: "hgss:401"
   shiny_palette: "assets/shiny/subwocada.json"
   cry:                   # sound file
 

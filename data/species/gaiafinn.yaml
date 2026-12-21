@@ -122,23 +122,23 @@ design:
     body shape: 80
     look: 80
     movement: 80
-    level-up moves: 62
-    "TM/HM moves": 67
-    tutor moves: 57
-    egg moves: 57
+    level-up moves: 60
+    "TM/HM moves": 65
+    tutor moves: 55
+    egg moves: 55
     body color: 80
     catch rate: 60
-    base exp: 85
-    growth rate: 54
+    base exp: 55
+    growth rate: 53
     base friendship: 90
     gender: 54
-    egg groups: 53
+    egg groups: 52
     egg cycles: 65
     height: 65
     weight: 65
-    category: 70
-    description: 70
-    concept: 75
+    category: 60
+    description: 60
+    concept: 60
   body_shape: an upright body on two legs with a tail
   movement: It walks upright on two legs.
   look: "It is a muscular, shark-like fighter with brown skin covered in black spots and a tan belly. It has a shark head with a dorsal fin, sharp teeth, big brown boxing gloves on its arms, strong clawed legs, and a shark tail fin."
@@ -150,7 +150,7 @@ assets:
   front_anim:            # anim_front.png 64x128, two frames stacked
   back_sprite:           # back.png       64x64, same 16 colors as the front
   icon:                  # icon.png       32x64, two frames stacked
-  footprint: "hgss:444"  # footprint.png  16x16, black and white
+  footprint: "hgss:444"
   shiny_palette: "assets/shiny/gaiafinn.json"
   cry: "assets/cries/gaiafinn.json" # sound file
 

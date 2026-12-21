@@ -126,21 +126,21 @@ design:
     movement: 80
     height: 65
     weight: 65
-    level-up moves: 58
-    "TM/HM moves": 63
-    tutor moves: 53
-    egg moves: 53
+    level-up moves: 61
+    "TM/HM moves": 66
+    tutor moves: 56
+    egg moves: 56
     body color: 90
     catch rate: 60
     base exp: 85
-    growth rate: 44
+    growth rate: 55
     base friendship: 90
-    gender: 72
-    egg groups: 45
-    egg cycles: 65
-    category: 70
-    description: 70
-    concept: 75
+    gender: 75
+    egg groups: 55
+    egg cycles: 55
+    category: 60
+    description: 60
+    concept: 60
   body_shape: an upright body on two legs with a tail
   movement: It walks upright on two legs.
   look: "It is a white rooster-like bird standing upright, with a red comb, yellow beak and yellow clawed feet. It has two raised bone arms, each coming out of a giant brown drumstick-shaped lump on its shoulder, lavender shading along its back and a long tapering lavender tail with red spikes. In flight it spreads feathered wings and flames burst from the drumsticks."
@@ -152,7 +152,7 @@ assets:
   front_anim:            # anim_front.png 64x128, two frames stacked
   back_sprite:           # back.png       64x64, same 16 colors as the front
   icon:                  # icon.png       32x64, two frames stacked
-  footprint: "hgss:257"  # footprint.png  16x16, black and white
+  footprint: "hgss:257"
   shiny_palette:         # shiny.pal      the 16 colors of the shiny version
   cry: "assets/cries/roostasaur.json" # sound file
 

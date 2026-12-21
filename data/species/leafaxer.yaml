@@ -134,17 +134,17 @@ design:
     body shape: 80
     look: 80
     movement: 80
-    level-up moves: 61
-    "TM/HM moves": 66
-    tutor moves: 56
+    level-up moves: 62
+    "TM/HM moves": 67
+    tutor moves: 57
     body color: 80
     catch rate: 90
     base exp: 85
     base friendship: 90
     height: 65
-    category: 70
-    description: 70
-    concept: 75
+    category: 60
+    description: 60
+    concept: 60
   body_shape: a quadruped body # for the sprite studio, e.g. a quadruped body (docs/ART.md#the-sprite-studio)
   movement: It crawls along the ground on its legs.
   look: "It is a long, green dragon-like lizard covered in leaf-like scales, with grey steel plates along its belly and back and grey spikes down its spine. It has a steel crescent blade on its head and a long curled tail ending in a large grey axe blade, on four clawed legs."
@@ -156,7 +156,7 @@ assets:
   front_anim:            # anim_front.png 64x128, two frames stacked
   back_sprite:           # back.png       64x64, same 16 colors as the front
   icon:                  # icon.png       32x64, two frames stacked
-  footprint: "hgss:3"    # footprint.png  16x16, black and white
+  footprint: "hgss:3"
   shiny_palette: "assets/shiny/leafaxer.json"
   cry: "assets/cries/leafaxer.json" # sound file
 

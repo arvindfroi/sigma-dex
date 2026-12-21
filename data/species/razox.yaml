@@ -119,23 +119,23 @@ design:
     body shape: 80
     look: 80
     movement: 80
-    level-up moves: 58
-    "TM/HM moves": 63
-    tutor moves: 53
-    egg moves: 53
+    level-up moves: 63
+    "TM/HM moves": 68
+    tutor moves: 58
+    egg moves: 58
     body color: 80
     catch rate: 60
     base exp: 85
-    growth rate: 59
+    growth rate: 51
     base friendship: 90
-    gender: 47
-    egg groups: 47
+    gender: 54
+    egg groups: 45
     egg cycles: 65
     height: 65
     weight: 65
-    category: 70
-    description: 70
-    concept: 75
+    category: 60
+    description: 60
+    concept: 60
   body_shape: a quadruped body # for the sprite studio, e.g. a quadruped body (docs/ART.md#the-sprite-studio)
   movement: It walks on four legs. # e.g. It walks on four legs. / It floats in the air.
   look: "It is a small buffalo-like creature with a pink body, a blue-grey furry mane on its head and back, and a round pink snout. Two clear ice-blue crystal wings stick out from its head like horns, with more ice shards on its back. It has four short pink legs."
@@ -147,7 +147,7 @@ assets:
   front_anim:            # anim_front.png 64x128, two frames stacked
   back_sprite:           # back.png       64x64, same 16 colors as the front
   icon:                  # icon.png       32x64, two frames stacked
-  footprint: "hgss:473"  # footprint.png  16x16, black and white
+  footprint: "hgss:473"
   shiny_palette: "assets/shiny/razox.json"
   cry: "assets/cries/razox.json" # sound file
 

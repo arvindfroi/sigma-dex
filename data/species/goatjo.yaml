@@ -120,23 +120,23 @@ design:
     body shape: 80
     look: 80
     movement: 80
-    level-up moves: 52
-    "TM/HM moves": 57
-    tutor moves: 47
-    egg moves: 47
+    level-up moves: 69
+    "TM/HM moves": 74
+    tutor moves: 64
+    egg moves: 64
     body color: 80
     catch rate: 90
-    base exp: 90
+    base exp: 55
     growth rate: 90
-    base friendship: 90
-    gender: 90
+    base friendship: 55
+    gender: 75
     egg groups: 90
     egg cycles: 90
-    height: 45
-    weight: 45
-    category: 70
-    description: 70
-    concept: 75
+    height: 55
+    weight: 55
+    category: 60
+    description: 60
+    concept: 60
     footprint: 60
   body_shape: a quadruped body # for the sprite studio, e.g. a quadruped body (docs/ART.md#the-sprite-studio)
   movement: It walks on four legs. # e.g. It walks on four legs. / It floats in the air.
@@ -149,7 +149,7 @@ assets:
   front_anim:            # anim_front.png 64x128, two frames stacked
   back_sprite:           # back.png       64x64, same 16 colors as the front
   icon:                  # icon.png       32x64, two frames stacked
-  footprint: "hgss:359"  # footprint.png  16x16, black and white
+  footprint: "hgss:359"
   shiny_palette:         # shiny.pal      the 16 colors of the shiny version
   cry: "assets/cries/goatjo.json" # sound file
 

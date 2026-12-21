@@ -117,14 +117,14 @@ design:
     base exp: 85
     growth rate: 52
     base friendship: 90
-    gender: 68
+    gender: 69
     egg groups: 74
     egg cycles: 65
     height: 55
     weight: 55
-    category: 70
-    description: 70
-    concept: 75
+    category: 60
+    description: 60
+    concept: 60
   body_shape: a quadruped body # for the sprite studio, e.g. a quadruped body (docs/ART.md#the-sprite-studio)
   movement: It walks on four legs. # e.g. It walks on four legs. / It floats in the air.
   look: it is a little dog # what it looks like, a few plain sentences: It is a ...
@@ -136,7 +136,7 @@ assets:
   front_anim:            # anim_front.png 64x128, two frames stacked
   back_sprite:           # back.png       64x64, same 16 colors as the front
   icon:                  # icon.png       32x64, two frames stacked
-  footprint: "hgss:149"  # footprint.png  16x16, black and white
+  footprint: "hgss:149"
   shiny_palette:         # shiny.pal      the 16 colors of the shiny version
   cry:                   # sound file
 

@@ -130,15 +130,15 @@ design:
     body color: 80
     catch rate: 60
     base exp: 85
-    growth rate: 51
+    growth rate: 52
     base friendship: 90
-    gender: 66
+    gender: 67
     egg groups: 47
     egg cycles: 65
     height: 65
     weight: 65
-    category: 70
-    description: 70
+    category: 60
+    description: 60
     footprint: 60
   body_shape: an upright body on two legs without a tail
   movement: Like a Chimpanzee # e.g. It walks on four legs. / It floats in the air.
@@ -151,7 +151,7 @@ assets:
   front_anim:            # anim_front.png 64x128, two frames stacked
   back_sprite:           # back.png       64x64, same 16 colors as the front
   icon:                  # icon.png       32x64, two frames stacked
-  footprint: "hgss:56"   # footprint.png  16x16, black and white
+  footprint: "hgss:56"
   shiny_palette: "assets/shiny/julius.json"
   cry: "assets/cries/julius.json" # sound file
 

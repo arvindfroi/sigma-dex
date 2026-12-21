@@ -129,19 +129,19 @@ design:
     body shape: 80
     look: 80
     movement: 80
-    level-up moves: 59
-    "TM/HM moves": 64
-    tutor moves: 54
+    level-up moves: 65
+    "TM/HM moves": 70
+    tutor moves: 60
     body color: 65
-    catch rate: 55
+    catch rate: 60
     base exp: 55
     growth rate: 59
     base friendship: 90
-    gender: 67
-    egg groups: 45
+    gender: 70
+    egg groups: 55
     egg cycles: 65
     weight: 65
-    concept: 75
+    concept: 60
   body_shape: several bodies joined together
   movement: It crawls along the ground on its legs.
   look: "It is an old tank covered in moss and swamp grass, with brown rusty armour, six wheels on caterpillar tracks (two of them pale wooden log slices) and a long cannon barrel with a square end on its turret. Two small round creatures with sleepy eyes peek out from under grassy lids on the turret and the hull."
@@ -153,7 +153,7 @@ assets:
   front_anim:            # anim_front.png 64x128, two frames stacked
   back_sprite:           # back.png       64x64, same 16 colors as the front
   icon:                  # icon.png       32x64, two frames stacked
-  footprint: "hgss:411"  # footprint.png  16x16, black and white
+  footprint: "hgss:411"
   shiny_palette: "assets/shiny/panzerien.json"
   cry: "assets/cries/panzerien.json" # sound file
 

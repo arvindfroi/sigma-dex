@@ -129,20 +129,20 @@ design:
     body shape: 80
     look: 80
     movement: 80
-    level-up moves: 59
-    "TM/HM moves": 64
-    tutor moves: 54
+    level-up moves: 57
+    "TM/HM moves": 62
+    tutor moves: 52
     body color: 80
     catch rate: 60
-    base exp: 85
+    base exp: 55
     growth rate: 68
     base friendship: 90
-    gender: 57
-    egg groups: 49
+    gender: 59
+    egg groups: 48
     egg cycles: 65
-    category: 90
-    description: 90
-    concept: 75
+    category: 60
+    description: 60
+    concept: 60
   body_shape: a body with one pair of wings
   movement: "It flies, flapping its wings."
   look: "It is a robot-like bird with a dark navy body, a yellow belly, and a red lightning bolt on its chest. It has a dark visor over red eyes, a red-orange beak, a spiky blue and yellow crest, and two big blue and yellow wings with round yellow joints. It has two long legs with yellow claws and a long blue and yellow tail."
@@ -154,7 +154,7 @@ assets:
   front_anim:            # anim_front.png 64x128, two frames stacked
   back_sprite:           # back.png       64x64, same 16 colors as the front
   icon:                  # icon.png       32x64, two frames stacked
-  footprint: "hgss:277"  # footprint.png  16x16, black and white
+  footprint: "hgss:277"
   shiny_palette: "assets/shiny/zapitera.json"
   cry: "assets/cries/zapitera.json" # sound file
 

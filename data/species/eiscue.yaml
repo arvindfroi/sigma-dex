@@ -118,24 +118,24 @@ design:
     body shape: 80
     look: 80
     movement: 80
-    level-up moves: 73
-    "TM/HM moves": 78
-    tutor moves: 68
-    egg moves: 68
+    level-up moves: 80
+    "TM/HM moves": 85
+    tutor moves: 75
+    egg moves: 75
     body color: 80
     EV yield: 85
     catch rate: 60
     base exp: 85
-    growth rate: 59
+    growth rate: 80
     base friendship: 90
-    gender: 74
-    egg groups: 46
+    gender: 83
+    egg groups: 55
     egg cycles: 65
     height: 65
     weight: 65
-    category: 70
-    description: 70
-    concept: 75
+    category: 60
+    description: 60
+    concept: 60
   body_shape: an upright body on two legs with a tail
   movement: It walks upright on two legs.
   look: "It is a small black penguin with a white oval belly, thin orange legs and white-tipped flippers. On its head sits a big light blue block of ice shaped like a slot machine, with three windows showing glowing yellow lucky sevens and a small propeller-like fin on the side."
@@ -147,7 +147,7 @@ assets:
   front_anim:            # anim_front.png 64x128, two frames stacked
   back_sprite:           # back.png       64x64, same 16 colors as the front
   icon:                  # icon.png       32x64, two frames stacked
-  footprint: "hgss:393"  # footprint.png  16x16, black and white
+  footprint: "hgss:393"
   shiny_palette:         # shiny.pal      the 16 colors of the shiny version
   cry: "assets/cries/eiscue.json" # sound file
 

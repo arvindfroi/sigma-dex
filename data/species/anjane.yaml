@@ -118,12 +118,12 @@ design:
     body color: 90
     catch rate: 60
     base exp: 85
-    growth rate: 59
+    growth rate: 56
     base friendship: 90
-    gender: 63
+    gender: 65
     egg groups: 40
     egg cycles: 65
-    concept: 75
+    concept: 60
   body_shape: a head and legs # for the sprite studio, e.g. a quadruped body (docs/ART.md#the-sprite-studio)
   movement: It walks on its legs. # e.g. It walks on four legs. / It floats in the air.
   look: "It is a tiny purple doll-like body with a round head, hidden under a huge dome of dark navy-blue hair that falls to the ground in two thick legs with rounded boot-like ends. A glowing white-pink orb crackling with purple lightning sits on top of the hair."
@@ -135,7 +135,7 @@ assets:
   front_anim:            # anim_front.png 64x128, two frames stacked
   back_sprite:           # back.png       64x64, same 16 colors as the front
   icon:                  # icon.png       32x64, two frames stacked
-  footprint: "hgss:106"  # footprint.png  16x16, black and white
+  footprint: "hgss:106"
   shiny_palette:         # shiny.pal      the 16 colors of the shiny version
   cry: "assets/cries/anjane.json" # sound file
 

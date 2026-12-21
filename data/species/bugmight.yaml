@@ -120,19 +120,19 @@ design:
     body shape: 80
     look: 80
     movement: 80
-    level-up moves: 69
-    "TM/HM moves": 74
-    tutor moves: 64
-    egg moves: 64
+    level-up moves: 70
+    "TM/HM moves": 75
+    tutor moves: 65
+    egg moves: 65
     body color: 80
     catch rate: 60
     base exp: 85
-    growth rate: 55
+    growth rate: 56
     base friendship: 90
     gender: 71
-    egg groups: 62
-    egg cycles: 65
-    concept: 75
+    egg groups: 63
+    egg cycles: 55
+    concept: 60
   body_shape: a body with one pair of wings
   movement: It walks upright on two legs.
   look: "It is a muscular, upright insect-like creature with a yellow head, big dark-blue eyes, a wide grin and two long yellow antennae. Its body is dark blue with red and white stripes and red abs, it has spiky yellow tufts on its forearms, a yellow belt, yellow boots with pointed toes, and large translucent golden veined wings."
@@ -144,7 +144,7 @@ assets:
   front_anim:            # anim_front.png 64x128, two frames stacked
   back_sprite:           # back.png       64x64, same 16 colors as the front
   icon:                  # icon.png       32x64, two frames stacked
-  footprint: "hgss:214"  # footprint.png  16x16, black and white
+  footprint: "hgss:214"
   shiny_palette: "assets/shiny/bugmight.json"
   cry: "assets/cries/bugmight.json" # sound file
 

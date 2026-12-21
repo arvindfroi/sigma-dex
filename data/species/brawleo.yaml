@@ -144,7 +144,7 @@ design:
     egg cycles: 65
     height: 45
     weight: 35
-    concept: 75
+    concept: 60
   body_shape: a quadruped body # for the sprite studio, e.g. a quadruped body (docs/ART.md#the-sprite-studio)
   movement: It walks on four legs. # e.g. It walks on four legs. / It floats in the air.
   look: "It is a large spaniel-like dog with black and tan fur, a cream chest and legs covered in black diamond-shaped spots. It has very long, thick, curly black ears that it can swing like fists, brown eyes, black paw pads and a bushy tail with a cream tip."
@@ -156,7 +156,7 @@ assets:
   front_anim:            # anim_front.png 64x128, two frames stacked
   back_sprite:           # back.png       64x64, same 16 colors as the front
   icon:                  # icon.png       32x64, two frames stacked
-  footprint: "hgss:59"   # footprint.png  16x16, black and white
+  footprint: "hgss:59"
   shiny_palette: "assets/shiny/brawleo.json"
   cry: "assets/cries/brawleo.json" # sound file
 

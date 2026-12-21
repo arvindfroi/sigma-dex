@@ -125,12 +125,12 @@ design:
     base exp: 85
     growth rate: 59
     base friendship: 90
-    gender: 69
+    gender: 70
     egg groups: 44
     egg cycles: 65
-    category: 90
-    description: 90
-    concept: 75
+    category: 60
+    description: 60
+    concept: 60
   body_shape: a head and a base # for the sprite studio, e.g. a quadruped body (docs/ART.md#the-sprite-studio)
   movement: It floats in the air. # e.g. It walks on four legs. / It floats in the air.
   look: "It is a smooth cream-white round head on a long thin white curved stalk like a hook, with closed smiling eyes and a small round open mouth. The stalk rises out of a flat swirling purple hole filled with stars, edged with black and pale green."
@@ -142,7 +142,7 @@ assets:
   front_anim:            # anim_front.png 64x128, two frames stacked
   back_sprite:           # back.png       64x64, same 16 colors as the front
   icon:                  # icon.png       32x64, two frames stacked
-  footprint: "hgss:425"  # footprint.png  16x16, black and white
+  footprint: "hgss:425"
   shiny_palette: "assets/shiny/riftbloom.json"
   cry: "assets/cries/riftbloom.json" # sound file
 

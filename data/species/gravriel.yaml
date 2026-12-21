@@ -134,7 +134,7 @@ design:
     gender: 75
     egg groups: 90
     egg cycles: 90
-    concept: 75
+    concept: 60
   body_shape: an upright body on two legs without a tail
   movement: It floats in the air. # e.g. It walks on four legs. / It floats in the air.
   look: "It is a tall ghostly figure in a ragged black pirate coat and tricorn hat covered in barnacles and shells. Its face has a beak-like nose and blue eyes, hidden behind a hanging beard of green seaweed, with tattered seaweed draping its sleeves and a clawed hand holding a rusty cutlass."
@@ -146,7 +146,7 @@ assets:
   front_anim:            # anim_front.png 64x128, two frames stacked
   back_sprite:           # back.png       64x64, same 16 colors as the front
   icon:                  # icon.png       32x64, two frames stacked
-  footprint: "hgss:355"  # footprint.png  16x16, black and white
+  footprint: "hgss:355"
   shiny_palette: "assets/shiny/gravriel.json"
   cry: "assets/cries/gravriel.json" # sound file
 

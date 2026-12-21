@@ -136,8 +136,8 @@ design:
     egg cycles: 65
     height: 65
     weight: 65
-    category: 70
-    description: 70
+    category: 60
+    description: 60
   body_shape: an insect body with a hard shell
   movement: "It flies, flapping its wings."
   look: "It is a beetle-like creature with a round orange shell, three thin pale-blue wings on its back and several thin green legs. A green curled spiral horn with an orange tip points forward at the front, and a long green stalk ending in a flared orange cone sticks out at the rear."
@@ -149,7 +149,7 @@ assets:
   front_anim:            # anim_front.png 64x128, two frames stacked
   back_sprite:           # back.png       64x64, same 16 colors as the front
   icon:                  # icon.png       32x64, two frames stacked
-  footprint: "hgss:469"  # footprint.png  16x16, black and white
+  footprint: "hgss:469"
   shiny_palette: "assets/shiny/ambcoptr.json"
   cry: "assets/cries/ambcoptr.json" # sound file
 

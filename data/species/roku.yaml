@@ -120,18 +120,18 @@ design:
     body shape: 80
     look: 80
     movement: 80
-    level-up moves: 56
-    "TM/HM moves": 61
-    tutor moves: 51
+    level-up moves: 54
+    "TM/HM moves": 59
+    tutor moves: 49
     catch rate: 55
     base exp: 85
     growth rate: 57
     base friendship: 90
-    gender: 60
-    egg groups: 51
+    gender: 62
+    egg groups: 50
     egg cycles: 65
-    category: 90
-    description: 90
+    category: 60
+    description: 60
     footprint: 60
   body_shape: an upright body on two legs without a tail
   movement: It walks upright on two legs.
@@ -144,7 +144,7 @@ assets:
   front_anim:            # anim_front.png 64x128, two frames stacked
   back_sprite:           # back.png       64x64, same 16 colors as the front
   icon:                  # icon.png       32x64, two frames stacked
-  footprint: "hgss:378"  # footprint.png  16x16, black and white
+  footprint: "hgss:378"
   shiny_palette:         # shiny.pal      the 16 colors of the shiny version
   cry: "assets/cries/roku.json" # sound file
 

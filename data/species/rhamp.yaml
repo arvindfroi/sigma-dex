@@ -125,23 +125,23 @@ design:
                      catch rate, base exp, growth rate, base friendship, gender, egg groups,
                      egg cycles, category, description, concept, footprint]
   claude_sure:             # how sure Claude is about each field it filled in, 0-100 (docs/DEX_DATA.md#letting-claude-fill-in-a-pokemon)
-    gender: 60
+    level-up moves: 53
+    "TM/HM moves": 58
+    tutor moves: 48
     height: 55
-    weight: 35
-    concept: 75
-    base exp: 85
-    category: 70
-    footprint: 60
+    weight: 55
     body color: 90
     catch rate: 60
-    egg cycles: 65
-    egg groups: 45
-    "TM/HM moves": 58
-    description: 70
+    base exp: 85
     growth rate: 47
-    tutor moves: 48
-    level-up moves: 53
     base friendship: 90
+    gender: 60
+    egg groups: 45
+    egg cycles: 65
+    category: 60
+    description: 60
+    concept: 60
+    footprint: 60
   body_shape: a body with fins # for the sprite studio, e.g. a quadruped body (docs/ART.md#the-sprite-studio)
   movement: "It floats in the air, swimming with its fins."
   look: "Its a rock pokemon using its psycic powers to make sparks with rocks, wich project an electric shark over itself."
@@ -153,7 +153,7 @@ assets:
   front_anim:            # anim_front.png 64x128, two frames stacked
   back_sprite:           # back.png       64x64, same 16 colors as the front
   icon:                  # icon.png       32x64, two frames stacked
-  footprint: "hgss:337"  # footprint.png  16x16, black and white
+  footprint: "hgss:337"
   shiny_palette: "assets/shiny/rhamp.json"
   cry:                   # sound file
 

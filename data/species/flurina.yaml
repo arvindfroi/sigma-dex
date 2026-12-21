@@ -129,8 +129,8 @@ design:
     egg cycles: 65
     height: 65
     weight: 65
-    category: 70
-    description: 70
+    category: 60
+    description: 60
   body_shape: tentacles or many legs # for the sprite studio, e.g. a quadruped body (docs/ART.md#the-sprite-studio)
   movement: It crawls along the ground on its many legs.
   look: "It is a pink creature with a faceted pink crystal gem body, a small round pink head with two big shiny black eyes in a heart-shaped pale patch and no mouth, two long thin curled pink arms and four long thin ribbon-like pink legs."
@@ -142,7 +142,7 @@ assets:
   front_anim:            # anim_front.png 64x128, two frames stacked
   back_sprite:           # back.png       64x64, same 16 colors as the front
   icon:                  # icon.png       32x64, two frames stacked
-  footprint: "hgss:47"   # footprint.png  16x16, black and white
+  footprint: "hgss:47"
   shiny_palette:         # shiny.pal      the 16 colors of the shiny version
   cry: "assets/cries/flurina.json" # sound file
 

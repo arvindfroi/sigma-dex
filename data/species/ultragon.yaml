@@ -138,22 +138,22 @@ design:
   claude_sure:             # how sure Claude is about each field it filled in, 0-100 (docs/DEX_DATA.md#letting-claude-fill-in-a-pokemon)
     look: 80
     movement: 80
-    level-up moves: 77
-    "TM/HM moves": 82
-    tutor moves: 72
+    level-up moves: 80
+    "TM/HM moves": 85
+    tutor moves: 75
     body color: 80
     catch rate: 90
     base exp: 85
     growth rate: 90
-    base friendship: 66
-    gender: 77
-    egg groups: 50
+    base friendship: 77
+    gender: 80
+    egg groups: 48
     egg cycles: 90
     height: 65
     weight: 65
-    category: 70
-    description: 70
-    concept: 75
+    category: 60
+    description: 60
+    concept: 60
   body_shape: a body with two or more pairs of wings
   movement: "It flies, flapping its wings."
   look: "It is a dark navy-purple dragon with a long curved neck, a white belly, small gold horns and a hooked snout. It has two pairs of thin, translucent gold insect wings and gold spots on its body, and its long thin tail ends in a round ball striped navy and gold over white."
@@ -165,7 +165,7 @@ assets:
   front_anim:            # anim_front.png 64x128, two frames stacked
   back_sprite:           # back.png       64x64, same 16 colors as the front
   icon:                  # icon.png       32x64, two frames stacked
-  footprint: "hgss:373"  # footprint.png  16x16, black and white
+  footprint: "hgss:373"
   shiny_palette: "assets/shiny/ultragon.json"
   cry: "assets/cries/ultragon.json" # sound file
 

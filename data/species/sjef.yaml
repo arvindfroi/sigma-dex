@@ -125,15 +125,15 @@ design:
     body color: 80
     catch rate: 60
     base exp: 85
-    growth rate: 53
+    growth rate: 52
     base friendship: 90
     gender: 77
     egg groups: 45
     egg cycles: 65
     height: 45
     weight: 35
-    category: 70
-    description: 70
+    category: 60
+    description: 60
   body_shape: a body with one pair of wings
   movement: "It flies, flapping its wings."
   look: "It is a ghost wrapped in a white hooded cloak with black and white striped markings, with an orange oval mask-like face with three red-lit eyes, a red triangle mark and a jagged mouth. Two wide cloak wings spread from its sides, it has two black clawed hands and a long striped tail."
@@ -145,7 +145,7 @@ assets:
   front_anim:            # anim_front.png 64x128, two frames stacked
   back_sprite:           # back.png       64x64, same 16 colors as the front
   icon:                  # icon.png       32x64, two frames stacked
-  footprint: "hgss:354"  # footprint.png  16x16, black and white
+  footprint: "hgss:354"
   shiny_palette: "assets/shiny/sjef.json"
   cry: "assets/cries/sjef.json" # sound file
 

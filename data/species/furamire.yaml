@@ -138,9 +138,9 @@ design:
     base friendship: 90
     egg groups: 44
     egg cycles: 65
-    category: 90
-    description: 90
-    concept: 75
+    category: 60
+    description: 60
+    concept: 60
   body_shape: an upright body on two legs without a tail
   movement: It walks upright on two legs.
   look: "It is a slim, tall brown furry humanoid creature with a tan chest, tan fluffy paws, and very long brown hair with cream and pink tips hanging down like long ears. It has a hair bun with a pink flower, small pointed ears, and big fluffy rounded feet."
@@ -152,7 +152,7 @@ assets:
   front_anim:            # anim_front.png 64x128, two frames stacked
   back_sprite:           # back.png       64x64, same 16 colors as the front
   icon:                  # icon.png       32x64, two frames stacked
-  footprint: "hgss:77"   # footprint.png  16x16, black and white
+  footprint: "hgss:77"
   shiny_palette: "assets/shiny/furamire.json"
   cry: "assets/cries/furamire.json" # sound file
 

@@ -107,8 +107,8 @@ design:
                      "TM/HM moves", tutor moves, egg moves, category, description, look,
                      body shape, movement, footprint]
   claude_sure:             # how sure Claude is about each field it filled in, 0-100 (docs/DEX_DATA.md#letting-claude-fill-in-a-pokemon)
-    height: 70
-    weight: 70
+    height: 65
+    weight: 65
     body color: 90
     catch rate: 55
     base exp: 85
@@ -121,8 +121,8 @@ design:
     "TM/HM moves": 85
     tutor moves: 75
     egg moves: 75
-    category: 90
-    description: 90
+    category: 60
+    description: 60
     look: 80
     body shape: 80
     movement: 80
@@ -138,7 +138,7 @@ assets:
   front_anim:            # anim_front.png 64x128, two frames stacked
   back_sprite:           # back.png       64x64, same 16 colors as the front
   icon:                  # icon.png       32x64, two frames stacked
-  footprint: "hgss:429"  # footprint.png  16x16, black and white
+  footprint: "hgss:429"
   shiny_palette: "assets/shiny/whyrmshade.json"
   cry: "assets/cries/whyrmshade.json" # sound file
 

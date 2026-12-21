@@ -130,14 +130,14 @@ design:
     body color: 80
     catch rate: 60
     base exp: 85
-    growth rate: 51
+    growth rate: 52
     base friendship: 90
-    gender: 66
+    gender: 67
     egg groups: 47
     egg cycles: 65
-    category: 90
-    description: 90
-    concept: 75
+    category: 60
+    description: 60
+    concept: 60
   body_shape:            # for the sprite studio, e.g. a quadruped body (docs/ART.md#the-sprite-studio)
   movement: It walks on its legs and knuckles.
   look: "It is a huge, heavy grey gorilla with very long, thick arms and big brown knuckles, covered in shaggy grey fur with dark grey stone-like armour plates on its chest, shoulders and arms. It has a brown bald face with small yellow eyes, a heavy brow and a red battle scar."
@@ -149,7 +149,7 @@ assets:
   front_anim:            # anim_front.png 64x128, two frames stacked
   back_sprite:           # back.png       64x64, same 16 colors as the front
   icon:                  # icon.png       32x64, two frames stacked
-  footprint: "hgss:351"  # footprint.png  16x16, black and white
+  footprint: "hgss:351"
   shiny_palette:         # shiny.pal      the 16 colors of the shiny version
   cry: "assets/cries/yanklet.json" # sound file
 

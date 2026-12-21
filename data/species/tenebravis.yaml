@@ -115,22 +115,22 @@ design:
                      base friendship, gender, egg groups, egg cycles, category, description,
                      look, body shape, concept, footprint]
   claude_sure:             # how sure Claude is about each field it filled in, 0-100 (docs/DEX_DATA.md#letting-claude-fill-in-a-pokemon)
-    look: 80
-    gender: 75
-    height: 90
-    weight: 90
-    concept: 75
-    base exp: 85
-    category: 90
-    footprint: 60
+    height: 65
+    weight: 65
     body color: 90
+    catch rate: 60
+    base exp: 55
+    growth rate: 58
+    base friendship: 90
+    gender: 58
+    egg groups: 49
+    egg cycles: 65
+    category: 60
+    description: 60
+    look: 80
     body shape: 80
-    catch rate: 90
-    egg cycles: 90
-    egg groups: 90
-    description: 90
-    growth rate: 90
-    base friendship: 81
+    concept: 60
+    footprint: 60
   body_shape: a body with one pair of wings
   movement: It walks on four legs. # e.g. It walks on four legs. / It floats in the air.
   look: "It is a large dark four-legged beast with a shaggy white mane on its chest, a bone-white beak-like face with red eyes and two long black horns. It has huge dark red and black bat-like wings, big clawed paws, a long tail with a pointed tip and a golden halo above its head."
@@ -142,7 +142,7 @@ assets:
   front_anim:            # anim_front.png 64x128, two frames stacked
   back_sprite:           # back.png       64x64, same 16 colors as the front
   icon:                  # icon.png       32x64, two frames stacked
-  footprint: "hgss:197"  # footprint.png  16x16, black and white
+  footprint: "hgss:197"
   shiny_palette: "assets/shiny/tenebravis.json"
   cry:                   # sound file
 

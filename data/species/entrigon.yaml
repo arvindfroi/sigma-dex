@@ -130,19 +130,19 @@ design:
     catch rate: 90
     base exp: 85
     growth rate: 90
-    base friendship: 52
+    base friendship: 51
     gender: 75
     egg groups: 90
     egg cycles: 90
-    level-up moves: 62
-    "TM/HM moves": 67
-    tutor moves: 57
-    category: 70
-    description: 70
+    level-up moves: 65
+    "TM/HM moves": 70
+    tutor moves: 60
+    category: 60
+    description: 60
     look: 80
     body shape: 80
     movement: 80
-    concept: 75
+    concept: 60
     footprint: 60
   body_shape: a quadruped body # for the sprite studio, e.g. a quadruped body (docs/ART.md#the-sprite-studio)
   movement: It walks on four legs. # e.g. It walks on four legs. / It floats in the air.
@@ -155,7 +155,7 @@ assets:
   front_anim:            # anim_front.png 64x128, two frames stacked
   back_sprite:           # back.png       64x64, same 16 colors as the front
   icon:                  # icon.png       32x64, two frames stacked
-  footprint: "hgss:310"  # footprint.png  16x16, black and white
+  footprint: "hgss:310"
   shiny_palette: "assets/shiny/entrigon.json"
   cry: "assets/cries/entrigon.json" # sound file
 

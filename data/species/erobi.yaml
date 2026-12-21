@@ -126,10 +126,10 @@ design:
     base exp: 85
     growth rate: 52
     base friendship: 90
-    gender: 76
+    gender: 77
     egg groups: 70
     egg cycles: 65
-    concept: 75
+    concept: 60
   body_shape: a body with one pair of wings
   movement: "It flies, flapping its wings."
   look: "It is a small, round, white bird with a bright yellow fluffy face marked with a black smiley face of two dot eyes and a curved smile. It has white wings with a small black lightning mark, a short white tail and thin black legs with claws."
@@ -141,7 +141,7 @@ assets:
   front_anim:            # anim_front.png 64x128, two frames stacked
   back_sprite:           # back.png       64x64, same 16 colors as the front
   icon:                  # icon.png       32x64, two frames stacked
-  footprint: "hgss:16"   # footprint.png  16x16, black and white
+  footprint: "hgss:16"
   shiny_palette:         # shiny.pal      the 16 colors of the shiny version
   cry: "assets/cries/erobi.json" # sound file
 

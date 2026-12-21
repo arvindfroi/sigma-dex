@@ -115,21 +115,21 @@ design:
     body shape: 80
     look: 80
     movement: 80
-    level-up moves: 69
-    "TM/HM moves": 74
-    tutor moves: 64
-    egg moves: 64
+    level-up moves: 67
+    "TM/HM moves": 72
+    tutor moves: 62
+    egg moves: 62
     body color: 80
     catch rate: 60
     base exp: 85
-    growth rate: 63
+    growth rate: 66
     base friendship: 90
-    gender: 62
-    egg groups: 54
+    gender: 66
+    egg groups: 66
     egg cycles: 65
-    category: 90
-    description: 90
-    concept: 75
+    category: 60
+    description: 60
+    concept: 60
   body_shape: an upright body on two legs without a tail
   movement: It walks upright on two legs.
   look: "It is a small, round, pale white creature with a faint lilac sheen, sitting cross-legged with long thick curved arms raised to its head. It wears a tall pointed hat that looks like crumpled silver foil, and its eyes are closed with a small open mouth."
@@ -141,7 +141,7 @@ assets:
   front_anim:            # anim_front.png 64x128, two frames stacked
   back_sprite:           # back.png       64x64, same 16 colors as the front
   icon:                  # icon.png       32x64, two frames stacked
-  footprint: "hgss:307"  # footprint.png  16x16, black and white
+  footprint: "hgss:307"
   shiny_palette: "assets/shiny/alminimonk.json"
   cry: "assets/cries/alminimonk.json" # sound file
 

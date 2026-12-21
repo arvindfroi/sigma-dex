@@ -119,20 +119,20 @@ design:
     body shape: 80
     look: 80
     movement: 80
-    level-up moves: 53
-    "TM/HM moves": 58
-    tutor moves: 48
+    level-up moves: 54
+    "TM/HM moves": 59
+    tutor moves: 49
     body color: 80
     catch rate: 60
     base exp: 55
-    growth rate: 57
+    growth rate: 56
     base friendship: 90
     gender: 74
     egg groups: 61
     egg cycles: 65
-    category: 70
-    description: 70
-    concept: 75
+    category: 60
+    description: 60
+    concept: 60
   body_shape: an insect body with a hard shell
   movement: "It flies, flapping its wings."
   look: "It is a green scorpion-like creature with a long curved snake-like neck and head, a pale grey stripe down the neck, a yellow diamond on its forehead, a yellow eye and two curved dark fangs. It has four clear insect wings, six jointed green legs ending in dark brown claws, a black segmented abdomen and a long curved tail with a yellow diamond and a dark stinger."
@@ -144,7 +144,7 @@ assets:
   front_anim:            # anim_front.png 64x128, two frames stacked
   back_sprite:           # back.png       64x64, same 16 colors as the front
   icon:                  # icon.png       32x64, two frames stacked
-  footprint: "hgss:452"  # footprint.png  16x16, black and white
+  footprint: "hgss:452"
   shiny_palette: "assets/shiny/dreadfang.json"
   cry: "assets/cries/dreadfang.json" # sound file
 

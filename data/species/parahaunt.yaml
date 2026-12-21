@@ -122,13 +122,13 @@ design:
     tutor moves: 75
     body color: 90
     catch rate: 60
-    base exp: 85
-    growth rate: 49
-    base friendship: 64
-    gender: 75
-    egg groups: 67
+    base exp: 55
+    growth rate: 51
+    base friendship: 63
+    gender: 77
+    egg groups: 68
     egg cycles: 65
-    concept: 75
+    concept: 60
   body_shape: tentacles or many legs # for the sprite studio, e.g. a quadruped body (docs/ART.md#the-sprite-studio)
   movement: It floats in the air. # e.g. It walks on four legs. / It floats in the air.
   look: "It is a grey smoky ghost with a long draping body of wavy tentacle-like wisps, wearing a dark grey fedora with a jewelled purple band and a purple-glowing eye. It holds a long jewelled cigarette holder in its mouth with a glowing red tip, trailing curls of grey smoke."
@@ -140,7 +140,7 @@ assets:
   front_anim:            # anim_front.png 64x128, two frames stacked
   back_sprite:           # back.png       64x64, same 16 colors as the front
   icon:                  # icon.png       32x64, two frames stacked
-  footprint: "hgss:200"  # footprint.png  16x16, black and white
+  footprint: "hgss:200"
   shiny_palette:         # shiny.pal      the 16 colors of the shiny version
   cry: "assets/cries/parahaunt.json" # sound file
 

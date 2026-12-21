@@ -108,21 +108,22 @@ encounters: []           # e.g. [{location: Route 1, method: grass, levels: 2-4,
 
 # --- Design ---
 design:
-  concept:               # what is it? one or two sentences
+  concept: A green jungle raptor with moss growing along its back and a roar that clears the treetops.
   name_origin:
   notes:
   wishes:                # for Claude: how it should play, move ideas
   claude_fill: false     # true = Claude may fill in what is missing
   # fields Claude filled in (people can change them)
   filled_by_claude: [level-up moves, "TM/HM moves", tutor moves, egg moves, category,
-                     description]
+                     description, concept, footprint]
   claude_sure:             # how sure Claude is about each field it filled in, 0-100 (docs/DEX_DATA.md#letting-claude-fill-in-a-pokemon)
-    category: 65
-    egg moves: 51
-    "TM/HM moves": 61
-    description: 65
-    tutor moves: 51
-    level-up moves: 56
+    level-up moves: 59
+    "TM/HM moves": 64
+    tutor moves: 54
+    egg moves: 54
+    category: 60
+    description: 60
+    concept: 70
   body_shape: an upright body on two legs with a tail
   movement: It walks upright on two legs.
   look: roars open moth  # what it looks like, a few plain sentences: It is a ...
@@ -134,7 +135,7 @@ assets:
   front_anim:            # anim_front.png 64x128, two frames stacked
   back_sprite:           # back.png       64x64, same 16 colors as the front
   icon:                  # icon.png       32x64, two frames stacked
-  footprint:             # footprint.png  16x16, black and white
+  footprint: "hgss:464"  # footprint.png  16x16, black and white
   shiny_palette: "assets/shiny/mossodon.json"
   cry: "assets/cries/mossodon.json" # sound file
 

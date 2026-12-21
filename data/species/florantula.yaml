@@ -124,9 +124,9 @@ design:
     body shape: 80
     look: 80
     movement: 80
-    level-up moves: 60
-    "TM/HM moves": 65
-    tutor moves: 55
+    level-up moves: 59
+    "TM/HM moves": 64
+    tutor moves: 54
     body color: 90
     catch rate: 60
     base exp: 55
@@ -137,9 +137,9 @@ design:
     egg cycles: 65
     height: 65
     weight: 65
-    category: 70
-    description: 70
-    concept: 75
+    category: 60
+    description: 60
+    concept: 60
   body_shape: tentacles or many legs # for the sprite studio, e.g. a quadruped body (docs/ART.md#the-sprite-studio)
   movement: It crawls along the ground on its many legs.
   look: "It is a big spider with a grey stone-like body and a skull-shaped head with red eyes, small fangs and long thin dark legs. On its back is a huge flower of green petals with rainbow-coloured edges and a blue centre showing a white spider web pattern."
@@ -151,7 +151,7 @@ assets:
   front_anim:            # anim_front.png 64x128, two frames stacked
   back_sprite:           # back.png       64x64, same 16 colors as the front
   icon:                  # icon.png       32x64, two frames stacked
-  footprint: "hgss:168"  # footprint.png  16x16, black and white
+  footprint: "hgss:168"
   shiny_palette: "assets/shiny/florantula.json"
   cry: "assets/cries/florantula.json" # sound file
 

@@ -124,26 +124,26 @@ design:
                      egg groups, egg cycles, category, description, look, body shape,
                      movement, concept, footprint]
   claude_sure:             # how sure Claude is about each field it filled in, 0-100 (docs/DEX_DATA.md#letting-claude-fill-in-a-pokemon)
-    level-up moves: 56
-    "TM/HM moves": 61
-    tutor moves: 51
+    level-up moves: 62
+    "TM/HM moves": 67
+    tutor moves: 57
     height: 35
     weight: 35
     body color: 90
     EV yield: 85
     catch rate: 90
-    base exp: 85
+    base exp: 55
     growth rate: 90
-    base friendship: 45
+    base friendship: 53
     gender: 75
     egg groups: 90
     egg cycles: 90
-    category: 70
-    description: 70
+    category: 60
+    description: 60
     look: 80
     body shape: 80
     movement: 80
-    concept: 75
+    concept: 60
     footprint: 60
   body_shape: an upright body on two legs without a tail
   movement: It walks upright on two legs.
@@ -156,7 +156,7 @@ assets:
   front_anim:            # anim_front.png 64x128, two frames stacked
   back_sprite:           # back.png       64x64, same 16 colors as the front
   icon:                  # icon.png       32x64, two frames stacked
-  footprint: "hgss:416"  # footprint.png  16x16, black and white
+  footprint: "hgss:416"
   shiny_palette: "assets/shiny/malenio.json"
   cry: "assets/cries/malenio.json" # sound file
 

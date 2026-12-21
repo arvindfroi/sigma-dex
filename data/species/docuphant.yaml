@@ -126,12 +126,12 @@ design:
     base exp: 85
     growth rate: 56
     base friendship: 90
-    gender: 71
-    egg groups: 60
+    gender: 72
+    egg groups: 61
     egg cycles: 65
-    category: 70
-    description: 70
-    concept: 75
+    category: 60
+    description: 60
+    concept: 60
   body_shape: a quadruped body # for the sprite studio, e.g. a quadruped body (docs/ART.md#the-sprite-studio)
   movement: It walks on four legs. # e.g. It walks on four legs. / It floats in the air.
   look: "It is a stocky brown four-legged creature like a small elephant, with short round legs and a dark tufted tail. It wears a folded newspaper on its back like a roof, has dark hair on its head and red eyes, and a rolled-up white paper tube hangs down as its trunk."
@@ -143,7 +143,7 @@ assets:
   front_anim:            # anim_front.png 64x128, two frames stacked
   back_sprite:           # back.png       64x64, same 16 colors as the front
   icon:                  # icon.png       32x64, two frames stacked
-  footprint: "hgss:232"  # footprint.png  16x16, black and white
+  footprint: "hgss:232"
   shiny_palette:         # shiny.pal      the 16 colors of the shiny version
   cry: "assets/cries/docuphant.json" # sound file
 

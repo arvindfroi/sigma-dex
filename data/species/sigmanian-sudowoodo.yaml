@@ -121,24 +121,24 @@ design:
     body shape: 80
     look: 80
     movement: 80
-    level-up moves: 67
-    "TM/HM moves": 72
-    tutor moves: 62
-    egg moves: 62
+    level-up moves: 80
+    "TM/HM moves": 85
+    tutor moves: 75
+    egg moves: 75
     body color: 80
     EV yield: 85
     catch rate: 60
     base exp: 85
-    growth rate: 54
+    growth rate: 77
     base friendship: 90
-    gender: 77
-    egg groups: 51
+    gender: 83
+    egg groups: 65
     egg cycles: 65
     height: 55
-    weight: 35
-    category: 70
-    description: 70
-    concept: 75
+    weight: 55
+    category: 60
+    description: 60
+    concept: 60
   body_shape: an upright body on two legs without a tail
   movement: It walks upright on two legs.
   look: "It is a tree-stump-like creature with a pale yellow body and a brown shaded side, two long bent arms raised up, and short legs with blocky feet. It has two small branches on top of its head, dark eyes with a jagged grin, and green spikes scattered over its body and limbs."
@@ -150,7 +150,7 @@ assets:
   front_anim:            # anim_front.png 64x128, two frames stacked
   back_sprite:           # back.png       64x64, same 16 colors as the front
   icon:                  # icon.png       32x64, two frames stacked
-  footprint: "hgss:185"  # footprint.png  16x16, black and white
+  footprint: "hgss:185"
   shiny_palette:         # shiny.pal      the 16 colors of the shiny version
   cry: "assets/cries/sigmanian-sudowoodo.json"
 

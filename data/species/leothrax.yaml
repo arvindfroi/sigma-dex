@@ -116,22 +116,22 @@ design:
                      base friendship, gender, egg groups, egg cycles, category, description,
                      look, body shape, movement, concept, footprint]
   claude_sure:             # how sure Claude is about each field it filled in, 0-100 (docs/DEX_DATA.md#letting-claude-fill-in-a-pokemon)
-    height: 45
-    weight: 35
+    height: 55
+    weight: 55
     body color: 90
     catch rate: 60
-    base exp: 85
-    growth rate: 54
+    base exp: 55
+    growth rate: 78
     base friendship: 90
-    gender: 65
-    egg groups: 44
+    gender: 81
+    egg groups: 48
     egg cycles: 65
-    category: 70
-    description: 70
+    category: 60
+    description: 60
     look: 80
     body shape: 80
     movement: 80
-    concept: 75
+    concept: 60
     footprint: 60
   body_shape: a body with fins # for the sprite studio, e.g. a quadruped body (docs/ART.md#the-sprite-studio)
   movement: It slithers along the ground.
@@ -144,7 +144,7 @@ assets:
   front_anim:            # anim_front.png 64x128, two frames stacked
   back_sprite:           # back.png       64x64, same 16 colors as the front
   icon:                  # icon.png       32x64, two frames stacked
-  footprint: "hgss:131"  # footprint.png  16x16, black and white
+  footprint: "hgss:131"
   shiny_palette: "assets/shiny/leothrax.json"
   cry: "assets/cries/leothrax.json" # sound file
 
