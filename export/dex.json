@@ -49785,8 +49785,12 @@
             "move": "Crunch"
           },
           {
-            "level": 40,
+            "level": 38,
             "move": "X-Scissor"
+          },
+          {
+            "level": 42,
+            "move": "Lunge"
           },
           {
             "level": 47,

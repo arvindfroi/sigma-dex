@@ -80,7 +80,8 @@ learnset:
     - {level: 25, move: Flail}
     - {level: 33, move: Razor Shell}
     - {level: 34, move: Crunch}
-    - {level: 40, move: X-Scissor}
+    - {level: 38, move: X-Scissor}
+    - {level: 42, move: Lunge}
     - {level: 47, move: Crush Claw}
     - {level: 51, move: Hydro Pump}
     - {level: 54, move: Crush Grip}
