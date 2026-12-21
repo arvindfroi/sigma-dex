@@ -7553,13 +7553,6 @@
     "editor": "Arvind"
   },
   {
-    "id": 3202,
-    "species": "chebbi",
-    "file": "assets/concept-art/chebbi/3202.png",
-    "caption": "[ds-back2] sprite #622",
-    "editor": "Arvind"
-  },
-  {
     "id": 3212,
     "species": "chillalit",
     "file": "assets/concept-art/chillalit/3212.png",
@@ -14221,6 +14214,13 @@
     "species": "chebbi",
     "file": "assets/concept-art/chebbi/8526.png",
     "caption": "[ds-front2] sprite #1547",
+    "editor": "Emil"
+  },
+  {
+    "id": 8563,
+    "species": "chebbi",
+    "file": "assets/concept-art/chebbi/8563.png",
+    "caption": "[ds-back2] sprite #1552",
     "editor": "Emil"
   }
 ]
