@@ -46159,10 +46159,10 @@
       },
       "base_stats": {
         "hp": 55,
-        "attack": 100,
-        "defense": 67,
+        "attack": 105,
+        "defense": 60,
         "sp_attack": 76,
-        "sp_defense": 92,
+        "sp_defense": 84,
         "speed": 90
       },
       "ev_yield": {
@@ -46244,7 +46244,7 @@
             "move": "Slash"
           },
           {
-            "level": 30,
+            "level": 28,
             "move": "Agility"
           },
           {
@@ -46252,8 +46252,12 @@
             "move": "Light Screen"
           },
           {
-            "level": 35,
+            "level": 33,
             "move": "Screech"
+          },
+          {
+            "level": 35,
+            "move": "Crush Claw"
           },
           {
             "level": 38,
@@ -46286,10 +46290,6 @@
           {
             "level": 60,
             "move": "Thunder"
-          },
-          {
-            "level": 61,
-            "move": "Megahorn"
           },
           {
             "level": 63,
