@@ -25,11 +25,11 @@ abilities:
   hidden: Sheer Force    # optional
 
 base_stats:              # each 1-255
-  hp: 80
+  hp: 70
   attack: 75
   defense: 120
   sp_attack: 130
-  sp_defense: 85
+  sp_defense: 95
   speed: 50
 
 ev_yield: {defense: 1, sp_attack: 2} # EVs given when defeated, 1-3 points total, e.g. {speed: 1}

@@ -3620,12 +3620,12 @@ SINGLE_BATTLE_TEST("Sigma dex: Horaxigon can use its first move in battle")
 TEST("Sigma dex: Horaxander has the data from its species file")
 {
     const struct SpeciesInfo *info = &gSpeciesInfo[SPECIES_HORAXANDER];
-    EXPECT_EQ(info->baseHP, 80);
+    EXPECT_EQ(info->baseHP, 70);
     EXPECT_EQ(info->baseAttack, 75);
     EXPECT_EQ(info->baseDefense, 120);
     EXPECT_EQ(info->baseSpeed, 50);
     EXPECT_EQ(info->baseSpAttack, 130);
-    EXPECT_EQ(info->baseSpDefense, 85);
+    EXPECT_EQ(info->baseSpDefense, 95);
     EXPECT_EQ(info->types[0], TYPE_STEEL);
     EXPECT_EQ(info->types[1], TYPE_DRAGON);
     EXPECT_EQ(info->abilities[0], ABILITY_BULLETPROOF);

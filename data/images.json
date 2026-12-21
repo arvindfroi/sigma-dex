@@ -9023,13 +9023,6 @@
     "editor": "Arvind"
   },
   {
-    "id": 4551,
-    "species": "tusksir",
-    "file": "assets/concept-art/tusksir/4551.png",
-    "caption": "[ds-back2] sprite #876",
-    "editor": "Arvind"
-  },
-  {
     "id": 4556,
     "species": "custodix",
     "file": "assets/concept-art/custodix/4556.png",
@@ -9090,13 +9083,6 @@
     "species": "ultragon",
     "file": "assets/concept-art/ultragon/4600.png",
     "caption": "[ds-front2] sprite #875",
-    "editor": "Arvind"
-  },
-  {
-    "id": 4606,
-    "species": "tusksir",
-    "file": "assets/concept-art/tusksir/4606.png",
-    "caption": "[ds-front2] sprite #876",
     "editor": "Arvind"
   },
   {
@@ -14229,5 +14215,61 @@
     "file": "assets/concept-art/cyclex/8570.webp",
     "caption": "pasted",
     "editor": "Arvind"
+  },
+  {
+    "id": 8575,
+    "species": "tusksir",
+    "file": "assets/concept-art/tusksir/8575.png",
+    "caption": "[ds-front2] sprite #1560",
+    "editor": "Emil"
+  },
+  {
+    "id": 8589,
+    "species": "cyclex",
+    "file": "assets/concept-art/cyclex/8589.png",
+    "caption": "[ds-front] sprite #1557",
+    "editor": "Arvind"
+  },
+  {
+    "id": 8590,
+    "species": "cyclex",
+    "file": "assets/concept-art/cyclex/8590.png",
+    "caption": "[ds-back] sprite #1557",
+    "editor": "Arvind"
+  },
+  {
+    "id": 8591,
+    "species": "cyclex",
+    "file": "assets/concept-art/cyclex/8591.png",
+    "caption": "[ds-icon] sprite #1557",
+    "editor": "Arvind"
+  },
+  {
+    "id": 8592,
+    "species": "cyclex",
+    "file": "assets/concept-art/cyclex/8592.png",
+    "caption": "[ds-follower] sprite #1557",
+    "editor": "Arvind"
+  },
+  {
+    "id": 8593,
+    "species": "cyclex",
+    "file": "assets/concept-art/cyclex/8593.png",
+    "caption": "[ds-front2] sprite #1557",
+    "editor": "Arvind"
+  },
+  {
+    "id": 8594,
+    "species": "cyclex",
+    "file": "assets/concept-art/cyclex/8594.png",
+    "caption": "[ds-back2] sprite #1557",
+    "editor": "Arvind"
+  },
+  {
+    "id": 8606,
+    "species": "tusksir",
+    "file": "assets/concept-art/tusksir/8606.png",
+    "caption": "[ds-back2] sprite #1560",
+    "editor": "Emil"
   }
 ]

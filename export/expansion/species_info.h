@@ -6599,12 +6599,12 @@
 
     [SPECIES_HORAXANDER] =
     {
-        .baseHP = 80,
+        .baseHP = 70,
         .baseAttack = 75,
         .baseDefense = 120,
         .baseSpeed = 50,
         .baseSpAttack = 130,
-        .baseSpDefense = 85,
+        .baseSpDefense = 95,
         .types = MON_TYPES(TYPE_STEEL, TYPE_DRAGON),
         .catchRate = 45,
         .expYield = 190,

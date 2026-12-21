@@ -36,16 +36,16 @@ A Pokemon is complete when every item below is filled in. What each field means:
 | Art | back sprite | 4 / 241 |
 | Art | icon | 4 / 241 |
 | Art | footprint | 221 / 241 |
-| Art | shiny palette | 166 / 241 |
+| Art | shiny palette | 168 / 241 |
 | Art | cry | 188 / 241 |
 
 DS sprites for Origin HeartGold (approved in the sprite studio, not counted in the percentages):
 
 | Item | Approved |
 |------|---------:|
-| DS front sprite 80x80 | 240 / 241 |
-| DS back sprite 80x80 | 240 / 241 |
-| DS icon 32x32 | 240 / 241 |
+| DS front sprite 80x80 | 241 / 241 |
+| DS back sprite 80x80 | 241 / 241 |
+| DS icon 32x32 | 241 / 241 |
 
 ## Open dex slots (13)
 
@@ -841,15 +841,15 @@ DS sprites for Origin HeartGold (approved in the sprite studio, not counted in t
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #159 [Dinoactyl](data/species/dinoactyl.yaml) - 76%
+### #159 [Dinoactyl](data/species/dinoactyl.yaml) - 79%
 
 - **Location:** encounters
-- **Art:** front sprite, front animation frame, back sprite, icon, shiny palette, cry
+- **Art:** front sprite, front animation frame, back sprite, icon, cry
 
-### #160 [Wondertusk](data/species/tusksir.yaml) - 76%
+### #160 [Wondertusk](data/species/tusksir.yaml) - 79%
 
 - **Location:** encounters
-- **Art:** front sprite, front animation frame, back sprite, icon, shiny palette, cry
+- **Art:** front sprite, front animation frame, back sprite, icon, cry
 
 ### #161 [Steinar](data/species/steinar.yaml) - 76%
 
