@@ -10,13 +10,10 @@ types: [Bug, Electric]   # 1 or 2 types, e.g. [Grass, Steel]
 
 # --- Pokedex page ---
 category: Cicada         # e.g. Seed  (shown in game as "Seed Pokemon"), max 12 characters
-description: |           # the Pokedex entry text: max 3 lines of about 40 characters (the game shows 3)
-  It sends sound waves from the speaker on
-  its back. The bass can be felt from far
-  away and makes the ground shake.
-height_m: 1              # e.g. 0.7
-weight_kg: 18.5          # e.g. 6.9
-body_color: brown        # red blue yellow green black brown purple gray white pink
+description: "Cicada locates its prey by emitting high-frequency sound waves from its body and listening for the echoes. Its long, cable-like antennae resemble audio aux cords, allowing it to pick up even the faintest vibrations."
+height_m: 0.5            # e.g. 0.7
+weight_kg: 1             # e.g. 6.9
+body_color: yellow       # red blue yellow green black brown purple gray white pink
 
 # --- Battle data ---
 abilities:
@@ -107,18 +104,14 @@ design:
   wishes:                # for Claude: how it should play, move ideas
   claude_fill: false     # true = Claude may fill in what is missing
   # fields Claude filled in (people can change them)
-  filled_by_claude: [level-up moves, "TM/HM moves", tutor moves, egg moves, height, weight,
-                     body color, catch rate, base exp, growth rate, base friendship, gender,
-                     egg groups, egg cycles, description, body shape, movement, concept,
-                     footprint]
+  filled_by_claude: [level-up moves, "TM/HM moves", tutor moves, egg moves, catch rate,
+                     base exp, growth rate, base friendship, gender, egg groups, egg cycles,
+                     body shape, movement, concept, footprint]
   claude_sure:             # how sure Claude is about each field it filled in, 0-100 (docs/DEX_DATA.md#letting-claude-fill-in-a-pokemon)
     level-up moves: 70
     "TM/HM moves": 75
     tutor moves: 65
     egg moves: 65
-    height: 65
-    weight: 65
-    body color: 90
     catch rate: 60
     base exp: 55
     growth rate: 74
@@ -126,7 +119,6 @@ design:
     gender: 80
     egg groups: 68
     egg cycles: 65
-    description: 60
     body shape: 80
     movement: 80
     concept: 60

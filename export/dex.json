@@ -42897,7 +42897,7 @@
         "Normal",
         "Fire"
       ],
-      "category": "Tusk",
+      "category": "Key Of Life",
       "description": "It charges with its great striped\ntusks. The swirl on its head spins when\nit is angry and can hypnotize foes.\n",
       "height_m": 1.3,
       "weight_kg": 120,
@@ -43064,7 +43064,6 @@
         "wishes": null,
         "claude_fill": false,
         "filled_by_claude": [
-          "category",
           "description",
           "look",
           "concept",
@@ -43082,7 +43081,6 @@
           "level-up moves"
         ],
         "claude_sure": {
-          "category": 60,
           "description": 60,
           "look": 80,
           "concept": 60,
@@ -46070,10 +46068,10 @@
         "Electric"
       ],
       "category": "Cicada",
-      "description": "It sends sound waves from the speaker on\nits back. The bass can be felt from far\naway and makes the ground shake.\n",
-      "height_m": 1,
-      "weight_kg": 18.5,
-      "body_color": "brown",
+      "description": "Cicada locates its prey by emitting high-frequency sound waves from its body and listening for the echoes. Its long, cable-like antennae resemble audio aux cords, allowing it to pick up even the faintest vibrations.",
+      "height_m": 0.5,
+      "weight_kg": 1,
+      "body_color": "yellow",
       "abilities": {
         "primary": "Swarm",
         "secondary": "Subwoofer",
@@ -46253,9 +46251,6 @@
           "TM/HM moves",
           "tutor moves",
           "egg moves",
-          "height",
-          "weight",
-          "body color",
           "catch rate",
           "base exp",
           "growth rate",
@@ -46263,7 +46258,6 @@
           "gender",
           "egg groups",
           "egg cycles",
-          "description",
           "body shape",
           "movement",
           "concept",
@@ -46274,9 +46268,6 @@
           "TM/HM moves": 75,
           "tutor moves": 65,
           "egg moves": 65,
-          "height": 65,
-          "weight": 65,
-          "body color": 90,
           "catch rate": 60,
           "base exp": 55,
           "growth rate": 74,
@@ -46284,7 +46275,6 @@
           "gender": 80,
           "egg groups": 68,
           "egg cycles": 65,
-          "description": 60,
           "body shape": 80,
           "movement": 80,
           "concept": 60,
@@ -46325,10 +46315,10 @@
         "Bug",
         "Electric"
       ],
-      "category": "Cicada DJ",
-      "description": "Its wings throb with electric bass. On\nsummer nights, swarms gather around it\nand dance until the sun comes up.\n",
-      "height_m": 1.2,
-      "weight_kg": 32.2,
+      "category": "Subwoofer",
+      "description": "Cicadj's sound-producing organs have grown powerful enough to generate devastating sonic waves. Its enormous wing-like antennae act as natural speakers, amplifying its calls over vast distances. It uses echolocation to track prey before striking with its powerful, electrically charged claws.",
+      "height_m": 0.8,
+      "weight_kg": 3,
       "body_color": "yellow",
       "abilities": {
         "primary": "Swarm",
@@ -46561,9 +46551,6 @@
         "claude_fill": false,
         "filled_by_claude": [
           "footprint",
-          "height",
-          "weight",
-          "body color",
           "catch rate",
           "base exp",
           "growth rate",
@@ -46571,15 +46558,10 @@
           "gender",
           "egg groups",
           "egg cycles",
-          "concept",
-          "description",
-          "category"
+          "concept"
         ],
         "claude_sure": {
           "footprint": 60,
-          "height": 45,
-          "weight": 35,
-          "body color": 90,
           "catch rate": 60,
           "base exp": 85,
           "growth rate": 74,
@@ -46587,9 +46569,7 @@
           "gender": 80,
           "egg groups": 68,
           "egg cycles": 65,
-          "concept": 70,
-          "description": 70,
-          "category": 70
+          "concept": 70
         },
         "body_shape": "an insect body with a hard shell",
         "movement": "It floats in the air.",

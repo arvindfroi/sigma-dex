@@ -7276,17 +7276,17 @@
         .growthRate = GROWTH_MEDIUM_FAST,
         .eggGroups = MON_EGG_GROUPS(EGG_GROUP_BUG),
         .abilities = { ABILITY_SWARM, ABILITY_NONE, ABILITY_COMPOUND_EYES },
-        .bodyColor = BODY_COLOR_BROWN,
+        .bodyColor = BODY_COLOR_YELLOW,
         .speciesName = _("Subwooca"),
         .cryId = CRY_NONE,
         .natDexNum = NATIONAL_DEX_SUBWOOCA,
         .categoryName = _("Cicada"),
-        .height = 10,
-        .weight = 185,
+        .height = 5,
+        .weight = 10,
         .description = COMPOUND_STRING(
-            "It sends sound waves from the speaker on\n"
-            "its back. The bass can be felt from far\n"
-            "away and makes the ground shake."),
+            "Cicada locates its prey by emitting\n"
+            "high-frequency sound waves from its\n"
+            "body and listening for the echoes. Its\n"),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
@@ -7332,13 +7332,13 @@
         .speciesName = _("Cicadj"),
         .cryId = CRY_NONE,
         .natDexNum = NATIONAL_DEX_CICADJ,
-        .categoryName = _("Cicada DJ"),
-        .height = 12,
-        .weight = 322,
+        .categoryName = _("Subwoofer"),
+        .height = 8,
+        .weight = 30,
         .description = COMPOUND_STRING(
-            "Its wings throb with electric bass. On\n"
-            "summer nights, swarms gather around it\n"
-            "and dance until the sun comes up."),
+            "Cicadj's sound-producing organs have\n"
+            "grown powerful enough to generate\n"
+            "devastating sonic waves. Its enormous\n"),
         .pokemonScale = 256,
         .pokemonOffset = 0,
         .trainerScale = 256,
