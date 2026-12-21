@@ -4240,7 +4240,7 @@
         .levelUpLearnset = sLimulkLevelUpLearnset,
         .teachableLearnset = sLimulkTeachableLearnset,
         .eggMoveLearnset = sLimulkEggMoveLearnset,
-        .evolutions = EVOLUTION({EVO_LEVEL, 35, SPECIES_MORTBULK}),
+        .evolutions = EVOLUTION({EVO_LEVEL, 30, SPECIES_MORTBULK}),
         FOOTPRINT(QuestionMark)
     },
 
@@ -4649,7 +4649,7 @@
         .levelUpLearnset = sSparkteraLevelUpLearnset,
         .teachableLearnset = sSparkteraTeachableLearnset,
         .eggMoveLearnset = sSparkteraEggMoveLearnset,
-        .evolutions = EVOLUTION({EVO_LEVEL, 35, SPECIES_ZAPITERA}),
+        .evolutions = EVOLUTION({EVO_LEVEL, 30, SPECIES_ZAPITERA}),
         FOOTPRINT(QuestionMark)
     },
 

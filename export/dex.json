@@ -28707,7 +28707,7 @@
         {
           "into": "mortbulk",
           "method": "level",
-          "level": 35,
+          "level": 30,
           "note": "Link found from the group's cards, art and names on 8 Nov 2026; how it evolves is not decided yet."
         }
       ],
@@ -31251,7 +31251,7 @@
         {
           "into": "zapitera",
           "method": "level",
-          "level": 35
+          "level": 30
         }
       ],
       "forms": [],
