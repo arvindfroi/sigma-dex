@@ -1,7 +1,7 @@
 -- The dex is LOCKED (2026-12-21, Arvind: "Nå er dexen låst ... du kan stoppe folk fra å legge til pokemons på nettsiden").
 -- submit_edit refuses a species row for an id that is not one of the Pokemon the dex already has, so nobody can add a
 -- new Pokemon, even past the website. Edits to the existing ones still go through (the website hides the dex anyway).
--- To add one later: insert its id into private.dex_ids.
+-- A form's own id ("<base>-form-<name>") counts as its base. To add one later: insert its id into private.dex_ids.
 create table if not exists private.dex_ids (species_id text primary key);
 insert into private.dex_ids (species_id) values
   ('abysspero'),
@@ -262,7 +262,7 @@ begin
      and encode(sha256(convert_to(coalesce(p_key, ''), 'UTF8')), 'hex') <> expected then
     raise exception 'Wrong edit key' using errcode = '28000';
   end if;
-  if p_kind = 'species' and not exists (select 1 from private.dex_ids where species_id = p_id) then
+  if p_kind = 'species' and not exists (select 1 from private.dex_ids where species_id = p_id or p_id like species_id || '-form-%') then
     raise exception 'The dex is locked: no new Pokemon can be added' using errcode = '42501';
   end if;
   if (select count(*) from public.species_edits where created_at > now() - interval '1 hour') >= 300 then
