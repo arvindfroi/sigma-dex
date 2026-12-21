@@ -14180,5 +14180,19 @@
     "file": "assets/concept-art/cicadj/8421.webp",
     "caption": "pasted",
     "editor": "Emil"
+  },
+  {
+    "id": 8422,
+    "species": "cicadj",
+    "file": "assets/concept-art/cicadj/8422.png",
+    "caption": "[ds-front] sprite #1527",
+    "editor": "Emil"
+  },
+  {
+    "id": 8423,
+    "species": "cicadj",
+    "file": "assets/concept-art/cicadj/8423.png",
+    "caption": "[ds-back] sprite #1527",
+    "editor": "Emil"
   }
 ]
