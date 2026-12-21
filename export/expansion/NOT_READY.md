@@ -2,13 +2,12 @@
 
 # Game export status
 
-**176** Pokemon are written as game code: Leaflet, Leafling, Leafaxer, Waffy, Wealther, Warrallier, Torchbat, Princinder, Monarkhan, Erobi, Harpie, Bolthook, Wump, Twemp, Florantula, Pipwi, Tropstrich, Blutie, Coatail, Cowfin, Mooceon, Lapper, Brawleo, Snobbit, Bulbtle, Bulbtoise, Wispole, Croakble, Galfrogtom, Cloudgnome, Cloudjest, Nukfae, Toxiren, Stonma, Sigmauler, Tinky, Motinky, Gortiki, Chebbi, Devampry, Chillalit, Zapana, Ampeel, Beatld, Fleuroom, Sporeshade, Docuphant, Razox, Unknighted, Nucloid, Nuclobyl, Apeshii, Julius, Conqrilla, Gorambe, Anjane, Janenon, Saucerl, Abyssys, Octopearl, Roostasaur, Leadling, Leadleak, Blylem, Globzar, Iglomodo, Furamire, Puptive, Detepup, Snownin, Vires, Flurina, Dragem, ROKU, Ambuger, Tortoplasm, Slothbaby, Terratyson, Obsidog, Geronimok, Slamquake, Limulk, Mortbulk, Big Musi, Phantomb, Phantail, Oraclaw, Minimonk, Aminimonk, Sparktera, Zapitera, Shadeem, Shadrove, Autuman, Bugmight, Jawie, Jawbreaker, Dreadipede, Dreadfang, Aquat, Aquway, Grincho, Charcadet, Glacépée, Diedo, Seraphinen, Riftbloom, riftlees, G-Circuit, Strawboo, Wreckingbo, Wreckdrake, Rosie, Rosievoir, Sealma, Narburr, Whaldrill, Venofrib, Vendepiede, Venorax, Paradoxia, Crysteel, Whyrmshade, Abysspero, Aqualoom, Cabat, Cobramp, Horaxigon, Horaxander, Dinoactyl, Steinar, Steinarur, Fleinar, Fleinmush, Duntoday, Plumbuzzz, Demetiscet, Racedent, Ratpid, S.Rotom, Eivi, Subwooca, Cicadj, Ibur, Tbur, Ghurtle, Ghortoise, Frankline, Franklion, Razershell, Crabatoa, Beareter, Mantrage, Nova, Pyrax, Fusorax, Santrock, Cindreon, Custodix, Primal Gem, Iron Bulb, Wild Claws, Goatjo, Entrigon, Tsunamo, Endermon, Crepawmon, Viltector, Bergflabb, Voraxia, Tenebravis, Solidedge, Everdark, Zyzzfu, gb vance, De es lite
+**177** Pokemon are written as game code: Leaflet, Leafling, Leafaxer, Waffy, Wealther, Warrallier, Torchbat, Princinder, Monarkhan, Erobi, Harpie, Smetherace, Bolthook, Wump, Twemp, Florantula, Pipwi, Tropstrich, Blutie, Coatail, Cowfin, Mooceon, Lapper, Brawleo, Snobbit, Bulbtle, Bulbtoise, Wispole, Croakble, Galfrogtom, Cloudgnome, Cloudjest, Nukfae, Toxiren, Stonma, Sigmauler, Tinky, Motinky, Gortiki, Chebbi, Devampry, Chillalit, Zapana, Ampeel, Beatld, Fleuroom, Sporeshade, Docuphant, Razox, Unknighted, Nucloid, Nuclobyl, Apeshii, Julius, Conqrilla, Gorambe, Anjane, Janenon, Saucerl, Abyssys, Octopearl, Roostasaur, Leadling, Leadleak, Blylem, Globzar, Iglomodo, Furamire, Puptive, Detepup, Snownin, Vires, Flurina, Dragem, ROKU, Ambuger, Tortoplasm, Slothbaby, Terratyson, Obsidog, Geronimok, Slamquake, Limulk, Mortbulk, Big Musi, Phantomb, Phantail, Oraclaw, Minimonk, Aminimonk, Sparktera, Zapitera, Shadeem, Shadrove, Autuman, Bugmight, Jawie, Jawbreaker, Dreadipede, Dreadfang, Aquat, Aquway, Grincho, Charcadet, Glacépée, Diedo, Seraphinen, Riftbloom, riftlees, G-Circuit, Strawboo, Wreckingbo, Wreckdrake, Rosie, Rosievoir, Sealma, Narburr, Whaldrill, Venofrib, Vendepiede, Venorax, Paradoxia, Crysteel, Whyrmshade, Abysspero, Aqualoom, Cabat, Cobramp, Horaxigon, Horaxander, Dinoactyl, Steinar, Steinarur, Fleinar, Fleinmush, Duntoday, Plumbuzzz, Demetiscet, Racedent, Ratpid, S.Rotom, Eivi, Subwooca, Cicadj, Ibur, Tbur, Ghurtle, Ghortoise, Frankline, Franklion, Razershell, Crabatoa, Beareter, Mantrage, Nova, Pyrax, Fusorax, Santrock, Cindreon, Custodix, Primal Gem, Iron Bulb, Wild Claws, Goatjo, Entrigon, Tsunamo, Endermon, Crepawmon, Viltector, Bergflabb, Voraxia, Tenebravis, Solidedge, Everdark, Zyzzfu, gb vance, De es lite
 
-## Not exported yet (64)
+## Not exported yet (63)
 
 A Pokemon is exported once it has base stats, a valid type, an ability and a level-up move.
 
-- **Smeatherace** needs: a name of at most 10 letters
 - **Sigmanian Sudowoodo** needs: a name of at most 10 letters
 - **Freezrick** needs: an ability that exists in the game
 - **Sigmanian Eiscue** needs: a name of at most 10 letters
@@ -100,7 +99,6 @@ A Pokemon is exported once it has base stats, a valid type, an ability and a lev
 - Franklion: ability 'Maneo el maneo' is not in the game yet, left out
 - Furamire: move 'Flirty Punch' is not in the game yet, left out
 - Glacépée: move 'Icicle Thrust' is not in the game yet, left out
-- Harpie: evolution into Smeatherace left out until that Pokemon is ready
 - Iron Bulb: move 'Sproutage' is not in the game yet, left out
 - Leadleak: ability 'Radiation Eater' is not in the game yet, left out
 - Leadleak: move 'Dust Devil' is not in the game yet, left out

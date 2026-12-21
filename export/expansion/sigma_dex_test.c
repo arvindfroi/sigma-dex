@@ -313,6 +313,34 @@ SINGLE_BATTLE_TEST("Sigma dex: Harpie can use its first move in battle")
     }
 }
 
+TEST("Sigma dex: Smetherace has the data from its species file")
+{
+    const struct SpeciesInfo *info = &gSpeciesInfo[SPECIES_SMETHERACE];
+    EXPECT_EQ(info->baseHP, 72);
+    EXPECT_EQ(info->baseAttack, 109);
+    EXPECT_EQ(info->baseDefense, 67);
+    EXPECT_EQ(info->baseSpeed, 85);
+    EXPECT_EQ(info->baseSpAttack, 60);
+    EXPECT_EQ(info->baseSpDefense, 102);
+    EXPECT_EQ(info->types[0], TYPE_NORMAL);
+    EXPECT_EQ(info->types[1], TYPE_FLYING);
+    EXPECT_EQ(info->abilities[0], ABILITY_UNBURDEN);
+    EXPECT_EQ(info->levelUpLearnset[0].move, MOVE_GROWL);
+    EXPECT_EQ(GetSpeciesName(SPECIES_SMETHERACE)[0], CHAR_S);
+}
+
+SINGLE_BATTLE_TEST("Sigma dex: Smetherace can use its first move in battle")
+{
+    GIVEN {
+        PLAYER(SPECIES_SMETHERACE) { Moves(MOVE_GROWL); }
+        OPPONENT(SPECIES_WOBBUFFET);
+    } WHEN {
+        TURN { MOVE(player, MOVE_GROWL); }
+    } SCENE {
+        ANIMATION(ANIM_TYPE_MOVE, MOVE_GROWL, player);
+    }
+}
+
 TEST("Sigma dex: Bolthook has the data from its species file")
 {
     const struct SpeciesInfo *info = &gSpeciesInfo[SPECIES_BOLTHOOK];

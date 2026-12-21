@@ -3150,7 +3150,7 @@
     },
     {
       "dex": 12,
-      "name": "Smeatherace",
+      "name": "Smetherace",
       "credits": {
         "designer": "Magnus",
         "artist": null
@@ -3388,22 +3388,22 @@
           "concept"
         ],
         "claude_sure": {
-          "body shape": 80,
           "look": 80,
-          "movement": 80,
-          "level-up moves": 65,
-          "TM/HM moves": 70,
-          "tutor moves": 60,
-          "body color": 80,
-          "EV yield": 85,
-          "catch rate": 60,
-          "base exp": 85,
-          "growth rate": 52,
-          "base friendship": 90,
           "gender": 76,
-          "egg groups": 70,
+          "concept": 75,
+          "EV yield": 85,
+          "base exp": 85,
+          "movement": 80,
+          "body color": 80,
+          "body shape": 80,
+          "catch rate": 60,
           "egg cycles": 65,
-          "concept": 75
+          "egg groups": 70,
+          "TM/HM moves": 70,
+          "growth rate": 52,
+          "tutor moves": 60,
+          "level-up moves": 65,
+          "base friendship": 90
         },
         "body_shape": "a body with one pair of wings",
         "movement": "It flies, flapping its wings.",

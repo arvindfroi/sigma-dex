@@ -1,6 +1,6 @@
 # Sigma Dex species file. What every field means: docs/DEX_DATA.md#field-guide
 dex: 12
-name: Smeatherace
+name: Smetherace
 
 credits:
   designer: Magnus       # who came up with it (Discord name)
@@ -123,22 +123,22 @@ design:
                      body color, EV yield, catch rate, base exp, growth rate,
                      base friendship, gender, egg groups, egg cycles, concept]
   claude_sure:             # how sure Claude is about each field it filled in, 0-100 (docs/DEX_DATA.md#letting-claude-fill-in-a-pokemon)
-    body shape: 80
     look: 80
-    movement: 80
-    level-up moves: 65
-    "TM/HM moves": 70
-    tutor moves: 60
-    body color: 80
-    EV yield: 85
-    catch rate: 60
-    base exp: 85
-    growth rate: 52
-    base friendship: 90
     gender: 76
-    egg groups: 70
-    egg cycles: 65
     concept: 75
+    EV yield: 85
+    base exp: 85
+    movement: 80
+    body color: 80
+    body shape: 80
+    catch rate: 60
+    egg cycles: 65
+    egg groups: 70
+    "TM/HM moves": 70
+    growth rate: 52
+    tutor moves: 60
+    level-up moves: 65
+    base friendship: 90
   body_shape: a body with one pair of wings
   movement: "It flies, flapping its wings."
   look: "It is a large white tern-like bird with long narrow wings that have black zigzag lines, a long pointed beak, and a forked feathered tail. A yellow patch on its throat and chest shows a black smiley-face marking."

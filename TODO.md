@@ -104,7 +104,7 @@ DS sprites for Origin HeartGold (approved in the sprite studio, not counted in t
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon, shiny palette
 
-### #12 [Smeatherace](data/species/smeatherace.yaml) - 79%
+### #12 [Smetherace](data/species/smeatherace.yaml) - 79%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon, shiny palette
