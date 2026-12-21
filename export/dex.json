@@ -46384,7 +46384,7 @@
         "back_sprite": null,
         "icon": null,
         "footprint": "hgss:402",
-        "shiny_palette": null,
+        "shiny_palette": "assets/shiny/cicadj.json",
         "cry": null
       },
       "engine": {
@@ -46394,7 +46394,7 @@
         "back_y_offset": null,
         "icon_palette": null,
         "safari_flee_rate": 0,
-        "anim_from": "Beedrill"
+        "anim_from": "Steelix"
       },
       "id": "cicadj"
     },

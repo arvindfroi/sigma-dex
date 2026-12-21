@@ -14175,13 +14175,6 @@
     "editor": "Emil"
   },
   {
-    "id": 8437,
-    "species": "cicadj",
-    "file": "assets/concept-art/cicadj/8437.png",
-    "caption": "[ds-back] sprite #1531",
-    "editor": "Emil"
-  },
-  {
     "id": 8440,
     "species": "staraxe",
     "file": "assets/concept-art/staraxe/8440.png",
@@ -14207,6 +14200,27 @@
     "species": "cicadj",
     "file": "assets/concept-art/cicadj/8461.png",
     "caption": "[ds-front2] sprite #1535",
+    "editor": "Emil"
+  },
+  {
+    "id": 8465,
+    "species": "cicadj",
+    "file": "assets/concept-art/cicadj/8465.png",
+    "caption": "[ds-follower] sprite #1538",
+    "editor": "Emil"
+  },
+  {
+    "id": 8467,
+    "species": "cicadj",
+    "file": "assets/concept-art/cicadj/8467.png",
+    "caption": "[ds-back2] sprite #1538",
+    "editor": "Emil"
+  },
+  {
+    "id": 8475,
+    "species": "cicadj",
+    "file": "assets/concept-art/cicadj/8475.png",
+    "caption": "[ds-back] sprite #1538",
     "editor": "Emil"
   }
 ]
