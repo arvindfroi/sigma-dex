@@ -52145,9 +52145,9 @@
         "wishes": null,
         "claude_fill": false,
         "filled_by_claude": [],
-        "body_shape": null,
-        "movement": null,
-        "look": null
+        "body_shape": "a quadruped body",
+        "movement": "It walks on its legs.",
+        "look": "A blue monster with excavator arms and hair"
       },
       "assets": {
         "concept_art": "assets/concept-art/cyclex/8570.webp",
