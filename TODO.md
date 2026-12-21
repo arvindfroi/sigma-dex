@@ -36,7 +36,7 @@ A Pokemon is complete when every item below is filled in. What each field means:
 | Art | back sprite | 4 / 240 |
 | Art | icon | 4 / 240 |
 | Art | footprint | 221 / 240 |
-| Art | shiny palette | 165 / 240 |
+| Art | shiny palette | 166 / 240 |
 | Art | cry | 188 / 240 |
 
 DS sprites for Origin HeartGold (approved in the sprite studio, not counted in the percentages):
@@ -911,10 +911,10 @@ DS sprites for Origin HeartGold (approved in the sprite studio, not counted in t
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #173 [Subwooca](data/species/subwocada.yaml) - 76%
+### #173 [Subwooca](data/species/subwocada.yaml) - 79%
 
 - **Location:** encounters
-- **Art:** front sprite, front animation frame, back sprite, icon, shiny palette, cry
+- **Art:** front sprite, front animation frame, back sprite, icon, cry
 
 ### #174 [Cicadj](data/species/cicadj.yaml) - 34%
 
