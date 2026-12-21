@@ -2865,10 +2865,10 @@ TEST("Sigma dex: Grincho has the data from its species file")
 {
     const struct SpeciesInfo *info = &gSpeciesInfo[SPECIES_GRINCHO];
     EXPECT_EQ(info->baseHP, 50);
-    EXPECT_EQ(info->baseAttack, 85);
+    EXPECT_EQ(info->baseAttack, 88);
     EXPECT_EQ(info->baseDefense, 67);
-    EXPECT_EQ(info->baseSpeed, 65);
-    EXPECT_EQ(info->baseSpAttack, 53);
+    EXPECT_EQ(info->baseSpeed, 70);
+    EXPECT_EQ(info->baseSpAttack, 45);
     EXPECT_EQ(info->baseSpDefense, 95);
     EXPECT_EQ(info->types[0], TYPE_NORMAL);
     EXPECT_EQ(info->types[1], TYPE_GHOST);

@@ -8874,8 +8874,8 @@
       "body_color": "white",
       "abilities": {
         "primary": "Prankster",
-        "secondary": null,
-        "hidden": null
+        "secondary": "Cloud Nine",
+        "hidden": "Aerilate"
       },
       "base_stats": {
         "hp": 38,
@@ -9013,6 +9013,7 @@
           "Attract",
           "Thief",
           "Roost",
+          "Energy Ball",
           "Fling",
           "Endure",
           "Giga Impact",
@@ -9028,8 +9029,7 @@
           "Substitute",
           "Draining Kiss",
           "Play Rough",
-          "Fly",
-          "Energy Ball"
+          "Fly"
         ],
         "tutor": [
           "Air Slash",
@@ -9133,8 +9133,8 @@
       "body_color": "white",
       "abilities": {
         "primary": "Prankster",
-        "secondary": null,
-        "hidden": null
+        "secondary": "Cloud Nine",
+        "hidden": "Aerilate"
       },
       "base_stats": {
         "hp": 65,
@@ -34920,11 +34920,11 @@
       },
       "base_stats": {
         "hp": 50,
-        "attack": 85,
+        "attack": 88,
         "defense": 67,
-        "sp_attack": 53,
+        "sp_attack": 45,
         "sp_defense": 95,
-        "speed": 65
+        "speed": 70
       },
       "ev_yield": {
         "sp_defense": 2

@@ -21,8 +21,8 @@ body_color: white        # red blue yellow green black brown purple gray white p
 # --- Battle data ---
 abilities:
   primary: Prankster
-  secondary:             # optional
-  hidden:                # optional
+  secondary: Cloud Nine  # optional
+  hidden: Aerilate       # optional
 
 base_stats:              # each 1-255
   hp: 65

@@ -41,8 +41,8 @@ What is still missing for each one: [TODO.md](TODO.md)
 | 30 | [Wispole](data/species/wispole.yaml) | Water | Swift Swim, Water Veil, Water Bubble (H) | 230 | Galfrogtom (Thunder Stone), Croakble (Lv 30) | 83% |
 | 31 | [Croakble](data/species/croakble.yaml) | Water | Swift Swim, Liquid Voice, Water Bubble (H) | 504 |  | 76% |
 | 32 | [Galfrogtom](data/species/galfrogtom.yaml) | Ghost / Electric | Cursed Body, Lightning Rod, Galvanize (H) | 504 |  | 83% |
-| 33 | [Cloudgnome](data/species/cloudgnome.yaml) | Fairy / Flying | Prankster | 278 | Cloudjest (Lv 25) | 83% |
-| 34 | [Cloudjest](data/species/cloudjester.yaml) | Fairy / Flying | Prankster | 478 |  | 83% |
+| 33 | [Cloudgnome](data/species/cloudgnome.yaml) | Fairy / Flying | Prankster, Cloud Nine, Aerilate (H) | 278 | Cloudjest (Lv 25) | 83% |
+| 34 | [Cloudjest](data/species/cloudjester.yaml) | Fairy / Flying | Prankster, Cloud Nine, Aerilate (H) | 478 |  | 83% |
 | 35 | [Sigmanian Eiscue](data/species/eiscue.yaml) | Ice | Moody, Gamble (H) | 462 |  | 79% |
 | 36 | [Rainbro](data/species/rainbro.yaml) | Normal | Punchable Face | 490 |  | 79% |
 | 37 | [Nukfae](data/species/nukfae.yaml) | Poison / Fairy | Liquid Ooze, Sticky Hold, Regenerator (H) | 325 | Toxiren (Lv 40) | 83% |
