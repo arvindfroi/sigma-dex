@@ -9,16 +9,16 @@ A Pokemon is complete when every item below is filled in. What each field means:
 
 | Area | Item | Filled in |
 |------|------|----------:|
-| Identity | types | 240 / 241 |
+| Identity | types | 241 / 241 |
 | Identity | designer credit | 241 / 241 |
 | Dex page | category | 239 / 241 |
 | Dex page | description | 239 / 241 |
 | Dex page | height | 239 / 241 |
 | Dex page | weight | 239 / 241 |
 | Dex page | body color | 239 / 241 |
-| Stats | base stats | 240 / 241 |
-| Stats | ability | 240 / 241 |
-| Stats | EV yield | 240 / 241 |
+| Stats | base stats | 241 / 241 |
+| Stats | ability | 241 / 241 |
+| Stats | EV yield | 241 / 241 |
 | Stats | catch rate | 239 / 241 |
 | Stats | base exp | 239 / 241 |
 | Stats | growth rate | 239 / 241 |
@@ -1053,11 +1053,10 @@ DS sprites for Origin HeartGold (approved in the sprite studio, not counted in t
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon, footprint, shiny palette, cry
 
-### #199 [cyclex](data/species/cyclex.yaml) - 7%
+### #199 [recyclex](data/species/cyclex.yaml) - 21%
 
-- **Identity:** types
 - **Dex page:** category, description, height, weight, body color
-- **Stats:** base stats, ability, EV yield, catch rate, base exp, growth rate, base friendship
+- **Stats:** catch rate, base exp, growth rate, base friendship
 - **Breeding:** gender, egg groups, egg cycles
 - **Moves:** level-up moves, TM/HM moves
 - **Location:** encounters

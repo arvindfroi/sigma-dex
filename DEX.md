@@ -207,7 +207,7 @@ What is still missing for each one: [TODO.md](TODO.md)
 | 196 | [Nova](data/species/staraxe.yaml) | Fire / Dragon | Flame Body, Turboblaze, Dragon's Maw (H) | 542 |  | 72% |
 | 197 | [Pyrax](data/species/pyrax.yaml) | Fire | Flame Body, Turboblaze, Dragon's Maw (H) | 287 | Fusorax (Lv 25) | 72% |
 | 198 | [Fusorax](data/species/fusorax.yaml) | Fire | Flame Body, Turboblaze, Dragon's Maw (H) | 421 | Nova (Lv 40) | 72% |
-| 199 | [cyclex](data/species/cyclex.yaml) |  |  |  |  | 7% |
+| 199 | [recyclex](data/species/cyclex.yaml) | Ground | Thermal Exchange, Earth Eater | 455 |  | 21% |
 | 200 | *open slot* | | | | | |
 | 201 | *open slot* | | | | | |
 | 202 | *open slot* | | | | | |

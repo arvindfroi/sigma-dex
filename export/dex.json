@@ -52088,31 +52088,36 @@
     },
     {
       "dex": 199,
-      "name": "cyclex",
+      "name": "recyclex",
       "credits": {
-        "designer": "Arvind",
-        "artist": "Arvind"
+        "designer": "aksel",
+        "artist": "aksel"
       },
-      "types": [],
+      "types": [
+        "Ground"
+      ],
       "category": null,
       "description": null,
       "height_m": null,
       "weight_kg": null,
       "body_color": null,
       "abilities": {
-        "primary": null,
-        "secondary": null,
+        "primary": "Thermal Exchange",
+        "secondary": "Earth Eater",
         "hidden": null
       },
       "base_stats": {
-        "hp": null,
-        "attack": null,
-        "defense": null,
-        "sp_attack": null,
-        "sp_defense": null,
-        "speed": null
+        "hp": 75,
+        "attack": 90,
+        "defense": 80,
+        "sp_attack": 75,
+        "sp_defense": 65,
+        "speed": 70
       },
-      "ev_yield": null,
+      "ev_yield": {
+        "attack": 1,
+        "defense": 1
+      },
       "catch_rate": null,
       "base_exp": null,
       "growth_rate": null,
