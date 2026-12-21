@@ -46015,6 +46015,10 @@
           },
           {
             "level": 60,
+            "move": "High Jump Kick"
+          },
+          {
+            "level": 67,
             "move": "Boomburst"
           }
         ],
@@ -46370,7 +46374,7 @@
           "footprint": 60
         },
         "body_shape": "an insect body with a hard shell",
-        "movement": null,
+        "movement": "It floats in the air.",
         "look": null
       },
       "assets": {
@@ -46389,7 +46393,8 @@
         "front_y_offset": null,
         "back_y_offset": null,
         "icon_palette": null,
-        "safari_flee_rate": 0
+        "safari_flee_rate": 0,
+        "anim_from": "Beedrill"
       },
       "id": "cicadj"
     },

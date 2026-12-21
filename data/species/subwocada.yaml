@@ -85,7 +85,8 @@ learnset:
     - {level: 46, move: Hyper Voice}
     - {level: 50, move: Thunder}
     - {level: 56, move: Overdrive}
-    - {level: 60, move: Boomburst}
+    - {level: 60, move: High Jump Kick}
+    - {level: 67, move: Boomburst}
   # e.g. [Cut, Solar Beam] - only the game's TMs and HMs
   tm_hm: [Toxic, Hidden Power, Sunny Day, Light Screen, Protect, Rain Dance, Giga Drain,
           Frustration, Thunderbolt, Thunder, Return, Double Team, Facade, Secret Power,

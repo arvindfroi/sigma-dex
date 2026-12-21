@@ -13657,13 +13657,6 @@
     "editor": "Thomas"
   },
   {
-    "id": 8179,
-    "species": "staraxe",
-    "file": "assets/concept-art/staraxe/8179.png",
-    "caption": "[ds-front] sprite #1482",
-    "editor": "Thomas"
-  },
-  {
     "id": 8180,
     "species": "staraxe",
     "file": "assets/concept-art/staraxe/8180.png",
@@ -14168,13 +14161,6 @@
     "editor": "Emil"
   },
   {
-    "id": 8422,
-    "species": "cicadj",
-    "file": "assets/concept-art/cicadj/8422.png",
-    "caption": "[ds-front] sprite #1527",
-    "editor": "Emil"
-  },
-  {
     "id": 8425,
     "species": "devampry",
     "file": "assets/concept-art/devampry/8425.png",
@@ -14193,6 +14179,34 @@
     "species": "cicadj",
     "file": "assets/concept-art/cicadj/8437.png",
     "caption": "[ds-back] sprite #1531",
+    "editor": "Emil"
+  },
+  {
+    "id": 8440,
+    "species": "staraxe",
+    "file": "assets/concept-art/staraxe/8440.png",
+    "caption": "[ds-front] sprite #1533",
+    "editor": "Emil"
+  },
+  {
+    "id": 8458,
+    "species": "cicadj",
+    "file": "assets/concept-art/cicadj/8458.png",
+    "caption": "[ds-front] sprite #1535",
+    "editor": "Emil"
+  },
+  {
+    "id": 8460,
+    "species": "cicadj",
+    "file": "assets/concept-art/cicadj/8460.png",
+    "caption": "[ds-icon] sprite #1535",
+    "editor": "Emil"
+  },
+  {
+    "id": 8461,
+    "species": "cicadj",
+    "file": "assets/concept-art/cicadj/8461.png",
+    "caption": "[ds-front2] sprite #1535",
     "editor": "Emil"
   }
 ]
