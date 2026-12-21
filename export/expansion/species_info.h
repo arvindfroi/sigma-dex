@@ -7686,8 +7686,8 @@
         .cryId = CRY_NONE,
         .natDexNum = NATIONAL_DEX_RAZERSHELL,
         .categoryName = _("Blade Crab"),
-        .height = 200,
-        .weight = 20070,
+        .height = 20,
+        .weight = 2007,
         .description = COMPOUND_STRING(
             "Its oversized claw can slice through\n"
             "boulders. It pins foes with its spines,\n"

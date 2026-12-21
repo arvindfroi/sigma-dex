@@ -86,7 +86,9 @@ learnset:
     - {level: 54, move: Crush Grip}
     - {level: 57, move: Wave Crash}
     - {level: 60, move: Shell Smash}
-    - {level: 67, move: Guillotine}
+    - {level: 63, move: King's Shield}
+    - {level: 67, move: Make It Rain}
+    - {level: 70, move: Guillotine}
   # e.g. [Cut, Solar Beam] - only the game's TMs and HMs
   tm_hm: [Water Pulse, Toxic, Hidden Power, Sunny Day, Ice Beam, Hyper Beam, Protect,
           Rain Dance, Frustration, Earthquake, Return, Dig, Brick Break, Rock Tomb, Facade,

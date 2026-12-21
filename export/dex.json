@@ -45742,16 +45742,28 @@
             "move": "Take Down"
           },
           {
-            "level": 42,
+            "level": 35,
+            "move": "Arm Thrust"
+          },
+          {
+            "level": 38,
+            "move": "Bone Rush"
+          },
+          {
+            "level": 41,
             "move": "Nasty Plot"
           },
           {
-            "level": 46,
-            "move": "Close Combat"
+            "level": 44,
+            "move": "Tail Slap"
           },
           {
-            "level": 47,
+            "level": 46,
             "move": "Play Rough"
+          },
+          {
+            "level": 49,
+            "move": "Close Combat"
           },
           {
             "level": 52,
@@ -45843,7 +45855,8 @@
           "Ice Ball",
           "Mist Ball",
           "Pyro Ball",
-          "Weather Ball"
+          "Weather Ball",
+          "Bullet Seed"
         ],
         "egg": []
       },
@@ -49462,8 +49475,8 @@
       ],
       "category": "Blade Crab",
       "description": "Its oversized claw can slice through\nboulders. It pins foes with its spines,\nthen strikes with blinding speed.\n",
-      "height_m": 20,
-      "weight_kg": 2007,
+      "height_m": 2,
+      "weight_kg": 200.7,
       "body_color": "red",
       "abilities": {
         "primary": "Hyper Cutter",
@@ -49796,7 +49809,15 @@
             "move": "Shell Smash"
           },
           {
+            "level": 63,
+            "move": "King's Shield"
+          },
+          {
             "level": 67,
+            "move": "Make It Rain"
+          },
+          {
+            "level": 70,
             "move": "Guillotine"
           }
         ],

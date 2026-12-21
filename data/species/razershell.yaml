@@ -14,8 +14,8 @@ description: |           # the Pokedex entry text: max 3 lines of about 40 chara
   Its oversized claw can slice through
   boulders. It pins foes with its spines,
   then strikes with blinding speed.
-height_m: 20             # e.g. 0.7
-weight_kg: 2007          # e.g. 6.9
+height_m: 2              # e.g. 0.7
+weight_kg: 200.7         # e.g. 6.9
 body_color: red          # red blue yellow green black brown purple gray white pink
 
 # --- Battle data ---
