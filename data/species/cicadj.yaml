@@ -101,11 +101,11 @@ learnset:
           Rain Dance, Giga Drain, Frustration, Thunderbolt, Thunder, Return, Shock Wave,
           Facade, Secret Power, Rest, Attract, Thief, Energy Ball, Charge Beam, Endure,
           Silver Wind, Giga Impact, Flash, Thunder Wave, Captivate, X-Scissor, Sleep Talk,
-          Poison Jab, Swagger, U-turn, Substitute, Electroweb, Sticky Web, Eerie Impulse,
-          Electric Terrain, Lunge, Cut]
+          Poison Jab, Swagger, U-turn, Substitute, Struggle Bug, Electroweb, Sticky Web,
+          Eerie Impulse, Electric Terrain, Lunge, Dual Wingbeat, Cut, Fly]
   # moves a move tutor can teach it
   tutor: [Volt Switch, Bug Buzz, Volt Switch, First Impression, Leech Life, Wild Charge,
-          Thunder Punch]
+          Thunder Punch, Supercell Slam, Shift Gear]
   egg: []                # only needed for the first stage of an evolution line
 
 # --- Where it is found ---

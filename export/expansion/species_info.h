@@ -7262,11 +7262,11 @@
     [SPECIES_SUBWOOCA] =
     {
         .baseHP = 23,
-        .baseAttack = 40,
+        .baseAttack = 47,
         .baseDefense = 35,
         .baseSpeed = 62,
         .baseSpAttack = 43,
-        .baseSpDefense = 47,
+        .baseSpDefense = 40,
         .types = MON_TYPES(TYPE_BUG, TYPE_ELECTRIC),
         .catchRate = 190,
         .expYield = 64,

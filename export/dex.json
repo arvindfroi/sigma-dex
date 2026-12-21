@@ -45907,10 +45907,10 @@
       },
       "base_stats": {
         "hp": 23,
-        "attack": 40,
+        "attack": 47,
         "defense": 35,
         "sp_attack": 43,
-        "sp_defense": 47,
+        "sp_defense": 40,
         "speed": 62
       },
       "ev_yield": {
@@ -46344,12 +46344,15 @@
           "Swagger",
           "U-turn",
           "Substitute",
+          "Struggle Bug",
           "Electroweb",
           "Sticky Web",
           "Eerie Impulse",
           "Electric Terrain",
           "Lunge",
-          "Cut"
+          "Dual Wingbeat",
+          "Cut",
+          "Fly"
         ],
         "tutor": [
           "Volt Switch",
@@ -46358,7 +46361,9 @@
           "First Impression",
           "Leech Life",
           "Wild Charge",
-          "Thunder Punch"
+          "Thunder Punch",
+          "Supercell Slam",
+          "Shift Gear"
         ],
         "egg": []
       },
