@@ -8877,7 +8877,7 @@
       "abilities": {
         "primary": "Prankster",
         "secondary": "Cloud Nine",
-        "hidden": "Aerilate"
+        "hidden": "Wind Power"
       },
       "base_stats": {
         "hp": 38,
@@ -9136,7 +9136,7 @@
       "abilities": {
         "primary": "Prankster",
         "secondary": "Cloud Nine",
-        "hidden": "Aerilate"
+        "hidden": "Wind Power"
       },
       "base_stats": {
         "hp": 65,
@@ -9220,6 +9220,10 @@
             "move": "Sweet Kiss"
           },
           {
+            "level": 23,
+            "move": "Floaty Fall"
+          },
+          {
             "level": 25,
             "move": "Whirlwind"
           },
@@ -9228,20 +9232,16 @@
             "move": "Encore"
           },
           {
-            "level": 32,
+            "level": 30,
             "move": "Air Slash"
+          },
+          {
+            "level": 33,
+            "move": "Dream Eater"
           },
           {
             "level": 36,
             "move": "Agility"
-          },
-          {
-            "level": 36,
-            "move": "Roost"
-          },
-          {
-            "level": 39,
-            "move": "Moonblast"
           },
           {
             "level": 40,
@@ -9249,15 +9249,27 @@
           },
           {
             "level": 42,
-            "move": "Sweet Scent"
+            "move": "Parting Shot"
           },
           {
-            "level": 50,
+            "level": 46,
+            "move": "Moonblast"
+          },
+          {
+            "level": 49,
+            "move": "Thunderbolt"
+          },
+          {
+            "level": 52,
             "move": "Hurricane"
           },
           {
             "level": 56,
             "move": "Springtide Storm"
+          },
+          {
+            "level": 60,
+            "move": "Thunder"
           }
         ],
         "tm_hm": [
@@ -9288,7 +9300,9 @@
           "Roost",
           "Focus Blast",
           "Energy Ball",
+          "Charge Beam",
           "Endure",
+          "Silver Wind",
           "Giga Impact",
           "Flash",
           "Thunder Wave",
@@ -9296,6 +9310,7 @@
           "Captivate",
           "Sleep Talk",
           "Natural Gift",
+          "Dream Eater",
           "Grass Knot",
           "Swagger",
           "U-turn",
@@ -9315,11 +9330,14 @@
           "Sky Attack",
           "Fake Out",
           "Endeavor",
-          "Baton Pass"
-        ],
-        "egg": [
+          "Baton Pass",
+          "Icy Wind",
+          "Whirlwind",
+          "Ominous Wind",
+          "Razor Wind",
           "Defog"
-        ]
+        ],
+        "egg": []
       },
       "encounters": [],
       "design": {

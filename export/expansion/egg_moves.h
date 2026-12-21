@@ -160,11 +160,6 @@ static const u16 sCloudgnomeEggMoveLearnset[] = {
     MOVE_UNAVAILABLE,
 };
 
-static const u16 sCloudjestEggMoveLearnset[] = {
-    MOVE_DEFOG,
-    MOVE_UNAVAILABLE,
-};
-
 static const u16 sNukfaeEggMoveLearnset[] = {
     MOVE_CLEAR_SMOG,
     MOVE_STOCKPILE,

@@ -1551,7 +1551,7 @@
         .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_FAST,
         .eggGroups = MON_EGG_GROUPS(EGG_GROUP_AMORPHOUS, EGG_GROUP_FLYING),
-        .abilities = { ABILITY_PRANKSTER, ABILITY_CLOUD_NINE, ABILITY_AERILATE },
+        .abilities = { ABILITY_PRANKSTER, ABILITY_CLOUD_NINE, ABILITY_WIND_POWER },
         .bodyColor = BODY_COLOR_WHITE,
         .speciesName = _("Cloudgnome"),
         .cryId = CRY_NONE,
@@ -1603,7 +1603,7 @@
         .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_FAST,
         .eggGroups = MON_EGG_GROUPS(EGG_GROUP_AMORPHOUS, EGG_GROUP_FLYING),
-        .abilities = { ABILITY_PRANKSTER, ABILITY_CLOUD_NINE, ABILITY_AERILATE },
+        .abilities = { ABILITY_PRANKSTER, ABILITY_CLOUD_NINE, ABILITY_WIND_POWER },
         .bodyColor = BODY_COLOR_WHITE,
         .speciesName = _("Cloudjest"),
         .cryId = CRY_NONE,
@@ -1633,7 +1633,6 @@
         .iconPalIndex = 0,
         .levelUpLearnset = sCloudjestLevelUpLearnset,
         .teachableLearnset = sCloudjestTeachableLearnset,
-        .eggMoveLearnset = sCloudjestEggMoveLearnset,
         FOOTPRINT(QuestionMark)
     },
 

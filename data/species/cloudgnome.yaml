@@ -22,7 +22,7 @@ body_color: white        # red blue yellow green black brown purple gray white p
 abilities:
   primary: Prankster
   secondary: Cloud Nine  # optional
-  hidden: Aerilate       # optional
+  hidden: Wind Power     # optional
 
 base_stats:              # each 1-255
   hp: 38
