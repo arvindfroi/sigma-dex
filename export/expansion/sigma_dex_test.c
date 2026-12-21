@@ -3957,11 +3957,11 @@ TEST("Sigma dex: Subwooca has the data from its species file")
 {
     const struct SpeciesInfo *info = &gSpeciesInfo[SPECIES_SUBWOOCA];
     EXPECT_EQ(info->baseHP, 23);
-    EXPECT_EQ(info->baseAttack, 30);
+    EXPECT_EQ(info->baseAttack, 40);
     EXPECT_EQ(info->baseDefense, 35);
-    EXPECT_EQ(info->baseSpeed, 67);
+    EXPECT_EQ(info->baseSpeed, 62);
     EXPECT_EQ(info->baseSpAttack, 43);
-    EXPECT_EQ(info->baseSpDefense, 52);
+    EXPECT_EQ(info->baseSpDefense, 47);
     EXPECT_EQ(info->types[0], TYPE_BUG);
     EXPECT_EQ(info->types[1], TYPE_ELECTRIC);
     EXPECT_EQ(info->abilities[0], ABILITY_SWARM);
@@ -3984,12 +3984,12 @@ SINGLE_BATTLE_TEST("Sigma dex: Subwooca can use its first move in battle")
 TEST("Sigma dex: Cicadj has the data from its species file")
 {
     const struct SpeciesInfo *info = &gSpeciesInfo[SPECIES_CICADJ];
-    EXPECT_EQ(info->baseHP, 55);
-    EXPECT_EQ(info->baseAttack, 105);
+    EXPECT_EQ(info->baseHP, 58);
+    EXPECT_EQ(info->baseAttack, 90);
     EXPECT_EQ(info->baseDefense, 60);
-    EXPECT_EQ(info->baseSpeed, 90);
-    EXPECT_EQ(info->baseSpAttack, 76);
-    EXPECT_EQ(info->baseSpDefense, 84);
+    EXPECT_EQ(info->baseSpeed, 105);
+    EXPECT_EQ(info->baseSpAttack, 72);
+    EXPECT_EQ(info->baseSpDefense, 80);
     EXPECT_EQ(info->types[0], TYPE_BUG);
     EXPECT_EQ(info->types[1], TYPE_ELECTRIC);
     EXPECT_EQ(info->abilities[0], ABILITY_SWARM);

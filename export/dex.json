@@ -45905,11 +45905,11 @@
       },
       "base_stats": {
         "hp": 23,
-        "attack": 30,
+        "attack": 40,
         "defense": 35,
         "sp_attack": 43,
-        "sp_defense": 52,
-        "speed": 67
+        "sp_defense": 47,
+        "speed": 62
       },
       "ev_yield": {
         "speed": 1
@@ -46158,15 +46158,15 @@
         "hidden": "Compound Eyes"
       },
       "base_stats": {
-        "hp": 55,
-        "attack": 105,
+        "hp": 58,
+        "attack": 90,
         "defense": 60,
-        "sp_attack": 76,
-        "sp_defense": 84,
-        "speed": 90
+        "sp_attack": 72,
+        "sp_defense": 80,
+        "speed": 105
       },
       "ev_yield": {
-        "sp_defense": 2
+        "speed": 2
       },
       "catch_rate": null,
       "base_exp": null,
@@ -46240,12 +46240,16 @@
             "move": "Sucker Punch"
           },
           {
-            "level": 25,
+            "level": 24,
             "move": "Slash"
           },
           {
-            "level": 28,
+            "level": 26,
             "move": "Agility"
+          },
+          {
+            "level": 28,
+            "move": "Magnet Rise"
           },
           {
             "level": 30,

@@ -22,14 +22,14 @@ abilities:
   hidden: Compound Eyes  # optional
 
 base_stats:              # each 1-255
-  hp: 55
-  attack: 105
+  hp: 58
+  attack: 90
   defense: 60
-  sp_attack: 76
-  sp_defense: 84
-  speed: 90
+  sp_attack: 72
+  sp_defense: 80
+  speed: 105
 
-ev_yield: {sp_defense: 2} # EVs given when defeated, 1-3 points total, e.g. {speed: 1}
+ev_yield: {speed: 2}     # EVs given when defeated, 1-3 points total, e.g. {speed: 1}
 catch_rate:              # 3 (legendary) to 255 (very easy)
 base_exp:                # exp yield when defeated, e.g. 64
 growth_rate:             # erratic fast medium_fast medium_slow slow fluctuating
@@ -80,8 +80,9 @@ learnset:
     - {level: 20, move: Bug Bite}
     - {level: 21, move: Spark}
     - {level: 22, move: Sucker Punch}
-    - {level: 25, move: Slash}
-    - {level: 28, move: Agility}
+    - {level: 24, move: Slash}
+    - {level: 26, move: Agility}
+    - {level: 28, move: Magnet Rise}
     - {level: 30, move: Light Screen}
     - {level: 33, move: Screech}
     - {level: 35, move: Crush Claw}

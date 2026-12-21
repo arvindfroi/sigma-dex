@@ -7210,11 +7210,11 @@
     [SPECIES_SUBWOOCA] =
     {
         .baseHP = 23,
-        .baseAttack = 30,
+        .baseAttack = 40,
         .baseDefense = 35,
-        .baseSpeed = 67,
+        .baseSpeed = 62,
         .baseSpAttack = 43,
-        .baseSpDefense = 52,
+        .baseSpDefense = 47,
         .types = MON_TYPES(TYPE_BUG, TYPE_ELECTRIC),
         .catchRate = 190,
         .expYield = 64,
@@ -7261,16 +7261,16 @@
 
     [SPECIES_CICADJ] =
     {
-        .baseHP = 55,
-        .baseAttack = 105,
+        .baseHP = 58,
+        .baseAttack = 90,
         .baseDefense = 60,
-        .baseSpeed = 90,
-        .baseSpAttack = 76,
-        .baseSpDefense = 84,
+        .baseSpeed = 105,
+        .baseSpAttack = 72,
+        .baseSpDefense = 80,
         .types = MON_TYPES(TYPE_BUG, TYPE_ELECTRIC),
         .catchRate = 45,
         .expYield = 64,
-        .evYield_SpDefense = 2,
+        .evYield_Speed = 2,
         .genderRatio = PERCENT_FEMALE(50),
         .eggCycles = 20,
         .friendship = STANDARD_FRIENDSHIP,
