@@ -1,0 +1,40 @@
+{
+ "v": 1,
+ "seed": 1892955785,
+ "layers": [
+  {
+   "dex": 133,
+   "semi": -2.93,
+   "gain": 1,
+   "at": 0,
+   "rev": false
+  },
+  {
+   "dex": 431,
+   "semi": -4.94,
+   "gain": 0.45,
+   "at": 0.1,
+   "rev": false
+  },
+  {
+   "dex": 428,
+   "semi": -3.02,
+   "gain": 0.26,
+   "at": 0.01,
+   "rev": false
+  }
+ ],
+ "stretch": 1.0166329302594204,
+ "sweep": 0,
+ "tone": -0.24,
+ "drive": 0,
+ "len": 1.6,
+ "vib": null,
+ "ring": null,
+ "echo": null,
+ "reasons": [
+  "Keeps the sound of Detepup's cry, 2 steps higher, because it is one stage earlier"
+ ],
+ "by": "Claude (automatic cry)",
+ "at": "2026-12-21T13:13:03.000Z"
+}

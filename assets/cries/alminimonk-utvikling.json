@@ -1,0 +1,44 @@
+{
+ "v": 1,
+ "seed": 1279802952,
+ "layers": [
+  {
+   "dex": 307,
+   "semi": 0.11,
+   "gain": 1,
+   "at": 0,
+   "rev": false
+  },
+  {
+   "dex": 280,
+   "semi": -1.84,
+   "gain": 0.55,
+   "at": 0.07,
+   "rev": false
+  },
+  {
+   "dex": 308,
+   "semi": -5.12,
+   "gain": 0.29,
+   "at": 0.02,
+   "rev": false
+  }
+ ],
+ "stretch": 1.0895874278293922,
+ "sweep": 0,
+ "tone": -0.33,
+ "drive": 0,
+ "len": 1.6,
+ "vib": {
+  "rate": 5.55,
+  "depth": 0.48
+ },
+ "ring": null,
+ "echo": null,
+ "reasons": [
+  "Keeps the sound of Minimonk's cry, 2 steps lower, because it is one stage further",
+  "Adds a low Medicham under it, because it is bigger"
+ ],
+ "by": "Claude (automatic cry)",
+ "at": "2026-12-21T13:13:03.000Z"
+}

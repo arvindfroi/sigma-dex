@@ -1,0 +1,36 @@
+{
+ "v": 1,
+ "seed": 1741668149,
+ "layers": [
+  {
+   "dex": 361,
+   "semi": -2.81,
+   "gain": 1,
+   "at": 0,
+   "rev": false
+  },
+  {
+   "dex": 120,
+   "semi": -7.41,
+   "gain": 0.55,
+   "at": 0.01,
+   "rev": false
+  }
+ ],
+ "stretch": 1,
+ "sweep": 0,
+ "vib": null,
+ "ring": null,
+ "echo": null,
+ "tone": 0.7,
+ "drive": 0,
+ "len": 1.6,
+ "reasons": [
+  "Starts from Snorunt's cry: its footprint is Snorunt's, also Ice, same egg group",
+  "Lower by 3 steps, it is taller than Snorunt",
+  "Mixed with a quieter Staryu (same body plan)",
+  "Its Ice side gives a brighter sound"
+ ],
+ "by": "Claude (automatic cry)",
+ "at": "2026-12-21T13:13:03.000Z"
+}

@@ -1,0 +1,43 @@
+{
+ "v": 1,
+ "seed": 858189245,
+ "layers": [
+  {
+   "dex": 459,
+   "semi": -0.64,
+   "gain": 1,
+   "at": 0,
+   "rev": false
+  },
+  {
+   "dex": 72,
+   "semi": -5.37,
+   "gain": 0.46,
+   "at": 0.09,
+   "rev": false
+  },
+  {
+   "dex": 473,
+   "semi": -1.06,
+   "gain": 0.27,
+   "at": 0.01,
+   "rev": false
+  }
+ ],
+ "stretch": 1.053222558706999,
+ "sweep": 0,
+ "tone": 0.37,
+ "drive": 0,
+ "len": 1.6,
+ "vib": {
+  "rate": 7.36,
+  "depth": 0.26
+ },
+ "ring": null,
+ "echo": null,
+ "reasons": [
+  "Keeps the sound of Iglomodo's cry, 3 steps higher, because it is one stage earlier"
+ ],
+ "by": "Claude (automatic cry)",
+ "at": "2026-12-21T13:13:03.000Z"
+}

@@ -1,0 +1,39 @@
+{
+ "v": 1,
+ "seed": 1434242262,
+ "layers": [
+  {
+   "dex": 96,
+   "semi": -0.97,
+   "gain": 1,
+   "at": 0,
+   "rev": false
+  },
+  {
+   "dex": 124,
+   "semi": 1.56,
+   "gain": 0.55,
+   "at": 0.08,
+   "rev": false
+  }
+ ],
+ "stretch": 1,
+ "sweep": 0,
+ "vib": {
+  "rate": 7.96,
+  "depth": 0.28
+ },
+ "ring": null,
+ "echo": null,
+ "tone": 0,
+ "drive": 0,
+ "len": 1.6,
+ "reasons": [
+  "Starts from Drowzee's cry: same body plan, also Psychic",
+  "Lower by 1 step, it is taller than Drowzee",
+  "Mixed with a quieter Jynx (same body plan, also Psychic)",
+  "Its Poison/Psychic side gives a wobble in the voice"
+ ],
+ "by": "Claude (automatic cry)",
+ "at": "2026-12-21T13:13:03.000Z"
+}

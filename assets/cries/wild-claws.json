@@ -1,0 +1,35 @@
+{
+ "v": 1,
+ "seed": 778169860,
+ "layers": [
+  {
+   "dex": 136,
+   "semi": 0.4,
+   "gain": 1,
+   "at": 0,
+   "rev": false
+  },
+  {
+   "dex": 126,
+   "semi": 2.52,
+   "gain": 0.63,
+   "at": 0.1,
+   "rev": false
+  }
+ ],
+ "stretch": 1,
+ "sweep": 0,
+ "vib": null,
+ "ring": null,
+ "echo": null,
+ "tone": 0.52,
+ "drive": 0.39,
+ "len": 1.6,
+ "reasons": [
+  "Starts from Flareon's cry: its footprint is Flareon's, also Fire",
+  "Mixed with a quieter Magmar (also Fire)",
+  "Its Ice/Fire side gives a brighter sound, a rough edge"
+ ],
+ "by": "Claude (automatic cry)",
+ "at": "2026-12-21T13:13:03.000Z"
+}

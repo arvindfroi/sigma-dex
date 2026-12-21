@@ -1,0 +1,39 @@
+{
+ "v": 1,
+ "seed": 535009906,
+ "layers": [
+  {
+   "dex": 479,
+   "semi": -0.68,
+   "gain": 1,
+   "at": 0,
+   "rev": false
+  },
+  {
+   "dex": 200,
+   "semi": -2.82,
+   "gain": 0.59,
+   "at": 0.06,
+   "rev": false
+  }
+ ],
+ "stretch": 1,
+ "sweep": 0,
+ "vib": null,
+ "ring": {
+  "hz": 61.5,
+  "mix": 0.29
+ },
+ "echo": null,
+ "tone": 0.59,
+ "drive": 0,
+ "len": 1.6,
+ "reasons": [
+  "Starts from Rotom's cry: its footprint is Rotom's, same body plan, also Electric",
+  "Lower by 1 step, it is smaller than Rotom",
+  "Mixed with a quieter Misdreavus (same body plan, same egg group)",
+  "Its Electric side gives a metallic buzz, a brighter sound"
+ ],
+ "by": "Claude (automatic cry)",
+ "at": "2026-12-21T13:13:03.000Z"
+}

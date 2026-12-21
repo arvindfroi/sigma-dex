@@ -1,0 +1,45 @@
+{
+ "v": 1,
+ "seed": 1593835256,
+ "layers": [
+  {
+   "dex": 96,
+   "semi": -3.28,
+   "gain": 1,
+   "at": 0,
+   "rev": false
+  },
+  {
+   "dex": 124,
+   "semi": -1,
+   "gain": 0.55,
+   "at": 0.08,
+   "rev": false
+  },
+  {
+   "dex": 454,
+   "semi": -4.1,
+   "gain": 0.26,
+   "at": 0,
+   "rev": false
+  }
+ ],
+ "stretch": 1.06989245751407,
+ "sweep": 0,
+ "vib": {
+  "rate": 7.96,
+  "depth": 0.28
+ },
+ "ring": null,
+ "echo": null,
+ "tone": -0.16,
+ "drive": 0.23,
+ "len": 1.6,
+ "reasons": [
+  "Keeps the sound of Fleinar's cry, 2 steps lower, because it is one stage further",
+  "Adds a low Toxicroak under it, because it is bigger",
+  "A rougher edge, it is bigger"
+ ],
+ "by": "Claude (automatic cry)",
+ "at": "2026-12-21T13:13:03.000Z"
+}

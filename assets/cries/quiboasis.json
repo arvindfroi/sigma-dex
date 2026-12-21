@@ -1,0 +1,39 @@
+{
+ "v": 1,
+ "seed": 552783601,
+ "layers": [
+  {
+   "dex": 484,
+   "semi": 1.26,
+   "gain": 1,
+   "at": 0,
+   "rev": false
+  },
+  {
+   "dex": 150,
+   "semi": -0.34,
+   "gain": 0.46,
+   "at": 0.04,
+   "rev": false
+  }
+ ],
+ "stretch": 1.21,
+ "sweep": 0,
+ "vib": null,
+ "ring": null,
+ "echo": {
+  "ms": 62,
+  "gain": 0.32
+ },
+ "tone": -0.63,
+ "drive": 0,
+ "len": 1.6,
+ "reasons": [
+  "Starts from Palkia's cry: same body plan, also Dragon, legendary too",
+  "Higher by 1 step, it is smaller than Palkia",
+  "Mixed with a quieter Mewtwo (same body plan, legendary too)",
+  "Its Rock/Dragon side and being legendary gives a darker sound, an echo, drawn out"
+ ],
+ "by": "Claude (automatic cry)",
+ "at": "2026-12-21T13:13:03.000Z"
+}

@@ -1,0 +1,38 @@
+{
+ "v": 1,
+ "seed": 204566527,
+ "layers": [
+  {
+   "dex": 384,
+   "semi": 0.37,
+   "gain": 1,
+   "at": 0,
+   "rev": false
+  },
+  {
+   "dex": 484,
+   "semi": -0.19,
+   "gain": 0.56,
+   "at": 0.05,
+   "rev": false
+  }
+ ],
+ "stretch": 1.11,
+ "sweep": 0,
+ "vib": null,
+ "ring": null,
+ "echo": {
+  "ms": 129,
+  "gain": 0.28
+ },
+ "tone": -0.5,
+ "drive": 0,
+ "len": 1.6,
+ "reasons": [
+  "Starts from Rayquaza's cry: its footprint is Rayquaza's, same body plan, also Dragon",
+  "Mixed with a quieter Palkia (also Dragon, legendary too)",
+  "Its Dragon side and being legendary gives an echo, drawn out, a darker sound"
+ ],
+ "by": "Claude (automatic cry)",
+ "at": "2026-12-21T13:13:03.000Z"
+}

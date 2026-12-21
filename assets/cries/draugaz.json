@@ -1,0 +1,39 @@
+{
+ "v": 1,
+ "seed": 914458017,
+ "layers": [
+  {
+   "dex": 144,
+   "semi": -4.21,
+   "gain": 1,
+   "at": 0,
+   "rev": false
+  },
+  {
+   "dex": 381,
+   "semi": -8.64,
+   "gain": 0.63,
+   "at": 0.03,
+   "rev": false
+  }
+ ],
+ "stretch": 1.15,
+ "sweep": 0,
+ "vib": null,
+ "ring": null,
+ "echo": {
+  "ms": 83,
+  "gain": 0.33
+ },
+ "tone": 0.36,
+ "drive": 0,
+ "len": 1.6,
+ "reasons": [
+  "Starts from Articuno's cry: same body plan, also Ice, legendary too",
+  "Lower by 4 steps, it is taller than Articuno",
+  "Mixed with a quieter Latios (same body plan, legendary too)",
+  "Its Ice/Ghost side and being legendary gives a brighter sound, an echo, drawn out"
+ ],
+ "by": "Claude (automatic cry)",
+ "at": "2026-12-21T13:13:03.000Z"
+}

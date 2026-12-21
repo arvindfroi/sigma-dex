@@ -1,0 +1,39 @@
+{
+ "v": 1,
+ "seed": 1485784878,
+ "layers": [
+  {
+   "dex": 244,
+   "semi": 0.82,
+   "gain": 1,
+   "at": 0,
+   "rev": false
+  },
+  {
+   "dex": 323,
+   "semi": -1.71,
+   "gain": 0.48,
+   "at": 0.05,
+   "rev": false
+  }
+ ],
+ "stretch": 1.24,
+ "sweep": 0,
+ "vib": null,
+ "ring": null,
+ "echo": {
+  "ms": 88,
+  "gain": 0.27
+ },
+ "tone": 0,
+ "drive": 0.22,
+ "len": 1.6,
+ "reasons": [
+  "Starts from Entei's cry: same body plan, also Fire, legendary too",
+  "Higher by 1 step, it is smaller than Entei",
+  "Mixed with a quieter Camerupt (its footprint is Camerupt's, same body plan)",
+  "Its Normal/Fire side and being legendary gives a rough edge, an echo, drawn out"
+ ],
+ "by": "Claude (automatic cry)",
+ "at": "2026-12-21T13:13:03.000Z"
+}

@@ -1,0 +1,37 @@
+{
+ "v": 1,
+ "seed": 334277,
+ "layers": [
+  {
+   "dex": 261,
+   "semi": -1.88,
+   "gain": 1,
+   "at": 0,
+   "rev": false
+  },
+  {
+   "dex": 228,
+   "semi": -1.53,
+   "gain": 0.54,
+   "at": 0.12,
+   "rev": false
+  }
+ ],
+ "stretch": 1.040930920680985,
+ "sweep": 0,
+ "vib": {
+  "rate": 5.16,
+  "depth": 0.39
+ },
+ "ring": null,
+ "echo": null,
+ "tone": -0.7,
+ "drive": 0,
+ "len": 1.6,
+ "reasons": [
+  "Keeps the sound of Racedent's cry, 3 steps lower, because it is one stage further",
+  "Adds a wobble"
+ ],
+ "by": "Claude (automatic cry)",
+ "at": "2026-12-21T13:13:03.000Z"
+}

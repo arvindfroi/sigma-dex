@@ -1,0 +1,35 @@
+{
+ "v": 1,
+ "seed": 3025992150,
+ "layers": [
+  {
+   "dex": 330,
+   "semi": -0.29,
+   "gain": 1,
+   "at": 0,
+   "rev": false
+  },
+  {
+   "dex": 142,
+   "semi": -0.2,
+   "gain": 0.51,
+   "at": 0.06,
+   "rev": false
+  }
+ ],
+ "stretch": 1.08,
+ "sweep": 3.38,
+ "vib": null,
+ "ring": null,
+ "echo": null,
+ "tone": 0,
+ "drive": 0.27,
+ "len": 1.6,
+ "reasons": [
+  "Starts from Flygon's cry: same body plan, both types, same egg group",
+  "Mixed with a quieter Aerodactyl (its footprint is Aerodactyl's, same body plan)",
+  "Its Dragon/Ground side gives a rough edge, a rising pitch, drawn out"
+ ],
+ "by": "Claude (automatic cry)",
+ "at": "2026-12-21T13:13:03.000Z"
+}

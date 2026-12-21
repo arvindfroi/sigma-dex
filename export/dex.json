@@ -8541,7 +8541,7 @@
         "icon": null,
         "footprint": "hgss:62",
         "shiny_palette": "assets/shiny/croakble.json",
-        "cry": null
+        "cry": "assets/cries/croakble.json"
       },
       "engine": {
         "no_flip": false,
@@ -20877,7 +20877,7 @@
         "icon": null,
         "footprint": "hgss:159",
         "shiny_palette": "assets/shiny/iglomodo-mindre-utv.json",
-        "cry": null
+        "cry": "assets/cries/iglomodo-mindre-utv.json"
       },
       "engine": {
         "no_flip": false,
@@ -22434,7 +22434,7 @@
         "icon": null,
         "footprint": "hgss:149",
         "shiny_palette": null,
-        "cry": null
+        "cry": "assets/cries/darkgonark.json"
       },
       "engine": {
         "no_flip": false,
@@ -26464,7 +26464,7 @@
         "icon": null,
         "footprint": "hgss:337",
         "shiny_palette": "assets/shiny/rhamp.json",
-        "cry": null
+        "cry": "assets/cries/rhamp.json"
       },
       "engine": {
         "no_flip": false,
@@ -28336,7 +28336,7 @@
         "icon": null,
         "footprint": "hgss:229",
         "shiny_palette": null,
-        "cry": null
+        "cry": "assets/cries/obsidog-utvikling.json"
       },
       "engine": {
         "no_flip": false,
@@ -29509,7 +29509,7 @@
         "icon": null,
         "footprint": "hgss:289",
         "shiny_palette": "assets/shiny/big-musi.json",
-        "cry": null
+        "cry": "assets/cries/big-musi.json"
       },
       "engine": {
         "no_flip": false,
@@ -31198,7 +31198,7 @@
         "icon": null,
         "footprint": "hgss:308",
         "shiny_palette": "assets/shiny/alminimonk-utvikling.json",
-        "cry": null
+        "cry": "assets/cries/alminimonk-utvikling.json"
       },
       "engine": {
         "no_flip": false,
@@ -32259,7 +32259,7 @@
         "icon": null,
         "footprint": "hgss:404",
         "shiny_palette": "assets/shiny/viridub-utvikling.json",
-        "cry": null
+        "cry": "assets/cries/viridub-utvikling.json"
       },
       "engine": {
         "no_flip": false,
@@ -35410,7 +35410,7 @@
         "icon": null,
         "footprint": "hgss:442",
         "shiny_palette": "assets/shiny/glac-pee-mindre-evo.json",
-        "cry": null
+        "cry": "assets/cries/glac-pee-mindre-evo.json"
       },
       "engine": {
         "no_flip": false,
@@ -38004,7 +38004,7 @@
         "icon": null,
         "footprint": "hgss:315",
         "shiny_palette": "assets/shiny/rosie.json",
-        "cry": null
+        "cry": "assets/cries/rosie.json"
       },
       "engine": {
         "no_flip": false,
@@ -42740,7 +42740,7 @@
         "icon": null,
         "footprint": "hgss:142",
         "shiny_palette": "assets/shiny/dinoactyl.json",
-        "cry": null
+        "cry": "assets/cries/dinoactyl.json"
       },
       "engine": {
         "no_flip": false,
@@ -42978,7 +42978,7 @@
         "icon": null,
         "footprint": "hgss:323",
         "shiny_palette": "assets/shiny/tusksir.json",
-        "cry": null
+        "cry": "assets/cries/tusksir.json"
       },
       "engine": {
         "no_flip": false,
@@ -43226,7 +43226,7 @@
         "icon": null,
         "footprint": "hgss:75",
         "shiny_palette": null,
-        "cry": null
+        "cry": "assets/cries/steinar.json"
       },
       "engine": {
         "no_flip": false,
@@ -43458,7 +43458,7 @@
         "icon": null,
         "footprint": "hgss:299",
         "shiny_palette": null,
-        "cry": null
+        "cry": "assets/cries/steinarur.json"
       },
       "engine": {
         "no_flip": false,
@@ -43716,7 +43716,7 @@
         "icon": null,
         "footprint": "hgss:187",
         "shiny_palette": null,
-        "cry": null
+        "cry": "assets/cries/fleinar.json"
       },
       "engine": {
         "no_flip": false,
@@ -43951,7 +43951,7 @@
         "icon": null,
         "footprint": "hgss:188",
         "shiny_palette": null,
-        "cry": null
+        "cry": "assets/cries/fleinmuch.json"
       },
       "engine": {
         "no_flip": false,
@@ -44150,7 +44150,7 @@
         "icon": null,
         "footprint": "hgss:48",
         "shiny_palette": null,
-        "cry": null
+        "cry": "assets/cries/daytard.json"
       },
       "engine": {
         "no_flip": false,
@@ -44361,7 +44361,7 @@
         "icon": null,
         "footprint": "hgss:15",
         "shiny_palette": null,
-        "cry": null
+        "cry": "assets/cries/plumbuzzz.json"
       },
       "engine": {
         "no_flip": false,
@@ -44576,7 +44576,7 @@
         "icon": null,
         "footprint": "hgss:49",
         "shiny_palette": null,
-        "cry": null
+        "cry": "assets/cries/demetiscet.json"
       },
       "engine": {
         "no_flip": false,
@@ -44801,7 +44801,7 @@
         "icon": null,
         "footprint": "hgss:19",
         "shiny_palette": null,
-        "cry": null
+        "cry": "assets/cries/racedent.json"
       },
       "engine": {
         "no_flip": false,
@@ -45049,7 +45049,7 @@
         "icon": null,
         "footprint": "hgss:20",
         "shiny_palette": null,
-        "cry": null
+        "cry": "assets/cries/ratpid.json"
       },
       "engine": {
         "no_flip": false,
@@ -45406,7 +45406,7 @@
         "icon": null,
         "footprint": "hgss:479",
         "shiny_palette": null,
-        "cry": null
+        "cry": "assets/cries/s-rotom.json"
       },
       "engine": {
         "no_flip": false,
@@ -46171,7 +46171,7 @@
         "icon": null,
         "footprint": "hgss:401",
         "shiny_palette": "assets/shiny/subwocada.json",
-        "cry": null
+        "cry": "assets/cries/subwocada.json"
       },
       "engine": {
         "no_flip": false,
@@ -46472,7 +46472,7 @@
         "icon": null,
         "footprint": "hgss:402",
         "shiny_palette": "assets/shiny/cicadj.json",
-        "cry": null
+        "cry": "assets/cries/cicadj.json"
       },
       "engine": {
         "no_flip": false,
@@ -46682,7 +46682,7 @@
         "icon": null,
         "footprint": "hgss:361",
         "shiny_palette": null,
-        "cry": null
+        "cry": "assets/cries/ibur.json"
       },
       "engine": {
         "no_flip": false,
@@ -46897,7 +46897,7 @@
         "icon": null,
         "footprint": "hgss:362",
         "shiny_palette": null,
-        "cry": null
+        "cry": "assets/cries/tbur.json"
       },
       "engine": {
         "no_flip": false,
@@ -47189,7 +47189,7 @@
         "icon": null,
         "footprint": "hgss:145",
         "shiny_palette": null,
-        "cry": null
+        "cry": "assets/cries/nebur.json"
       },
       "engine": {
         "no_flip": false,
@@ -49070,7 +49070,7 @@
         "icon": null,
         "footprint": "hgss:88",
         "shiny_palette": "assets/shiny/clut.json",
-        "cry": null
+        "cry": "assets/cries/clut.json"
       },
       "engine": {
         "no_flip": false,
@@ -49264,7 +49264,7 @@
         "icon": null,
         "footprint": "hgss:431",
         "shiny_palette": "assets/shiny/franklin.json",
-        "cry": null
+        "cry": "assets/cries/franklin.json"
       },
       "engine": {
         "no_flip": false,
@@ -49507,7 +49507,7 @@
         "icon": null,
         "footprint": "hgss:405",
         "shiny_palette": "assets/shiny/franklion.json",
-        "cry": null
+        "cry": "assets/cries/franklion.json"
       },
       "engine": {
         "no_flip": false,
@@ -49974,7 +49974,7 @@
         "icon": null,
         "footprint": "hgss:342",
         "shiny_palette": "assets/shiny/crabatoa.json",
-        "cry": null
+        "cry": "assets/cries/crabatoa.json"
       },
       "engine": {
         "no_flip": false,
@@ -50677,7 +50677,7 @@
         "icon": null,
         "footprint": "hgss:438",
         "shiny_palette": null,
-        "cry": null
+        "cry": "assets/cries/vecrot.json"
       },
       "engine": {
         "no_flip": false,
@@ -50860,7 +50860,7 @@
         "icon": null,
         "footprint": "hgss:213",
         "shiny_palette": "assets/shiny/beareter.json",
-        "cry": null
+        "cry": "assets/cries/beareter.json"
       },
       "engine": {
         "no_flip": false,
@@ -51552,7 +51552,7 @@
         "icon": null,
         "footprint": "hgss:226",
         "shiny_palette": "assets/shiny/kvartide.json",
-        "cry": null
+        "cry": "assets/cries/kvartide.json"
       },
       "engine": {
         "no_flip": false,
@@ -51799,7 +51799,7 @@
         "icon": null,
         "footprint": "hgss:330",
         "shiny_palette": null,
-        "cry": null
+        "cry": "assets/cries/staraxe.json"
       },
       "engine": {
         "no_flip": false,
@@ -51995,7 +51995,7 @@
         "icon": null,
         "footprint": "hgss:328",
         "shiny_palette": null,
-        "cry": null
+        "cry": "assets/cries/pyrax.json"
       },
       "engine": {
         "no_flip": false,
@@ -52197,7 +52197,7 @@
         "icon": null,
         "footprint": "hgss:329",
         "shiny_palette": null,
-        "cry": null
+        "cry": "assets/cries/fusorax.json"
       },
       "engine": {
         "no_flip": false,
@@ -52451,7 +52451,7 @@
         "icon": null,
         "footprint": "hgss:112",
         "shiny_palette": null,
-        "cry": null
+        "cry": "assets/cries/cyclex.json"
       },
       "engine": {
         "no_flip": false,
@@ -54871,7 +54871,7 @@
         "icon": null,
         "footprint": "hgss:136",
         "shiny_palette": "assets/shiny/wild-claws.json",
-        "cry": null
+        "cry": "assets/cries/wild-claws.json"
       },
       "engine": {
         "no_flip": false,
@@ -55099,7 +55099,7 @@
         "icon": null,
         "footprint": "hgss:215",
         "shiny_palette": null,
-        "cry": null
+        "cry": "assets/cries/thooji.json"
       },
       "engine": {
         "no_flip": false,
@@ -56400,7 +56400,7 @@
         "icon": null,
         "footprint": "hgss:466",
         "shiny_palette": null,
-        "cry": null
+        "cry": "assets/cries/gravideity.json"
       },
       "engine": {
         "no_flip": false,
@@ -56622,7 +56622,7 @@
         "icon": null,
         "footprint": "hgss:493",
         "shiny_palette": "assets/shiny/pegalaxy.json",
-        "cry": null
+        "cry": "assets/cries/pegalaxy.json"
       },
       "engine": {
         "no_flip": false,
@@ -56856,7 +56856,7 @@
         "icon": null,
         "footprint": "hgss:262",
         "shiny_palette": null,
-        "cry": null
+        "cry": "assets/cries/helldes.json"
       },
       "engine": {
         "no_flip": false,
@@ -57080,7 +57080,7 @@
         "icon": null,
         "footprint": "hgss:384",
         "shiny_palette": "assets/shiny/ledrake.json",
-        "cry": null
+        "cry": "assets/cries/ledrake.json"
       },
       "engine": {
         "no_flip": false,
@@ -58123,7 +58123,7 @@
         "icon": null,
         "footprint": "hgss:124",
         "shiny_palette": "assets/shiny/endermon.json",
-        "cry": null
+        "cry": "assets/cries/endermon.json"
       },
       "engine": {
         "no_flip": false,
@@ -58401,7 +58401,7 @@
         "icon": null,
         "footprint": "hgss:459",
         "shiny_palette": "assets/shiny/crepawmon.json",
-        "cry": null
+        "cry": "assets/cries/crepawmon.json"
       },
       "engine": {
         "no_flip": false,
@@ -58627,7 +58627,7 @@
         "icon": null,
         "footprint": "hgss:379",
         "shiny_palette": null,
-        "cry": null
+        "cry": "assets/cries/viltector.json"
       },
       "engine": {
         "no_flip": false,
@@ -59140,7 +59140,7 @@
         "icon": null,
         "footprint": "hgss:198",
         "shiny_palette": "assets/shiny/draugaz.json",
-        "cry": null
+        "cry": "assets/cries/draugaz.json"
       },
       "engine": {
         "no_flip": false,
@@ -59423,7 +59423,7 @@
         "icon": null,
         "footprint": "hgss:450",
         "shiny_palette": "assets/shiny/quiboasis.json",
-        "cry": null
+        "cry": "assets/cries/quiboasis.json"
       },
       "engine": {
         "no_flip": false,
@@ -59655,7 +59655,7 @@
         "icon": null,
         "footprint": "hgss:383",
         "shiny_palette": null,
-        "cry": null
+        "cry": "assets/cries/javeljar.json"
       },
       "engine": {
         "no_flip": false,
@@ -61195,7 +61195,7 @@
         "icon": null,
         "footprint": "hgss:197",
         "shiny_palette": "assets/shiny/tenebravis.json",
-        "cry": null
+        "cry": "assets/cries/tenebravis.json"
       },
       "engine": {
         "no_flip": false,
@@ -62350,7 +62350,7 @@
         "icon": null,
         "footprint": "hgss:137",
         "shiny_palette": null,
-        "cry": null
+        "cry": "assets/cries/gb-vance.json"
       },
       "engine": {
         "no_flip": false,
@@ -62582,7 +62582,7 @@
         "icon": null,
         "footprint": "hgss:233",
         "shiny_palette": null,
-        "cry": null
+        "cry": "assets/cries/de-es-lite.json"
       },
       "engine": {
         "no_flip": false,

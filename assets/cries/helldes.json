@@ -1,0 +1,36 @@
+{
+ "v": 1,
+ "seed": 1709250622,
+ "layers": [
+  {
+   "dex": 59,
+   "semi": 2.72,
+   "gain": 1,
+   "at": 0,
+   "rev": false
+  },
+  {
+   "dex": 78,
+   "semi": 5.2,
+   "gain": 0.59,
+   "at": 0.02,
+   "rev": false
+  }
+ ],
+ "stretch": 1,
+ "sweep": 0,
+ "vib": null,
+ "ring": null,
+ "echo": null,
+ "tone": 0,
+ "drive": 0.31,
+ "len": 1.6,
+ "reasons": [
+  "Starts from Arcanine's cry: same body plan, also Fire",
+  "Higher by 3 steps, it is smaller than Arcanine",
+  "Mixed with a quieter Rapidash (same body plan, also Fire)",
+  "Its Fire side gives a rough edge"
+ ],
+ "by": "Claude (automatic cry)",
+ "at": "2026-12-21T13:13:03.000Z"
+}

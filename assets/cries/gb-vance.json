@@ -1,0 +1,39 @@
+{
+ "v": 1,
+ "seed": 2884864248,
+ "layers": [
+  {
+   "dex": 135,
+   "semi": 1.61,
+   "gain": 1,
+   "at": 0,
+   "rev": false
+  },
+  {
+   "dex": 310,
+   "semi": -2.93,
+   "gain": 0.55,
+   "at": 0.07,
+   "rev": false
+  }
+ ],
+ "stretch": 1,
+ "sweep": 0,
+ "vib": null,
+ "ring": {
+  "hz": 83.05,
+  "mix": 0.27
+ },
+ "echo": null,
+ "tone": 0.26,
+ "drive": 0,
+ "len": 1.6,
+ "reasons": [
+  "Starts from Jolteon's cry: a similar body plan, also Electric, same egg group",
+  "Higher by 2 steps, it is taller than Jolteon",
+  "Mixed with a quieter Manectric (a similar body plan, also Electric)",
+  "Its Electric side gives a metallic buzz, a brighter sound"
+ ],
+ "by": "Claude (automatic cry)",
+ "at": "2026-12-21T13:13:03.000Z"
+}

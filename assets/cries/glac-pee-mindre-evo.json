@@ -1,0 +1,41 @@
+{
+ "v": 1,
+ "seed": 372543828,
+ "layers": [
+  {
+   "dex": 361,
+   "semi": 1.43,
+   "gain": 1,
+   "at": 0,
+   "rev": false
+  },
+  {
+   "dex": 238,
+   "semi": 3.66,
+   "gain": 0.51,
+   "at": 0.02,
+   "rev": false
+  },
+  {
+   "dex": 475,
+   "semi": 0.04,
+   "gain": 0.26,
+   "at": 0.01,
+   "rev": false
+  }
+ ],
+ "stretch": 0.9930518672408536,
+ "sweep": 0,
+ "tone": 0.76,
+ "drive": 0,
+ "len": 1.6,
+ "vib": null,
+ "ring": null,
+ "echo": null,
+ "reasons": [
+  "Keeps the sound of Glacépée's cry, 3 steps higher, because it is one stage earlier",
+  "Without the wobble"
+ ],
+ "by": "Claude (automatic cry)",
+ "at": "2026-12-21T13:13:03.000Z"
+}

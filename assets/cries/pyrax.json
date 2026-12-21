@@ -1,0 +1,35 @@
+{
+ "v": 1,
+ "seed": 4072875233,
+ "layers": [
+  {
+   "dex": 328,
+   "semi": -0.22,
+   "gain": 1,
+   "at": 0,
+   "rev": false
+  },
+  {
+   "dex": 5,
+   "semi": 2.05,
+   "gain": 0.51,
+   "at": 0.06,
+   "rev": false
+  }
+ ],
+ "stretch": 1,
+ "sweep": 0,
+ "vib": null,
+ "ring": null,
+ "echo": null,
+ "tone": 0,
+ "drive": 0.44,
+ "len": 1.6,
+ "reasons": [
+  "Starts from Trapinch's cry: its footprint is Trapinch's, a similar body plan, same egg group",
+  "Mixed with a quieter Charmeleon (also Fire, same egg group)",
+  "Its Fire side gives a rough edge"
+ ],
+ "by": "Claude (automatic cry)",
+ "at": "2026-12-21T13:13:03.000Z"
+}

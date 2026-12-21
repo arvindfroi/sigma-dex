@@ -1,0 +1,36 @@
+{
+ "v": 1,
+ "seed": 1863518472,
+ "layers": [
+  {
+   "dex": 197,
+   "semi": -1.88,
+   "gain": 1,
+   "at": 0,
+   "rev": false
+  },
+  {
+   "dex": 430,
+   "semi": -0.58,
+   "gain": 0.51,
+   "at": 0.03,
+   "rev": false
+  }
+ ],
+ "stretch": 1,
+ "sweep": 1.96,
+ "vib": null,
+ "ring": null,
+ "echo": null,
+ "tone": -0.28,
+ "drive": 0,
+ "len": 1.6,
+ "reasons": [
+  "Starts from Umbreon's cry: its footprint is Umbreon's, also Dark, same egg group",
+  "Lower by 2 steps, it is taller than Umbreon",
+  "Mixed with a quieter Honchkrow (same body plan, also Dark)",
+  "Its Dark side gives a darker sound, a rising pitch"
+ ],
+ "by": "Claude (automatic cry)",
+ "at": "2026-12-21T13:13:03.000Z"
+}

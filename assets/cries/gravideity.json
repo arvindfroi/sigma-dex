@@ -1,0 +1,39 @@
+{
+ "v": 1,
+ "seed": 2569799383,
+ "layers": [
+  {
+   "dex": 466,
+   "semi": 0.85,
+   "gain": 1,
+   "at": 0,
+   "rev": false
+  },
+  {
+   "dex": 306,
+   "semi": 2.2,
+   "gain": 0.52,
+   "at": 0.01,
+   "rev": false
+  }
+ ],
+ "stretch": 1.25,
+ "sweep": 0,
+ "vib": null,
+ "ring": {
+  "hz": 114.29,
+  "mix": 0.31
+ },
+ "echo": null,
+ "tone": 0,
+ "drive": 0,
+ "len": 1.6,
+ "reasons": [
+  "Starts from Electivire's cry: its footprint is Electivire's, a similar body plan",
+  "Higher by 1 step, it is taller than Electivire",
+  "Mixed with a quieter Aggron (a similar body plan, also Steel)",
+  "Its Steel side gives a metallic buzz, drawn out"
+ ],
+ "by": "Claude (automatic cry)",
+ "at": "2026-12-21T13:13:03.000Z"
+}

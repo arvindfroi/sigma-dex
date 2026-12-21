@@ -1,0 +1,42 @@
+{
+ "v": 1,
+ "seed": 730277806,
+ "layers": [
+  {
+   "dex": 275,
+   "semi": 0.57,
+   "gain": 1,
+   "at": 0,
+   "rev": false
+  },
+  {
+   "dex": 465,
+   "semi": 0.7,
+   "gain": 0.48,
+   "at": 0.08,
+   "rev": false
+  }
+ ],
+ "stretch": 1,
+ "sweep": 0,
+ "vib": {
+  "rate": 5.64,
+  "depth": 0.27
+ },
+ "ring": null,
+ "echo": {
+  "ms": 123,
+  "gain": 0.21
+ },
+ "tone": 0,
+ "drive": 0,
+ "len": 1.6,
+ "reasons": [
+  "Starts from Shiftry's cry: same body plan, also Grass, same egg group",
+  "Higher by 1 step, it is taller than Shiftry",
+  "Mixed with a quieter Tangrowth (same body plan, also Grass)",
+  "Its Grass/Ghost side gives an echo, a wobble in the voice"
+ ],
+ "by": "Claude (automatic cry)",
+ "at": "2026-12-21T13:13:03.000Z"
+}

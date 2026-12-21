@@ -1,0 +1,39 @@
+{
+ "v": 1,
+ "seed": 4191255396,
+ "layers": [
+  {
+   "dex": 451,
+   "semi": -1.46,
+   "gain": 1,
+   "at": 0,
+   "rev": false
+  },
+  {
+   "dex": 402,
+   "semi": -2.25,
+   "gain": 0.46,
+   "at": 0.04,
+   "rev": false
+  }
+ ],
+ "stretch": 0.84,
+ "sweep": 0,
+ "vib": null,
+ "ring": {
+  "hz": 114.44,
+  "mix": 0.16
+ },
+ "echo": null,
+ "tone": 0.59,
+ "drive": 0,
+ "len": 1.6,
+ "reasons": [
+  "Starts from Skorupi's cry: same body plan, also Bug, same egg group",
+  "Lower by 1 step, it is taller than Skorupi",
+  "Mixed with a quieter Kricketune (its footprint comes from Kricketune's line, a similar body plan)",
+  "Its Bug/Electric side gives said quicker, a metallic buzz, a brighter sound"
+ ],
+ "by": "Claude (automatic cry)",
+ "at": "2026-12-21T13:13:03.000Z"
+}

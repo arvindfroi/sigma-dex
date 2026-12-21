@@ -1,0 +1,36 @@
+{
+ "v": 1,
+ "seed": 2579903413,
+ "layers": [
+  {
+   "dex": 213,
+   "semi": -3.27,
+   "gain": 1,
+   "at": 0,
+   "rev": false
+  },
+  {
+   "dex": 416,
+   "semi": -7.35,
+   "gain": 0.63,
+   "at": 0.03,
+   "rev": false
+  }
+ ],
+ "stretch": 0.83,
+ "sweep": 0,
+ "vib": null,
+ "ring": null,
+ "echo": null,
+ "tone": -0.47,
+ "drive": 0,
+ "len": 1.6,
+ "reasons": [
+  "Starts from Shuckle's cry: its footprint is Shuckle's, a similar body plan, both types",
+  "Lower by 3 steps, it is taller than Shuckle",
+  "Mixed with a quieter Vespiquen (a similar body plan, also Bug)",
+  "Its Bug/Rock side gives said quicker, a darker sound"
+ ],
+ "by": "Claude (automatic cry)",
+ "at": "2026-12-21T13:13:03.000Z"
+}

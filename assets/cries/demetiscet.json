@@ -1,0 +1,43 @@
+{
+ "v": 1,
+ "seed": 1125211780,
+ "layers": [
+  {
+   "dex": 165,
+   "semi": 1.1,
+   "gain": 1,
+   "at": 0,
+   "rev": false
+  },
+  {
+   "dex": 265,
+   "semi": -3.78,
+   "gain": 0.56,
+   "at": 0.05,
+   "rev": false
+  },
+  {
+   "dex": 15,
+   "semi": -6.35,
+   "gain": 0.33,
+   "at": 0.04,
+   "rev": false
+  }
+ ],
+ "stretch": 1.0232693510956783,
+ "sweep": 2.39,
+ "vib": {
+  "rate": 8.58,
+  "depth": 0.48
+ },
+ "ring": null,
+ "echo": null,
+ "tone": -0.36,
+ "drive": 0,
+ "len": 1.6,
+ "reasons": [
+  "Keeps the sound of Plumbuzzz's cry, 3 steps lower, because it is one stage further"
+ ],
+ "by": "Claude (automatic cry)",
+ "at": "2026-12-21T13:13:03.000Z"
+}

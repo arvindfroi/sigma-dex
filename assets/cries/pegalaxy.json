@@ -1,0 +1,39 @@
+{
+ "v": 1,
+ "seed": 740654458,
+ "layers": [
+  {
+   "dex": 493,
+   "semi": 0.8,
+   "gain": 1,
+   "at": 0,
+   "rev": false
+  },
+  {
+   "dex": 243,
+   "semi": 0.12,
+   "gain": 0.45,
+   "at": 0.12,
+   "rev": false
+  }
+ ],
+ "stretch": 1.12,
+ "sweep": 2.34,
+ "vib": null,
+ "ring": null,
+ "echo": {
+  "ms": 138,
+  "gain": 0.35
+ },
+ "tone": 0,
+ "drive": 0,
+ "len": 1.6,
+ "reasons": [
+  "Starts from Arceus's cry: its footprint is Arceus's, same body plan, legendary too",
+  "Higher by 1 step, it is smaller than Arceus",
+  "Mixed with a quieter Raikou (same body plan, legendary too)",
+  "Its Flying side and being legendary gives a rising pitch, an echo, drawn out"
+ ],
+ "by": "Claude (automatic cry)",
+ "at": "2026-12-21T13:13:03.000Z"
+}

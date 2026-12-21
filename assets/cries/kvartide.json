@@ -1,0 +1,42 @@
+{
+ "v": 1,
+ "seed": 4019479851,
+ "layers": [
+  {
+   "dex": 131,
+   "semi": 0.61,
+   "gain": 1,
+   "at": 0,
+   "rev": false
+  },
+  {
+   "dex": 320,
+   "semi": 1.19,
+   "gain": 0.5,
+   "at": 0.02,
+   "rev": false
+  }
+ ],
+ "stretch": 1,
+ "sweep": 0,
+ "vib": {
+  "rate": 5.72,
+  "depth": 0.32
+ },
+ "ring": null,
+ "echo": {
+  "ms": 116,
+  "gain": 0.22
+ },
+ "tone": 0,
+ "drive": 0,
+ "len": 1.6,
+ "reasons": [
+  "Starts from Lapras's cry: same body plan, also Water",
+  "Higher by 1 step, it is smaller than Lapras",
+  "Mixed with a quieter Wailmer (same body plan, also Water)",
+  "Its Water/Ghost side gives a wobble in the voice, an echo"
+ ],
+ "by": "Claude (automatic cry)",
+ "at": "2026-12-21T13:13:03.000Z"
+}

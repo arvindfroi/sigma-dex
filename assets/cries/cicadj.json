@@ -1,0 +1,36 @@
+{
+ "v": 1,
+ "seed": 1090453211,
+ "layers": [
+  {
+   "dex": 451,
+   "semi": -4.03,
+   "gain": 1,
+   "at": 0,
+   "rev": false
+  },
+  {
+   "dex": 402,
+   "semi": -4.72,
+   "gain": 0.46,
+   "at": 0.04,
+   "rev": false
+  }
+ ],
+ "stretch": 0.8765079550964756,
+ "sweep": 0,
+ "vib": null,
+ "ring": {
+  "hz": 114.44,
+  "mix": 0.16
+ },
+ "echo": null,
+ "tone": 0.34,
+ "drive": 0,
+ "len": 1.6,
+ "reasons": [
+  "Keeps the sound of Subwooca's cry, 3 steps lower, because it is one stage further"
+ ],
+ "by": "Claude (automatic cry)",
+ "at": "2026-12-21T13:13:03.000Z"
+}

@@ -1,0 +1,44 @@
+{
+ "v": 1,
+ "seed": 333952062,
+ "layers": [
+  {
+   "dex": 296,
+   "semi": -2.54,
+   "gain": 1,
+   "at": 0,
+   "rev": false
+  },
+  {
+   "dex": 56,
+   "semi": -6.57,
+   "gain": 0.51,
+   "at": 0.08,
+   "rev": false
+  },
+  {
+   "dex": 297,
+   "semi": -6.1,
+   "gain": 0.34,
+   "at": 0.05,
+   "rev": false
+  }
+ ],
+ "stretch": 0.9884808403489412,
+ "sweep": 0.82,
+ "tone": -0.17,
+ "drive": 0,
+ "len": 0.93,
+ "vib": {
+  "rate": 7.09,
+  "depth": 0.37
+ },
+ "ring": null,
+ "echo": null,
+ "reasons": [
+  "Keeps the sound of Mortbulk's cry, 2 steps lower, because it is one stage further",
+  "Its pitch rises a little more"
+ ],
+ "by": "Claude (automatic cry)",
+ "at": "2026-12-21T13:13:03.000Z"
+}

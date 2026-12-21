@@ -1,0 +1,32 @@
+{
+ "v": 1,
+ "seed": 583516398,
+ "layers": [
+  {
+   "dex": 98,
+   "semi": -5.99,
+   "gain": 1,
+   "at": 0,
+   "rev": false
+  }
+ ],
+ "stretch": 1.0903336854325607,
+ "sweep": 0,
+ "tone": 0.37,
+ "drive": 0,
+ "len": 1.6,
+ "vib": {
+  "rate": 6.04,
+  "depth": 0.54
+ },
+ "ring": {
+  "hz": 70,
+  "mix": 0.18
+ },
+ "echo": null,
+ "reasons": [
+  "Keeps the sound of Razershell's cry, 3 steps lower, because it is one stage further"
+ ],
+ "by": "Claude (automatic cry)",
+ "at": "2026-12-21T13:13:03.000Z"
+}

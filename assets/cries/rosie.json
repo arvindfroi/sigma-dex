@@ -1,0 +1,33 @@
+{
+ "v": 1,
+ "seed": 187236125,
+ "layers": [
+  {
+   "dex": 36,
+   "semi": 2.51,
+   "gain": 1,
+   "at": 0,
+   "rev": false
+  },
+  {
+   "dex": 332,
+   "semi": -2.77,
+   "gain": 0.45,
+   "at": 0.03,
+   "rev": false
+  }
+ ],
+ "stretch": 0.9280585578130558,
+ "sweep": 1.41,
+ "tone": 0.52,
+ "drive": 0,
+ "len": 1.6,
+ "vib": null,
+ "ring": null,
+ "echo": null,
+ "reasons": [
+  "Keeps the sound of Rosievoir's cry, 3 steps higher, because it is one stage earlier"
+ ],
+ "by": "Claude (automatic cry)",
+ "at": "2026-12-21T13:13:03.000Z"
+}

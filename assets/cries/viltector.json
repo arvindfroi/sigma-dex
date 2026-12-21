@@ -1,0 +1,39 @@
+{
+ "v": 1,
+ "seed": 136653645,
+ "layers": [
+  {
+   "dex": 379,
+   "semi": -0.88,
+   "gain": 1,
+   "at": 0,
+   "rev": false
+  },
+  {
+   "dex": 143,
+   "semi": 0.05,
+   "gain": 0.5,
+   "at": 0.1,
+   "rev": false
+  }
+ ],
+ "stretch": 1,
+ "sweep": 0,
+ "vib": null,
+ "ring": {
+  "hz": 127.38,
+  "mix": 0.38
+ },
+ "echo": null,
+ "tone": 0,
+ "drive": 0,
+ "len": 1.6,
+ "reasons": [
+  "Starts from Registeel's cry: its footprint is Registeel's, same body plan, also Steel",
+  "Lower by 1 step, it is taller than Registeel",
+  "Mixed with a quieter Snorlax (same body plan)",
+  "Its Steel side gives a metallic buzz"
+ ],
+ "by": "Claude (automatic cry)",
+ "at": "2026-12-21T13:13:03.000Z"
+}

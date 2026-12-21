@@ -1,0 +1,36 @@
+{
+ "v": 1,
+ "seed": 2085261483,
+ "layers": [
+  {
+   "dex": 112,
+   "semi": 1.55,
+   "gain": 1,
+   "at": 0,
+   "rev": false
+  },
+  {
+   "dex": 34,
+   "semi": 3.82,
+   "gain": 0.55,
+   "at": 0.12,
+   "rev": false
+  }
+ ],
+ "stretch": 1,
+ "sweep": 0,
+ "vib": null,
+ "ring": null,
+ "echo": null,
+ "tone": -0.6,
+ "drive": 0,
+ "len": 1.6,
+ "reasons": [
+  "Starts from Rhydon's cry: its footprint is Rhydon's, a similar body plan, also Ground",
+  "Higher by 2 steps, it is smaller than Rhydon",
+  "Mixed with a quieter Nidoking (a similar body plan, also Ground)",
+  "Its Ground side gives a darker sound"
+ ],
+ "by": "Claude (automatic cry)",
+ "at": "2026-12-21T13:13:03.000Z"
+}

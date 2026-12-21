@@ -1,0 +1,39 @@
+{
+ "v": 1,
+ "seed": 150510439,
+ "layers": [
+  {
+   "dex": 337,
+   "semi": -2.31,
+   "gain": 1,
+   "at": 0,
+   "rev": false
+  },
+  {
+   "dex": 338,
+   "semi": -0.27,
+   "gain": 0.64,
+   "at": 0.05,
+   "rev": false
+  }
+ ],
+ "stretch": 1,
+ "sweep": 0,
+ "vib": {
+  "rate": 4.63,
+  "depth": 0.18
+ },
+ "ring": null,
+ "echo": null,
+ "tone": -0.68,
+ "drive": 0,
+ "len": 1.6,
+ "reasons": [
+  "Starts from Lunatone's cry: its footprint is Lunatone's, both types, same egg group",
+  "Lower by 2 steps, it is taller than Lunatone",
+  "Mixed with a quieter Solrock (both types, same egg group)",
+  "Its Psychic/Rock side gives a wobble in the voice, a darker sound"
+ ],
+ "by": "Claude (automatic cry)",
+ "at": "2026-12-21T13:13:03.000Z"
+}
