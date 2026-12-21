@@ -96,9 +96,12 @@ A Pokemon is exported once it has base stats, a valid type, an ability and a lev
 - Eivi: evolution into Eivdawg left out until that Pokemon is ready
 - Fleinar: evolution into Fleinmush needs custom code (level up with pokerus)
 - Florantula: ability 'Enticing Lure' is not in the game yet, left out
+- Florantula: move 'Root Storm' is not in the game yet, left out
 - Franklion: ability 'Maneo el maneo' is not in the game yet, left out
+- Franklion: move 'Pixie Rush' is not in the game yet, left out
 - Furamire: move 'Flirty Punch' is not in the game yet, left out
 - Glacépée: move 'Icicle Thrust' is not in the game yet, left out
+- Gortiki: move 'Root Storm' is not in the game yet, left out
 - Iron Bulb: move 'Sproutage' is not in the game yet, left out
 - Leadleak: ability 'Radiation Eater' is not in the game yet, left out
 - Leadleak: move 'Dust Devil' is not in the game yet, left out

@@ -422,11 +422,11 @@ moves:
 - id: root-storm
   name: Root Storm
   type: Grass
-  category: special
+  category: physical
   power: 70
   accuracy: 100
   pp: 20
-  target: one opponent
+  target: all opponents
   effect: Power Doubles If used while Grassy Terrain is active
   designer: Emil
 - id: siro-stream

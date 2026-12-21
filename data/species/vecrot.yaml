@@ -89,12 +89,13 @@ learnset:
     - {level: 52, move: Wood Hammer}
     - {level: 56, move: Forest's Curse}
     - {level: 60, move: Power Whip}
+    - {level: 67, move: Root Storm}
   # e.g. [Cut, Solar Beam] - only the game's TMs and HMs
   tm_hm: [Toxic, Bullet Seed, Hidden Power, Sunny Day, Hyper Beam, Protect, Rain Dance,
           Giga Drain, Safeguard, Frustration, Solar Beam, Return, Shadow Ball, Double Team,
-          Facade, Secret Power, Rest, Attract, Energy Ball, Endure, Will-O-Wisp,
-          Giga Impact, Swords Dance, Psych Up, Sleep Talk, Grass Knot, Swagger, Substitute,
-          Grassy Terrain, Shadow Claw, Poison Jab, Sludge Bomb]
+          Sludge Bomb, Facade, Secret Power, Rest, Attract, Energy Ball, Endure,
+          Will-O-Wisp, Shadow Claw, Giga Impact, Swords Dance, Psych Up, Sleep Talk,
+          Poison Jab, Grass Knot, Swagger, Substitute, Grassy Terrain]
   # moves a move tutor can teach it
   tutor: [Curse, Leaf Storm, Magical Leaf, Poltergeist, Seed Bomb, Synthesis,
           Dazzling Gleam]

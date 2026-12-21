@@ -85,10 +85,11 @@ learnset:
     - {level: 35, move: Misty Terrain}
     - {level: 36, move: Freeze-Dry}
     - {level: 40, move: Light Screen}
-    - {level: 44, move: Snowscape}
-    - {level: 45, move: Blizzard}
+    - {level: 42, move: Moonblast}
+    - {level: 43, move: Snowscape}
+    - {level: 46, move: Aurora Veil}
     - {level: 48, move: Ice Beam}
-    - {level: 49, move: Moonblast}
+    - {level: 56, move: Blizzard}
   # e.g. [Cut, Solar Beam] - only the game's TMs and HMs
   tm_hm: [Calm Mind, Toxic, Hail, Hidden Power, Sunny Day, Ice Beam, Blizzard, Hyper Beam,
           Light Screen, Protect, Rain Dance, Safeguard, Frustration, Return, Psychic,
@@ -147,7 +148,7 @@ assets:
   front_anim:            # anim_front.png 64x128, two frames stacked
   back_sprite:           # back.png       64x64, same 16 colors as the front
   icon:                  # icon.png       32x64, two frames stacked
-  footprint: "hgss:473"
+  footprint: "hgss:473"  # footprint.png  16x16, black and white
   shiny_palette: "assets/shiny/razox.json"
   cry: "assets/cries/razox.json" # sound file
 

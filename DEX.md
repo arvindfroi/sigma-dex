@@ -193,8 +193,8 @@ What is still missing for each one: [TODO.md](TODO.md)
 | 182 | [Ghurtle](data/species/ghurtle.yaml) | Poison / Ghost | Anger Shell, Hydration, Dry Skin (H) | 480 |  | 83% |
 | 183 | [Ghortoise](data/species/ghortoise.yaml) | Ghost / Poison | Anger Shell, Overcoat, Sand Rush (H) | 480 |  | 83% |
 | 184 | [Clut](data/species/clut.yaml) | Ground / Poison | Super Simple | 220 |  | 83% |
-| 185 | [Frankline](data/species/franklin.yaml) | Steel / Fairy | Cute Charm, Unburden, Hustle (H) | 327 | Franklion (Lv 28) | 83% |
-| 186 | [Franklion](data/species/franklion.yaml) | Steel / Fairy | Cute Charm, Unburden, Maneo el maneo (H) | 485 |  | 83% |
+| 185 | [Frankline](data/species/franklin.yaml) | Steel / Fairy | Cute Charm, Unburden, Hustle (H) | 325 | Franklion (Lv 28) | 83% |
+| 186 | [Franklion](data/species/franklion.yaml) | Steel / Fairy | Cute Charm, Unburden, Maneo el maneo (H) | 480 |  | 83% |
 | 187 | [Razershell](data/species/razershell.yaml) | Bug / Water | Hyper Cutter, Tera Shell, Sheer Force (H) | 420 | Crabatoa (Shiny Stone) | 83% |
 | 188 | [Crabatoa](data/species/crabatoa.yaml) | Bug / Water | Good as Gold, Tera Shell, Sheer Force (H) | 520 |  | 83% |
 | 189 | [Mossodon](data/species/mossodon.yaml) | Grass / Dragon | Root Runner, Quick Feet, Regenerator (H) | 500 |  | 83% |

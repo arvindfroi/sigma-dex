@@ -106,7 +106,7 @@ learnset:
           Substitute, Flame Charge, Bulldoze, Play Rough, Mystical Fire]
   # moves a move tutor can teach it
   tutor: [Body Slam, Curse, Fire Fang, Fire Punch, Flare Blitz, Heat Wave, Leaf Storm,
-          Magical Leaf, Seed Bomb, Solar Blade, Synthesis, Charm]
+          Magical Leaf, Seed Bomb, Solar Blade, Synthesis, Charm, Root Storm]
   egg: []                # only needed for the first stage of an evolution line
 
 # --- Where it is found ---

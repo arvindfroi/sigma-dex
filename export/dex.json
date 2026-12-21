@@ -4369,6 +4369,10 @@
           {
             "level": 54,
             "move": "Power Whip"
+          },
+          {
+            "level": 60,
+            "move": "Root Storm"
           }
         ],
         "tm_hm": [
@@ -11707,7 +11711,8 @@
           "Seed Bomb",
           "Solar Blade",
           "Synthesis",
-          "Charm"
+          "Charm",
+          "Root Storm"
         ],
         "egg": []
       },
@@ -15114,20 +15119,24 @@
             "move": "Light Screen"
           },
           {
-            "level": 44,
+            "level": 42,
+            "move": "Moonblast"
+          },
+          {
+            "level": 43,
             "move": "Snowscape"
           },
           {
-            "level": 45,
-            "move": "Blizzard"
+            "level": 46,
+            "move": "Aurora Veil"
           },
           {
             "level": 48,
             "move": "Ice Beam"
           },
           {
-            "level": 49,
-            "move": "Moonblast"
+            "level": 56,
+            "move": "Blizzard"
           }
         ],
         "tm_hm": [
@@ -49228,12 +49237,12 @@
         "hidden": "Hustle"
       },
       "base_stats": {
-        "hp": 50,
+        "hp": 40,
         "attack": 65,
-        "defense": 60,
-        "sp_attack": 25,
-        "sp_defense": 50,
-        "speed": 77
+        "defense": 65,
+        "sp_attack": 20,
+        "sp_defense": 55,
+        "speed": 80
       },
       "ev_yield": {
         "speed": 1
@@ -49426,12 +49435,12 @@
         "hidden": "Maneo el maneo"
       },
       "base_stats": {
-        "hp": 80,
-        "attack": 90,
+        "hp": 70,
+        "attack": 105,
         "defense": 110,
         "sp_attack": 30,
-        "sp_defense": 87,
-        "speed": 88
+        "sp_defense": 85,
+        "speed": 80
       },
       "ev_yield": {
         "defense": 2
@@ -49552,6 +49561,10 @@
           {
             "level": 55,
             "move": "Last Resort"
+          },
+          {
+            "level": 60,
+            "move": "Pixie Rush"
           }
         ],
         "tm_hm": [
@@ -50138,9 +50151,9 @@
       },
       "base_stats": {
         "hp": 93,
-        "attack": 65,
+        "attack": 90,
         "defense": 67,
-        "sp_attack": 90,
+        "sp_attack": 65,
         "sp_defense": 67,
         "speed": 118
       },
@@ -50379,9 +50392,9 @@
       },
       "base_stats": {
         "hp": 93,
-        "attack": 90,
+        "attack": 65,
         "defense": 67,
-        "sp_attack": 65,
+        "sp_attack": 90,
         "sp_defense": 67,
         "speed": 118
       },
@@ -50700,6 +50713,10 @@
           {
             "level": 60,
             "move": "Power Whip"
+          },
+          {
+            "level": 67,
+            "move": "Root Storm"
           }
         ],
         "tm_hm": [
@@ -50717,6 +50734,7 @@
           "Return",
           "Shadow Ball",
           "Double Team",
+          "Sludge Bomb",
           "Facade",
           "Secret Power",
           "Rest",
@@ -50724,17 +50742,16 @@
           "Energy Ball",
           "Endure",
           "Will-O-Wisp",
+          "Shadow Claw",
           "Giga Impact",
           "Swords Dance",
           "Psych Up",
           "Sleep Talk",
+          "Poison Jab",
           "Grass Knot",
           "Swagger",
           "Substitute",
-          "Grassy Terrain",
-          "Shadow Claw",
-          "Poison Jab",
-          "Sludge Bomb"
+          "Grassy Terrain"
         ],
         "tutor": [
           "Curse",
@@ -57593,7 +57610,11 @@
             "move": "Swords Dance"
           },
           {
-            "level": 54,
+            "level": 52,
+            "move": "Pixie Rush"
+          },
+          {
+            "level": 56,
             "move": "Mountain Gale"
           },
           {

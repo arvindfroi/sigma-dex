@@ -4152,12 +4152,12 @@ SINGLE_BATTLE_TEST("Sigma dex: Ghortoise can use its first move in battle")
 TEST("Sigma dex: Frankline has the data from its species file")
 {
     const struct SpeciesInfo *info = &gSpeciesInfo[SPECIES_FRANKLINE];
-    EXPECT_EQ(info->baseHP, 50);
+    EXPECT_EQ(info->baseHP, 40);
     EXPECT_EQ(info->baseAttack, 65);
-    EXPECT_EQ(info->baseDefense, 60);
-    EXPECT_EQ(info->baseSpeed, 77);
-    EXPECT_EQ(info->baseSpAttack, 25);
-    EXPECT_EQ(info->baseSpDefense, 50);
+    EXPECT_EQ(info->baseDefense, 65);
+    EXPECT_EQ(info->baseSpeed, 80);
+    EXPECT_EQ(info->baseSpAttack, 20);
+    EXPECT_EQ(info->baseSpDefense, 55);
     EXPECT_EQ(info->types[0], TYPE_STEEL);
     EXPECT_EQ(info->types[1], TYPE_FAIRY);
     EXPECT_EQ(info->abilities[0], ABILITY_CUTE_CHARM);
@@ -4180,12 +4180,12 @@ SINGLE_BATTLE_TEST("Sigma dex: Frankline can use its first move in battle")
 TEST("Sigma dex: Franklion has the data from its species file")
 {
     const struct SpeciesInfo *info = &gSpeciesInfo[SPECIES_FRANKLION];
-    EXPECT_EQ(info->baseHP, 80);
-    EXPECT_EQ(info->baseAttack, 90);
+    EXPECT_EQ(info->baseHP, 70);
+    EXPECT_EQ(info->baseAttack, 105);
     EXPECT_EQ(info->baseDefense, 110);
-    EXPECT_EQ(info->baseSpeed, 88);
+    EXPECT_EQ(info->baseSpeed, 80);
     EXPECT_EQ(info->baseSpAttack, 30);
-    EXPECT_EQ(info->baseSpDefense, 87);
+    EXPECT_EQ(info->baseSpDefense, 85);
     EXPECT_EQ(info->types[0], TYPE_STEEL);
     EXPECT_EQ(info->types[1], TYPE_FAIRY);
     EXPECT_EQ(info->abilities[0], ABILITY_CUTE_CHARM);

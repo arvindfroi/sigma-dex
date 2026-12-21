@@ -25,12 +25,12 @@ abilities:
   hidden: Hustle         # optional
 
 base_stats:              # each 1-255
-  hp: 50
+  hp: 40
   attack: 65
-  defense: 60
-  sp_attack: 25
-  sp_defense: 50
-  speed: 77
+  defense: 65
+  sp_attack: 20
+  sp_defense: 55
+  speed: 80
 
 ev_yield: {speed: 1}     # EVs given when defeated, 1-3 points total, e.g. {speed: 1}
 catch_rate: 190          # 3 (legendary) to 255 (very easy)

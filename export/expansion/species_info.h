@@ -7565,12 +7565,12 @@
 
     [SPECIES_FRANKLINE] =
     {
-        .baseHP = 50,
+        .baseHP = 40,
         .baseAttack = 65,
-        .baseDefense = 60,
-        .baseSpeed = 77,
-        .baseSpAttack = 25,
-        .baseSpDefense = 50,
+        .baseDefense = 65,
+        .baseSpeed = 80,
+        .baseSpAttack = 20,
+        .baseSpDefense = 55,
         .types = MON_TYPES(TYPE_STEEL, TYPE_FAIRY),
         .catchRate = 190,
         .expYield = 65,
@@ -7616,12 +7616,12 @@
 
     [SPECIES_FRANKLION] =
     {
-        .baseHP = 80,
-        .baseAttack = 90,
+        .baseHP = 70,
+        .baseAttack = 105,
         .baseDefense = 110,
-        .baseSpeed = 88,
+        .baseSpeed = 80,
         .baseSpAttack = 30,
-        .baseSpDefense = 87,
+        .baseSpDefense = 85,
         .types = MON_TYPES(TYPE_STEEL, TYPE_FAIRY),
         .catchRate = 60,
         .expYield = 170,
