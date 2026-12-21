@@ -106,7 +106,7 @@ What is still missing for each one: [TODO.md](TODO.md)
 | 95 | [McSkiirtle](data/species/mcskiirtle.yaml) | Fire / Electric | Better Late, Speed Boost, Reckless (H) | 485 |  | 83% |
 | 96 | [Ambuger](data/species/ambuger.yaml) | Rock / Bug | Shell Armor, Overcoat, Infiltrator (H) | 350 | Ambrr (Lv 40) | 83% |
 | 97 | [Ambrr](data/species/ambcoptr.yaml) | Rock / Bug | Stealth Chopper, Overcoat, Infiltrator (H) | 495 |  | 83% |
-| 98 | [Rhamp](data/species/rhamp.yaml) | Psychic / Rock | Psychic Puppeteer, Electromorphosis, Transistor (H) | 515 |  | 76% |
+| 98 | [Rhamp](data/species/rhamp.yaml) | Psychic / Rock | Psychic Puppeteer, Electromorphosis, Transistor (H) | 515 |  | 79% |
 | 99 | [Tortoplasm](data/species/tortoplasm.yaml) | Rock / Ghost | Cursed Body, Weak Armor, Perish Body (H) | 350 | Fossitoise (Lv 40) | 83% |
 | 100 | [Fossitoise](data/species/tortoplasm-utviklet.yaml) | Rock / Ghost | Fossil Armor, Weak Armor, Perish Body (H) | 495 |  | 83% |
 | 101 | [Slothbaby](data/species/slothbaby.yaml) | Fire | Truant, Flame Body (H) | 420 | Slothku (Lv 40) | 83% |
