@@ -7553,13 +7553,6 @@
     "editor": "Arvind"
   },
   {
-    "id": 3196,
-    "species": "chebbi",
-    "file": "assets/concept-art/chebbi/3196.png",
-    "caption": "[ds-front2] sprite #622",
-    "editor": "Arvind"
-  },
-  {
     "id": 3202,
     "species": "chebbi",
     "file": "assets/concept-art/chebbi/3202.png",
@@ -14221,6 +14214,13 @@
     "species": "cicadj",
     "file": "assets/concept-art/cicadj/8508.png",
     "caption": "[ds-front2] sprite #1544",
+    "editor": "Emil"
+  },
+  {
+    "id": 8526,
+    "species": "chebbi",
+    "file": "assets/concept-art/chebbi/8526.png",
+    "caption": "[ds-front2] sprite #1547",
     "editor": "Emil"
   }
 ]
