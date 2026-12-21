@@ -19,8 +19,8 @@ abilities:
   designer: Emil
 - id: ball-knowledge
   name: Ball Knowledge
-  description: Increases critical hit ratio of ball type moves
-  effect: Increases critical hit ratio of ball type moves by two stages
+  description: Increases critical hit ratio of ball and bomb type moves
+  effect: Increases critical hit ratio of ball and bomb type moves by two stages
   designer: Arvind
 - id: barren-dunes
   name: Barren Dunes

@@ -56,6 +56,14 @@ moves:
     Special Attack falls by one stage.
   similar_to: King’s Shield
   designer: Emil
+- id: dribble
+  name: Dribble
+  type: Normal
+  category: status
+  pp: 10
+  target: one opponent
+  effect: Raise’s user’s Attack, Special Attack and Speed by 1 stage
+  designer: Emil
 - id: haboob
   name: Dust Devil
   type: Rock

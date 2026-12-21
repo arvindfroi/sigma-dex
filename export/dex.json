@@ -45658,11 +45658,11 @@
         "hidden": "Skill Link"
       },
       "base_stats": {
-        "hp": 77,
+        "hp": 75,
         "attack": 110,
-        "defense": 72,
-        "sp_attack": 90,
-        "sp_defense": 71,
+        "defense": 70,
+        "sp_attack": 95,
+        "sp_defense": 70,
         "speed": 105
       },
       "ev_yield": {
@@ -45688,6 +45688,10 @@
           {
             "level": 0,
             "move": "Foot Ball"
+          },
+          {
+            "level": 0,
+            "move": "Dribble"
           },
           {
             "level": 1,
@@ -45771,7 +45775,7 @@
           },
           {
             "level": 49,
-            "move": "Close Combat"
+            "move": "Aura Sphere"
           },
           {
             "level": 52,
@@ -45779,10 +45783,18 @@
           },
           {
             "level": 56,
-            "move": "Pyro Ball"
+            "move": "Close Combat"
           },
           {
             "level": 60,
+            "move": "Pyro Ball"
+          },
+          {
+            "level": 64,
+            "move": "Focus Blast"
+          },
+          {
+            "level": 67,
             "move": "Giga Impact"
           }
         ],
