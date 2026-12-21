@@ -91,10 +91,12 @@ learnset:
     - {level: 34, move: Aura Sphere}
     - {level: 37, move: Safeguard}
     - {level: 41, move: High Jump Kick}
-    - {level: 45, move: Shell Smash}
-    - {level: 48, move: Psychic}
+    - {level: 44, move: Psychic}
+    - {level: 46, move: Iron Head}
+    - {level: 49, move: Shell Smash}
     - {level: 52, move: Future Sight}
     - {level: 56, move: Close Combat}
+    - {level: 60, move: Victory Dance}
   # e.g. [Cut, Solar Beam] - only the game's TMs and HMs
   tm_hm: [Focus Punch, Calm Mind, Toxic, Bulk Up, Hidden Power, Sunny Day, Taunt,
           Hyper Beam, Light Screen, Protect, Rain Dance, Safeguard, Frustration, Return,

@@ -31037,12 +31037,16 @@
             "move": "High Jump Kick"
           },
           {
-            "level": 45,
-            "move": "Shell Smash"
+            "level": 44,
+            "move": "Psychic"
           },
           {
-            "level": 48,
-            "move": "Psychic"
+            "level": 46,
+            "move": "Iron Head"
+          },
+          {
+            "level": 49,
+            "move": "Shell Smash"
           },
           {
             "level": 52,
@@ -31051,6 +31055,10 @@
           {
             "level": 56,
             "move": "Close Combat"
+          },
+          {
+            "level": 60,
+            "move": "Victory Dance"
           }
         ],
         "tm_hm": [
