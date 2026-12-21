@@ -49,7 +49,7 @@ A Pokemon is exported once it has base stats, a valid type, an ability and a lev
 - **Vecrot** needs: an ability that exists in the game
 - **Dompap** needs: an ability that exists in the game
 - **Dompompous** needs: an ability that exists in the game
-- **recyclex** needs: a level-up move that exists in the game
+- **Recyclex** needs: a level-up move that exists in the game
 - **Balleisk** needs: an ability that exists in the game
 - **Greation** needs: an ability that exists in the game
 - **Ultragon** needs: an ability that exists in the game

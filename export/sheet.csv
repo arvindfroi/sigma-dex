@@ -752,7 +752,7 @@ dance all around its body.
 chest. It controls fierce heat and
 flies at incredible speeds.
 ","Ignirax is the evolved form of Pyrax. Its energy core has migrated from its tail to its chest, where it has grown significantly stronger. Ignirax can now manipulate and control intense heat, using its wings to fly at incredible speeds. Its core constantly absorbs and combines different forms of energy, preparing it for its ultimate evolution",,,Thomas,Thomas
-199,recyclex,Ground,,Thermal Exchange,Earth Eater,,=SUM(I201:N201),75,90,80,75,65,70,,,,,,,"1 attack, 1 defense",,,,,,,,,,,,,,,,,,,,aksel,aksel
+199,Recyclex,Ground,,Thermal Exchange,Earth Eater,Tangling Hair,=SUM(I201:N201),75,90,80,75,65,70,,,Gold Digger,,,,"1 attack, 1 defense",,,,,,,,,,,,,,,,,,,,aksel,aksel
 200,,,,,,,=SUM(I202:N202),,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 201,,,,,,,=SUM(I203:N203),,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
 202,,,,,,,=SUM(I204:N204),,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,

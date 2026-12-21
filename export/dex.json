@@ -52103,7 +52103,7 @@
     },
     {
       "dex": 199,
-      "name": "recyclex",
+      "name": "Recyclex",
       "credits": {
         "designer": "aksel",
         "artist": "aksel"
@@ -52111,7 +52111,7 @@
       "types": [
         "Ground"
       ],
-      "category": null,
+      "category": "Gold Digger",
       "description": null,
       "height_m": null,
       "weight_kg": null,
@@ -52119,7 +52119,7 @@
       "abilities": {
         "primary": "Thermal Exchange",
         "secondary": "Earth Eater",
-        "hidden": null
+        "hidden": "Tangling Hair"
       },
       "base_stats": {
         "hp": 75,
