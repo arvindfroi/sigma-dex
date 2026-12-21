@@ -46208,8 +46208,20 @@
             "move": "Thunder Shock"
           },
           {
+            "level": 9,
+            "move": "String Shot"
+          },
+          {
             "level": 10,
             "move": "Withdraw"
+          },
+          {
+            "level": 12,
+            "move": "Nuzzle"
+          },
+          {
+            "level": 13,
+            "move": "Thunder Wave"
           },
           {
             "level": 16,
@@ -46218,6 +46230,10 @@
           {
             "level": 20,
             "move": "Bug Bite"
+          },
+          {
+            "level": 21,
+            "move": "Spark"
           },
           {
             "level": 22,
@@ -46232,15 +46248,15 @@
             "move": "Agility"
           },
           {
+            "level": 30,
+            "move": "Light Screen"
+          },
+          {
             "level": 35,
             "move": "Screech"
           },
           {
-            "level": 39,
-            "move": "Gastro Acid"
-          },
-          {
-            "level": 40,
+            "level": 38,
             "move": "Discharge"
           },
           {
@@ -46248,20 +46264,32 @@
             "move": "Bug Buzz"
           },
           {
+            "level": 43,
+            "move": "X-Scissor"
+          },
+          {
             "level": 46,
             "move": "Overdrive"
           },
           {
-            "level": 50,
+            "level": 49,
+            "move": "Wild Charge"
+          },
+          {
+            "level": 52,
             "move": "Thunderbolt"
           },
           {
-            "level": 56,
+            "level": 55,
             "move": "Hyper Voice"
           },
           {
             "level": 60,
             "move": "Thunder"
+          },
+          {
+            "level": 61,
+            "move": "Megahorn"
           },
           {
             "level": 63,
@@ -46292,6 +46320,7 @@
           "Rest",
           "Attract",
           "Thief",
+          "Energy Ball",
           "Charge Beam",
           "Endure",
           "Silver Wind",
@@ -46301,6 +46330,7 @@
           "Captivate",
           "X-Scissor",
           "Sleep Talk",
+          "Poison Jab",
           "Swagger",
           "U-turn",
           "Substitute",
@@ -46308,12 +46338,17 @@
           "Sticky Web",
           "Eerie Impulse",
           "Electric Terrain",
-          "Lunge"
+          "Lunge",
+          "Cut"
         ],
         "tutor": [
           "Volt Switch",
           "Bug Buzz",
-          "Volt Switch"
+          "Volt Switch",
+          "First Impression",
+          "Leech Life",
+          "Wild Charge",
+          "Thunder Punch"
         ],
         "egg": []
       },
@@ -46335,7 +46370,7 @@
         "look": null
       },
       "assets": {
-        "concept_art": "assets/concept-art/cicadj/8417.jpg",
+        "concept_art": "assets/concept-art/cicadj/8419.webp",
         "front_sprite": null,
         "front_anim": null,
         "back_sprite": null,

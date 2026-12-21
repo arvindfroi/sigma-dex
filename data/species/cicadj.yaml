@@ -72,31 +72,39 @@ learnset:
     - {level: 1, move: Struggle Bug}
     - {level: 1, move: Supersonic}
     - {level: 1, move: Thunder Shock}
+    - {level: 9, move: String Shot}
     - {level: 10, move: Withdraw}
+    - {level: 12, move: Nuzzle}
+    - {level: 13, move: Thunder Wave}
     - {level: 16, move: Electro Ball}
     - {level: 20, move: Bug Bite}
+    - {level: 21, move: Spark}
     - {level: 22, move: Sucker Punch}
     - {level: 25, move: Slash}
     - {level: 30, move: Agility}
+    - {level: 30, move: Light Screen}
     - {level: 35, move: Screech}
-    - {level: 39, move: Gastro Acid}
-    - {level: 40, move: Discharge}
+    - {level: 38, move: Discharge}
     - {level: 41, move: Bug Buzz}
+    - {level: 43, move: X-Scissor}
     - {level: 46, move: Overdrive}
-    - {level: 50, move: Thunderbolt}
-    - {level: 56, move: Hyper Voice}
+    - {level: 49, move: Wild Charge}
+    - {level: 52, move: Thunderbolt}
+    - {level: 55, move: Hyper Voice}
     - {level: 60, move: Thunder}
+    - {level: 61, move: Megahorn}
     - {level: 63, move: Chatter}
     - {level: 67, move: Boomburst}
   # e.g. [Cut, Solar Beam] - only the game's TMs and HMs
   tm_hm: [Focus Punch, Toxic, Hidden Power, Sunny Day, Hyper Beam, Light Screen, Protect,
           Rain Dance, Giga Drain, Frustration, Thunderbolt, Thunder, Return, Shock Wave,
-          Facade, Secret Power, Rest, Attract, Thief, Charge Beam, Endure, Silver Wind,
-          Giga Impact, Flash, Thunder Wave, Captivate, X-Scissor, Sleep Talk, Swagger,
-          U-turn, Substitute, Electroweb, Sticky Web, Eerie Impulse, Electric Terrain,
-          Lunge]
+          Facade, Secret Power, Rest, Attract, Thief, Energy Ball, Charge Beam, Endure,
+          Silver Wind, Giga Impact, Flash, Thunder Wave, Captivate, X-Scissor, Sleep Talk,
+          Poison Jab, Swagger, U-turn, Substitute, Electroweb, Sticky Web, Eerie Impulse,
+          Electric Terrain, Lunge, Cut]
   # moves a move tutor can teach it
-  tutor: [Volt Switch, Bug Buzz, Volt Switch]
+  tutor: [Volt Switch, Bug Buzz, Volt Switch, First Impression, Leech Life, Wild Charge,
+          Thunder Punch]
   egg: []                # only needed for the first stage of an evolution line
 
 # --- Where it is found ---
@@ -118,7 +126,7 @@ design:
 
 # --- Assets (paths inside this repo, leave empty until the file exists) ---
 assets:
-  concept_art: "assets/concept-art/cicadj/8417.jpg"
+  concept_art: "assets/concept-art/cicadj/8419.webp"
   front_sprite:          # front.png      64x64, 16 colors
   front_anim:            # anim_front.png 64x128, two frames stacked
   back_sprite:           # back.png       64x64, same 16 colors as the front
