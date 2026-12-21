@@ -7313,11 +7313,11 @@
 
     [SPECIES_CICADJ] =
     {
-        .baseHP = 58,
+        .baseHP = 50,
         .baseAttack = 90,
-        .baseDefense = 60,
+        .baseDefense = 67,
         .baseSpeed = 105,
-        .baseSpAttack = 72,
+        .baseSpAttack = 73,
         .baseSpDefense = 80,
         .types = MON_TYPES(TYPE_BUG, TYPE_ELECTRIC),
         .catchRate = 45,

@@ -96,6 +96,7 @@ learnset:
     - {level: 60, move: Solar Beam}
     - {level: 64, move: Weather Ball}
     - {level: 67, move: Quiver Dance}
+    - {level: 69, move: Victory Dance}
   # e.g. [Cut, Solar Beam] - only the game's TMs and HMs
   tm_hm: [Bullet Seed, Hidden Power, Sunny Day, Taunt, Hyper Beam, Light Screen, Protect,
           Giga Drain, Safeguard, Solar Beam, Return, Psychic, Double Team, Flamethrower,

@@ -11610,6 +11610,10 @@
           {
             "level": 67,
             "move": "Quiver Dance"
+          },
+          {
+            "level": 69,
+            "move": "Victory Dance"
           }
         ],
         "tm_hm": [
@@ -46160,10 +46164,10 @@
         "hidden": "Compound Eyes"
       },
       "base_stats": {
-        "hp": 58,
+        "hp": 50,
         "attack": 90,
-        "defense": 60,
-        "sp_attack": 72,
+        "defense": 67,
+        "sp_attack": 73,
         "sp_defense": 80,
         "speed": 105
       },
@@ -46298,8 +46302,8 @@
             "move": "Thunder"
           },
           {
-            "level": 63,
-            "move": "Chatter"
+            "level": 64,
+            "move": "Quiver Dance"
           },
           {
             "level": 67,
