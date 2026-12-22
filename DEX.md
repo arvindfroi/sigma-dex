@@ -88,7 +88,7 @@ What is still missing for each one: [TODO.md](TODO.md)
 | 77 | [Globzar](data/species/iglomodo-mindre-utv.yaml) | Ice / Poison | Ice Body, Merciless, Ice Scales (H) | 320 | Iglomodo (Lv 35) | 83% |
 | 78 | [Iglomodo](data/species/iglomodo.yaml) | Ice / Poison | Ice Body, Merciless, Ice Scales (H) | 520 |  | 83% |
 | 79 | [Furamire](data/species/furamire.yaml) | Normal / Fairy | Cute Charm, Competitive, Serene Grace (H) | 480 |  | 83% |
-| 80 | [Ciggiti](data/species/ciggiti.yaml) | Ghost | Smoked Up | 310 | Chuchar (Other: Level 30 if Special Attack > Speed), Parahaunt (Other: Level 30 if Speed > Special Attack) | 83% |
+| 80 | [Ciggiti](data/species/ciggiti.yaml) | Ghost | Smoked Up | 310 | Chuchar (Other: Level up while knowing the move Cigar Puff), Parahaunt (Other: Level up while knowing the move Operatic blow) | 83% |
 | 81 | [Chuchar](data/species/chuchar.yaml) | Ghost | Smoked Up | 567 |  | 83% |
 | 82 | [Parahaunt](data/species/parahaunt.yaml) | Ghost | Smoked Up | 567 |  | 83% |
 | 83 | [Puptive](data/species/darkgonark.yaml) | Normal | Pickup, Keen Eye, Download (H) | 317 | Detepup (Lv 20) | 83% |

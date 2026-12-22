@@ -51,10 +51,10 @@ held_items:              # items wild ones can hold (optional)
 evolutions:
   - into: chuchar
     method: other
-    note: "Level 30 if Special Attack > Speed"
+    note: Level up while knowing the move Cigar Puff
   - into: parahaunt
     method: other
-    note: "Level 30 if Speed > Special Attack"
+    note: Level up while knowing the move Operatic blow
 
 # --- Forms: other forms of this Pokemon (only what differs from the normal form) ---
 forms: []
@@ -113,23 +113,23 @@ design:
                      egg moves, body color, EV yield, catch rate, base exp, growth rate,
                      base friendship, gender, egg groups, egg cycles, concept]
   claude_sure:             # how sure Claude is about each field it filled in, 0-100 (docs/DEX_DATA.md#letting-claude-fill-in-a-pokemon)
-    body shape: 80
     look: 80
+    gender: 77
+    concept: 60
+    EV yield: 85
+    base exp: 85
     movement: 80
-    level-up moves: 78
-    "TM/HM moves": 83
-    tutor moves: 73
     egg moves: 73
     body color: 80
-    EV yield: 85
+    body shape: 80
     catch rate: 60
-    base exp: 85
-    growth rate: 51
-    base friendship: 90
-    gender: 77
-    egg groups: 68
     egg cycles: 65
-    concept: 60
+    egg groups: 68
+    "TM/HM moves": 83
+    growth rate: 51
+    tutor moves: 73
+    level-up moves: 78
+    base friendship: 90
   body_shape: tentacles or many legs # for the sprite studio, e.g. a quadruped body (docs/ART.md#the-sprite-studio)
   movement: It floats in the air. # e.g. It walks on four legs. / It floats in the air.
   look: "It is a dark grey smoky ghost with a round head, angry narrow eyes and wispy tentacle-like tendrils hanging below. A long white cigarette with an orange tip and glowing ember sticks out of its face, trailing grey smoke."
