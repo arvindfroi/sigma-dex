@@ -320,7 +320,7 @@
   "title": "Opening film",
   "where": "The opening film, from power-on until the title screen.",
   "over": 1004,
-  "locked": "2026-12-11",
+  "locked": "2026-12-23",
   "instruments": [
    "Electric guitar",
    "Square lead",
@@ -341,13 +341,49 @@
   "replaces": {
    "1004": "Not heard in Sigma: a Sigma song plays here."
   },
-  "seconds": 66.3,
+  "seconds": 67.9,
   "loop_from": null,
-  "bpm": 112,
+  "bpm": 130,
   "tracks": 16,
-  "notes": 2866,
+  "notes": 2607,
   "preview": "music/sigma/opening_film.mp3",
   "midi": "music/sigma/opening_film.mid",
-  "preview_seconds": 67.9
+  "preview_seconds": 70.0,
+  "tempo": 130
+ },
+ {
+  "id": "title_screen",
+  "title": "Title screen",
+  "where": "The title screen, after the opening film; also wherever the game plays its main theme.",
+  "over": 1008,
+  "locked": "2026-12-23",
+  "instruments": [
+   "Electric guitar",
+   "Square lead",
+   "Trumpet",
+   "French horn",
+   "Synth brass",
+   "Strings",
+   "Synth pad",
+   "Electric piano",
+   "Marimba",
+   "Tubular bells",
+   "Slap bass",
+   "Orchestra hit",
+   "Timpani",
+   "Drums"
+  ],
+  "replaces": {
+   "1008": "Not heard in Sigma: a Sigma song plays here."
+  },
+  "seconds": 71.2,
+  "loop_from": 8.3,
+  "bpm": 145,
+  "tracks": 14,
+  "notes": 2966,
+  "preview": "music/sigma/title_screen.mp3",
+  "midi": "music/sigma/title_screen.mid",
+  "preview_seconds": 90.0,
+  "loop": 8.3
  }
 ]
