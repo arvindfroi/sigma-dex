@@ -23006,30 +23006,7 @@
         "rare": null
       },
       "evolutions": [],
-      "forms": [
-        {
-          "name": "Ghurtoise",
-          "changes": "battle",
-          "types": [
-            "Ghost",
-            "Poison"
-          ],
-          "abilities": {
-            "secondary": "Anger Shell",
-            "hidden": "Sand Rush"
-          },
-          "base_stats": {
-            "hp": 67,
-            "attack": 95,
-            "defense": 136,
-            "sp_attack": 45,
-            "sp_defense": 95,
-            "speed": 42
-          },
-          "look": "The Ghost Turtle Pokemon It wanders through old swamps on its strong legs. A poisonous purple mist seeps from its shell and makes plants wither where it walks.",
-          "sid": "ghurtle-form-ghurtoise"
-        }
-      ],
+      "forms": [],
       "learnset": {
         "level_up": [
           {
@@ -23336,26 +23313,7 @@
         "rare": null
       },
       "evolutions": [],
-      "forms": [
-        {
-          "name": "Ghurtle",
-          "changes": "battle",
-          "abilities": {
-            "secondary": "Anger Shell",
-            "hidden": "Dry Skin"
-          },
-          "base_stats": {
-            "hp": 67,
-            "attack": 45,
-            "defense": 95,
-            "sp_attack": 95,
-            "sp_defense": 136,
-            "speed": 42
-          },
-          "look": "The back half of this sea turtle's shell has turned\ninto a poisonous, floating gas. It drifts\nslowly through the sea and poisons fish\nthat swim too close.",
-          "sid": "ghortoise-form-ghurtle"
-        }
-      ],
+      "forms": [],
       "learnset": {
         "level_up": [
           {
@@ -24779,6 +24737,10 @@
           {
             "level": 16,
             "move": "Acid Spray"
+          },
+          {
+            "level": 20,
+            "move": "Herald of the Apocalypse"
           },
           {
             "level": 21,
