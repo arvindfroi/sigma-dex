@@ -15130,6 +15130,10 @@
             "move": "Sludge Wave"
           },
           {
+            "level": 58,
+            "move": "Dust Devil"
+          },
+          {
             "level": 60,
             "move": "Meteor Beam"
           },
@@ -37661,6 +37665,10 @@
           {
             "level": 50,
             "move": "Sticky Web"
+          },
+          {
+            "level": 52,
+            "move": "Dust Devil"
           }
         ],
         "tm_hm": [
@@ -45126,6 +45134,10 @@
           {
             "level": 55,
             "move": "Head Smash"
+          },
+          {
+            "level": 58,
+            "move": "Dust Devil"
           }
         ],
         "tm_hm": [
@@ -45392,6 +45404,10 @@
           {
             "level": 58,
             "move": "Thunder"
+          },
+          {
+            "level": 60,
+            "move": "Dust Devil"
           },
           {
             "level": 62,
@@ -54547,6 +54563,10 @@
             "move": "Rock Blast"
           },
           {
+            "level": 58,
+            "move": "Dust Devil"
+          },
+          {
             "level": 60,
             "move": "Heat Wave"
           },
@@ -54813,6 +54833,10 @@
           {
             "level": 56,
             "move": "Skill Swap"
+          },
+          {
+            "level": 62,
+            "move": "Dust Devil"
           },
           {
             "level": 70,
