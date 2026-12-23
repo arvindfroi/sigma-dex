@@ -85,6 +85,7 @@ learnset:
     - {level: 23, move: Floaty Fall}
     - {level: 25, move: Whirlwind}
     - {level: 26, move: Encore}
+    - {level: 28, move: Sing}
     - {level: 30, move: Air Slash}
     - {level: 30, move: Teeter Dance}
     - {level: 33, move: Dream Eater}

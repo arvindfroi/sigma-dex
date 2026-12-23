@@ -87,8 +87,8 @@ learnset:
     - {level: 20, move: Charge}
     - {level: 29, move: Iron Defense}
     - {level: 30, move: Electric Terrain}
-    - {level: 33, move: Curse}
-    - {level: 35, move: Drill Run}
+    - {level: 33, move: Drill Run}
+    - {level: 35, move: Curse}
     - {level: 38, move: Shell Smash}
     - {level: 38, move: Dig}
     - {level: 40, move: Earth Power}

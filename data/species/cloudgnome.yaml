@@ -74,9 +74,9 @@ learnset:
     - {level: 6, move: Helping Hand}
     - {level: 10, move: Confuse Ray}
     - {level: 12, move: Charm}
-    - {level: 12, move: Safeguard}
-    - {level: 15, move: Air Cutter}
+    - {level: 13, move: Air Cutter}
     - {level: 18, move: Encore}
+    - {level: 20, move: Safeguard}
     - {level: 21, move: Sweet Kiss}
     - {level: 24, move: Dazzling Gleam}
     - {level: 25, move: Whirlwind}

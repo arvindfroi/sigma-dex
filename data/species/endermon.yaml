@@ -77,6 +77,8 @@ learnset:
     - {level: 15, move: Disable}
     - {level: 20, move: Assurance}
     - {level: 20, move: Sucker Punch}
+    - {level: 25, move: Teleport}
+    - {level: 30, move: Zen Headbutt}
     - {level: 35, move: Crunch}
     - {level: 40, move: Throat Chop}
     - {level: 45, move: Knock Off}

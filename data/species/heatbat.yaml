@@ -84,8 +84,8 @@ learnset:
     - {level: 27, move: Fire Fang}
     - {level: 29, move: Agility}
     - {level: 31, move: Scary Face}
+    - {level: 34, move: Flamethrower}
     - {level: 35, move: Fire Spin}
-    - {level: 41, move: Flamethrower}
     - {level: 44, move: Tailwind}
     - {level: 46, move: Roost}
     - {level: 54, move: Fire Blast}

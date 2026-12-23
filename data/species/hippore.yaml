@@ -77,6 +77,7 @@ learnset:
     - {level: 12, move: Smack Down}
     - {level: 16, move: Rock Tomb}
     - {level: 16, move: Yawn}
+    - {level: 20, move: Sandstorm}
     - {level: 24, move: Rock Slide}
     - {level: 25, move: Rest}
     - {level: 26, move: Take Down}

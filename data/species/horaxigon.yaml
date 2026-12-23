@@ -46,7 +46,7 @@ egg_cycles: 20           # hatch time, 20 is typical
 
 held_items:              # items wild ones can hold (optional)
   common:
-  rare:
+  rare: Dragon Fang
 
 # --- Evolution: what THIS Pokemon evolves INTO ---
 evolutions:
@@ -70,6 +70,7 @@ learnset:
     - {level: 1, move: Leer}
     - {level: 1, move: Tackle}
     - {level: 3, move: Protect}
+    - {level: 9, move: Metal Claw}
     - {level: 12, move: Hone Claws}
     - {level: 18, move: Metal Sound}
     - {level: 24, move: Dragon Breath}

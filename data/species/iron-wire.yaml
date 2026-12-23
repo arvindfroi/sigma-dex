@@ -81,6 +81,7 @@ learnset:
     - {level: 30, move: Hypnosis}
     - {level: 35, move: Eerie Impulse}
     - {level: 40, move: Discharge}
+    - {level: 48, move: Sproutage}
     - {level: 50, move: Magnet Rise}
     - {level: 55, move: Thunderbolt}
     - {level: 60, move: Electric Terrain}

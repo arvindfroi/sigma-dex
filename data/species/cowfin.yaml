@@ -44,7 +44,7 @@ egg_groups: [field, water_1] # 1 or 2, e.g. [field, grass]
 egg_cycles: 20           # hatch time, 20 is typical
 
 held_items:              # items wild ones can hold (optional)
-  common:
+  common: Moomoo Milk
   rare:
 
 # --- Evolution: what THIS Pokemon evolves INTO ---

@@ -69,8 +69,8 @@ learnset:
     - {level: 1, move: Growl}
     - {level: 1, move: Leer}
     - {level: 1, move: Tail Whip}
-    - {level: 6, move: Tackle}
-    - {level: 7, move: Ember}
+    - {level: 1, move: Tackle}
+    - {level: 5, move: Ember}
     - {level: 9, move: Quick Attack}
     - {level: 13, move: Fire Spin}
     - {level: 16, move: Sing}

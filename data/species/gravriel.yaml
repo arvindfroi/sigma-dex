@@ -92,6 +92,8 @@ learnset:
     - {level: 68, move: Solar Blade}
     - {level: 72, move: Poltergeist}
     - {level: 85, move: Hex}
+    - {level: 86, move: "Gravirel’s Curse"}
+    - {level: 88, move: Soul Slash}
   # e.g. [Cut, Solar Beam] - only the game's TMs and HMs
   tm_hm: [Calm Mind, Toxic, Bullet Seed, Hidden Power, Sunny Day, Taunt, Hyper Beam,
           Light Screen, Protect, Rain Dance, Giga Drain, Safeguard, Frustration, Solar Beam,

@@ -90,6 +90,8 @@ learnset:
     - {level: 66, move: Sunny Day}
     - {level: 72, move: Flare Blitz}
     - {level: 78, move: Overheat}
+    - {level: 86, move: Hades Gate}
+    - {level: 88, move: Hades Drive}
   # e.g. [Cut, Solar Beam] - only the game's TMs and HMs
   tm_hm: [Roar, Toxic, Hidden Power, Sunny Day, Hyper Beam, Protect, Rain Dance,
           Frustration, Solar Beam, Iron Tail, Earthquake, Return, Dig, Double Team,

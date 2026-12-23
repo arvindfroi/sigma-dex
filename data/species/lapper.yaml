@@ -70,8 +70,8 @@ learnset:
     - {level: 1, move: Growl}
     - {level: 1, move: Leer}
     - {level: 6, move: Work Up}
-    - {level: 8, move: Howl}
     - {level: 9, move: Rock Smash}
+    - {level: 10, move: Howl}
     - {level: 12, move: Mud-Slap}
     - {level: 13, move: Bite}
     - {level: 15, move: Baby-Doll Eyes}

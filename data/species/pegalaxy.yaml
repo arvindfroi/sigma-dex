@@ -87,6 +87,7 @@ learnset:
     - {level: 41, move: Crunch}
     - {level: 65, move: Brave Bird}
     - {level: 67, move: Hurricane}
+    - {level: 88, move: stardust drive}
   # e.g. [Cut, Solar Beam] - only the game's TMs and HMs
   tm_hm: [Toxic, Hidden Power, Sunny Day, Taunt, Hyper Beam, Protect, Rain Dance,
           Frustration, Return, Aerial Ace, Facade, Secret Power, Rest, Attract, Thief,

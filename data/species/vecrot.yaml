@@ -79,13 +79,16 @@ learnset:
     - {level: 19, move: Confuse Ray}
     - {level: 23, move: Synthesis}
     - {level: 26, move: Shadow Claw}
+    - {level: 28, move: Giga Drain}
     - {level: 30, move: Horn Leech}
     - {level: 33, move: Poison Jab}
     - {level: 36, move: Curse}
     - {level: 39, move: Toxic}
     - {level: 42, move: Ingrain}
+    - {level: 43, move: Shadow Ball}
     - {level: 45, move: Phantom Force}
     - {level: 48, move: Spiky Shield}
+    - {level: 50, move: Energy Ball}
     - {level: 52, move: Wood Hammer}
     - {level: 56, move: Forest's Curse}
     - {level: 60, move: Power Whip}

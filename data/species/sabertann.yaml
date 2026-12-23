@@ -96,6 +96,7 @@ learnset:
     - {level: 62, move: Ice Spinner}
     - {level: 67, move: Wave Crash}
     - {level: 70, move: Fishious Rend}
+    - {level: 90, move: Hiv og Hoi}
   # e.g. [Cut, Solar Beam] - only the game's TMs and HMs
   tm_hm: [Water Pulse, Roar, Toxic, Bulk Up, Hidden Power, Sunny Day, Taunt, Ice Beam,
           Hyper Beam, Protect, Rain Dance, Frustration, Return, Shadow Ball, Brick Break,

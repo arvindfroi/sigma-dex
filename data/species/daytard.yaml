@@ -68,8 +68,8 @@ learnset:
   level_up:
     - {level: 1, move: Growl}
     - {level: 1, move: String Shot}
+    - {level: 1, move: Tackle}
     - {level: 9, move: Struggle Bug}
-    - {level: 10, move: Tackle}
     - {level: 11, move: Fell Stinger}
     - {level: 12, move: Supersonic}
     - {level: 15, move: Bug Bite}

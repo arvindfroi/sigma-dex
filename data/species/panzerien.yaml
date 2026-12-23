@@ -87,11 +87,11 @@ learnset:
     - {level: 30, move: Stealth Rock}
     - {level: 32, move: Seed Bomb}
     - {level: 34, move: Heavy Slam}
+    - {level: 36, move: Flash Cannon}
     - {level: 38, move: Iron Defense}
     - {level: 40, move: Metal Sound}
     - {level: 44, move: Earth Power}
     - {level: 44, move: Energy Ball}
-    - {level: 48, move: Flash Cannon}
     - {level: 52, move: Steel Roller}
     - {level: 56, move: Shell Smash}
     - {level: 60, move: Steel Beam}

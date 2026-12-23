@@ -71,13 +71,16 @@ learnset:
     - {level: 1, move: Growl}
     - {level: 1, move: Tackle}
     - {level: 6, move: Growth}
+    - {level: 10, move: Confusion}
     - {level: 12, move: Mega Drain}
     - {level: 15, move: Leech Seed}
     - {level: 16, move: Razor Leaf}
+    - {level: 21, move: Psybeam}
     - {level: 24, move: Seed Bomb}
     - {level: 25, move: Synthesis}
     - {level: 37, move: Giga Drain}
     - {level: 40, move: Leaf Blade}
+    - {level: 42, move: Psychic}
     - {level: 43, move: Play Rough}
     - {level: 44, move: Power Whip}
     - {level: 47, move: Energy Ball}

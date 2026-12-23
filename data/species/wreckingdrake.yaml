@@ -69,6 +69,7 @@ forms: []
 learnset:
   # e.g. [{level: 1, move: Tackle}, {level: 7, move: Vine Whip}]; level 0 = learned when evolving into this Pokemon
   level_up:
+    - {level: 0, move: Dragon Claw}
     - {level: 1, move: Aqua Jet}
     - {level: 1, move: Aqua Ring}
     - {level: 1, move: Growl}

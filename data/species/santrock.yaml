@@ -66,15 +66,15 @@ forms: []
 learnset:
   # e.g. [{level: 1, move: Tackle}, {level: 7, move: Vine Whip}]; level 0 = learned when evolving into this Pokemon
   level_up:
-    - {level: 0, move: Rock Polish}
-    - {level: 0, move: Scratch}
-    - {level: 0, move: Ember}
+    - {level: 1, move: Tackle}
+    - {level: 1, move: Scratch}
+    - {level: 1, move: Ember}
+    - {level: 1, move: Smokescreen}
+    - {level: 5, move: Rock Polish}
     - {level: 8, move: Rock Tomb}
     - {level: 10, move: Fire Fang}
     - {level: 10, move: Bite}
     - {level: 10, move: Rock Throw}
-    - {level: 10, move: Tackle}
-    - {level: 10, move: Smokescreen}
     - {level: 11, move: Roar}
     - {level: 15, move: Headbutt}
     - {level: 16, move: Smack Down}

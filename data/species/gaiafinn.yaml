@@ -76,6 +76,8 @@ learnset:
     - {level: 5, move: Rock Smash}
     - {level: 8, move: Bite}
     - {level: 10, move: Focus Energy}
+    - {level: 15, move: Power-Up Punch}
+    - {level: 18, move: Bulldoze}
     - {level: 20, move: Scary Face}
     - {level: 25, move: Bulk Up}
     - {level: 31, move: Vital Throw}

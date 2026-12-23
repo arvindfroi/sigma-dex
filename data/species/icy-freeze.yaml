@@ -73,11 +73,11 @@ learnset:
     - {level: 12, move: Ice Shard}
     - {level: 15, move: Rest}
     - {level: 15, move: Aurora Beam}
+    - {level: 15, move: Ice Fang}
     - {level: 17, move: Slash}
     - {level: 18, move: Flail}
     - {level: 18, move: Bounce}
     - {level: 19, move: Bite}
-    - {level: 23, move: Ice Fang}
     - {level: 27, move: Avalanche}
     - {level: 27, move: Take Down}
     - {level: 44, move: Icicle Crash}

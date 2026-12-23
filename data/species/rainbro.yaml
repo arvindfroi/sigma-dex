@@ -45,7 +45,7 @@ egg_cycles: 20           # hatch time, 20 is typical
 
 held_items:              # items wild ones can hold (optional)
   common:
-  rare:
+  rare: Light Ball
 
 # --- Evolution: what THIS Pokemon evolves INTO ---
 evolutions: []
@@ -81,6 +81,7 @@ learnset:
     - {level: 20, move: Swift}
     - {level: 25, move: Charm}
     - {level: 26, move: Aurora Beam}
+    - {level: 30, move: Tri Attack}
     - {level: 32, move: Play Rough}
     - {level: 34, move: Agility}
     - {level: 36, move: Fire Spin}

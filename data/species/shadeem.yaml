@@ -72,6 +72,7 @@ learnset:
     - {level: 8, move: Hone Claws}
     - {level: 10, move: Shadow Sneak}
     - {level: 12, move: Fury Swipes}
+    - {level: 14, move: Bite}
     - {level: 16, move: Scary Face}
     - {level: 16, move: Torment}
     - {level: 20, move: Taunt}

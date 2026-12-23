@@ -83,11 +83,13 @@ learnset:
     - {level: 35, move: Double Hit}
     - {level: 40, move: Crunch}
     - {level: 45, move: Recover}
+    - {level: 50, move: Sacred Sword}
     - {level: 54, move: Sky Attack}
     - {level: 60, move: Fly}
     - {level: 66, move: Gunk Shot}
     - {level: 72, move: Brave Bird}
     - {level: 75, move: Poison Jab}
+    - {level: 88, move: Equinor}
   # e.g. [Cut, Solar Beam] - only the game's TMs and HMs
   tm_hm: [Toxic, Hidden Power, Sunny Day, Hyper Beam, Protect, Rain Dance, Frustration,
           Earthquake, Return, Double Team, Sludge Bomb, Sandstorm, Aerial Ace, Facade,

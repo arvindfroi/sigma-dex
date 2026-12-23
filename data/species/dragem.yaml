@@ -45,7 +45,7 @@ egg_cycles: 30           # hatch time, 20 is typical
 
 held_items:              # items wild ones can hold (optional)
   common:
-  rare:
+  rare: Dragon Fang
 
 # --- Evolution: what THIS Pokemon evolves INTO ---
 evolutions: []

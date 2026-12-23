@@ -77,9 +77,11 @@ learnset:
     - {level: 1, move: Tackle}
     - {level: 1, move: Defense Curl}
     - {level: 1, move: Growl}
+    - {level: 1, move: Confusion}
     - {level: 15, move: Leech Seed}
     - {level: 20, move: Bullet Seed}
     - {level: 20, move: Worry Seed}
+    - {level: 21, move: Psybeam}
     - {level: 24, move: Seed Bomb}
     - {level: 25, move: Synthesis}
     - {level: 33, move: Agility}
@@ -87,6 +89,7 @@ learnset:
     - {level: 37, move: Magical Leaf}
     - {level: 44, move: Leaf Blade}
     - {level: 45, move: Giga Drain}
+    - {level: 46, move: Psychic}
     - {level: 47, move: Power Whip}
     - {level: 49, move: Crunch}
     - {level: 50, move: Energy Ball}
