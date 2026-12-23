@@ -6461,13 +6461,13 @@ function renderCharacterPage(c) {
       noBattles(c) ? null : step(storyOf(c.id).lines.length > 0, "story team", () => toTab("team"))) : null,
     canTeam ? h("div", {class: "heroacts"},
       isMine ? h("button", {type: "button", class: "primary", onclick: openStudio}, follower ? "TRAINER STUDIO (ON " + charName(mainChar).toUpperCase() + ")" : look.sprite ? "✎ OPEN THE TRAINER STUDIO" : "✎ MAKE THE TRAINER SPRITE") : null,
-      noBattles(c) ? null : h("button", {type: "button", class: isMine ? "" : "primary", onclick: () => toTab("team")}, "EDIT THE STORY TEAM ▶")) : null,
+      noBattles(c) ? null : h("button", {type: "button", class: isMine ? "" : "primary", onclick: () => toTab("team")}, "SEE THE TEAM AND BATTLES ▶")) : null,
     !cl.by ? claimArea : null));
-  if (!charTab) charTab = isMine ? (look.sprite ? "team" : "sprites") : !cl.by && !npcHere ? "about" : "sprites";
+  if (!charTab) charTab = isMine && !look.sprite ? "sprites" : !cl.by && !npcHere ? "about" : canTeam ? "team" : "sprites";      // opens on its team and battles: that is what the group checks and tweaks now (2026-12-23)
   if (charTab === "team" && noBattles(c)) charTab = "about";
   const tabBtn = (id, label) => h("button", {type: "button", role: "tab", class: "small" + (charTab === id ? " primary" : ""), "aria-selected": String(charTab === id), onclick: () => toTab(id)}, label);
   const tabs = h("div", {class: "chartabs", role: "tablist", id: "char-tabs", "aria-label": "Parts of the trainer page"},
-    tabBtn("sprites", "SPRITES"), noBattles(c) ? null : tabBtn("team", canTeam ? "STORY TEAM" : "TEAMS"), tabBtn("about", "ABOUT"));
+    tabBtn("sprites", "SPRITES"), noBattles(c) ? null : tabBtn("team", canTeam ? "TEAM AND BATTLES" : "TEAMS"), tabBtn("about", "ABOUT"));
   // SPRITES: the studio first for the owner, then every sprite
   const studio = isMine && follower ? h("div", {class: "box", id: "char-studio", style: "margin-top:0"},
       h("div", {class: "sub"}, "This trainer is merged with ", openMain(), ": it uses that trainer's name and sprites, so make changes there. To give it sprites of its own, take it out of the merge under ABOUT > YOUR OTHER TRAINERS (it keeps a copy of everything)."))
@@ -6963,7 +6963,7 @@ async function loadBattles() {
   if (!res.ok) throw new Error("The list of battles could not be read (" + res.status + ").");
   BT.data = await res.json();
 }
-// The battles for a page that is not the BATTLES tab (an NPC's own page, the story people): true when they are here, else then() once they are
+// The battles for a page that is not EVERY BATTLE (an NPC's own page, the story people): true when they are here, else then() once they are
 let btWait = null;
 function needBattles(then) {
   if (BT.data) return true;
@@ -7079,8 +7079,14 @@ function btBody(b, role, redrawRow) {
   draw();
   return body;
 }
+// The two halves of TRAINERS: the people (each with their own battles on their page) and every battle in the game, chapter by chapter.
+function trainerHalves() {
+  const go = id => () => { if (view === id) return; view = id; history.replaceState(null, "", location.pathname + location.search + (id === "battles" ? "#battles" : "")); render(); };
+  return h("div", {class: "chartabs", role: "tablist", "aria-label": "Trainers or battles"}, [["chars", "TRAINERS AND NPCS"], ["battles", "EVERY BATTLE"]].map(([id, label]) =>
+    h("button", {type: "button", role: "tab", class: "small" + (view === id ? " primary" : ""), "aria-selected": String(view === id), onclick: go(id)}, label)));
+}
 function renderBattles() {
-  const grid = document.getElementById("grid"), say = (...x) => grid.replaceChildren(h("div", {class: "teams", style: "grid-column:1/-1"}, ...x));
+  const grid = document.getElementById("grid"), say = (...x) => grid.replaceChildren(h("div", {class: "teams", style: "grid-column:1/-1"}, trainerHalves(), ...x));
   if (remember.get("battles-ok") !== "1") return say(h("div", {class: "notice info"}, h("b", {}, "Spoilers! "), "Here is every battle in the game, with its place and its whole team. ",
     h("button", {type: "button", class: "small primary", onclick: () => { remember.set("battles-ok", "1"); renderBattles(); }}, "Show the battles")));
   if (BT.error) return say(h("div", {class: "notice"}, BT.error, " ", h("button", {type: "button", class: "small", onclick: () => { BT.error = ""; renderBattles(); }}, "Try again")));
@@ -7155,7 +7161,7 @@ function renderCharacters() {
   const filters = h("div", {class: "charfilter", role: "group", "aria-label": "Show"}, CHAR_FILTERS.filter(([k]) => k !== "mine" || mine).map(([k, label]) =>
     h("button", {type: "button", class: "small" + (k === charFilter ? " primary" : ""), "aria-pressed": String(k === charFilter), onclick: () => { charFilter = k; renderCharacters(); }}, label + " (" + howMany(k) + ")")));
   const shown = groups.map(g => ({name: g.name, rows: g.rows.filter(roleTest[charFilter])})).filter(g => g.rows.length), npcShown = npcTest[charFilter];
-  grid.replaceChildren(h("div", {style: "grid-column:1/-1"},
+  grid.replaceChildren(h("div", {style: "grid-column:1/-1"}, trainerHalves(),
     CLAIMS_OPEN ? null : h("div", {class: "notice info"}, h("b", {}, "Work in progress. "), "Claiming is closed for now. Soon each trainer gets your own picture and the teams you fight with."),
     h("div", {class: "sub"}, "The people you battle in the game. Who they really are stays a surprise; tap a trainer to see the type, how often you meet them, its sprites and its teams."),
     NOSPOIL.on ? h("div", {class: "spoilrow"}, h("span", {class: "sub"}, NOSPOIL.names ? "Spoiler warning: who plays each trainer and NPC, their names and their pictures are hidden. Tap one to show it."
@@ -8379,7 +8385,7 @@ function trainerSpriteBox(slot, opts) {
 }
 
 // ---------- NPCs made by the group (CREATE NPC): species_edits rows of kind 'npc', the newest row of an id wins ----------
-let npcs = new Map(), npcOpen = "", npcTab = "";
+let npcs = new Map(), npcOpen = "", npcTab = "", npcTabAuto = false;
 async function loadNpcs() {
   const rows = await dbRead("species_edits?select=id,species_id,data,editor&kind=eq.npc&order=id.asc");
   npcs = new Map();
@@ -8393,7 +8399,7 @@ async function saveNpc(n, changes) {
 }
 function openNpc(id, tab) {                    // tab: "sprites", "battles" or "about" (2026-11-27)
   if (npcOpen !== id) npcTab = "";
-  if (tab) npcTab = tab;
+  if (tab) { npcTab = tab; npcTabAuto = false; }
   npcOpen = id; charOpen = ""; view = "chars";
   if (location.hash !== "#npc=" + id) history.pushState(null, "", "#npc=" + id);
   render(); window.scrollTo(0, 0);
@@ -8443,7 +8449,7 @@ function renderNpcPage(n) {
   const studioOpts = {kind: "npc", name: n.name, pics: [], current: n.sprite, onPick: async sprite => { await saveNpc(n, {sprite}); n = npcs.get(n.id); },
     onClose: () => { if (npcOpen === n.id) renderNpcPage(npcs.get(n.id) || n); }};
   const openStudio = () => openTrainerStudio(n.id, studioOpts);
-  const toTab = id => { npcTab = id; renderNpcPage(npcs.get(n.id) || n); const el = document.getElementById("char-tabs"); if (el) el.scrollIntoView({block: "start"}); };
+  const toTab = id => { npcTab = id; npcTabAuto = false; renderNpcPage(npcs.get(n.id) || n); const el = document.getElementById("char-tabs"); if (el) el.scrollIntoView({block: "start"}); };
   const hero = h("div", {class: "charhero"}, heroPicture(sp, null), h("div", {class: "herotext"},
     h("div", {class: "heroname"}, n.name || "NPC"),
     h("div", {class: "sub"}, ["NPC" + (n.by ? " made by " + person(n.by) : ""), role ? "plays " + shownRoles.map(r => charName(r) + " (" + roughBattles(r.battles || 0) + ")").join(" and ") : hiddenRole ? "plays a trainer" : own.length ? howManyBattles(own.length) + " in the game" : game ? (game.soon ? "soon in the story, without a battle" : "in the story, without a battle") : "in no battle yet"].join(" · ")),
@@ -8455,7 +8461,7 @@ function renderNpcPage(n) {
       h("button", {type: "button", class: "primary", onclick: openStudio}, sp && sp.image ? "✎ OPEN THE TRAINER STUDIO" : "✎ MAKE THE TRAINER SPRITE"),
       role ? h("button", {type: "button", onclick: () => openCharacter(role, "team")}, "EDIT ITS STORY TEAM ▶")
         : h("button", {type: "button", onclick: () => toTab("battles")}, own.length ? "SEE AND CHANGE ITS TEAM ▶" : "PUT IT IN A BATTLE ▶"))));
-  if (!npcTab) npcTab = "sprites";
+  if (!npcTab || npcTabAuto) { npcTab = own.length ? "battles" : "sprites"; npcTabAuto = true; }
   const tabBtn = (id, label) => h("button", {type: "button", role: "tab", class: "small" + (npcTab === id ? " primary" : ""), "aria-selected": String(npcTab === id), onclick: () => toTab(id)}, label);
   const tabs = h("div", {class: "chartabs", role: "tablist", id: "char-tabs", "aria-label": "Parts of the NPC page"}, tabBtn("sprites", "SPRITES"), tabBtn("battles", "BATTLES"), tabBtn("about", "ABOUT"));
   const spritesTab = h("div", {},
@@ -10984,12 +10990,20 @@ const DEX_OPEN = (() => {
   try { if (m) { if (m[1] === "0") localStorage.removeItem("sigma-dex-open"); else localStorage.setItem("sigma-dex-open", "1"); } } catch (e) {}
   try { return !DEX_LOCKED || localStorage.getItem("sigma-dex-open") === "1"; } catch (e) { return !DEX_LOCKED; }
 })();
+// The music is locked too (2026-12-23, Arvind: "musikken er låst nå så du kan gjemme den tabben på nettsiden"): no MUSIC tab.
+// ?music once shows it again on that device, ?music=0 hides it.
+const MUSIC_OPEN = (() => {
+  const m = location.search.match(/[?&]music(?:=([01]))?(?:&|$)/);
+  try { if (m) { if (m[1] === "0") localStorage.removeItem("sigma-music-open"); else localStorage.setItem("sigma-music-open", "1"); }
+    return localStorage.getItem("sigma-music-open") === "1"; } catch (e) { return false; }
+})();
 let view = DEX_OPEN ? "species" : "chars";
 // CHARACTERS is a main tab next to TEAMS and REQUESTS (2026-11-27, Arvind: "istedfor at character er inne på more -> characters så
 // burde det være vedsiden teams request og den main menu baren")
+// BATTLES lives inside TRAINERS (2026-12-23, Arvind: "på nettsiden så vil jeg at kampene skal vises under trainer page").
 // Only POKEDEX, TRAINERS and MUSIC up front; the rest under MORE (2026-11-30, Arvind: "Nå skal det bare være pokedex,
 // trainers (characters), music, more").
-const MAIN_TABS = [["species", "POKEDEX", "purple"], ["chars", "TRAINERS", "pink"], ["battles", "BATTLES", "sky"], ["music", "MUSIC", "blue"]].filter(([id]) => DEX_OPEN || id !== "species");
+const MAIN_TABS = [["species", "POKEDEX", "purple"], ["chars", "TRAINERS", "pink"], ["music", "MUSIC", "blue"]].filter(([id]) => (DEX_OPEN || id !== "species") && (MUSIC_OPEN || id !== "music"));
 const MORE = [["teams", "Teams"], ["board", "Requests"], ["sprites", "Sprites"], ["progress", "Progress"], ["icons", "Icon picker"], ["lost", "Lost and found"], ["evo", "Evolution lines"], ["move", "New moves"], ["ability", "New abilities"], ["balance", "Balance"], ["reorder", "Change dex numbers"]];
 const WIDE_VIEWS = ["board", "progress", "teams", "chars", "battles", "reorder"];
 // What the top screen's dialog box says on each page.
@@ -11007,10 +11021,10 @@ const PAGE_HELP = {
   ability: "NEW ABILITIES\nAbilities our Pokemon use that are not in the game yet. Describe what they do, so they can be programmed.",
   balance: "BALANCE\nOur dex next to the official games: evolution lines, single types, base stat totals and types.",
   reorder: "DEX NUMBERS\nMove Pokemon to other numbers or make room between two. Nothing changes until you press Save.",
-  battles: "BATTLES\nEvery battle in the game with its whole team, chapter by chapter. Open one to see the sets, and change what you want: the next build takes it in.",
+  battles: "TRAINERS: EVERY BATTLE\nEvery battle in the game with its whole team, chapter by chapter. Open one to see the sets, and change what you want: the next build takes it in.",
   music: "MUSIC\nEvery song in the game. Listen, download it as MIDI and make your own version in FL Studio or Ableton with the Sigma DS plugin.",
 };
-const VIEW_COLOUR = {chars: "purple", battles: "sky", swipe: "blue", icons: "blue", evo: "blue", teams: "pink", species: "purple", board: "pink", sprites: "blue", progress: "sky", lost: "sky", move: "blue", ability: "pink", balance: "sky", reorder: "purple", music: "blue"};
+const VIEW_COLOUR = {chars: "purple", battles: "purple", swipe: "blue", icons: "blue", evo: "blue", teams: "pink", species: "purple", board: "pink", sprites: "blue", progress: "sky", lost: "sky", move: "blue", ability: "pink", balance: "sky", reorder: "purple", music: "blue"};
 
 function counts() {
   const playable = DEX.species.filter(s => !s.gameNeeds.length).length;
@@ -11044,7 +11058,7 @@ function drawTop() {
   if (view === "music") { musicShown ? drawSongTop(screen, musicShown) : drawMusicTop(screen); return; }
   const c = counts();
   screen.replaceChildren(...[
-    h("div", {}, h("div", {class: "screen-title"}, h("div", {class: "frame"}, view === "species" ? "SIGMA DEX" : (MAIN_TABS.find(t => t[0] === view) || MORE.find(t => t[0] === view) || [0, ""])[1].toUpperCase())),
+    h("div", {}, h("div", {class: "screen-title"}, h("div", {class: "frame"}, view === "species" ? "SIGMA DEX" : view === "battles" ? "TRAINERS" : (MAIN_TABS.find(t => t[0] === view) || MORE.find(t => t[0] === view) || [0, ""])[1].toUpperCase())),
       DEX_OPEN ? counterBoxes() : null, DEX_OPEN ? expBar("DEX", c.designed, c.size) : null),
     view === "species" ? h("div", {class: "stage"}, featured ? h("img", {class: "px silhouette", src: DEX.ds_sprites[featured.id].front, alt: "Who is it?"}) : h("div", {class: "noart"}, "\u25bc POINT AT ONE")) : null,
     h("div", {class: "dlg"}, PAGE_HELP[view] || "")].filter(Boolean));
@@ -11147,12 +11161,12 @@ function renderNav() {
   drawWelcome();
   const count = kind => DEX.custom[kind].length + undescribed(kind).length;
   const label = id => id === "lost" ? "Lost and found" + (lostCount !== null ? " (" + lostCount + ")" : "") : id === "move" ? "New moves (" + count("move") + ")" : id === "ability" ? "New abilities (" + count("ability") + ")" : MORE.find(m => m[0] === id)[1];
-  const go = id => () => { view = id; charOpen = ""; npcOpen = ""; if (/^#(char|npc)=/.test(location.hash)) history.replaceState(null, "", location.pathname + location.search); if (id === "reorder") openReorder(); else plan = null; render(); window.scrollTo(0, 0); };
+  const go = id => () => { view = id; charOpen = ""; npcOpen = ""; if (/^#(char|npc)=|^#battles$/.test(location.hash)) history.replaceState(null, "", location.pathname + location.search); if (id === "reorder") openReorder(); else plan = null; render(); window.scrollTo(0, 0); };
   const inMore = MORE.some(m => m[0] === view);
   const more = h("details", {}, h("summary", {"aria-pressed": String(inMore)}, inMore ? label(view).toUpperCase() + " ▾" : "MORE ▾"),
     h("div", {class: "menu"}, MORE.filter(([id]) => (id !== "reorder" && id !== "lost" && id !== "sprites") || DEX.web.url).map(([id]) => h("button", {type: "button", onclick: go(id)}, label(id)))));
   document.getElementById("nav").replaceChildren(
-    ...MAIN_TABS.filter(([id]) => (id !== "sprites" && id !== "chars") || DEX.web.url).map(([id, text, c]) => h("button", {type: "button", "data-c": c, "aria-pressed": String(view === id), onclick: go(id)}, text)), ...(DEX_OPEN ? [more] : []));
+    ...MAIN_TABS.filter(([id]) => (id !== "sprites" && id !== "chars") || DEX.web.url).map(([id, text, c]) => h("button", {type: "button", "data-c": c, "aria-pressed": String(view === id || (id === "chars" && view === "battles")), onclick: go(id)}, text)), ...(DEX_OPEN ? [more] : []));
   document.getElementById("tools").style.display = ["species", "move", "ability", "lost"].includes(view) ? "" : "none";
   for (const id of ["type", "stage", "designer", "lacks", "sort"]) document.getElementById(id).style.display = view === "species" ? "" : "none";
   const lay = document.getElementById("layout");
@@ -12076,6 +12090,7 @@ if (DEX_OPEN && takeSharedTeam()) view = "teams";
 if (DEX_OPEN && location.hash === "#swipe" && DEX.web.url) view = "swipe";
 const charFromHash = () => { const m = location.hash.match(/^#char=([a-z0-9-]+)$/); return m && (DEX.characters || []).some(c => c.id === m[1]) ? m[1] : ""; };
 if (charFromHash() && (CLAIMS_OPEN || CHARS_PREVIEW)) { view = "chars"; charOpen = charFromHash(); }
+if (location.hash === "#battles" && (CLAIMS_OPEN || CHARS_PREVIEW)) view = "battles";
 const npcFromHash = () => { const m = location.hash.match(/^#npc=(npc-[a-z0-9-]+)$/); return m ? m[1] : ""; };
 if (npcFromHash() && (CLAIMS_OPEN || CHARS_PREVIEW)) { view = "chars"; npcOpen = npcFromHash(); }
 window.addEventListener("popstate", () => {      // the browser's back button: from a trainer's page back to the list, and forward again
