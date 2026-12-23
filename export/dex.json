@@ -2147,12 +2147,12 @@
             "move": "Scary Face"
           },
           {
-            "level": 35,
-            "move": "Fire Spin"
+            "level": 34,
+            "move": "Flamethrower"
           },
           {
-            "level": 41,
-            "move": "Flamethrower"
+            "level": 35,
+            "move": "Fire Spin"
           },
           {
             "level": 44,
@@ -5629,7 +5629,7 @@
       ],
       "egg_cycles": 20,
       "held_items": {
-        "common": null,
+        "common": "Moomoo Milk",
         "rare": null
       },
       "evolutions": [
@@ -5893,7 +5893,7 @@
       ],
       "egg_cycles": 20,
       "held_items": {
-        "common": null,
+        "common": "Moomoo Milk",
         "rare": null
       },
       "evolutions": [],
@@ -6239,12 +6239,12 @@
             "move": "Work Up"
           },
           {
-            "level": 8,
-            "move": "Howl"
-          },
-          {
             "level": 9,
             "move": "Rock Smash"
+          },
+          {
+            "level": 10,
+            "move": "Howl"
           },
           {
             "level": 12,
@@ -7102,6 +7102,10 @@
             "move": "Aurora Beam"
           },
           {
+            "level": 15,
+            "move": "Ice Fang"
+          },
+          {
             "level": 17,
             "move": "Slash"
           },
@@ -7116,10 +7120,6 @@
           {
             "level": 19,
             "move": "Bite"
-          },
-          {
-            "level": 23,
-            "move": "Ice Fang"
           },
           {
             "level": 27,
@@ -7912,11 +7912,11 @@
           },
           {
             "level": 33,
-            "move": "Curse"
+            "move": "Drill Run"
           },
           {
             "level": 35,
-            "move": "Drill Run"
+            "move": "Curse"
           },
           {
             "level": 38,
@@ -8959,16 +8959,16 @@
             "move": "Charm"
           },
           {
-            "level": 12,
-            "move": "Safeguard"
-          },
-          {
-            "level": 15,
+            "level": 13,
             "move": "Air Cutter"
           },
           {
             "level": 18,
             "move": "Encore"
+          },
+          {
+            "level": 20,
+            "move": "Safeguard"
           },
           {
             "level": 21,
@@ -9242,6 +9242,10 @@
           {
             "level": 26,
             "move": "Encore"
+          },
+          {
+            "level": 28,
+            "move": "Sing"
           },
           {
             "level": 30,
@@ -9725,7 +9729,7 @@
       "egg_cycles": 20,
       "held_items": {
         "common": null,
-        "rare": null
+        "rare": "Light Ball"
       },
       "evolutions": [],
       "forms": [],
@@ -9778,6 +9782,10 @@
           {
             "level": 26,
             "move": "Aurora Beam"
+          },
+          {
+            "level": 30,
+            "move": "Tri Attack"
           },
           {
             "level": 32,
@@ -13233,10 +13241,6 @@
       "learnset": {
         "level_up": [
           {
-            "level": 0,
-            "move": "Mortal Spin"
-          },
-          {
             "level": 1,
             "move": "Tackle"
           },
@@ -13257,8 +13261,8 @@
             "move": "Poison Fang"
           },
           {
-            "level": 15,
-            "move": "Head Smash"
+            "level": 12,
+            "move": "Mortal Spin"
           },
           {
             "level": 16,
@@ -13299,6 +13303,10 @@
           {
             "level": 40,
             "move": "Gunk Shot"
+          },
+          {
+            "level": 45,
+            "move": "Head Smash"
           },
           {
             "level": 53,
@@ -14021,8 +14029,8 @@
       ],
       "egg_cycles": 20,
       "held_items": {
-        "common": null,
-        "rare": null
+        "common": "TinyMushroom",
+        "rare": "Big Mushroom"
       },
       "evolutions": [
         {
@@ -14263,8 +14271,8 @@
       ],
       "egg_cycles": 20,
       "held_items": {
-        "common": null,
-        "rare": null
+        "common": "TinyMushroom",
+        "rare": "Big Mushroom"
       },
       "evolutions": [],
       "forms": [],
@@ -14586,6 +14594,10 @@
           {
             "level": 16,
             "move": "Yawn"
+          },
+          {
+            "level": 20,
+            "move": "Sandstorm"
           },
           {
             "level": 24,
@@ -16144,6 +16156,10 @@
             "move": "Heavy Slam"
           },
           {
+            "level": 36,
+            "move": "Flash Cannon"
+          },
+          {
             "level": 38,
             "move": "Iron Defense"
           },
@@ -16158,10 +16174,6 @@
           {
             "level": 44,
             "move": "Energy Ball"
-          },
-          {
-            "level": 48,
-            "move": "Flash Cannon"
           },
           {
             "level": 52,
@@ -18113,6 +18125,10 @@
             "move": "Charm"
           },
           {
+            "level": 30,
+            "move": "Draining Kiss"
+          },
+          {
             "level": 40,
             "move": "Recover"
           },
@@ -18825,8 +18841,8 @@
       ],
       "egg_cycles": 20,
       "held_items": {
-        "common": null,
-        "rare": null
+        "common": "Pearl",
+        "rare": "Big Pearl"
       },
       "evolutions": [
         {
@@ -19196,6 +19212,10 @@
           {
             "level": 32,
             "move": "Muddy Water"
+          },
+          {
+            "level": 39,
+            "move": "Cosmic Shield"
           },
           {
             "level": 40,
@@ -24458,7 +24478,7 @@
       "egg_cycles": 30,
       "held_items": {
         "common": null,
-        "rare": null
+        "rare": "Dragon Fang"
       },
       "evolutions": [],
       "forms": [
@@ -25525,6 +25545,10 @@
       "forms": [],
       "learnset": {
         "level_up": [
+          {
+            "level": 0,
+            "move": "Spark"
+          },
           {
             "level": 1,
             "move": "Shell Smash"
@@ -27739,6 +27763,14 @@
             "move": "Focus Energy"
           },
           {
+            "level": 15,
+            "move": "Power-Up Punch"
+          },
+          {
+            "level": 18,
+            "move": "Bulldoze"
+          },
+          {
             "level": 20,
             "move": "Scary Face"
           },
@@ -28616,7 +28648,7 @@
           },
           {
             "level": 40,
-            "move": "Earth Power"
+            "move": "High Horsepower"
           },
           {
             "level": 43,
@@ -29507,16 +29539,16 @@
             "move": "Hammer Arm"
           },
           {
+            "level": 62,
+            "move": "Pain Split"
+          },
+          {
             "level": 66,
             "move": "Double-Edge"
           },
           {
             "level": 70,
             "move": "Knock Off"
-          },
-          {
-            "level": 79,
-            "move": "Pain Split"
           }
         ],
         "tm_hm": [
@@ -29963,6 +29995,10 @@
       ],
       "learnset": {
         "level_up": [
+          {
+            "level": 0,
+            "move": "Phantom Force"
+          },
           {
             "level": 1,
             "move": "Growl"
@@ -31383,7 +31419,7 @@
       "egg_cycles": 20,
       "held_items": {
         "common": null,
-        "rare": null
+        "rare": "Metal Coat"
       },
       "evolutions": [
         {
@@ -31621,7 +31657,7 @@
       "egg_cycles": 20,
       "held_items": {
         "common": null,
-        "rare": null
+        "rare": "Metal Coat"
       },
       "evolutions": [],
       "forms": [],
@@ -31984,6 +32020,10 @@
           {
             "level": 36,
             "move": "Leaf Blade"
+          },
+          {
+            "level": 38,
+            "move": "Energy Ball"
           },
           {
             "level": 42,
@@ -32478,6 +32518,10 @@
           {
             "level": 12,
             "move": "Fury Swipes"
+          },
+          {
+            "level": 14,
+            "move": "Bite"
           },
           {
             "level": 16,
@@ -33028,6 +33072,10 @@
           {
             "level": 32,
             "move": "Grassy Glide"
+          },
+          {
+            "level": 34,
+            "move": "Sun kissed technique"
           },
           {
             "level": 38,
@@ -33819,6 +33867,10 @@
             "move": "Scary Face"
           },
           {
+            "level": 26,
+            "move": "Flame Wheel"
+          },
+          {
             "level": 30,
             "move": "Dragon Claw"
           },
@@ -33861,10 +33913,6 @@
           {
             "level": 62,
             "move": "Flare Blitz"
-          },
-          {
-            "level": 69,
-            "move": "Flame Wheel"
           }
         ],
         "tm_hm": [
@@ -37700,6 +37748,10 @@
       "learnset": {
         "level_up": [
           {
+            "level": 0,
+            "move": "Dragon Claw"
+          },
+          {
             "level": 1,
             "move": "Aqua Jet"
           },
@@ -37973,6 +38025,10 @@
             "move": "Growth"
           },
           {
+            "level": 10,
+            "move": "Confusion"
+          },
+          {
             "level": 12,
             "move": "Mega Drain"
           },
@@ -37983,6 +38039,10 @@
           {
             "level": 16,
             "move": "Razor Leaf"
+          },
+          {
+            "level": 21,
+            "move": "Psybeam"
           },
           {
             "level": 24,
@@ -37999,6 +38059,10 @@
           {
             "level": 40,
             "move": "Leaf Blade"
+          },
+          {
+            "level": 42,
+            "move": "Psychic"
           },
           {
             "level": 43,
@@ -38233,6 +38297,10 @@
             "move": "Growl"
           },
           {
+            "level": 1,
+            "move": "Confusion"
+          },
+          {
             "level": 15,
             "move": "Leech Seed"
           },
@@ -38243,6 +38311,10 @@
           {
             "level": 20,
             "move": "Worry Seed"
+          },
+          {
+            "level": 21,
+            "move": "Psybeam"
           },
           {
             "level": 24,
@@ -38271,6 +38343,10 @@
           {
             "level": 45,
             "move": "Giga Drain"
+          },
+          {
+            "level": 46,
+            "move": "Psychic"
           },
           {
             "level": 47,
@@ -40405,7 +40481,7 @@
       "egg_cycles": 20,
       "held_items": {
         "common": null,
-        "rare": null
+        "rare": "Metal Coat"
       },
       "evolutions": [
         {
@@ -40648,7 +40724,7 @@
       "egg_cycles": 20,
       "held_items": {
         "common": null,
-        "rare": null
+        "rare": "Metal Coat"
       },
       "evolutions": [],
       "forms": [],
@@ -42228,7 +42304,7 @@
       "egg_cycles": 20,
       "held_items": {
         "common": null,
-        "rare": null
+        "rare": "Dragon Fang"
       },
       "evolutions": [
         {
@@ -42251,6 +42327,10 @@
           {
             "level": 3,
             "move": "Protect"
+          },
+          {
+            "level": 9,
+            "move": "Metal Claw"
           },
           {
             "level": 12,
@@ -42948,11 +43028,11 @@
             "move": "Tail Whip"
           },
           {
-            "level": 6,
+            "level": 1,
             "move": "Tackle"
           },
           {
-            "level": 7,
+            "level": 5,
             "move": "Ember"
           },
           {
@@ -44183,12 +44263,12 @@
             "move": "String Shot"
           },
           {
-            "level": 9,
-            "move": "Struggle Bug"
+            "level": 1,
+            "move": "Tackle"
           },
           {
-            "level": 10,
-            "move": "Tackle"
+            "level": 9,
+            "move": "Struggle Bug"
           },
           {
             "level": 11,
@@ -45678,10 +45758,6 @@
             "move": "Slash"
           },
           {
-            "level": 39,
-            "move": "Nasty Plot"
-          },
-          {
             "level": 40,
             "move": "Body Slam"
           },
@@ -46158,6 +46234,10 @@
             "move": "String Shot"
           },
           {
+            "level": 12,
+            "move": "Round"
+          },
+          {
             "level": 13,
             "move": "Thunder Wave"
           },
@@ -46212,10 +46292,6 @@
           {
             "level": 56,
             "move": "Overdrive"
-          },
-          {
-            "level": 60,
-            "move": "High Jump Kick"
           },
           {
             "level": 67,
@@ -47081,7 +47157,7 @@
         "speed": 2
       },
       "catch_rate": 45,
-      "base_exp": 261,
+      "base_exp": 160,
       "growth_rate": "slow",
       "base_friendship": 70,
       "gender": 50,
@@ -47404,6 +47480,10 @@
             "move": "Water Gun"
           },
           {
+            "level": 5,
+            "move": "Powder Snow"
+          },
+          {
             "level": 8,
             "move": "Supersonic"
           },
@@ -47414,6 +47494,10 @@
           {
             "level": 13,
             "move": "Rest"
+          },
+          {
+            "level": 16,
+            "move": "Icy Wind"
           },
           {
             "level": 19,
@@ -50679,6 +50763,10 @@
             "move": "Shadow Claw"
           },
           {
+            "level": 28,
+            "move": "Giga Drain"
+          },
+          {
             "level": 30,
             "move": "Horn Leech"
           },
@@ -50699,12 +50787,20 @@
             "move": "Ingrain"
           },
           {
+            "level": 43,
+            "move": "Shadow Ball"
+          },
+          {
             "level": 45,
             "move": "Phantom Force"
           },
           {
             "level": 48,
             "move": "Spiky Shield"
+          },
+          {
+            "level": 50,
+            "move": "Energy Ball"
           },
           {
             "level": 52,
@@ -53543,16 +53639,24 @@
       "learnset": {
         "level_up": [
           {
-            "level": 0,
-            "move": "Rock Polish"
+            "level": 1,
+            "move": "Tackle"
           },
           {
-            "level": 0,
+            "level": 1,
             "move": "Scratch"
           },
           {
-            "level": 0,
+            "level": 1,
             "move": "Ember"
+          },
+          {
+            "level": 1,
+            "move": "Smokescreen"
+          },
+          {
+            "level": 5,
+            "move": "Rock Polish"
           },
           {
             "level": 8,
@@ -53569,14 +53673,6 @@
           {
             "level": 10,
             "move": "Rock Throw"
-          },
-          {
-            "level": 10,
-            "move": "Tackle"
-          },
-          {
-            "level": 10,
-            "move": "Smokescreen"
           },
           {
             "level": 11,
@@ -53875,6 +53971,10 @@
           {
             "level": 37,
             "move": "Take Down"
+          },
+          {
+            "level": 40,
+            "move": "Power Gem"
           },
           {
             "level": 56,
@@ -54656,6 +54756,10 @@
             "move": "Discharge"
           },
           {
+            "level": 48,
+            "move": "Sproutage"
+          },
+          {
             "level": 50,
             "move": "Magnet Rise"
           },
@@ -55145,6 +55249,10 @@
           {
             "level": 70,
             "move": "Close Combat"
+          },
+          {
+            "level": 88,
+            "move": "Inverted Bite of Heaven"
           }
         ],
         "tm_hm": [
@@ -56467,6 +56575,10 @@
           {
             "level": 65,
             "move": "Swords Dance"
+          },
+          {
+            "level": 88,
+            "move": "Spin Out"
           }
         ],
         "tm_hm": [
@@ -56683,6 +56795,10 @@
           {
             "level": 67,
             "move": "Hurricane"
+          },
+          {
+            "level": 88,
+            "move": "stardust drive"
           }
         ],
         "tm_hm": [
@@ -56915,6 +57031,14 @@
           {
             "level": 78,
             "move": "Overheat"
+          },
+          {
+            "level": 86,
+            "move": "Hades Gate"
+          },
+          {
+            "level": 88,
+            "move": "Hades Drive"
           }
         ],
         "tm_hm": [
@@ -58111,6 +58235,14 @@
           {
             "level": 20,
             "move": "Sucker Punch"
+          },
+          {
+            "level": 25,
+            "move": "Teleport"
+          },
+          {
+            "level": 30,
+            "move": "Zen Headbutt"
           },
           {
             "level": 35,
@@ -60167,6 +60299,10 @@
             "move": "Recover"
           },
           {
+            "level": 50,
+            "move": "Sacred Sword"
+          },
+          {
             "level": 54,
             "move": "Sky Attack"
           },
@@ -60185,6 +60321,10 @@
           {
             "level": 75,
             "move": "Poison Jab"
+          },
+          {
+            "level": 88,
+            "move": "Equinor"
           }
         ],
         "tm_hm": [
@@ -60441,6 +60581,14 @@
           {
             "level": 85,
             "move": "Hex"
+          },
+          {
+            "level": 86,
+            "move": "Gravirel’s Curse"
+          },
+          {
+            "level": 88,
+            "move": "Soul Slash"
           }
         ],
         "tm_hm": [
@@ -60730,6 +60878,10 @@
           {
             "level": 70,
             "move": "Fishious Rend"
+          },
+          {
+            "level": 90,
+            "move": "Hiv og Hoi"
           }
         ],
         "tm_hm": [
@@ -61721,7 +61873,7 @@
       "ev_yield": {
         "attack": 3
       },
-      "catch_rate": 45,
+      "catch_rate": 3,
       "base_exp": 182,
       "growth_rate": "medium_fast",
       "base_friendship": 70,

@@ -2425,19 +2425,19 @@ TEST("Sigma dex: Phantail has the data from its species file")
     EXPECT_EQ(info->types[0], TYPE_GHOST);
     EXPECT_EQ(info->types[1], TYPE_FLYING);
     EXPECT_EQ(info->abilities[0], ABILITY_DISGUISE);
-    EXPECT_EQ(info->levelUpLearnset[0].move, MOVE_GROWL);
+    EXPECT_EQ(info->levelUpLearnset[0].move, MOVE_PHANTOM_FORCE);
     EXPECT_EQ(GetSpeciesName(SPECIES_PHANTAIL)[0], CHAR_P);
 }
 
 SINGLE_BATTLE_TEST("Sigma dex: Phantail can use its first move in battle")
 {
     GIVEN {
-        PLAYER(SPECIES_PHANTAIL) { Moves(MOVE_GROWL); }
+        PLAYER(SPECIES_PHANTAIL) { Moves(MOVE_PHANTOM_FORCE); }
         OPPONENT(SPECIES_WOBBUFFET);
     } WHEN {
-        TURN { MOVE(player, MOVE_GROWL); }
+        TURN { MOVE(player, MOVE_PHANTOM_FORCE); }
     } SCENE {
-        ANIMATION(ANIM_TYPE_MOVE, MOVE_GROWL, player);
+        ANIMATION(ANIM_TYPE_MOVE, MOVE_PHANTOM_FORCE, player);
     }
 }
 
@@ -3153,19 +3153,19 @@ TEST("Sigma dex: Wreckdrake has the data from its species file")
     EXPECT_EQ(info->types[0], TYPE_WATER);
     EXPECT_EQ(info->types[1], TYPE_DRAGON);
     EXPECT_EQ(info->abilities[0], ABILITY_LIGHTNING_ROD);
-    EXPECT_EQ(info->levelUpLearnset[0].move, MOVE_AQUA_JET);
+    EXPECT_EQ(info->levelUpLearnset[0].move, MOVE_DRAGON_CLAW);
     EXPECT_EQ(GetSpeciesName(SPECIES_WRECKDRAKE)[0], CHAR_W);
 }
 
 SINGLE_BATTLE_TEST("Sigma dex: Wreckdrake can use its first move in battle")
 {
     GIVEN {
-        PLAYER(SPECIES_WRECKDRAKE) { Moves(MOVE_AQUA_JET); }
+        PLAYER(SPECIES_WRECKDRAKE) { Moves(MOVE_DRAGON_CLAW); }
         OPPONENT(SPECIES_WOBBUFFET);
     } WHEN {
-        TURN { MOVE(player, MOVE_AQUA_JET); }
+        TURN { MOVE(player, MOVE_DRAGON_CLAW); }
     } SCENE {
-        ANIMATION(ANIM_TYPE_MOVE, MOVE_AQUA_JET, player);
+        ANIMATION(ANIM_TYPE_MOVE, MOVE_DRAGON_CLAW, player);
     }
 }
 
@@ -4441,19 +4441,19 @@ TEST("Sigma dex: Santrock has the data from its species file")
     EXPECT_EQ(info->types[0], TYPE_FIRE);
     EXPECT_EQ(info->types[1], TYPE_ROCK);
     EXPECT_EQ(info->abilities[0], ABILITY_FIRE_MANE);
-    EXPECT_EQ(info->levelUpLearnset[0].move, MOVE_ROCK_POLISH);
+    EXPECT_EQ(info->levelUpLearnset[0].move, MOVE_TACKLE);
     EXPECT_EQ(GetSpeciesName(SPECIES_SANTROCK)[0], CHAR_S);
 }
 
 SINGLE_BATTLE_TEST("Sigma dex: Santrock can use its first move in battle")
 {
     GIVEN {
-        PLAYER(SPECIES_SANTROCK) { Moves(MOVE_ROCK_POLISH); }
+        PLAYER(SPECIES_SANTROCK) { Moves(MOVE_TACKLE); }
         OPPONENT(SPECIES_WOBBUFFET);
     } WHEN {
-        TURN { MOVE(player, MOVE_ROCK_POLISH); }
+        TURN { MOVE(player, MOVE_TACKLE); }
     } SCENE {
-        ANIMATION(ANIM_TYPE_MOVE, MOVE_ROCK_POLISH, player);
+        ANIMATION(ANIM_TYPE_MOVE, MOVE_TACKLE, player);
     }
 }
 
