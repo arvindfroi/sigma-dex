@@ -589,3 +589,16 @@ moves:
   effect: The user launches a blackened skull that explodes on impact and rots the targets from within.
     It deals damage and always poisons the target when it hits.
   designer: Emil
+- id: herald-of-the-apocalypse
+  name: Herald of the Apocalypse
+  type: Dark
+  category: status
+  accuracy: 100
+  pp: 10
+  target: one opponent
+  effect: Hands the user's own stat changes over to the target, always as drops. +3 Attack on the user becomes
+    -3 Attack on the target, and -3 becomes -3 too. The user's own stat changes are gone afterwards. Fails
+    if the user has none.
+  notes: 'Arvind 24 Dec 2026: "overfører sine statchanges til motstander (1) men det blir alltid negativt".
+    Type Dark, 100 accuracy and 10 PP are Claude''s choice.'
+  designer: Arvind

@@ -7373,7 +7373,7 @@ function btBody(b, role, redrawRow) {
   const editing = manualWork.get(id) || (saved && BT.slot.has(b.id));
   if (!editing) {
     const t = saved;
-    body.append(...[battleSets(btMons(b)), t ? h("div", {class: "bline sub"}, editWords(teamEdit(t) || {by: person(t.by), at: t.when}) + ". The next build of the game takes it in.") : null,
+    body.append(...[b.cx ? battleContext([b]) : null, battleSets(btMons(b)), t ? h("div", {class: "bline sub"}, editWords(teamEdit(t) || {by: person(t.by), at: t.when}) + ". The next build of the game takes it in.") : null,
       h("div", {class: "bline"}, h("button", {type: "button", class: "small primary", onclick: () => {
         if (!manualWork.has(id)) manualWork.set(id, {name: (b.c + " " + b.n).trim().slice(0, 40) || "Battle " + b.id, shared: {id, by: teamEditor(), battle: "battle " + b.id},
           mons: (t ? sharedMons(t) : btGame(b).map(m => ({species: m.species, level: m.level, ability: m.ability, item: m.item, nature: m.nature || "Hardy", shiny: m.shiny, moves: m.moves.concat(["", "", "", ""]).slice(0, 4),

@@ -57,14 +57,7 @@ evolutions: []
 #     note:              # anything else worth knowing
 
 # --- Forms: other forms of this Pokemon (only what differs from the normal form) ---
-forms:
-  - name: Ghurtoise
-    changes: battle
-    types: [Ghost, Poison]
-    abilities: {secondary: Anger Shell, hidden: Sand Rush}
-    base_stats: {hp: 67, attack: 95, defense: 136, sp_attack: 45, sp_defense: 95, speed: 42}
-    look: The Ghost Turtle Pokemon It wanders through old swamps on its strong legs. A poisonous purple mist seeps from its shell and makes plants wither where it walks.
-    sid: ghurtle-form-ghurtoise
+forms: []
 
 # --- Moves ---
 learnset:
