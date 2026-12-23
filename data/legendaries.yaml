@@ -3,8 +3,8 @@
 # A Pokemon that is not listed here is judged from its stats and its design text ("legendary" in the concept).
 # Earlier stages of a legendary (like Cosmog) count as part of a legendary line.
 
-legendary: [bergflabbser, maagamad, sabertann, gravriel, rockedeer, moosus, felk, tusksir, ledrake, pegalaxy, thooji, goatjo, sukunomon, draugaz, quiboasis, entrigon, tsunamo]   # thooji..sukunomon: Arvind 7 Dec 2026; draugaz..tsunamo: Arvind 19 Dec 2026
-mythical: [sandrema, zyzzfu]   # Celebi's role = Sandrema, Mew's role = Zyzzfu (Arvind 20 Dec 2026)
+legendary: [bergflabbser, maagamad, sabertann, gravriel, rockedeer, moosus, felk, ledrake, pegalaxy, thooji, goatjo, sukunomon, draugaz, quiboasis, entrigon, tsunamo]   # thooji..sukunomon: Arvind 7 Dec 2026; draugaz..tsunamo: Arvind 19 Dec 2026
+mythical: [sandrema, zyzzfu, tusksir]   # Celebi's role = Sandrema, Mew's role = Zyzzfu (Arvind 20 Dec 2026); Jirachi's role = Wondertusk (Arvind 23 Dec 2026, was Verrith)
 
 # Groups that belong together (they get matching numbers).
 trios:
@@ -18,4 +18,4 @@ trios:
 undecided: [santrock, cindreon, custodix]   # the Custodix line
 
 # Ordinary on purpose, whatever their stats or design text say (the tools follow this list first).
-ordinary: [tenebravis, voraxia]   # were the Darkrai/Cresselia roles; normal single-stage mons since Arvind 19 Dec 2026
+ordinary: [tenebravis, voraxia, verrith]   # were the Darkrai/Cresselia roles; normal single-stage mons since Arvind 19 Dec 2026; verrith: Arvind 23 Dec 2026
