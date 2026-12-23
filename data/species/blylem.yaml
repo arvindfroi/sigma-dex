@@ -97,6 +97,7 @@ learnset:
     - {level: 46, move: Sludge Bomb}
     - {level: 54, move: Stone Edge}
     - {level: 55, move: Sludge Wave}
+    - {level: 58, move: Dust Devil}
     - {level: 60, move: Meteor Beam}
     - {level: 63, move: Belch}
   # e.g. [Cut, Solar Beam] - only the game's TMs and HMs

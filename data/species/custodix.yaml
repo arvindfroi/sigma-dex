@@ -96,6 +96,7 @@ learnset:
     - {level: 39, move: Morning Sun}
     - {level: 48, move: Lava Plume}
     - {level: 55, move: Rock Blast}
+    - {level: 58, move: Dust Devil}
     - {level: 60, move: Heat Wave}
     - {level: 61, move: Iron Defense}
     - {level: 62, move: Double-Edge}
