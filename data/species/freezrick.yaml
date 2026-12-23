@@ -84,7 +84,7 @@ learnset:
     - {level: 19, move: Bite}
     - {level: 21, move: Snowscape}
     - {level: 23, move: Flail}
-    - {level: 25, move: Poison Gas}
+    - {level: 25, move: Icicle Spear}
     - {level: 28, move: Smokescreen}
     - {level: 30, move: Take Down}
     - {level: 32, move: Avalanche}

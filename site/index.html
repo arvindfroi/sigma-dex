@@ -6380,7 +6380,7 @@ function storyMoveFrom(target, move) {
 function storyTeam(c, story, i, cond) {
   const b = (c.teams || [])[i];
   if (!b || !story || !(story.lines || []).length) return [];
-  const levels = String(b.original || "").split(",").map(x => Number((x.trim().match(/(\d+)$/) || [])[1])).filter(Boolean).sort((x, y) => y - x);
+  const levels = String(b.original || "").split(",").map(x => Number((x.trim().match(/(\d+)(?=\s*\(|$)/) || [])[1])).filter(Boolean).sort((x, y) => y - x);
   const n = Math.min(b.size || levels.length || 1, story.lines.length);
   return story.lines.slice(0, n).map((e, k) => {
     const target = slotLine(e, cond), set = slotSet(e, cond) || {}, chain = storyChain(target);

@@ -88,6 +88,9 @@ learnset:
     - {level: 37, move: Foul Play}
     - {level: 42, move: Sacred Sword}
     - {level: 49, move: Sucker Punch}
+    - {level: 55, move: Swords Dance}
+    - {level: 60, move: Knock Off}
+    - {level: 65, move: Psycho Cut}
   # e.g. [Cut, Solar Beam] - only the game's TMs and HMs
   tm_hm: [Calm Mind, Toxic, Hidden Power, Sunny Day, Taunt, Hyper Beam, Light Screen,
           Protect, Rain Dance, Safeguard, Frustration, Return, Psychic, Shadow Ball,
