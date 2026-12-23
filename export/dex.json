@@ -2420,6 +2420,10 @@
             "move": "Incinerate"
           },
           {
+            "level": 20,
+            "move": "Fire Spin"
+          },
+          {
             "level": 23,
             "move": "Slash"
           },
@@ -2458,10 +2462,6 @@
           {
             "level": 43,
             "move": "Acrobatics"
-          },
-          {
-            "level": 46,
-            "move": "Fire Spin"
           },
           {
             "level": 50,
@@ -34386,6 +34386,10 @@
             "move": "Bug Bite"
           },
           {
+            "level": 30,
+            "move": "Poison Fang"
+          },
+          {
             "level": 31,
             "move": "Scary Face"
           },
@@ -34428,10 +34432,6 @@
           {
             "level": 62,
             "move": "Roost"
-          },
-          {
-            "level": 63,
-            "move": "Poison Fang"
           }
         ],
         "tm_hm": [
@@ -53691,6 +53691,10 @@
             "move": "Protect"
           },
           {
+            "level": 20,
+            "move": "Fire Spin"
+          },
+          {
             "level": 23,
             "move": "Rock Slide"
           },
@@ -53725,10 +53729,6 @@
           {
             "level": 54,
             "move": "Double-Edge"
-          },
-          {
-            "level": 58,
-            "move": "Fire Spin"
           }
         ],
         "tm_hm": [
@@ -53953,6 +53953,10 @@
             "move": "Smack Down"
           },
           {
+            "level": 20,
+            "move": "Fire Spin"
+          },
+          {
             "level": 30,
             "move": "Stone Edge"
           },
@@ -53983,10 +53987,6 @@
           {
             "level": 57,
             "move": "Double-Edge"
-          },
-          {
-            "level": 61,
-            "move": "Fire Spin"
           },
           {
             "level": 65,
@@ -58229,6 +58229,10 @@
             "move": "Disable"
           },
           {
+            "level": 16,
+            "move": "Bite"
+          },
+          {
             "level": 20,
             "move": "Assurance"
           },
@@ -58279,10 +58283,6 @@
           {
             "level": 70,
             "move": "Jaw Lock"
-          },
-          {
-            "level": 80,
-            "move": "Bite"
           },
           {
             "level": 85,
@@ -62996,6 +62996,10 @@
             "move": "Bug Bite"
           },
           {
+            "level": 8,
+            "move": "Fury Cutter"
+          },
+          {
             "level": 12,
             "move": "Ancient Power"
           },
@@ -63018,6 +63022,10 @@
           {
             "level": 30,
             "move": "Lunge"
+          },
+          {
+            "level": 32,
+            "move": "Magnet Bomb"
           },
           {
             "level": 35,
@@ -63062,14 +63070,6 @@
           {
             "level": 84,
             "move": "Overheat"
-          },
-          {
-            "level": 87,
-            "move": "Fury Cutter"
-          },
-          {
-            "level": 92,
-            "move": "Magnet Bomb"
           }
         ],
         "tm_hm": [
