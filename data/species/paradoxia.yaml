@@ -1,5 +1,5 @@
 # Sigma Dex species file. What every field means: docs/DEX_DATA.md#field-guide
-dex: 149
+dex: 129
 name: Paradoxia
 
 credits:
@@ -21,7 +21,7 @@ body_color: purple       # red blue yellow green black brown purple gray white p
 # --- Battle data ---
 abilities:
   primary: Imposter
-  secondary:             # optional
+  secondary: Pressure # optional
   hidden:                # optional
 
 base_stats:              # each 1-255

@@ -191,20 +191,15 @@ moves:
 - id: hades-drive
   name: Hades Drive
   type: Fire
-  category: special
-  power: 35
+  category: physical
+  power: 30
   accuracy: 100
   pp: 10
-  target: all opponents
-  effect: 'Hades Drive inflicts damage on the first turn then traps all opponents, causing them to lose
-    1⁄8 of their maximum HP after each turn, for 4-5 turns.
-
-
-    If the user holds a Grip Claw, the after-effects last for 7 turns. If a Binding Band is held, the
-    damage is 1⁄6 of the target''s maximum HP.
-
-
-    Also gets boosted by spinner'
+  target: one opponent
+  contact: true
+  effect: 'The three heads spin and strike one after the other: it hits three times in one turn. It is a spinning move, so Spinner boosts it.'
+  similar_to: Surging Strikes
+  designer: Arvind
 - id: hades-gate
   name: Hades Gate
   type: Fire

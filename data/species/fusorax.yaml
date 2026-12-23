@@ -1,5 +1,5 @@
 # Sigma Dex species file. What every field means: docs/DEX_DATA.md#field-guide
-dex: 198
+dex: 112
 name: Fusorax
 
 credits:
@@ -75,8 +75,10 @@ learnset:
     - {level: 15, move: Flame Charge}
     - {level: 17, move: Agility}
     - {level: 19, move: Flame Wheel}
+    - {level: 20, move: Dragon Breath}
     - {level: 36, move: Take Down}
     - {level: 38, move: Lava Plume}
+    - {level: 42, move: Dragon Claw}
     - {level: 44, move: Fire Lash}
     - {level: 48, move: Inferno}
     - {level: 54, move: Flare Blitz}

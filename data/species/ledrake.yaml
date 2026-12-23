@@ -1,5 +1,5 @@
 # Sigma Dex species file. What every field means: docs/DEX_DATA.md#field-guide
-dex: 230
+dex: 213
 name: Ledrake
 
 credits:
@@ -76,7 +76,9 @@ learnset:
     - {level: 7, move: Ember}
     - {level: 13, move: Bite}
     - {level: 18, move: Dragon Breath}
+    - {level: 22, move: Twister}
     - {level: 30, move: Scary Face}
+    - {level: 34, move: Fire Spin}
     - {level: 36, move: Dragon Dance}
     - {level: 37, move: Dragon Claw}
     - {level: 40, move: Crunch}

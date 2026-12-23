@@ -1,5 +1,5 @@
 # Sigma Dex species file. What every field means: docs/DEX_DATA.md#field-guide
-dex: 126
+dex: 176
 name: Dreadipede
 
 credits:
@@ -51,7 +51,7 @@ held_items:              # items wild ones can hold (optional)
 evolutions:
   - into: dreadfang
     method: level
-    level: 59
+    level: 40
 
 # --- Forms: other forms of this Pokemon (only what differs from the normal form) ---
 forms: []

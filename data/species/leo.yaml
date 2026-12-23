@@ -1,5 +1,5 @@
 # Sigma Dex species file. What every field means: docs/DEX_DATA.md#field-guide
-dex: 178
+dex: 119
 name: Leo
 
 credits:
@@ -33,7 +33,7 @@ base_stats:              # each 1-255
   speed: 70
 
 ev_yield: {speed: 1}     # EVs given when defeated, 1-3 points total, e.g. {speed: 1}
-catch_rate: 200          # 3 (legendary) to 255 (very easy)
+catch_rate: 190          # 3 (legendary) to 255 (very easy)
 base_exp: 56             # exp yield when defeated, e.g. 64
 growth_rate: medium_slow # erratic fast medium_fast medium_slow slow fluctuating
 base_friendship: 70      # 70 is the standard value

@@ -1,5 +1,5 @@
 # Sigma Dex species file. What every field means: docs/DEX_DATA.md#field-guide
-dex: 95
+dex: 66
 name: McSkiirtle
 
 credits:
@@ -70,9 +70,6 @@ learnset:
   # e.g. [{level: 1, move: Tackle}, {level: 7, move: Vine Whip}]; level 0 = learned when evolving into this Pokemon
   level_up:
     - {level: 0, move: Spark}
-    - {level: 1, move: Shell Smash}
-    - {level: 1, move: Flare Blitz}
-    - {level: 1, move: Volt Tackle}
     - {level: 1, move: Ember}
     - {level: 1, move: Leer}
     - {level: 1, move: Tackle}
@@ -90,8 +87,11 @@ learnset:
     - {level: 26, move: Spark}
     - {level: 28, move: Flame Charge}
     - {level: 32, move: Body Slam}
+    - {level: 34, move: Shell Smash}
     - {level: 36, move: Iron Defense}
     - {level: 36, move: Shift Gear}
+    - {level: 38, move: Flare Blitz}
+    - {level: 40, move: Volt Tackle}
     - {level: 42, move: Heat Crash}
     - {level: 44, move: Curse}
     - {level: 44, move: Take Down}
@@ -100,8 +100,6 @@ learnset:
     - {level: 52, move: Amnesia}
     - {level: 55, move: Double-Edge}
     - {level: 57, move: Wild Charge}
-    - {level: 60, move: Flare Blitz}
-    - {level: 67, move: Volt Tackle}
   # e.g. [Cut, Solar Beam] - only the game's TMs and HMs
   tm_hm: [Toxic, Hidden Power, Sunny Day, Hyper Beam, Protect, Rain Dance, Frustration,
           Iron Tail, Thunderbolt, Thunder, Earthquake, Return, Dig, Double Team,

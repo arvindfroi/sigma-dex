@@ -1,5 +1,5 @@
 # Sigma Dex species file. What every field means: docs/DEX_DATA.md#field-guide
-dex: 171
+dex: 156
 name: Eivi
 
 credits:
@@ -77,6 +77,7 @@ learnset:
     - {level: 28, move: Double Hit}
     - {level: 29, move: Agility}
     - {level: 36, move: Slash}
+    - {level: 39, move: Nasty Plot}
     - {level: 40, move: Body Slam}
     - {level: 44, move: Play Rough}
   # e.g. [Cut, Solar Beam] - only the game's TMs and HMs
@@ -98,7 +99,7 @@ design:
   concept: "Eiv, den lille pokemonen kjent for å aldri lage problemer for andre."
   name_origin:
   notes:
-  wishes: Mid stats. Can ONLY learn physical moves
+  wishes: Mid stats, mixed attacker (Arvind and Eiv, 24.12.2026)
   claude_fill: true      # true = Claude may fill in what is missing
   # fields Claude filled in (people can change them)
   filled_by_claude: [category, description, look, body color, footprint, height, weight,

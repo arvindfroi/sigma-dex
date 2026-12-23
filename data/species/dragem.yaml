@@ -1,5 +1,5 @@
 # Sigma Dex species file. What every field means: docs/DEX_DATA.md#field-guide
-dex: 91
+dex: 138
 name: Dragem
 
 credits:
@@ -60,7 +60,7 @@ evolutions: []
 forms:
   - name: Jade
     changes: battle
-    how: Late into the game you get a key item that when used on dragem turns it into the jade form from the jaded form.
+    how: The female is always in the Jade form; the male is the ordinary, jaded one.
     abilities: {primary: Levitate, hidden: Multiscale}
     base_stats: {hp: 90, attack: 122, defense: 75, sp_attack: 50, sp_defense: 70, speed: 108}
     look: it has huge wings and a nice clean body that glitters.

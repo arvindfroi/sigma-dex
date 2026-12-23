@@ -1,5 +1,5 @@
 # Sigma Dex species file. What every field means: docs/DEX_DATA.md#field-guide
-dex: 174
+dex: 152
 name: Cicadj
 
 credits:
@@ -66,6 +66,7 @@ forms: []
 learnset:
   # e.g. [{level: 1, move: Tackle}, {level: 7, move: Vine Whip}]; level 0 = learned when evolving into this Pokemon
   level_up:
+    - {level: 0, move: Round}
     - {level: 1, move: Absorb}
     - {level: 1, move: Charge}
     - {level: 1, move: Fury Cutter}
