@@ -77,12 +77,14 @@ learnset:
     - {level: 1, move: Sunny Day}
     - {level: 6, move: Mist}
     - {level: 8, move: Bug Bite}
+    - {level: 8, move: Fury Cutter}
     - {level: 12, move: Ancient Power}
     - {level: 18, move: Incinerate}
     - {level: 18, move: Stomp}
     - {level: 24, move: Lava Plume}
     - {level: 27, move: X-Scissor}
     - {level: 30, move: Lunge}
+    - {level: 32, move: Magnet Bomb}
     - {level: 35, move: Bug Buzz}
     - {level: 36, move: Iron Defense}
     - {level: 40, move: First Impression}
@@ -94,8 +96,6 @@ learnset:
     - {level: 66, move: Inferno}
     - {level: 72, move: Hyper Beam}
     - {level: 84, move: Overheat}
-    - {level: 87, move: Fury Cutter}
-    - {level: 92, move: Magnet Bomb}
   # e.g. [Cut, Solar Beam] - only the game's TMs and HMs
   tm_hm: [Toxic, Hidden Power, Sunny Day, Taunt, Hyper Beam, Light Screen, Protect,
           Rain Dance, Frustration, Solar Beam, Earthquake, Return, Dig, Double Team,

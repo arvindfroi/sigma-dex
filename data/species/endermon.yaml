@@ -75,6 +75,7 @@ learnset:
     - {level: 5, move: Taunt}
     - {level: 10, move: Snarl}
     - {level: 15, move: Disable}
+    - {level: 16, move: Bite}
     - {level: 20, move: Assurance}
     - {level: 20, move: Sucker Punch}
     - {level: 25, move: Teleport}
@@ -88,7 +89,6 @@ learnset:
     - {level: 60, move: Foul Play}
     - {level: 65, move: Dragon Rush}
     - {level: 70, move: Jaw Lock}
-    - {level: 80, move: Bite}
     - {level: 85, move: Hyper Beam}
   # e.g. [Cut, Solar Beam] - only the game's TMs and HMs
   tm_hm: [Calm Mind, Toxic, Hidden Power, Sunny Day, Taunt, Hyper Beam, Light Screen,

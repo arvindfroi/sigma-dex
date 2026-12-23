@@ -78,6 +78,7 @@ learnset:
     - {level: 10, move: Withdraw}
     - {level: 17, move: Bite}
     - {level: 24, move: Bug Bite}
+    - {level: 30, move: Poison Fang}
     - {level: 31, move: Scary Face}
     - {level: 40, move: Focus Energy}
     - {level: 40, move: X-Scissor}
@@ -89,7 +90,6 @@ learnset:
     - {level: 55, move: Slash}
     - {level: 58, move: First Impression}
     - {level: 62, move: Roost}
-    - {level: 63, move: Poison Fang}
   # e.g. [Cut, Solar Beam] - only the game's TMs and HMs
   tm_hm: [Toxic, Hidden Power, Sunny Day, Taunt, Hyper Beam, Protect, Rain Dance,
           Frustration, Earthquake, Return, Dig, Brick Break, Double Team, Aerial Ace,
