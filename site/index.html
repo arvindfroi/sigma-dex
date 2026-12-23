@@ -1129,6 +1129,9 @@ span.mergethumb { display: inline-flex; align-items: center; justify-content: ce
 .battlehead .bpick { display: flex; flex-wrap: wrap; gap: 6px; margin-left: auto; min-width: 0; max-width: 100%; }
 .battlehead .bpick select { min-width: 0; max-width: 100%; }
 .battle > .bline { margin: 6px 8px; }
+.bctx { border-left: 4px solid var(--pri); padding: 4px 8px; background: var(--panel); font-size: 13px; display: grid; gap: 3px; overflow-wrap: anywhere; }
+.bedit { font-size: 12px; color: var(--pri); }
+.editbar { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin: 6px 0; }
 .manualteam .tslots { margin-bottom: 6px; }
 .manualteam .manualnote { margin: 4px 0 8px; }
 .manualteam { container-type: inline-size; }
@@ -1136,6 +1139,13 @@ span.mergethumb { display: inline-flex; align-items: center; justify-content: ce
 @container (min-width: 620px) { .manualteam .tedit { grid-template-columns: minmax(150px, 190px) minmax(0, 1fr); } .manualteam .tedit .tright { grid-column: 1 / -1; } }
 @container (min-width: 980px) { .manualteam .tedit { grid-template-columns: minmax(150px, 190px) minmax(200px, 1fr) minmax(0, 1.3fr); } .manualteam .tedit .tright { grid-column: auto; } }
 .battle > details.bteam > summary { margin: 6px 8px; }
+.btbar { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; } .btbar input { flex: 1 1 260px; max-width: 520px; }
+.btchapter > summary { cursor: pointer; padding: 8px 10px; background: var(--panel); border: 2px solid var(--edge2); }
+.btplace { display: grid; gap: 6px; } .btplace h4 { margin: 10px 0 2px; }
+.btrow > summary { cursor: pointer; list-style: none; border-bottom: 0; } .btrow > summary::-webkit-details-marker { display: none; } .btrow[open] > summary { border-bottom: 2px solid var(--edge2); }
+.btrow .bfacts { flex: 1 1 160px; } .btminis { display: flex; flex-wrap: wrap; gap: 2px; } .btminis .mini { width: 36px; height: 36px; object-fit: contain; }
+.btag { font-size: 11px; padding: 1px 6px; border: 1px solid var(--edge2); color: var(--muted); } .btag.on { background: var(--pri); color: var(--soft); border-color: var(--pri); }
+.btbody { padding: 6px 0; min-width: 0; overflow-x: auto; } .btbody > .bsets, .btbody > .tslots { margin: 6px 8px; } .btbody > .bline { margin: 6px 8px; }
 .bsets { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 6px; padding: 6px; }
 .bset { display: grid; grid-template-columns: 52px minmax(0, 1fr); grid-template-areas: "pic head" "pic info" "moves moves"; gap: 2px 6px; align-items: center;
   background: var(--panel); border: 2px solid var(--line); padding: 4px 6px 6px; min-width: 0; }
@@ -2736,7 +2746,7 @@ async function saveEdit(kind, id, data) {
   try {
     response = await fetch(DEX.web.url + "/rest/v1/rpc/submit_edit", {method: "POST",
       headers: {apikey: DEX.web.key, "Content-Type": "application/json"},
-      body: JSON.stringify({p_key: remember.get("key"), p_kind: kind, p_id: id, p_data: data, p_editor: me()})});
+      body: JSON.stringify({p_key: remember.get("key"), p_kind: kind, p_id: id, p_data: data, p_editor: me() || (kind === "team" || kind === "claim" ? teamEditor() : "")})});
   } catch (err) { throw new Error("Could not reach the server. Check your connection and try again."); }
   if (!response.ok) {
     const body = await response.json().catch(() => ({}));
@@ -6168,7 +6178,19 @@ const charById = id => (DEX.characters || []).find(c => c.id === id) || {id, cod
 // skal fikse kan du legge inn på nettsiden men gjør de hidden. som andre utenom meg"): it shows only when the name box says
 // that person, and only they may claim it, put an NPC in it or change its story team. The site has no log-in, so it is
 // hidden on the page, not secret (the data is in the page's source).
-const ownerOk = c => !c || !c.owner || person(me()) === person(c.owner);
+// 2026-12-23, Arvind: "gjør det slik at vi kan se alle sine lag på trainers i nettsiden for nå. og at vi kan redigere de (men at det
+// blir lagret på en måte som viser at det er vi som redigerer lagene) meg og emil skal gå gjennom og tweake litt på alt": while
+// OPEN_TEAMS is true everybody sees every trainer's teams and can change them, whoever holds the trainer. The trainer stays its
+// player's: only the teams change, and each change keeps who made it and when (edited_by, edited_at; claims: edits). Set it to false
+// to go back to "only the one who claims it" (and the owner's trainers hidden again).
+const OPEN_TEAMS = true;
+const ownerIs = c => !c || !c.owner || person(me()) === person(c.owner);
+const ownerOk = c => OPEN_TEAMS || ownerIs(c);
+// Who is editing: the name on top, else a name picked once in the bar over a story team. A save never waits for it.
+const teamEditor = () => person(me()) || remember.get("team-editor") || "";
+const editStamp = () => ({by: teamEditor(), at: new Date().toISOString()});
+const editWords = e => e ? "✎ Changed by " + (e.by || "somebody") + (e.at ? " " + new Date(e.at).toLocaleDateString("en-GB", {day: "numeric", month: "short"}) + " " + new Date(e.at).toTimeString().slice(0, 5) : "") : "";
+const teamEdit = t => t && t.edited_at ? {by: t.edited_by, at: t.edited_at} : null;
 const npcRoleShown = id => { const r = npcRoles(id).find(ownerOk); return r || null; };
 const npcRolesShown = id => npcRoles(id).filter(ownerOk);
 const rolesText = list => list.map(charName).join(" and ");
@@ -6401,6 +6423,23 @@ function battleSet(m, onEdit) {
         title: [mv, info.type, info.category, info.power ? info.power + " power" : "", mine ? "chosen in the story team" : ""].filter(Boolean).join(" · ")}, mv);
     })));
 }
+// What happens in a story trainer's battle and why the team fits (2026-12-23, Arvind: "for meg som goh så vil jeg vite konteksten på laget
+// mitt. siden jeg har no clue når laget mitt stadig endrer seg"): places, the scene, the trainer's own last lines before it and the reason
+// for the team, from battles.json (made from the built game). It gives the story away, so it is behind one switch, kept on this device.
+// A trainer whose lines stand in the original's places in the game (game repo dex/story/battle_places.yaml): each battle shows the game's
+// own team, for the starter chosen above, instead of the lines by rank.
+const PLACED = new Set(["rival-blue"]);
+const placedTeam = (c, i) => { if (!PLACED.has(c.id)) return null; const b = ctxRows(c.id, i)[0]; if (!b) return null;
+  return ((b.s && b.s[Math.max(0, ["leafing", "torchbat", "waffy"].indexOf(storyView.starter))]) || b.t).map(btMon); };
+const ctxOn = () => remember.get("battle-context") === "1";
+const ctxRows = (role, i) => { const ids = BT.data && ((BT.data.pages || {})[role] || [])[i]; return ids && ids.length ? ids.map(id => BT.data.battles.find(b => b.id === id)).filter(Boolean) : []; };
+function battleContext(rows) {
+  const all = rows.map(r => r.cx).filter(Boolean), uniq = k => [...new Set(all.flatMap(x => x[k] || []))], first = k => (all.find(x => x[k]) || {})[k];
+  if (!all.length) return null;
+  const line = (label, text) => text ? h("div", {}, h("b", {}, label + ": "), text) : null;
+  return h("div", {class: "bline bctx"}, line("Scene", first("sc")), line("Why this team", first("why")), line("Where", uniq("wh").join(" · ")),
+    uniq("sy").length ? h("div", {}, h("b", {}, "Says before it: "), uniq("sy").slice(0, 3).map(t => h("i", {}, "“" + t + "” "))) : null);
+}
 const battleSets = (team, onEdit) => h("div", {class: "bsets"}, team.map((m, k) => battleSet(m, onEdit && (() => onEdit(k)))));
 // Every evolution line for the story team picker, worked out once: the last evolution, every stage's name and abilities, the
 // moves the line can learn (learnable walks back through the earlier stages), egg groups, the last stage's stats.
@@ -6555,13 +6594,21 @@ function renderCharacterPage(c) {
   }
   const status = h("div", {class: "hint charstatus", role: "status"});
   const cl = claimOf(c.id), mine = person(me()), isMine = cl.by && mine && person(cl.by) === mine;
-  const npcHere = roleNpc(cl), npcHere2 = roleNpc2(c, cl), canTeam = isMine || (!!npcHere && ownerOk(c));       // an NPC's story team: anyone may change it (on an owner's trainer, only the owner)
+  const npcHere = roleNpc(cl), npcHere2 = roleNpc2(c, cl), canTeam = OPEN_TEAMS || isMine || (!!npcHere && ownerOk(c));       // an NPC's story team: anyone may change it (on an owner's trainer, only the owner)
   // merged with another of the same person's trainers: the name and sprites (and maybe the story team) come from the main one
   const mainId = mainOf(c.id), look = lookOf(c.id), follower = mainId !== c.id, mainChar = charById(mainId);
   const mates = groupOf(c.id).filter(x => x !== c.id);
   // saveClaim(by, slots, story, how): how = "npc:<id>" puts an NPC in the role, "release" takes it out; with no `how`, a
   // role an NPC plays keeps its NPC (only its teams change), and an empty `by` otherwise gives the role back.
+  // how = {teams: "story" or a battle number}: only the teams change; whose trainer it is stays as it was, and who changed it is kept
   const saveClaim = async (by, slots, story, how) => {
+    if (how && how.teams !== undefined) {
+      status.textContent = "Saving...";
+      const now = claimOf(c.id), data = Object.assign({}, now, {role: c.id, by: now.by || "", slots: slots || {}, story: story || now.story || {lines: []}, edits: Object.assign({}, now.edits, {[how.teams]: editStamp()})});
+      try { await saveEdit("claim", "claim-" + c.id, data); claims.set(c.id, data); openCharacter(c); }
+      catch (err) { status.textContent = err.message; }
+      return;
+    }
     if (!me()) { status.textContent = "Write your Discord name first."; return; }
     status.textContent = "Saving...";
     const data = Object.assign({}, cl, {by, role: c.id, slots: slots || {}, story: story || cl.story || {lines: []}});
@@ -6607,6 +6654,7 @@ function renderCharacterPage(c) {
     try { if (!follower) for (const x of mates) await separateClaim(x); } catch (err) { status.textContent = err.message; return; }
     saveClaim("", {});
   }}, "Give it back");
+  else if (!cl.by && !ownerIs(c)) claimArea = h("div", {class: "sub"}, person(c.owner) + " makes this trainer. Its teams are open under STORY TEAM.");
   else if (!cl.by) {
     claimArea = h("div", {});
     const intro = h("div", {class: "sub"}, noBattles(c) ? "Claiming means: you become this character in the game. You give it a name and a picture. It never battles, so there are no teams to make. You can give it back any time."
@@ -6642,7 +6690,7 @@ function renderCharacterPage(c) {
             sure(ev.currentTarget, "Really put " + ((npcs.get(pickNpc2.value) || {}).name || "it") + " here?", () => saveClaim("", cl.slots, cl.story, "npc2:" + pickNpc2.value)); }}, "Put it here")) : null) : null;
     const npcBox = npcHere ? h("div", {class: "box", style: "margin-top:8px"},
       h("div", {}, "Played by the NPC ", npcLink(npcHere), npcHere2 ? [" and ", npcLink(npcHere2)] : null,
-        cl.assigned_by ? " (put here by " + person(cl.assigned_by) + ")" : "", c.owner ? ". Only " + person(c.owner) + " sees this trainer and builds its story team below." : ". Anyone can build its story team below. If you claim the trainer, the NPC steps out and you keep its story team."),
+        cl.assigned_by ? " (put here by " + person(cl.assigned_by) + ")" : "", c.owner && !OPEN_TEAMS ? ". Only " + person(c.owner) + " sees this trainer and builds its story team below." : ". Anyone can build its story team below. If you claim the trainer, the NPC steps out and you keep its story team."),
       h("button", {type: "button", class: "small", style: "margin-top:6px", onclick: ev => sure(ev.currentTarget, "Really take the NPC out?", () => saveClaim("", {}, null, "release"))}, "Take the NPC out"))
       : free.length ? h("div", {class: "storyline", style: "margin-top:8px"}, h("span", {class: "sub"}, "Or let one of the group's NPCs play this trainer:"), pickNpc,
         h("button", {type: "button", onclick: ev => { if (!pickNpc.value) { note.textContent = "Choose an NPC first."; return; }
@@ -6743,7 +6791,7 @@ function renderCharacterPage(c) {
     isMine ? h("div", {class: "herosteps"}, h("label", {class: "heroedit"}, h("span", {class: "sub"}, "Trainer name"), nameBox),
       step(!!look.sprite, follower ? "sprites (from " + charName(mainChar) + ")" : "sprites", openStudio),
       noBattles(c) ? null : step(storyOf(c.id).lines.length > 0, "story team", () => toTab("team"))) : null,
-    isMine || npcHere ? h("div", {class: "heroacts"},
+    canTeam ? h("div", {class: "heroacts"},
       isMine ? h("button", {type: "button", class: "primary", onclick: openStudio}, follower ? "TRAINER STUDIO (ON " + charName(mainChar).toUpperCase() + ")" : look.sprite ? "✎ OPEN THE TRAINER STUDIO" : "✎ MAKE THE TRAINER SPRITE") : null,
       noBattles(c) ? null : h("button", {type: "button", class: isMine ? "" : "primary", onclick: () => toTab("team")}, "EDIT THE STORY TEAM ▶")) : null,
     !cl.by ? claimArea : null));
@@ -6803,14 +6851,16 @@ function renderCharacterPage(c) {
       h("div", {class: "sub"}, cl.by ? "The teams " + person(cl.by) + " has made for this trainer. Each one is behind a spoiler button." : "Nobody has claimed this trainer yet."),
       chosen.length ? chosen.map(spoilerTeam) : h("div", {class: "sub"}, "No teams chosen yet."));
   } else {
-    const myTeams = (lib.teams || []).filter(t => mine && person(t.by) === mine);
+    const chosenIds = new Set(Object.values(cl.slots || {}));
+    const myTeams = (lib.teams || []).filter(t => !/^team-battle-/.test(t.id) && (chosenIds.has(t.id) || (mine && person(t.by) === mine)));      // the ones in this trainer's battles, whoever made them, and my own
     const plan = c.teams || [];
     const story = storyOf(c.id);
     // a story team shared in a merge lives on the main trainer
     const saveStory = lines => {
-      if (!sharesStory(c.id)) return saveClaim(cl.by, cl.slots, Object.assign({}, story, {lines}));
+      if (!sharesStory(c.id)) return saveClaim(cl.by, cl.slots, Object.assign({}, story, {lines}), {teams: "story"});
       status.textContent = "Saving...";
-      return putClaim(mainId, Object.assign({}, claimOf(mainId), {story: Object.assign({}, story, {lines})})).then(() => openCharacter(c), err => { status.textContent = err.message; });
+      const main = claimOf(mainId);
+      return putClaim(mainId, Object.assign({}, main, {story: Object.assign({}, story, {lines}), edits: Object.assign({}, main.edits, {story: editStamp()})})).then(() => openCharacter(c), err => { status.textContent = err.message; });
     };
     const storyHome = x => sharesStory(x) ? mainOf(x) : x;
     const storyMates = groupOf(c.id).filter(x => x !== c.id && storyHome(x) === storyHome(c.id));
@@ -7083,7 +7133,7 @@ function renderCharacterPage(c) {
     const fmtWords = {singles: "singles", doubles: "doubles", both: "singles or doubles (the player picks)"};
     const uses = teamUseMap();
     const battles = h("div", {class: "battles"}, plan.map((b, i) => {
-      const tid = (cl.slots || {})[i], t = (lib.teams || []).find(x => x.id === tid), gen = storyTeam(c, story, i);
+      const tid = (cl.slots || {})[i], t = (lib.teams || []).find(x => x.id === tid), placed = placedTeam(c, i), gen = placed || storyTeam(c, story, i);
       const usedElsewhere = id => (uses.get(id) || []).filter(u => !(u.c.id === c.id && u.battle === i + 1));
       const battleName = (charName(c) + " battle " + (i + 1)).slice(0, 40);
       // Manual (2026-11-30): the team is made right here - a copy of the auto team, or an empty one - shared with the group as
@@ -7097,7 +7147,7 @@ function renderCharacterPage(c) {
         const team = {name, mons: from ? sharedMons(from).map(x => Object.assign(blankMon(), deepCopy(x)))
           : gen.map(m => Object.assign(blankMon(), {species: m.species, level: m.level, ability: m.ability, ivs: storyIvs(m.iv, m.level), moves: m.moves.concat(["", "", "", ""]).slice(0, 4),
             item: m.item || "", nature: m.nature || "Hardy", evs: Object.assign(allStats(0), m.evs || {})})),
-          shared: {id: newTeamId(name), by: person(me()), battle: name}};
+          shared: {id: newTeamId(name), by: teamEditor(), battle: name}};
         ctl.disabled = true; status.textContent = from || gen.length ? "Copying the team..." : "Making the team...";
         try {
           if (lib.teams === null) await loadLibrary();
@@ -7105,14 +7155,14 @@ function renderCharacterPage(c) {
           if (!team.mons.length) team.mons.push(Object.assign(blankMon(), {level: b.lv}));
           manualWork.set(team.shared.id, team); manualEdit = {id: team.shared.id, slot: 0};
           const slots = Object.assign({}, cl.slots || {}); slots[i] = team.shared.id;
-          await saveClaim(cl.by, slots, cl.story);
+          await saveClaim(cl.by, slots, cl.story, {teams: i});
         } catch (err) { status.textContent = err.message; ctl.disabled = false; ctl.value = tid || ""; }
       };
       const pick = h("select", {"aria-label": "Team for battle " + (i + 1), onchange: ev => {
           if (ev.target.value === "*manual") { makeManual(ev.target); return; }
           const x = ev.target.value && myTeams.find(y => y.id === ev.target.value);
           if (x && usedElsewhere(x.id).length) { makeManual(ev.target, x); return; }
-          const slots = Object.assign({}, cl.slots || {}); if (ev.target.value) slots[i] = ev.target.value; else delete slots[i]; saveClaim(cl.by, slots, cl.story); }},
+          const slots = Object.assign({}, cl.slots || {}); if (ev.target.value) slots[i] = ev.target.value; else delete slots[i]; saveClaim(cl.by, slots, cl.story, {teams: i}); }},
         h("option", {value: ""}, "Auto: made from your story team"),
         t ? null : h("option", {value: "*manual"}, gen.length ? "Manual: change this team" : "Manual: build it yourself"),
         myTeams.map(x => { const n = (x.id === tid && manualWork.get(x.id) ? manualWork.get(x.id).mons : sharedMons(x)).filter(m => m && m.species).length;   // teams often share a name: the count tells them apart
@@ -7127,14 +7177,14 @@ function renderCharacterPage(c) {
         w.useAt = {c, battle: i + 1};
         const splitOff = async () => {
           const old = {name: w.name, shared: w.shared}, id = newTeamId(battleName);
-          w.name = battleName; w.shared = {id, by: person(me()), battle: battleName};
+          w.name = battleName; w.shared = {id, by: teamEditor(), battle: battleName};
           const wasOpen = manualEdit && manualEdit.id === key ? manualEdit.slot : -1;
           try {
             await pushShared(w);
             w.split = false; manualWork.delete(key); manualWork.set(id, w);
             if (wasOpen >= 0) manualEdit = {id, slot: wasOpen};
             const slots = Object.assign({}, cl.slots || {}); slots[i] = id;
-            await saveClaim(cl.by, slots, cl.story);     // redraws the page with this battle's own team
+            await saveClaim(cl.by, slots, cl.story, {teams: i});     // redraws the page with this battle's own team
             if ((claimOf(c.id).slots || {})[i] !== id) throw new Error(status.textContent || "Not saved.");
             w.splitting = null;
             queueManual(w);              // changes made while the copy was being saved
@@ -7175,25 +7225,41 @@ function renderCharacterPage(c) {
       };
       const levels = (t ? sharedMons(t) : gen).map(m => Number(m.level)).filter(Number.isInteger);
       const hps = [...new Set((levels.length ? levels : [b.lv]).map(storyHpIv))].sort((x, y) => x - y);
-      return h("section", {class: "battle", "aria-label": "Battle " + (i + 1)},
+      return h("section", {class: "battle", id: "battle-" + i, "aria-label": "Battle " + (i + 1)},
         h("div", {class: "battlehead"},
           h("span", {class: "bnum"}, "BATTLE " + (i + 1)),
           h("span", {class: "bfacts"}, "up to Lv " + b.lv + " · " + b.size + " Pokemon · " + (sideWords[b.side] || "against you") + (fmtWords[b.fmt] ? " · " + fmtWords[b.fmt] : "") +
             (Number.isInteger(b.iv) ? " · IVs " + b.iv + " (HP " + hps.join("/") + ")" : "")),
           h("span", {class: "bpick"}, pick)),
+        editWords(teamEdit(t) || (cl.edits || {})[i]) ? h("div", {class: "bline bedit"}, editWords(teamEdit(t) || cl.edits[i])) : null,
+        ctxOn() ? battleContext(ctxRows(c.id, i)) : null,
         b.note ? h("div", {class: "bline sub"}, h("b", {}, "Note: "), b.note) : null,
         t ? manualBox()
           : gen.length ? battleSets(gen, k => { const e = story.lines[k]; openSet(k, e && typeof e === "object" && e.when ? storyView[e.when] : undefined); }) : h("div", {class: "bline sub"}, "Add lines to your story team above, or choose Manual in the menu to build this team yourself."),
+        placed ? h("div", {class: "bline sub"}, t ? "A Manual team is the same for every starter." : "As it is in the game now: every battle keeps the original's size, lead and ace. A change in the story team above comes in with the next build. Manual makes one team for every starter.") : null,
         !t && gen.length && gen.length < b.size ? h("div", {class: "bline sub"}, "This battle has room for " + (b.size - gen.length) + " more: add lines to your story team.") : null,
         h("details", {class: "spoiler bline"}, h("summary", {}, "The original team in Origin (spoiler)"), h("div", {class: "sub"}, b.original)));
     }));
+    // the bar over the team: who is editing (a name is never needed), who changed the story team last, and the switch for the context
+    const who = teamEditor(), storyBy = editWords((claimOf(storyHome(c.id)).edits || {}).story);
+    const pickMe = n => h("button", {type: "button", class: "small" + (who === n ? " primary" : ""), "aria-pressed": String(who === n), onclick: () => { remember.set("team-editor", who === n ? "" : n); openCharacter(c); }}, n);
+    const ctxBtn = h("button", {type: "button", class: "small" + (ctxOn() ? " primary" : ""), "aria-pressed": String(ctxOn()), onclick: async ev => {
+      if (ctxOn()) { remember.set("battle-context", "0"); openCharacter(c); return; }
+      ev.currentTarget.disabled = true; remember.set("battle-context", "1");
+      try { if (!BT.data) await loadBattles(); } catch (err) { remember.set("battle-context", "0"); status.textContent = err.message; }
+      openCharacter(c); }}, ctxOn() ? "Hide what happens in each battle" : "Show what happens in each battle (story spoilers)");
+    if ((ctxOn() || PLACED.has(c.id)) && !BT.data && !BT.loading && !BT.error) { BT.loading = true; loadBattles().catch(err => { BT.error = err.message; }).then(() => { BT.loading = false; if (charOpen === c.id) openCharacter(c); }); }
+    const editBar = h("div", {class: "editbar"}, OPEN_TEAMS && !isMine ? h("span", {class: "sub"}, person(me()) ? h("span", {}, "You change this team as ", h("b", {}, person(me())), ".") : "You change this team as:", person(me()) ? null : [" ", pickMe("Arvind"), " ", pickMe("Emil")],
+      cl.by ? " It stays " + person(cl.by) + "'s trainer." : "") : null, storyBy ? h("span", {class: "bedit"}, storyBy) : null, ctxBtn);
+    const idea = ctxOn() && BT.data && (BT.data.ideas || {})[c.id];
     main = h("div", {class: "charmain"},
-      h("h3", {id: "char-team", style: "margin-top:0"}, npcHere ? (npcHere2 ? (npcHere.name || "NPC") + " and " + (npcHere2.name || "NPC") : npcHere.name || "The NPC") + "'s story team" : "Your story team"),
+      h("h3", {id: "char-team", style: "margin-top:0"}, !isMine && cl.by && !npcHere ? person(cl.by) + "'s story team" : npcHere ? (npcHere2 ? (npcHere.name || "NPC") + " and " + (npcHere2.name || "NPC") : npcHere.name || "The NPC") + "'s story team" : "Your story team"),
       h("div", {class: "sub"}, h("b", {}, "Build each Pokemon once, in full: "), "tap it for moves, item, ability, nature, EVs and how far it evolves. Every battle uses that set at its own level. ",
         h("details", {class: "inlinemore"}, h("summary", {}, "How the team grows"),
           "Tap an empty slot to add an evolution line (by its last evolution). Rank them by dragging, or with the arrows. No. 1 is your star: it is there from the first battle and is always the highest level. Each battle gets as many Pokemon as the original, the top-ranked lines first, at the right stage for the level, with your set where it can have it (a level-up move comes from its level) and sensible moves for the rest. Levels and IVs are set by themselves, exactly as in the original game: low early, high late.")),
       storyMates.length ? h("div", {class: "notice info"}, "This story team is shared with " + storyMates.map(x => charName(charById(x))).join(", ") +
         " (merged): it grows over the battles of " + (storyMates.length > 1 ? "all of them" : "both") + ", and a change here changes it there too.") : null,
+      editBar, idea ? h("div", {class: "bctx", style: "margin:6px 0"}, h("div", {}, h("b", {}, "The idea: "), idea)) : null,
       slots, viewBar, pickBox, setBox,
       h("h3", {}, "Every battle"),
       h("div", {class: "sub"}, "Auto teams come from your story team: tap a Pokemon to change its set, and it changes in every battle. Manual in a battle's menu builds that one battle by hand. ",
@@ -7206,6 +7272,142 @@ function renderCharacterPage(c) {
   grid.replaceChildren(h("div", {class: "teams charpage", style: "grid-column:1/-1"}, bar, spoilAgain(roleKeys(c), () => renderCharacterPage(c)), status, hero, tabs,
     charTab === "team" ? main : charTab === "about" ? aboutTab : spritesTab));
 }
+// ---------- BATTLES: every battle in the game with its team, to look at and to tweak (2026-12-23, Arvind: "Har du oppdatert
+// nettsiden slik at alle lag har vises? Vi må kunne inspirere og redigere de") ----------
+// site/battles.json is written from the built game (game repo dex/story/site_battles.py), so it shows what is really in it. It is
+// only read when the tab is opened. A team somebody changes here is a shared team with the fixed id "team-battle-<battle>": the
+// next build of the game puts it in. A battle of a trainer somebody plays is built on that trainer's page instead (its story
+// team), so there is one place for it. The secret battles are not in the file.
+const BT = {data: null, error: "", loading: false, q: "", kind: "all", shown: 60, open: new Set(), ch: new Set(), slot: new Map(), starter: 0};
+const BT_KINDS = [["all", "All"], ["role", "Story trainers"], ["guest", "Guests"], ["other", "Everyone else"], ["changed", "Changed by us"]];
+const btId = b => "team-battle-" + b.id;
+const btSaved = b => (lib.teams || []).find(t => t.id === btId(b)) || null;
+const btRole = b => b.r ? (DEX.characters || []).find(c => c.id === b.r) || null : null;
+const btKind = b => b.r ? "role" : b.g ? "guest" : "other";
+const btEvs = e => e ? Object.fromEntries(["hp", "attack", "defense", "sp_attack", "sp_defense", "speed"].map((k, i) => [k, e[i] || 0])) : null;
+const btMon = m => ({species: m.s, level: m.l, ability: m.a || "", item: m.i || "", nature: m.n || "", evs: btEvs(m.e), moves: m.m || [], shiny: !!m.y, iv: m.v});
+const btGame = b => ((b.s && b.s[BT.starter]) || b.t).map(btMon);
+const btMons = b => { const w = manualWork.get(btId(b)), t = btSaved(b); return w ? w.mons.filter(m => m.species) : t ? sharedMons(t) : btGame(b); };
+const btMini = m => { const s = byId.get(m.species) || speciesByName(m.species || ""), p = s && portrait(s); return p ? h("img", {class: (p.pixel ? "px " : "") + "mini", src: p.src, alt: "", loading: "lazy"}) : h("span", {class: "letter mini"}, (m.species || "?")[0]); };
+async function loadBattles() {
+  const res = await fetch("battles.json?d=" + new Date().toISOString().slice(0, 13));
+  if (!res.ok) throw new Error("The list of battles could not be read (" + res.status + ").");
+  BT.data = await res.json();
+}
+function btFind(b, terms) {
+  const mons = btMons(b), names = mons.map(m => { const s = byId.get(m.species); return s ? s.data.name : m.species; });
+  const words = [b.c, b.n, b.on || "", b.p, b.q, b.o || "", ...names, ...mons.flatMap(m => [m.item, m.ability, ...(m.moves || [])])].join(" | ").toLowerCase();
+  return terms.every(t => words.includes(t));
+}
+// one battle: a closed row with small pictures; open, its set cards and the buttons
+function btRow(b) {
+  const row = h("details", {class: "battle btrow", open: BT.open.has(b.id) || null});
+  const role = btRole(b), saved = btSaved(b), changed = !!saved || !!(manualWork.get(btId(b)) || {}).dirty;
+  const who = b.r && roleSecret(role) ? charName(role) : [b.c, b.n].filter(Boolean).join(" ");
+  const top = Math.max(...btMons(b).map(m => Number(m.level) || 0), 0);
+  row.append(h("summary", {class: "battlehead"},
+    h("span", {class: "bnum"}, who), h("span", {class: "bfacts"}, "Lv " + top + (b.q && b.q !== b.p && b.q !== b.o ? " · " + b.q : "") + (b.w ? " · fights next to you" : b.d ? " · double" : "") + (b.s ? " · follows your starter" : "")),
+    h("span", {class: "btminis"}, btMons(b).map(btMini)),
+    changed ? h("span", {class: "btag on"}, "CHANGED") : b.r ? h("span", {class: "btag"}, "STORY") : b.g ? h("span", {class: "btag"}, "GUEST") : null));
+  const fill = () => {
+    row.querySelectorAll(".btbody").forEach(x => x.remove());
+    if (row.open) row.append(btBody(b, role, () => { const n = btRow(b); row.replaceWith(n); }));
+  };
+  row.addEventListener("toggle", () => { if (row.open) BT.open.add(b.id); else BT.open.delete(b.id); fill(); });
+  fill();
+  return row;
+}
+function btBody(b, role, redrawRow) {
+  const id = btId(b), saved = btSaved(b), body = h("div", {class: "btbody"}), status = h("span", {class: "sub", role: "status"});
+  const starters = b.s ? h("div", {class: "bline storyview"}, h("span", {class: "sub"}, "The player chose:"), ["Leaflet", "Torchbat", "Waffy"].map((n, k) =>
+    h("button", {type: "button", class: "small" + (k === BT.starter ? " primary" : ""), "aria-pressed": String(k === BT.starter), onclick: () => { BT.starter = k; redrawRow(); }}, n))) : null;
+  if (role) {                                  // a story trainer: its own page builds it
+    const at = ((BT.data.pages || {})[role.id] || []).findIndex(ids => ids.includes(b.id));
+    body.append(...[starters, battleContext([b]), battleSets(btGame(b)), h("div", {class: "bline"}, h("button", {type: "button", class: "small primary", onclick: () => { view = "chars"; charTab = "team"; openCharacter(role, "team");
+        const go = n => { const el = document.getElementById("battle-" + at); if (el) el.scrollIntoView({block: "start"}); else if (n) setTimeout(() => go(n - 1), 200); }; if (at >= 0) go(20); }}, "Change it on the trainer's page"),
+      h("span", {class: "sub"}, " This is the team in the game now. It comes from " + charName(role) + "'s story team, or from Manual in one of its battles."))].filter(Boolean));
+    return body;
+  }
+  const editing = manualWork.get(id) || (saved && BT.slot.has(b.id));
+  if (!editing) {
+    const t = saved;
+    body.append(...[battleSets(btMons(b)), t ? h("div", {class: "bline sub"}, editWords(teamEdit(t) || {by: person(t.by), at: t.when}) + ". The next build of the game takes it in.") : null,
+      h("div", {class: "bline"}, h("button", {type: "button", class: "small primary", onclick: () => {
+        if (!manualWork.has(id)) manualWork.set(id, {name: (b.c + " " + b.n).trim().slice(0, 40) || "Battle " + b.id, shared: {id, by: teamEditor(), battle: "battle " + b.id},
+          mons: (t ? sharedMons(t) : btGame(b).map(m => ({species: m.species, level: m.level, ability: m.ability, item: m.item, nature: m.nature || "Hardy", shiny: m.shiny, moves: m.moves.concat(["", "", "", ""]).slice(0, 4),
+            evs: Object.assign(allStats(0), m.evs || {}), ivs: storyIvs(m.iv, m.level)}))).map(x => Object.assign(blankMon(), deepCopy(x)))});
+        BT.slot.set(b.id, 0); redrawRow(); }}, "✎ Change this team"),
+        t ? h("button", {type: "button", class: "small", onclick: ev => sure(ev.currentTarget, "Really go back to the game's own team?", async () => {
+          status.textContent = "Saving...";
+          try { await saveEdit("team", id, {name: t.name || "Battle", by: t.by || "", text: "", deleted: true}); lib.teams = (lib.teams || []).filter(x => x.id !== id); manualWork.delete(id); redrawRow(); }
+          catch (err) { status.textContent = err.message; } })}, "Back to the game's team") : null, " ", status)].filter(Boolean));
+    return body;
+  }
+  let w = manualWork.get(id);
+  if (!w) { w = {name: saved.name, mons: sharedMons(saved).map(x => Object.assign(blankMon(), deepCopy(x))), shared: {id, by: saved.by, battle: "battle " + b.id}}; manualWork.set(id, w); }
+  const save = () => { w.dirty = true; queueManual(w); };
+  body.classList.add("manualteam");
+  const draw = () => {
+    const open = w.mons[BT.slot.get(b.id)] ? BT.slot.get(b.id) : -1;
+    const slots = h("div", {class: "tslots"}, Array.from({length: 6}, (_, k) => {
+      const m = w.mons[k], s = m && speciesByName(m.species);
+      if (!m && k > w.mons.length) return h("div", {class: "tslot empty"});
+      return h("button", {type: "button", class: "tslot", "aria-selected": String(open === k), title: m ? "Build this Pokemon" : "Add a Pokemon", onclick: () => {
+          if (!m) w.mons.push(Object.assign(blankMon(), {level: Math.max(...b.t.map(x => x.l))}));
+          BT.slot.set(b.id, m && open === k ? -1 : k); draw(); }},
+        m ? [s ? monImg(s, m) : h("span", {class: "letter"}, (m.species || "?")[0] || "?"), h("span", {class: "nm"}, s ? s.data.name : m.species || "(choose)"), h("span", {class: "types"}, monTypes(m).map(typeChip)), m.species ? h("span", {class: "sub"}, "Lv " + m.level) : null]
+          : h("span", {class: "nm"}, "+ Add"));
+    }));
+    dragSlots(slots, w.mons.length, (from, to) => { w.mons = moveInList(w.mons, from, to); BT.slot.set(b.id, to); save(); draw(); });
+    body.replaceChildren(slots, h("div", {class: "sub manualnote bline"}, "The game's team had " + b.t.length + " Pokemon, up to Lv " + Math.max(...b.t.map(x => x.l)) + ". Tap one to build it; changes are saved by themselves and are in the next build. ",
+        h("span", {"data-manual-note": id}, manualNote.get(id) || ""), " ", manualTimers.has(id) ? h("button", {type: "button", class: "small", onclick: () => flushManual(w)}, "Save now") : null,
+        h("button", {type: "button", class: "small", onclick: async () => { if (manualTimers.has(id)) await flushManual(w); BT.slot.delete(b.id); if (btSaved(b) || !manualTimers.has(id)) manualWork.delete(id); redrawRow(); }}, "Done")),
+      open >= 0 ? monEditor(w.mons[open], w, () => { save(); draw(); }, {save, full: draw, removed: () => { BT.slot.set(b.id, -1); }}) : "");
+  };
+  draw();
+  return body;
+}
+function renderBattles() {
+  const grid = document.getElementById("grid"), say = (...x) => grid.replaceChildren(h("div", {class: "teams", style: "grid-column:1/-1"}, ...x));
+  if (remember.get("battles-ok") !== "1") return say(h("div", {class: "notice info"}, h("b", {}, "Spoilers! "), "Here is every battle in the game, with its place and its whole team. ",
+    h("button", {type: "button", class: "small primary", onclick: () => { remember.set("battles-ok", "1"); renderBattles(); }}, "Show the battles")));
+  if (BT.error) return say(h("div", {class: "notice"}, BT.error, " ", h("button", {type: "button", class: "small", onclick: () => { BT.error = ""; renderBattles(); }}, "Try again")));
+  if (!BT.data || (claims === null && DEX.web.url && !claimsError)) {
+    say(h("div", {class: "empty"}, "Loading..."));
+    if (!BT.loading) { BT.loading = true; Promise.all([BT.data ? null : loadBattles(), claims === null && DEX.web.url ? loadClaims().catch(err => { claimsError = err.message; claims = new Map(); }) : null,
+      lib.teams === null && DEX.web.url ? loadLibrary().catch(err => { lib.error = err.message; }) : null]).catch(err => { BT.error = err.message; }).then(() => { BT.loading = false; if (view === "battles") renderBattles(); }); }
+    return;
+  }
+  const all = BT.data.battles.filter(b => ownerOk(btRole(b)));
+  const list = h("div", {class: "battles"}), count = h("span", {class: "sub"});
+  const search = h("input", {type: "search", value: BT.q, placeholder: "Search: trainer, place, Pokemon, move or item", "aria-label": "Search the battles", oninput: ev => { BT.q = ev.target.value; BT.shown = 60; fill(); }});
+  const kinds = h("div", {class: "filters storyfilters"}, BT_KINDS.map(([k, label]) => h("button", {type: "button", "data-k": k, "aria-pressed": String(BT.kind === k), onclick: () => { BT.kind = k; BT.shown = 60; kinds.querySelectorAll("button").forEach(x => x.setAttribute("aria-pressed", String(x.dataset.k === k))); fill(); }},
+    label + " (" + all.filter(b => k === "all" || (k === "changed" ? !!btSaved(b) : btKind(b) === k)).length + ")")));
+  const places = rows => {                     // battles under their places, in the order the story meets them
+    const out = []; let last = null, box = null;
+    for (const b of rows) { if (b.p !== last) { last = b.p; box = h("div", {class: "btplace"}, h("h4", {}, b.p, b.o ? h("span", {class: "sub"}, " " + b.o) : null)); out.push(box); } box.append(btRow(b)); }
+    return out;
+  };
+  const fill = () => {
+    const terms = BT.q.split(",").map(t => t.trim().toLowerCase()).filter(Boolean);
+    const rows = all.filter(b => (BT.kind === "all" || (BT.kind === "changed" ? !!btSaved(b) : btKind(b) === BT.kind)) && btFind(b, terms));
+    count.textContent = rows.length + (rows.length === 1 ? " battle" : " battles");
+    if (terms.length || BT.kind === "changed" || BT.kind === "guest") {
+      list.replaceChildren(...places(rows.slice(0, BT.shown)), rows.length > BT.shown ? h("button", {type: "button", onclick: () => { BT.shown += 60; fill(); }}, "Show more") : "", rows.length ? "" : h("div", {class: "sub"}, "Nothing found."));
+      return;
+    }
+    const by = new Map(); for (const b of rows) { if (!by.has(b.ch)) by.set(b.ch, []); by.get(b.ch).push(b); }
+    list.replaceChildren(...[...by].map(([ch, bs]) => {
+      const box = h("details", {class: "btchapter", open: BT.ch.has(ch) || null}, h("summary", {}, h("b", {}, BT.data.chapters[ch] || "Chapter " + ch), h("span", {class: "sub"}, "  " + bs.length + " battles, up to Lv " + Math.max(...bs.flatMap(b => b.t.map(m => m.l))))));
+      const put = () => { if (box.open && !box.dataset.full) { box.dataset.full = "1"; box.append(...places(bs)); } };
+      box.addEventListener("toggle", () => { if (box.open) BT.ch.add(ch); else BT.ch.delete(ch); put(); }); put();
+      return box;
+    }));
+  };
+  fill();
+  say(h("div", {class: "btbar"}, search, count), kinds, h("div", {class: "sub"}, "What the game has now. Open a battle to see every set; anyone may change a team, and the next build of the game takes it in."), list);
+}
+
 function renderCharacters() {
   const grid = document.getElementById("grid");
   if (!CLAIMS_OPEN && !CHARS_PREVIEW) {     // the whole page waits behind "work in progress" (Arvind, 2026-11-11)
@@ -8580,7 +8782,7 @@ function npcBattles(n, status) {
       return h("div", {}, (n.name || "This NPC") + " plays ", h("button", {type: "button", class: "link", onclick: () => openCharacter(r, "team")}, charName(r)),
         " (" + (r.battles || 0) + " battles)" + (cl.assigned_by ? ", put there by " + person(cl.assigned_by) : "") + ". Its story team is built on that page; anyone can change it."); }));
   if (claims === null) { loadClaims().then(() => { if (npcOpen === n.id) renderNpcPage(npcs.get(n.id) || n); }).catch(() => {}); return h("div", {class: "sub"}, "Loading the roles..."); }
-  const free = (DEX.characters || []).filter(c => { const cl = claimOf(c.id); return !cl.by && !cl.npc && ownerOk(c); });
+  const free = (DEX.characters || []).filter(c => { const cl = claimOf(c.id); return !cl.by && !cl.npc && ownerIs(c); });
   const roleSel = h("select", {"aria-label": "Role"}, h("option", {value: ""}, "Choose a trainer nobody has claimed"),
     free.map(c => h("option", {value: c.id}, charName(c) + " (" + roughBattles(c.battles || 0) + ")")));
   const putRole = async () => {
@@ -9489,7 +9691,8 @@ const newTeamId = name => "team-" + (String(name).toLowerCase().replace(/[^a-z0-
 function sharedTeamData(team) {
   const filled = team.mons.filter(m => m.species);
   const old = (lib.teams || []).find(x => x.id === team.shared.id);
-  return {name: team.name.slice(0, 60), by: (old && old.by) || team.shared.by || person(me()), text: filled.map(exportMon).join("\n\n"), team: {name: team.name, mons: filled}};
+  const e = editStamp();
+  return {name: team.name.slice(0, 60), by: (old && old.by) || team.shared.by || person(me()), edited_by: e.by, edited_at: e.at, text: filled.map(exportMon).join("\n\n"), team: {name: team.name, mons: filled}};
 }
 async function pushShared(team) {
   const id = team.shared.id, data = sharedTeamData(team), key = JSON.stringify([data.name, data.text]);
@@ -11074,9 +11277,9 @@ let view = DEX_OPEN ? "species" : "chars";
 // burde det være vedsiden teams request og den main menu baren")
 // Only POKEDEX, TRAINERS and MUSIC up front; the rest under MORE (2026-11-30, Arvind: "Nå skal det bare være pokedex,
 // trainers (characters), music, more").
-const MAIN_TABS = [["species", "POKEDEX", "purple"], ["chars", "TRAINERS", "pink"], ["music", "MUSIC", "blue"]].filter(([id]) => DEX_OPEN || id !== "species");
+const MAIN_TABS = [["species", "POKEDEX", "purple"], ["chars", "TRAINERS", "pink"], ["battles", "BATTLES", "sky"], ["music", "MUSIC", "blue"]].filter(([id]) => DEX_OPEN || id !== "species");
 const MORE = [["teams", "Teams"], ["board", "Requests"], ["sprites", "Sprites"], ["progress", "Progress"], ["icons", "Icon picker"], ["lost", "Lost and found"], ["evo", "Evolution lines"], ["move", "New moves"], ["ability", "New abilities"], ["balance", "Balance"], ["reorder", "Change dex numbers"]];
-const WIDE_VIEWS = ["board", "progress", "teams", "chars", "reorder"];
+const WIDE_VIEWS = ["board", "progress", "teams", "chars", "battles", "reorder"];
 // What the top screen's dialog box says on each page.
 const CHARS_HELP = CLAIMS_OPEN || /[?&]chars-preview\b/.test(location.search) ? "TRAINERS\nThe trainers in the game we can replace with ourselves. Who they really are stays a surprise: you only see the role, the type and how often you meet them." : "TRAINERS\nWork in progress. Come back later!";
 const PAGE_HELP = {
@@ -11092,9 +11295,10 @@ const PAGE_HELP = {
   ability: "NEW ABILITIES\nAbilities our Pokemon use that are not in the game yet. Describe what they do, so they can be programmed.",
   balance: "BALANCE\nOur dex next to the official games: evolution lines, single types, base stat totals and types.",
   reorder: "DEX NUMBERS\nMove Pokemon to other numbers or make room between two. Nothing changes until you press Save.",
+  battles: "BATTLES\nEvery battle in the game with its whole team, chapter by chapter. Open one to see the sets, and change what you want: the next build takes it in.",
   music: "MUSIC\nEvery song in the game. Listen, download it as MIDI and make your own version in FL Studio or Ableton with the Sigma DS plugin.",
 };
-const VIEW_COLOUR = {chars: "purple", swipe: "blue", icons: "blue", evo: "blue", teams: "pink", species: "purple", board: "pink", sprites: "blue", progress: "sky", lost: "sky", move: "blue", ability: "pink", balance: "sky", reorder: "purple", music: "blue"};
+const VIEW_COLOUR = {chars: "purple", battles: "sky", swipe: "blue", icons: "blue", evo: "blue", teams: "pink", species: "purple", board: "pink", sprites: "blue", progress: "sky", lost: "sky", move: "blue", ability: "pink", balance: "sky", reorder: "purple", music: "blue"};
 
 function counts() {
   const playable = DEX.species.filter(s => !s.gameNeeds.length).length;
@@ -11261,6 +11465,7 @@ function render() {
   if (view === "reorder" && plan) return renderReorder();
   if (view === "balance") return renderBalance();
   if (view === "chars") return renderCharacters();
+  if (view === "battles") return renderBattles();
   if (view === "teams") return renderTeams();
   if (view === "evo") return renderEvolutions();
   if (view === "sprites") return renderSprites();
