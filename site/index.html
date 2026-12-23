@@ -6412,7 +6412,7 @@ function battleSet(m, onEdit) {
   return h("div", onEdit ? {class: "bset edit", role: "button", tabindex: "0", title: "Tap to build " + name + "'s set (moves, item, ability, nature, EVs): every battle uses it",
       onclick: onEdit, onkeydown: ev => { if (ev.key === "Enter") onEdit(); }} : {class: "bset"},
     h("div", {class: "bsetpic"}, monImg(s, m) || h("span", {class: "letter"}, (name || "?")[0])),
-    h("div", {class: "bsethead"}, h("b", {}, name), h("span", {class: "bsetlv"}, "Lv " + m.level, onEdit ? h("span", {class: "bsetedit", "aria-hidden": "true"}, " ✎") : null)),
+    h("div", {class: "bsethead"}, h("b", {}, name + (m.look ? " (" + m.look + ")" : "")), h("span", {class: "bsetlv"}, "Lv " + m.level, onEdit ? h("span", {class: "bsetedit", "aria-hidden": "true"}, " ✎") : null)),
     h("div", {class: "bsetinfo"}, [m.item ? "@ " + m.item : "", m.ability || "", m.nature || ""].filter(Boolean).join(" · ") || "\u2014",
       evs.length ? h("div", {}, "EVs " + evs.map(([k]) => m.evs[k] + " " + SHORT_STAT[k]).join(" / ")) : null),
     h("div", {class: "bsetmoves"}, [0, 1, 2, 3].map(j => {
@@ -7279,13 +7279,14 @@ function renderCharacterPage(c) {
 // next build of the game puts it in. A battle of a trainer somebody plays is built on that trainer's page instead (its story
 // team), so there is one place for it. The secret battles are not in the file.
 const BT = {data: null, error: "", loading: false, q: "", kind: "all", shown: 60, open: new Set(), ch: new Set(), slot: new Map(), starter: 0};
-const BT_KINDS = [["all", "All"], ["role", "Story trainers"], ["guest", "Guests"], ["other", "Everyone else"], ["changed", "Changed by us"]];
+const BT_KINDS = [["all", "All"], ["role", "Story trainers"], ["people", "Story people"], ["guest", "Guests"], ["other", "Everyone else"], ["changed", "Changed by us"]];
 const btId = b => "team-battle-" + b.id;
 const btSaved = b => (lib.teams || []).find(t => t.id === btId(b)) || null;
 const btRole = b => b.r ? (DEX.characters || []).find(c => c.id === b.r) || null : null;
-const btKind = b => b.r ? "role" : b.g ? "guest" : "other";
+const btPeople = () => (BT.data && BT.data.people) || [];
+const btKind = b => b.r ? "role" : btPeople().some(p => p.b.includes(b.id)) ? "people" : b.g ? "guest" : "other";
 const btEvs = e => e ? Object.fromEntries(["hp", "attack", "defense", "sp_attack", "sp_defense", "speed"].map((k, i) => [k, e[i] || 0])) : null;
-const btMon = m => ({species: m.s, level: m.l, ability: m.a || "", item: m.i || "", nature: m.n || "", evs: btEvs(m.e), moves: m.m || [], shiny: !!m.y, iv: m.v});
+const btMon = m => ({species: m.s, level: m.l, ability: m.a || "", item: m.i || "", nature: m.n || "", evs: btEvs(m.e), moves: m.m || [], shiny: !!m.y, iv: m.v, look: m.f});
 const btGame = b => ((b.s && b.s[BT.starter]) || b.t).map(btMon);
 const btMons = b => { const w = manualWork.get(btId(b)), t = btSaved(b); return w ? w.mons.filter(m => m.species) : t ? sharedMons(t) : btGame(b); };
 const btMini = m => { const s = byId.get(m.species) || speciesByName(m.species || ""), p = s && portrait(s); return p ? h("img", {class: (p.pixel ? "px " : "") + "mini", src: p.src, alt: "", loading: "lazy"}) : h("span", {class: "letter mini"}, (m.species || "?")[0]); };
@@ -7293,6 +7294,49 @@ async function loadBattles() {
   const res = await fetch("battles.json?d=" + new Date().toISOString().slice(0, 13));
   if (!res.ok) throw new Error("The list of battles could not be read (" + res.status + ").");
   BT.data = await res.json();
+}
+// The battles for a page that is not the BATTLES tab (an NPC's own page, the story people): true when they are here, else then() once they are
+let btWait = null;
+function needBattles(then) {
+  if (BT.data) return true;
+  if (!BT.error) { btWait = btWait || Promise.all([loadBattles(), lib.teams === null && DEX.web.url ? loadLibrary().catch(err => { lib.error = err.message; }) : null]).catch(err => { BT.error = err.message; }); btWait.then(then); }
+  return false;
+}
+const btById = ids => (ids || []).map(id => BT.data.battles.find(b => b.id === id)).filter(Boolean);
+const howManyBattles = n => n + (n === 1 ? " battle" : " battles");
+function btPlaces(rows) {                      // battles under their places, in the order the story meets them
+  const out = []; let last = null, box = null;
+  for (const b of rows) { if (b.p !== last) { last = b.p; box = h("div", {class: "btplace"}, h("h4", {}, b.p, b.o ? h("span", {class: "sub"}, " " + b.o) : null)); out.push(box); } box.append(btRow(b)); }
+  return out;
+}
+// ---------- who is who (2026-12-23, Arvind: "har du lagt til alle karakterene og lagene på nettsiden? for alle npcs med lag og?") ----------
+// battles.json knows which battles an NPC of the group has in the game and whose place it takes (npcs), and the story's own people that
+// nobody plays, with why their team is as it is (people). Both come from the game repo, dex/story/site_people.yaml.
+const npcGame = id => (BT.data && (BT.data.npcs || {})[id]) || null;
+function fillNpcGame() {
+  for (const el of document.querySelectorAll("[data-npc-game]")) {
+    const g = npcGame(el.dataset.npcGame);
+    if (g) { el.textContent = g.b ? howManyBattles(g.b.length) : "in the story"; el.hidden = false; }
+  }
+}
+let peopleOpen = false; const personOpen = new Set();
+function storyPeople() {
+  const body = h("div", {class: "battles"}), box = h("details", {class: "btchapter", open: peopleOpen || null}, h("summary", {}, h("b", {}, "Story people nobody plays"),
+    h("span", {class: "sub"}, "  Team Rocket and the others, with every team. Spoilers!")), body);
+  const row = p => {
+    const rows = btById(p.b), top = Math.max(...rows.flatMap(b => b.t.map(m => m.l))), d = h("details", {class: "battle btrow", open: personOpen.has(p.n) || null}, h("summary", {class: "battlehead"},
+      h("span", {class: "bnum"}, p.n), h("span", {class: "bfacts"}, p.t + " · " + howManyBattles(rows.length) + ", up to Lv " + top), h("span", {class: "btminis"}, btMons(rows[rows.length - 1]).map(btMini))));
+    const fill = () => { if (d.open && !d.dataset.full) { d.dataset.full = "1"; d.append(h("div", {class: "btbody"}, h("div", {class: "sub bline"}, p.why), ...btPlaces(rows))); } };
+    d.addEventListener("toggle", () => { if (d.open) personOpen.add(p.n); else personOpen.delete(p.n); fill(); }); fill();
+    return d;
+  };
+  const put = () => {
+    if (!box.open || box.dataset.full) return;
+    if (!needBattles(put)) { body.replaceChildren(h("div", {class: "sub"}, BT.error || "Loading...")); return; }
+    box.dataset.full = "1"; body.replaceChildren(...btPeople().map(row));
+  };
+  box.addEventListener("toggle", () => { peopleOpen = box.open; put(); }); put();
+  return box;
 }
 function btFind(b, terms) {
   const mons = btMons(b), names = mons.map(m => { const s = byId.get(m.species); return s ? s.data.name : m.species; });
@@ -7383,23 +7427,18 @@ function renderBattles() {
   const search = h("input", {type: "search", value: BT.q, placeholder: "Search: trainer, place, Pokemon, move or item", "aria-label": "Search the battles", oninput: ev => { BT.q = ev.target.value; BT.shown = 60; fill(); }});
   const kinds = h("div", {class: "filters storyfilters"}, BT_KINDS.map(([k, label]) => h("button", {type: "button", "data-k": k, "aria-pressed": String(BT.kind === k), onclick: () => { BT.kind = k; BT.shown = 60; kinds.querySelectorAll("button").forEach(x => x.setAttribute("aria-pressed", String(x.dataset.k === k))); fill(); }},
     label + " (" + all.filter(b => k === "all" || (k === "changed" ? !!btSaved(b) : btKind(b) === k)).length + ")")));
-  const places = rows => {                     // battles under their places, in the order the story meets them
-    const out = []; let last = null, box = null;
-    for (const b of rows) { if (b.p !== last) { last = b.p; box = h("div", {class: "btplace"}, h("h4", {}, b.p, b.o ? h("span", {class: "sub"}, " " + b.o) : null)); out.push(box); } box.append(btRow(b)); }
-    return out;
-  };
   const fill = () => {
     const terms = BT.q.split(",").map(t => t.trim().toLowerCase()).filter(Boolean);
     const rows = all.filter(b => (BT.kind === "all" || (BT.kind === "changed" ? !!btSaved(b) : btKind(b) === BT.kind)) && btFind(b, terms));
     count.textContent = rows.length + (rows.length === 1 ? " battle" : " battles");
-    if (terms.length || BT.kind === "changed" || BT.kind === "guest") {
-      list.replaceChildren(...places(rows.slice(0, BT.shown)), rows.length > BT.shown ? h("button", {type: "button", onclick: () => { BT.shown += 60; fill(); }}, "Show more") : "", rows.length ? "" : h("div", {class: "sub"}, "Nothing found."));
+    if (terms.length || ["changed", "guest", "people"].includes(BT.kind)) {
+      list.replaceChildren(...btPlaces(rows.slice(0, BT.shown)), rows.length > BT.shown ? h("button", {type: "button", onclick: () => { BT.shown += 60; fill(); }}, "Show more") : "", rows.length ? "" : h("div", {class: "sub"}, "Nothing found."));
       return;
     }
     const by = new Map(); for (const b of rows) { if (!by.has(b.ch)) by.set(b.ch, []); by.get(b.ch).push(b); }
     list.replaceChildren(...[...by].map(([ch, bs]) => {
       const box = h("details", {class: "btchapter", open: BT.ch.has(ch) || null}, h("summary", {}, h("b", {}, BT.data.chapters[ch] || "Chapter " + ch), h("span", {class: "sub"}, "  " + bs.length + " battles, up to Lv " + Math.max(...bs.flatMap(b => b.t.map(m => m.l))))));
-      const put = () => { if (box.open && !box.dataset.full) { box.dataset.full = "1"; box.append(...places(bs)); } };
+      const put = () => { if (box.open && !box.dataset.full) { box.dataset.full = "1"; box.append(...btPlaces(bs)); } };
       box.addEventListener("toggle", () => { if (box.open) BT.ch.add(ch); else BT.ch.delete(ch); put(); }); put();
       return box;
     }));
@@ -7458,7 +7497,9 @@ function renderCharacters() {
     claimsError ? h("div", {class: "hint"}, claimsError) : null,
     shown.map(g => h("div", {}, h("h3", {}, g.name + "s"), h("div", {class: "chargrid"}, g.rows.map(card)))),
     !shown.length && !npcShown ? h("div", {class: "empty"}, "None here.") : null,
-    DEX.web.url && npcShown ? npcSection(npcShown, charFilter === "all") : null));
+    DEX.web.url && npcShown ? npcSection(npcShown, charFilter === "all") : null,
+    charFilter === "all" ? storyPeople() : null));
+  if (npcShown && needBattles(fillNpcGame)) fillNpcGame();
 }
 const CHAR_FILTERS = [["all", "All"], ["free", "Available"], ["taken", "Taken"], ["sprites", "With sprites"], ["mine", "Yours"]];
 let charFilter = "all";
@@ -8730,20 +8771,22 @@ function renderNpcPage(n) {
   const bar = h("div", {class: "tbar charbar"}, h("button", {type: "button", onclick: closeNpc}, "◀ All characters"), h("b", {class: "charname"}, n.name || "NPC"),
     h("span", {class: "grow"}), h("span", {class: "badge"}, "NPC" + (n.by ? " by " + person(n.by) : "")));
   const role = npcRoleShown(n.id), shownRoles = npcRolesShown(n.id), hiddenRole = !role && !!npcRole(n.id), sp = n.sprite || null;
+  const game = needBattles(() => { if (npcOpen === n.id) renderNpcPage(npcs.get(n.id) || n); }) ? npcGame(n.id) : null, own = (game && game.b) || [];
   const studioOpts = {kind: "npc", name: n.name, pics: [], current: n.sprite, onPick: async sprite => { await saveNpc(n, {sprite}); n = npcs.get(n.id); },
     onClose: () => { if (npcOpen === n.id) renderNpcPage(npcs.get(n.id) || n); }};
   const openStudio = () => openTrainerStudio(n.id, studioOpts);
   const toTab = id => { npcTab = id; renderNpcPage(npcs.get(n.id) || n); const el = document.getElementById("char-tabs"); if (el) el.scrollIntoView({block: "start"}); };
   const hero = h("div", {class: "charhero"}, heroPicture(sp, null), h("div", {class: "herotext"},
     h("div", {class: "heroname"}, n.name || "NPC"),
-    h("div", {class: "sub"}, ["NPC" + (n.by ? " made by " + person(n.by) : ""), role ? "plays " + shownRoles.map(r => charName(r) + " (" + roughBattles(r.battles || 0) + ")").join(" and ") : hiddenRole ? "plays a trainer" : "in no battle yet"].join(" · ")),
+    h("div", {class: "sub"}, ["NPC" + (n.by ? " made by " + person(n.by) : ""), role ? "plays " + shownRoles.map(r => charName(r) + " (" + roughBattles(r.battles || 0) + ")").join(" and ") : hiddenRole ? "plays a trainer" : own.length ? howManyBattles(own.length) + " in the game" : game ? "in the story, without a battle" : "in no battle yet"].join(" · ")),
+    game && game.was ? h("div", {class: "sub"}, "In the original: " + game.was) : null,
     n.about ? h("div", {class: "sub"}, n.about) : null,
     h("div", {class: "herosteps"}, h("label", {class: "heroedit"}, h("span", {class: "sub"}, "Name"), nameBox),
-      heroStep(!!(sp && sp.image), "sprites", openStudio), heroStep(!!role || hiddenRole, role || hiddenRole ? "battle role" : "no battle role yet", () => toTab("battles"))),
+      heroStep(!!(sp && sp.image), "sprites", openStudio), heroStep(!!role || hiddenRole || !!own.length, role || hiddenRole ? "battle role" : own.length ? howManyBattles(own.length) : "no battle role yet", () => toTab("battles"))),
     h("div", {class: "heroacts"},
       h("button", {type: "button", class: "primary", onclick: openStudio}, sp && sp.image ? "✎ OPEN THE TRAINER STUDIO" : "✎ MAKE THE TRAINER SPRITE"),
       role ? h("button", {type: "button", onclick: () => openCharacter(role, "team")}, "EDIT ITS STORY TEAM ▶")
-        : h("button", {type: "button", onclick: () => toTab("battles")}, "PUT IT IN A BATTLE ▶"))));
+        : h("button", {type: "button", onclick: () => toTab("battles")}, own.length ? "SEE AND CHANGE ITS TEAM ▶" : "PUT IT IN A BATTLE ▶"))));
   if (!npcTab) npcTab = "sprites";
   const tabBtn = (id, label) => h("button", {type: "button", role: "tab", class: "small" + (npcTab === id ? " primary" : ""), "aria-selected": String(npcTab === id), onclick: () => toTab(id)}, label);
   const tabs = h("div", {class: "chartabs", role: "tablist", id: "char-tabs", "aria-label": "Parts of the NPC page"}, tabBtn("sprites", "SPRITES"), tabBtn("battles", "BATTLES"), tabBtn("about", "ABOUT"));
@@ -8754,7 +8797,7 @@ function renderNpcPage(n) {
     trainerShowcase(sp, n.name) || h("div", {class: "empty", style: "margin-top:10px"}, "No sprites yet: make them in the trainer studio."));
   const aboutTab = h("div", {class: "charabout"},
     h("div", {class: "charside"}, h("div", {class: "factrows"}, h("div", {}, h("span", {}, "Name"), n.name || "NPC"), h("div", {}, h("span", {}, "Made by"), n.by ? person(n.by) : "someone"),
-        h("div", {}, h("span", {}, "Battles"), role ? shownRoles.map((r, i) => [i ? " and " : "", h("button", {type: "button", class: "linkish", onclick: () => openCharacter(r)}, charName(r))]).flat() : "none yet")),
+        h("div", {}, h("span", {}, "Battles"), role ? shownRoles.map((r, i) => [i ? " and " : "", h("button", {type: "button", class: "linkish", onclick: () => openCharacter(r)}, charName(r))]).flat() : own.length ? own.length : "none yet")),
       h("div", {style: "margin-top:8px"}, h("span", {class: "sub"}, "Who is this? Where do you meet them?"), about),
       // Anyone may delete an NPC (2026-11-24, Arvind: "jeg klarer ikke å slette npcs": the button showed only for the person who
       // made it, and another member had made the NPC). Deleting writes a new row with deleted: true, so it can be undone from the history.
@@ -8782,7 +8825,8 @@ function npcBattles(n, status) {
       return h("div", {}, (n.name || "This NPC") + " plays ", h("button", {type: "button", class: "link", onclick: () => openCharacter(r, "team")}, charName(r)),
         " (" + (r.battles || 0) + " battles)" + (cl.assigned_by ? ", put there by " + person(cl.assigned_by) : "") + ". Its story team is built on that page; anyone can change it."); }));
   if (claims === null) { loadClaims().then(() => { if (npcOpen === n.id) renderNpcPage(npcs.get(n.id) || n); }).catch(() => {}); return h("div", {class: "sub"}, "Loading the roles..."); }
-  const free = (DEX.characters || []).filter(c => { const cl = claimOf(c.id); return !cl.by && !cl.npc && ownerIs(c); });
+  const free = (DEX.characters || []).filter(c => { const cl = claimOf(c.id); return !cl.by && !cl.npc && ownerIs(c); }), game = npcGame(n.id);
+  const mine = game && game.b ? h("div", {class: "battles"}, h("div", {class: "sub"}, "The team in the game now. Anyone may change it; the next build of the game takes it in."), ...btPlaces(btById(game.b))) : null;
   const roleSel = h("select", {"aria-label": "Role"}, h("option", {value: ""}, "Choose a trainer nobody has claimed"),
     free.map(c => h("option", {value: c.id}, charName(c) + " (" + roughBattles(c.battles || 0) + ")")));
   const putRole = async () => {
@@ -8793,7 +8837,7 @@ function npcBattles(n, status) {
     try { await saveEdit("claim", "claim-" + c.id, data); claims.set(c.id, data); status.textContent = ""; openCharacter(c, "team"); }
     catch (err) { status.textContent = err.message; }
   };
-  return h("div", {class: "box", style: "margin-top:14px"}, h("h3", {style: "margin-top:0"}, "Battles"),
+  return h("div", {class: "box", style: "margin-top:14px"}, h("h3", {style: "margin-top:0"}, "Battles"), mine, mine ? h("h4", {}, "Play a story trainer too") : null,
     h("div", {class: "sub"}, "Put " + (n.name || "this NPC") + " on one of the trainers nobody in the group has claimed: it then fights that trainer's battles, with a story team you build on the trainer's page (the levels, sizes and moves are made for you). A person who claims the trainer later takes it over and keeps the story team."),
     free.length ? h("div", {class: "storyline"}, roleSel, h("button", {type: "button", onclick: ev => sure(ev.currentTarget, "Really put " + (n.name || "it") + " there?", putRole)}, "Put it there"))
       : h("div", {class: "sub"}, "Every trainer is taken."));
@@ -8807,7 +8851,7 @@ function npcSection(test, withCreate) {
       return h("button", {type: "button", class: "card charcard" + (secret ? " spoilcard" : ""), onclick: secret ? () => { showSecret(npcKeys(n)); renderCharacters(); } : () => openNpc(n.id)},
         charPreview(n.sprite, null), h("div", {class: "charinfo"},
         h("b", {}, noNames ? "An NPC" : n.name || "NPC"), n.by && !noNames ? h("div", {class: "sub"}, "by " + person(n.by)) : null,
-        role && !noNames ? h("span", {class: "badge taken"}, shownRoles.length ? "plays " + rolesText(shownRoles) : "plays a trainer") : null,
+        role && !noNames ? h("span", {class: "badge taken"}, shownRoles.length ? "plays " + rolesText(shownRoles) : "plays a trainer") : noNames ? null : h("span", {class: "badge taken", hidden: true, "data-npc-game": n.id}),
         secret ? h("span", {class: "spoiltap"}, noNames ? "TAP TO SHOW WHO" : "TAP TO SHOW THE PICTURE") : null)); })) : h("div", {class: "sub"}, "No NPCs yet."),
     withCreate === false ? null : createNpcBox());
 }
