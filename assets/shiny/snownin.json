@@ -4,27 +4,27 @@
   "#2b372e": "#2b372e",
   "#363a3c": "#363a3c",
   "#3b3f40": "#3b3f40",
-  "#a56b32": "#a56b32",
-  "#aa7740": "#aa7740",
-  "#ca893b": "#ca893b",
-  "#d5b86f": "#d5b86f",
-  "#ddb656": "#ddb656",
-  "#019fda": "#019fda",
-  "#77a9c2": "#77a9c2",
-  "#0db8eb": "#0db8eb",
-  "#63d3eb": "#63d3eb",
-  "#a2cade": "#a2cade",
+  "#a56b32": "#4a2f86",
+  "#aa7740": "#5a3a9c",
+  "#ca893b": "#6a48b0",
+  "#d5b86f": "#8a68cc",
+  "#ddb656": "#9474d4",
+  "#019fda": "#5cb82c",
+  "#77a9c2": "#8ccc58",
+  "#0db8eb": "#74d838",
+  "#63d3eb": "#a4ec5c",
+  "#a2cade": "#c8f490",
   "#324c30": "#324c30",
-  "#533962": "#185038",
+  "#533962": "#2c6a1c",
   "#282b2e": "#282b2e",
   "#33293d": "#33293d",
-  "#4f605d": "#a04868",
-  "#5f6b76": "#b05078",
-  "#738ca2": "#d07098",
-  "#8d99a3": "#e080a0",
-  "#b1c2d8": "#f8a8c8",
-  "#c4d1ea": "#f8c0d8",
-  "#c7d8f3": "#f8c8d8",
+  "#4f605d": "#5a4a80",
+  "#5f6b76": "#66548e",
+  "#738ca2": "#7c6aa4",
+  "#8d99a3": "#9484b8",
+  "#b1c2d8": "#c0b2dc",
+  "#c4d1ea": "#ccc0e6",
+  "#c7d8f3": "#d2c8ec",
   "#d8e4f9": "#d8e4f9",
   "#edf1fd": "#edf1fd",
   "#ecf2fb": "#ecf2fb",
@@ -35,18 +35,18 @@
   "#000306": "#000306",
   "#242c33": "#242c33",
   "#f0f4fd": "#f0f4fd",
-  "#917f45": "#917f45",
-  "#515754": "#a04060",
-  "#046c99": "#a85078",
-  "#bddcf9": "#f8c8e0",
-  "#cac4b3": "#f8b0c8",
-  "#879a92": "#e07898",
-  "#1590c1": "#1590c1",
-  "#0874c6": "#0874c6",
-  "#52baec": "#52baec",
-  "#5a487e": "#306038",
-  "#613012": "#613012",
-  "#713e8b": "#006848"
+  "#917f45": "#5a3a9c",
+  "#515754": "#5a4a80",
+  "#046c99": "#3c7c1c",
+  "#bddcf9": "#d2c8ec",
+  "#cac4b3": "#ccc0e6",
+  "#879a92": "#9484b8",
+  "#1590c1": "#5cb82c",
+  "#0874c6": "#4a9c24",
+  "#52baec": "#a4ec5c",
+  "#5a487e": "#5a487e",
+  "#613012": "#3a2470",
+  "#713e8b": "#713e8b"
  },
  "sliders": [
   {
@@ -57,7 +57,7 @@
     "#d5b86f",
     "#ddb656"
    ],
-   "keep": false,
+   "keep": true,
    "adj": null
   },
   {
@@ -68,33 +68,29 @@
     "#63d3eb",
     "#a2cade"
    ],
-   "keep": false,
+   "keep": true,
    "adj": null
   },
   {
    "colours": [
     "#324c30"
    ],
-   "keep": false,
+   "keep": true,
    "adj": null
   },
   {
    "colours": [
     "#533962"
    ],
-   "keep": false,
-   "adj": {
-    "hue": -150,
-    "sat": 0,
-    "light": 0
-   }
+   "keep": true,
+   "adj": null
   },
   {
    "colours": [
     "#282b2e",
     "#33293d"
    ],
-   "keep": false,
+   "keep": true,
    "adj": null
   },
   {
@@ -107,13 +103,8 @@
     "#c4d1ea",
     "#c7d8f3"
    ],
-   "keep": false,
-   "adj": {
-    "tint": true,
-    "hue": 0,
-    "sat": 0.86,
-    "light": 0.1
-   }
+   "keep": true,
+   "adj": null
   },
   {
    "colours": [
@@ -127,14 +118,33 @@
    "adj": null
   }
  ],
- "over": {},
+ "over": {
+  "#a56b32": "#4a2f86",
+  "#aa7740": "#5a3a9c",
+  "#ca893b": "#6a48b0",
+  "#d5b86f": "#8a68cc",
+  "#ddb656": "#9474d4",
+  "#019fda": "#5cb82c",
+  "#77a9c2": "#8ccc58",
+  "#0db8eb": "#74d838",
+  "#63d3eb": "#a4ec5c",
+  "#a2cade": "#c8f490",
+  "#533962": "#2c6a1c",
+  "#4f605d": "#5a4a80",
+  "#5f6b76": "#66548e",
+  "#738ca2": "#7c6aa4",
+  "#8d99a3": "#9484b8",
+  "#b1c2d8": "#c0b2dc",
+  "#c4d1ea": "#ccc0e6",
+  "#c7d8f3": "#d2c8ec"
+ },
  "outline": [
   "#363a3c",
   "#3b3f40",
   "#2b372e"
  ],
- "why": "The greys get a pink tint. The orange and the blue stay",
+ "why": "Piccolo (Arvind 23 Dec): white cape, purple turban, green jewel",
  "front": "https://hlkabnevaljtrbldgeqm.supabase.co/storage/v1/object/public/art/tries/snownin/237-1-5a885c60-image.png",
- "at": "2026-12-21T13:18:10.000Z",
- "by": "Claude (automatic shiny)"
+ "at": "2026-12-23T07:20:00.000Z",
+ "by": "Claude (Arvind: Piccolo)"
 }
