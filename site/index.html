@@ -6187,7 +6187,7 @@ const OPEN_TEAMS = true;
 const ownerIs = c => !c || !c.owner || person(me()) === person(c.owner);
 const ownerOk = c => OPEN_TEAMS || ownerIs(c);
 // Who is editing: the name on top, else a name picked once in the bar over a story team. A save never waits for it.
-const teamEditor = () => person(me()) || remember.get("team-editor") || "";
+const teamEditor = () => person(me()) || "";      // the name at the top of the page (2026-12-23, Arvind: no "Arvind / Emil" buttons, "det kan du se på hvem vi er logget inn som")
 const editStamp = () => ({by: teamEditor(), at: new Date().toISOString()});
 const editWords = e => e ? "✎ Changed by " + (e.by || "somebody") + (e.at ? " " + new Date(e.at).toLocaleDateString("en-GB", {day: "numeric", month: "short"}) + " " + new Date(e.at).toTimeString().slice(0, 5) : "") : "";
 const teamEdit = t => t && t.edited_at ? {by: t.edited_by, at: t.edited_at} : null;
@@ -7240,17 +7240,15 @@ function renderCharacterPage(c) {
         !t && gen.length && gen.length < b.size ? h("div", {class: "bline sub"}, "This battle has room for " + (b.size - gen.length) + " more: add lines to your story team.") : null,
         h("details", {class: "spoiler bline"}, h("summary", {}, "The original team in Origin (spoiler)"), h("div", {class: "sub"}, b.original)));
     }));
-    // the bar over the team: who is editing (a name is never needed), who changed the story team last, and the switch for the context
-    const who = teamEditor(), storyBy = editWords((claimOf(storyHome(c.id)).edits || {}).story);
-    const pickMe = n => h("button", {type: "button", class: "small" + (who === n ? " primary" : ""), "aria-pressed": String(who === n), onclick: () => { remember.set("team-editor", who === n ? "" : n); openCharacter(c); }}, n);
+    // the bar over the team: who changed the story team last, and the switch for the context
+    const storyBy = editWords((claimOf(storyHome(c.id)).edits || {}).story);
     const ctxBtn = h("button", {type: "button", class: "small" + (ctxOn() ? " primary" : ""), "aria-pressed": String(ctxOn()), onclick: async ev => {
       if (ctxOn()) { remember.set("battle-context", "0"); openCharacter(c); return; }
       ev.currentTarget.disabled = true; remember.set("battle-context", "1");
       try { if (!BT.data) await loadBattles(); } catch (err) { remember.set("battle-context", "0"); status.textContent = err.message; }
       openCharacter(c); }}, ctxOn() ? "Hide what happens in each battle" : "Show what happens in each battle (story spoilers)");
     if ((ctxOn() || PLACED.has(c.id)) && !BT.data && !BT.loading && !BT.error) { BT.loading = true; loadBattles().catch(err => { BT.error = err.message; }).then(() => { BT.loading = false; if (charOpen === c.id) openCharacter(c); }); }
-    const editBar = h("div", {class: "editbar"}, OPEN_TEAMS && !isMine ? h("span", {class: "sub"}, person(me()) ? h("span", {}, "You change this team as ", h("b", {}, person(me())), ".") : "You change this team as:", person(me()) ? null : [" ", pickMe("Arvind"), " ", pickMe("Emil")],
-      cl.by ? " It stays " + person(cl.by) + "'s trainer." : "") : null, storyBy ? h("span", {class: "bedit"}, storyBy) : null, ctxBtn);
+    const editBar = h("div", {class: "editbar"}, storyBy ? h("span", {class: "bedit"}, storyBy) : null, ctxBtn);
     const idea = ctxOn() && BT.data && (BT.data.ideas || {})[c.id];
     main = h("div", {class: "charmain"},
       h("h3", {id: "char-team", style: "margin-top:0"}, !isMine && cl.by && !npcHere ? person(cl.by) + "'s story team" : npcHere ? (npcHere2 ? (npcHere.name || "NPC") + " and " + (npcHere2.name || "NPC") : npcHere.name || "The NPC") + "'s story team" : "Your story team"),
