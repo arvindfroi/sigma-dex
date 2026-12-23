@@ -42908,18 +42908,18 @@
         "hidden": "Vocal Virtuoso"
       },
       "base_stats": {
-        "hp": 125,
-        "attack": 65,
-        "defense": 70,
-        "sp_attack": 120,
-        "sp_defense": 85,
-        "speed": 50
+        "hp": 145,
+        "attack": 75,
+        "defense": 80,
+        "sp_attack": 140,
+        "sp_defense": 100,
+        "speed": 60
       },
       "ev_yield": {
         "sp_attack": 3
       },
       "catch_rate": 3,
-      "base_exp": 261,
+      "base_exp": 270,
       "growth_rate": "slow",
       "base_friendship": 100,
       "gender": "genderless",
