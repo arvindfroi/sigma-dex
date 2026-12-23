@@ -128,6 +128,46 @@
   "preview_seconds": 169.2
  },
  {
+  "id": "kanto_gym_battle",
+  "title": "Kanto Gym Leader battle",
+  "where": "Every Kanto gym leader battle, first battles and rematches.",
+  "over": 1127,
+  "locked": "2026-12-23",
+  "instruments": [
+   "Synth brass",
+   "Piano",
+   "Electric piano",
+   "Square lead",
+   "Flute",
+   "Clarinet",
+   "French horn",
+   "Music box",
+   "Vibraphone",
+   "Strings",
+   "Organ",
+   "Choir",
+   "Overdrive guitar",
+   "Slap bass",
+   "Synth bass",
+   "Fretless bass",
+   "Orchestra hit",
+   "Timpani",
+   "Reverse cymbal",
+   "Drums"
+  ],
+  "replaces": {
+   "1127": "The main rival in all his own battles. The Kanto gym leaders play a Sigma song instead."
+  },
+  "seconds": 231.9,
+  "loop_from": 5.5,
+  "bpm": 176,
+  "tracks": 21,
+  "notes": 17869,
+  "preview": "music/sigma/kanto_gym_battle.mp3",
+  "midi": "music/sigma/kanto_gym_battle.mid",
+  "preview_seconds": 261.9
+ },
+ {
   "id": "elite_four_battle",
   "title": "Elite Four battle",
   "where": "Every Elite Four battle, first round and rematches.",
@@ -207,8 +247,7 @@
    "Drums"
   ],
   "replaces": {
-   "1124": "A few late-game fights. The champion battle plays a Sigma song instead.",
-   "1127": "The Kanto gym leaders, and the main rival in his rival battles."
+   "1124": "A few late-game fights. The champion battle plays a Sigma song instead."
   },
   "seconds": 158.1,
   "loop_from": 0.0,
