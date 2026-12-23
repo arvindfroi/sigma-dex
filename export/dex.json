@@ -7370,7 +7370,7 @@
           },
           {
             "level": 25,
-            "move": "Poison Gas"
+            "move": "Icicle Spear"
           },
           {
             "level": 28,
@@ -10809,16 +10809,16 @@
             "move": "Rock Slide"
           },
           {
-            "level": 36,
-            "move": "Dynamic Punch"
+            "level": 38,
+            "move": "Stealth Rock"
           },
           {
-            "level": 36,
+            "level": 39,
             "move": "Low Kick"
           },
           {
-            "level": 38,
-            "move": "Stealth Rock"
+            "level": 40,
+            "move": "Dynamic Punch"
           },
           {
             "level": 44,
@@ -40333,7 +40333,7 @@
           },
           {
             "level": 55,
-            "move": "Psycho Boost"
+            "move": "Dream Eater"
           },
           {
             "level": 60,
@@ -59055,6 +59055,10 @@
             "move": "Earth Power"
           },
           {
+            "level": 60,
+            "move": "Dragon Pulse"
+          },
+          {
             "level": 68,
             "move": "Nasty Plot"
           },
@@ -61965,6 +61969,18 @@
           {
             "level": 49,
             "move": "Sucker Punch"
+          },
+          {
+            "level": 55,
+            "move": "Swords Dance"
+          },
+          {
+            "level": 60,
+            "move": "Knock Off"
+          },
+          {
+            "level": 65,
+            "move": "Psycho Cut"
           }
         ],
         "tm_hm": [
