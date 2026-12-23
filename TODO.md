@@ -47,9 +47,9 @@ DS sprites for Origin HeartGold (approved in the sprite studio, not counted in t
 | DS back sprite 80x80 | 241 / 241 |
 | DS icon 32x32 | 241 / 241 |
 
-## Open dex slots (13)
+## Open dex slots (0)
 
-#200, #201, #202, #203, #204, #205, #206, #207, #208, #209, #210, #211, #212
+None
 
 ## Missing per Pokemon
 
@@ -66,30 +66,30 @@ DS sprites for Origin HeartGold (approved in the sprite studio, not counted in t
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #4 [Waffy](data/species/waffy.yaml) - 97%
+### #4 [Torchbat](data/species/torchbat.yaml) - 97%
 
 - **Location:** encounters
 
-### #5 [Wealther](data/species/wealther.yaml) - 83%
-
-- **Location:** encounters
-- **Art:** front sprite, front animation frame, back sprite, icon
-
-### #6 [Warrallier](data/species/warrallier.yaml) - 83%
+### #5 [Princinder](data/species/heatbat.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #7 [Torchbat](data/species/torchbat.yaml) - 97%
-
-- **Location:** encounters
-
-### #8 [Princinder](data/species/heatbat.yaml) - 83%
+### #6 [Monarkhan](data/species/blazterra.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #9 [Monarkhan](data/species/blazterra.yaml) - 83%
+### #7 [Waffy](data/species/waffy.yaml) - 97%
+
+- **Location:** encounters
+
+### #8 [Wealther](data/species/wealther.yaml) - 83%
+
+- **Location:** encounters
+- **Art:** front sprite, front animation frame, back sprite, icon
+
+### #9 [Warrallier](data/species/warrallier.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
@@ -109,552 +109,552 @@ DS sprites for Origin HeartGold (approved in the sprite studio, not counted in t
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #13 [Bolthook](data/species/bolthook.yaml) - 83%
+### #13 [Blutie](data/species/coati.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #14 [Wump](data/species/wump.yaml) - 83%
+### #14 [Coatail](data/species/coatail.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #15 [Twemp](data/species/twemp.yaml) - 83%
+### #15 [Pipwi](data/species/pipwi.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #16 [Florantula](data/species/florantula.yaml) - 83%
+### #16 [Tropstrich](data/species/pipwi-utv.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #17 [Pipwi](data/species/pipwi.yaml) - 83%
+### #17 [Wump](data/species/wump.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #18 [Tropstrich](data/species/pipwi-utv.yaml) - 83%
+### #18 [Twemp](data/species/twemp.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #19 [Blutie](data/species/coati.yaml) - 83%
+### #19 [Florantula](data/species/florantula.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #20 [Coatail](data/species/coatail.yaml) - 83%
+### #20 [Tinky](data/species/tinky.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #21 [Cowfin](data/species/cowfin.yaml) - 83%
+### #21 [Motinky](data/species/motinky.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #22 [Mooceon](data/species/mooceon.yaml) - 83%
+### #22 [Gortiki](data/species/gortiki.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #23 [Lapper](data/species/lapper.yaml) - 83%
+### #23 [Fleuroom](data/species/fleuroom.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #24 [Brawleo](data/species/brawleo.yaml) - 83%
+### #24 [Sporeshade](data/species/fleuroom-utvikling.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #25 [Sigmanian Sudowoodo](data/species/sigmanian-sudowoodo.yaml) - 83%
+### #25 [Rainbro](data/species/rainbro.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #26 [Snobbit](data/species/icy-freeze.yaml) - 83%
+### #26 [Lapper](data/species/lapper.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #27 [Freezrick](data/species/freezrick.yaml) - 83%
+### #27 [Brawleo](data/species/brawleo.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #28 [Bulbtle](data/species/bulbtle.yaml) - 83%
+### #28 [Stonma](data/species/stonma.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #29 [Bulbtoise](data/species/bulbtoise.yaml) - 83%
+### #29 [Sigmauler](data/species/sigmauler.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #30 [Wispole](data/species/wispole.yaml) - 83%
+### #30 [Apeshii](data/species/apeshit.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #31 [Croakble](data/species/croakble.yaml) - 83%
+### #31 [Julius](data/species/julius.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #32 [Galfrogtom](data/species/galfrogtom.yaml) - 83%
+### #32 [Conqrilla](data/species/yanklet.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #33 [Cloudgnome](data/species/cloudgnome.yaml) - 83%
+### #33 [Gorambe](data/species/harambe.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #34 [Cloudjest](data/species/cloudjester.yaml) - 83%
+### #34 [Cloudgnome](data/species/cloudgnome.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #35 [Sigmanian Eiscue](data/species/eiscue.yaml) - 83%
+### #35 [Cloudjest](data/species/cloudjester.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #36 [Rainbro](data/species/rainbro.yaml) - 83%
+### #36 [Diedo](data/species/diedo.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #37 [Nukfae](data/species/nukfae.yaml) - 83%
+### #37 [Seraphinen](data/species/seraphinnen.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #38 [Toxiren](data/species/toxiren.yaml) - 83%
+### #38 [Tomatnator](data/species/tomaterdander.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #39 [Stonma](data/species/stonma.yaml) - 83%
+### #39 [Crappymeal](data/species/crappy-meal.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #40 [Sigmauler](data/species/sigmauler.yaml) - 83%
+### #40 [Cabat](data/species/catbat.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #41 [Tinky](data/species/tinky.yaml) - 83%
+### #41 [Cobramp](data/species/cobrabat.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #42 [Motinky](data/species/motinky.yaml) - 83%
+### #42 [Vires](data/species/vires.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #43 [Gortiki](data/species/gortiki.yaml) - 83%
+### #43 [Flurina](data/species/flurina.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #44 [Chebbi](data/species/chebbi.yaml) - 83%
+### #44 [Obsidog](data/species/obsidog.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #45 [Devampry](data/species/devampry.yaml) - 83%
+### #45 [Geronimok](data/species/obsidog-utvikling.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #46 [Chillalit](data/species/chillalit.yaml) - 83%
+### #46 [Puptive](data/species/darkgonark.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #47 [Zapana](data/species/zapana.yaml) - 83%
+### #47 [Detepup](data/species/detecup.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #48 [Ampeel](data/species/ampeel.yaml) - 83%
+### #48 [Snobbit](data/species/icy-freeze.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #49 [Tomatnator](data/species/tomaterdander.yaml) - 83%
+### #49 [Freezrick](data/species/freezrick.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #50 [Crappymeal](data/species/crappy-meal.yaml) - 83%
+### #50 [Sigmanian Komala](data/species/sigmanian-komala.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #51 [Beatld](data/species/beatld.yaml) - 83%
+### #51 [Dahrugula](data/species/dahrugula.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #52 [Fleuroom](data/species/fleuroom.yaml) - 83%
+### #52 [Riftbloom](data/species/riftbloom.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #53 [Sporeshade](data/species/fleuroom-utvikling.yaml) - 83%
+### #53 [riftlees](data/species/riftlees.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #54 [Hippore](data/species/hippore.yaml) - 83%
+### #54 [Leadling](data/species/leadling.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #55 [Docuphant](data/species/docuphant.yaml) - 83%
+### #55 [Leadleak](data/species/leadling-utvikling.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #56 [Razox](data/species/razox.yaml) - 83%
+### #56 [Blylem](data/species/blylem.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #57 [Sigmanian Unown](data/species/bulgarian-unown.yaml) - 83%
+### #57 [Shadeem](data/species/shadeem.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #58 [Unknighted](data/species/united.yaml) - 83%
+### #58 [Shadrove](data/species/shadrove.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #59 [Hairyen](data/species/hairyen.yaml) - 83%
+### #59 [Beatld](data/species/beatld.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #60 [Panzerien](data/species/panzerien.yaml) - 83%
+### #60 [Limulk](data/species/limulk.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #61 [Nucloid](data/species/nucloid.yaml) - 83%
+### #61 [Mortbulk](data/species/mortbulk.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #62 [Nuclobyl](data/species/nuclobyl.yaml) - 83%
+### #62 [Big Musi](data/species/big-musi.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #63 [Apeshii](data/species/apeshit.yaml) - 83%
+### #63 [Sparktera](data/species/zapitera-mindre-utv.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #64 [Julius](data/species/julius.yaml) - 83%
+### #64 [Zapitera](data/species/zapitera.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #65 [Conqrilla](data/species/yanklet.yaml) - 83%
+### #65 [Skiirtle](data/species/skiirtle.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #66 [Gorambe](data/species/harambe.yaml) - 83%
+### #66 [McSkiirtle](data/species/mcskiirtle.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #67 [Anjane](data/species/anjane.yaml) - 83%
+### #67 [Bulbtle](data/species/bulbtle.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #68 [Janenon](data/species/janenon.yaml) - 83%
+### #68 [Bulbtoise](data/species/bulbtoise.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #69 [Saucerl](data/species/saucerl.yaml) - 83%
+### #69 [Recyclex](data/species/cyclex.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #70 [Abyssys](data/species/abyssys.yaml) - 83%
+### #70 [Terratyson](data/species/gaiafinn.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #71 [Octopearl](data/species/octopearl.yaml) - 83%
+### #71 [Wispole](data/species/wispole.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #72 [Cryoblade](data/species/cryoblade.yaml) - 83%
+### #72 [Croakble](data/species/croakble.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #73 [Roostasaur](data/species/roostasaur.yaml) - 83%
+### #73 [Galfrogtom](data/species/galfrogtom.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #74 [Leadling](data/species/leadling.yaml) - 83%
+### #74 [Zapana](data/species/zapana.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #75 [Leadleak](data/species/leadling-utvikling.yaml) - 83%
+### #75 [Ampeel](data/species/ampeel.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #76 [Blylem](data/species/blylem.yaml) - 83%
+### #76 [Strawboo](data/species/strawboo.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #77 [Globzar](data/species/iglomodo-mindre-utv.yaml) - 83%
+### #77 [Wreckingbo](data/species/wreckingboo.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #78 [Iglomodo](data/species/iglomodo.yaml) - 83%
+### #78 [Wreckdrake](data/species/wreckingdrake.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #79 [Furamire](data/species/furamire.yaml) - 83%
+### #79 [Razershell](data/species/razershell.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #80 [Ciggiti](data/species/ciggiti.yaml) - 83%
+### #80 [Crabatoa](data/species/crabatoa.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #81 [Chuchar](data/species/chuchar.yaml) - 83%
+### #81 [Phantomb](data/species/phantomb.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #82 [Parahaunt](data/species/parahaunt.yaml) - 83%
+### #82 [Phantail](data/species/sjef.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #83 [Puptive](data/species/darkgonark.yaml) - 83%
+### #83 [Anjane](data/species/anjane.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #84 [Detepup](data/species/detecup.yaml) - 83%
+### #84 [Janenon](data/species/janenon.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #85 [Snownin](data/species/snownin.yaml) - 83%
+### #85 [Ghurtling](data/species/ghurtling.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #86 [Verrith](data/species/verrith.yaml) - 83%
+### #86 [Ghurtle](data/species/ghurtle.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #87 [Sigmanian Komala](data/species/sigmanian-komala.yaml) - 83%
+### #87 [Ghortoise](data/species/ghortoise.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #88 [Dahrugula](data/species/dahrugula.yaml) - 83%
+### #88 [Racedent](data/species/racedent.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #89 [Vires](data/species/vires.yaml) - 83%
+### #89 [Ratpid](data/species/ratpid.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #90 [Flurina](data/species/flurina.yaml) - 83%
+### #90 [Hairyen](data/species/hairyen.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #91 [Dragem](data/species/dragem.yaml) - 83%
+### #91 [Panzerien](data/species/panzerien.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #92 [Quimsy](data/species/quimsy.yaml) - 83%
+### #92 [Clut](data/species/clut.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #93 [ROKU](data/species/roku.yaml) - 83%
+### #93 [Sigmanian Eiscue](data/species/eiscue.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #94 [Skiirtle](data/species/skiirtle.yaml) - 83%
+### #94 [S.Rotom](data/species/s-rotom.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #95 [McSkiirtle](data/species/mcskiirtle.yaml) - 83%
+### #95 [Saucerl](data/species/saucerl.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #96 [Ambuger](data/species/ambuger.yaml) - 83%
+### #96 [Abyssys](data/species/abyssys.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #97 [Ambrr](data/species/ambcoptr.yaml) - 83%
+### #97 [Octopearl](data/species/octopearl.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #98 [Rhamp](data/species/rhamp.yaml) - 83%
+### #98 [Aquat](data/species/surfer.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #99 [Tortoplasm](data/species/tortoplasm.yaml) - 83%
+### #99 [Aquway](data/species/subwaysurfer.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #100 [Fossitoise](data/species/tortoplasm-utviklet.yaml) - 83%
+### #100 [Aqualoom](data/species/aqualoom.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #101 [Slothbaby](data/species/slothbaby.yaml) - 83%
+### #101 [Jawie](data/species/jawie.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #102 [Slothku](data/species/slothbaby-utviklet.yaml) - 83%
+### #102 [Jawbreaker](data/species/jawbreaker.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #103 [Terratyson](data/species/gaiafinn.yaml) - 83%
+### #103 [Docuphant](data/species/docuphant.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #104 [Obsidog](data/species/obsidog.yaml) - 83%
+### #104 [Hippore](data/species/hippore.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #105 [Geronimok](data/species/obsidog-utvikling.yaml) - 83%
+### #105 [Razox](data/species/razox.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #106 [Slamquake](data/species/slamquake.yaml) - 83%
+### #106 [Nukfae](data/species/nukfae.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #107 [Limulk](data/species/limulk.yaml) - 83%
+### #107 [Toxiren](data/species/toxiren.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #108 [Mortbulk](data/species/mortbulk.yaml) - 83%
+### #108 [Nucloid](data/species/nucloid.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #109 [Big Musi](data/species/big-musi.yaml) - 83%
+### #109 [Nuclobyl](data/species/nuclobyl.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #110 [Phantomb](data/species/phantomb.yaml) - 83%
+### #110 [G-Circuit](data/species/giga-circuit.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #111 [Phantail](data/species/sjef.yaml) - 83%
+### #111 [Pyrax](data/species/pyrax.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #112 [Oraclet](data/species/oraclet.yaml) - 83%
+### #112 [Fusorax](data/species/fusorax.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #113 [Oraclaw](data/species/oraclaw.yaml) - 83%
+### #113 [Nova](data/species/staraxe.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #114 [Minimonk](data/species/alminimonk.yaml) - 83%
+### #114 [Globzar](data/species/iglomodo-mindre-utv.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #115 [Aminimonk](data/species/alminimonk-utvikling.yaml) - 83%
+### #115 [Iglomodo](data/species/iglomodo.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #116 [Sparktera](data/species/zapitera-mindre-utv.yaml) - 83%
+### #116 [Sealma](data/species/whaldrill0.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #117 [Zapitera](data/species/zapitera.yaml) - 83%
+### #117 [Narburr](data/species/whaldrill.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #118 [Viridub](data/species/viridub.yaml) - 83%
+### #118 [Whaldrill](data/species/whaldrill3.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #119 [Scarmane](data/species/viridub-utvikling.yaml) - 83%
+### #119 [Leo](data/species/leo.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #120 [Shadeem](data/species/shadeem.yaml) - 83%
+### #120 [Leorime](data/species/leorime.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #121 [Shadrove](data/species/shadrove.yaml) - 83%
+### #121 [Leothrax](data/species/leothrax.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #122 [Autuman](data/species/autuman.yaml) - 83%
+### #122 [Snownin](data/species/snownin.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
@@ -664,591 +664,591 @@ DS sprites for Origin HeartGold (approved in the sprite studio, not counted in t
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #124 [Jawie](data/species/jawie.yaml) - 83%
+### #124 [Autuman](data/species/autuman.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #125 [Jawbreaker](data/species/jawbreaker.yaml) - 83%
+### #125 [Basilikan](data/species/basilikan.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #126 [Dreadipede](data/species/dreadipede.yaml) - 83%
+### #126 [Mossodon](data/species/mossodon.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #127 [Dreadfang](data/species/dreadfang.yaml) - 83%
+### #127 [Vecrot](data/species/vecrot.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #128 [Aquat](data/species/surfer.yaml) - 83%
+### #128 [Verrith](data/species/verrith.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #129 [Aquway](data/species/subwaysurfer.yaml) - 83%
+### #129 [Paradoxia](data/species/paradoxia.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #130 [Grincho](data/species/grincho.yaml) - 83%
+### #130 [Crysteel](data/species/crysteel.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #131 [Charcadet](data/species/glac-pee-mindre-evo.yaml) - 83%
+### #131 [Crystax](data/species/crystax.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #132 [Glacépée](data/species/glac-p-e.yaml) - 83%
+### #132 [Minimonk](data/species/alminimonk.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #133 [Diedo](data/species/diedo.yaml) - 83%
+### #133 [Aminimonk](data/species/alminimonk-utvikling.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #134 [Seraphinen](data/species/seraphinnen.yaml) - 83%
+### #134 [Slothbaby](data/species/slothbaby.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #135 [Riftbloom](data/species/riftbloom.yaml) - 83%
+### #135 [Slothku](data/species/slothbaby-utviklet.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #136 [riftlees](data/species/riftlees.yaml) - 83%
+### #136 [Slamquake](data/species/slamquake.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #137 [G-Circuit](data/species/giga-circuit.yaml) - 83%
+### #137 [Dinoactyl](data/species/dinoactyl.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #138 [Strawboo](data/species/strawboo.yaml) - 83%
+### #138 [Dragem](data/species/dragem.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #139 [Wreckingbo](data/species/wreckingboo.yaml) - 83%
+### #139 [Cryoblade](data/species/cryoblade.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #140 [Wreckdrake](data/species/wreckingdrake.yaml) - 83%
+### #140 [Bolthook](data/species/bolthook.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #141 [Rosie](data/species/rosie.yaml) - 83%
+### #141 [Beareter](data/species/beareter.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #142 [Rosievoir](data/species/rosievoir.yaml) - 83%
+### #142 [Voraxia](data/species/voraxia.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #143 [Sealma](data/species/whaldrill0.yaml) - 83%
+### #143 [Tenebravis](data/species/tenebravis.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #144 [Narburr](data/species/whaldrill.yaml) - 83%
+### #144 [Viridub](data/species/viridub.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #145 [Whaldrill](data/species/whaldrill3.yaml) - 83%
+### #145 [Scarmane](data/species/viridub-utvikling.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #146 [Venofrib](data/species/venofrib.yaml) - 83%
+### #146 [Dompap](data/species/dumpap.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #147 [Vendepiede](data/species/vendepiede.yaml) - 83%
+### #147 [Dompompous](data/species/dompap-evo.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #148 [Venorax](data/species/venorax.yaml) - 83%
+### #148 [Duntoday](data/species/daytard.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #149 [Paradoxia](data/species/paradoxia.yaml) - 83%
+### #149 [Plumbuzzz](data/species/plumbuzzz.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #150 [Crysteel](data/species/crysteel.yaml) - 83%
+### #150 [Demetiscet](data/species/demetiscet.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #151 [Crystax](data/species/crystax.yaml) - 83%
+### #151 [Subwooca](data/species/subwocada.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #152 [Whyrmshade](data/species/whyrmshade.yaml) - 83%
+### #152 [Cicadj](data/species/cicadj.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #153 [Abysspero](data/species/abysspero.yaml) - 83%
+### #153 [Venofrib](data/species/venofrib.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #154 [Aqualoom](data/species/aqualoom.yaml) - 83%
+### #154 [Vendepiede](data/species/vendepiede.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #155 [Cabat](data/species/catbat.yaml) - 83%
+### #155 [Venorax](data/species/venorax.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #156 [Cobramp](data/species/cobrabat.yaml) - 83%
+### #156 [Eivi](data/species/eiv.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #157 [Horaxigon](data/species/horaxigon.yaml) - 83%
+### #157 [Eivdawg](data/species/eivind.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #158 [Horaxander](data/species/horaxander.yaml) - 83%
+### #158 [Rosie](data/species/rosie.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #159 [Dinoactyl](data/species/dinoactyl.yaml) - 83%
+### #159 [Rosievoir](data/species/rosievoir.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #160 [Wondertusk](data/species/tusksir.yaml) - 83%
+### #160 [Quimsy](data/species/quimsy.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #161 [Steinar](data/species/steinar.yaml) - 83%
+### #161 [Grincho](data/species/grincho.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #162 [Steinarur](data/species/steinarur.yaml) - 83%
+### #162 [ROKU](data/species/roku.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #163 [Fleinar](data/species/fleinar.yaml) - 83%
+### #163 [Sigmanian Unown](data/species/bulgarian-unown.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #164 [Fleinmush](data/species/fleinmuch.yaml) - 83%
+### #164 [Unknighted](data/species/united.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #165 [Duntoday](data/species/daytard.yaml) - 83%
+### #165 [Oraclet](data/species/oraclet.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #166 [Plumbuzzz](data/species/plumbuzzz.yaml) - 83%
+### #166 [Oraclaw](data/species/oraclaw.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #167 [Demetiscet](data/species/demetiscet.yaml) - 83%
+### #167 [Ambuger](data/species/ambuger.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #168 [Racedent](data/species/racedent.yaml) - 83%
+### #168 [Ambrr](data/species/ambcoptr.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #169 [Ratpid](data/species/ratpid.yaml) - 83%
+### #169 [Tortoplasm](data/species/tortoplasm.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #170 [S.Rotom](data/species/s-rotom.yaml) - 83%
+### #170 [Fossitoise](data/species/tortoplasm-utviklet.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #171 [Eivi](data/species/eiv.yaml) - 83%
+### #171 [Rhamp](data/species/rhamp.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #172 [Eivdawg](data/species/eivind.yaml) - 83%
+### #172 [Steinar](data/species/steinar.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #173 [Subwooca](data/species/subwocada.yaml) - 83%
+### #173 [Steinarur](data/species/steinarur.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #174 [Cicadj](data/species/cicadj.yaml) - 83%
+### #174 [Fleinar](data/species/fleinar.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #175 [Ibur](data/species/ibur.yaml) - 83%
+### #175 [Fleinmush](data/species/fleinmuch.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #176 [Tbur](data/species/tbur.yaml) - 83%
+### #176 [Dreadipede](data/species/dreadipede.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #177 [Nebur](data/species/nebur.yaml) - 83%
+### #177 [Dreadfang](data/species/dreadfang.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #178 [Leo](data/species/leo.yaml) - 83%
+### #178 [Chebbi](data/species/chebbi.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #179 [Leorime](data/species/leorime.yaml) - 83%
+### #179 [Devampry](data/species/devampry.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #180 [Leothrax](data/species/leothrax.yaml) - 83%
+### #180 [Sigmanian Sudowoodo](data/species/sigmanian-sudowoodo.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #181 [Ghurtling](data/species/ghurtling.yaml) - 83%
+### #181 [Furamire](data/species/furamire.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #182 [Ghurtle](data/species/ghurtle.yaml) - 83%
+### #182 [Ciggiti](data/species/ciggiti.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #183 [Ghortoise](data/species/ghortoise.yaml) - 83%
+### #183 [Chuchar](data/species/chuchar.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #184 [Clut](data/species/clut.yaml) - 83%
+### #184 [Parahaunt](data/species/parahaunt.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #185 [Frankline](data/species/franklin.yaml) - 83%
+### #185 [Cowfin](data/species/cowfin.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #186 [Franklion](data/species/franklion.yaml) - 83%
+### #186 [Mooceon](data/species/mooceon.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #187 [Razershell](data/species/razershell.yaml) - 83%
+### #187 [Roostasaur](data/species/roostasaur.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #188 [Crabatoa](data/species/crabatoa.yaml) - 83%
+### #188 [Frankline](data/species/franklin.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #189 [Mossodon](data/species/mossodon.yaml) - 83%
+### #189 [Franklion](data/species/franklion.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #190 [Basilikan](data/species/basilikan.yaml) - 83%
+### #190 [Chillalit](data/species/chillalit.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #191 [Vecrot](data/species/vecrot.yaml) - 83%
+### #191 [Mantrage](data/species/kvartide.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #192 [Beareter](data/species/beareter.yaml) - 83%
+### #192 [Ibur](data/species/ibur.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #193 [Dompap](data/species/dumpap.yaml) - 83%
+### #193 [Tbur](data/species/tbur.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #194 [Dompompous](data/species/dompap-evo.yaml) - 83%
+### #194 [Nebur](data/species/nebur.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #195 [Mantrage](data/species/kvartide.yaml) - 83%
+### #195 [Charcadet](data/species/glac-pee-mindre-evo.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #196 [Nova](data/species/staraxe.yaml) - 83%
+### #196 [Glacépée](data/species/glac-p-e.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #197 [Pyrax](data/species/pyrax.yaml) - 83%
+### #197 [Horaxigon](data/species/horaxigon.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #198 [Fusorax](data/species/fusorax.yaml) - 83%
+### #198 [Horaxander](data/species/horaxander.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #199 [Recyclex](data/species/cyclex.yaml) - 83%
+### #199 [Whyrmshade](data/species/whyrmshade.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #213 [Balleisk](data/species/balleisk.yaml) - 83%
+### #200 [Abysspero](data/species/abysspero.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #214 [Greation](data/species/greation.yaml) - 83%
+### #201 [Balleisk](data/species/balleisk.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #215 [Ultragon](data/species/ultragon.yaml) - 83%
+### #202 [Greation](data/species/greation.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #216 [Santrock](data/species/santrock.yaml) - 83%
+### #203 [Ultragon](data/species/ultragon.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #217 [Cindreon](data/species/cindreon.yaml) - 83%
+### #204 [Santrock](data/species/santrock.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #218 [Custodix](data/species/custodix.yaml) - 83%
+### #205 [Cindreon](data/species/cindreon.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #219 [Primal Gem](data/species/primal-gem.yaml) - 83%
+### #206 [Custodix](data/species/custodix.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #220 [Iron Bulb](data/species/iron-wire.yaml) - 83%
+### #207 [Primal Gem](data/species/primal-gem.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #221 [Wild Claws](data/species/wild-claws.yaml) - 83%
+### #208 [Iron Bulb](data/species/iron-wire.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #222 [Thooji](data/species/thooji.yaml) - 83%
+### #209 [Wild Claws](data/species/wild-claws.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #223 [Goatjo](data/species/goatjo.yaml) - 83%
+### #210 [Gingalaxy](data/species/pegalaxy.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #224 [Sukunomon](data/species/sukunomon.yaml) - 83%
+### #211 [Helldes](data/species/helldes.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #225 [Entrigon](data/species/entrigon.yaml) - 83%
+### #212 [Gravideity](data/species/gravideity.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #226 [Tsunamo](data/species/tsunamo.yaml) - 83%
+### #213 [Ledrake](data/species/ledrake.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #227 [Gravideity](data/species/gravideity.yaml) - 83%
+### #214 [Felk](data/species/felk.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #228 [Gingalaxy](data/species/pegalaxy.yaml) - 83%
+### #215 [Rockedeer](data/species/rockedeer.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #229 [Helldes](data/species/helldes.yaml) - 83%
+### #216 [Moosus](data/species/moosus.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #230 [Ledrake](data/species/ledrake.yaml) - 83%
+### #217 [Thooji](data/species/thooji.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #231 [Felk](data/species/felk.yaml) - 83%
+### #218 [Goatjo](data/species/goatjo.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #232 [Moosus](data/species/moosus.yaml) - 83%
+### #219 [Sukunomon](data/species/sukunomon.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #233 [Rockedeer](data/species/rockedeer.yaml) - 83%
+### #220 [Everdark](data/species/everdark.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #234 [Endermon](data/species/endermon.yaml) - 83%
+### #221 [Entrigon](data/species/entrigon.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #235 [Crepawmon](data/species/crepawmon.yaml) - 83%
+### #222 [Tsunamo](data/species/tsunamo.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #236 [Viltector](data/species/viltector.yaml) - 83%
+### #223 [Draugaz](data/species/draugaz.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #237 [Withstar](data/species/withstar.yaml) - 83%
+### #224 [Quiboasis](data/species/quiboasis.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #238 [Draugaz](data/species/draugaz.yaml) - 83%
+### #225 [Bergflabb](data/species/bergflabbser.yaml) - 97%
 
 - **Location:** encounters
-- **Art:** front sprite, front animation frame, back sprite, icon
 
-### #239 [Quiboasis](data/species/quiboasis.yaml) - 83%
+### #226 [Javeljar](data/species/javeljar.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #240 [Javeljar](data/species/javeljar.yaml) - 83%
+### #227 [Maagamad](data/species/maagamad.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #241 [Bergflabb](data/species/bergflabbser.yaml) - 97%
+### #228 [Sabertann](data/species/sabertann.yaml) - 83%
 
 - **Location:** encounters
+- **Art:** front sprite, front animation frame, back sprite, icon
 
-### #242 [Maagamad](data/species/maagamad.yaml) - 83%
+### #229 [Gravriel](data/species/gravriel.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #243 [Gravriel](data/species/gravriel.yaml) - 83%
+### #230 [Crepawmon](data/species/crepawmon.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #244 [Sabertann](data/species/sabertann.yaml) - 83%
+### #231 [Viltector](data/species/viltector.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #245 [Voraxia](data/species/voraxia.yaml) - 83%
+### #232 [Endermon](data/species/endermon.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #246 [Tenebravis](data/species/tenebravis.yaml) - 83%
+### #233 [Withstar](data/species/withstar.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #247 [Solidedge](data/species/solidedge.yaml) - 83%
+### #234 [Solidedge](data/species/solidedge.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #248 [Everdark](data/species/everdark.yaml) - 83%
+### #235 [gb vance](data/species/gb-vance.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #249 [Zyzzfu](data/species/zyzzfu.yaml) - 83%
+### #236 [De es lite](data/species/de-es-lite.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #250 [gb vance](data/species/gb-vance.yaml) - 83%
+### #237 [Malenio](data/species/malenio.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #251 [De es lite](data/species/de-es-lite.yaml) - 83%
+### #238 [Wondertusk](data/species/tusksir.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #252 [Malenio](data/species/malenio.yaml) - 83%
+### #239 [Sandrema](data/species/sandrema.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #253 [Sandrema](data/species/sandrema.yaml) - 83%
+### #240 [Zyzzfu](data/species/zyzzfu.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #254 [Meowthscot](data/species/meowthwo.yaml) - 83%
+### #241 [Meowthscot](data/species/meowthwo.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon

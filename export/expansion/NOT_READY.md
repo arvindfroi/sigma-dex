@@ -2,73 +2,73 @@
 
 # Game export status
 
-**178** Pokemon are written as game code: Leaflet, Leafling, Leafaxer, Waffy, Wealther, Warrallier, Torchbat, Princinder, Monarkhan, Erobi, Harpie, Smetherace, Bolthook, Wump, Twemp, Florantula, Pipwi, Tropstrich, Blutie, Coatail, Cowfin, Mooceon, Lapper, Brawleo, Snobbit, Bulbtle, Bulbtoise, Wispole, Croakble, Galfrogtom, Cloudgnome, Cloudjest, Nukfae, Toxiren, Stonma, Sigmauler, Tinky, Motinky, Gortiki, Chebbi, Devampry, Chillalit, Zapana, Ampeel, Beatld, Fleuroom, Sporeshade, Docuphant, Razox, Unknighted, Nucloid, Nuclobyl, Apeshii, Julius, Conqrilla, Gorambe, Anjane, Janenon, Saucerl, Abyssys, Octopearl, Roostasaur, Leadling, Leadleak, Blylem, Globzar, Iglomodo, Furamire, Puptive, Detepup, Snownin, Vires, Flurina, Dragem, ROKU, Ambuger, Tortoplasm, Slothbaby, Terratyson, Obsidog, Geronimok, Slamquake, Limulk, Mortbulk, Big Musi, Phantomb, Phantail, Oraclaw, Minimonk, Aminimonk, Sparktera, Zapitera, Shadeem, Shadrove, Autuman, Bugmight, Jawie, Jawbreaker, Dreadipede, Dreadfang, Aquat, Aquway, Grincho, Charcadet, Glacépée, Diedo, Seraphinen, Riftbloom, riftlees, G-Circuit, Strawboo, Wreckingbo, Wreckdrake, Rosie, Rosievoir, Sealma, Narburr, Whaldrill, Venofrib, Vendepiede, Venorax, Paradoxia, Crysteel, Whyrmshade, Abysspero, Aqualoom, Cabat, Cobramp, Horaxigon, Horaxander, Dinoactyl, Steinar, Steinarur, Fleinar, Fleinmush, Duntoday, Plumbuzzz, Demetiscet, Racedent, Ratpid, S.Rotom, Eivi, Subwooca, Cicadj, Ibur, Tbur, Ghurtle, Ghortoise, Frankline, Franklion, Razershell, Crabatoa, Beareter, Mantrage, Nova, Pyrax, Fusorax, Recyclex, Santrock, Cindreon, Custodix, Primal Gem, Iron Bulb, Wild Claws, Goatjo, Entrigon, Tsunamo, Endermon, Crepawmon, Viltector, Bergflabb, Voraxia, Tenebravis, Solidedge, Everdark, Zyzzfu, gb vance, De es lite
+**178** Pokemon are written as game code: Leaflet, Leafling, Leafaxer, Torchbat, Princinder, Monarkhan, Waffy, Wealther, Warrallier, Erobi, Harpie, Smetherace, Blutie, Coatail, Pipwi, Tropstrich, Wump, Twemp, Florantula, Tinky, Motinky, Gortiki, Fleuroom, Sporeshade, Lapper, Brawleo, Stonma, Sigmauler, Apeshii, Julius, Conqrilla, Gorambe, Cloudgnome, Cloudjest, Diedo, Seraphinen, Cabat, Cobramp, Vires, Flurina, Obsidog, Geronimok, Puptive, Detepup, Snobbit, Riftbloom, riftlees, Leadling, Leadleak, Blylem, Shadeem, Shadrove, Beatld, Limulk, Mortbulk, Big Musi, Sparktera, Zapitera, Bulbtle, Bulbtoise, Recyclex, Terratyson, Wispole, Croakble, Galfrogtom, Zapana, Ampeel, Strawboo, Wreckingbo, Wreckdrake, Razershell, Crabatoa, Phantomb, Phantail, Anjane, Janenon, Ghurtle, Ghortoise, Racedent, Ratpid, S.Rotom, Saucerl, Abyssys, Octopearl, Aquat, Aquway, Aqualoom, Jawie, Jawbreaker, Docuphant, Razox, Nukfae, Toxiren, Nucloid, Nuclobyl, G-Circuit, Pyrax, Fusorax, Nova, Globzar, Iglomodo, Sealma, Narburr, Whaldrill, Snownin, Bugmight, Autuman, Paradoxia, Crysteel, Minimonk, Aminimonk, Slothbaby, Slamquake, Dinoactyl, Dragem, Bolthook, Beareter, Voraxia, Tenebravis, Duntoday, Plumbuzzz, Demetiscet, Subwooca, Cicadj, Venofrib, Vendepiede, Venorax, Eivi, Rosie, Rosievoir, Grincho, ROKU, Unknighted, Oraclaw, Ambuger, Tortoplasm, Steinar, Steinarur, Fleinar, Fleinmush, Dreadipede, Dreadfang, Chebbi, Devampry, Furamire, Cowfin, Mooceon, Roostasaur, Frankline, Franklion, Chillalit, Mantrage, Ibur, Tbur, Charcadet, Glacépée, Horaxigon, Horaxander, Whyrmshade, Abysspero, Santrock, Cindreon, Custodix, Primal Gem, Iron Bulb, Wild Claws, Goatjo, Everdark, Entrigon, Tsunamo, Bergflabb, Crepawmon, Viltector, Endermon, Solidedge, gb vance, De es lite, Zyzzfu
 
 ## Not exported yet (63)
 
 A Pokemon is exported once it has base stats, a valid type, an ability and a level-up move.
 
-- **Sigmanian Sudowoodo** needs: a name of at most 10 letters
-- **Freezrick** needs: an ability that exists in the game
-- **Sigmanian Eiscue** needs: a name of at most 10 letters
 - **Rainbro** needs: an ability that exists in the game
 - **Tomatnator** needs: an ability that exists in the game
 - **Crappymeal** needs: an ability that exists in the game
-- **Hippore** needs: an ability that exists in the game
-- **Sigmanian Unown** needs: a name of at most 10 letters
-- **Hairyen** needs: an ability that exists in the game
-- **Panzerien** needs: an ability that exists in the game
-- **Cryoblade** needs: an ability that exists in the game
-- **Ciggiti** needs: an ability that exists in the game
-- **Chuchar** needs: an ability that exists in the game
-- **Parahaunt** needs: an ability that exists in the game
-- **Verrith** needs: an ability that exists in the game
+- **Freezrick** needs: an ability that exists in the game
 - **Sigmanian Komala** needs: an ability that exists in the game, a name of at most 10 letters
 - **Dahrugula** needs: an ability that exists in the game
-- **Quimsy** needs: an ability that exists in the game
 - **Skiirtle** needs: an ability that exists in the game
 - **McSkiirtle** needs: an ability that exists in the game
-- **Ambrr** needs: an ability that exists in the game
-- **Rhamp** needs: an ability that exists in the game
-- **Fossitoise** needs: an ability that exists in the game
-- **Slothku** needs: an ability that exists in the game
-- **Oraclet** needs: an ability that exists in the game
-- **Viridub** needs: an ability that exists in the game
-- **Scarmane** needs: an ability that exists in the game
-- **Crystax** needs: an ability that exists in the game
-- **Wondertusk** needs: an ability that exists in the game
-- **Eivdawg** needs: an ability that exists in the game
-- **Nebur** needs: an ability that exists in the game
+- **Ghurtling** needs: an ability that exists in the game
+- **Hairyen** needs: an ability that exists in the game
+- **Panzerien** needs: an ability that exists in the game
+- **Clut** needs: an ability that exists in the game
+- **Sigmanian Eiscue** needs: a name of at most 10 letters
+- **Hippore** needs: an ability that exists in the game
 - **Leo** needs: an ability that exists in the game
 - **Leorime** needs: an ability that exists in the game
 - **Leothrax** needs: an ability that exists in the game
-- **Ghurtling** needs: an ability that exists in the game
-- **Clut** needs: an ability that exists in the game
-- **Mossodon** needs: an ability that exists in the game
 - **Basilikan** needs: an ability that exists in the game
+- **Mossodon** needs: an ability that exists in the game
 - **Vecrot** needs: an ability that exists in the game
+- **Verrith** needs: an ability that exists in the game
+- **Crystax** needs: an ability that exists in the game
+- **Slothku** needs: an ability that exists in the game
+- **Cryoblade** needs: an ability that exists in the game
+- **Viridub** needs: an ability that exists in the game
+- **Scarmane** needs: an ability that exists in the game
 - **Dompap** needs: an ability that exists in the game
 - **Dompompous** needs: an ability that exists in the game
+- **Eivdawg** needs: an ability that exists in the game
+- **Quimsy** needs: an ability that exists in the game
+- **Sigmanian Unown** needs: a name of at most 10 letters
+- **Oraclet** needs: an ability that exists in the game
+- **Ambrr** needs: an ability that exists in the game
+- **Fossitoise** needs: an ability that exists in the game
+- **Rhamp** needs: an ability that exists in the game
+- **Sigmanian Sudowoodo** needs: a name of at most 10 letters
+- **Ciggiti** needs: an ability that exists in the game
+- **Chuchar** needs: an ability that exists in the game
+- **Parahaunt** needs: an ability that exists in the game
+- **Nebur** needs: an ability that exists in the game
 - **Balleisk** needs: an ability that exists in the game
 - **Greation** needs: an ability that exists in the game
 - **Ultragon** needs: an ability that exists in the game
-- **Thooji** needs: an ability that exists in the game
-- **Sukunomon** needs: an ability that exists in the game
-- **Gravideity** needs: an ability that exists in the game
 - **Gingalaxy** needs: an ability that exists in the game
 - **Helldes** needs: an ability that exists in the game
+- **Gravideity** needs: an ability that exists in the game
 - **Ledrake** needs: an ability that exists in the game
 - **Felk** needs: an ability that exists in the game
-- **Moosus** needs: an ability that exists in the game
 - **Rockedeer** needs: an ability that exists in the game
-- **Withstar** needs: an ability that exists in the game
+- **Moosus** needs: an ability that exists in the game
+- **Thooji** needs: an ability that exists in the game
+- **Sukunomon** needs: an ability that exists in the game
 - **Draugaz** needs: an ability that exists in the game
 - **Quiboasis** needs: an ability that exists in the game
 - **Javeljar** needs: an ability that exists in the game
 - **Maagamad** needs: an ability that exists in the game
-- **Gravriel** needs: an ability that exists in the game
 - **Sabertann** needs: an ability that exists in the game
+- **Gravriel** needs: an ability that exists in the game
+- **Withstar** needs: an ability that exists in the game
 - **Malenio** needs: an ability that exists in the game
+- **Wondertusk** needs: an ability that exists in the game
 - **Sandrema** needs: an ability that exists in the game
 - **Meowthscot** needs: an ability that exists in the game
 
