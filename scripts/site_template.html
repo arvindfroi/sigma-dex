@@ -6984,7 +6984,7 @@ const npcGame = id => (BT.data && (BT.data.npcs || {})[id]) || null;
 function fillNpcGame() {
   for (const el of document.querySelectorAll("[data-npc-game]")) {
     const g = npcGame(el.dataset.npcGame);
-    if (g) { el.textContent = g.b ? howManyBattles(g.b.length) : "in the story"; el.hidden = false; }
+    if (g) { el.textContent = g.b ? howManyBattles(g.b.length) : g.soon ? "soon in the story" : "in the story"; el.hidden = false; }
   }
 }
 let peopleOpen = false; const personOpen = new Set();
@@ -8446,7 +8446,7 @@ function renderNpcPage(n) {
   const toTab = id => { npcTab = id; renderNpcPage(npcs.get(n.id) || n); const el = document.getElementById("char-tabs"); if (el) el.scrollIntoView({block: "start"}); };
   const hero = h("div", {class: "charhero"}, heroPicture(sp, null), h("div", {class: "herotext"},
     h("div", {class: "heroname"}, n.name || "NPC"),
-    h("div", {class: "sub"}, ["NPC" + (n.by ? " made by " + person(n.by) : ""), role ? "plays " + shownRoles.map(r => charName(r) + " (" + roughBattles(r.battles || 0) + ")").join(" and ") : hiddenRole ? "plays a trainer" : own.length ? howManyBattles(own.length) + " in the game" : game ? "in the story, without a battle" : "in no battle yet"].join(" · ")),
+    h("div", {class: "sub"}, ["NPC" + (n.by ? " made by " + person(n.by) : ""), role ? "plays " + shownRoles.map(r => charName(r) + " (" + roughBattles(r.battles || 0) + ")").join(" and ") : hiddenRole ? "plays a trainer" : own.length ? howManyBattles(own.length) + " in the game" : game ? (game.soon ? "soon in the story, without a battle" : "in the story, without a battle") : "in no battle yet"].join(" · ")),
     game && game.was ? h("div", {class: "sub"}, "In the original: " + game.was) : null,
     n.about ? h("div", {class: "sub"}, n.about) : null,
     h("div", {class: "herosteps"}, h("label", {class: "heroedit"}, h("span", {class: "sub"}, "Name"), nameBox),
