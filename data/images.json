@@ -14271,5 +14271,47 @@
     "file": "assets/concept-art/tusksir/8606.png",
     "caption": "[ds-back2] sprite #1560",
     "editor": "Emil"
+  },
+  {
+    "id": 8629,
+    "species": "ghurtle",
+    "file": "assets/concept-art/ghurtle/8629.png",
+    "caption": "[ds-front2] sprite #1563",
+    "editor": "Arvind (Claude)"
+  },
+  {
+    "id": 8630,
+    "species": "ghurtle",
+    "file": "assets/concept-art/ghurtle/8630.png",
+    "caption": "[ds-back2] sprite #1563",
+    "editor": "Arvind (Claude)"
+  },
+  {
+    "id": 8635,
+    "species": "ghortoise",
+    "file": "assets/concept-art/ghortoise/8635.png",
+    "caption": "[ds-front2] sprite #1564",
+    "editor": "Arvind (Claude)"
+  },
+  {
+    "id": 8636,
+    "species": "ghortoise",
+    "file": "assets/concept-art/ghortoise/8636.png",
+    "caption": "[ds-back2] sprite #1564",
+    "editor": "Arvind (Claude)"
+  },
+  {
+    "id": 8641,
+    "species": "obsidog-utvikling",
+    "file": "assets/concept-art/obsidog-utvikling/8641.png",
+    "caption": "[ds-front2] sprite #1565",
+    "editor": "Arvind (Claude)"
+  },
+  {
+    "id": 8642,
+    "species": "obsidog-utvikling",
+    "file": "assets/concept-art/obsidog-utvikling/8642.png",
+    "caption": "[ds-back2] sprite #1565",
+    "editor": "Arvind (Claude)"
   }
 ]
