@@ -9,10 +9,10 @@
   "#761b97": "#761b97",
   "#7f3e94": "#7f3e94",
   "#9327bc": "#9327bc",
-  "#72618a": "#72618a",
-  "#8e7dac": "#8e7dac",
+  "#72618a": "#886010",
+  "#8e7dac": "#b88018",
   "#c555ef": "#c555ef",
-  "#bfacd6": "#bfacd6",
+  "#bfacd6": "#f0c048",
   "#932549": "#932549",
   "#fa5b6f": "#fa5b6f",
   "#fb99b9": "#fb99b9",
@@ -29,8 +29,8 @@
   "#a198b1": "#c89818",
   "#b5aac3": "#d8a838",
   "#d1cbdf": "#f8c858",
-  "#ece8f3": "#ece8f3",
-  "#f1e8f5": "#f1e8f5"
+  "#ece8f3": "#fff0b0",
+  "#f1e8f5": "#fff4c0"
  },
  "follower": {
   "#010002": "#010002",
@@ -41,9 +41,9 @@
   "#4a3e79": "#4a3e79",
   "#627ef4": "#627ef4",
   "#380c6d": "#380c6d",
-  "#7c82b1": "#7c82b1",
-  "#e2e9fa": "#e2e9fa",
-  "#aeabdc": "#aeabdc",
+  "#7c82b1": "#a87010",
+  "#e2e9fa": "#fff0b0",
+  "#aeabdc": "#d8a030",
   "#c5bdea": "#f0c050",
   "#9b4ae4": "#9b4ae4",
   "#6620b5": "#6620b5",
@@ -120,12 +120,18 @@
    "adj": null
   }
  ],
- "over": {},
+ "over": {
+  "#ece8f3": "#fff0b0",
+  "#f1e8f5": "#fff4c0",
+  "#bfacd6": "#f0c048",
+  "#8e7dac": "#b88018",
+  "#72618a": "#886010"
+ },
  "outline": [
   "#030204",
   "#030304"
  ],
- "why": "A gold shiny. The purple stays",
+ "why": "A gold shiny, front and back. The horns stay purple",
  "front": "https://hlkabnevaljtrbldgeqm.supabase.co/storage/v1/object/public/art/tries/goatjo/drawn-1684-0a84aa10.png",
  "at": "2026-12-21T13:18:10.000Z",
  "by": "Claude (automatic shiny)"
