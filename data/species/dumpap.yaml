@@ -72,6 +72,7 @@ learnset:
     - {level: 9, move: Focus Energy}
     - {level: 10, move: Peck}
     - {level: 11, move: Quick Attack}
+    - {level: 14, move: Sing}
     - {level: 15, move: Gust}
     - {level: 18, move: Air Cutter}
     - {level: 22, move: Defog}
