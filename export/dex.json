@@ -61927,7 +61927,7 @@
       "base_exp": 168,
       "growth_rate": "medium_fast",
       "base_friendship": 70,
-      "gender": 50,
+      "gender": 0,
       "egg_groups": [
         "field"
       ],
