@@ -2700,6 +2700,10 @@
             "move": "Fury Attack"
           },
           {
+            "level": 14,
+            "move": "Sing"
+          },
+          {
             "level": 16,
             "move": "Covet"
           },
