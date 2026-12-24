@@ -38825,6 +38825,10 @@
             "move": "Quick Attack"
           },
           {
+            "level": 14,
+            "move": "Sing"
+          },
+          {
             "level": 15,
             "move": "Gust"
           },
@@ -42405,6 +42409,10 @@
       "forms": [],
       "learnset": {
         "level_up": [
+          {
+            "level": 1,
+            "move": "Sketch"
+          },
           {
             "level": 1,
             "move": "Confusion"
