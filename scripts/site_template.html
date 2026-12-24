@@ -1463,6 +1463,8 @@ input[type=range].shtrack::-moz-range-thumb { width: 8px; height: 20px; backgrou
 .crysliders .shslider input { min-width: 90px; }
 .crysliders .shslider span:first-child { width: 78px; }
 .crysliders .shslider .sub { width: 64px; text-align: right; }
+/* everything is hidden (view "soon"): only the top screen, no menu, no name box */
+body.soon #nav, body.soon #botscreen, body.soon .me, body.soon .spoilwrap, body.soon #welcomebar { display: none; }
 </style>
 </head>
 <body>
@@ -6236,6 +6238,7 @@ function charTop(c) {
 // part: the tab to show ("studio"/"sprites", "team", "picture"/"about"; 2026-11-27 the page has tabs) and scroll to.
 let charTab = "";
 function openCharacter(c, part) {
+  if (!CHARS_OPEN) return;                            // the trainers are hidden (see CHARS_OPEN)
   const first = charOpen !== c.id;
   if (first) charTab = "";
   const tab = {studio: "sprites", sprites: "sprites", team: "team", picture: "about", about: "about", others: "about"}[part];
@@ -8403,6 +8406,7 @@ async function saveNpc(n, changes) {
   if (data.deleted) npcs.delete(n.id); else npcs.set(n.id, Object.assign(data, {id: n.id}));
 }
 function openNpc(id, tab) {                    // tab: "sprites", "battles" or "about" (2026-11-27)
+  if (!CHARS_OPEN) return;
   if (npcOpen !== id) npcTab = "";
   if (tab) { npcTab = tab; npcTabAuto = false; }
   npcOpen = id; charOpen = ""; view = "chars";
@@ -11002,18 +11006,28 @@ const MUSIC_OPEN = (() => {
   try { if (m) { if (m[1] === "0") localStorage.removeItem("sigma-music-open"); else localStorage.setItem("sigma-music-open", "1"); }
     return localStorage.getItem("sigma-music-open") === "1"; } catch (e) { return false; }
 })();
-let view = DEX_OPEN ? "species" : "chars";
+// The trainers too (2026-12-25, Arvind: "Ja du kan gjemme trener tabben slik som med pokdex og med musikk"; every team is locked): no TRAINERS tab,
+// no trainer, NPC or battle pages. ?trainers once shows them again on that device, ?trainers=0 hides them. With all three hidden the page
+// only says that the games are on their way (view "soon").
+const CHARS_OPEN = (() => {
+  const m = location.search.match(/[?&]trainers(?:=([01]))?(?:&|$)/);
+  try { if (m) { if (m[1] === "0") localStorage.removeItem("sigma-trainers-open"); else localStorage.setItem("sigma-trainers-open", "1"); }
+    return localStorage.getItem("sigma-trainers-open") === "1"; } catch (e) { return false; }
+})();
+const FIRST_VIEW = DEX_OPEN ? "species" : CHARS_OPEN ? "chars" : MUSIC_OPEN ? "music" : "soon";
+let view = FIRST_VIEW;
 // CHARACTERS is a main tab next to TEAMS and REQUESTS (2026-11-27, Arvind: "istedfor at character er inne på more -> characters så
 // burde det være vedsiden teams request og den main menu baren")
 // BATTLES lives inside TRAINERS (2026-12-23, Arvind: "på nettsiden så vil jeg at kampene skal vises under trainer page").
 // Only POKEDEX, TRAINERS and MUSIC up front; the rest under MORE (2026-11-30, Arvind: "Nå skal det bare være pokedex,
 // trainers (characters), music, more").
-const MAIN_TABS = [["species", "POKEDEX", "purple"], ["chars", "TRAINERS", "pink"], ["music", "MUSIC", "blue"]].filter(([id]) => (DEX_OPEN || id !== "species") && (MUSIC_OPEN || id !== "music"));
+const MAIN_TABS = [["species", "POKEDEX", "purple"], ["chars", "TRAINERS", "pink"], ["music", "MUSIC", "blue"]].filter(([id]) => (DEX_OPEN || id !== "species") && (CHARS_OPEN || id !== "chars") && (MUSIC_OPEN || id !== "music"));
 const MORE = [["teams", "Teams"], ["board", "Requests"], ["sprites", "Sprites"], ["progress", "Progress"], ["icons", "Icon picker"], ["lost", "Lost and found"], ["evo", "Evolution lines"], ["move", "New moves"], ["ability", "New abilities"], ["balance", "Balance"], ["reorder", "Change dex numbers"]];
 const WIDE_VIEWS = ["board", "progress", "teams", "chars", "battles", "reorder"];
 // What the top screen's dialog box says on each page.
 const CHARS_HELP = CLAIMS_OPEN || /[?&]chars-preview\b/.test(location.search) ? "TRAINERS\nThe trainers in the game we can replace with ourselves. Who they really are stays a surprise: you only see the role, the type and how often you meet them." : "TRAINERS\nWork in progress. Come back later!";
 const PAGE_HELP = {
+  soon: "THE GAMES ARE ON THEIR WAY\nPokemon Glory and Pokemon Grave, made by the Council of the Sigma.\nCome back soon!",
   species: "Welcome to the " + DEX.project + "!\nPoint at a Pokemon to see it up here. Tap it to open its page, change it or draw its sprites.",
   board: "REQUESTS\nWhat the game still needs, and what people wish for. Add your own idea, or move a card along when work starts or is done.",
   sprites: "SPRITES\nSprites are drawn on each Pokemon's page, under SPRITES. Here you see what is being drawn, what waits for someone to approve it, and what is done.",
@@ -11063,7 +11077,7 @@ function drawTop() {
   if (view === "music") { musicShown ? drawSongTop(screen, musicShown) : drawMusicTop(screen); return; }
   const c = counts();
   screen.replaceChildren(...[
-    h("div", {}, h("div", {class: "screen-title"}, h("div", {class: "frame"}, view === "species" ? "SIGMA DEX" : view === "battles" ? "TRAINERS" : (MAIN_TABS.find(t => t[0] === view) || MORE.find(t => t[0] === view) || [0, ""])[1].toUpperCase())),
+    h("div", {}, h("div", {class: "screen-title"}, h("div", {class: "frame"}, view === "species" ? "SIGMA DEX" : view === "soon" ? "COUNCIL OF THE SIGMA" : view === "battles" ? "TRAINERS" : (MAIN_TABS.find(t => t[0] === view) || MORE.find(t => t[0] === view) || [0, ""])[1].toUpperCase())),
       DEX_OPEN ? counterBoxes() : null, DEX_OPEN ? expBar("DEX", c.designed, c.size) : null),
     view === "species" ? h("div", {class: "stage"}, featured ? h("img", {class: "px silhouette", src: DEX.ds_sprites[featured.id].front, alt: "Who is it?"}) : h("div", {class: "noart"}, "\u25bc POINT AT ONE")) : null,
     h("div", {class: "dlg"}, PAGE_HELP[view] || "")].filter(Boolean));
@@ -11075,7 +11089,7 @@ function drawTop() {
 let homeClaimsAsked = false;
 function myTrainersBox() {
   const who = me();
-  if (!who || !DEX.web.url) return null;
+  if (!who || !DEX.web.url || !CHARS_OPEN) return null;
   if (claims === null) {
     if (!homeClaimsAsked) { homeClaimsAsked = true; loadClaims().catch(() => {}).then(drawWelcome); }
     return null;
@@ -11182,6 +11196,9 @@ function renderNav() {
   document.getElementById("show").style.display = view === "species" ? "" : "none";
   document.getElementById("home").className = "ds home" + (WIDE_VIEWS.includes(view) ? " wide" : "");
   document.getElementById("home").dataset.view = view;
+  document.body.classList.toggle("soon", view === "soon");
+  document.getElementById("title").textContent = view === "soon" ? "Council of the Sigma" : DEX.project;
+  document.title = view === "soon" ? "Council of the Sigma" : DEX.project;
   // a trainer's or an NPC's own page starts right under the menu (2026-11-27: the CHARACTERS header pushed it far down)
   document.getElementById("home").dataset.page = view === "chars" && (charOpen || npcOpen) ? "detail" : "";
   document.getElementById("botscreen").dataset.c = VIEW_COLOUR[view] || "purple";
@@ -11194,6 +11211,7 @@ function render() {
   renderNav();
   const c = counts();
   document.getElementById("summary").textContent = DEX_OPEN ? c.designed + " of " + c.size + " Pokemon designed, " + c.playable + " playable. Tap one to see, change or draw it." : "";
+  if (view === "soon") return document.getElementById("grid").replaceChildren();
   if (view === "reorder" && plan) return renderReorder();
   if (view === "balance") return renderBalance();
   if (view === "chars") return renderCharacters();
@@ -12095,11 +12113,12 @@ document.addEventListener("click", ev => { for (const d of document.querySelecto
 if (DEX_OPEN && takeSharedTeam()) view = "teams";
 if (DEX_OPEN && location.hash === "#swipe" && DEX.web.url) view = "swipe";
 const charFromHash = () => { const m = location.hash.match(/^#char=([a-z0-9-]+)$/); return m && (DEX.characters || []).some(c => c.id === m[1]) ? m[1] : ""; };
-if (charFromHash() && (CLAIMS_OPEN || CHARS_PREVIEW)) { view = "chars"; charOpen = charFromHash(); }
-if (location.hash === "#battles" && (CLAIMS_OPEN || CHARS_PREVIEW)) view = "battles";
+if (CHARS_OPEN && charFromHash() && (CLAIMS_OPEN || CHARS_PREVIEW)) { view = "chars"; charOpen = charFromHash(); }
+if (CHARS_OPEN && location.hash === "#battles" && (CLAIMS_OPEN || CHARS_PREVIEW)) view = "battles";
 const npcFromHash = () => { const m = location.hash.match(/^#npc=(npc-[a-z0-9-]+)$/); return m ? m[1] : ""; };
-if (npcFromHash() && (CLAIMS_OPEN || CHARS_PREVIEW)) { view = "chars"; npcOpen = npcFromHash(); }
-window.addEventListener("popstate", () => {      // the browser's back button: from a trainer's page back to the list, and forward again
+if (CHARS_OPEN && npcFromHash() && (CLAIMS_OPEN || CHARS_PREVIEW)) { view = "chars"; npcOpen = npcFromHash(); }
+window.addEventListener("popstate", () => {
+  if (!CHARS_OPEN) return;      // the browser's back button: from a trainer's page back to the list, and forward again
   const id = charFromHash(), nid = npcFromHash();
   if (id) { view = "chars"; charOpen = id; npcOpen = ""; render(); }
   else if (nid) { view = "chars"; npcOpen = nid; charOpen = ""; render(); }
