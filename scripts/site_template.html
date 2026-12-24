@@ -6097,7 +6097,12 @@ function battleSet(m, onEdit) {
 // A trainer whose lines stand in the original's places in the game (game repo dex/story/battle_places.yaml): each battle shows the game's
 // own team, for the starter chosen above, instead of the lines by rank.
 const PLACED = new Set(["rival-blue"]);
-const placedTeam = (c, i) => { if (!PLACED.has(c.id)) return null; const b = ctxRows(c.id, i)[0]; if (!b) return null;
+// A battle fought as somebody else has that person's team (Trainer AA stands in the Gym dressed up as its leader). And a trainer without a
+// story team shows what each battle has in the game, not an empty box (2026-12-24, Arvind: "mangler han et lag").
+const DISGUISED = {"trainer-aa": 1};
+const disguised = (c, i) => DISGUISED[c.id] === i;
+const showsGame = c => PLACED.has(c.id) || c.id in DISGUISED || !storyOf(c.id).lines.length;
+const placedTeam = (c, i) => { if (!PLACED.has(c.id) && !disguised(c, i) && storyOf(c.id).lines.length) return null; const b = ctxRows(c.id, i)[0]; if (!b) return null;
   return ((b.s && b.s[Math.max(0, ["leafing", "torchbat", "waffy"].indexOf(storyView.starter))]) || b.t).map(btMon); };
 const ctxOn = () => remember.get("battle-context") === "1";
 const ctxRows = (role, i) => { const ids = BT.data && ((BT.data.pages || {})[role] || [])[i]; return ids && ids.length ? ids.map(id => BT.data.battles.find(b => b.id === id)).filter(Boolean) : []; };
@@ -6363,7 +6368,7 @@ function renderCharacterPage(c) {
       : free.length ? h("div", {class: "storyline", style: "margin-top:8px"}, h("span", {class: "sub"}, "Or let one of the group's NPCs play this trainer:"), pickNpc,
         h("button", {type: "button", onclick: ev => { if (!pickNpc.value) { note.textContent = "Choose an NPC first."; return; }
           sure(ev.currentTarget, "Really put " + ((npcs.get(pickNpc.value) || {}).name || "it") + " here?", () => saveClaim("", {}, null, "npc:" + pickNpc.value)); }}, "Put the NPC here")) : null;
-    claimArea.replaceChildren(intro, h("button", {type: "button", class: "primary", onclick: () => me() ? claimNow(note) : askName()}, npcHere ? "Claim this trainer (the NPC steps out)" : "Claim this trainer"), note, npcBox, pairBox);
+    claimArea.replaceChildren(...[intro, h("button", {type: "button", class: "primary", onclick: () => me() ? claimNow(note) : askName()}, npcHere ? "Claim this trainer (the NPC steps out)" : "Claim this trainer"), note, npcBox, pairBox].filter(Boolean));
   }
   const pic = charPic(c);
   const pics = trainerPics.get(c.id) || [];
@@ -6458,7 +6463,7 @@ function renderCharacterPage(c) {
     noBattles(c) ? h("div", {style: "margin:4px 0"}, noBattlesBadge(), h("span", {class: "sub"}, " never battles: a story character")) : null,
     isMine ? h("div", {class: "herosteps"}, h("label", {class: "heroedit"}, h("span", {class: "sub"}, "Trainer name"), nameBox),
       step(!!look.sprite, follower ? "sprites (from " + charName(mainChar) + ")" : "sprites", openStudio),
-      noBattles(c) ? null : step(storyOf(c.id).lines.length > 0, "story team", () => toTab("team"))) : null,
+      noBattles(c) ? null : step(teamsDone(c), "story team", () => toTab("team"))) : null,
     canTeam ? h("div", {class: "heroacts"},
       isMine ? h("button", {type: "button", class: "primary", onclick: openStudio}, follower ? "TRAINER STUDIO (ON " + charName(mainChar).toUpperCase() + ")" : look.sprite ? "✎ OPEN THE TRAINER STUDIO" : "✎ MAKE THE TRAINER SPRITE") : null,
       noBattles(c) ? null : h("button", {type: "button", class: isMine ? "" : "primary", onclick: () => toTab("team")}, "SEE THE TEAM AND BATTLES ▶")) : null,
@@ -6880,13 +6885,13 @@ function renderCharacterPage(c) {
           dragSlots(row, w.mons.length, (from, to) => { w.mons = moveInList(w.mons, from, to); manualEdit = {id: key, slot: to}; save(); draw(); });
           const m = open >= 0 ? w.mons[open] : null;
           const filledN = w.mons.filter(x => x.species).length;
-          box.replaceChildren(row,
+          box.replaceChildren(...[row,
             h("div", {class: "sub manualnote"}, filledN + " of the original's " + b.size + " Pokemon" + (filledN ? "" : " so far") + ". Tap a slot to build that Pokemon here; changes are saved by themselves. ",
               h("span", {"data-manual-note": t.id}, manualNote.get(t.id) || ""), " ",
               manualTimers.has(t.id) ? h("button", {type: "button", class: "small", onclick: () => flushManual(w)}, "Save now") : null),
             w.split ? h("div", {class: "sub manualnote"}, "This team is also picked for " + others.map(u => (u.c.id === c.id ? "" : charName(u.c) + " ") + "battle " + u.battle).join(", ") +
               ". Your first change here gives this battle its own copy, so " + (others.length > 1 ? "those battles keep theirs." : "that battle keeps its team.")) : null,
-            m ? monEditor(m, w, () => { save(); draw(); }, {save, full: draw, removed: () => { manualEdit = null; }}) : null);
+            m ? monEditor(m, w, () => { save(); draw(); }, {save, full: draw, removed: () => { manualEdit = null; }}) : null].filter(Boolean));
         };
         draw();
         return box;
@@ -6903,8 +6908,10 @@ function renderCharacterPage(c) {
         ctxOn() ? battleContext(ctxRows(c.id, i)) : null,
         b.note ? h("div", {class: "bline sub"}, h("b", {}, "Note: "), b.note) : null,
         t ? manualBox()
-          : gen.length ? battleSets(gen, k => { const e = story.lines[k]; openSet(k, e && typeof e === "object" && e.when ? storyView[e.when] : undefined); }) : h("div", {class: "bline sub"}, "Add lines to your story team above, or choose Manual in the menu to build this team yourself."),
-        placed ? h("div", {class: "bline sub"}, t ? "A Manual team is the same for every starter." : "As it is in the game now: every battle keeps the original's size, lead and ace. A change in the story team above comes in with the next build. Manual makes one team for every starter.") : null,
+          : gen.length ? battleSets(gen, placed && !PLACED.has(c.id) ? null : k => { const e = story.lines[k]; openSet(k, e && typeof e === "object" && e.when ? storyView[e.when] : undefined); }) : h("div", {class: "bline sub"}, "Add lines to your story team above, or choose Manual in the menu to build this team yourself."),
+        placed && (!t || PLACED.has(c.id) || disguised(c, i)) ? h("div", {class: "bline sub"}, disguised(c, i) ? (t ? "This battle is fought in disguise: this Manual team is used instead of the other trainer's." : "In disguise: the team of " + (charById(ctxRows(c.id, i)[0].r) ? charName(charById(ctxRows(c.id, i)[0].r)) : "the other trainer") + ", as it is in the game. Manual gives this battle a team of its own.")
+          : !PLACED.has(c.id) ? "As it is in the game now. Add lines to the story team above, or choose Manual, to change it."
+          : t ? "A Manual team is the same for every starter." : "As it is in the game now: every battle keeps the original's size, lead and ace. A change in the story team above comes in with the next build. Manual makes one team for every starter.") : null,
         !t && gen.length && gen.length < b.size ? h("div", {class: "bline sub"}, "This battle has room for " + (b.size - gen.length) + " more: add lines to your story team.") : null,
         h("details", {class: "spoiler bline"}, h("summary", {}, "The original team in Origin (spoiler)"), h("div", {class: "sub"}, b.original)));
     }));
@@ -6915,7 +6922,7 @@ function renderCharacterPage(c) {
       ev.currentTarget.disabled = true; remember.set("battle-context", "1");
       try { if (!BT.data) await loadBattles(); } catch (err) { remember.set("battle-context", "0"); status.textContent = err.message; }
       openCharacter(c); }}, ctxOn() ? "Hide what happens in each battle" : "Show what happens in each battle (story spoilers)");
-    if ((ctxOn() || PLACED.has(c.id)) && !BT.data && !BT.loading && !BT.error) { BT.loading = true; loadBattles().catch(err => { BT.error = err.message; }).then(() => { BT.loading = false; if (charOpen === c.id) openCharacter(c); }); }
+    if ((ctxOn() || showsGame(c)) && !BT.data && !BT.loading && !BT.error) { BT.loading = true; loadBattles().catch(err => { BT.error = err.message; }).then(() => { BT.loading = false; if (charOpen === c.id) openCharacter(c); }); }
     const editBar = h("div", {class: "editbar"}, storyBy ? h("span", {class: "bedit"}, storyBy) : null, ctxBtn);
     const idea = ctxOn() && BT.data && (BT.data.ideas || {})[c.id];
     main = h("div", {class: "charmain"},
@@ -11086,13 +11093,14 @@ function myTrainersBox() {
 // Your to-do list (2026-11-30, Arvind: "gjøremålsliste per trener ... og på pokemon/npcs de har laget. det kan være ved siden av
 // welcome back"): each trainer you claimed, each NPC you made and each Pokemon you designed, with the steps still open; a tap
 // opens the place where you do them. Only what still has open steps is listed.
+const teamsDone = c => storyOf(c.id).lines.length > 0 || ((c.teams || []).length > 0 && c.teams.every((_, i) => (claimOf(c.id).slots || {})[i]));
 function myTodo(who) {
   const p = person(who), rows = [];
   if (!p || claims === null) return rows;
   const spriteSteps = sp => [["battle sprite", !!sp.image], ["map figure", !!sp.overworld], ["VS picture", !!sp.vs], ["back + throw", !!(sp.back && sp.back.image)]];
   for (const c of ownedRoles(who)) {
     const look = lookOf(c.id), steps = [["name", !!look.name], ...spriteSteps(look.sprite || {})];
-    if (!noBattles(c)) steps.push(["story team", storyOf(c.id).lines.length > 0]);
+    if (!noBattles(c)) steps.push(["story team", teamsDone(c)]);
     rows.push({kind: "Trainer", name: look.name || charName(c), steps, open: () => openCharacter(c, steps.find(([, ok]) => !ok)?.[0] === "story team" ? "team" : "sprites")});
   }
   for (const n of npcs.values()) if (n.by && person(n.by) === p) rows.push({kind: "NPC", name: n.name || n.id, steps: spriteSteps(n.sprite || {}), open: () => openNpc(n.id, "sprites")});
