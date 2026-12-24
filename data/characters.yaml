@@ -366,7 +366,7 @@
   - {lv: 19, size: 5, side: with, original: 'Croconaw 19, Sneasel 19, Larvitar 18, Magnemite 18, Gastly 18', iv: 18, fmt: doubles}
   - {lv: 60, size: 3, side: with, note: 'This battle has 3 versions: their first Pokemon is a starter, and which one depends on the starter the player picked.', original: 'Feraligatr 60 (or Meganium / Typhlosion, after your starter), Crobat 58, Gengar 56', iv: 30, fmt: doubles}
   - {lv: 62, size: 6, side: with, original: 'Feraligatr 62, Weavile 62, Tyranitar 61, Ursaring 61, Magnezone 61, Gengar 61', iv: 30, fmt: doubles}
-  - {lv: 90, size: 6, side: against, original: 'Feraligatr 90, Magnezone 90, Weavile 90, Ursaluna 90, Gengar 90, Tyranitar 90', iv: 30, fmt: both}
+  - {lv: 90, size: 6, side: against, note: 'His starter, the one that beats yours, is in its Mega form in this battle.', original: 'Feraligatr 90, Magnezone 90, Weavile 90, Ursaluna 90, Gengar 90, Tyranitar 90', iv: 30, fmt: both}
   - {lv: 95, size: 3, side: with, original: 'Entei 95, Honchkrow 90, Mismagius 90', iv: 30, fmt: doubles}
 - id: trainer-x
   group: Important trainer
