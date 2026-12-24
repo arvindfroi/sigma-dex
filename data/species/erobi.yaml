@@ -72,6 +72,7 @@ learnset:
     - {level: 6, move: Echoed Voice}
     - {level: 10, move: Quick Attack}
     - {level: 12, move: Fury Attack}
+    - {level: 14, move: Sing}
     - {level: 16, move: Covet}
     - {level: 22, move: Acrobatics}
     - {level: 24, move: Safeguard}
