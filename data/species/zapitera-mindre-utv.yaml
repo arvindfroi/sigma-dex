@@ -88,7 +88,7 @@ learnset:
           Thunderbolt, Thunder, Return, Double Team, Shock Wave, Facade, Secret Power, Rest,
           Attract, Steel Wing, Charge Beam, Endure, Flash, Thunder Wave, Gyro Ball,
           Sleep Talk, Natural Gift, Swagger, Substitute, Flash Cannon, Heavy Slam,
-          Electroweb, Eerie Impulse, Electric Terrain]
+          Electroweb, Eerie Impulse, Electric Terrain, Fly]
   tutor: [Iron Head, Volt Switch] # moves a move tutor can teach it
   egg: [Spark]           # only needed for the first stage of an evolution line
 

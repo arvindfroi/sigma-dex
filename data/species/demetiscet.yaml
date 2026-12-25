@@ -89,7 +89,7 @@ learnset:
   tm_hm: [Sludge Bomb, Substitute, Endure, Rest, Sleep Talk, Facade, Protect, Swagger,
           Toxic, Hidden Power, Return, Frustration, Giga Impact, Attract, Hyper Beam,
           Secret Power, Sunny Day, Rain Dance, Lunge, Thief, Solar Beam, Giga Drain,
-          Captivate, Aerial Ace, Silver Wind, U-turn, Rock Smash]
+          Captivate, Aerial Ace, Silver Wind, U-turn, Rock Smash, Fly]
   tutor: []              # moves a move tutor can teach it
   egg: []                # only needed for the first stage of an evolution line
 

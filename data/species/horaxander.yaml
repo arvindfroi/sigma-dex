@@ -96,7 +96,7 @@ learnset:
           Flamethrower, Sandstorm, Rock Tomb, Facade, Secret Power, Rest, Attract,
           Focus Blast, Endure, Dragon Pulse, Giga Impact, Stone Edge, Thunder Wave,
           Gyro Ball, Stealth Rock, Rock Slide, Sleep Talk, Swagger, Substitute,
-          Flash Cannon, Heavy Slam, Bulldoze, Rock Smash]
+          Flash Cannon, Heavy Slam, Bulldoze, Rock Smash, Fly]
   # moves a move tutor can teach it
   tutor: [Body Slam, Draco Meteor, Earth Power, Iron Head, Outrage, Dragon Dance]
   egg: []                # only needed for the first stage of an evolution line

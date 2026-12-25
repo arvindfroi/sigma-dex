@@ -91,7 +91,7 @@ learnset:
   tm_hm: [Toxic, Hidden Power, Sunny Day, Hyper Beam, Light Screen, Protect, Rain Dance,
           Frustration, Thunderbolt, Thunder, Earthquake, Return, Brick Break, Double Team,
           Facade, Rest, Charge Beam, Endure, Giga Impact, Thunder Wave, Sleep Talk, Swagger,
-          Substitute, Electroweb, Eerie Impulse, Electric Terrain]
+          Substitute, Electroweb, Eerie Impulse, Electric Terrain, Flash]
   # moves a move tutor can teach it
   tutor: [Body Slam, Thunder Fang, Thunder Punch, Volt Switch]
   egg: []                # only needed for the first stage of an evolution line

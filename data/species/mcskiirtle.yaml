@@ -106,7 +106,7 @@ learnset:
           Flamethrower, Fire Blast, Rock Tomb, Facade, Secret Power, Rest, Attract,
           Overheat, Charge Beam, Endure, Will-O-Wisp, Giga Impact, Stone Edge, Thunder Wave,
           Rock Slide, Sleep Talk, Swagger, Substitute, Flame Charge, Bulldoze, Electroweb,
-          Body Press, Strength, Rock Smash]
+          Body Press, Strength, Rock Smash, Flash]
   # moves a move tutor can teach it
   tutor: [Body Slam, Curse, Fire Fang, Flare Blitz, Heat Wave, Iron Head, Thunder Fang,
           Volt Switch]

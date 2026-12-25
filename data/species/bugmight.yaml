@@ -96,7 +96,7 @@ learnset:
           Silver Wind, Payback, Giga Impact, Stone Edge, Swords Dance, Rock Slide,
           X-Scissor, Sleep Talk, Poison Jab, Swagger, U-turn, Substitute, Heavy Slam,
           Low Sweep, Struggle Bug, Bulldoze, Lunge, Brutal Swing, Body Press, Coaching,
-          Dual Wingbeat, Strength, Rock Smash]
+          Dual Wingbeat, Strength, Rock Smash, Fly]
   # moves a move tutor can teach it
   tutor: [Bug Bite, Bulk Up, Knock Off, Leech Life, First Impression]
   # only needed for the first stage of an evolution line

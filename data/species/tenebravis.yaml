@@ -95,7 +95,7 @@ learnset:
           Fling, Charge Beam, Endure, Will-O-Wisp, Embargo, Shadow Claw, Payback,
           Giga Impact, Flash, Thunder Wave, Swords Dance, Psych Up, Dark Pulse, Rock Slide,
           Sleep Talk, Natural Gift, Swagger, U-turn, Substitute, Psyshock, Foul Play, Cut,
-          Strength, Rock Smash]
+          Strength, Rock Smash, Fly]
   # moves a move tutor can teach it
   tutor: [Curse, Icy Wind, Nasty Plot, Snarl, Haze]
   egg: []                # only needed for the first stage of an evolution line

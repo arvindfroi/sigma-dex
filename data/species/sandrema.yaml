@@ -97,7 +97,7 @@ learnset:
           Psychic, Double Team, Reflect, Sandstorm, Rock Tomb, Facade, Secret Power, Rest,
           Fling, Endure, Giga Impact, Stone Edge, Thunder Wave, Stealth Rock, Psych Up,
           Rock Slide, Sleep Talk, Grass Knot, Swagger, Substitute, Psyshock, Bulldoze,
-          Draining Kiss, Misty Terrain, Play Rough, High Horsepower]
+          Draining Kiss, Misty Terrain, Play Rough, High Horsepower, Fly]
   # moves a move tutor can teach it
   tutor: [Body Slam, Dazzling Gleam, Earth Power, Zen Headbutt, Heal Bell]
   egg: []                # only needed for the first stage of an evolution line

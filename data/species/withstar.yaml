@@ -96,7 +96,7 @@ learnset:
           Frustration, Thunderbolt, Earthquake, Return, Psychic, Shadow Ball, Double Team,
           Sandstorm, Rock Tomb, Facade, Secret Power, Rest, Endure, Will-O-Wisp,
           Giga Impact, Thunder Wave, Stealth Rock, Psych Up, Rock Slide, Sleep Talk,
-          Swagger, Substitute, Bulldoze, Ice Beam]
+          Swagger, Substitute, Bulldoze, Ice Beam, Fly]
   # moves a move tutor can teach it
   tutor: [Body Slam, Earth Power, Poltergeist, Volt Switch]
   egg: []                # only needed for the first stage of an evolution line

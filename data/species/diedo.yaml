@@ -68,7 +68,7 @@ learnset:
   level_up:
     - {level: 1, move: Celebrate}
     - {level: 5, move: Peck}
-  tm_hm: [Protect, Roost] # e.g. [Cut, Solar Beam] - only the game's TMs and HMs
+  tm_hm: [Protect, Roost, Fly] # e.g. [Cut, Solar Beam] - only the game's TMs and HMs
   tutor: [Tailwind]      # moves a move tutor can teach it
   egg: [Feather Dance, Helping Hand] # only needed for the first stage of an evolution line
 

@@ -94,7 +94,7 @@ learnset:
           Rain Dance, Safeguard, Frustration, Solar Beam, Iron Tail, Earthquake, Return,
           Shock Wave, Fire Blast, Rock Tomb, Aerial Ace, Facade, Secret Power, Rest,
           Attract, Focus Blast, Endure, Shadow Claw, Giga Impact, Rock Slide, Sleep Talk,
-          Swagger, Substitute, Meteor Beam, Surf]
+          Swagger, Substitute, Meteor Beam, Surf, Fly]
   tutor: []              # moves a move tutor can teach it
   egg: []                # only needed for the first stage of an evolution line
 

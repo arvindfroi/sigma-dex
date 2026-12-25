@@ -95,7 +95,7 @@ learnset:
           Facade, Secret Power, Rest, Skill Swap, Overheat, Focus Blast, Energy Ball, Fling,
           Charge Beam, Endure, Will-O-Wisp, Giga Impact, Flash, Thunder Wave, Psych Up,
           Sleep Talk, Natural Gift, Grass Knot, Swagger, U-turn, Substitute, Trick Room,
-          Psyshock, Flame Charge, Mystical Fire, Expanding Force]
+          Psyshock, Flame Charge, Mystical Fire, Expanding Force, Fly]
   # moves a move tutor can teach it
   tutor: [Body Slam, Flare Blitz, Heat Wave, Nasty Plot, Zen Headbutt]
   egg: []                # only needed for the first stage of an evolution line

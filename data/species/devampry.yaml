@@ -105,7 +105,7 @@ learnset:
           Double Team, Aerial Ace, Torment, Facade, Secret Power, Rest, Attract, Thief,
           Roost, Focus Blast, Fling, Endure, Embargo, Payback, Giga Impact, Captivate,
           Dark Pulse, Sleep Talk, Natural Gift, Swagger, U-turn, Substitute, Foul Play,
-          Dual Wingbeat, Cut, Strength, Rock Smash]
+          Dual Wingbeat, Cut, Strength, Rock Smash, Fly]
   # moves a move tutor can teach it
   tutor: [Body Slam, Endeavor, Hyper Voice, Nasty Plot, Snarl, Super Fang, Zen Headbutt,
           Air Slash, Disarming Voice, Echoed Voice, Disarming Voice, Torch Song,

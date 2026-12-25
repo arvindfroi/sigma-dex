@@ -95,7 +95,7 @@ learnset:
           Brick Break, Flamethrower, Fire Blast, Rock Tomb, Facade, Secret Power, Rest,
           Attract, Thief, Overheat, Focus Blast, Endure, Will-O-Wisp, Giga Impact,
           Captivate, Rock Slide, Sleep Talk, Swagger, Substitute, Flame Charge, Bulldoze,
-          Mystical Fire, Cut, Strength, Rock Smash]
+          Mystical Fire, Cut, Strength, Rock Smash, Fly]
   # moves a move tutor can teach it
   tutor: [Curse, Power-Up Punch, Thunder Punch, Outrage, Body Slam, Heat Wave, Draco Meteor,
           Fire Fang, Dragon Dance, Fire Punch, Draco Meteor, Flare Blitz, Outrage,

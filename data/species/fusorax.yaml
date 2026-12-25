@@ -86,7 +86,7 @@ learnset:
   tm_hm: [Roar, Toxic, Hidden Power, Sunny Day, Taunt, Protect, Frustration, Solar Beam,
           Return, Flamethrower, Fire Blast, Facade, Secret Power, Rest, Attract, Thief,
           Overheat, Endure, Will-O-Wisp, Captivate, Sleep Talk, Swagger, Substitute,
-          Scorching Sands, Strength, Rock Smash]
+          Scorching Sands, Strength, Rock Smash, Fly]
   # moves a move tutor can teach it
   tutor: [Heat Wave, Body Slam, Fire Fang, Fire Punch]
   egg: []                # only needed for the first stage of an evolution line

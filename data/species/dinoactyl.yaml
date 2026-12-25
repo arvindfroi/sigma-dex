@@ -89,7 +89,7 @@ learnset:
   tm_hm: [Toxic, Hidden Power, Sunny Day, Hyper Beam, Protect, Rain Dance, Frustration,
           Earthquake, Return, Dig, Sandstorm, Rock Tomb, Facade, Secret Power, Rest,
           Attract, Focus Blast, Endure, Giga Impact, Stone Edge, Stealth Rock, Rock Slide,
-          Sleep Talk, Swagger, Substitute, Bulldoze, High Horsepower, Scorching Sands]
+          Sleep Talk, Swagger, Substitute, Bulldoze, High Horsepower, Scorching Sands, Fly]
   tutor: []              # moves a move tutor can teach it
   egg: []                # only needed for the first stage of an evolution line
 
