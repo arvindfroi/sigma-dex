@@ -8553,7 +8553,7 @@ static const u16 sSolidedgeTeachableLearnset[] = {
     MOVE_UNAVAILABLE,
 };
 
-static const u16 sGbVanceTeachableLearnset[] = {
+static const u16 sGBVanceTeachableLearnset[] = {
     MOVE_TOXIC,
     MOVE_HIDDEN_POWER,
     MOVE_HYPER_BEAM,

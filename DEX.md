@@ -60,8 +60,8 @@ What is still missing for each one: [TODO.md](TODO.md)
 | 49 | [Freezrick](data/species/freezrick.yaml) | Ice | Hype man, Slush Rush, Oblivious (H) | 420 |  | 83% |
 | 50 | [Sigmanian Komala](data/species/sigmanian-komala.yaml) | Normal | Drunken Rage, Poison Heal, Toxic Boost (H) | 348 | Dahrugula (Lv 32) | 83% |
 | 51 | [Dahrugula](data/species/dahrugula.yaml) | Normal | Drunken Rage, Poison Heal, Toxic Boost (H) | 540 |  | 83% |
-| 52 | [Riftbloom](data/species/riftbloom.yaml) | Ghost / Psychic | Prankster, Shadow Tag (H) | 265 | riftlees (Lv 26) | 83% |
-| 53 | [riftlees](data/species/riftlees.yaml) | Ghost / Psychic | Prankster, Shadow Tag (H) | 425 |  | 83% |
+| 52 | [Riftbloom](data/species/riftbloom.yaml) | Ghost / Psychic | Prankster, Shadow Tag (H) | 265 | Riftlees (Lv 26) | 83% |
+| 53 | [Riftlees](data/species/riftlees.yaml) | Ghost / Psychic | Prankster, Shadow Tag (H) | 425 |  | 83% |
 | 54 | [Leadling](data/species/leadling.yaml) | Rock / Poison | Sturdy, Radiation Eater, Toxic Debris (H) | 280 | Leadleak (Lv 20) | 83% |
 | 55 | [Leadleak](data/species/leadling-utvikling.yaml) | Rock / Poison | Sturdy, Radiation Eater, Toxic Debris (H) | 400 | Blylem (Lv 40) | 83% |
 | 56 | [Blylem](data/species/blylem.yaml) | Rock / Poison | Sturdy, Radiation Eater, Toxic Debris (H) | 525 |  | 83% |
@@ -243,7 +243,7 @@ What is still missing for each one: [TODO.md](TODO.md)
 | 232 | [Endermon](data/species/endermon.yaml) | Psychic | Anger Point | 680 |  | 83% |
 | 233 | [Withstar](data/species/withstar.yaml) | Ground / Ghost | Channeling | 720 |  | 83% |
 | 234 | [Solidedge](data/species/solidedge.yaml) | Bug / Psychic | Beast Boost | 600 |  | 83% |
-| 235 | [gb vance](data/species/gb-vance.yaml) | Electric | Download, Analytic | 480 |  | 83% |
+| 235 | [GB Vance](data/species/gb-vance.yaml) | Electric | Download, Analytic | 480 |  | 83% |
 | 236 | [De es lite](data/species/de-es-lite.yaml) | Electric | Download, Analytic | 600 |  | 83% |
 | 237 | [Malenio](data/species/malenio.yaml) | Bug / Steel | Scarlet Rot | 580 |  | 83% |
 | 238 | [Wondertusk](data/species/tusksir.yaml) | Normal / Fire | Heat Vocoder, Vocal Virtuoso (H) | 600 |  | 83% |

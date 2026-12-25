@@ -1293,7 +1293,7 @@ SINGLE_BATTLE_TEST("Sigma dex: Riftbloom can use its first move in battle")
     }
 }
 
-TEST("Sigma dex: riftlees has the data from its species file")
+TEST("Sigma dex: Riftlees has the data from its species file")
 {
     const struct SpeciesInfo *info = &gSpeciesInfo[SPECIES_RIFTLEES];
     EXPECT_EQ(info->baseHP, 35);
@@ -1309,7 +1309,7 @@ TEST("Sigma dex: riftlees has the data from its species file")
     EXPECT_EQ(GetSpeciesName(SPECIES_RIFTLEES)[0], CHAR_R);
 }
 
-SINGLE_BATTLE_TEST("Sigma dex: riftlees can use its first move in battle")
+SINGLE_BATTLE_TEST("Sigma dex: Riftlees can use its first move in battle")
 {
     GIVEN {
         PLAYER(SPECIES_RIFTLEES) { Moves(MOVE_CONFUSION); }
@@ -4905,7 +4905,7 @@ SINGLE_BATTLE_TEST("Sigma dex: Solidedge can use its first move in battle")
     }
 }
 
-TEST("Sigma dex: gb vance has the data from its species file")
+TEST("Sigma dex: GB Vance has the data from its species file")
 {
     const struct SpeciesInfo *info = &gSpeciesInfo[SPECIES_GB_VANCE];
     EXPECT_EQ(info->baseHP, 80);
@@ -4921,7 +4921,7 @@ TEST("Sigma dex: gb vance has the data from its species file")
     EXPECT_EQ(GetSpeciesName(SPECIES_GB_VANCE)[0], CHAR_G);
 }
 
-SINGLE_BATTLE_TEST("Sigma dex: gb vance can use its first move in battle")
+SINGLE_BATTLE_TEST("Sigma dex: GB Vance can use its first move in battle")
 {
     GIVEN {
         PLAYER(SPECIES_GB_VANCE) { Moves(MOVE_NUZZLE); }

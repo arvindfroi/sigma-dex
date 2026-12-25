@@ -4849,7 +4849,7 @@
             "move": "Sleep Powder"
           },
           {
-            "level": 20,
+            "level": 16,
             "move": "Headbutt"
           },
           {
@@ -9820,7 +9820,7 @@
             "move": "Celebrate"
           },
           {
-            "level": 15,
+            "level": 5,
             "move": "Peck"
           }
         ],
@@ -14176,7 +14176,7 @@
     },
     {
       "dex": 53,
-      "name": "riftlees",
+      "name": "Riftlees",
       "credits": {
         "designer": "Michael",
         "artist": null
@@ -34317,12 +34317,12 @@
             "move": "Hypnosis"
           },
           {
-            "level": 16,
-            "move": "Teleport"
+            "level": 15,
+            "move": "Psybeam"
           },
           {
-            "level": 18,
-            "move": "Psybeam"
+            "level": 16,
+            "move": "Teleport"
           },
           {
             "level": 20,
@@ -61905,7 +61905,7 @@
     },
     {
       "dex": 235,
-      "name": "gb vance",
+      "name": "GB Vance",
       "credits": {
         "designer": "Arvind",
         "artist": "Arvind"

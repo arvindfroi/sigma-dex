@@ -309,7 +309,7 @@ None
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #53 [riftlees](data/species/riftlees.yaml) - 83%
+### #53 [Riftlees](data/species/riftlees.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
@@ -1218,7 +1218,7 @@ None
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon
 
-### #235 [gb vance](data/species/gb-vance.yaml) - 83%
+### #235 [GB Vance](data/species/gb-vance.yaml) - 83%
 
 - **Location:** encounters
 - **Art:** front sprite, front animation frame, back sprite, icon

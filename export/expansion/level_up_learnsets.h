@@ -464,7 +464,7 @@ static const struct LevelUpMove sTwempLevelUpLearnset[] = {
     LEVEL_UP_MOVE(12, MOVE_STRING_SHOT),
     LEVEL_UP_MOVE(12, MOVE_SCARY_FACE),
     LEVEL_UP_MOVE(16, MOVE_SLEEP_POWDER),
-    LEVEL_UP_MOVE(20, MOVE_HEADBUTT),
+    LEVEL_UP_MOVE(16, MOVE_HEADBUTT),
     LEVEL_UP_MOVE(20, MOVE_PIN_MISSILE),
     LEVEL_UP_MOVE(22, MOVE_STRUGGLE_BUG),
     LEVEL_UP_MOVE(24, MOVE_X_SCISSOR),
@@ -928,7 +928,7 @@ static const struct LevelUpMove sCloudjestLevelUpLearnset[] = {
 
 static const struct LevelUpMove sDiedoLevelUpLearnset[] = {
     LEVEL_UP_MOVE( 1, MOVE_CELEBRATE),
-    LEVEL_UP_MOVE(15, MOVE_PECK),
+    LEVEL_UP_MOVE( 5, MOVE_PECK),
     LEVEL_UP_END
 };
 
@@ -2790,8 +2790,8 @@ static const struct LevelUpMove sParadoxiaLevelUpLearnset[] = {
     LEVEL_UP_MOVE( 4, MOVE_HELPING_HAND),
     LEVEL_UP_MOVE( 5, MOVE_ENCORE),
     LEVEL_UP_MOVE(10, MOVE_HYPNOSIS),
+    LEVEL_UP_MOVE(15, MOVE_PSYBEAM),
     LEVEL_UP_MOVE(16, MOVE_TELEPORT),
-    LEVEL_UP_MOVE(18, MOVE_PSYBEAM),
     LEVEL_UP_MOVE(20, MOVE_PSYSHOCK),
     LEVEL_UP_MOVE(20, MOVE_SWIFT),
     LEVEL_UP_MOVE(24, MOVE_FLASH_CANNON),
@@ -4507,7 +4507,7 @@ static const struct LevelUpMove sSolidedgeLevelUpLearnset[] = {
     LEVEL_UP_END
 };
 
-static const struct LevelUpMove sGbVanceLevelUpLearnset[] = {
+static const struct LevelUpMove sGBVanceLevelUpLearnset[] = {
     LEVEL_UP_MOVE( 1, MOVE_NUZZLE),
     LEVEL_UP_MOVE( 1, MOVE_TACKLE),
     LEVEL_UP_MOVE( 1, MOVE_THUNDER_SHOCK),

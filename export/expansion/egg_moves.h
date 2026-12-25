@@ -751,7 +751,7 @@ static const u16 sEverdarkEggMoveLearnset[] = {
     MOVE_UNAVAILABLE,
 };
 
-static const u16 sGbVanceEggMoveLearnset[] = {
+static const u16 sGBVanceEggMoveLearnset[] = {
     MOVE_FAKE_TEARS,
     MOVE_WISH,
     MOVE_UNAVAILABLE,
