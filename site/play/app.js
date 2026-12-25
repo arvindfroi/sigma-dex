@@ -137,7 +137,7 @@ function hookPicker() {
 const SCREENS = {
   game() {
     const which = me.update && doc.games.filter(g => g.file).length > 1;
-    $("screen").innerHTML = ask(which ? "Which one will you update?" : "Choose your game") + `<div class="covers">` + doc.games.map(g => `<button type="button" class="cover" data-id="${esc(g.id)}" ${g.file ? "" : "disabled"} aria-label="${esc(g.name)}${g.file ? "" : ", coming soon"}"><img src="img/cover_${esc(g.id)}.webp?v=2" width="560" height="620" alt=""><span>${g.file ? "GET " + esc(g.name.split(" ").pop().toUpperCase()) : "COMING SOON"}</span></button>`).join("") + `</div><div class="go"><button type="button" id="other">${which ? "FIRST TIME? START HERE" : "ALREADY PLAYING? UPDATE"}</button></div>`;
+    $("screen").innerHTML = ask(which ? "Which one will you update?" : "Choose your game") + `<div class="covers">` + doc.games.map(g => `<button type="button" class="cover" data-id="${esc(g.id)}" ${g.file ? "" : "disabled"} aria-label="${esc(g.name)}${g.file ? "" : ", coming soon"}"><img src="img/cover_${esc(g.id)}.webp?v=3" width="560" height="620" alt=""><span>${g.file ? "GET " + esc(g.name.split(" ").pop().toUpperCase()) : "COMING SOON"}</span></button>`).join("") + `</div><div class="go"><button type="button" id="other">${which ? "FIRST TIME? START HERE" : "ALREADY PLAYING? UPDATE"}</button></div>`;
     $("other").onclick = () => { if (which) { me.update = false; keep(); draw(); } else go("update"); };
     for (const b of $("screen").querySelectorAll(".cover:not([disabled])")) b.onclick = () => {
       if (!which) me.update = false;

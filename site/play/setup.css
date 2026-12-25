@@ -5,7 +5,7 @@
 .screen { padding: 8px 10px 12px; } .screen h2 { font-size: 27px; margin: 0 0 4px; } .screen h2:focus { outline: 0; } .lead { margin: 0 0 18px; color: var(--muted); }
 .covers { display: grid; grid-template-columns: 1fr 1fr; gap: 30px; padding: 6px; margin-top: 16px; }
 .cover { position: relative; padding: 0; min-height: 0; background: #05030c; border: 3px solid #241c3c; box-shadow: 0 0 0 3px var(--gold), 0 0 0 6px #241c3c; }
-.cover img { display: block; width: 100%; height: auto; aspect-ratio: 28 / 31; image-rendering: auto; } .cover[disabled] { cursor: default; box-shadow: 0 0 0 3px #8b83a3, 0 0 0 6px #241c3c; } .cover[disabled] img { filter: brightness(.62); }
+.cover img { display: block; width: 100%; height: auto; aspect-ratio: 28 / 31; image-rendering: auto; } .cover[disabled] { cursor: default; box-shadow: 0 0 0 3px #8b83a3, 0 0 0 6px #241c3c; } .cover[disabled] img { filter: brightness(.88); }
 .cover span { display: block; padding: 10px 4px; background: #120c24; color: #fff; font: 400 17px/1.2 var(--display); text-align: center; } .cover:not([disabled]) span { background: var(--pri); }
 .rows { display: grid; gap: 12px; margin-top: 16px; } .row { display: flex; align-items: center; justify-content: space-between; gap: 12px; width: 100%; text-align: left; font-size: 19px; padding: 16px; }
 .row small { font: 400 14px/1.2 var(--display); color: var(--pri); white-space: nowrap; } .row.here { border-color: var(--pri); }
