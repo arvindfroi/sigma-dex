@@ -1,0 +1,25 @@
+{
+ "base": {
+  "sha1": "4fcded0e2713dc03929845de631d0932ea2b5a37",
+  "crc32": "C180A0E9",
+  "size": 134217728
+ },
+ "games": [
+  {
+   "id": "glory",
+   "name": "Pokemon Glory",
+   "version": "25 December 2026",
+   "file": "Pokemon_Glory.xdelta",
+   "size": 46845486,
+   "patch_sha1": "0310a28a432cc62fe6b211ec0eb40458421f4735",
+   "patched_sha1": "bde2b4102634aa21a31734cd8ea6043192d5e922",
+   "patched_crc32": "B90B7E3B",
+   "patched_size": 286029160,
+   "old": []
+  },
+  {
+   "id": "grave",
+   "name": "Pokemon Grave"
+  }
+ ]
+}

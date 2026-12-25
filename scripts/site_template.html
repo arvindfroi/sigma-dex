@@ -1464,6 +1464,10 @@ input[type=range].shtrack::-moz-range-thumb { width: 8px; height: 20px; backgrou
 .crysliders .shslider span:first-child { width: 78px; }
 .crysliders .shslider .sub { width: 64px; text-align: right; }
 /* everything is hidden (view "soon"): only the top screen, no menu, no name box */
+.launchclock { width: fit-content; margin: 18px auto 6px; padding: 10px 26px; font-size: 44px; line-height: 1.1; letter-spacing: 2px; font-variant-numeric: tabular-nums; color: #ffd86b; background: #1b1430; border: 3px solid #c9a03a; border-radius: 10px; }
+.getgame { display: block; width: fit-content; margin: 18px auto 6px; padding: 14px 26px; font-size: 20px; font-weight: bold; text-decoration: none; color: #fff; background: #b3262e; border: 3px solid #241c3c; border-radius: 10px; box-shadow: 0 4px 0 #241c3c; }
+.getgame:hover, .getgame:focus-visible { background: #cf3a42; }
+.getgame:active { transform: translateY(3px); box-shadow: 0 1px 0 #241c3c; }
 body.soon #nav, body.soon #botscreen, body.soon .me, body.soon .spoilwrap, body.soon #welcomebar { display: none; }
 </style>
 </head>
@@ -11014,6 +11018,9 @@ const CHARS_OPEN = (() => {
   try { if (m) { if (m[1] === "0") localStorage.removeItem("sigma-trainers-open"); else localStorage.setItem("sigma-trainers-open", "1"); }
     return localStorage.getItem("sigma-trainers-open") === "1"; } catch (e) { return false; }
 })();
+// The launch (Arvind 25.12.2026: "ja du kan legge den ut 10 min før men ha en countdown til 15:00"): 15:00 in Norway. Until then the front page and
+// site/play/ count down; at zero both open by themselves.
+const LAUNCH_AT = Date.UTC(2026, 11, 25, 14, 0, 0), launched = () => Date.now() >= LAUNCH_AT;
 const FIRST_VIEW = DEX_OPEN ? "species" : CHARS_OPEN ? "chars" : MUSIC_OPEN ? "music" : "soon";
 let view = FIRST_VIEW;
 // CHARACTERS is a main tab next to TEAMS and REQUESTS (2026-11-27, Arvind: "istedfor at character er inne på more -> characters så
@@ -11027,7 +11034,8 @@ const WIDE_VIEWS = ["board", "progress", "teams", "chars", "battles", "reorder"]
 // What the top screen's dialog box says on each page.
 const CHARS_HELP = CLAIMS_OPEN || /[?&]chars-preview\b/.test(location.search) ? "TRAINERS\nThe trainers in the game we can replace with ourselves. Who they really are stays a surprise: you only see the role, the type and how often you meet them." : "TRAINERS\nWork in progress. Come back later!";
 const PAGE_HELP = {
-  soon: "THE GAMES ARE ON THEIR WAY\nPokemon Glory and Pokemon Grave, made by the Council of the Sigma.\nCome back soon!",
+  get soon() { return launched() ? "POKEMON GLORY IS HERE!\nMade by the Council of the Sigma. Free, and made right in your browser from your own HeartGold (USA).\nPokemon Grave comes later."
+    : "POKEMON GLORY COMES OUT TODAY!\nMade by the Council of the Sigma. At " + new Date(LAUNCH_AT).toLocaleTimeString("en-GB", {hour: "2-digit", minute: "2-digit"}) + " your time you can make it right here, from your own HeartGold (USA)."; },
   species: "Welcome to the " + DEX.project + "!\nPoint at a Pokemon to see it up here. Tap it to open its page, change it or draw its sprites.",
   board: "REQUESTS\nWhat the game still needs, and what people wish for. Add your own idea, or move a card along when work starts or is done.",
   sprites: "SPRITES\nSprites are drawn on each Pokemon's page, under SPRITES. Here you see what is being drawn, what waits for someone to approve it, and what is done.",
@@ -11080,7 +11088,19 @@ function drawTop() {
     h("div", {}, h("div", {class: "screen-title"}, h("div", {class: "frame"}, view === "species" ? "SIGMA DEX" : view === "soon" ? "COUNCIL OF THE SIGMA" : view === "battles" ? "TRAINERS" : (MAIN_TABS.find(t => t[0] === view) || MORE.find(t => t[0] === view) || [0, ""])[1].toUpperCase())),
       DEX_OPEN ? counterBoxes() : null, DEX_OPEN ? expBar("DEX", c.designed, c.size) : null),
     view === "species" ? h("div", {class: "stage"}, featured ? h("img", {class: "px silhouette", src: DEX.ds_sprites[featured.id].front, alt: "Who is it?"}) : h("div", {class: "noart"}, "\u25bc POINT AT ONE")) : null,
-    h("div", {class: "dlg"}, PAGE_HELP[view] || "")].filter(Boolean));
+    h("div", {class: "dlg"}, PAGE_HELP[view] || ""),
+    // the launch (25.12.2026): the front page leads to the web patcher and ROM check in site/play/
+    view === "soon" ? launched() ? h("a", {class: "getgame", href: "play/"}, "\u25b6 GET POKEMON GLORY") : launchClock() : null].filter(Boolean));
+}
+let launchTick = 0;
+function launchClock() {
+  const box = h("div", {class: "launchclock", role: "timer", "aria-label": "Time left"}); clearInterval(launchTick);
+  const tick = () => {
+    const left = Math.max(0, Math.ceil((LAUNCH_AT - Date.now()) / 1000));
+    if (!left) { clearInterval(launchTick); if (view === "soon") drawTop(); return; }
+    box.textContent = [left / 3600, left / 60 % 60, left % 60].map(n => String(Math.floor(n)).padStart(2, "0")).join(":");
+  };
+  tick(); launchTick = setInterval(tick, 250); return box;
 }
 // Welcome back (2026-11-27, Arvind: "på hjem skjermen så burde man få en preview av sine trener(e) med vs trainer og navnet. en
 // welcome back (name) også kan man trykke der for å redigere laget"): with a name in NAME, the site greets you and shows your
