@@ -2,54 +2,26 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex">
 <title>Get the game</title>
+<link rel="icon" href="img/icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DotGothic16&family=M+PLUS+1p:wght@400;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="site-theme.css">
-<link rel="stylesheet" href="style.css?v=2">
+<link rel="stylesheet" href="style.css?v=3">
+<link rel="stylesheet" href="setup.css?v=3">
 </head>
 <body>
 <div class="topbar"><header><h1>Council of the Sigma</h1></header></div>
-<main>
-  <div class="games" id="games" role="radiogroup" aria-label="Choose your game"></div>
-
-  <section class="panel frame" id="wait" hidden>
-    <b id="wait-title">Pokemon Glory comes out today</b>
-    <div id="clock" role="timer" aria-label="Time left"></div>
-    <p class="note">Have your own HeartGold (USA) ready. This page opens by itself.</p>
-  </section>
-  <section class="panel frame" id="tool">
-    <label class="drop" id="drop" for="rom">
-      <b id="drop-title">Drop your HeartGold here</b>
-      <span id="drop-sub">or <u>choose the file</u>: Pokemon HeartGold (USA), .nds or .zip</span>
-      <input id="rom" type="file" accept=".nds,.zip,application/zip,application/x-zip-compressed,application/octet-stream" aria-describedby="note">
-    </label>
-    <p class="note" id="note">Your file never leaves your device. The game is made right here in your browser.</p>
-    <div class="work" id="work" hidden>
-      <span id="work-label">Checking your file</span>
-      <progress id="bar" max="100"></progress>
-      <button type="button" id="cancel">CANCEL</button>
-    </div>
-    <div id="out" role="status" aria-live="polite" tabindex="-1"></div>
-  </section>
-
-  <section class="how">
-    <div class="frame"><h2>Play it</h2>
-      <dl>
-        <dt>Computer</dt><dd>melonDS</dd>
-        <dt>Android</dt><dd>melonDS</dd>
-        <dt>iPhone</dt><dd>Delta or Manic EMU</dd>
-      </dl>
-      <p>Save in the game, not only with save states. Then your save also works in the next version. Keep the same file name for it. On iPhone, always export a copy of your save before you add a new version. In Delta a new version counts as a new game: import the copy into it. In Manic EMU, keep the same file name and leave the old game in the list: removing it can delete the new game and your save too.</p></div>
-    <div class="frame"><h2>Check any file</h2>
-      <p>Not sure what you have? Drop it in the same place. The page tells you which game it is, and if it is a clean HeartGold, a finished Glory or Grave, an old version or a damaged copy.</p></div>
-  </section>
-  <p class="small">We never give out HeartGold itself: you need your own copy. A fan game, free, and not connected to Nintendo or The Pokemon Company. Built on Origin HeartGold and its English translation. <a href="patch-tool/LICENSE.txt">Patcher licence</a></p>
+<main class="setup">
+  <ol class="path" id="path" aria-label="Progress"></ol>
+  <section class="frame screen" id="screen" aria-live="polite"><p>One moment.</p></section>
+  <nav class="turn"><button type="button" id="back" hidden>BACK</button><a href="#check" id="to-check">Check a file</a></nav>
+  <p class="small">You need your own HeartGold; we never give it out. A free fan game, not connected to Nintendo or The Pokemon Company. Built on Origin HeartGold and its English translation. <a href="patch-tool/LICENSE.txt">Patcher licence</a></p>
   <noscript><p class="frame">The page needs JavaScript to make the game.</p></noscript>
 </main>
-<script type="module" src="app.js?v=2"></script>
+<script type="module" src="app.js?v=5"></script>
 </body>
 </html>
