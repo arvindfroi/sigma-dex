@@ -76,8 +76,8 @@ learnset:
     - {level: 4, move: Helping Hand}
     - {level: 5, move: Encore}
     - {level: 10, move: Hypnosis}
+    - {level: 15, move: Psybeam}
     - {level: 16, move: Teleport}
-    - {level: 18, move: Psybeam}
     - {level: 20, move: Psyshock}
     - {level: 20, move: Swift}
     - {level: 24, move: Flash Cannon}

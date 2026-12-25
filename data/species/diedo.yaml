@@ -67,7 +67,7 @@ learnset:
   # e.g. [{level: 1, move: Tackle}, {level: 7, move: Vine Whip}]; level 0 = learned when evolving into this Pokemon
   level_up:
     - {level: 1, move: Celebrate}
-    - {level: 15, move: Peck}
+    - {level: 5, move: Peck}
   tm_hm: [Protect, Roost] # e.g. [Cut, Solar Beam] - only the game's TMs and HMs
   tutor: [Tailwind]      # moves a move tutor can teach it
   egg: [Feather Dance, Helping Hand] # only needed for the first stage of an evolution line
