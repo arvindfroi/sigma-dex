@@ -9826,7 +9826,8 @@
         ],
         "tm_hm": [
           "Protect",
-          "Roost"
+          "Roost",
+          "Fly"
         ],
         "tutor": [
           "Tailwind"
@@ -17093,7 +17094,8 @@
           "Heavy Slam",
           "Electroweb",
           "Eerie Impulse",
-          "Electric Terrain"
+          "Electric Terrain",
+          "Fly"
         ],
         "tutor": [
           "Iron Head",
@@ -17935,7 +17937,8 @@
           "Electroweb",
           "Body Press",
           "Strength",
-          "Rock Smash"
+          "Rock Smash",
+          "Flash"
         ],
         "tutor": [
           "Body Slam",
@@ -30016,7 +30019,8 @@
           "Substitute",
           "Scorching Sands",
           "Strength",
-          "Rock Smash"
+          "Rock Smash",
+          "Fly"
         ],
         "tutor": [
           "Heat Wave",
@@ -30252,7 +30256,8 @@
           "Mystical Fire",
           "Cut",
           "Strength",
-          "Rock Smash"
+          "Rock Smash",
+          "Fly"
         ],
         "tutor": [
           "Curse",
@@ -32896,7 +32901,8 @@
           "Coaching",
           "Dual Wingbeat",
           "Strength",
-          "Rock Smash"
+          "Rock Smash",
+          "Fly"
         ],
         "tutor": [
           "Bug Bite",
@@ -36622,7 +36628,8 @@
           "Substitute",
           "Bulldoze",
           "High Horsepower",
-          "Scorching Sands"
+          "Scorching Sands",
+          "Fly"
         ],
         "tutor": [],
         "egg": []
@@ -38135,7 +38142,8 @@
           "Foul Play",
           "Cut",
           "Strength",
-          "Rock Smash"
+          "Rock Smash",
+          "Fly"
         ],
         "tutor": [
           "Curse",
@@ -39380,7 +39388,8 @@
           "Endure",
           "Sleep Talk",
           "Swagger",
-          "Substitute"
+          "Substitute",
+          "Fly"
         ],
         "tutor": [],
         "egg": []
@@ -39806,7 +39815,8 @@
           "Aerial Ace",
           "Silver Wind",
           "U-turn",
-          "Rock Smash"
+          "Rock Smash",
+          "Fly"
         ],
         "tutor": [],
         "egg": []
@@ -47493,7 +47503,8 @@
           "Dual Wingbeat",
           "Cut",
           "Strength",
-          "Rock Smash"
+          "Rock Smash",
+          "Fly"
         ],
         "tutor": [
           "Body Slam",
@@ -51311,7 +51322,8 @@
           "Scald",
           "Electroweb",
           "Eerie Impulse",
-          "Electric Terrain"
+          "Electric Terrain",
+          "Fly"
         ],
         "tutor": [
           "Body Slam",
@@ -52342,7 +52354,8 @@
           "Flash Cannon",
           "Heavy Slam",
           "Bulldoze",
-          "Rock Smash"
+          "Rock Smash",
+          "Fly"
         ],
         "tutor": [
           "Body Slam",
@@ -52575,7 +52588,8 @@
           "Swagger",
           "Substitute",
           "Trick Room",
-          "Foul Play"
+          "Foul Play",
+          "Fly"
         ],
         "tutor": [
           "Curse",
@@ -55090,7 +55104,8 @@
           "Substitute",
           "Electroweb",
           "Eerie Impulse",
-          "Electric Terrain"
+          "Electric Terrain",
+          "Flash"
         ],
         "tutor": [
           "Dazzling Gleam",
@@ -56274,7 +56289,8 @@
           "Swagger",
           "Substitute",
           "Meteor Beam",
-          "Surf"
+          "Surf",
+          "Fly"
         ],
         "tutor": [],
         "egg": []
@@ -56784,7 +56800,8 @@
           "Psyshock",
           "Flame Charge",
           "Mystical Fire",
-          "Expanding Force"
+          "Expanding Force",
+          "Fly"
         ],
         "tutor": [
           "Body Slam",
@@ -61494,7 +61511,8 @@
           "Swagger",
           "Substitute",
           "Bulldoze",
-          "Ice Beam"
+          "Ice Beam",
+          "Fly"
         ],
         "tutor": [
           "Body Slam",
@@ -62292,7 +62310,8 @@
           "Substitute",
           "Electroweb",
           "Eerie Impulse",
-          "Electric Terrain"
+          "Electric Terrain",
+          "Flash"
         ],
         "tutor": [
           "Body Slam",
@@ -63118,7 +63137,8 @@
           "Draining Kiss",
           "Misty Terrain",
           "Play Rough",
-          "High Horsepower"
+          "High Horsepower",
+          "Fly"
         ],
         "tutor": [
           "Body Slam",

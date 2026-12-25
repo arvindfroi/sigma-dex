@@ -1783,6 +1783,7 @@ static const u16 sCloudjestTeachableLearnset[] = {
 static const u16 sDiedoTeachableLearnset[] = {
     MOVE_PROTECT,
     MOVE_ROOST,
+    MOVE_FLY,
     MOVE_TAILWIND,
     MOVE_UNAVAILABLE,
 };
@@ -2855,6 +2856,7 @@ static const u16 sSparkteraTeachableLearnset[] = {
     MOVE_ELECTROWEB,
     MOVE_EERIE_IMPULSE,
     MOVE_ELECTRIC_TERRAIN,
+    MOVE_FLY,
     MOVE_IRON_HEAD,
     MOVE_VOLT_SWITCH,
     MOVE_UNAVAILABLE,
@@ -4781,6 +4783,7 @@ static const u16 sFusoraxTeachableLearnset[] = {
     MOVE_SCORCHING_SANDS,
     MOVE_STRENGTH,
     MOVE_ROCK_SMASH,
+    MOVE_FLY,
     MOVE_HEAT_WAVE,
     MOVE_BODY_SLAM,
     MOVE_FIRE_FANG,
@@ -4830,6 +4833,7 @@ static const u16 sNovaTeachableLearnset[] = {
     MOVE_CUT,
     MOVE_STRENGTH,
     MOVE_ROCK_SMASH,
+    MOVE_FLY,
     MOVE_CURSE,
     MOVE_POWER_UP_PUNCH,
     MOVE_THUNDER_PUNCH,
@@ -5213,6 +5217,7 @@ static const u16 sBugmightTeachableLearnset[] = {
     MOVE_DUAL_WINGBEAT,
     MOVE_STRENGTH,
     MOVE_ROCK_SMASH,
+    MOVE_FLY,
     MOVE_BUG_BITE,
     MOVE_KNOCK_OFF,
     MOVE_LEECH_LIFE,
@@ -5619,6 +5624,7 @@ static const u16 sDinoactylTeachableLearnset[] = {
     MOVE_BULLDOZE,
     MOVE_HIGH_HORSEPOWER,
     MOVE_SCORCHING_SANDS,
+    MOVE_FLY,
     MOVE_UNAVAILABLE,
 };
 
@@ -5863,6 +5869,7 @@ static const u16 sTenebravisTeachableLearnset[] = {
     MOVE_CUT,
     MOVE_STRENGTH,
     MOVE_ROCK_SMASH,
+    MOVE_FLY,
     MOVE_CURSE,
     MOVE_ICY_WIND,
     MOVE_NASTY_PLOT,
@@ -5884,6 +5891,7 @@ static const u16 sDuntodayTeachableLearnset[] = {
     MOVE_SLEEP_TALK,
     MOVE_SWAGGER,
     MOVE_SUBSTITUTE,
+    MOVE_FLY,
     MOVE_UNAVAILABLE,
 };
 
@@ -5941,6 +5949,7 @@ static const u16 sDemetiscetTeachableLearnset[] = {
     MOVE_SILVER_WIND,
     MOVE_U_TURN,
     MOVE_ROCK_SMASH,
+    MOVE_FLY,
     MOVE_UNAVAILABLE,
 };
 
@@ -6964,6 +6973,7 @@ static const u16 sDevampryTeachableLearnset[] = {
     MOVE_CUT,
     MOVE_STRENGTH,
     MOVE_ROCK_SMASH,
+    MOVE_FLY,
     MOVE_BODY_SLAM,
     MOVE_ENDEAVOR,
     MOVE_HYPER_VOICE,
@@ -7596,6 +7606,7 @@ static const u16 sHoraxanderTeachableLearnset[] = {
     MOVE_HEAVY_SLAM,
     MOVE_BULLDOZE,
     MOVE_ROCK_SMASH,
+    MOVE_FLY,
     MOVE_BODY_SLAM,
     MOVE_DRACO_METEOR,
     MOVE_EARTH_POWER,
@@ -7644,6 +7655,7 @@ static const u16 sWhyrmshadeTeachableLearnset[] = {
     MOVE_SUBSTITUTE,
     MOVE_TRICK_ROOM,
     MOVE_FOUL_PLAY,
+    MOVE_FLY,
     MOVE_CURSE,
     MOVE_DAZZLING_GLEAM,
     MOVE_ICY_WIND,
@@ -7971,6 +7983,7 @@ static const u16 sIronBulbTeachableLearnset[] = {
     MOVE_ELECTROWEB,
     MOVE_EERIE_IMPULSE,
     MOVE_ELECTRIC_TERRAIN,
+    MOVE_FLASH,
     MOVE_DAZZLING_GLEAM,
     MOVE_THUNDER_PUNCH,
     MOVE_VOLT_SWITCH,
@@ -8618,6 +8631,7 @@ static const u16 sDeEsLiteTeachableLearnset[] = {
     MOVE_ELECTROWEB,
     MOVE_EERIE_IMPULSE,
     MOVE_ELECTRIC_TERRAIN,
+    MOVE_FLASH,
     MOVE_BODY_SLAM,
     MOVE_THUNDER_FANG,
     MOVE_THUNDER_PUNCH,
