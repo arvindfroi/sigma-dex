@@ -1468,6 +1468,9 @@ input[type=range].shtrack::-moz-range-thumb { width: 8px; height: 20px; backgrou
 .getgame { display: block; width: fit-content; margin: 18px auto 6px; padding: 14px 26px; font-size: 20px; font-weight: bold; text-decoration: none; color: #fff; background: #b3262e; border: 3px solid #241c3c; border-radius: 10px; box-shadow: 0 4px 0 #241c3c; }
 .getgame:hover, .getgame:focus-visible { background: #cf3a42; }
 .getgame:active { transform: translateY(3px); box-shadow: 0 1px 0 #241c3c; }
+.getgame.lab { margin-top: 14px; padding: 10px 20px; font-size: 16px; background: #4a3f8f; }
+.getgame.lab:hover, .getgame.lab:focus-visible { background: #5c50ab; }
+.labline { margin: 0 auto 8px; max-width: 34em; text-align: center; color: #fff; text-shadow: 0 1px 0 #241c3c, 0 0 6px #241c3c; }
 body.soon #nav, body.soon #botscreen, body.soon .me, body.soon .spoilwrap, body.soon #welcomebar { display: none; }
 </style>
 </head>
@@ -11090,7 +11093,8 @@ function drawTop() {
     view === "species" ? h("div", {class: "stage"}, featured ? h("img", {class: "px silhouette", src: DEX.ds_sprites[featured.id].front, alt: "Who is it?"}) : h("div", {class: "noart"}, "\u25bc POINT AT ONE")) : null,
     h("div", {class: "dlg"}, PAGE_HELP[view] || ""),
     // the launch (25.12.2026): the front page leads to the web patcher and ROM check in site/play/
-    view === "soon" ? launched() ? h("a", {class: "getgame", href: "play/"}, "\u25b6 GET POKEMON GLORY") : launchClock() : null].filter(Boolean));
+    ...view === "soon" ? launched() ? [h("a", {class: "getgame", href: "play/"}, "\u25b6 GET POKEMON GLORY"),
+      h("a", {class: "getgame lab", href: "lab/"}, "CLAUDE'S LAB"), h("div", {class: "labline"}, "Give Claude your save and see what kind of Trainer you are.")] : [launchClock()] : []].filter(Boolean));
 }
 let launchTick = 0;
 function launchClock() {
