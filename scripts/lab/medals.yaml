@@ -1,0 +1,80 @@
+# The medals in Claude's lab (site/lab/). Read by build_data.py. Texts are Claude's drafts, like the 55 in retro_achievements/ that most of these come from.
+# hidden: true = the event is a surprise: the page shows "???" until it is won, and even then the text names nothing it should not.
+# points: 1-3 bronze, 5 silver, 10 gold, 25-50 platinum. pic: one of the site's Pokemon ids (its icon), or a glyph drawn in lab.js.
+# need (all of them must hold): badge: k | flag / noflag: n | var: [v, n] | caught: [a, [b, c]] (a, and b or c) | flags: [[..], n] at least n set | dex: n |
+#       stat: [key, n] | mon: [test, n] at least n Pokemon in the save pass the test (tests are in facts.js) | hall: [max party size]
+# Left out because a save cannot prove them: "with only one Pokemon in your party", the best end of the voyage, surfing, and flags that are cleared every night.
+story:
+- {id: starter, t: Pick a Friend, d: Choose your first Pokémon in Ganddal., p: 2, pic: leafing, need: {flag: 1288}}
+- {id: rival-1, t: Already Behind, d: Win the battle on Route 22., p: 3, pic: sword, need: {var: [0x4076, 1]}}
+- {id: badge-0, t: Southern Hospitality, d: Win the Boulder Badge in Kristiansand., p: 3, pic: rock, need: {badge: 0}}
+- {id: badge-1, t: It Is Raining Again, d: Win the Cascade Badge in Bergen., p: 3, pic: drop, need: {badge: 1}}
+- {id: badge-2, t: Shock in the Suburbs, d: Win the Thunder Badge in Sandnes., p: 3, pic: bolt, need: {badge: 2}}
+- {id: tunnel, t: Light in the Dark, d: Finish the story in the Mines of Moria., p: 3, pic: lamp, hidden: true, need: {anyflag: [1153], or_badge: 3}}
+- {id: badge-3, t: Weather over Stord, d: Win the Rainbow Badge in Stord., p: 5, pic: leaf, need: {badge: 3}}
+- {id: badge-5, t: Black Gold, d: Win the Soul Badge in Stavanger., p: 5, pic: moon, need: {badge: 5}}
+- {id: badge-6, t: Package Holiday, d: Win the Volcano Badge in Málaga., p: 5, pic: flame, need: {badge: 6}}
+- {id: city-free, t: Open for Business, d: Finish the story of Oslo., p: 10, pic: house, hidden: true, need: {flag: 1166}}
+- {id: badge-4, t: Capital Gains, d: Win the Marsh Badge in Oslo., p: 5, pic: eye, need: {badge: 4}}
+- {id: island-trial, t: Island Hopper, d: Pass the trial on the islands., p: 5, pic: palm, hidden: true, need: {flag: 1705}}
+- {id: badge-7, t: Down to Earth, d: Win the Earth Badge in Knarvik., p: 10, pic: hill, need: {badge: 7}}
+- {id: hall-1, t: First Time on the Wall, d: Enter the Hall of Fame., p: 10, pic: crown, need: {flag: 2404}}
+- {id: recovery, t: Doctor’s Orders, d: Finish your stay at Dalsnuten., p: 5, pic: cross, hidden: true, need: {flag: 1501}}
+- {id: west, t: Special Delivery, d: Reach Fister and hand over what the professor sent., p: 3, pic: box, need: {var: [0x408B, 5]}}
+- {id: badge-8, t: Headwind, d: Win the Zephyr Badge in Drammen., p: 5, pic: feather, need: {badge: 8}}
+- {id: badge-9, t: Once Upon a Time in Askøy, d: Win the Hive Badge in Askøy., p: 5, pic: bug, need: {badge: 9}}
+- {id: badge-10, t: Old Money, d: Win the Plain Badge in Bærum., p: 5, pic: coin, need: {badge: 10}}
+- {id: badge-11, t: Reduced Visibility, d: Win the Fog Badge in Bømlo., p: 5, pic: ghost, need: {badge: 11}}
+- {id: badge-13, t: Lighthouse Keeper’s Approval, d: Win the Mineral Badge in Harøy., p: 5, pic: gear, need: {badge: 13}}
+- {id: lighthouse, t: Night Shift, d: Finish the story of the lighthouse in Harøy., p: 5, pic: lamp, hidden: true, need: {var: [0x4098, 13]}}
+- {id: badge-12, t: Small Craft Warning, d: Win the Storm Badge in Reykjavik., p: 5, pic: fist, need: {badge: 12}}
+- {id: hideout, t: Unlisted Address, d: Finish the story in Kirkenes that comes before its Gym., p: 10, pic: key, hidden: true, need: {var: [0x4098, 31]}}
+- {id: badge-14, t: Minus Thirty, d: Win the Glacier Badge in Kirkenes., p: 5, pic: snow, need: {badge: 14}}
+- {id: badge-15, t: End of the Road, d: Win the Rising Badge in Conrad Mohrs Veg., p: 10, pic: dragon, need: {badge: 15}}
+- {id: conference, t: Thin Air, d: Finish the story on top of Dalsnuten., p: 10, pic: hill, hidden: true, need: {var: [0x40A2, 13]}}
+- {id: broadcast, t: On Air, d: Finish the story at NRK HQ., p: 5, pic: radio, hidden: true, need: {var: [0x40A2, 23]}}
+- {id: hall-2, t: Pokémon Glory, d: Finish the main story and enter the Hall of Fame again., p: 25, pic: crown, need: {flag: 2261}}
+- {id: trio-hall, t: Travel Light, d: Enter the Hall of Fame with three or fewer Pokémon., p: 25, pic: feather, need: {hall: 3}}
+friends:
+- {id: caught-10, t: Ten New Friends, d: Catch 10 Pokémon., p: 1, pic: ball, need: {stat: [caught, 10]}}
+- {id: dex-25, t: Getting to Know Them, d: Register 25 Pokémon as caught., p: 3, pic: book, need: {dex: 25}}
+- {id: dex-75, t: Regular Customer, d: Register 75 Pokémon as caught., p: 5, pic: book, need: {dex: 75}}
+- {id: dex-150, t: Council Member, d: Register 150 Pokémon as caught., p: 10, pic: book, need: {dex: 150}}
+- {id: dex-204, t: The Whole Council, d: 'Register 204 Pokémon as caught, enough for the diploma.', p: 50, pic: book, need: {dex: 204}}
+- {id: all-starters, t: No Favourites, d: 'Have Leaflet, Torchbat and Waffy, or what they became, in one save.', p: 10, pic: waffy, need: {caught: [[494, 504, 505], [514, 515, 516], [511, 512, 513]]}}
+- {id: starters-grown, t: All Grown Up, d: Register the final stages of all three starters., p: 25, pic: leafaxer, need: {caught: [505, 516, 513]}}
+- {id: land-and-sea, t: Land and Sea, d: Register both evolutions of the Pokémon that grows up differently on land and at sea., p: 5, pic: drop, hidden: true, need: {caught: [618, 801]}}
+- {id: two-habits, t: Two Ways to Go, d: Register both evolutions of the Pokémon whose next form depends on a move it learns., p: 5, pic: star, hidden: true, need: {caught: [806, 807]}}
+- {id: sabertann, t: The Captain, d: Catch Sabertann., p: 10, pic: sabertann, need: {caught: [711]}}
+- {id: gravriel, t: What Sleeps Below, d: Catch Gravriel., p: 10, pic: gravriel, need: {caught: [710]}}
+- {id: three-runners, t: Hard to Pin Down, d: Catch the three that run., p: 10, pic: foot, hidden: true, need: {caught: [1022, 1023, 1025]}}
+- {id: four-giants, t: Heavy Lifting, d: Catch the four old giants., p: 25, pic: rock, hidden: true, need: {caught: [966, 800, 1024, 920]}}
+- {id: three-lakes, t: 'Mind, Heart and Will', d: Catch the three of the lakes., p: 10, pic: heart, hidden: true, need: {caught: [995, 808, 931]}}
+- {id: shiny, t: Different Light, d: Have a Shiny Pokémon., p: 10, pic: spark, need: {mon: [shiny, 1]}}
+- {id: best-friend, t: Would Follow You Anywhere, d: Have a Pokémon that could not like you more., p: 5, pic: heart, need: {mon: [devoted, 1]}}
+- {id: names-6, t: Name Them All, d: Have six Pokémon with a nickname., p: 3, pic: tag, need: {mon: [named, 6]}}
+- {id: egg-1, t: Good Morning, d: Hatch an Egg., p: 2, pic: egg, need: {stat: [eggs, 1]}}
+- {id: egg-25, t: Full House, d: Hatch 25 Eggs., p: 10, pic: egg, need: {stat: [eggs, 25]}}
+habits:
+- {id: towns-east, t: 'Grand Tour, East', d: Visit all eleven towns of East Sigmania., p: 5, pic: flag, need: {flags: [[2480, 2481, 2482, 2483, 2484, 2485, 2486, 2487, 2488, 2489, 2490], 11]}}
+- {id: towns-west, t: 'Grand Tour, West', d: Visit all ten towns of West Sigmania., p: 5, pic: flag, need: {flags: [[2491, 2492, 2493, 2494, 2495, 2496, 2497, 2498, 2499, 2501], 10]}}
+- {id: steps-10k, t: Doctor Recommended, d: Walk 10 000 steps., p: 2, pic: foot, need: {stat: [walked, 10000]}}
+- {id: steps-100k, t: New Shoes Needed, d: Walk 100 000 steps., p: 10, pic: foot, need: {stat: [walked, 100000]}}
+- {id: bike-10k, t: No Helmet, d: Ride 10 000 steps on the Bicycle., p: 3, pic: wheel, need: {stat: [biked, 10000]}}
+- {id: wild-1000, t: Tall Grass Enthusiast, d: Run into 1000 wild Pokémon., p: 5, pic: leaf, need: {stat: [wild, 1000]}}
+- {id: trainers-100, t: Eye Contact, d: Take 100 battles against Trainers., p: 3, pic: sword, need: {stat: [battles, 100]}}
+- {id: trainers-400, t: Never Looked Away, d: Take 400 battles against Trainers., p: 10, pic: sword, need: {stat: [battles, 400]}}
+- {id: spend-1m, t: Good for the Economy, d: Spend a million., p: 5, pic: coin, need: {stat: [spent, 1000000]}}
+- {id: rich, t: Saving It for Later, d: Carry 500 000 at once., p: 5, pic: coin, need: {stat: [money, 500000]}}
+- {id: fish-20, t: Patience, d: Land 20 fish., p: 3, pic: fish, need: {stat: [fish, 20]}}
+- {id: fish-away, t: It Was This Big, d: Let 20 fish get away., p: 2, pic: fish, need: {stat: [fishAway, 20]}}
+- {id: balls, t: Bulk Discount, d: Get 10 Premier Balls for buying in bulk., p: 2, pic: ball, need: {stat: [premier, 10]}}
+- {id: hours-50, t: One More Battle, d: Play for 50 hours., p: 5, pic: clock, need: {stat: [hours, 50]}}
+- {id: perfect-iv, t: Born This Way, d: Have a Pokémon with five perfect IVs., p: 10, pic: dna, need: {mon: [born, 1]}}
+- {id: trained, t: Personal Best, d: Have six Pokémon with all 510 EVs., p: 10, pic: weight, need: {mon: [trained, 6]}}
+- {id: level-100, t: Nowhere Left to Go, d: Have a Pokémon at Lv. 100., p: 10, pic: star, need: {mon: [hundred, 1]}}
+- {id: locals-1, t: Small Talk, d: Win a battle against one of the locals who only seemed to want a chat., p: 2, pic: chat, need: {flags: [locals, 1]}}
+- {id: locals-10, t: Popular in Town, d: Win battles against ten of the locals who like to chat., p: 10, pic: chat, need: {flags: [locals, 10]}}
+- {id: locals-20, t: Everybody Knows You, d: Win battles against all twenty of the locals who like to chat., p: 25, pic: chat, need: {flags: [locals, 20]}}
+- {id: lab-visit, t: Eight Badges Later, d: Come back to my lab in Fister with all the badges of the west., p: 3, pic: claude, need: {flag: 220}}
+- {id: beat-claude, t: Sorry About That, d: Beat me in a battle. I had it coming., p: 5, pic: claude, need: {flag: 696}}

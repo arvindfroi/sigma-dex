@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Give Claude your save from Pokemon Glory, and he tells you what kind of Trainer you are.">
+<meta name="theme-color" content="#c9925a">
+<title>Claude's Lab</title>
+<link rel="icon" href="img/claude-front.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DotGothic16&family=M+PLUS+1p:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="lab.css">
+</head>
+<body>
+<section class="stage" id="stage" aria-label="Claude's lab">
+  <a class="out" href="../">&#9664; OUT</a>
+  <h1><span>Claude's</span> Lab</h1>
+  <div class="room"><canvas id="world" role="img" aria-label="A small laboratory. Claude, an orange robot, walks about in it."></canvas></div>
+  <div class="talk">
+    <div class="face" aria-hidden="true"></div>
+    <div class="words"><b>CLAUDE</b><p id="says" aria-live="polite"></p></div>
+    <div class="choices" id="choices"></div>
+  </div>
+  <input id="file" type="file" tabindex="-1" aria-label="Your save file">
+</section>
+<nav class="signs" id="signs" aria-label="In the lab" hidden></nav>
+<main id="lab"></main>
+<footer>Your save is read on your own device. The file is never sent anywhere.</footer>
+<dialog id="report" aria-label="Claude's report"></dialog>
+<dialog id="sheet"></dialog>
+<div class="dropping" id="dropping" aria-hidden="true"><b>Let go! I will catch it.</b></div>
+<noscript><p class="nojs">Claude needs JavaScript to wake up.</p></noscript>
+<script type="module" src="lab.js"></script>
+</body>
+</html>

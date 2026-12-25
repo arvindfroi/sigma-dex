@@ -32,6 +32,7 @@ the section you need.
 | Opening movie and legend cutscene tools (long build log) | [scripts/origin_intro/README.md](scripts/origin_intro/README.md) |
 | Nuzlocke patch | [scripts/origin_custom/nuzlocke/README.md](scripts/origin_custom/nuzlocke/README.md) |
 | Hand-written GBA game code | [game/README.md](game/README.md) |
+| Claude's lab: the page that reads a save, medals, boards | [DEX_DATA.md › Claude's lab](docs/DEX_DATA.md#claudes-lab) |
 
 Each merged section starts with *(was `docs/OLD_NAME.md`)*, so an old name from a memory or a commit message can be
 found with a search.

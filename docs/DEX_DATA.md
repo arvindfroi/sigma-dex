@@ -1366,3 +1366,30 @@ Everything is kept in three places:
 stderr ("From https://...") into an error, and with "Stop" that killed every night's run from 2026-11-12 (the task
 showed result 1, nothing was logged) until it was fixed on 2026-11-13. A night without a new `backup.log` line
 means the script itself stopped: look at `task-output.log` and the task's last result.
+
+## Claude's lab
+
+`site/lab/` is a page of its own on the website: a player gives Claude (the robot in Professor Elm's place) their save from Pokemon Glory, and gets a report, a
+diagnosis, medals, notes, the shelf of caught Pokemon, the people they beat, and the boards where everybody meets. Arvind asked for it 25 December 2026: fun to look at, not a
+technical tool. It is written by hand (no build step), apart from the files below.
+
+| File | What it is |
+|---|---|
+| `site/lab/save.js` | reads the save in the browser; the file is never sent anywhere |
+| `site/lab/facts.js` | the findings, the diagnosis, the medals' rules, "since last time" |
+| `site/lab/world.js`, `medals.js`, `lab.js`, `lab.css` | the room, the medals' pictures, the page |
+| `site/lab/data.json`, `shiny.json` | made by `scripts/lab/build_data.py GLORY.nds`: run it again for a new version of the game |
+| `site/lab/img/room.png`, `tube.png` | drawn by `scripts/lab/draw_room.py`: our own pixels, not the game's laboratory |
+| `site/lab/example.json` | an invented journey, `scripts/lab/make_example.mjs`; shows only Pokemon that are public before the game is played |
+| `scripts/lab/medals.yaml` | the 71 medals: texts, points, what they need. Texts are Claude's drafts |
+| `supabase/migrations/2026-12-25_claude_lab.sql` | the boards: one closed table, three functions (applied 25 December) |
+
+- **Checked against the game itself** (Glory of 25 December, in the emulator): name, money, time, Pokedex number, badges, nature, level, place and date of the meeting, Shiny, 58
+  Pokemon in the boxes, steps (+12 after 12 steps) and wild battles (+1 after one). 1576 older test saves read; empty, damaged and ordinary HeartGold files are refused.
+- **The counters' own check is the sum of the bytes**, not of the 16-bit words. A home-made save with the wrong sum looks right to a reader with the same mistake.
+- **What the game does not count:** Origin has its own battle engine, so the original's counters for fainted Pokemon, missed escapes, moves without effect and Splash stay at 0. Lost
+  battles are not kept anywhere either; the road on the boards (who stands at how many badges) is the nearest thing.
+- **Public names only:** the page only knows public Pokemon and people; what the player has not met is a shadow. `build_data.py` stops on names that are not public.
+- **On the boards** goes, after the button is pressed: the name from the website's NAME field (or none), numbers, medals, team and caught species. Never nicknames, places or dates.
+
+Tests: `scripts/lab/make_test_save.py DIR`, then `node scripts/lab/test.mjs DIR`. To see the boards with invented people: `scripts/lab/test_everybody.js` in the console.
