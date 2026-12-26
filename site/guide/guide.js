@@ -64,7 +64,7 @@ function tick(k, n, label) {
   const b = h("button", {type: "button", class: "tick", "aria-pressed": String(!!done[k]), "aria-label": label + ": done", title: "Mark as done", onclick: ev => { ev.preventDefault(); ev.stopPropagation(); done[k] ? delete done[k] : done[k] = 1; store.set("sigma-guide-done", done); paint(); }}, "");
   const paint = () => { const o = b.closest("li, details"); b.textContent = done[k] ? "✓" : n; b.setAttribute("aria-pressed", String(!!done[k])); if (o) o.classList.toggle("on", !!done[k]); }; b.textContent = done[k] ? "✓" : n; return b;
 }
-const cover = (label, body) => { const b = h("button", {type: "button", class: "cover", onclick: () => b.replaceWith(...[body()].flat())}, label); return b; };
+const cover = (label, body) => { const b = h("button", {type: "button", class: "cover", onclick: () => b.replaceWith(...[body()].flat(9).filter(x => x != null && x !== false && x !== ""))}, label); return b; };
 
 // ---- the pages
 const LEADER = {east: "EAST SIGMANIA", west: "WEST SIGMANIA", both: "AFTER THE STORY"};
