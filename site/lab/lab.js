@@ -1,6 +1,6 @@
 // Claude's lab. A save comes in, is read here in the browser (save.js), becomes findings, medals and a diagnosis (facts.js), and the room (world.js) fills up.
 import {readSave, STAT_NAMES} from './save.js';
-import {analyse, called, fmt, hoursText, luck, natureOf, remark, since, TYPE_NAMES} from './facts.js';
+import {analyse, called, fmt, hoursText, luck, natureOf, remark, since, sortOut, TYPE_NAMES} from './facts.js';
 import {world, picture, DOORS} from './world.js';
 import {medal, tier} from './medals.js';
 
@@ -67,8 +67,9 @@ async function take(file) {
 async function open(read, isExample) {
   busy = true; save = null; example = isExample; choices(); $('lab').replaceChildren(); $('signs').hidden = true; room.empty(); $('stage').classList.add('met'); room.emote('!'); scrollTo({top: 0});
   say(isExample ? 'You want to see mine? Fine. But no comments on the fishing.' : pick(['Ooh. Half a megabyte of you. Into the tube it goes.', 'It is still warm! Into the tube it goes.', 'Thank you. I will be careful with it. Into the tube.']));
+  const others = isExample ? [] : call('lab_summary', {me: await journeyId(read)}).then(e => (e.numbers || []).filter(x => !x.me)).catch(() => []);      // the diagnosis looks at everybody else
   await room.scan(isExample ? 2000 : 2800);
-  save = read; result = analyse(save, data);
+  const slow = new Promise(ok => setTimeout(ok, 2500, [])); save = read; result = analyse(save, data, await Promise.race([others, slow]));
   const known = store.get('sigma-lab'), news = isExample ? null : known && known.name === save.name ? since(result.numbers, known.numbers) : null;
   if (!isExample) store.set('sigma-lab', {numbers: result.numbers, name: save.name});
   const walkers = save.party.filter(m => m.species && data.mons[m.species][6]).map(m => ({src: look(m, 'follower'), mon: m, name: called(m), friend: m.friend}));
@@ -179,13 +180,13 @@ const value = (k, v) => k === 'minutes' ? `${fmt.n0(Math.floor(v / 60))} h` : k 
 const slotOf = id => Object.keys(data.mons).find(k => data.mons[k][0] === id), PUBLIC = ['leafing', 'torchbat', 'waffy'];
 const profile = () => { try { return localStorage.getItem('sigma-editor') || ''; } catch { return ''; } };                  // the NAME field of the website
 const firstName = n => { const s = n.trim(); return (/^\p{Lu}[\p{L}'’-]*(?:\s+\p{Lu}[\p{L}'’-]*)+$/u.test(s) ? s.split(/\s+/)[0] : s).slice(0, 20); };      // as on the website: "Emil Something" -> "Emil"
-async function journeyId() {                             // the same journey gets the same id on every device, and nobody can guess it from the page
-  const b = new Uint8Array(await crypto.subtle.digest('SHA-256', new TextEncoder().encode(`claudes-lab:${GAME}:${save.seal}`))), x = [...b.slice(0, 16)].map(v => v.toString(16).padStart(2, '0')).join('');
+async function journeyId(s = save) {                          // the same journey gets the same id on every device, and nobody can guess it from the page
+  const b = new Uint8Array(await crypto.subtle.digest('SHA-256', new TextEncoder().encode(`claudes-lab:${GAME}:${s.seal}`))), x = [...b.slice(0, 16)].map(v => v.toString(16).padStart(2, '0')).join('');
   return `${x.slice(0, 8)}-${x.slice(8, 12)}-8${x.slice(13, 16)}-a${x.slice(17, 20)}-${x.slice(20, 32)}`;
 }
 async function share(who) {
   const c = save.counters || {}, r = result.numbers, idOf = k => data.mons[k][0], id = await journeyId();
-  await call('lab_share', {p: {id, who, game: GAME, minutes: r.minutes, badges: r.badges, champion: r.champion, points: r.points, money: Math.min(save.money, 9999999), spent: c.spent || 0, steps: r.steps, wild: r.wild, battles: r.battles, eggs: r.eggs, fishAway: r.fishAway, shiny: r.shiny, type: r.type,
+  await call('lab_share', {p: {id, who, game: GAME, minutes: r.minutes, badges: r.badges, champion: r.champion, points: r.points, money: Math.min(save.money, 9999999), spent: c.spent || 0, steps: r.steps, wild: r.wild, battles: r.battles, eggs: r.eggs, fishAway: r.fishAway, shiny: r.shiny, type: r.type, habits: result.type.habits,
     starter: r.starter ? idOf(r.starter) : null, team: r.team.map(idOf), caught: save.caught.map(idOf), medals: r.medals}});
   store.set('sigma-lab-share', {id, who});
 }
@@ -195,6 +196,8 @@ async function loadEverybody(update) {
   if (update && joined && joined.id === id) await share(joined.who).catch(() => {});      // on the boards already: a newer save updates them by itself
   try { everybody = await call('lab_summary', {me: id || (joined && joined.id) || null}); } catch { return; }
   const e = everybody, box = $('everybody-here'); if (!e || !box) return;
+  const kinds = new Map(), list = e.numbers || []; sortOut(list).forEach((x, i) => kinds.set(list[i].n, list[i].me && result && !example ? result.type.id : x.id)); const typeOf = x => kinds.get(x.n) || x.type;      // told again from everybody's newest numbers
+  if (kinds.size) { e.types = {}; for (const k of kinds.values()) e.types[k] = (e.types[k] || 0) + 1; }
   const met = new Set(save ? save.seen : []), knows = k => met.has(+k) || PUBLIC.includes(data.mons[k][0]), kids = [], on = joined && e.road.some(x => x.me), panel = (title, sub, ...k) => h('div', {class: 'panel'}, h('h3', {}, title), sub ? h('p', {class: 'small'}, sub) : null, ...k);
   const small = x => { const k = slotOf(x); return k ? h('span', {class: knows(k) ? '' : 'dark', title: knows(k) ? data.mons[k][1] : 'You have not met this one'}, icon(k)) : null; };
   const bar = (left, name, n, max, more = {}) => h('li', {class: [more.you && 'you', more.dark && 'dark'].filter(Boolean).join(' ') || null}, left, h('span', {}, name), h('u', {style: `--w:${Math.round(100 * n / Math.max(1, max))}%`}), h('em', {}, more.text || fmt.n0(n)));
@@ -226,7 +229,7 @@ async function loadEverybody(update) {
     const rare = data.medals.filter(m => e.medals[m.id]).sort((a, b) => e.medals[a.id] - e.medals[b.id]).slice(0, 5), iconOf = x => { const k = slotOf(x); return k ? data.mons[k][2] : null; };
     panels.push(panel('What kind of people you are', 'Claude’s diagnoses', h('ul', {class: 'bars words'}, ty.map(([k, n]) => bar(null, TYPE_NAMES[k] || k, n, ty[0][1], {you: result && !example && k === result.type.id})))));
     if (rare.length) kids.push(h('div', {class: 'two'}, panels), h('div', {class: 'panel wide'}, h('h3', {}, 'The rarest medals'), h('div', {class: 'rare'}, rare.map(m => { const mine = result && !example && result.medals.find(q => q.id === m.id).won, hide = m.hidden && !mine; return h('div', {class: mine ? 'me' : ''}, medal({...m, won: !hide}, icons, iconOf), h('div', {}, h('b', {}, hide ? '???' : m.t), h('p', {class: 'small'}, `${e.medals[m.id]} of ${e.players} ${e.medals[m.id] === 1 ? 'has' : 'have'} it${mine ? '. You do!' : ''}`))); })))); else kids.push(h('div', {class: 'two'}, panels));
-    kids.push(h('h3', {class: 'sub2'}, 'Last through the tube'), h('div', {class: 'subjects'}, e.cards.map(c => h('div', {class: 'subject' + (c.me ? ' me' : '')}, h('b', {}, nameOf(c)), h('p', {}, `${TYPE_NAMES[c.type] || ''}${c.champion ? ', Champion' : ''}`), h('p', {class: 'small'}, `${hoursText(c.minutes)}, ${fmt.many(c.badges, 'badge')}, ${c.caught} caught`), h('div', {}, c.team.map(small))))));
+    kids.push(h('h3', {class: 'sub2'}, 'Last through the tube'), h('div', {class: 'subjects'}, e.cards.map(c => h('div', {class: 'subject' + (c.me ? ' me' : '')}, h('b', {}, nameOf(c)), h('p', {}, `${TYPE_NAMES[typeOf(c)] || ''}${c.champion ? ', Champion' : ''}`), h('p', {class: 'small'}, `${hoursText(c.minutes)}, ${fmt.many(c.badges, 'badge')}, ${c.caught} caught`), h('div', {}, c.team.map(small))))));
   }
   box.replaceChildren(section('everyone', 'Everybody', null, ...kids)); if (!$('signs').querySelector('[href="#everyone"]')) $('signs').append(h('a', {href: '#everyone'}, 'Everybody'));
   const here = box.querySelector('.stop.here'), road = box.querySelector('.road'); if (here && road) road.scrollLeft = here.offsetLeft - road.clientWidth / 2 + 30;

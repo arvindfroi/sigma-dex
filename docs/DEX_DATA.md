@@ -1383,12 +1383,19 @@ technical tool. It is written by hand (no build step), apart from the files belo
 | `site/lab/example.json` | an invented journey, `scripts/lab/make_example.mjs`; shows only Pokemon that are public before the game is played |
 | `scripts/lab/medals.yaml` | the 71 medals: texts, points, what they need. Texts are Claude's drafts |
 | `supabase/migrations/2026-12-25_claude_lab.sql` | the boards: one closed table, three functions (applied 25 December) |
+| `supabase/migrations/2026-12-27_lab_side_by_side.sql` | everybody's numbers for the diagnosis (applied 27 December) |
 
 - **Checked against the game itself** (Glory of 25 December, in the emulator): name, money, time, Pokedex number, badges, nature, level, place and date of the meeting, Shiny, 58
   Pokemon in the boxes, steps (+12 after 12 steps) and wild battles (+1 after one). 1576 older test saves read; empty, damaged and ordinary HeartGold files are refused.
 - **The counters' own check is the sum of the bytes**, not of the 16-bit words. A home-made save with the wrong sum looks right to a reader with the same mistake.
 - **What the game does not count:** Origin has its own battle engine, so the original's counters for fainted Pokemon, missed escapes, moves without effect and Splash stay at 0. Lost
   battles are not kept anywhere either; the road on the boards (who stands at how many badges) is the nearest thing.
+- **The diagnosis puts everybody side by side** (`sortOut` in `facts.js`, Arvind's idea): what does this player do more of than the others, hour for hour? The strongest claim gets its habit
+  first, and in a small group nobody else gets the same one; nobody gets a habit they have less of than most. The page works it out for everybody on the boards from `numbers` in
+  `lab_summary` each time, so one new save can move the others too. `USUAL` is what counts before there are enough people (as much as two players), from four journeys with 3 badges.
+- **Friendship and the sum of EVs say nothing in Glory:** a Pokemon is caught at 70 and stands at 255 after a few battles, and the EVs fill up by themselves. The first diagnosis used
+  both, so all four players became The Soft Heart.
+- **One row = one journey, not one name.** The row's id is made from the save's hidden Trainer number: a newer save, another device or a new name change the same row. A new game is a new row.
 - **Public names only:** the page only knows public Pokemon and people; what the player has not met is a shadow. `build_data.py` stops on names that are not public.
 - **On the boards** goes, after the button is pressed: the name from the website's NAME field (or none), numbers, medals, team and caught species. Never nicknames, places or dates.
 

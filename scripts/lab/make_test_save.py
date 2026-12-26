@@ -94,7 +94,7 @@ def main(out, base=HOME / 'sigma-origin/saves/pallet_start_rc8.dsv'):
     mine = [M('leafing', 41, nick='Basil', nature=20, friend=255, ivs=[31, 12, 31, 24, 31, 19], evs=(252, 0, 6, 0, 252, 0), met=('Ganddal', days[0], 5)), M('torchbat', 40, nick='Toast', nature=13, friend=214, shiny=True, met=('Ganddal', days[1], 5), ball=16),
             M('waffy', 38, nature=16, friend=31, ivs=[8, 14, 3, 0, 22, 17], met=('Ganddal', days[2], 5), ball=12)]
     three = [SLOT[k] for k in ('leafing', 'torchbat', 'waffy')]
-    (out / 'example.sav').write_bytes(finish(new(), mine, [], {0: 60412, 1: 2210, 8: 702, 9: 121, 10: 3, 11: 4, 12: 1, 36: 88800, 51: 5, 101: 23}, 7310, 31.6, [0, 1, 2, 3, 5], 'Fister', three, three + [SLOT['sabertann'], SLOT['gravriel']],
+    (out / 'example.sav').write_bytes(finish(new(), mine, [], {0: 60412, 1: 2210, 8: 168, 9: 121, 10: 3, 11: 4, 12: 1, 36: 88800, 51: 5, 101: 23}, 7310, 31.6, [0, 1, 2, 3, 5], 'Fister', three, three + [SLOT['sabertann'], SLOT['gravriel']],
                                               flags=[1288, 1289, 693, 694, 2480, 2481, 2482, 2483, 2484, 2485, 2491], variables=[(0x4076, 2)], name='Claude'))
     (out / 'done.sav').write_bytes(done); (out / 'new.sav').write_bytes(raw)
     print('mid.sav, done.sav, new.sav in', out)

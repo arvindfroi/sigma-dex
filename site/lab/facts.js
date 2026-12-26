@@ -31,7 +31,8 @@ function progress(need, s) {                          // [have, of], for the med
   return null;
 }
 
-// ---- the diagnosis: which habit stands out most, measured per hour against an ordinary journey (1 = ordinary)
+// ---- the diagnosis: what you do more of than the others. Everybody on the boards is put side by side, and the habits are handed out from the strongest claim down,
+// so that a small group gets different answers. Friendship and the sum of EVs are not used: in Glory both fill up by themselves, and everybody got the same answer.
 const TYPES = {
   collector: ['The Collector', 'You cannot leave a patch of grass until it is empty.'],
   sprinter: ['The Sprinter', 'You saw where the story was going and ran after it.'],
@@ -47,23 +48,38 @@ const TYPES = {
   fresh: ['The New Arrival', 'Too early to say. Come back after a Gym or two.'],
 };
 export const TYPE_NAMES = Object.fromEntries(Object.entries(TYPES).map(([k, v]) => [k, v[0]]));
-function diagnose(s) {
-  const h = s.minutes / 60, c = s.counters || {}, p = s.party.filter(m => !m.egg), lv = p.map(m => m.level || 0).sort((a, b) => b - a), star = top(p, m => m.level || 0);
-  const score = {
-    collector: s.caught.length / h / 2.2, sprinter: s.badges.length >= 3 ? s.badges.length / h / .3 : 0, wanderer: ((c.walked || 0) + (c.biked || 0)) / h / 2700, brawler: (c.battles || 0) / h / 6,
-    grass: (c.wild || 0) / h / 24, heart: p.length >= 3 ? (avg(p.map(m => m.friend)) / 175) ** 2 : 0, scientist: p.length >= 3 ? avg(p.map(m => sum(m.evs))) / 430 * (h > 15 ? 1 : 0) : 0,
-    angler: (c.fish || 0) + (c.fishAway || 0) >= 10 ? ((c.fish || 0) + (c.fishAway || 0)) / h / .8 : 0, eggs: (c.eggs || 0) >= 5 ? c.eggs / h / .3 : 0,
-    star: p.length >= 3 ? (lv[0] - avg(lv.slice(1))) / 12 : 0, saver: s.money > 100000 ? s.money / (s.money + (c.spent || 0)) / .55 : 0,
-  };
-  const id = h < 2 ? 'fresh' : top(Object.keys(score), k => score[k]);
+// the middle and the spread before the group has a say (it counts as two people): the first seven per hour, as logarithms; then shares, and levels. From four journeys, December 2026
+const l = Math.log, USUAL = {collector: [l(1.8), .15], sprinter: [l(.14), .2], wanderer: [l(2050), .18], brawler: [l(6.6), .15], grass: [l(5.5), .27], angler: [l(.6), .4], eggs: [l(.3), .4], saver: [.6, .15], heart: [.4, .3], scientist: [.25, .25], star: [4, 8]};
+function claims(x) {                                  // x: one person's numbers. A habit is left out when it is not in question
+  const y = x.habits || {}, rate = (n, least = 1) => n >= least ? l(n / (x.minutes / 60)) : undefined, o = x.minutes < 120 ? {} : {
+    collector: rate(x.caught), sprinter: rate(x.badges, 3), wanderer: rate(x.steps), brawler: rate(x.battles), grass: rate(x.wild), angler: rate(y.fish, 10), eggs: rate(x.eggs, 5), saver: x.money >= 30000 ? x.money / (x.money + x.spent) : undefined,
+    heart: y.own >= 6 && y.named >= 3 ? y.named / y.own : undefined, scientist: y.full >= 2 ? y.full / y.party : undefined, star: y.party >= 3 && y.gap >= 8 ? y.gap : undefined};
+  return Object.entries(o).filter(([, v]) => v !== undefined);
+}
+export function sortOut(people) {                     // [{id, place, of}] in the same order: what each of them is, and where they stand in that habit
+  const all = people.map(claims), grown = all.filter(c => c.length).length, by = {}; for (const c of all) for (const [k, v] of c) (by[k] ||= []).push(v);
+  const scale = Object.fromEntries(Object.entries(by).map(([k, v]) => { const [m, s] = USUAL[k], mid = (2 * m + sum(v)) / (2 + v.length); return [k, [mid, Math.sqrt((2 * s * s + sum(v.map(x => (x - mid) ** 2))) / (2 + v.length))]]; }));
+  const list = all.flatMap((c, i) => c.map(([k, v]) => ({i, k, v, z: (v - scale[k][0]) / scale[k][1]}))).sort((a, b) => b.z - a.z || people[a.i].n - people[b.i].n);
+  const room = Math.ceil(grown / Object.keys(by).length), taken = {}, out = people.map(() => null), give = c => { out[c.i] = {id: c.k, place: 1 + by[c.k].filter(v => v > c.v).length, of: grown}; taken[c.k] = (taken[c.k] || 0) + 1; };
+  for (const c of list) if (!out[c.i] && c.z >= 0 && (taken[c.k] || 0) < room) give(c);      // nobody is given a habit they have less of than most
+  for (const c of list) if (!out[c.i]) give(c);                                              // the rest: their own strongest, shared with somebody
+  return out.map(x => x || {id: 'fresh', place: 0, of: grown});
+}
+const place = n => n + (n % 100 > 10 && n % 100 < 14 ? 'th' : ['th', 'st', 'nd', 'rd'][n % 10] || 'th');
+function diagnose(s, others) {
+  const h = s.minutes / 60, c = s.counters || {}, p = s.party.filter(m => !m.egg), lv = p.map(m => m.level || 0).sort((a, b) => b - a), star = top(p, m => m.level || 0), steps = (c.walked || 0) + (c.biked || 0);
+  const own = [...s.party, ...s.boxed].filter(m => !m.egg && m.mine), named = own.filter(m => m.nick).length, full = p.filter(m => m.evs && sum([...m.evs].sort((a, b) => b - a).slice(0, 2)) >= 490).length;      // two stats trained to the top: no accident
+  const habits = {own: own.length, named, party: p.length, full, gap: p.length > 1 ? Math.round(lv[0] - avg(lv.slice(1))) : 0, fish: (c.fish || 0) + (c.fishAway || 0)};
+  const me = {n: Infinity, minutes: s.minutes, badges: s.badges.length, caught: s.caught.length, steps, battles: c.battles || 0, wild: c.wild || 0, money: s.money, spent: c.spent || 0, eggs: c.eggs || 0, habits}, at = sortOut([...others, me]).at(-1), id = at.id;
   const why = {
     collector: [[n0(s.caught.length), 'species caught'], [(s.caught.length / h).toFixed(1), 'new ones per hour']], sprinter: [[s.badges.length, 'badges'], [hoursText(Math.round(s.minutes / Math.max(s.badges.length, 1))), 'per badge']],
-    wanderer: [[n0((c.walked || 0) + (c.biked || 0)), 'steps'], [n0(((c.walked || 0) + (c.biked || 0)) / h), 'per hour']], brawler: [[n0(c.battles || 0), 'Trainer battles'], [((c.battles || 0) / h).toFixed(1), 'per hour']],
-    grass: [[n0(c.wild || 0), 'wild Pokémon met'], [n0((c.wild || 0) / h), 'per hour']], heart: [[n0(avg(p.map(m => m.friend))), 'friendship, on average'], [255, 'is the most there is']],
-    scientist: [[n0(avg(p.map(m => sum(m.evs)))), 'EVs each, on average'], [510, 'is the most there is']], angler: [[n0(c.fish || 0), 'landed'], [n0(c.fishAway || 0), 'got away']], eggs: [[n0(c.eggs || 0), 'Eggs hatched'], [n0((c.walked || 0) + (c.biked || 0)), 'steps']],
+    wanderer: [[n0(steps), 'steps'], [n0(steps / h), 'per hour']], brawler: [[n0(c.battles || 0), 'Trainer battles'], [((c.battles || 0) / h).toFixed(1), 'per hour']],
+    grass: [[n0(c.wild || 0), 'wild Pokémon met'], [n0((c.wild || 0) / h), 'per hour']], heart: [[n0(named), 'have a name from you'], [n0(own.length), 'Pokémon in all']],
+    scientist: [[n0(full), 'of your team, trained to the top'], [2, 'stats each, on purpose']], angler: [[n0(c.fish || 0), 'landed'], [n0(c.fishAway || 0), 'got away']], eggs: [[n0(c.eggs || 0), 'Eggs hatched'], [n0(steps), 'steps']],
     star: [[`Lv. ${lv[0]}`, star ? called(star) : ''], [`Lv. ${Math.round(avg(lv.slice(1)))}`, 'the others, on average']], saver: [[n0(s.money), 'in your pocket'], [n0(c.spent || 0), 'spent']], fresh: [[hoursText(s.minutes), 'played'], [many(s.party.length, 'friend'), 'so far']],
   }[id];
-  return {id, title: TYPES[id][0], line: TYPES[id][1].replace('{star}', star ? called(star) : ''), why, mon: id === 'star' ? star : null};
+  if (at.of >= 3 && id !== 'fresh') why.push([place(at.place), `of ${at.of}${['heart', 'scientist', 'star', 'saver'].includes(id) ? '' : ', hour for hour'}`]);
+  return {id, title: TYPES[id][0], line: TYPES[id][1].replace('{star}', star ? called(star) : ''), why, mon: id === 'star' ? star : null, habits};
 }
 
 // ---- the findings. big = the number or word that is shown large; w = how much Claude wants to tell it
@@ -88,7 +104,7 @@ function findings(s, data) {
   const first = dated.filter(m => !m.box).reduce((a, m) => !a || m.met.on < a.met.on || (m.met.on === a.met.on && m.met.level < a.met.level) ? m : a, null);
   if (first && first.met.level && first.level - first.met.level >= 8) add('oldest', 9, called(first), `has been with you the longest. You met ${first.met.at ? 'in ' + first.met.at + ' ' : ''}on ${day(first.met.on)}. It was Lv. ${first.met.level} then. Look at it now.`, {mon: first});
   const love = top(p.filter(m => m.species), m => m.friend), cold = top(p.filter(m => m.species), m => -m.friend);
-  if (love && love.friend >= 200 && love !== first) add('love', 7, called(love), love.friend === 255 ? 'could not like you more. I checked. The number stops there.' : 'likes you best of them all. It is not even subtle about it.', {mon: love});
+  if (love && love.friend >= 200 && love !== first && p.filter(m => m.friend === love.friend).length === 1) add('love', 7, called(love), love.friend === 255 ? 'could not like you more. I checked. The number stops there.' : 'likes you best of them all. It is not even subtle about it.', {mon: love});
   if (cold && cold !== love && cold.friend < 60) add('cold', 8, called(cold), `is still not sure about you. Friendship ${cold.friend} out of 255. Take it for a walk.`, {mon: cold});
   const gene = top(all.filter(m => m.species), luck);
   if (gene && all.length >= 5 && luck(gene) >= 125) add('genes', 7, called(gene), `${gene.box ? `was born the strongest of all your Pokémon, and it is sitting in Box ${gene.box}.` : 'was born the strongest of all your Pokémon. You chose well.'} ${gene.ivs.filter(v => v === 31).length ? many(gene.ivs.filter(v => v === 31).length, 'perfect stat') + '.' : ''}`.trim(), {mon: gene});
@@ -121,15 +137,15 @@ export function remark(m) {
   if (!m.species) return 'I have no file on this one.';
   const worst = m.ivs.indexOf(Math.min(...m.ivs)), best = m.ivs.filter(v => v === 31).length;
   if (m.shiny) return 'Wrong colours. Perfect, in other words.';
-  if (m.friend === 255) return 'Would walk into the sea for you.';
   if (m.friend < 60) return 'Still making up its mind about you.';
   if (best >= 5) return 'Born for this. Almost suspiciously so.';
   if (sum(m.evs) >= 508) return 'Trained to the very last point.';
   if (m.hatched) return 'Hatched. You are the first face it saw.';
-  if (m.met && m.met.level && m.level - m.met.level >= 25) return `Grew ${m.level - m.met.level} levels with you.`;
   if (m.ivs[worst] <= 3) return `${STAT_NAMES[worst]} was never its thing. That is fine.`;
-  if (m.friend >= 200) return 'Looks for you when you leave the room.';
   if (!m.mine) return 'Born with somebody else. Yours now.';
+  if (m.met && m.met.level && m.level - m.met.level >= 25) return `Grew ${m.level - m.met.level} levels with you.`;
+  if (m.friend === 255) return 'Would walk into the sea for you.';
+  if (m.friend >= 200) return 'Looks for you when you leave the room.';
   return ['Eats well, sleeps well, hits well.', 'Healthy. Slightly smug.', 'Would like more snacks.', 'Good posture. No complaints.'][(m.nature + m.level) % 4];
 }
 
@@ -146,8 +162,8 @@ export function since(now, before) {
   return rows.length ? rows : null;
 }
 
-export function analyse(s, data) {
-  const medals = data.medals.map(m => ({...m, won: won(m.need, s), have: progress(m.need, s)})), type = diagnose(s);
+export function analyse(s, data, others = []) {       // others: the numbers of everybody else on the boards (lab_summary), for the diagnosis
+  const medals = data.medals.map(m => ({...m, won: won(m.need, s), have: progress(m.need, s)})), type = diagnose(s, others);
   const people = data.people.map(p => ({...p, beaten: won(p.need, s)}));
   for (const p of people) if (p.rival) { p.n = s.girl ? 'Pinky' : 'Sunniva'; p.pic = p.rival[p.n.toLowerCase()]; }
   const r = {type, medals, points: sum(medals.filter(m => m.won).map(m => m.p)), maxPoints: sum(medals.map(m => m.p)), people, findings: findings(s, data)};
