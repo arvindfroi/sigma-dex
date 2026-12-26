@@ -1674,17 +1674,18 @@ function index() { bySlot = new Map(DEX.species.map(s => [s.data.dex, s])); byId
 
 function evolutionText(e) {
   const m = e.method;
-  if (m === "level") return "Lv " + e.level;
+  if (m === "level") return "Lv " + e.level + (/surfing/.test(e.note || "") ? " while surfing" : /on land/.test(e.note || "") ? " on land" : "");
   if (m === "level_attack_higher") return "Lv " + e.level + " (Attack > Defense)";
   if (m === "level_attack_equal") return "Lv " + e.level + " (Attack = Defense)";
   if (m === "level_defense_higher") return "Lv " + e.level + " (Attack < Defense)";
   if (m === "item") return String(e.item);
   if (m === "trade") return "Trade";
-  if (m === "trade_item") return "Trade holding " + e.item;
+  if (m === "trade_item") return "level up holding " + e.item;       // the game asks for no trade (its evolution method 37)
   if (m === "friendship") return "Friendship";
   if (m === "friendship_day") return "Friendship (day)";
   if (m === "friendship_night") return "Friendship (night)";
   if (m === "beauty") return "Beauty " + e.level;
+  if (/pokerus/i.test(e.note || "")) return "level up while it has Pokérus";
   return "Other: " + (e.note || "");
 }
 

@@ -10,7 +10,7 @@ const mode = () => { try { return localStorage.getItem("sigma-nospoil") || ""; }
 async function load() {
   if (index) return index;
   const rows = await (await fetch(here + "data/search.json")).json();
-  return index = rows.map(([kind, title, sub, to, text]) => ({kind, title, sub, to, text, a: plain(title), b: plain(sub), c: plain(text)}));
+  return index = rows.map(([kind, title, sub, to, text, whole]) => ({kind, title, sub, to, text, whole, a: plain(title), b: plain(sub), c: plain(text)}));
 }
 const near = (a, b) => {                 // one letter wrong, missing, added or swapped
   if (Math.abs(a.length - b.length) > 1) return false;
@@ -21,6 +21,7 @@ export function find(rows, q, loose) {
   const words = plain(q).split(/\s+/).filter(Boolean); if (!words.length) return [];
   const all = words.join(" "), hits = [];
   for (const r of rows) {
+    if (r.whole && r.a !== all) continue;        // a twist of the story: only for somebody who knows the whole name
     let s = 0;
     for (const w of words) {
       const at = r.a.indexOf(w), start = at === 0 || r.a[at - 1] === " " || r.a[at - 1] === "-";
