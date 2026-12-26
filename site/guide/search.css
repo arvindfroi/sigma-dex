@@ -1,0 +1,16 @@
+/* the search dialog (search.js), on every page of the website: the DS box around a list */
+.ss-open { display: inline-flex; align-items: center; gap: 8px; min-height: 0; padding: 5px 12px 5px 10px; font: 400 14px/1.2 var(--display); color: var(--ink); background: var(--panel); border: 2px solid var(--edge); border-bottom-width: 4px; cursor: pointer; }
+.ss-open:hover { background: var(--soft); }
+.ss-open span { width: 12px; height: 12px; border: 2px solid currentColor; border-radius: 50%; position: relative; } .ss-open span::after { content: ""; position: absolute; width: 6px; height: 2px; background: currentColor; right: -5px; bottom: -3px; transform: rotate(45deg); }
+dialog.ss { border: 0; padding: 0; background: none; color: var(--ink); width: min(720px, calc(100vw - 20px)); max-width: none; max-height: none; height: auto; margin: 7vh auto auto; overflow: visible; }
+dialog.ss::backdrop { background: rgba(16, 8, 36, .72); }
+.ss-box { border-style: solid; border-width: 15px; border-image: var(--box) 5 fill / 15px stretch; padding: 4px 4px 0; max-height: 84vh; display: flex; flex-direction: column; }
+.ss-top { display: flex; gap: 8px; } .ss-top input { flex: 1; min-width: 0; font: 400 18px/1.3 var(--body); color: var(--ink); background: var(--field); border: 3px solid var(--edge2); padding: 9px 12px; border-radius: 0; } .ss-top input:focus { border-color: var(--pri); outline: none; }
+.ss-top button, .ss-more { font: 400 13px/1.2 var(--display); color: var(--ink); background: var(--panel); border: 2px solid var(--edge); border-bottom-width: 4px; padding: 4px 10px; cursor: pointer; }
+.ss-out { overflow-y: auto; margin-top: 10px; overscroll-behavior: contain; } .ss-hint { color: var(--muted); margin: 14px 4px 18px; }
+.ss-out section { margin-bottom: 14px; } .ss-out h3 { font: 400 14px/1.2 var(--display); color: var(--pri); margin: 0 0 4px; letter-spacing: .3px; }
+.ss-list a { display: grid; grid-template-columns: minmax(0, auto) 1fr; gap: 0 10px; align-items: baseline; padding: 6px 8px 6px 22px; color: var(--ink); text-decoration: none; border-top: 2px dashed var(--line); position: relative; }
+.ss-list a:hover, .ss-list a.on { background: var(--soft); } .ss-list a.on::before { content: "▶"; position: absolute; left: 6px; top: 7px; font: 400 13px/1.5 var(--display); color: var(--cursor); }
+.ss-list b { font: 400 17px/1.3 var(--display); } .ss-list i { font-style: normal; font-size: 14px; color: var(--muted); } .ss-list small { grid-column: 1 / -1; font-size: 14px; line-height: 1.45; color: var(--muted); overflow-wrap: anywhere; }
+.ss mark { background: none; color: var(--pri); font-weight: 700; } .ss-more { margin: 6px 0 0 22px; }
+@media (max-width: 640px) { dialog.ss { margin-top: 10px; } .ss-box { max-height: calc(100dvh - 20px); } .ss-list a { grid-template-columns: minmax(0, 1fr); } }

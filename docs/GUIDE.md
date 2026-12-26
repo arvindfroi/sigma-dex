@@ -1,0 +1,13 @@
+# The help pages (site/guide/)
+
+Made 2026-12-26, after the launch: people need help while they play. To read only.
+
+- `site/guide/index.html`, `guide.js`, `guide.css`: one page with addresses: `#walkthrough`, `#ch5`, `#ch5/q-0070`, `#trainers`, `#who-casper`, `#t253`, `#places`, `#place-oslo`, `#items`, `#item-honey`, `#mon-leaflet`, `#move-...`, `#ability-...`, `#faq`.
+- `site/guide/search.js`, `search.css`: the search of the whole website. Every page loads it; the button sits in the header, "/" or Ctrl/Cmd + K opens it.
+- `site/guide/data/*.json`: read out of the finished Glory (trainers, places, items, moves, abilities, where every Pokemon lives), and the written pages (`chapters.json`, `faq.json`). They are made by a tool outside this repository that reads the game file; do not edit the numbers by hand. A wrong sentence in a chapter or an answer may be corrected in the JSON, but tell the one who keeps the tool, or the next build takes it back.
+- `site/guide/theme.css`: the colours and frames, copied from `scripts/site_template.html`. Copy them again when the template's `:root` blocks change.
+- The front page (HOME), the tabs and "Where to find it" on a Pokemon's page are in `scripts/site_template.html` (`renderHome`, `MAIN_TABS`, `whereBox`).
+- The SPOILERS switch (localStorage `sigma-nospoil`) works here too: NAMES ONLY hides pictures, NONE also the names of our Pokemon. Story twists wait behind a tap (`"spoil": true`).
+- Progress (`sigma-guide-done`, `sigma-guide-last`) stays on the player's device.
+
+**Where the words come from:** the quests were written anew from the version of the Origin HeartGold guide that its makers gave away as CC0 (their commit d229cf98, 17 October 2026), and every claim was checked against Glory's own scenes. Later versions of that guide are not free to copy: link to them.

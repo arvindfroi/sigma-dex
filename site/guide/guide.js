@@ -1,0 +1,203 @@
+// The help pages of Pokemon Glory: walkthrough, trainers, places, items, FAQ. To read only. The data (data/*.json) is made from the finished game;
+// nothing here is typed in by hand but the words of the walkthrough and the FAQ.
+import { plain } from "./search.js";
+const main = document.getElementById("main"), cache = {}, get = n => cache[n] ||= fetch("data/" + n + ".json").then(r => { if (!r.ok) throw Error(n); return r.json(); });
+const h = (tag, attrs, ...kids) => { const e = document.createElement(tag); for (const [k, v] of Object.entries(attrs || {})) if (k.startsWith("on")) e.addEventListener(k.slice(2), v); else if (v != null && v !== false) e.setAttribute(k, v === true ? "" : v); e.append(...kids.flat(9).filter(x => x != null && x !== false && x !== "")); return e; };
+const store = { get: (k, d) => { try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch (e) { return d; } }, set: (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} } };
+const slug = s => plain(s).replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+const TYPE = {Normal: "#8a8a6a", Fire: "#e2622a", Water: "#4a7fe0", Grass: "#4f9a3a", Electric: "#c9a300", Ice: "#4fa9a9", Fighting: "#b0362e", Poison: "#93409a", Ground: "#b8963e", Flying: "#8d78d8", Psychic: "#e0457a", Bug: "#8a9a1e", Rock: "#a08a36", Ghost: "#65508c", Dragon: "#6a3be0", Dark: "#5e4a3c", Steel: "#7f7f96", Fairy: "#c96c8c"};
+const typeChip = t => h("span", {class: "type", style: "background:" + (TYPE[t] || "#777")}, t), PLURAL = (n, s) => n + " " + s + (n === 1 ? "" : "s");
+
+// ---- what the player does not want to see yet: the website's own SPOILERS switch
+let nospoil = ""; try { nospoil = localStorage.getItem("sigma-nospoil") || ""; } catch (e) {}
+const shown = new Set(); let M = {};
+const OWN = {meowthscot: 1}, art = (id, v) => OWN[id] ? "img/" + id + "-" + v + ".png" : "../art/" + id + "/ds-" + v + ".png";
+const hid = id => nospoil && !shown.has(id);
+const monName = id => id[0] === "~" ? id.slice(1) : hid(id) && nospoil === "2" ? "???" : M[id][0];
+const icon = (id, small) => id[0] === "~" || hid(id) ? h("span", {class: "ic none" + (small ? " s" : "")}, "?") : h("img", {class: "ic" + (small ? " s" : ""), src: art(id, "icon"), alt: "", loading: "lazy", width: small ? 32 : 48, height: small ? 32 : 48});
+const monLink = id => id[0] === "~" ? h("span", {}, id.slice(1)) : h("a", {href: "#mon-" + id}, monName(id));
+const face = (p, cls) => p.pic ? h("img", {class: [cls, nospoil ? "blur" : ""].join(" ").trim() || null, src: "img/people/" + p.k + ".png", alt: "", loading: "lazy", width: 80, height: 80}) : null;
+
+// ---- names in a text become links, each name once
+let names = null;
+async function lexicon() {
+  if (names) return names; const [mons, places, items, people] = await Promise.all(["mons", "places", "items", "people"].map(get)); const m = new Map();
+  for (const x of items) if (!/^(Parcel|Map|Mail)$/.test(x.n)) m.set(x.n, "item-" + slug(x.n));
+  for (const x of places) { m.set(x.n, "place-" + x.id); const s = x.n.replace(/ \(.*/, ""); if (s !== x.n) m.set(s, "place-" + x.id); }
+  for (const x of people) for (const n of x.n.split(/ \/ | and /)) if (n.length > 2) m.set(n, "who-" + x.k);
+  for (const [k, v] of Object.entries(mons)) m.set(v[0], "mon-" + k);
+  const esc = s => s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"), all = [...m.keys()].sort((a, b) => b.length - a.length);
+  return names = {m, rx: new RegExp("(?<![\\p{L}\\d])(" + all.map(esc).join("|") + "|Chapter \\d+)(?![\\p{L}\\d])", "gu")};
+}
+function rich(text, seen = new Set()) {
+  const out = []; let at = 0;
+  for (const x of String(text || "").matchAll(names.rx)) {
+    const n = x[1], to = n.startsWith("Chapter ") ? "ch" + n.slice(8) : names.m.get(n), mon = to.startsWith("mon-") && to.slice(4);
+    out.push(text.slice(at, x.index)); at = x.index + n.length;
+    out.push(seen.has(to) ? (mon ? monName(mon) : n) : h("a", {href: "#" + to}, mon ? monName(mon) : n)); seen.add(to);
+  }
+  out.push(String(text || "").slice(at)); return out;
+}
+
+// ---- the frame of every page: the top screen with a title and a line, the bottom screen with the page
+function page({title, small, say, who, colour, crumbs}, ...body) {
+  document.title = title + " | Pokemon Glory";
+  main.replaceChildren(h("section", {class: "top" + (who ? " pic" : "")}, who ? h("div", {class: "who"}, who) : null, h("h2", {class: "box"}, small ? h("small", {}, small) : null, title), say ? h("div", {class: "box dlg"}, say) : null),
+    h("section", {class: "bottom", "data-c": colour || "purple"}, h("div", {class: "box"}, h("div", {class: "page"}, crumbs ? h("p", {class: "crumbs"}, crumbs) : null, body))));
+}
+const back = (to, text) => h("a", {href: "#" + to}, "◀ " + text);
+const section = (title, ...kids) => h("section", {}, h("h3", {}, title), kids);
+const fold = (title, small, body, open) => { const d = h("details", {class: "part", open: !!open}, h("summary", {}, title, small ? h("small", {}, small) : null)); let made = false; const make = () => { if (!made) { made = true; d.append(h("div", {}, body())); } }; if (open) make(); else d.addEventListener("toggle", make); return d; };
+
+// ---- battles
+const top = t => Math.max(...t.t.map(m => m[1])), low = t => Math.min(...t.t.map(m => m[1]));
+const team = t => h("ul", {class: "team"}, t.t.map(([id, lv, ab, item, nature, moves, form]) => h("li", {}, icon(id), h("div", {}, h("b", {}, monLink(id)), form ? " (" + form + ")" : null, " Lv " + lv, h("small", {}, item ? h("a", {href: "#item-" + slug(item)}, item) : "No item")), h("small", {style: "grid-column:2"}, h("a", {href: "#ability-" + slug(ab)}, ab), nature ? ", " + nature : ""), h("div", {class: "mv"}, moves.map(m => h("a", {href: "#move-" + slug(m)}, m))))));
+const how = t => [...new Set(t.p.map(p => p[2]).filter(Boolean))].map(s => s[0].toUpperCase() + s.slice(1)).join(". ");
+function fight(t, open, place) {
+  const d = h("details", {class: "fight", id: "f" + t.i, open: !!open}, h("summary", {}, (t.c + " " + t.n).trim(), h("small", {}, PLURAL(t.t.length, "Pokémon").replace("Pokémons", "Pokémon") + ", Lv " + (low(t) === top(t) ? top(t) : low(t) + " to " + top(t)) + (place && t.p[0] ? ", " + t.p[0][1] : "")), t.d ? h("span", {class: "tag"}, "DOUBLE") : null));
+  let made = false; const make = () => { if (!made) { made = true; d.append(h("div", {}, how(t) ? h("p", {class: "muted"}, how(t) + ".") : null, team(t), t.b ? h("p", {class: "muted"}, "Bag: " + t.b.join(", ") + ".") : null)); } }; if (open) make(); else d.addEventListener("toggle", make); return d;
+}
+
+// ---- progress, kept on this device
+const done = store.get("sigma-guide-done", {}), key = (c, k) => c.n + "/" + k, keys = c => [...c.steps.map((s, k) => key(c, "s" + (k + 1))), ...c.quests.filter(q => !q.main).map(q => q.id)];
+function tick(k, n, label) {
+  const b = h("button", {type: "button", class: "tick", "aria-pressed": String(!!done[k]), "aria-label": label + ": done", title: "Mark as done", onclick: ev => { ev.preventDefault(); ev.stopPropagation(); done[k] ? delete done[k] : done[k] = 1; store.set("sigma-guide-done", done); paint(); }}, "");
+  const paint = () => { const o = b.closest("li, details"); b.textContent = done[k] ? "✓" : n; b.setAttribute("aria-pressed", String(!!done[k])); if (o) o.classList.toggle("on", !!done[k]); }; b.textContent = done[k] ? "✓" : n; return b;
+}
+const cover = (label, body) => { const b = h("button", {type: "button", class: "cover", onclick: () => b.replaceWith(...[body()].flat())}, label); return b; };
+
+// ---- the pages
+const LEADER = {east: "EAST SIGMANIA", west: "WEST SIGMANIA", both: "AFTER THE STORY"};
+async function walkthrough() {
+  const [C, people] = await Promise.all([get("chapters"), get("people")]), last = store.get("sigma-guide-last", 0), P = Object.fromEntries(people.map(p => [p.k, p]));
+  const card = c => { const k = keys(c), n = k.filter(x => done[x]).length; return h("a", {href: "#ch" + c.n}, P[c.boss] && face(P[c.boss]) || h("span", {}), h("span", {class: "no"}, "CHAPTER " + c.n + (c.badge ? ", " + c.badge.toUpperCase() + " BADGE" : "")), h("b", {}, c.title), h("small", {}, c.goal), n ? h("div", {class: "bar", role: "img", "aria-label": n + " of " + k.length + " done"}, h("i", {style: "width:" + 100 * n / k.length + "%"})) : null); };
+  page({title: "Walkthrough", say: ["Pick the chapter you are in. Tap a number to tick off what you have done; it stays on this device.", last ? h("div", {class: "row"}, h("a", {class: "btn primary", href: "#ch" + last}, "▶ CONTINUE CHAPTER " + last)) : null], who: h("img", {src: "img/people/pinky-sunniva.png", alt: "", class: nospoil ? "blur" : null})},
+    Object.entries(LEADER).map(([r, t]) => section(t, h("div", {class: "chs"}, C.filter(c => c.region === r).map(card)))));
+}
+function quest(c, q, T, open) {
+  const seen = new Set(), body = () => [q.need ? h("p", {class: "muted"}, rich(q.need, seen)) : null, h("ol", {}, q.how.map(x => h("li", {}, rich(x, seen)))), q.table ? h("div", {class: "scroll"}, h("table", {}, h("tr", {}, q.table[0].map(x => h("th", {}, x))), q.table.slice(1).map(r => h("tr", {}, r.map(x => h("td", {}, rich(x))))))) : null,
+    q.get?.length ? h("p", {class: "get"}, h("b", {}, "YOU GET"), rich(q.get.join(", "))) : null, q.miss ? h("p", {class: "misses"}, rich(q.miss)) : null, (q.b || []).map(i => T[i] && fight(T[i]))];
+  const d = h("details", {class: "q" + (done[q.id] ? " on" : ""), id: q.id, open: !!open}, h("summary", {}, tick(q.id, "", q.t), h("b", {}, q.t), h("span", {class: "tags"}, q.miss ? h("span", {class: "tag miss"}, "CAN BE MISSED") : null), h("small", {}, q.p + (q.get?.length ? ": " + q.get.slice(0, 3).map(g => { const m = [...rich(g)].map(x => x.textContent ?? x).join(""); return m; }).join(", ") + (q.get.length > 3 ? " ..." : "") : ""))));
+  let made = false; const make = () => { if (made) return; made = true; d.append(h("div", {class: "in"}, q.spoil ? cover("Story spoiler. Tap to read.", body) : body())); }; if (open) make(); else d.addEventListener("toggle", make); return d;
+}
+async function chapter(n, at) {
+  const [C, people, trainers, places] = await Promise.all([get("chapters"), get("people"), get("trainers"), get("places")]), c = C.find(x => x.n === n); if (!c) return walkthrough();
+  const T = Object.fromEntries(trainers.map(t => [t.i, t])), boss = people.find(p => p.k === c.boss), P = Object.fromEntries(places.map(p => [p.n, p])); store.set("sigma-guide-last", n);
+  const side = c.quests.filter(q => !q.main), story = c.quests.filter(q => q.main), here = [...new Set(c.steps.map(s => s.p))].filter(x => P[x]);
+  const list = h("div", {class: "qs"}), pick = m => { list.replaceChildren(...side.filter(q => m === "all" || (m === "todo" ? !done[q.id] : q.miss)).map(q => quest(c, q, T, at === q.id))); if (!list.children.length) list.append(h("p", {class: "muted"}, "Nothing here.")); };
+  const filter = h("div", {class: "row", style: "margin-bottom:8px"}, [["all", "ALL"], ["todo", "NOT DONE"], ["miss", "CAN BE MISSED"]].filter(([m]) => m !== "miss" || side.some(q => q.miss)).map(([m, t], k) => h("button", {type: "button", class: "small", "aria-pressed": String(!k), onclick: ev => { [...filter.children].forEach(b => b.setAttribute("aria-pressed", String(b === ev.currentTarget))); pick(m); }}, t))); pick("all");
+  page({title: c.title, small: "CHAPTER " + c.n, say: c.intro, who: boss && face(boss), crumbs: back("walkthrough", "ALL CHAPTERS")},
+    section("THE STORY", h("ol", {class: "steps"}, c.steps.map((s, k) => { const id = key(c, "s" + (k + 1)), seen = new Set(P[s.p] ? ["place-" + P[s.p].id] : []), body = () => [h("p", {}, rich(s.x, seen)), s.tip ? h("p", {class: "tip"}, rich(s.tip, seen)) : null, (s.b || []).map(i => T[i] && fight(T[i]))];
+      return h("li", {id: "s" + (k + 1), class: done[id] ? "on" : null}, tick(id, String(k + 1), s.t), h("div", {}, h("h3", {}, s.t, P[s.p] ? h("a", {href: "#place-" + P[s.p].id}, s.p) : null), s.spoil ? cover("Story spoiler. Tap to read.", body) : body())); }))),
+    story.length ? section("THE STORY IN DETAIL", h("div", {class: "qs"}, story.map(q => quest(c, q, T, at === q.id)))) : null, side.length ? section("ON THE SIDE", filter, list) : null,
+    section("PLACES IN THIS CHAPTER", h("div", {class: "row"}, here.map(x => h("a", {class: "btn", href: "#place-" + P[x].id}, x)))),
+    h("div", {class: "foot"}, n > 1 ? h("a", {class: "btn", href: "#ch" + (n - 1)}, "◀ CHAPTER " + (n - 1)) : h("span"), C.some(x => x.n === n + 1) ? h("a", {class: "btn primary", href: "#ch" + (n + 1)}, "CHAPTER " + (n + 1) + " ▶") : null));
+  if (at) document.getElementById(at)?.scrollIntoView({block: "start"});
+}
+const LOOK = on => h("div", {class: "row", style: "margin-bottom:12px"}, [["trainers", "TRAINERS"], ["places", "PLACES"], ["items", "ITEMS"]].map(([to, t]) => h("a", {class: "btn" + (to === on ? " primary" : ""), href: "#" + to}, t)));
+const GROUP = {gyms: "GYM LEADERS", friends: "FRIENDS AND RIVALS", league: "THE LEAGUE", rocket: "TEAM ROCKET", guests: "FAMOUS FACES"};
+async function trainers() {
+  const [people, all, places] = await Promise.all([get("people"), get("trainers"), get("places")]), T = Object.fromEntries(all.map(t => [t.i, t]));
+  const box = h("input", {type: "search", placeholder: "Name, Pokémon or place", "aria-label": "Find a trainer"}), out = h("div");
+  const lead = p => { const b = p.b.map(i => T[i]).filter(Boolean); return b.length ? b.reduce((x, y) => top(y) > top(x) ? y : x).t[0][0] : null; };
+  const everybody = () => [Object.entries(GROUP).map(([g, t]) => section(t, h("div", {class: "cards"}, people.filter(p => p.g === g).map(p => h("a", {href: "#who-" + p.k}, face(p) || (lead(p) ? icon(lead(p)) : h("span", {class: "none"}, "?")), h("b", {}, p.n), h("small", {}, p.x)))))),
+    section("EVERYBODY, PLACE BY PLACE", places.filter(p => p.t).map(p => fold(p.n, PLURAL(p.t.filter(i => T[i]).length, "battle"), () => p.t.map(i => T[i]).filter(Boolean).map(t => fight(t)))))];
+  let wait; const draw = () => { const w = plain(box.value).split(/\s+/).filter(Boolean); if (!w.length) return out.replaceChildren(...everybody().flat());
+    const hits = all.filter(t => { const s = plain([t.c, t.n, ...t.p.map(p => p[1]), ...t.t.map(m => (M[m[0]] || [m[0]])[0])].join(" ")); return w.every(x => s.includes(x)); });
+    out.replaceChildren(section(PLURAL(hits.length, "battle").toUpperCase(), hits.slice(0, 80).map(t => fight(t, hits.length < 3, true)), hits.length > 80 ? h("p", {class: "muted"}, "The first 80. Write a little more.") : null)); };
+  box.addEventListener("input", () => { clearTimeout(wait); wait = setTimeout(draw, 120); });
+  page({title: "Trainers", say: "Everybody you can battle in Glory, with the whole team: items, abilities, natures and moves.", colour: "pink"}, LOOK("trainers"), h("div", {class: "row"}, box), out); draw();
+}
+async function person(k) {
+  const [people, all, C] = await Promise.all([get("people"), get("trainers"), get("chapters").catch(() => [])]), p = people.find(x => x.k === k); if (!p) return trainers();
+  const T = Object.fromEntries(all.map(t => [t.i, t])), order = p.b.map(i => T[i]).filter(Boolean).sort((a, b) => top(a) - top(b));
+  page({title: p.n, small: GROUP[p.g], say: p.x + ". " + PLURAL(order.length, "battle") + ".", who: face(p) || (order[0] ? icon(order.at(-1).t[0][0]) : null), colour: "pink", crumbs: back("trainers", "ALL TRAINERS")}, h("h3", {}, "BATTLES, WEAKEST FIRST"), order.map((t, i) => fight(t, order.length === 1, true)));
+}
+async function one(i) { const all = await get("trainers"), t = all.find(x => x.i === i); if (!t) return trainers(); const w = (await get("people")).find(p => p.k === t.w);
+  page({title: (t.c + " " + t.n).trim(), say: t.p.map(p => p[1]).filter((x, k, a) => a.indexOf(x) === k).join(", ") || "A battle in Glory", who: w && face(w) || icon(t.t[0][0]), colour: "pink", crumbs: back("trainers", "ALL TRAINERS")}, fight(t, true), t.p[0] ? h("div", {class: "row", style: "margin-top:14px"}, [...new Set(t.p.map(p => p[0]))].map(x => h("a", {class: "btn", href: "#place-" + x}, "OPEN THE PLACE"))) : null); }
+const REGION = {east: "EAST SIGMANIA", west: "WEST SIGMANIA", islands: "THE ISLANDS"};
+async function places() {
+  const pl = await get("places");
+  page({title: "Places", say: "What lives there, who waits there, and what lies on the ground.", colour: "sky"}, LOOK("places"), Object.entries(REGION).map(([r, t]) => section(t, h("ul", {class: "lines"}, pl.filter(p => p.r === r).map(p => h("li", {}, h("span", {}, h("a", {href: "#place-" + p.id}, p.n))))))));
+}
+const pct = v => v == null ? "" : typeof v === "number" ? v + "%" : String(v);
+async function place(id) {
+  const [pl, trs, C] = await Promise.all([get("places"), get("trainers"), get("chapters").catch(() => [])]), p = pl.find(x => x.id === id); if (!p) return places();
+  const T = Object.fromEntries(trs.map(t => [t.i, t])), bat = (p.t || []).map(i => T[i]).filter(Boolean), ch = C.filter(c => c.steps.some(s => s.p === p.n) || c.quests.some(q => q.p === p.n)), qs = C.flatMap(c => c.quests.filter(q => q.p === p.n).map(q => [c, q]));
+  const wild = (rs) => h("ul", {class: "lines"}, rs.map(([m, lv, k, f]) => h("li", {}, icon(m, true), h("span", {}, monLink(m), f ? " (" + f + ")" : "", h("small", {}, "Lv " + lv)), h("span", {class: "pct"}, pct(k)))));
+  page({title: p.n, small: REGION[p.r], say: [p.w ? PLURAL(new Set(p.w.flatMap(x => x[1].flatMap(s => s[1].map(r => r[0])))).size, "kind") + " of wild Pokémon" : "", bat.length ? PLURAL(bat.length, "battle") : "", p.i ? PLURAL(p.i.length, "item") + " to find" : "", p.h ? "a shop" : ""].filter(Boolean).join(", ").replace(/^./, x => x.toUpperCase()) + ".", colour: "sky", crumbs: back("places", "ALL PLACES")},
+    ch.length ? h("div", {class: "row"}, ch.map(c => h("a", {class: "btn", href: "#ch" + c.n}, "WALKTHROUGH, CHAPTER " + c.n))) : null,
+    p.w ? section("WILD POKÉMON", p.w.map(([label, secs], k) => fold(label, secs.map(s => s[0].replace("Grass/cave, ", "")).filter((x, i, a) => a.indexOf(x) === i).slice(0, 3).join(", "), () => h("div", {class: "two"}, secs.map(([t, rs]) => h("div", {}, h("h4", {}, t.replace("Grass/cave", "Walking").replace("any time", "all day")), wild(rs)))), p.w.length === 1))) : null,
+    p.s ? section("SPECIAL POKÉMON", nospoil ? cover("Tap to see who waits here.", () => wild(p.s.map(s => [s[0], s[1], {static: "waits", gift: "gift", egg: "Egg"}[s[2]]]))) : h("ul", {class: "lines"}, p.s.map(s => h("li", {}, icon(s[0], true), h("span", {}, monLink(s[0]), h("small", {}, (s[1] ? "Lv " + s[1] + ", " : "") + s[3])), h("span", {class: "pct"}, {static: "waits", gift: "gift", egg: "Egg"}[s[2]]))))) : null,
+    p.d ? section("TRADES", h("ul", {class: "lines"}, p.d.map(([a, b, n]) => h("li", {}, icon(b, true), h("span", {}, "Your ", monLink(a), " for ", monLink(b), n ? h("small", {}, "called " + n) : ""))))) : null,
+    p.i ? section("ON THE GROUND", h("ul", {class: "lines"}, p.i.map(([n, q, k, map, near]) => h("li", {}, h("i", {class: "mark " + k, title: k === "hidden" ? "Hidden" : "Item ball"}), h("span", {}, h("a", {href: "#item-" + slug(n)}, n), q > 1 ? " x" + q : "", h("small", {}, [map !== p.n ? map : "", near, k === "hidden" ? "hidden" : ""].filter(Boolean).join(", "))))))) : null,
+    p.g ? section("GIFTS FROM PEOPLE", h("ul", {class: "lines"}, p.g.map(([n, q, pay]) => h("li", {}, h("span", {}, h("a", {href: "#item-" + slug(n)}, n), q > 1 ? " x" + q : "", pay ? h("small", {}, "for " + pay) : ""))))) : null,
+    p.h ? section("SHOPS", p.h.map(([room, stock]) => fold(room, PLURAL(stock.length, "thing"), () => h("ul", {class: "lines"}, stock.map(([n, c]) => h("li", {}, h("span", {}, h("a", {href: "#item-" + slug(n)}, n)), h("span", {class: "pct"}, c ? "$" + c.toLocaleString("en") : ""))))))) : null,
+    bat.length ? section("BATTLES", bat.map(t => fight(t))) : null,
+    qs.length ? section("QUESTS HERE", h("ul", {class: "lines"}, qs.map(([c, q]) => h("li", {}, h("span", {}, h("a", {href: "#ch" + c.n + "/" + q.id}, q.t), h("small", {}, "Chapter " + c.n)))))) : null);
+}
+const SRC = {shop: "Shop", gift: "Gift", "bought/exchanged": "Trade or buy", hidden: "Hidden", "item ball": "On the ground", prize: "Prize", Pickup: "Pickup", "minigame prize": "Prize", "savings reward": "From Mom's savings", tree: "Tree", stolen: "Taken from a Pokémon", "held by wild Pokémon": "Held"};
+async function items(q) {
+  const all = await get("items"), kinds = [...new Set(all.map(x => x.k))], box = h("input", {type: "search", placeholder: "Name of an item or TM", "aria-label": "Find an item", value: q || ""}), sel = h("select", {"aria-label": "Kind"}, h("option", {value: ""}, "Every kind"), kinds.map(k => h("option", {}, k))), out = h("div");
+  const draw = () => { const w = plain(box.value).split(/\s+/).filter(Boolean), hit = all.filter(x => (!sel.value || x.k === sel.value) && w.every(y => plain(x.n + " " + x.d).includes(y))).sort((a, b) => plain(a.n).localeCompare(plain(b.n), "en", {numeric: true})); out.replaceChildren(h("ul", {class: "lines", style: "margin-top:12px"}, hit.map(x => h("li", {}, h("span", {}, h("a", {href: "#item-" + slug(x.n)}, x.n), h("small", {}, x.d)))))); };
+  box.addEventListener("input", draw); sel.addEventListener("change", draw);
+  page({title: "Items", say: "Every item in the game and where to get it, TMs too.", colour: "blue"}, LOOK("items"), h("div", {class: "row"}, box, sel), out); draw();
+}
+async function item(k) {
+  const [all, pl] = await Promise.all([get("items"), get("places")]), x = all.find(y => slug(y.n) === k); if (!x) return items(); const P = Object.fromEntries(pl.map(p => [p.id, p])), rank = ["item ball", "hidden", "gift", "bought/exchanged", "shop"];
+  const rows = [...x.s].sort((a, b) => (rank.indexOf(a[0]) + 9) % 9 - (rank.indexOf(b[0]) + 9) % 9);
+  page({title: x.n, small: x.k.toUpperCase(), say: x.d, colour: "blue", crumbs: back("items", "ALL ITEMS")}, section("WHERE TO GET IT", !rows.length && !x.h ? h("p", {class: "muted"}, "Nobody gives, sells or drops it as far as we know. Trainers may use it.") : null, h("ul", {class: "lines wide"}, rows.map(([kind, at, where, price, near]) => h("li", {}, h("span", {}, P[at] ? h("a", {href: "#place-" + at}, P[at].n) : where, h("small", {}, [where && P[at] && where !== P[at].n ? where : "", near].filter(Boolean).join(", "))), h("span", {class: "pct"}, (SRC[kind] || kind) + (price ? ", " + price : "")))), (x.h || []).map(([m, c]) => h("li", {}, icon(m, true), h("span", {}, monLink(m), h("small", {}, "Wild ones may hold it")), h("span", {class: "pct"}, pct(c)))))));
+}
+function ways(rows, name) {            // [part of the place, how, level, chance] -> "Walking at night, Lv 3 to 7, up to 40%"
+  const by = new Map();
+  for (const [lab, t, lv, k] of rows) {
+    const walk = /Grass\/cave/.test(t), w = /Headbutt/.test(lab) ? "Headbutt" : /^Safari/.test(lab) ? "Safari" : /Contest/.test(lab) ? "Bug-Catching Contest" : walk ? "Walking" : t[0].toUpperCase() + t.slice(1), time = !walk || /any/.test(t) ? "" : /night/.test(t) ? "night" : t.replace("Grass/cave, ", "");
+    if (!by.has(w)) by.set(w, {times: new Set(), lv: [], k: [], where: new Set()}); const o = by.get(w); o.times.add(time); (String(lv).match(/\d+/g) || []).forEach(n => o.lv.push(+n)); if (typeof k === "number") o.k.push(k); const part = lab.replace(/: Headbutt$/, ""); if (part && part !== name && !(name || "").startsWith(part) && !/^(Safari|Bug)/.test(part)) o.where.add(part);
+  }
+  return [...by].map(([w, o]) => { const t = [...o.times].filter(Boolean), lo = Math.min(...o.lv), hi = Math.max(...o.lv); return [w + (t.length && !o.times.has("") && !(t.includes("night") && t.length > 1) ? (t[0] === "night" ? " at night" : " in the " + t.join(" or ")) : ""), o.lv.length ? "Lv " + (lo === hi ? lo : lo + " to " + hi) : "", o.k.length ? (o.k.length > 1 ? "up to " : "") + Math.max(...o.k) + "%" : "", o.where.size && o.where.size < 4 ? [...o.where].join(", ") : ""].filter(Boolean).join(", "); });
+}
+async function mon(id) {
+  const [where, pl, L, MV] = await Promise.all(["where", "places", "learn", "moves"].map(get)); if (!M[id]) return trainers(); const v = M[id], P = Object.fromEntries(pl.map(p => [p.id, p])), rows = where[id] || [], by = new Map();
+  if (hid(id)) { shown.add(id); }
+  for (const [p, lab, t, lv, k] of rows) { if (!by.has(p)) by.set(p, []); by.get(p).push([lab, t, lv, k]); }
+  const from = Object.entries(L).filter(([, x]) => x.v.some(e => e[0] === id)).map(([k, x]) => [k, x.v.find(e => e[0] === id)[1]]), mvl = i => h("a", {href: "#move-" + slug(MV.m[i][0])}, MV.m[i][0]), chips = a => h("ul", {class: "lines"}, a.map(i => h("li", {}, h("span", {}, mvl(i)), h("span", {class: "pct"}, MV.m[i][7] || ""))));
+  page({title: v[0], small: "No. " + String(v[1]).padStart(3, "0"), say: [h("div", {class: "row"}, v[2].map(typeChip)), h("div", {class: "row"}, h("a", {class: "btn", href: "../#" + slug(v[0])}, "▶ OPEN IN THE POKEDEX"))], who: h("img", {src: art(id, "front"), alt: v[0]})},
+    section("WHERE TO FIND IT", by.size ? h("ul", {class: "lines wide"}, [...by].map(([p, a]) => h("li", {}, h("span", {}, P[p] ? h("a", {href: "#place-" + p}, P[p].n) : p, ways(a, P[p]?.n).map(x => h("small", {}, x)))))) : h("p", {class: "muted"}, from.length ? "Not in the wild. Evolve one." : "Not in the wild.")),
+    from.length || L[id].v.length ? section("EVOLUTION", h("ul", {class: "lines wide"}, from.map(([k, w]) => h("li", {}, icon(k, true), h("span", {}, "From ", monLink(k), h("small", {}, w)))), L[id].v.map(([k, w]) => h("li", {}, icon(k, true), h("span", {}, "Into ", monLink(k), h("small", {}, w)))))) : null,
+    section("ABILITIES", h("ul", {class: "lines wide"}, [...new Set(L[id].a)].map(a => h("li", {}, h("span", {}, h("a", {href: "#ability-" + slug(a)}, a), h("small", {}, MV.a[a] || "")))))),
+    section("MOVES", fold("By level", String(L[id].l.length), () => h("ul", {class: "lines"}, L[id].l.map(([lv, i]) => h("li", {}, h("span", {}, mvl(i)), h("span", {class: "pct"}, "Lv " + lv))))), L[id].t.length ? fold("By TM", String(L[id].t.length), () => chips(L[id].t)) : null, L[id].u.length ? fold("From a move tutor", String(L[id].u.length), () => chips(L[id].u)) : null, L[id].e.length ? fold("Egg moves", String(L[id].e.length), () => chips(L[id].e)) : null));
+}
+async function move(k) {
+  const [MV, L, pl] = await Promise.all(["moves", "learn", "places"].map(get)), hit = Object.entries(MV.m).find(([, v]) => slug(v[0]) === k); if (!hit) return items(k.replace(/-/g, " ")); const [i, v] = hit, n = +i, P = Object.fromEntries(pl.map(p => [p.id, p])), tut = MV.u.filter(u => u[0] === n);
+  const who = Object.entries(L).map(([m, x]) => [m, [x.l.filter(a => a[1] === n).map(a => "Lv " + a[0])[0], x.t.includes(n) && v[7], x.u.includes(n) && "Tutor", x.e.includes(n) && "Egg"].filter(Boolean)]).filter(x => x[1].length);
+  page({title: v[0], small: "MOVE", say: [h("div", {class: "row"}, typeChip(v[1]), h("span", {}, v[2] + ", power " + v[3] + ", accuracy " + v[4] + ", PP " + v[5])), v[6]], colour: "blue"}, tut.length || v[7] ? section("HOW TO TEACH IT", h("ul", {class: "lines wide"}, v[7] ? h("li", {}, h("span", {}, h("a", {href: "#item-" + slug(v[7] + " " + v[0])}, v[7] + " " + v[0]))) : null, tut.map(u => h("li", {}, h("span", {}, u[1].map(([p, t]) => h("div", {}, h("a", {href: "#place-" + p}, t))), h("small", {}, "Move tutor, for " + u[2].join(", "))))))) : null,
+    !who.length ? h("p", {class: "muted"}, "Only trainers' Pokémon know it.") : section(PLURAL(who.length, "POKÉMON").replace("POKÉMONs", "POKÉMON") + " LEARN IT", h("ul", {class: "lines"}, who.map(([m, w]) => h("li", {}, icon(m, true), h("span", {}, monLink(m)), h("span", {class: "pct"}, w.join(", ")))))));
+}
+async function ability(k) {
+  const [MV, L] = await Promise.all(["moves", "learn"].map(get)), a = Object.keys(MV.a).find(x => slug(x) === k); if (!a) return faq(); const who = Object.entries(L).filter(([, x]) => x.a.includes(a));
+  page({title: a, small: "ABILITY", say: MV.a[a] || "No description.", colour: "blue"}, section("WHO HAS IT", who.length ? h("ul", {class: "lines"}, who.map(([m]) => h("li", {}, icon(m, true), h("span", {}, monLink(m))))) : h("p", {class: "muted"}, "Only a form or a trainer's Pokémon has it.")));
+}
+async function faq(at) {
+  const F = await get("faq"), link = to => /^q-/.test(to) ? null : /^ch\d/.test(to) ? to : to === "play" ? "../play/" : to.startsWith("place:") ? names.m.get(to.slice(6)) : null, C = await get("chapters").catch(() => []);
+  const dest = to => { if (!to) return null; const c = /^q-/.test(to) && C.find(x => x.quests.some(q => q.id === to)), u = c ? "ch" + c.n + "/" + to : link(to); return u ? h("p", {}, h("a", {class: "btn", href: u.startsWith("..") ? u : "#" + u}, to === "play" ? "OPEN GET GLORY" : "SHOW ME HOW")) : null; };
+  page({title: "Questions", say: "Stuck? Look here first. Then try SEARCH at the top.", who: h("img", {src: "img/people/sten-erik.png", alt: "", class: nospoil ? "blur" : null}), colour: "sky"}, F.map(s => section(s.sec.toUpperCase(), s.items.map(x => { const id = slug(x.q), d = fold(x.q, "", () => h("div", {class: "qa in"}, h("p", {}, rich(x.a)), x.list ? h("ul", {}, x.list.map(l => h("li", {}, rich(l)))) : null, x.table ? h("div", {class: "scroll"}, h("table", {}, h("tr", {}, x.table[0].map(c => h("th", {}, c))), x.table.slice(1).map(r => h("tr", {}, r.map(c => h("td", {}, rich(c))))))) : null, dest(x.to)), id === at); d.id = id; return d; }))));
+  if (at) document.getElementById(at)?.scrollIntoView({block: "center"});
+}
+
+// ---- top of the page
+const TABS = [["../", "HOME", ""], ["#walkthrough", "WALKTHROUGH", "pink"], ["#trainers", "TRAINERS", "blue"], ["../#pokedex", "POKEDEX", "sky"], ["#faq", "FAQ", ""], ["../lab/", "CLAUDE'S LAB", "blue"], ["../play/", "GET GLORY", "pink"]];
+function bar(on) { const t = document.getElementById("tabs"); t.replaceChildren(...TABS.map(([to, text, c]) => h("a", {href: to, "data-c": c || null, "aria-current": text === on ? "page" : null}, text))); t.querySelector("[aria-current]")?.scrollIntoView({block: "nearest", inline: "center"}); }
+function switches() {
+  let theme = "auto"; try { theme = localStorage.getItem("sigma-theme") || "auto"; } catch (e) {}
+  const set = (k, v) => { try { v ? localStorage.setItem(k, v) : localStorage.removeItem(k); } catch (e) {} };
+  document.getElementById("daynight").replaceChildren(...[["auto", "AUTO"], ["light", "DAY"], ["dark", "NIGHT"]].map(([id, t]) => h("button", {type: "button", "aria-pressed": String(theme === id), onclick: () => { set("sigma-theme", id === "auto" ? "" : id); if (id === "auto") delete document.documentElement.dataset.theme; else document.documentElement.dataset.theme = id; switches(); }}, t)));
+  document.getElementById("spoilers").replaceChildren(...[["", "VISIBLE"], ["1", "NAMES ONLY"], ["2", "NONE"]].map(([v, t]) => h("button", {type: "button", "aria-pressed": String(nospoil === v), title: v ? "Hide the pictures" + (v === "2" ? " and the names of our Pokémon" : "") + " on this device" : "Show everything", onclick: () => { nospoil = v; set("sigma-nospoil", v); shown.clear(); switches(); route(true); }}, t)));
+}
+const ROUTES = [[/^walkthrough$/, walkthrough, "WALKTHROUGH"], [/^ch(\d+)(?:\/([\w-]+))?$/, (n, at) => chapter(+n, at), "WALKTHROUGH"], [/^trainers$/, trainers, "TRAINERS"], [/^who-(.+)$/, person, "TRAINERS"], [/^t(\d+)$/, i => one(+i), "TRAINERS"], [/^places$/, places, "TRAINERS"], [/^place-(.+)$/, place, "TRAINERS"], [/^items$/, () => items(), "TRAINERS"], [/^item-(.+)$/, item, "TRAINERS"], [/^mon-(.+)$/, mon, "POKEDEX"], [/^move-(.+)$/, move, "POKEDEX"], [/^ability-(.+)$/, ability, "POKEDEX"], [/^faq(?:\/(.+))?$/, faq, "FAQ"]];
+let turn = 0;
+async function route(stay) {
+  const to = decodeURIComponent(location.hash.slice(1)) || "walkthrough", hit = ROUTES.find(([rx]) => rx.test(to)) || ROUTES[0], mine = ++turn; bar(hit[2]);
+  try { M = await get("mons"); await lexicon(); if (mine !== turn) return; const at = to.match(hit[0]); if (stay !== true) window.scrollTo(0, 0); await hit[1](...(at ? at.slice(1) : [])); if (stay !== true && !/\/./.test(to)) main.focus({preventScroll: true}); }
+  catch (e) { console.error(e); main.replaceChildren(h("p", {class: "wait"}, "This page could not be opened. ", h("a", {href: "#walkthrough"}, "Go to the walkthrough"))); }
+}
+addEventListener("hashchange", () => route()); switches(); route();

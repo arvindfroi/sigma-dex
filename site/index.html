@@ -1468,19 +1468,28 @@ input[type=range].shtrack::-moz-range-thumb { width: 8px; height: 20px; backgrou
 .getgame { display: block; width: fit-content; margin: 18px auto 6px; padding: 14px 26px; font-size: 20px; font-weight: bold; text-decoration: none; color: #fff; background: #b3262e; border: 3px solid #241c3c; border-radius: 10px; box-shadow: 0 4px 0 #241c3c; }
 .getgame:hover, .getgame:focus-visible { background: #cf3a42; }
 .getgame:active { transform: translateY(3px); box-shadow: 0 1px 0 #241c3c; }
-body.soon header { max-width: 820px; }
-body.soon main { padding-top: clamp(6px, 5vh, 70px); }
-body.soon #nav { max-width: 820px; margin-left: auto; margin-right: auto; }
+body.soon header { max-width: 1100px; }
+body.soon main { max-width: 1100px; }
+body.soon #nav { max-width: 1100px; margin-left: auto; margin-right: auto; }
 body.soon #home { justify-content: center; }
-body.soon #home > .screen.top { flex: 0 1 780px; position: relative; top: 0; min-height: 0; padding: 22px; }
+body.soon #home > .screen.top { flex: 1 1 100%; position: relative; top: 0; min-height: 0; padding: 18px 22px; }
+body.soon #home > .screen.bottom { flex: 1 1 100%; min-height: 0; } body.soon #page { padding: 4px 6px 8px; } body.soon #grid { display: block; }
+.homesearch { display: flex; gap: 10px; flex-wrap: wrap; } .homesearch button { flex: 1 1 300px; text-align: left; font-family: var(--body); font-size: 17px; color: var(--muted); background: var(--field); border: 3px solid var(--edge2); padding: 11px 14px; } .homesearch button:hover { border-color: var(--pri); }
+.homego { font-family: var(--display); background: var(--pri); color: #fff; text-decoration: none; border: 3px solid var(--pri-edge); border-bottom-width: 5px; padding: 10px 16px; display: flex; align-items: center; }
+.homecards { display: grid; grid-template-columns: repeat(auto-fit, minmax(224px, 1fr)); gap: 10px; margin: 14px 0 4px; } .homecard { display: grid; grid-template-columns: 80px minmax(0, 1fr); grid-template-rows: 1fr 1fr; gap: 0 10px; padding: 8px 10px; border: 3px solid var(--line); background: var(--panel); color: var(--ink); text-decoration: none; }
+.homecard:hover, .homecard:focus-visible { border-color: var(--pri); background: var(--soft); } .homecard img { grid-row: 1 / 3; width: 80px; height: 80px; object-fit: contain; } .homecard b { font-family: var(--display); font-weight: 400; font-size: 19px; align-self: end; } .homecard span { font-size: 14px; line-height: 1.35; color: var(--muted); }
+@media (min-width: 1040px) { .homecard:last-child { grid-column: span 2; } }
+.homefaq h2 { margin: 18px 0 6px; } .homefaq ul { list-style: none; margin: 0 0 8px; padding: 0; } .homefaq li { border-top: 2px dashed var(--line); padding: 6px 2px; } .homefaq a { text-decoration: none; } .homefaq a:hover { text-decoration: underline; }
 .soonrow { display: flex; gap: 20px; align-items: center; }
 .soonrow img { width: 256px; height: 192px; flex: none; border: 3px solid #241c3c; box-shadow: 0 0 0 3px #c9c0dc; margin: 3px; }
 body.soon #home > .screen.top .dlg { flex: 1 1 auto; margin: 0; }
 body.soon #home > .screen.top .dlg::after { display: none; }
 @media (max-width: 640px) { body.soon #home > .screen.top { padding: 14px 10px; } .soonrow { flex-direction: column; align-items: stretch; gap: 14px; } .soonrow img { align-self: center; } }
-body.soon #botscreen, body.soon .me, body.soon .spoilwrap, body.soon #welcomebar { display: none; }
+body.soon .me, body.soon #welcomebar { display: none; }
+.whererows { display: grid; gap: 0; } .whererows > div { display: flex; flex-wrap: wrap; gap: 0 12px; border-top: 2px dashed var(--line); padding: 5px 2px; } .whererows a { flex: 0 0 200px; text-decoration: none; } .whererows a:hover { text-decoration: underline; } .whererows span { flex: 1 1 200px; color: var(--muted); font-size: 15px; }
 /* a visitor reads the Pokedex; the group (?dex) also gets its tools */
 body.noname .me, body.visitor #lacks, body.visitor #show, body.visitor #sort option:is([value^="complete"], [value^="people"], [value^="claude"], [value^="changed"]) { display: none !important; }
+@media (max-width: 760px) { body.visitor #nav { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; } body.visitor #nav > button { flex: none; } }   /* one row of tabs to swipe, as on the help pages */
 @media (max-width: 760px) { body.visitor #home[data-view="species"] > .screen.top { display: none; } }   /* phones hide its text; without the counters the frame is empty */
 </style>
 </head>
@@ -1522,6 +1531,7 @@ body.noname .me, body.visitor #lacks, body.visitor #show, body.visitor #sort opt
   </div>
 </main>
 <dialog id="dialog"><div class="detail" id="detail"></div></dialog>
+<script type="module" src="guide/search.js"></script>
 <datalist id="list-moves"></datalist>
 <datalist id="list-abilities"></datalist>
 <datalist id="list-methods"></datalist>
@@ -1996,6 +2006,17 @@ function explains(el, top, title, text) {
 }
 
 // The address of a Pokemon's page: its name for a visitor (the ids are often old working names), its id for the group.
+// Where to find it (2026-12-26): read out of the finished game (site/guide/data/where.json, made with the guide), one line for every place.
+let whereData = null;
+function whereBox(s) {
+  if (s.form) return null;
+  const box = h("div", {}), key = whereData && whereData.w[s.id] ? s.id : slugify(s.data.name || "");
+  const draw = D => { const rows = D.w[s.id] || D.w[slugify(s.data.name || "")] || [], by = new Map(); for (const r of rows) { if (!by.has(r[0])) by.set(r[0], new Set()); by.get(r[0]).add(whereHow(r)); }
+    box.replaceChildren(h("h2", {}, "Where to find it"), by.size ? h("div", {class: "whererows"}, [...by].map(([p, how]) => h("div", {}, h("a", {href: "guide/#place-" + p}, D.p[p] || p), h("span", {}, [...how].join(", "))))) : h("span", {class: "empty"}, "Not in the wild.")); };
+  if (whereData) draw(whereData); else Promise.all(["where", "places"].map(n => fetch("guide/data/" + n + ".json").then(r => r.json()))).then(([w, p]) => { whereData = {w, p: Object.fromEntries(p.map(x => [x.id, x.n]))}; draw(whereData); }).catch(() => {});
+  return box;
+}
+const whereHow = ([, label, how]) => /Headbutt/.test(label) ? "Headbutt" : /^Safari/.test(label) ? "Safari" : /Contest/.test(label) ? "Bug-Catching Contest" : /Grass\/cave/.test(how) ? "walking" + (/night/.test(how) ? " at night" : /morning|day/.test(how) && !/any/.test(how) ? " by day" : "") : /Rod/.test(how) ? "fishing" : how.toLowerCase();
 const pageId = s => DEX_EDIT || s.form ? s.id : slugify(s.data.name || "") || s.id;
 const byPage = id => (!DEX_EDIT && DEX.species.find(s => pageId(s) === id)) || byId.get(id);
 // What the search looks in: everything for the group, what the page shows for a visitor.
@@ -2058,6 +2079,7 @@ function infoPage(s, top) {
     h("div", {}, from.length ? ["Evolves from ", ...from.flatMap((o, i) => [i ? ", " : "", link(o, o.data.name), " (" + o.evolutions.find(e => e.into === s.id).how + ")"]), ". "] : null,
       s.evolutions.length ? ["Evolves into ", ...s.evolutions.flatMap((e, i) => [i ? ", " : "", byId.has(e.into) ? link(byId.get(e.into), nameOf(e.into)) : e.into, " (" + e.how + ")"]), "."] : null,
       !from.length && !s.evolutions.length ? h("span", {class: "empty"}, DEX_EDIT ? "Does not evolve (or not decided yet)." : "Does not evolve.") : null),
+    whereBox(s),
     DEX_EDIT && filled(design.concept) ? [h("h2", {}, "What it is"), h("p", {style: "margin:0"}, design.concept)] : null,
     (d.forms || []).length ? [h("h2", {}, (d.forms.length === 1 ? "Another form" : d.forms.length + " other forms")), d.forms.map(fm => {
       const ab = fm.abilities || {}, st = fm.base_stats || {};
@@ -11386,7 +11408,10 @@ let view = FIRST_VIEW;
 // trainers (characters), music, more").
 // 2026-12-26, Arvind: "claudes lab burde være sin egen tab. det burde være, pokedex - claudes lab - get glory". GET GLORY is the front page (was HOME);
 // the lab is a page of its own (site/lab/), so its tab leaves this one.
-const MAIN_TABS = [["species", "POKEDEX", "purple"], ["chars", "TRAINERS", "pink"], ["music", "MUSIC", "blue"], ["lab", "CLAUDE'S LAB", "blue"], ["soon", "GET GLORY", "sky"]].filter(([id]) => (DEX_OPEN || id !== "species") && (CHARS_OPEN || id !== "chars") && (MUSIC_OPEN || id !== "music"));
+// 2026-12-26, Arvind: "folk kommer til å trenge hjelp med å spille spillet ... walkthrough trainers faq og pokedex ... vi burde kanskje også ha en slags
+// homepage". The front page is HOME again; WALKTHROUGH, TRAINERS and FAQ are pages of their own (site/guide/, to read only), like the lab and GET GLORY.
+const PAGES = {walk: "guide/#walkthrough", people: "guide/#trainers", faq: "guide/#faq", lab: "lab/", play: "play/"};
+const MAIN_TABS = [["soon", "HOME", "purple"], ["walk", "WALKTHROUGH", "pink"], ["people", "TRAINERS", "blue"], ["species", "POKEDEX", "sky"], ["chars", "TRAINERS (GROUP)", "pink"], ["music", "MUSIC", "blue"], ["faq", "FAQ", "purple"], ["lab", "CLAUDE'S LAB", "blue"], ["play", "GET GLORY", "pink"]].filter(([id]) => (DEX_OPEN || id !== "species") && (CHARS_OPEN || id !== "chars") && (MUSIC_OPEN || id !== "music"));
 const MORE = [["teams", "Teams"], ["board", "Requests"], ["sprites", "Sprites"], ["progress", "Progress"], ["icons", "Icon picker"], ["lost", "Lost and found"], ["evo", "Evolution lines"], ["move", "New moves"], ["ability", "New abilities"], ["balance", "Balance"], ["reorder", "Change dex numbers"]];
 const WIDE_VIEWS = ["board", "progress", "teams", "chars", "battles", "reorder"];
 // What the top screen's dialog box says on each page.
@@ -11567,7 +11592,7 @@ function renderNav() {
   const more = h("details", {}, h("summary", {"aria-pressed": String(inMore)}, inMore ? label(view).toUpperCase() + " ▾" : "MORE ▾"),
     h("div", {class: "menu"}, MORE.filter(([id]) => (id !== "reorder" && id !== "lost" && id !== "sprites") || DEX.web.url).map(([id]) => h("button", {type: "button", onclick: go(id)}, label(id)))));
   document.getElementById("nav").replaceChildren(
-    ...MAIN_TABS.filter(([id]) => (id !== "sprites" && id !== "chars") || DEX.web.url).map(([id, text, c]) => h("button", {type: "button", "data-c": c, "aria-pressed": String(view === id || (id === "chars" && view === "battles")), onclick: id === "lab" ? () => { location.href = "lab/"; } : go(id)}, text)), ...(DEX_EDIT ? [more] : []));
+    ...MAIN_TABS.filter(([id]) => (id !== "sprites" && id !== "chars") || DEX.web.url).map(([id, text, c]) => h("button", {type: "button", "data-c": c, "aria-pressed": String(view === id || (id === "chars" && view === "battles")), onclick: PAGES[id] ? () => { location.href = PAGES[id]; } : go(id)}, text)), ...(DEX_EDIT ? [more] : []));
   document.body.classList.toggle("visitor", !DEX_EDIT); document.body.classList.toggle("noname", !DEX_EDIT && !CHARS_OPEN);
   document.getElementById("tools").style.display = ["species", "move", "ability", "lost"].includes(view) ? "" : "none";
   for (const id of ["type", "stage", "designer", "lacks", "sort"]) document.getElementById(id).style.display = view === "species" ? "" : "none";
@@ -11588,12 +11613,34 @@ function renderNav() {
   drawTop();
 }
 
+// The front page (2026-12-26): the game at the top, then the search and one card for every kind of help. The faces blur when the spoiler warning is on.
+let homeFaq = null;
+function renderHome() {
+  const face = (src, alt) => h("img", {class: "px" + (NOSPOIL.on ? " spoilblur" : ""), src, alt: "", width: 80, height: 80, loading: "lazy"});
+  const card = (to, title, text, pic) => h("a", {class: "homecard", href: to}, pic, h("b", {}, title), h("span", {}, text));
+  let last = 0; try { last = +localStorage.getItem("sigma-guide-last") || 0; } catch (e) {}
+  const faq = h("div", {class: "homefaq"}), slug = q => q.toLowerCase().replace(/ø/g, "o").replace(/æ/g, "ae").replace(/å/g, "a").normalize("NFKD").replace(/[\u0300-\u036f]/g, "").replace(/['\u2019.]/g, "").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+  const drawFaq = F => faq.replaceChildren(h("h2", {}, "Stuck?"), h("ul", {}, (F[0] || {items: []}).items.slice(0, 5).map(x => h("li", {}, h("a", {href: "guide/#faq/" + slug(x.q)}, x.q)))), h("a", {href: "guide/#faq"}, "All questions"));
+  document.getElementById("grid").replaceChildren(h("div", {class: "homebox"},
+    h("div", {class: "homesearch"}, h("button", {type: "button", onclick: () => window.sigmaSearch && window.sigmaSearch()}, "Search a Pokemon, person, town, item or question"), last ? h("a", {class: "homego", href: "guide/#ch" + last}, "\u25b6 CHAPTER " + last) : null),
+    h("div", {class: "homecards"},
+      card("guide/#walkthrough", "WALKTHROUGH", "The whole story, chapter by chapter", face("guide/img/people/pinky-sunniva.png")),
+      card("guide/#trainers", "TRAINERS", "Everybody you battle, and their teams", face("guide/img/people/casper.png")),
+      card("#pokedex", "POKEDEX", "All " + DEX.species.length + " new Pokemon", h("img", {class: "px", src: (DEX.ds_sprites.sabertann || {}).front, alt: "", width: 80, height: 80})),
+      card("guide/#places", "PLACES", "What lives where, and what lies there", face("guide/img/people/kevin-l.png")),
+      card("guide/#items", "ITEMS", "Where to get every item and TM", face("guide/img/people/julenissen.png")),
+      card("guide/#faq", "FAQ", "Quick answers when you are stuck", face("guide/img/people/sten-erik.png")),
+      card("lab/", "CLAUDE'S LAB", "Give Claude your save and see what he says", face("guide/img/people/claude.png"))), faq));
+  document.querySelector('.homecard[href="#pokedex"]').addEventListener("click", ev => { ev.preventDefault(); view = "species"; history.replaceState(null, "", "#pokedex"); render(); window.scrollTo(0, 0); });
+  if (homeFaq) drawFaq(homeFaq); else fetch("guide/data/faq.json").then(r => r.json()).then(F => { homeFaq = F; drawFaq(F); }).catch(() => {});
+}
+
 function render() {
   picUsersMap = null;                // pictures may have come in since (the spoiler warning judges each by the mons using it)
   renderNav();
   const c = counts();
   document.getElementById("summary").textContent = DEX_EDIT ? c.designed + " of " + c.size + " Pokemon designed, " + c.playable + " playable. Tap one to see, change or draw it." : view === "species" ? "The " + c.designed + " Pokemon of the Sigma games. Tap one to open its page." : "";
-  if (view === "soon") return document.getElementById("grid").replaceChildren();
+  if (view === "soon") return renderHome();
   if (view === "reorder" && plan) return renderReorder();
   if (view === "balance") return renderBalance();
   if (view === "chars") return renderCharacters();
