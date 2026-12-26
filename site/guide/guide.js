@@ -16,7 +16,7 @@ const hid = id => nospoil && !shown.has(id);
 const monName = id => id[0] === "~" ? id.slice(1) : hid(id) && nospoil === "2" ? "???" : M[id][0];
 const icon = (id, small) => id[0] === "~" || hid(id) ? h("span", {class: "ic none" + (small ? " s" : "")}, "?") : h("img", {class: "ic" + (small ? " s" : ""), src: art(id, "icon"), alt: "", loading: "lazy", width: small ? 32 : 48, height: small ? 32 : 48});
 const monLink = id => id[0] === "~" ? h("span", {}, id.slice(1)) : h("a", {href: "#mon-" + id}, monName(id));
-const face = (p, cls) => p.pic ? h("img", {class: [cls, nospoil ? "blur" : ""].join(" ").trim() || null, src: "img/people/" + p.k + ".png", alt: "", loading: "lazy", width: 80, height: 80}) : null;
+const face = (p, cls, now) => p.pic ? h("img", {class: [cls, nospoil ? "blur" : ""].join(" ").trim() || null, src: "img/people/" + p.k + ".png", alt: "", loading: now ? null : "lazy", width: 80, height: 80}) : null;
 
 // ---- names in a text become links, each name once
 let names = null;
@@ -75,7 +75,7 @@ async function walkthrough() {
     Object.entries(LEADER).map(([r, t]) => section(t, h("div", {class: "chs"}, C.filter(c => c.region === r).map(card)))));
 }
 function quest(c, q, T, open) {
-  const seen = new Set(), body = () => [q.need ? h("p", {class: "muted"}, rich(q.need, seen)) : null, h("ol", {}, q.how.map(x => h("li", {}, rich(x, seen)))), q.table ? h("div", {class: "scroll"}, h("table", {}, h("tr", {}, q.table[0].map(x => h("th", {}, x))), q.table.slice(1).map(r => h("tr", {}, r.map(x => h("td", {}, rich(x))))))) : null,
+  const seen = new Set(), body = () => [q.need ? h("p", {class: "muted"}, rich(q.need, seen)) : null, h("ol", {}, q.how.map(x => h("li", {}, rich(x, seen)))), q.table?.length ? h("div", {class: "scroll"}, h("table", {}, h("tr", {}, q.table[0].map(x => h("th", {}, x))), q.table.slice(1).map(r => h("tr", {}, r.map(x => h("td", {}, rich(x))))))) : null,
     q.get?.length ? h("p", {class: "get"}, h("b", {}, "YOU GET"), rich(q.get.join(", "))) : null, q.miss ? h("p", {class: "misses"}, rich(q.miss)) : null, (q.b || []).map(i => T[i] && fight(T[i]))];
   const d = h("details", {class: "q" + (done[q.id] ? " on" : ""), id: q.id, open: !!open}, h("summary", {}, tick(q.id, "", q.t), h("b", {}, q.t), h("span", {class: "tags"}, q.miss ? h("span", {class: "tag miss"}, "CAN BE MISSED") : null), h("small", {}, q.p + (q.get?.length ? ": " + q.get.slice(0, 3).map(g => { const m = [...rich(g)].map(x => x.textContent ?? x).join(""); return m; }).join(", ") + (q.get.length > 3 ? " ..." : "") : ""))));
   let made = false; const make = () => { if (made) return; made = true; d.append(h("div", {class: "in"}, q.spoil ? cover("Story spoiler. Tap to read.", body) : body())); }; if (open) make(); else d.addEventListener("toggle", make); return d;
@@ -86,7 +86,7 @@ async function chapter(n, at) {
   const side = c.quests.filter(q => !q.main), story = c.quests.filter(q => q.main), here = [...new Set(c.steps.map(s => s.p))].filter(x => P[x]);
   const list = h("div", {class: "qs"}), pick = m => { list.replaceChildren(...side.filter(q => m === "all" || (m === "todo" ? !done[q.id] : q.miss)).map(q => quest(c, q, T, at === q.id))); if (!list.children.length) list.append(h("p", {class: "muted"}, "Nothing here.")); };
   const filter = h("div", {class: "row", style: "margin-bottom:8px"}, [["all", "ALL"], ["todo", "NOT DONE"], ["miss", "CAN BE MISSED"]].filter(([m]) => m !== "miss" || side.some(q => q.miss)).map(([m, t], k) => h("button", {type: "button", class: "small", "aria-pressed": String(!k), onclick: ev => { [...filter.children].forEach(b => b.setAttribute("aria-pressed", String(b === ev.currentTarget))); pick(m); }}, t))); pick("all");
-  page({title: c.title, small: "CHAPTER " + c.n, say: c.intro, who: boss && face(boss), crumbs: back("walkthrough", "ALL CHAPTERS")},
+  page({title: c.title, small: "CHAPTER " + c.n, say: c.intro, who: boss && face(boss, null, true), crumbs: back("walkthrough", "ALL CHAPTERS")},
     section("THE STORY", h("ol", {class: "steps"}, c.steps.map((s, k) => { const id = key(c, "s" + (k + 1)), seen = new Set(P[s.p] ? ["place-" + P[s.p].id] : []), body = () => [h("p", {}, rich(s.x, seen)), s.tip ? h("p", {class: "tip"}, rich(s.tip, seen)) : null, (s.b || []).map(i => T[i] && fight(T[i]))];
       return h("li", {id: "s" + (k + 1), class: done[id] ? "on" : null}, tick(id, String(k + 1), s.t), h("div", {}, h("h3", {}, s.t, P[s.p] ? h("a", {href: "#place-" + P[s.p].id}, s.p) : null), s.spoil ? cover("Story spoiler. Tap to read.", body) : body())); }))),
     story.length ? section("THE STORY IN DETAIL", h("div", {class: "qs"}, story.map(q => quest(c, q, T, at === q.id)))) : null, side.length ? section("ON THE SIDE", filter, list) : null,
@@ -111,10 +111,10 @@ async function trainers() {
 async function person(k) {
   const [people, all, C] = await Promise.all([get("people"), get("trainers"), get("chapters").catch(() => [])]), p = people.find(x => x.k === k); if (!p) return trainers();
   const T = Object.fromEntries(all.map(t => [t.i, t])), order = p.b.map(i => T[i]).filter(Boolean).sort((a, b) => top(a) - top(b));
-  page({title: p.n, small: GROUP[p.g], say: p.x + ". " + PLURAL(order.length, "battle") + ".", who: face(p) || (order[0] ? icon(order.at(-1).t[0][0]) : null), colour: "pink", crumbs: back("trainers", "ALL TRAINERS")}, h("h3", {}, "BATTLES, WEAKEST FIRST"), order.map((t, i) => fight(t, order.length === 1, true)));
+  page({title: p.n, small: GROUP[p.g], say: p.x + ". " + PLURAL(order.length, "battle") + ".", who: face(p, null, true) || (order[0] ? icon(order.at(-1).t[0][0]) : null), colour: "pink", crumbs: back("trainers", "ALL TRAINERS")}, h("h3", {}, "BATTLES, WEAKEST FIRST"), order.map((t, i) => fight(t, order.length === 1, true)));
 }
 async function one(i) { const all = await get("trainers"), t = all.find(x => x.i === i); if (!t) return trainers(); const w = (await get("people")).find(p => p.k === t.w);
-  page({title: (t.c + " " + t.n).trim(), say: t.p.map(p => p[1]).filter((x, k, a) => a.indexOf(x) === k).join(", ") || "A battle in Glory", who: w && face(w) || icon(t.t[0][0]), colour: "pink", crumbs: back("trainers", "ALL TRAINERS")}, fight(t, true), t.p[0] ? h("div", {class: "row", style: "margin-top:14px"}, [...new Set(t.p.map(p => p[0]))].map(x => h("a", {class: "btn", href: "#place-" + x}, "OPEN THE PLACE"))) : null); }
+  page({title: (t.c + " " + t.n).trim(), say: t.p.map(p => p[1]).filter((x, k, a) => a.indexOf(x) === k).join(", ") || "A battle in Glory", who: w && face(w, null, true) || icon(t.t[0][0]), colour: "pink", crumbs: back("trainers", "ALL TRAINERS")}, fight(t, true), t.p[0] ? h("div", {class: "row", style: "margin-top:14px"}, [...new Set(t.p.map(p => p[0]))].map(x => h("a", {class: "btn", href: "#place-" + x}, "OPEN THE PLACE"))) : null); }
 const REGION = {east: "EAST SIGMANIA", west: "WEST SIGMANIA", islands: "THE ISLANDS"};
 async function places() {
   const pl = await get("places");
@@ -180,7 +180,7 @@ async function ability(k) {
 async function faq(at) {
   const F = await get("faq"), link = to => /^q-/.test(to) ? null : /^ch\d/.test(to) ? to : to === "play" ? "../play/" : to.startsWith("place:") ? names.m.get(to.slice(6)) : null, C = await get("chapters").catch(() => []);
   const dest = to => { if (!to) return null; const c = /^q-/.test(to) && C.find(x => x.quests.some(q => q.id === to)), u = c ? "ch" + c.n + "/" + to : link(to); return u ? h("p", {}, h("a", {class: "btn", href: u.startsWith("..") ? u : "#" + u}, to === "play" ? "OPEN GET GLORY" : "SHOW ME HOW")) : null; };
-  page({title: "Questions", say: "Stuck? Look here first. Then try SEARCH at the top.", who: h("img", {src: "img/people/sten-erik.png", alt: "", class: nospoil ? "blur" : null}), colour: "sky"}, F.map(s => section(s.sec.toUpperCase(), s.items.map(x => { const id = slug(x.q), d = fold(x.q, "", () => h("div", {class: "qa in"}, h("p", {}, rich(x.a)), x.list ? h("ul", {}, x.list.map(l => h("li", {}, rich(l)))) : null, x.table ? h("div", {class: "scroll"}, h("table", {}, h("tr", {}, x.table[0].map(c => h("th", {}, c))), x.table.slice(1).map(r => h("tr", {}, r.map(c => h("td", {}, rich(c))))))) : null, dest(x.to)), id === at); d.id = id; return d; }))));
+  page({title: "Questions", say: "Stuck? Look here first. Then try SEARCH at the top.", who: h("img", {src: "img/people/sten-erik.png", alt: "", class: nospoil ? "blur" : null}), colour: "sky"}, F.map(s => section(s.sec.toUpperCase(), s.items.map(x => { const id = slug(x.q), d = fold(x.q, "", () => h("div", {class: "qa in"}, h("p", {}, rich(x.a)), x.list?.length ? h("ul", {}, x.list.map(l => h("li", {}, rich(l)))) : null, x.table?.length ? h("div", {class: "scroll"}, h("table", {}, h("tr", {}, x.table[0].map(c => h("th", {}, c))), x.table.slice(1).map(r => h("tr", {}, r.map(c => h("td", {}, rich(c))))))) : null, dest(x.to)), id === at); d.id = id; return d; }))));
   if (at) document.getElementById(at)?.scrollIntoView({block: "center"});
 }
 

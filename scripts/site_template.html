@@ -11067,7 +11067,7 @@ const CHARS_OPEN = (() => {
 // The launch (Arvind 25.12.2026: "ja du kan legge den ut 10 min før men ha en countdown til 15:00"): 15:00 in Norway. Until then the front page and
 // site/play/ count down; at zero both open by themselves.
 const LAUNCH_AT = Date.UTC(2026, 11, 25, 14, 0, 0), launched = () => Date.now() >= LAUNCH_AT;
-const FIRST_VIEW = DEX_EDIT ? "species" : CHARS_OPEN ? "chars" : MUSIC_OPEN ? "music" : "soon";
+const FIRST_VIEW = "soon";         // everybody starts on the front page, the group too (2026-12-26)
 let view = FIRST_VIEW;
 // CHARACTERS is a main tab next to TEAMS and REQUESTS (2026-11-27, Arvind: "istedfor at character er inne på more -> characters så
 // burde det være vedsiden teams request og den main menu baren")
