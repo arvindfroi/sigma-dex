@@ -11230,7 +11230,7 @@ function renderNav() {
   drawWelcome();
   const count = kind => DEX.custom[kind].length + undescribed(kind).length;
   const label = id => id === "lost" ? "Lost and found" + (lostCount !== null ? " (" + lostCount + ")" : "") : id === "move" ? "New moves (" + count("move") + ")" : id === "ability" ? "New abilities (" + count("ability") + ")" : MORE.find(m => m[0] === id)[1];
-  const go = id => () => { view = id; charOpen = ""; npcOpen = ""; if (/^#(char|npc)=|^#battles$/.test(location.hash)) history.replaceState(null, "", location.pathname + location.search); if (id === "reorder") openReorder(); else plan = null; render(); window.scrollTo(0, 0); };
+  const go = id => () => { view = id; charOpen = ""; npcOpen = ""; if (/^#(char|npc)=|^#(battles|pokedex)$/.test(location.hash)) history.replaceState(null, "", location.pathname + location.search); if (id === "reorder") openReorder(); else plan = null; render(); window.scrollTo(0, 0); };
   const inMore = MORE.some(m => m[0] === view);
   const more = h("details", {}, h("summary", {"aria-pressed": String(inMore)}, inMore ? label(view).toUpperCase() + " ▾" : "MORE ▾"),
     h("div", {class: "menu"}, MORE.filter(([id]) => (id !== "reorder" && id !== "lost" && id !== "sprites") || DEX.web.url).map(([id]) => h("button", {type: "button", onclick: go(id)}, label(id)))));
@@ -12167,6 +12167,7 @@ document.getElementById("dialog").addEventListener("click", ev => { if (ev.targe
 document.getElementById("dialog").addEventListener("cancel", () => { shown = null; if (location.hash) history.replaceState(null, "", location.pathname + location.search); });
 document.addEventListener("click", ev => { for (const d of document.querySelectorAll("nav details[open]")) if (!d.contains(ev.target)) d.open = false; });
 if (DEX_EDIT && takeSharedTeam()) view = "teams";
+if (DEX_OPEN && location.hash === "#pokedex") view = "species";      // the POKEDEX tab on site/play/
 if (DEX_EDIT && location.hash === "#swipe" && DEX.web.url) view = "swipe";
 const charFromHash = () => { const m = location.hash.match(/^#char=([a-z0-9-]+)$/); return m && (DEX.characters || []).some(c => c.id === m[1]) ? m[1] : ""; };
 if (CHARS_OPEN && charFromHash() && (CLAIMS_OPEN || CHARS_PREVIEW)) { view = "chars"; charOpen = charFromHash(); }
