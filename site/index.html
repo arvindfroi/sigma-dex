@@ -201,6 +201,10 @@ img[src$="ds-icon.png"] { aspect-ratio: 1 / 1; object-fit: cover !important; obj
 .viewbtns button { border: 0; padding: 0 4px; background: none; border-style: solid; border-width: 15px; border-image: var(--box) 5 fill / 15px stretch; min-height: 0; }
 .viewbtns button[aria-pressed=true] { border-image: var(--box-sel) 5 fill / 15px stretch; }
 .viewbtns button:active { transform: none; }
+.stage .shinytoggle { position: absolute; top: 0; right: 0; z-index: 1; padding: 0 4px; background: none; border: 15px solid; border-image: var(--box) 5 fill / 15px stretch; min-height: 0; }
+.stage .shinytoggle[aria-pressed=true] { border-image: var(--box-sel) 5 fill / 15px stretch; }
+.stage .shinytoggle:active { transform: none; }
+.stage .shinytoggle:disabled { opacity: .55; }
 .dlg { position: relative; border-style: solid; border-width: 15px; border-image: var(--box) 5 fill / 15px stretch; padding: 0 22px 2px 6px; font-family: var(--display); font-size: 17px; line-height: 1.85; min-height: 96px; white-space: pre-line; color: var(--ink); }
 .dlg::after { content: "▼"; position: absolute; right: 0; bottom: -4px; color: var(--cursor); font-size: 13px; }
 .dlg b { font-weight: 400; color: var(--pri); }
@@ -1946,7 +1950,7 @@ const DETAIL_TABS = [["info", "INFO", "pink"], ["skills", "SKILLS", "purple"], [
 // The tabs a form has (Emil 26 Nov 2026: forms lacked SKILLS and could not get a shiny or a cry). Its moves are its base's.
 const VISITOR_TABS = ["info", "skills", "moves", "more"];      // without ?dex: the tabs to read, none to draw or change
 const FORM_TABS = ["info", "skills", "pictures", "sprite", "shiny", "cry"];
-const VIEW_LABELS = {front: "FRONT", shiny: "SHINY", back: "BACK", icon: "ICON", follower: "WALK", art: "ART"};
+const VIEW_LABELS = {front: "FRONT", back: "BACK", icon: "ICON", follower: "WALK", art: "ART"};
 const dexEntry = d => (filled(d.category) ? "The " + d.category + " Pokemon\n" : "") + (filled(d.description) ? d.description.trim() : "No Pokedex entry yet.");
 const STAT_HELP = {hp: "How much damage it can take.", attack: "How hard its physical moves hit.", defense: "How well it takes physical hits.",
   sp_attack: "How hard its special moves hit.", sp_defense: "How well it takes special hits.", speed: "Who moves first in a turn."};
@@ -1960,22 +1964,27 @@ function bstNote(total) {
   return "above every legendary";
 }
 let shown = null;     // {s, top} of the Pokemon page that is open; pasted pictures go to it
+let shinyOn = false;  // the SHINY switch by the picture; it stays for the visit (never saved on the device)
 
 function monTop(s) {
   const d = s.data, ds = DEX.ds_sprites[s.id] || {}, art = s.id ? imagesOf(s.id)[0] : null;
-  const views = [["front", ds.front], ["shiny", ds.front && s.id && DEX.shinies[s.id] ? "shiny" : null], ["back", ds.back], ["icon", ds.icon], ["follower", ds.follower], ["art", DEX_EDIT && art && art.src]].filter(([, src]) => src);
+  const views = [["front", ds.front], ["back", ds.back], ["icon", ds.icon], ["follower", ds.follower], ["art", DEX_EDIT && art && art.src]].filter(([, src]) => src);
   let view = views.length ? views[0][0] : null, rest = () => dexEntry(d);
   const name = h("h3", {}, String(d.name || "New Pokemon").toUpperCase());
   const types = h("div", {class: "types"}, (d.types || []).map(typeChip));
   const stage = h("div", {class: "stage"}), buttons = h("div", {class: "viewbtns", role: "group", "aria-label": "Which picture"});
   const box = h("div", {class: "dlg", role: "status"});
+  const hasShiny = !!(s.id && DEX.shinies[s.id] && (ds.front || ds.back || ds.follower));
   function drawStage() {
     const src = (views.find(([v]) => v === view) || [])[1];
-    const shinyImg = view === "shiny" ? h("img", {class: "px", alt: "shiny " + d.name}) : null;
-    if (shinyImg && hiddenPic(ds.front)) shinyImg.src = HIDDEN_PIC;
-    else if (shinyImg) shinyPicture(s.id, "front").then(url => { if (url) shinyImg.src = url; });
-    stage.replaceChildren(!src ? h("div", {class: "noart"}, "NO PICTURE YET") : shinyImg ? shinyImg : view === "follower" ? walker(src, 5)
-      : h("img", {class: view === "art" ? null : "px" + (view === "icon" ? " icon" : ""), src, alt: VIEW_LABELS[view].toLowerCase() + " of " + d.name}));
+    const canShine = hasShiny && ["front", "back", "follower"].includes(view), on = canShine && shinyOn;
+    // The shiny is worked out from the DS sprite, never from a hidden one: then the normal address goes on and stays hidden.
+    const pic = on && !hiddenPic(src) ? SHINY_READY.get(shinyKey(s.id, view)) || shinyPicture(s.id, view).then(url => url || src) : src;
+    const toggle = !hasShiny ? null : h("button", {type: "button", class: "shinytoggle", "aria-pressed": String(on), disabled: !canShine,
+      title: canShine ? "Shiny colours" : "This picture has no shiny", onclick: () => { shinyOn = !shinyOn; drawStage(); stage.querySelector(".shinytoggle").focus(); }}, canShine ? "✦ SHINY" : "✦ NO SHINY");
+    const img = !src || view === "follower" ? null : h("img", {class: view === "art" ? null : "px" + (view === "icon" ? " icon" : ""), src: typeof pic === "string" ? pic : null, alt: (on ? "shiny " : "") + VIEW_LABELS[view].toLowerCase() + " of " + d.name});
+    if (img && typeof pic !== "string") { img.style.visibility = "hidden"; pic.then(url => { img.src = url; img.style.visibility = ""; }); }   // no flash of the alt text
+    stage.replaceChildren(...[!src ? h("div", {class: "noart"}, "NO PICTURE YET") : img || walker(pic, 5), toggle].filter(Boolean));
     buttons.replaceChildren(...(views.length > 1 ? views.map(([v]) => h("button", {type: "button", "aria-pressed": String(v === view), onclick: () => { view = v; drawStage(); }}, VIEW_LABELS[v])) : []));
   }
   const top = {
@@ -3371,7 +3380,7 @@ function walker(src, scale) {
   const canvas = h("canvas", {width: 32, height: 32, class: "px walker", style: "width:" + 32 * scale + "px;height:" + 32 * scale + "px"});
   const ctx = canvas.getContext("2d"), order = [1, 1, 1, 1, 2, 2, 0, 0, 3, 3];            // column: up 0, down 1, left 2, right 3
   let im = null;
-  loadPicture(src).then(x => { im = x; }).catch(() => {});
+  Promise.resolve(src).then(loadPicture).then(x => { im = x; }).catch(() => {});   // src: an address, or a promise of one (a shiny being coloured)
   walkers.add({canvas, draw() {
     if (!im) return;
     const col = order[Math.floor(walkTick / 4) % order.length], row = walkTick % 2;
@@ -4008,7 +4017,8 @@ function suggestShiny(groups, ctx, seed) {
   adj[main.key] = main.tint ? {tint: true, hue: 240, sat: 0.7, light: 0.05} : {hue: 120, sat: 0, light: 0};
   return {adj, why: ["The " + main.name + " turns " + hueName(toHsl(rgbOf(shiftColour(main.main, adj[main.key]))))]};
 }
-// A saved shiny, as a picture (the dex page's SHINY view and the teams). Colours the sprite got after the shiny was
+// A saved shiny, as a picture (the dex page's SHINY switch and the teams). The walking sheet's own colours go on top of the
+// front and back's, as in the game. Colours the sprite got after the shiny was
 // saved follow the closest saved colour.
 const SHINY_PICS = new Map(), SHINY_READY = new Map();        // READY: the finished ones, so a redraw shows them at once
 const shinyKey = (sid, view) => { const src = (DEX.ds_sprites[sid] || {})[view], saved = DEX.shinies[sid]; return sid + "/" + view + "/" + src + "/" + ((saved && saved.at) || ""); };
@@ -4017,8 +4027,8 @@ function shinyPicture(sid, view) {
   if (!saved || !src) return Promise.resolve(null);
   const key = shinyKey(sid, view);
   if (!SHINY_PICS.has(key)) SHINY_PICS.set(key, picturePixels(src).then(p => {
-    const known = view === "follower" ? (saved.follower || {}) : (saved.map || {}), map = {};
-    const pairs = Object.entries(Object.assign({}, saved.map || {}, known));
+    const known = Object.assign({}, saved.map || {}, view === "follower" ? saved.follower || {} : {}), map = {};
+    const pairs = Object.entries(known);
     for (const c of countColours(p)) {
       if (known[c.hex]) { map[c.hex] = known[c.hex]; continue; }
       let best = null, gap = 1e9;
