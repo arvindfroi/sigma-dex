@@ -129,6 +129,7 @@ export function readSave(input, data) {
     name: text(d, NAME, 8), girl: g[GENDER] === 1, money: d.getUint32(MONEY, true), minutes: Math.min(d.getUint16(PLAY_TIME, true), 9999) * 60 + Math.min(g[PLAY_TIME + 2], 59),
     place: data.places[data.maps[d.getInt32(PLACE, true)]] || null, badges, starter, seen, caught, party, boxed, hall: readHall(bytes, data), counters: readCounters(g),
     road: data.road.filter(i => flag(1360 + i)).length, flag, variable, older, lost,
+    spot: [d.getInt32(PLACE, true), d.getInt32(PLACE + 8, true), d.getInt32(PLACE + 12, true)], flags: g.slice(FLAGS, FLAGS + 0x1a0),      // where the player stands, and every flag: for the walkthrough's map (guide/companion.js), on the player's own device only
     seal: [trainer.tid, trainer.sid, text(d, NAME, 8)].join(':'),      // which journey this is; only ever used to work out a hidden id (lab.js), never shown or sent
   };
 }
