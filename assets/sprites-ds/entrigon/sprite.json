@@ -3,8 +3,8 @@
     "front.png": "[ds-front] sprite #390",
     "back.png": "[ds-back] sprite #390",
     "follower.png": "[ds-follower] sprite #390",
-    "back2.png": "[ds-back2] sprite #884",
     "front2.png": "[ds-front2] sprite #884",
-    "icon.png": "[ds-icon] sprite #1354"
+    "icon.png": "[ds-icon] sprite #1354",
+    "back2.png": "[ds-back2] sprite #1576"
   }
 }

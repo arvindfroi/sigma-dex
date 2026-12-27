@@ -3990,13 +3990,6 @@
     "editor": null
   },
   {
-    "id": 1465,
-    "species": "oraclaw",
-    "file": "assets/concept-art/oraclaw/1465.png",
-    "caption": "[ds-back] sprite #240",
-    "editor": null
-  },
-  {
     "id": 1472,
     "species": "shadeem",
     "file": "assets/concept-art/shadeem/1472.png",
@@ -4232,13 +4225,6 @@
     "species": "cindreon",
     "file": "assets/concept-art/cindreon/1559.png",
     "caption": "[ds-follower] sprite #259",
-    "editor": "Casper"
-  },
-  {
-    "id": 1561,
-    "species": "custodix",
-    "file": "assets/concept-art/custodix/1561.png",
-    "caption": "[ds-back] sprite #260",
     "editor": "Casper"
   },
   {
@@ -4491,13 +4477,6 @@
     "species": "blazterra",
     "file": "assets/concept-art/blazterra/1697.png",
     "caption": "[ds-front] sprite #290",
-    "editor": "Arvind"
-  },
-  {
-    "id": 1698,
-    "species": "blazterra",
-    "file": "assets/concept-art/blazterra/1698.png",
-    "caption": "[ds-back] sprite #290",
     "editor": "Arvind"
   },
   {
@@ -4981,13 +4960,6 @@
     "species": "everdark",
     "file": "assets/concept-art/everdark/1989.png",
     "caption": "[ds-follower] sprite #359",
-    "editor": "Ivar"
-  },
-  {
-    "id": 1991,
-    "species": "subwaysurfer",
-    "file": "assets/concept-art/subwaysurfer/1991.png",
-    "caption": "[ds-back] sprite #360",
     "editor": "Ivar"
   },
   {
@@ -5796,13 +5768,6 @@
     "editor": "Arvind"
   },
   {
-    "id": 2343,
-    "species": "smeatherace",
-    "file": "assets/concept-art/smeatherace/2343.png",
-    "caption": "[ds-back] sprite #447",
-    "editor": "Arvind"
-  },
-  {
     "id": 2345,
     "species": "smeatherace",
     "file": "assets/concept-art/smeatherace/2345.png",
@@ -5842,13 +5807,6 @@
     "species": "sandrema",
     "file": "assets/concept-art/sandrema/2358.png",
     "caption": "[ds-front] sprite #451",
-    "editor": "Arvind"
-  },
-  {
-    "id": 2359,
-    "species": "sandrema",
-    "file": "assets/concept-art/sandrema/2359.png",
-    "caption": "[ds-back] sprite #451",
     "editor": "Arvind"
   },
   {
@@ -7217,13 +7175,6 @@
     "editor": "Arvind"
   },
   {
-    "id": 2897,
-    "species": "blazterra",
-    "file": "assets/concept-art/blazterra/2897.png",
-    "caption": "[ds-back2] sprite #565",
-    "editor": "Arvind"
-  },
-  {
     "id": 2902,
     "species": "erobi",
     "file": "assets/concept-art/erobi/2902.png",
@@ -7389,13 +7340,6 @@
     "species": "cowfin",
     "file": "assets/concept-art/cowfin/3037.png",
     "caption": "[ds-back2] sprite #591",
-    "editor": "Arvind"
-  },
-  {
-    "id": 3042,
-    "species": "brawleo",
-    "file": "assets/concept-art/brawleo/3042.png",
-    "caption": "[ds-back2] sprite #613",
     "editor": "Arvind"
   },
   {
@@ -8260,13 +8204,6 @@
     "editor": "Arvind"
   },
   {
-    "id": 3826,
-    "species": "oraclaw",
-    "file": "assets/concept-art/oraclaw/3826.png",
-    "caption": "[ds-back2] sprite #735",
-    "editor": "Arvind"
-  },
-  {
     "id": 3831,
     "species": "alminimonk",
     "file": "assets/concept-art/alminimonk/3831.png",
@@ -8596,13 +8533,6 @@
     "editor": "Arvind"
   },
   {
-    "id": 4126,
-    "species": "smeatherace",
-    "file": "assets/concept-art/smeatherace/4126.png",
-    "caption": "[ds-back2] sprite #790",
-    "editor": "Arvind"
-  },
-  {
     "id": 4132,
     "species": "sigmanian-sudowoodo",
     "file": "assets/concept-art/sigmanian-sudowoodo/4132.png",
@@ -8705,13 +8635,6 @@
     "species": "shadeem",
     "file": "assets/concept-art/shadeem/4227.png",
     "caption": "[ds-back2] sprite #807",
-    "editor": "Arvind"
-  },
-  {
-    "id": 4239,
-    "species": "subwaysurfer",
-    "file": "assets/concept-art/subwaysurfer/4239.png",
-    "caption": "[ds-back2] sprite #809",
     "editor": "Arvind"
   },
   {
@@ -9023,20 +8946,6 @@
     "editor": "Arvind"
   },
   {
-    "id": 4556,
-    "species": "custodix",
-    "file": "assets/concept-art/custodix/4556.png",
-    "caption": "[ds-back2] sprite #883",
-    "editor": "Arvind"
-  },
-  {
-    "id": 4561,
-    "species": "entrigon",
-    "file": "assets/concept-art/entrigon/4561.png",
-    "caption": "[ds-back2] sprite #884",
-    "editor": "Arvind"
-  },
-  {
     "id": 4567,
     "species": "fleinar",
     "file": "assets/concept-art/fleinar/4567.png",
@@ -9205,13 +9114,6 @@
     "editor": "Arvind"
   },
   {
-    "id": 4716,
-    "species": "viridub",
-    "file": "assets/concept-art/viridub/4716.png",
-    "caption": "[ds-back2] sprite #895",
-    "editor": "Arvind"
-  },
-  {
     "id": 4735,
     "species": "moosus",
     "file": "assets/concept-art/moosus/4735.png",
@@ -9300,13 +9202,6 @@
     "species": "meowthwo",
     "file": "assets/concept-art/meowthwo/4819.png",
     "caption": "[ds-front2] sprite #917",
-    "editor": "Arvind"
-  },
-  {
-    "id": 4825,
-    "species": "sandrema",
-    "file": "assets/concept-art/sandrema/4825.png",
-    "caption": "[ds-back2] sprite #916",
     "editor": "Arvind"
   },
   {
@@ -9527,13 +9422,6 @@
     "editor": "Emil"
   },
   {
-    "id": 4946,
-    "species": "tenebravis",
-    "file": "assets/concept-art/tenebravis/4946.png",
-    "caption": "[ds-back] sprite #953",
-    "editor": "Emil"
-  },
-  {
     "id": 4947,
     "species": "tenebravis",
     "file": "assets/concept-art/tenebravis/4947.png",
@@ -9552,13 +9440,6 @@
     "species": "tenebravis",
     "file": "assets/concept-art/tenebravis/4949.png",
     "caption": "[ds-front2] sprite #953",
-    "editor": "Emil"
-  },
-  {
-    "id": 4950,
-    "species": "tenebravis",
-    "file": "assets/concept-art/tenebravis/4950.png",
-    "caption": "[ds-back2] sprite #953",
     "editor": "Emil"
   },
   {
@@ -14312,6 +14193,125 @@
     "species": "obsidog-utvikling",
     "file": "assets/concept-art/obsidog-utvikling/8642.png",
     "caption": "[ds-back2] sprite #1565",
+    "editor": "Arvind (Claude)"
+  },
+  {
+    "id": 8644,
+    "species": "blazterra",
+    "file": "assets/concept-art/blazterra/8644.png",
+    "caption": "[ds-back] sprite #1568",
+    "editor": "Arvind (Claude)"
+  },
+  {
+    "id": 8648,
+    "species": "blazterra",
+    "file": "assets/concept-art/blazterra/8648.png",
+    "caption": "[ds-back2] sprite #1568",
+    "editor": "Arvind (Claude)"
+  },
+  {
+    "id": 8650,
+    "species": "subwaysurfer",
+    "file": "assets/concept-art/subwaysurfer/8650.png",
+    "caption": "[ds-back] sprite #1569",
+    "editor": "Arvind (Claude)"
+  },
+  {
+    "id": 8654,
+    "species": "subwaysurfer",
+    "file": "assets/concept-art/subwaysurfer/8654.png",
+    "caption": "[ds-back2] sprite #1569",
+    "editor": "Arvind (Claude)"
+  },
+  {
+    "id": 8656,
+    "species": "custodix",
+    "file": "assets/concept-art/custodix/8656.png",
+    "caption": "[ds-back] sprite #1570",
+    "editor": "Arvind (Claude)"
+  },
+  {
+    "id": 8660,
+    "species": "custodix",
+    "file": "assets/concept-art/custodix/8660.png",
+    "caption": "[ds-back2] sprite #1570",
+    "editor": "Arvind (Claude)"
+  },
+  {
+    "id": 8662,
+    "species": "oraclaw",
+    "file": "assets/concept-art/oraclaw/8662.png",
+    "caption": "[ds-back] sprite #1571",
+    "editor": "Arvind (Claude)"
+  },
+  {
+    "id": 8666,
+    "species": "oraclaw",
+    "file": "assets/concept-art/oraclaw/8666.png",
+    "caption": "[ds-back2] sprite #1571",
+    "editor": "Arvind (Claude)"
+  },
+  {
+    "id": 8668,
+    "species": "tenebravis",
+    "file": "assets/concept-art/tenebravis/8668.png",
+    "caption": "[ds-back] sprite #1572",
+    "editor": "Arvind (Claude)"
+  },
+  {
+    "id": 8672,
+    "species": "tenebravis",
+    "file": "assets/concept-art/tenebravis/8672.png",
+    "caption": "[ds-back2] sprite #1572",
+    "editor": "Arvind (Claude)"
+  },
+  {
+    "id": 8674,
+    "species": "sandrema",
+    "file": "assets/concept-art/sandrema/8674.png",
+    "caption": "[ds-back] sprite #1573",
+    "editor": "Arvind (Claude)"
+  },
+  {
+    "id": 8678,
+    "species": "sandrema",
+    "file": "assets/concept-art/sandrema/8678.png",
+    "caption": "[ds-back2] sprite #1573",
+    "editor": "Arvind (Claude)"
+  },
+  {
+    "id": 8680,
+    "species": "smeatherace",
+    "file": "assets/concept-art/smeatherace/8680.png",
+    "caption": "[ds-back] sprite #1574",
+    "editor": "Arvind (Claude)"
+  },
+  {
+    "id": 8684,
+    "species": "smeatherace",
+    "file": "assets/concept-art/smeatherace/8684.png",
+    "caption": "[ds-back2] sprite #1574",
+    "editor": "Arvind (Claude)"
+  },
+  {
+    "id": 8690,
+    "species": "brawleo",
+    "file": "assets/concept-art/brawleo/8690.png",
+    "caption": "[ds-back2] sprite #1575",
+    "editor": "Arvind (Claude)"
+  },
+  {
+    "id": 8696,
+    "species": "entrigon",
+    "file": "assets/concept-art/entrigon/8696.png",
+    "caption": "[ds-back2] sprite #1576",
+    "editor": "Arvind (Claude)"
+  },
+  {
+    "id": 8702,
+    "species": "viridub",
+    "file": "assets/concept-art/viridub/8702.png",
+    "caption": "[ds-back2] sprite #1577",
     "editor": "Arvind (Claude)"
   }
 ]
