@@ -1378,12 +1378,14 @@ technical tool. It is written by hand (no build step), apart from the files belo
 | `site/lab/save.js` | reads the save in the browser; the file is never sent anywhere |
 | `site/lab/facts.js` | the findings, the diagnosis, the medals' rules, "since last time" |
 | `site/lab/world.js`, `medals.js`, `lab.js`, `lab.css` | the room, the medals' pictures, the page |
+| `site/lab/journey.js` | the journey: everybody's saves against hours of play, with a time line to drag |
 | `site/lab/data.json`, `shiny.json` | made by `scripts/lab/build_data.py GLORY.nds`: run it again for a new version of the game |
 | `site/lab/img/room.png`, `tube.png` | drawn by `scripts/lab/draw_room.py`: our own pixels, not the game's laboratory |
 | `site/lab/example.json` | an invented journey, `scripts/lab/make_example.mjs`; shows only Pokemon that are public before the game is played |
 | `scripts/lab/medals.yaml` | the 71 medals: texts, points, what they need. Texts are Claude's drafts |
 | `supabase/migrations/2026-12-25_claude_lab.sql` | the boards: one closed table, three functions (applied 25 December) |
 | `supabase/migrations/2026-12-27_lab_side_by_side.sql` | everybody's numbers for the diagnosis (applied 27 December) |
+| `supabase/migrations/2026-12-27_lab_journey.sql` | one point per save for the journey (applied 27 December) |
 
 - **Checked against the game itself** (Glory of 25 December, in the emulator): name, money, time, Pokedex number, badges, nature, level, place and date of the meeting, Shiny, 58
   Pokemon in the boxes, steps (+12 after 12 steps) and wild battles (+1 after one). 1576 older test saves read; empty, damaged and ordinary HeartGold files are refused.
@@ -1396,7 +1398,10 @@ technical tool. It is written by hand (no build step), apart from the files belo
 - **Friendship and the sum of EVs say nothing in Glory:** a Pokemon is caught at 70 and stands at 255 after a few battles, and the EVs fill up by themselves. The first diagnosis used
   both, so all four players became The Soft Heart.
 - **One row = one journey, not one name.** The row's id is made from the save's hidden Trainer number: a newer save, another device or a new name change the same row. A new game is a new row.
+- **The journey** (Arvind's idea): every save that is given becomes a point at its own hour of play (`lab_journey`: badges, caught, steps, Trainer battles, money, medal points), and the page
+  fills in the rest with a straight line, dashed before the first save. An older save fills in the past and leaves the player's row as it is. At most 60 points a journey; the first and the
+  last are kept. A point has no place and no date, and "Take me down" removes the whole journey.
 - **Public names only:** the page only knows public Pokemon and people; what the player has not met is a shadow. `build_data.py` stops on names that are not public.
-- **On the boards** goes, after the button is pressed: the name from the website's NAME field (or none), numbers, medals, team and caught species. Never nicknames, places or dates.
+- **On the boards** goes, after the button is pressed: the name from the website's NAME field (or none), numbers and the hour of play they are from, medals, team and caught species. Never nicknames, places or dates.
 
 Tests: `scripts/lab/make_test_save.py DIR`, then `node scripts/lab/test.mjs DIR`. To see the boards with invented people: `scripts/lab/test_everybody.js` in the console.

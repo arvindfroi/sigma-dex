@@ -2,6 +2,7 @@
 import {readSave, STAT_NAMES} from './save.js';
 import {analyse, called, fmt, hoursText, luck, natureOf, remark, since, sortOut, TYPE_NAMES} from './facts.js';
 import {world, picture, DOORS} from './world.js';
+import {journey} from './journey.js';
 import {medal, tier} from './medals.js';
 
 // The boards: three functions in the website's database (supabase/migrations/2026-12-25_claude_lab.sql). Both values are public by design (data/config.yaml).
@@ -204,7 +205,7 @@ async function loadEverybody(update) {
   const species = (x, n, max, text) => { const k = slotOf(x), ok = k && knows(k); return bar(k ? icon(k) : h('i'), ok ? data.mons[k][1] : '???', n, max, {dark: !ok, text}); };
 
   // the button that puts you up there
-  const note = h('p', {role: 'status', class: 'small'}, 'Goes up: your name, or none, your numbers, medals, team and what you have caught. Stays with you: nicknames, places, dates and the save itself.');
+  const note = h('p', {role: 'status', class: 'small'}, 'Goes up: your name, or none, your numbers and the hour of play they are from, medals, team and what you have caught. Stays with you: nicknames, places, dates and the save itself.');
   if (save && !example) {
     const name = h('input', {id: 'who', maxlength: 20, placeholder: 'No name, just a number', autocomplete: 'nickname', value: joined && joined.id === id ? joined.who || '' : firstName(profile())}), press = async (ev, f) => { ev.target.disabled = true; try { await f(); room.burst(320, 100, 40); await loadEverybody(); } catch { ev.target.disabled = false; note.textContent = 'It did not get through. Try again in a moment.'; } };
     kids.push(h('div', {class: 'join panel'}, h('div', {}, h('h3', {}, on ? 'You are on the boards' : 'Put yourself on the boards'), note), h('label', {}, 'Name', name), h('button', {class: on ? '' : 'big', onclick: ev => press(ev, () => share(firstName(name.value)))}, on ? 'CHANGE NAME' : 'COUNT ME IN'), on ? h('button', {class: 'quiet', onclick: ev => press(ev, async () => { await call('lab_remove', {gone: id}); store.set('sigma-lab-share', null); })}, 'Take me down') : null));
@@ -218,6 +219,7 @@ async function loadEverybody(update) {
     const strip = h('div', {class: 'road', tabindex: '0', role: 'group', 'aria-label': 'The road through the sixteen Gyms'}, at.map((a, i) => { const own = a.findIndex(x => x.me); if (own > 0) a.unshift(a.splice(own, 1)[0]);
       return h('div', {class: 'stop' + (a.some(x => x.me) ? ' here' : '')}, h('div', {class: 'crowd'}, a.length > 5 ? h('b', {}, `+${a.length - 5}`) : null, a.slice(0, 5).reverse().map(x => h('div', {class: 'pin' + (x.me ? ' me' : ''), title: nameOf(x)}, h('span', {}, (x.champion ? '♛ ' : '') + (x.who || '#' + x.n)), x.starter ? icon(slotOf(x.starter)) : h('i', {class: 'icon'})))), h('i', {class: 'mark'}, String(i)), h('small', {}, i < 16 ? ROAD[i] : 'All sixteen')); }));
     kids.push(h('div', {class: 'panel wide'}, h('h3', {}, 'Where everybody is'), h('p', {class: 'small'}, e.players >= 4 && full >= 2 ? `The crowd is in front of the Gym in ${ROAD[stuck]}. ${full} of you. What is going on in there?` : 'The number is badges. The name is the Gym you are on your way to.'), strip));
+    const trips = (e.journeys || []).filter(p => p.points && p.points.length); if (trips.length) kids.push(journey(h, trips, nameOf, x => x ? icon(slotOf(x)) : h('i', {class: 'icon'})));
     // the boards
     kids.push(h('h3', {class: 'sub2'}, 'The boards'), h('div', {class: 'boards'}, BOARDS.filter(([k]) => e.boards[k]).map(([k, title, sub]) => { const b = e.boards[k]; return h('div', {class: 'board'}, h('h4', {}, title), h('p', {class: 'small'}, sub), h('ol', {}, b.top.map(x => h('li', {class: (x.place === 1 ? 'first' : '') + (x.me ? ' me' : ''), value: x.place}, h('b', {}, String(x.place)), h('span', {}, nameOf(x)), h('em', {}, value(k, x.v))))), b.mine && !b.top.some(x => x.me) ? h('p', {class: 'mine'}, `You are ${nth(b.mine.place)} of ${b.of}: ${value(k, b.mine.v)}`) : null); })));
     // loved, and not
