@@ -18,6 +18,8 @@ function play(c, seed) {
   for (const x of c.plan) {
     if (b.ended || b.requestState !== "move") break;
     const list = b.p1.activeRequest.active[0].moves; b.makeChoices(list.length === 1 && c.ours.moves.length > 1 ? "default" : "move " + (x + 1), "move 1");
+    // a turn of rest has no command menu in the game, so what was read there comes after it
+    while (!b.ended && b.requestState === "move" && me.volatiles.mustrecharge) b.makeChoices("default", "move 1");
     out.push({ours: me.hp, foe: foe.hp, oursStages: KEYS.map(k => me.boosts[k]).join(), foeStages: KEYS.map(k => foe.boosts[k]).join(), oursStatus: me.status, foeStatus: foe.status, oursItem: me.item, foeItem: foe.item, was});
   }
   return out;

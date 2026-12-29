@@ -37,12 +37,12 @@ export class Host {
   say(e, p) { this.line.say("h-" + e, {...p, to: this.friend}); }
   hear(e, p) {
     if (!e.startsWith("g-")) return;
-    if (e === "g-hello") { this.line.say("h-room", {to: p.id, format: this.format, name: this.name, version: this.version, full: !!this.friend && this.friend !== p.id, on: this.sent.length > 0 && this.friend === p.id}); if (this.friend === p.id && this.sent.length) this.again(); return; }
-    if (e === "g-team" && !this.friend) { this.seen = Date.now(); this.maybe = p.id; if (this.on.friend(String(p.name || ""), p.team)) this.friend = p.id; return; }
+    if (e === "g-hello") { this.line.say("h-room", {to: p.id, format: this.format, name: this.name, face: this.face, version: this.version, full: !!this.friend && this.friend !== p.id, on: this.sent.length > 0 && this.friend === p.id}); if (this.friend === p.id && this.sent.length) this.again(); return; }
+    if (e === "g-team" && !this.friend) { this.seen = Date.now(); this.maybe = p.id; if (this.on.friend(String(p.name || ""), p.team, String(p.face || ""))) this.friend = p.id; return; }
     if (p.id !== this.friend) return;
     this.seen = Date.now(); this.on.away(false);
     if (e === "g-choice" && p.n === this.sent.length) this.on.choice(String(p.text || "").slice(0, 60));
-    if (e === "g-undo") this.on.undo(); if (e === "g-giveup") this.on.giveup(); if (e === "g-again") this.again(); if (e === "g-rematch") this.on.rematch();
+    if (e === "g-undo") this.on.undo(); if (e === "g-giveup") this.on.giveup(); if (e === "g-again") this.again(); if (e === "g-rematch") this.on.rematch(); if (e === "g-chat") this.on.chat(String(p.text || "").slice(0, 200));
   }
   refuse(problems) { this.line.say("h-refused", {to: this.maybe, problems}); this.friend = null; }
   /** What the friend may see of a turn, numbered, so that a lost message is noticed. */
@@ -52,6 +52,7 @@ export class Host {
     for (let i = 0; i < lines.length || !i; i += 500) this.say("whole", {part: i / 500, of: Math.max(1, Math.ceil(lines.length / 500)), n: this.sent.length, lines: lines.slice(i, i + 500), u: {...last, lines: [], all: true}});
   }
   answer(kind, text) { this.say(kind, {text}); }
+  chat(text) { this.say("chat", {text}); }
   close() { clearInterval(this.tick); this.say("bye", {}); setTimeout(() => this.line.close(), 300); }
 }
 /** The guest's side. on = {room(r), refused(problems), update(u), error(text), undone(), state(s), away(b), rematch(), bye()} */
@@ -72,9 +73,10 @@ export class Guest {
     if (e === "h-update") { if (p.u.all) this.n = 0; if (p.n > this.n + 1) return this.say("again", {}); if (p.n <= this.n) return; this.n = p.n; this.open = null; this.on.update(p.u); }
     if (e === "h-whole") { this.parts[p.part] = p.lines; if (this.parts.filter(Boolean).length === p.of) { const lines = this.parts.flat(); this.parts = []; this.n = p.n; this.open = null; this.on.update({...p.u, lines}); } }
     if (e === "h-error") { this.open = null; this.on.error(p.text); } if (e === "h-undone") { this.open = null; this.on.undone(); } if (e === "h-got" && this.open) { this.open.at = Infinity; this.on.got(); }
-    if (e === "h-rematch") this.on.rematch(); if (e === "h-bye") this.on.bye();
+    if (e === "h-rematch") this.on.rematch(); if (e === "h-chat") this.on.chat(String(p.text || "").slice(0, 200)); if (e === "h-bye") this.on.bye();
   }
-  join(name, team) { this.say("team", {name, team}); }
+  join(name, team, face) { this.say("team", {name, team, face}); }
+  chat(text) { this.say("chat", {text}); }
   choose(text) { this.open = {text, at: Date.now()}; this.say("choice", {n: this.n, text}); }
   close() { clearInterval(this.tick); this.line.close(); }
 }

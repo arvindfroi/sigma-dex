@@ -20,7 +20,7 @@ export function say(line, state) {
   const {cmd, a, k} = typeof line === "string" ? args(line) : line, me = state.me;
   const who = p => { if (!p) return ""; const side = String(p).slice(0, 2), slot = state.slot(p), name = slot ? state.shownName(slot) : String(p).replace(/^p\d[a-c]?: /, ""); return side === me ? name : base("opposingPokemon").replace("{NICKNAME}", name); };
   const team = s => String(s).slice(0, 2) === me ? base("team") : base("opposingTeam"), trainer = s => state.names[String(s).slice(0, 2)] || "";
-  const fill = (t, v) => t.replace(/\{INFLECT:(\w+):s=([^:}]*):p=([^}]*)\}/g, (all, n, one, more) => +v[n] > 1 ? more : one).replace(/\{(\w+)(?::[^}]*)?\}/g, (all, n) => v[n] ?? all).replace(/\*\*/g, "");
+  const fill = (t, v) => t.replace(/\{INFLECT:(\w+):s=([^:}]*):p=([^}]*)\}/g, (all, n, one, more) => +v[n] > 1 ? more : one).replace(/\{(\w+)(?::[^}]*)?\}/g, (all, n) => v[n] ?? all);
   const from = effectId(k.from), of = k.of, out = [], put = (t, v = {}) => { if (t) { const s = fill(t, v); out.push(s[0] === " " ? s : s); } };
   const P = {POKEMON: who(a[0]), TARGET: who(a[1]), SOURCE: who(of || a[0]), TEAM: team(a[0])};
   if (k.silent !== undefined && !["-damage", "-heal"].includes(cmd)) return out;

@@ -53,3 +53,40 @@ export function pic(k, view = "icon", size = 0, cls = "") {
 }
 /** From the battle's words ("Leafaxer-Mega, F") to our id. */
 export const monId = details => { const n = id(String(details).split(",")[0]); return D.mons[n] ? n : ""; };
+
+// ---- faces: the trainers of the game that the help pages already show (guide/img/people)
+export const FACES = ["pinky-sunniva", "beverley", "arvind", "casper", "ruben", "lil-hulk", "devilry", "p-femboy", "adrian", "johadelet", "thinktwice", "eivind", "bomlosjef", "magnus", "emil", "ice-price", "ludvig", "joar", "noora", "aksel", "fredrik", "ragnarok", "kevin-l", "lucas", "m-jackson", "piccolo", "claude"];
+export const cleanFace = f => FACES.includes(f) ? f : "";
+/** The face this visitor chose; without one, the trainer who has his name, or one that goes with the name. */
+export const faceOf = who => { const n = id(who); return FACES.find(f => id(f) === n) || FACES[[...n].reduce((a, c) => (a * 31 + c.charCodeAt(0)) >>> 0, 7) % (FACES.length - 1)]; };
+export const face = f => spoil.mode ? h("span", {class: "nopic face", "aria-hidden": "true"}, "?") : h("img", {class: "face", src: "../guide/img/people/" + f + ".png", alt: "", width: 80, height: 80, draggable: "false"});
+
+// ---- a small window by a button (lists of formats, teams, options): one at a time, a click beside it closes it
+let pop = null;
+export function closePop() { if (!pop) return; const p = pop; pop = null; p.box.remove(); p.from.setAttribute("aria-expanded", "false"); removeEventListener("pointerdown", p.out, true); removeEventListener("keydown", p.key, true); removeEventListener("resize", closePop); }
+export function popup(from, cls, ...kids) {
+  if (pop && pop.from === from) { closePop(); return null; } closePop(); hideTip();
+  const box = h("div", {class: "pop " + cls}, kids); document.body.append(box); from.setAttribute("aria-expanded", "true");
+  const r = from.getBoundingClientRect(), w = box.offsetWidth, tall = box.offsetHeight, under = r.bottom + 4 + tall < innerHeight || r.top < tall;
+  box.style.left = Math.max(8, Math.min(r.left, document.documentElement.clientWidth - w - 8)) + scrollX + "px"; box.style.top = (under ? r.bottom + 4 : r.top - tall - 4) + scrollY + "px";
+  pop = {box, from, out: e => { if (!box.contains(e.target) && !from.contains(e.target)) closePop(); }, key: e => { if (e.key === "Escape") { e.stopPropagation(); closePop(); from.focus(); } }};
+  addEventListener("pointerdown", pop.out, true); addEventListener("keydown", pop.key, true); addEventListener("resize", closePop); (box.querySelector("[aria-pressed=true], input") || box.querySelector("button") || box).focus({preventScroll: true}); return box;
+}
+
+// ---- what a thing is: beside it while the mouse is on it, or after a long press on a phone
+let tipBox = null, tipFor = null;
+export function hideTip() { if (tipBox) tipBox.remove(); tipBox = tipFor = null; }
+export function showTip(el, kids) {
+  hideTip(); if (!kids || !el.isConnected) return; tipFor = el; tipBox = h("div", {class: "tipbox", role: "tooltip"}, kids); document.body.append(tipBox);
+  const r = el.getBoundingClientRect(), w = tipBox.offsetWidth, tall = tipBox.offsetHeight, wide = document.documentElement.clientWidth;
+  const top = r.top - tall - 8 > 4 ? r.top - tall - 8 : r.bottom + 8 + tall < innerHeight ? r.bottom + 8 : Math.max(4, innerHeight - tall - 4);
+  tipBox.style.left = Math.max(6, Math.min(r.left, wide - w - 6)) + "px"; tipBox.style.top = top + "px";
+}
+addEventListener("pointerdown", e => { if (tipBox && !(tipFor && tipFor.contains(e.target))) hideTip(); }, true); addEventListener("scroll", hideTip, {passive: true, capture: true});
+export function tip(el, make) {
+  let hold = 0, held = false; const off = () => clearTimeout(hold);
+  el.addEventListener("pointerenter", e => { if (e.pointerType === "mouse") showTip(el, make()); }); el.addEventListener("pointerleave", e => { off(); if (e.pointerType === "mouse") hideTip(); });
+  el.addEventListener("focus", () => { if (el.matches(":focus-visible")) showTip(el, make()); }); el.addEventListener("blur", hideTip);
+  el.addEventListener("pointerdown", e => { held = false; if (e.pointerType !== "mouse") hold = setTimeout(() => { held = true; showTip(el, make()); }, 380); }); el.addEventListener("pointerup", off); el.addEventListener("pointercancel", off);
+  el.addEventListener("click", e => { if (held) { held = false; e.preventDefault(); e.stopImmediatePropagation(); } }, true); el.addEventListener("contextmenu", e => { if (held || matchMedia("(pointer: coarse)").matches) e.preventDefault(); }); return el;
+}
