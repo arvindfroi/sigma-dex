@@ -33,6 +33,7 @@ the section you need.
 | Nuzlocke patch | [scripts/origin_custom/nuzlocke/README.md](scripts/origin_custom/nuzlocke/README.md) |
 | Hand-written GBA game code | [game/README.md](game/README.md) |
 | Claude's lab: the page that reads a save, medals, boards | [DEX_DATA.md › Claude's lab](docs/DEX_DATA.md#claudes-lab) |
+| The battle page (`?showdown`): Showdown's simulator with the released game's rules, building it for a new release | [GUIDE.md › The battle page](docs/GUIDE.md#the-battle-page-siteshowdown) |
 
 Each merged section starts with *(was `docs/OLD_NAME.md`)*, so an old name from a memory or a commit message can be
 found with a search.
@@ -45,7 +46,7 @@ found with a search.
 - `scripts/`: every tool. Main ones: `build.py` (DEX.md, TODO.md, export/), `build_site.py` (site/index.html from
   `site_template.html`), `validate.py`, `import_web.py` (website edits), `moveset_fill.py`, `species_fill.py`,
   `footprints.py`, `sprites.py`; `origin_intro/` (opening movie, legend scenes, custom sprites), `origin_custom/`
-  (code patches, Fairy gym, nuzlocke), `music/` (S-theme pipeline, runs on the Legion).
+  (code patches, Fairy gym, nuzlocke), `music/` (S-theme pipeline, runs on the Legion), `showdown/` (the battle page: engine and data, built from a released game).
 - `supabase/`: the website's database schema.
 - `site/`: the website (GitHub Pages).
 

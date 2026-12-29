@@ -1,4 +1,5 @@
 "use strict";
+// The mod of the balance simulations of November 2026. Newer, checked against the released game: scripts/showdown/src/.
 // Pokemon Showdown mod "sigma" = Gen 9 rules. Origin HeartGold is built on hg-engine, whose battle rules follow the newest
 // games (TYPE_EFFECTIVENESS_GEN and the other settings = GEN_LATEST), so Showdown's Gen 9 battle code is the closest match.
 // No Terastal, Dynamax or Z-moves (the formats forbid them); the item list is the game's (data/engine/game_items.json).

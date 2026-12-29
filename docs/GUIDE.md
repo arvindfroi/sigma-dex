@@ -25,3 +25,27 @@ Made 2026-12-26, after the launch: people need help while they play. To read onl
 - "You play" (`sigma-guide-game`) puts the right name where the text says "Pinky or Sunniva (the one you do not play)".
 
 **Where the words come from:** the quests were written anew from the version of the Origin HeartGold guide that its makers gave away as CC0 (their commit d229cf98, 17 October 2026), and every claim was checked against Glory's own scenes. Later versions of that guide are not free to copy: link to them.
+
+## The battle page (site/showdown/)
+
+Made 29 December 2026 (Arvind: "sett opp ... en showdown fane på nettsiden ... regelene den bruker skal alltid matche den nyeste offentlig versjonen av spillet. random singles, OU, Ubers, vgc (doubles), vgc (restrcited doubles(2 restricted mons))"). Battles in the browser with our Pokémon, against the computer or a friend. The tab waits behind `?showdown` until he has said yes to it (`?showdown=0` hides it again).
+
+**How it runs.** Pokémon Showdown's simulator (`@pkmn/sim`, MIT licence) runs inside the visitor's browser, in a Web Worker (`engine.js`), as a mod with our game's rules. No server and no database: the page reads built files. Showdown's own client is AGPL and is not used; the page is ours. The sentences of the battle are Showdown's (MIT).
+
+**The rules are always those of the newest PUBLIC version of the game.** One step makes them:
+
+1. Export the released game's data (first step of "The website's help pages" in the private folder: species, moves, abilities, items as JSON).
+2. Copy `scripts/showdown/releases/glory-1.0.json` to the new version (name, date, folder, what was wrong in that very version).
+3. `cd scripts/showdown && npm ci && node build.mjs --id glory-1.1`
+
+`build.mjs` reads the release, writes `src/generated.json` (engine), `site/showdown/data.json` (page), `words.json` and `engine.js`, and ends with `check.mjs`: every species, form and learnset, every move and item is held against the release again, and the built engine plays all five formats to the end. It stops when a new move, ability or form has no rule yet, and says where to write it. Never build from unreleased data.
+
+- `release.mjs`: reads the release. Only what the public POKEDEX shows gets in; a row nobody public has is not copied, not even its name. `names.json`: the 12-letter names of the game -> the real ones.
+- `src/origin.mjs`: what the base game changed in official abilities and moves. `src/ours.mjs`: our own abilities, moves, weathers and forms. Numbers are never written there; they come from the release.
+- `src/teams.mjs`: what a format allows. `src/ai.mjs`: the computer player; of the other side it uses only what it has seen. `src/mod.mjs`: the formats.
+- `tiers.json`: restricted, and what else is out of OU. `random_levels.json`: the levels of Random Singles, found by `balance_random.mjs` (thousands of battles until nobody wins too much).
+- Tests: `node test/rules.mjs` (every own ability and move, and the base game's changes), `node test/smoke.mjs 60` (random teams in all formats, looks for crashes), `node test/game.mjs` (single turns against what the released game did in an emulator).
+- The team builder uses the same saved teams as TEAMS (localStorage `sigma-teams`) and the same suggested sets (`site/league_sets.json`, `site/sets.json`), cut to what the release teaches.
+- `scripts/sim/mod/` is the older mod of the balance simulations (November 2026); the rules here are newer.
+
+**A friend.** MAKE A ROOM gives a link. The host's browser runs the battle; the guest gets only what he may see, over Supabase Realtime (Broadcast, nothing stored). Both may reload. What the free way cannot do: the host could look into his own browser's memory and see the guest's team and choice, so it is for friends, not for a ladder; no accounts, no ranking, no spectators, no battle when the host's page is closed. The free plan carries 200 people at once and 2 million messages a month (a battle is a few hundred).

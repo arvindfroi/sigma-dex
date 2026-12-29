@@ -223,7 +223,7 @@ export class Battle {
   back() { const p = this.pick; if (p.target) p.target = null; else { p.slot--; p.done.pop(); while (p.slot > 0 && p.done[p.slot] === "pass") { p.slot--; p.done.pop(); } } this.ask(); }
   title(text) { const p = this.pick; return h("div", {class: "asktitle"}, h("b", {}, text), p && (p.target || p.done.some(x => x !== "pass")) ? h("button", {type: "button", class: "small", onclick: () => this.back()}, "◀ BACK") : null); }
   foes() { return this.sides[this.foe].active.filter(m => m && !m.dead); }
-  mark(type, m, power) { if (!power || !type) return null; const x = effect(type, this.types(m)); return x === 1 ? null : h("em", {class: "eff " + (x > 1 ? "good" : x ? "poor" : "none")}, "x" + x); }
+  mark(type, m, power) { if (!power || !type || hidden(m.species)) return null; const x = effect(type, this.types(m)); return x === 1 ? null : h("em", {class: "eff " + (x > 1 ? "good" : x ? "poor" : "none")}, "x" + x); }
   typeOf(mv, k) { return id(k) === "hiddenpower" ? (this.hp ||= {})[this.pick.slot] || mv[1] : mv[1]; }
   askMove() {
     const p = this.pick, a = this.request.active[p.slot], me = this.team[p.slot], foes = this.foes(), used = p.done, bench = this.bench(), trapped = a.trapped;
@@ -236,7 +236,7 @@ export class Battle {
   }
   benchBtn(t, why, f) { return h("button", {type: "button", class: "bn" + (t.dead ? " dead" : ""), disabled: !!why, title: why || null, onclick: f}, pic(t.key, "icon"), h("b", {}, label(t.key)), h("span", {class: "hp " + (share(t) > 0.5 ? "" : share(t) > 0.2 ? "mid" : "few")}, h("i", {style: `width:${share(t) * 100}%`})), t.status ? h("em", {class: t.status}, STATUS[t.status]) : null); }
   moveChosen(i, m) {
-    const t = m.target || (move(m.id) || [])[8];
+    const t = m.target;                                                 // none = locked in (the second turn of Fly ...): it keeps its aim
     if (this.doubles && ["normal", "any", "adjacentFoe", "adjacentAlly", "adjacentAllyOrSelf"].includes(t)) {
       const foes = this.sides[this.foe].active, mine = this.sides[this.me].active, to = [];
       if (!/^adjacentAlly/.test(t)) foes.forEach((f, j) => { if (f && !f.dead) to.push([j + 1, f, "foe"]); });
