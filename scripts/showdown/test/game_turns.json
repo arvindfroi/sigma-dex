@@ -1284,6 +1284,171 @@
   ]
  },
  {
+  "name": "rockhammer",
+  "say": "Rock Hammer lowers the user's Speed",
+  "trials": 14,
+  "plan": [
+   0
+  ],
+  "pre": [],
+  "ours": {
+   "hp": 500,
+   "max": 500,
+   "stats": [
+    200,
+    200,
+    200,
+    200,
+    300
+   ],
+   "types": [
+    "Normal"
+   ],
+   "ability": "Run Away",
+   "item": "",
+   "moves": [
+    "Rock Hammer"
+   ]
+  },
+  "foe": {
+   "hp": 651,
+   "max": 651,
+   "stats": [
+    149,
+    182,
+    166,
+    166,
+    116
+   ],
+   "types": [
+    "Normal"
+   ],
+   "ability": "Run Away",
+   "item": "",
+   "moves": [
+    "Splash"
+   ]
+  },
+  "start": {
+   "ours": 500,
+   "foe": 651
+  },
+  "turns": [
+   {
+    "ours": 500,
+    "foe": 566,
+    "oursStages": "0,0,0,0,-1",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 565,
+    "oursStages": "0,0,0,0,-1",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 563,
+    "oursStages": "0,0,0,0,-1",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 560,
+    "oursStages": "0,0,0,0,-1",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 559,
+    "oursStages": "0,0,0,0,-1",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 572,
+    "oursStages": "0,0,0,0,-1",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 571,
+    "oursStages": "0,0,0,0,-1",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 568,
+    "oursStages": "0,0,0,0,-1",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 567,
+    "oursStages": "0,0,0,0,-1",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 564,
+    "oursStages": "0,0,0,0,-1",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 563,
+    "oursStages": "0,0,0,0,-1",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 561,
+    "oursStages": "0,0,0,0,-1",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 560,
+    "oursStages": "0,0,0,0,-1",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 557,
+    "oursStages": "0,0,0,0,-1",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   }
+  ]
+ },
+ {
   "name": "cosmic_surf",
   "say": "Cosmic Shield stops Surf and lowers its Sp. Atk",
   "trials": 0,
@@ -3114,6 +3279,1219 @@
    {
     "ours": 500,
     "foe": 623,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   }
+  ]
+ },
+ {
+  "name": "spinner_wheel",
+  "say": "Spinner: Flame Wheel x1.5",
+  "trials": 14,
+  "plan": [
+   0
+  ],
+  "pre": [],
+  "ours": {
+   "hp": 500,
+   "max": 500,
+   "stats": [
+    200,
+    200,
+    200,
+    200,
+    300
+   ],
+   "types": [
+    "Normal"
+   ],
+   "ability": "Spinner",
+   "item": "",
+   "moves": [
+    "Flame Wheel"
+   ]
+  },
+  "foe": {
+   "hp": 651,
+   "max": 651,
+   "stats": [
+    149,
+    182,
+    166,
+    166,
+    116
+   ],
+   "types": [
+    "Normal"
+   ],
+   "ability": "Run Away",
+   "item": "",
+   "moves": [
+    "Splash"
+   ]
+  },
+  "start": {
+   "ours": 500,
+   "foe": 651
+  },
+  "turns": [
+   {
+    "ours": 500,
+    "foe": 510,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": "brn"
+   },
+   {
+    "ours": 500,
+    "foe": 508,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": "brn"
+   },
+   {
+    "ours": 500,
+    "foe": 546,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 543,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 542,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 556,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 555,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 552,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 551,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 547,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 546,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 544,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 543,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 499,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": "brn"
+   }
+  ]
+ },
+ {
+  "name": "maneo_ember",
+  "say": "Maneo el maneo (Fire) hit by Ember: super effective",
+  "trials": 14,
+  "plan": [
+   0
+  ],
+  "pre": [],
+  "ours": {
+   "hp": 500,
+   "max": 500,
+   "stats": [
+    200,
+    200,
+    200,
+    200,
+    300
+   ],
+   "types": [
+    "Normal"
+   ],
+   "ability": "Run Away",
+   "item": "",
+   "moves": [
+    "Ember"
+   ]
+  },
+  "foe": {
+   "hp": 651,
+   "max": 651,
+   "stats": [
+    149,
+    182,
+    166,
+    166,
+    116
+   ],
+   "types": [
+    "Fire"
+   ],
+   "ability": "Maneo el maneo",
+   "item": "",
+   "moves": [
+    "Splash"
+   ]
+  },
+  "start": {
+   "ours": 500,
+   "foe": 651
+  },
+  "turns": [
+   {
+    "ours": 500,
+    "foe": 575,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 575,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 573,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 571,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 569,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 581,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 579,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 577,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 577,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 573,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 573,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 571,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 571,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 567,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   }
+  ]
+ },
+ {
+  "name": "omni_rain",
+  "say": "Omnitolerance: rain does not make Surf stronger",
+  "trials": 14,
+  "plan": [
+   1
+  ],
+  "pre": [
+   0
+  ],
+  "ours": {
+   "hp": 500,
+   "max": 500,
+   "stats": [
+    200,
+    200,
+    200,
+    200,
+    300
+   ],
+   "types": [
+    "Normal"
+   ],
+   "ability": "Run Away",
+   "item": "",
+   "moves": [
+    "Rain Dance",
+    "Surf"
+   ]
+  },
+  "foe": {
+   "hp": 651,
+   "max": 651,
+   "stats": [
+    149,
+    182,
+    166,
+    166,
+    116
+   ],
+   "types": [
+    "Normal"
+   ],
+   "ability": "Omnitolerance",
+   "item": "",
+   "moves": [
+    "Splash"
+   ]
+  },
+  "start": {
+   "ours": 500,
+   "foe": 651
+  },
+  "from": {
+   "ours": 500,
+   "foe": 651
+  },
+  "turns": [
+   {
+    "ours": 500,
+    "foe": 567,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 566,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 564,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 561,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 560,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 572,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 572,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 569,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 568,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 565,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 564,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 562,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 561,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 558,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   }
+  ]
+ },
+ {
+  "name": "arctic_rain",
+  "say": "Arctic Swimmer: Ice Beam x1.5 in rain",
+  "trials": 14,
+  "plan": [
+   1
+  ],
+  "pre": [
+   0
+  ],
+  "ours": {
+   "hp": 500,
+   "max": 500,
+   "stats": [
+    200,
+    200,
+    200,
+    200,
+    300
+   ],
+   "types": [
+    "Normal"
+   ],
+   "ability": "Arctic Swimmer",
+   "item": "",
+   "moves": [
+    "Rain Dance",
+    "Ice Beam"
+   ]
+  },
+  "foe": {
+   "hp": 651,
+   "max": 651,
+   "stats": [
+    149,
+    182,
+    166,
+    166,
+    116
+   ],
+   "types": [
+    "Normal"
+   ],
+   "ability": "Run Away",
+   "item": "",
+   "moves": [
+    "Splash"
+   ]
+  },
+  "start": {
+   "ours": 500,
+   "foe": 651
+  },
+  "from": {
+   "ours": 500,
+   "foe": 651
+  },
+  "turns": [
+   {
+    "ours": 500,
+    "foe": 526,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": "frz"
+   },
+   {
+    "ours": 500,
+    "foe": 525,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": "frz"
+   },
+   {
+    "ours": 500,
+    "foe": 522,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 518,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 516,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 534,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 533,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 529,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 527,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 523,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 522,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 519,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 518,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 513,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": "frz"
+   }
+  ]
+ },
+ {
+  "name": "subwoofer",
+  "say": "Subwoofer: Hyper Voice x2",
+  "trials": 14,
+  "plan": [
+   0
+  ],
+  "pre": [],
+  "ours": {
+   "hp": 500,
+   "max": 500,
+   "stats": [
+    200,
+    200,
+    200,
+    200,
+    300
+   ],
+   "types": [
+    "Normal"
+   ],
+   "ability": "Subwoofer",
+   "item": "",
+   "moves": [
+    "Hyper Voice"
+   ]
+  },
+  "foe": {
+   "hp": 651,
+   "max": 651,
+   "stats": [
+    149,
+    182,
+    166,
+    166,
+    116
+   ],
+   "types": [
+    "Normal"
+   ],
+   "ability": "Run Away",
+   "item": "",
+   "moves": [
+    "Splash"
+   ]
+  },
+  "start": {
+   "ours": 500,
+   "foe": 651
+  },
+  "turns": [
+   {
+    "ours": 500,
+    "foe": 401,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 398,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 393,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 384,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 381,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 417,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 414,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 407,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 404,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 395,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 393,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 387,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 384,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 375,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   }
+  ]
+ },
+ {
+  "name": "smokedup",
+  "say": "Smoked Up faints at the end of its third turn",
+  "trials": 0,
+  "plan": [
+   0,
+   0,
+   0
+  ],
+  "pre": [],
+  "ours": {
+   "hp": 500,
+   "max": 500,
+   "stats": [
+    200,
+    200,
+    200,
+    200,
+    300
+   ],
+   "types": [
+    "Normal"
+   ],
+   "ability": "Smoked Up",
+   "item": "",
+   "moves": [
+    "Splash"
+   ]
+  },
+  "foe": {
+   "hp": 651,
+   "max": 651,
+   "stats": [
+    149,
+    182,
+    166,
+    166,
+    116
+   ],
+   "types": [
+    "Normal"
+   ],
+   "ability": "Run Away",
+   "item": "",
+   "moves": [
+    "Splash"
+   ]
+  },
+  "start": {
+   "ours": 500,
+   "foe": 651
+  },
+  "turns": [
+   {
+    "ours": 500,
+    "foe": 651,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 651,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 0,
+    "foe": 651,
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   }
+  ]
+ },
+ {
+  "name": "fossil",
+  "say": "Fossil Armor: Shadow Ball half",
+  "trials": 14,
+  "plan": [
+   0
+  ],
+  "pre": [],
+  "ours": {
+   "hp": 500,
+   "max": 500,
+   "stats": [
+    200,
+    200,
+    200,
+    200,
+    300
+   ],
+   "types": [
+    "Normal"
+   ],
+   "ability": "Run Away",
+   "item": "",
+   "moves": [
+    "Shadow Ball"
+   ]
+  },
+  "foe": {
+   "hp": 651,
+   "max": 651,
+   "stats": [
+    149,
+    182,
+    166,
+    166,
+    116
+   ],
+   "types": [
+    "Normal"
+   ],
+   "ability": "Fossil Armor",
+   "item": "",
+   "moves": [
+    "Splash"
+   ]
+  },
+  "start": {
+   "ours": 500,
+   "foe": 651
+  },
+  "turns": [
+   {
+    "ours": 500,
+    "foe": 651,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 651,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 651,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 651,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 651,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 651,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 651,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 651,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 651,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 651,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 651,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 651,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 651,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 651,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   }
+  ]
+ },
+ {
+  "name": "scarletrot",
+  "say": "Scarlet Rot: a hit leaves the foe trapped, 1/8 a turn",
+  "trials": 0,
+  "plan": [
+   0,
+   0
+  ],
+  "pre": [],
+  "ours": {
+   "hp": 500,
+   "max": 500,
+   "stats": [
+    200,
+    200,
+    200,
+    200,
+    300
+   ],
+   "types": [
+    "Normal"
+   ],
+   "ability": "Scarlet Rot",
+   "item": "",
+   "moves": [
+    "Tackle"
+   ]
+  },
+  "foe": {
+   "hp": 651,
+   "max": 651,
+   "stats": [
+    149,
+    182,
+    166,
+    166,
+    116
+   ],
+   "types": [
+    "Normal"
+   ],
+   "ability": "Run Away",
+   "item": "",
+   "moves": [
+    "Splash"
+   ]
+  },
+  "start": {
+   "ours": 500,
+   "foe": 651
+  },
+  "turns": [
+   {
+    "ours": 500,
+    "foe": 519,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 362,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   }
+  ]
+ },
+ {
+  "name": "superc_crystal",
+  "say": "Crystal Body cannot be poisoned by Toxic",
+  "trials": 0,
+  "plan": [
+   0
+  ],
+  "pre": [],
+  "ours": {
+   "hp": 500,
+   "max": 500,
+   "stats": [
+    200,
+    200,
+    200,
+    200,
+    300
+   ],
+   "types": [
+    "Normal"
+   ],
+   "ability": "Run Away",
+   "item": "",
+   "moves": [
+    "Toxic"
+   ]
+  },
+  "foe": {
+   "hp": 651,
+   "max": 651,
+   "stats": [
+    149,
+    182,
+    166,
+    166,
+    116
+   ],
+   "types": [
+    "Normal"
+   ],
+   "ability": "Crystal Body",
+   "item": "",
+   "moves": [
+    "Splash"
+   ]
+  },
+  "start": {
+   "ours": 500,
+   "foe": 651
+  },
+  "turns": [
+   {
+    "ours": 500,
+    "foe": 651,
     "oursStages": "0,0,0,0,0",
     "foeStages": "0,0,0,0,0",
     "oursStatus": "",

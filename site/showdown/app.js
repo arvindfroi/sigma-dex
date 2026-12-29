@@ -33,7 +33,7 @@ const trouble = text => main.prepend(h("p", {class: "notice", role: "alert"}, te
 hear.crash = m => { console.error(m.text); trouble("Something went wrong in the battle engine. Reload the page to go on."); };
 
 // ---------------------------------------------------------------- the rooms: Home, Teambuilder, Tiers and the battle, each with a tab as on Showdown
-let battle = null, room = null, build = null, fightBox = null;
+let battle = null, room = null, build = null, fightBox = null, gone = false;      // gone: the player closed the battle, what still comes from it is not shown
 const pick = {get format() { const f = store.get("sigma-showdown-format", "random"); return D.formats.some(x => x.id === f) ? f : "random"; }, set format(v) { store.set("sigma-showdown-format", v); }, get level() { return store.get("sigma-showdown-level", "hard"); }, set level(v) { store.set("sigma-showdown-level", v); }};
 const F = () => D.formats.find(f => f.id === pick.format), me = () => tidy(myName()) || "You", myFace = () => cleanFace(store.get("sigma-showdown-face", "")) || faceOf(me());
 const curTeam = () => teams()[store.get("sigma-team-cur", 0) || 0], myTeam = () => setsOf(curTeam());
@@ -49,7 +49,7 @@ function show(view, ...kids) {
 /** The × on the battle's tab: gone when it is over; asks first when it runs. */
 function closeBattle(e) {
   if (battle && !battle.ended && !e.target.dataset.sure) { e.target.dataset.sure = 1; e.target.textContent = "Forfeit?"; return; }
-  if (battle && !battle.ended) battle.forfeit(); store.set("sigma-showdown-battle", null); battle = null; if (room) return leave(); go("#");
+  if (battle && !battle.ended) battle.forfeit(); gone = true; store.set("sigma-showdown-battle", null); battle = null; if (room) return leave(); go("#");
 }
 const go = hash => { if (location.hash === hash || (hash === "#" && !location.hash)) route(); else location.hash = hash; };
 const win = (title, ...kids) => h("section", {class: "win"}, h("h2", {}, title), h("div", {class: "in"}, kids));
@@ -89,13 +89,13 @@ function begin(o, replay) {
   const host = room instanceof Host ? room : null, names = {p1: o.players[0].name, p2: o.players[1].name}, faces = {p1: o.players[0].face || myFace(), p2: o.players[1].face || "claude"};
   const mk = () => { enter(box => new Battle(box, {me: "p1", names, faces, chat: host ? t => host.chat(t) : null, format: o.format, choose: text => tell({type: "choose", side: "p1", choice: text}), undo: host ? () => tell({type: "undo", side: "p1"}) : null, forfeit: () => tell({type: "forfeit", side: "p1"}),
       over: () => { if (host) battle.waitText = ""; }, again: host ? [["Rematch", () => { banner(""); host.answer("rematch"); begin({...o, seed: undefined, players: o.players.map(p => ({...p}))}); }, "same teams"], ["Leave the room", leave]] : [["Rematch", () => begin({...o, seed: undefined}), "same format"], ["Main menu", () => { battle = null; go("#"); }]]})); };
-  hear.update = u => { if (u.side === "p1") { if (!battle || u.all) mk(u); battle.update(u); } else if (host) host.update(u); };
-  hear.waiting = m => { if (!host) return; if (m.side === "p2") host.answer("got"); else battle.ask(); };
-  hear.error = m => { if (m.side === "p1") battle.refused(m.text); else if (host) host.answer("error", m.text); };
-  hear.undone = m => { if (m.side === "p1") battle.refused("Choose again."); else if (host) host.answer("undone"); };
+  hear.update = u => { if (u.side === "p1") { if (gone) return; if (!battle || u.all) mk(u); battle.update(u); } else if (host) host.update(u); };
+  hear.waiting = m => { if (!host) return; if (m.side === "p2") host.answer("got"); else if (battle) battle.ask(); };
+  hear.error = m => { if (m.side === "p1") battle && battle.refused(m.text); else if (host) host.answer("error", m.text); };
+  hear.undone = m => { if (m.side === "p1") battle && battle.refused("Choose again."); else if (host) host.answer("undone"); };
   hear.saved = s => store.set("sigma-showdown-battle", host || s.ended ? null : {v: D.v.name, o: s.o, choices: s.choices});
   hear.refused = r => { if (r.player === 1 && host) host.refuse(r.problems); else { battle = null; lobby("Your team is not ready: " + r.problems.join(" ")); } };
-  battle = null; tell({type: "start", ...o, replay: replay || []});
+  battle = null; gone = false; tell({type: "start", ...o, replay: replay || []});
 }
 
 // ---------------------------------------------------------------- a room
@@ -110,7 +110,7 @@ let roomPage = null;                                                    // what 
 const inRoom = make => { roomPage = make; make(); };
 function makeRoom(team) {
   const code = newCode(), link = `${location.origin}${location.pathname}?showdown#room=${code}`, f = F(), mine = me() === "You" ? "Host" : me(), my = myFace();
-  room = new Host({code, format: f.id, name: mine, face: my, version: D.v.name, on: {
+  battle = null; room = new Host({code, format: f.id, name: mine, face: my, version: D.v.name, on: {
     state: s => banner(STATE[s]), away, chat: t => battle && battle.said("p2", t),
     friend: (n, t, x) => { if (!f.random && !Array.isArray(t)) return false; const theirs = tidy(n) || "Friend"; begin({format: f.id, players: [{name: mine, team, face: my}, {name: theirs === mine ? theirs + " 2" : theirs, team: f.random ? null : cleanTeam(t), face: cleanFace(x) || faceOf(theirs)}]}); return true; },
     choice: text => tell({type: "choose", side: "p2", choice: text}), undo: () => tell({type: "undo", side: "p2"}), giveup: () => tell({type: "forfeit", side: "p2"}), rematch: () => { banner("Your friend wants a rematch."); }}});

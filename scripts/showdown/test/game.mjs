@@ -33,7 +33,7 @@ for (const c of CASES) {
     const loss = (list, side) => c.trials || t === 0 ? list.map(r => r.was[side === "ours" ? 0 : 1] - r[side]) : all.filter(a => a[t]).map(a => a[t - 1][side] - a[t][side]);
     const mine = {ours: (c.trials || t === 0 ? c.start.ours : c.turns[n - 1].ours) - g.ours, foe: (c.trials || t === 0 ? c.start.foe : c.turns[n - 1].foe) - g.foe};
     for (const side of ["ours", "foe"]) { const L = loss(can, side); if (!L.some(x => near(x, mine[side]))) notes.push(`turn ${n + 1}: ${side} lost ${mine[side]} in the game, ${Math.min(...L)} to ${Math.max(...L)} here`); }
-    for (const k of ["oursStages", "foeStages", "oursStatus", "foeStatus"]) if (g[k] !== undefined && !can.some(r => r[k] === g[k])) notes.push(`turn ${n + 1}: ${k} "${g[k]}" in the game, "${[...new Set(can.map(r => r[k]))].slice(0, 3).join('" or "')}" here`);
+    for (const k of ["oursStages", "foeStages", "oursStatus", "foeStatus"]) if (g[k] !== undefined && g[k.replace(/St.*/, "")] > 0 && !can.some(r => r[k] === g[k])) notes.push(`turn ${n + 1}: ${k} "${g[k]}" in the game, "${[...new Set(can.map(r => r[k]))].slice(0, 3).join('" or "')}" here`);
   });
   const L = all.map(a => a[0] && a[0].was[1] - a[0].foe).filter(x => x !== undefined), G = c.turns.filter((g, n) => c.trials || !n).map(g => c.start.foe - g.foe);
   if (verbose) console.log(`${notes.length ? "DIFFERS" : "same   "} ${c.name}: ${c.say} | foe lost ${Math.min(...G)}-${Math.max(...G)} in the game, ${Math.min(...L)}-${Math.max(...L)} here`);

@@ -73,7 +73,7 @@ export class Battle {
     const go = () => {
       this.timer = 0; if (this.replaying && this.replaying.paused) return;
       while (this.queue.length) {
-        const line = this.queue.shift(), pause = this.step(line) * this.speed;
+        const line = this.queue.shift(), pause = this.step(line) * (this.replaying ? this.speed || 0.45 : this.speed);
         if (pause) { this.timer = setTimeout(go, pause); return; }
       }
       this.finish();
