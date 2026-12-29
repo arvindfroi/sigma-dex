@@ -20,7 +20,7 @@ export function say(line, state) {
   const {cmd, a, k} = typeof line === "string" ? args(line) : line, me = state.me;
   const who = p => { if (!p) return ""; const side = String(p).slice(0, 2), slot = state.slot(p), name = slot ? state.shownName(slot) : String(p).replace(/^p\d[a-c]?: /, ""); return side === me ? name : base("opposingPokemon").replace("{NICKNAME}", name); };
   const team = s => String(s).slice(0, 2) === me ? base("team") : base("opposingTeam"), trainer = s => state.names[String(s).slice(0, 2)] || "";
-  const fill = (t, v) => t.replace(/\{(\w+)(?::[^}]*)?\}/g, (all, n) => v[n] ?? all).replace(/\*\*/g, "");
+  const fill = (t, v) => t.replace(/\{INFLECT:(\w+):s=([^:}]*):p=([^}]*)\}/g, (all, n, one, more) => +v[n] > 1 ? more : one).replace(/\{(\w+)(?::[^}]*)?\}/g, (all, n) => v[n] ?? all).replace(/\*\*/g, "");
   const from = effectId(k.from), of = k.of, out = [], put = (t, v = {}) => { if (t) { const s = fill(t, v); out.push(s[0] === " " ? s : s); } };
   const P = {POKEMON: who(a[0]), TARGET: who(a[1]), SOURCE: who(of || a[0]), TEAM: team(a[0])};
   if (k.silent !== undefined && !["-damage", "-heal"].includes(cmd)) return out;
@@ -46,7 +46,7 @@ export function say(line, state) {
       else { const p = state.lost(a[0], a[1]); if (p) put(base("damagePercentage"), {...P, PERCENTAGE: p}); }
       break; }
     case "-heal": if (k.silent === undefined) put(find("heal", from) || (k.from && !/^(drain|silent)/.test(k.from) ? base("healFromEffect") : base("heal")), {...P, SOURCE: who(of), EFFECT: effectName(k.from), NICKNAME: state.names[a[0].slice(0, 2)]}); break;
-    case "-sethp": break;
+    case "-sethp": put(find("activate", from), P); break;
     case "-status": put((/^item:/.test(k.from || "") && find("startFromItem", a[1])) || (/Rest/.test(k.from || "") && find("startFromRest", a[1])) || find("start", a[1]), {...P, ITEM: effectName(k.from)}); break;
     case "-curestatus": if (k.silent === undefined) put((/^item:/.test(k.from || "") && find("endFromItem", a[1])) || find("end", a[1]), {...P, POKEMON: who(a[0]), ITEM: effectName(k.from)}); break;
     case "-cureteam": put(find("activate", from), P); break;
@@ -68,6 +68,7 @@ export function say(line, state) {
       if (e === "typechange") { put(k.from ? base("typeChangeFromEffect") : base("typeChange"), {...P, TYPE: a[2], EFFECT: effectName(k.from)}); break; }
       if (e === "typeadd") { put(base("typeAdd"), {...P, TYPE: a[2]}); break; }
       if (/^perish\d/.test(e)) { put(find("activate", "perishsong"), {...P, NUMBER: e.slice(-1)}); break; }
+      const best = e.match(/^(quarkdrive|protosynthesis)(\w+)$/); if (best) { put(find("start", best[1]) || "  {POKEMON}'s {STAT} was heightened!", {...P, STAT: STAT[best[2]]}); break; }
       if (/^stockpile/.test(e)) { put(find("start", "stockpile"), {...P, NUMBER: e.slice(-1)}); break; }
       put((k.fatigue !== undefined && find("startFromFatigue", e)) || find("start", e) || base("start"), {...P, SOURCE: who(of), TARGET: who(of), EFFECT: effectName(a[1]), MOVE: a[2] || effectName(k.from)}); break; }
     case "-end": put(find("end", effectId(a[1])) || base("end"), {...P, SOURCE: who(of), EFFECT: effectName(a[1])}); break;
@@ -91,7 +92,9 @@ export function say(line, state) {
       const e = effectId(a[1]);
       if (/^ability:/.test(a[1] || "")) put(base("abilityActivation"), {...P, ABILITY: effectName(a[1])});
       if (e === "confusion") { put(find("activate", "confusion"), P); break; }
-      put(find("activate", e) || find("block", e) || (/^ability:/.test(a[1] || "") ? "" : base("activate")), {...P, TARGET: who(of || a[2]), SOURCE: who(of), EFFECT: effectName(a[1]), MOVE: a[2], ITEM: a[2], ABILITY: a[2], NUMBER: a[2]}); break; }
+      if (e === "trapped") { put(find("start", "trapped"), P); break; }
+      if (/^(bind|clamp|firespin|infestation|magmastorm|sandtomb|snaptrap|thundercage|whirlpool|wrap)$/.test(e)) { put(find("start", e) || "  {POKEMON} was trapped by {MOVE}!", {...P, MOVE: effectName(a[1])}); break; }
+      put(find("activate", e) || find("block", e) || find("start", e) || (/^ability:/.test(a[1] || "") ? "" : base("activate")), {...P, TARGET: who(of || a[2]), SOURCE: who(of), EFFECT: effectName(a[1]), MOVE: a[2], ITEM: a[2], ABILITY: a[2], NUMBER: a[2]}); break; }
     case "-message": out.push("  " + a[0]); break;
     case "-hint": out.push("  (" + a[0] + ")"); break;
     case "win": put(base("winBattle"), {TRAINER: a[0]}); break; case "tie": put(base("tieBattle"), {TRAINER1: state.names.p1, TRAINER2: state.names.p2}); break;
