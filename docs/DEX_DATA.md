@@ -1386,6 +1386,7 @@ technical tool. It is written by hand (no build step), apart from the files belo
 | `supabase/migrations/2026-12-25_claude_lab.sql` | the boards: one closed table, three functions (applied 25 December) |
 | `supabase/migrations/2026-12-27_lab_side_by_side.sql` | everybody's numbers for the diagnosis (applied 27 December) |
 | `supabase/migrations/2026-12-27_lab_journey.sql` | one point per save for the journey (applied 27 December) |
+| `supabase/migrations/2026-12-29_lab_player_and_save.sql` | a row belongs to a player and a save (applied 29 December); what the page gets is now in `private.lab_summary(uuid)` |
 | `supabase/migrations/2026-12-28_guide_profiles.sql` | the walkthrough's progress on a profile (applied 28 December), see docs/GUIDE.md |
 
 - **Checked against the game itself** (Glory of 25 December, in the emulator): name, money, time, Pokedex number, badges, nature, level, place and date of the meeting, Shiny, 58
@@ -1398,7 +1399,9 @@ technical tool. It is written by hand (no build step), apart from the files belo
   `lab_summary` each time, so one new save can move the others too. `USUAL` is what counts before there are enough people (as much as two players), from four journeys with 3 badges.
 - **Friendship and the sum of EVs say nothing in Glory:** a Pokemon is caught at 70 and stands at 255 after a few battles, and the EVs fill up by themselves. The first diagnosis used
   both, so all four players became The Soft Heart.
-- **One row = one journey, not one name.** The row's id is made from the save's hidden Trainer number: a newer save, another device or a new name change the same row. A new game is a new row.
+- **One row = one player and one save.** The page makes a number from the save's hidden Trainer number and sends it with the name; the database puts the two together (`private.lab_row`).
+  A newer save or another device under the same name changes the same row, a new game is a new row, and a new name on the same device moves the row along. Until 29 December the save
+  alone decided, and two friends with the same Trainer number wrote over each other. Without a name the save alone still decides.
 - **The journey** (Arvind's idea): every save that is given becomes a point at its own hour of play (`lab_journey`: badges, caught, steps, Trainer battles, money, medal points), and the page
   fills in the rest with a straight line, dashed before the first save. An older save fills in the past and leaves the player's row as it is. At most 60 points a journey; the first and the
   last are kept. A point has no place and no date, and "Take me down" removes the whole journey.
