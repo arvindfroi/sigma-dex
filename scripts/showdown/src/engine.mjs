@@ -16,7 +16,7 @@ function start(o, replay = []) {
   const teams = o.players.map((p, i) => p.team || randomTeam(D, o.format, new PRNG(String(seed).replace(/.$/, String(i)))));
   for (const [i, t] of teams.entries()) { const bad = o.players[i].team ? validate(D, dex, o.format, t) : []; if (bad.length) { say({type: "refused", player: i, problems: bad}); return; } }
   game = {o: {...o, seed}, teams, choices: [], quiet: true, fmt: FORMATS.find(x => x.id === o.format)};
-  B = new Battle({format: f, formatid: f.id, seed, strictChoices: false, send() {}, p1: {name: o.players[0].name, team: teams[0].map(full)}, p2: {name: o.players[1].name, team: teams[1].map(full)}});
+  B = new Battle({format: f, formatid: f.id, seed, strictChoices: false, send() {}, p1: {name: o.players[0].name, team: teams[0].map(s => full(s, game.fmt.level))}, p2: {name: o.players[1].name, team: teams[1].map(s => full(s, game.fmt.level))}});
   for (const [side, choice] of replay) { apply(side, choice); }
   game.quiet = false;
   sent = [0, 0];
@@ -24,14 +24,14 @@ function start(o, replay = []) {
   computer();
 }
 // a set as the page keeps it -> as the simulator wants it; the holder of a Mega Stone is Mega from the start, as in the game
-function full(s) {
+function full(s, level) {
   let sp = dex.species.get(s.species);
   const stone = dex.items.get(s.item).sigmaMega;
   if (stone && toID(dex.species.get(stone).baseSpecies) === sp.id) sp = dex.species.get(stone);
   const st = (list, or) => ({hp: list?.[0] ?? or, atk: list?.[1] ?? or, def: list?.[2] ?? or, spa: list?.[3] ?? or, spd: list?.[4] ?? or, spe: list?.[5] ?? or});
   const ability = Object.values(sp.abilities).find(a => toID(a) === toID(s.ability)) || sp.abilities[0];
   return {name: s.name || (sp.forme && !sp.requiredItem && sp.baseSpecies) || sp.baseSpecies, species: sp.name, item: s.item, ability, moves: s.moves.filter(Boolean), nature: s.nature || "Serious",
-    gender: sp.gender || s.gender || "", evs: st(s.evs, 0), ivs: st(s.ivs, 31), level: s.level || 100, happiness: s.moves.some(m => toID(m) === "frustration") ? 0 : 255};
+    gender: sp.gender || s.gender || "", evs: st(s.evs, 0), ivs: st(s.ivs, 31), level: level || s.level || 100, happiness: s.moves.some(m => toID(m) === "frustration") ? 0 : 255};
 }
 function apply(side, choice) {
   const s = B[side];

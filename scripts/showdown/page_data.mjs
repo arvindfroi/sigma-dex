@@ -35,17 +35,21 @@ export function pageData(R, G, facts) {
   // ---- the words
   const moves = moveList.map(id => { const m = R.moves[id], d = Dex.moves.get(id), ch = G.moveChanges[id] || {};
     const power = "basePower" in ch ? ch.basePower : m.basePower === null ? 0 : m.basePower;
-    return [m.name, m.type, m.category[0], power, m.accuracy === true ? 0 : m.accuracy, m.pp, origin.moveTexts[id] || (m.ours ? oneLine(m.text) : oneLine(d.shortDesc || d.desc)), m.priority || 0, m.ours ? (G.ourMoves[id].target) : (ch.target || d.target)]; });
+    return [m.name, m.type, m.category === "Status" ? "-" : m.category[0], power, m.accuracy === true ? 0 : m.accuracy, m.pp, origin.moveTexts[id] || (m.ours ? oneLine(m.text) : oneLine(d.shortDesc || d.desc)), m.priority || 0, m.ours ? (G.ourMoves[id].target) : (ch.target || d.target)]; });
   const abilities = Object.fromEntries(Object.entries(R.abilities).map(([id, a]) => [id, [a.name, origin.abilityTexts[id] || (a.ours ? oneLine(a.text) : tidy(Dex.abilities.get(id).shortDesc || a.text))]]));
   const items = Object.fromEntries(allowed.map(i => [toID(i.name), [i.name, i.ours ? `Held by ${R.bySid[i.species].name}: it battles as ${i.form} ${R.bySid[i.species].name}, from the first turn.` : origin.itemTexts[toID(i.name)] || oneLine(Dex.items.get(i.name).shortDesc || Dex.items.get(i.name).desc)]]));
   // ---- sets: the league's where it has some, else the predictor's; only what the release allows
   const league = read(path.join(ROOT, "site/league_sets.json")).species, guess = read(path.join(ROOT, "site/sets.json")).species, sets = {singles: {}, doubles: {}};
-  let dropped = 0;
+  let changed = 0;
   for (const [id, m] of Object.entries(mons)) if (!m.bo) for (const kind of ["singles", "doubles"]) {
     const baseSid = m.f ? mons[m.f].sid : m.sid, from = ((league[m.sid] || {})[kind] || {}).sets || ((guess[m.sid] || guess[baseSid] || {})[kind] || {}).sets || [], learn = new Set(R.learn[id]), out = [];
     for (const s of from) {
       const mv = [...new Set(s.moves.map(toID))].filter(x => learn.has(x));
-      if (mv.length < Math.min(4, s.moves.length)) { dropped++; if (mv.length < 3) continue; }
+      if (mv.length < Math.min(4, s.moves.length)) {                    // a move this release does not teach: the next most used one that it does
+        changed++;
+        for (const [n] of [...(((league[m.sid] || {})[kind] || {}).moves || []), ...(((guess[m.sid] || guess[baseSid] || {})[kind] || {}).moves || [])]) { const x = toID(n); if (mv.length < 4 && learn.has(x) && !mv.includes(x) && !(m.st && !R.moves[x])) mv.push(x); }
+        if (mv.length < 3) continue;
+      }
       const ab = m.a.find(a => toID(a) === toID(s.ability)) || m.a[0], uses = new Set(out.map(o => o[1]));
       let it = m.st || toID(s.item);
       if (!m.st && (!itemIds.has(it) || Object.values(G.stones).some(x => toID(x.name) === it))) it = mv.some(x => R.moves[x].category === "Status") ? "leftovers" : "lifeorb";
@@ -53,12 +57,13 @@ export function pageData(R, G, facts) {
     }
     if (out.length) sets[kind][id] = out.slice(0, 3).map(s => [s[0].map(x => at.get(x)), ...s.slice(1)]);
   }
-  if (dropped) console.log(`${dropped} suggested sets had a move the release does not teach: left out or cut`);
+  if (changed) console.log(`${changed} suggested sets had a move the release does not teach: another one of theirs took its place`);
   // ---- tiers: the page and the engine check teams with these
   const idOf = Object.fromEntries(Object.entries(mons).map(([id, m]) => [m.sid, id])), list = sids => sids.map(s => { if (!idOf[s]) problems.push("tiers.json: no Pokemon " + s); return idOf[s]; });
   const restricted = list(tiers.restricted), ubers = [...restricted, ...list(tiers.ubers_too)];
   // ---- Random Singles: everybody who does not evolve further and has a set; the level evens out strong and weak
-  const pool = Object.keys(mons).filter(id => !mons[id].bo && !mons[id].nfe && sets.singles[id] && sets.singles[id].some(s => s[0].length === 4));
+  // (not Withstar: it stands up again as a 255 HP storm, no level makes up for that)
+  const pool = Object.keys(mons).filter(id => !mons[id].bo && !mons[id].nfe && mons[id].sid !== "withstar" && sets.singles[id] && sets.singles[id].some(s => s[0].length === 4));
   const random = pool.map(id => [id, levels.levels[id] || 80]);
   // ---- teams the computer brings: the best of the league's real teams that the format allows, not two alike
   const teams = {}, D = {v: {name: facts.name}, mons, moves, moveIds: moveList, items, tiers: {restricted, ubers}, formats: FORMATS};

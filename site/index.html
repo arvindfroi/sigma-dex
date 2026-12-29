@@ -11458,6 +11458,12 @@ const CHARS_OPEN = (() => {
   try { if (m) { if (m[1] === "0") localStorage.removeItem("sigma-trainers-open"); else localStorage.setItem("sigma-trainers-open", "1"); }
     return localStorage.getItem("sigma-trainers-open") === "1"; } catch (e) { return false; }
 })();
+// The battle page (site/showdown/, 29 December 2026) waits for Arvind's yes: ?showdown once shows its tab on that device, ?showdown=0 hides it.
+const SHOWDOWN_OPEN = (() => {
+  const m = location.search.match(/[?&]showdown(?:=([01]))?(?:&|$)/);
+  try { if (m) { if (m[1] === "0") localStorage.removeItem("sigma-showdown-open"); else localStorage.setItem("sigma-showdown-open", "1"); }
+    return localStorage.getItem("sigma-showdown-open") === "1"; } catch (e) { return false; }
+})();
 // The launch (Arvind 25.12.2026: "ja du kan legge den ut 10 min før men ha en countdown til 15:00"): 15:00 in Norway. Until then the front page and
 // site/play/ count down; at zero both open by themselves.
 const LAUNCH_AT = Date.UTC(2026, 11, 25, 14, 0, 0), launched = () => Date.now() >= LAUNCH_AT;
@@ -11472,8 +11478,8 @@ let view = FIRST_VIEW;
 // the lab is a page of its own (site/lab/), so its tab leaves this one.
 // 2026-12-26, Arvind: "folk kommer til å trenge hjelp med å spille spillet ... walkthrough trainers faq og pokedex ... vi burde kanskje også ha en slags
 // homepage". The front page is HOME again; WALKTHROUGH, TRAINERS and FAQ are pages of their own (site/guide/, to read only), like the lab and GET GLORY.
-const PAGES = {walk: "guide/#walkthrough", people: "guide/#trainers", faq: "guide/#faq", lab: "lab/", play: "play/"};
-const MAIN_TABS = [["soon", "HOME", "purple"], ["walk", "WALKTHROUGH", "pink"], ["people", "TRAINERS", "blue"], ["species", "POKEDEX", "sky"], ["chars", "TRAINERS (GROUP)", "pink"], ["music", "MUSIC", "blue"], ["faq", "FAQ", "purple"], ["lab", "CLAUDE'S LAB", "blue"], ["play", "GET GLORY", "pink"]].filter(([id]) => (DEX_OPEN || id !== "species") && (CHARS_OPEN || id !== "chars") && (MUSIC_OPEN || id !== "music"));
+const PAGES = {walk: "guide/#walkthrough", people: "guide/#trainers", faq: "guide/#faq", lab: "lab/", play: "play/", showdown: "showdown/"};
+const MAIN_TABS = [["soon", "HOME", "purple"], ["walk", "WALKTHROUGH", "pink"], ["people", "TRAINERS", "blue"], ["species", "POKEDEX", "sky"], ["chars", "TRAINERS (GROUP)", "pink"], ["music", "MUSIC", "blue"], ["showdown", "SHOWDOWN", "pink"], ["faq", "FAQ", "purple"], ["lab", "CLAUDE'S LAB", "blue"], ["play", "GET GLORY", "pink"]].filter(([id]) => (DEX_OPEN || id !== "species") && (CHARS_OPEN || id !== "chars") && (MUSIC_OPEN || id !== "music") && (SHOWDOWN_OPEN || id !== "showdown"));
 const MORE = [["teams", "Teams"], ["board", "Requests"], ["sprites", "Sprites"], ["progress", "Progress"], ["icons", "Icon picker"], ["lost", "Lost and found"], ["evo", "Evolution lines"], ["move", "New moves"], ["ability", "New abilities"], ["balance", "Balance"], ["reorder", "Change dex numbers"]];
 const WIDE_VIEWS = ["board", "progress", "teams", "chars", "battles", "reorder"];
 // What the top screen's dialog box says on each page.

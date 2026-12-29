@@ -18,7 +18,7 @@ export function sigmaDex(Dex, G, facts = {}) {
     Moves[id] = Object.assign({num: num--}, m, rules);
     if (m.self && rules.self) Moves[id].self = Object.assign({}, m.self, rules.self);
   }
-  for (const id of ["attract", "fly"]) Moves[id] = Object.assign({}, Moves[id], ours.moves[id]);
+  for (const id of ["attract", "fly", "endure"]) Moves[id] = Object.assign({}, Moves[id], ours.moves[id]);
   for (const [id, a] of Object.entries(own(origin.abilities))) Abilities[id] = a;
   num = -1000;
   for (const [id, a] of Object.entries(ours.abilities)) {
@@ -46,6 +46,6 @@ export const FORMATS = [
 /** The format as Showdown's battle wants it. */
 export function battleFormat(dex, id) {
   const f = FORMATS.find(x => x.id === id), name = "[Gen 9] Sigma " + f.name;
-  dex.formats.extend([{section: "Sigma"}, {name, mod: "sigma", gameType: f.type, ruleset: [...f.rules, f.level ? "Adjust Level = " + f.level : "Max Level = 100"], team: undefined, searchShow: false}]);
+  dex.formats.extend([{section: "Sigma"}, {name, mod: "sigma", gameType: f.type, ruleset: [...f.rules, "Max Level = 100"], team: undefined, searchShow: false}]);
   return dex.formats.get(name);
 }

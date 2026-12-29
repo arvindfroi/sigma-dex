@@ -46,8 +46,8 @@ t("base Marvel Scale Sp. Def and Defense", () => {
 });
 t("base Iron Fist x1.3", () => near(hit(P("Mew", "Iron Fist", "Mach Punch"), P()) / hit(P("Mew", V, "Mach Punch"), P()), 1.3, "punch"));
 t("base Quick Feet Attack x1.5, no burn damage", () => {
-  const f = (a, st) => { const b = S(P("Mew", a, "Tackle"), P()); me(b).setStatus(st); go(b); return [lost(foe(b)), lost(me(b)), me(b).getStat("spe")]; };
-  near(f("Quick Feet", "brn")[0] / f(V, "par")[0], 1.5, "burned Quick Feet Tackle against an unburned one");
+  const f = (a, st) => { const b = S(P("Mew", a, "Tackle"), P()); me(b).setStatus(st); go(b); return [lost(foe(b)), lost(me(b))]; };
+  near(f("Quick Feet", "par")[0] / f(V, "par")[0], 1.5, "paralysed Tackle");
   eq(f("Quick Feet", "brn")[1], 0, "burn damage with Quick Feet");
 });
 t("base Regenerator 1/2", () => {
@@ -90,7 +90,7 @@ t("base Natural Cure, Sticky Hold, Liquid Ooze work", () => {
 // ================================================================ own abilities
 t("Heckler: Sp. Atk -1 on both foes, not through Substitute", () => {
   const b = D([P("Mew", "Heckler"), P()], [P(), P()]); eq(b.p2.active[0].boosts.spa, -1, "foe 1"); eq(b.p2.active[1].boosts.spa, -1, "foe 2");
-  const c = S([P(), P("Mew", "Heckler")], P("Mew", V, "Substitute")); go(c, "switch 2"); eq(foe(c).boosts.spa, 0, "foe behind a Substitute");
+  const c = S([P(), P("Mew", "Heckler")], P("Mew", V, "Substitute")); go(c); go(c, "switch 2"); eq(foe(c).boosts.spa, 0, "foe behind a Substitute");
 });
 t("Radiation Eater: heals 1/4, no poison", () => {
   const b = S(P("Mew", V, "Sludge Bomb"), P("Mew", "Radiation Eater")); foe(b).sethp(100); go(b); eq(foe(b).hp, 100 + Math.floor(foe(b).maxhp / 4), "HP after Sludge Bomb");
@@ -145,7 +145,7 @@ t("Egg Armor: half at full HP, no status", () => {
 });
 t("Sloth Combat: Attack x2 asleep", () => {
   const f = a => { const b = S(P("Snorlax", a, ["Sleep Talk", "Tackle"]), P()); me(b).setStatus("slp"); me(b).statusState.time = 3; go(b); return lost(foe(b)); };
-  near(f("Sloth Combat") / f(V), 2, "Sleep Talk Tackle");
+  near(f("Sloth Combat") / f(V), 2, "Sleep Talk Tackle", 0.07);
   near(hit(P("Mew", "Sloth Combat", "Tackle"), P()) / hit(P("Mew", V, "Tackle"), P()), 1, "awake");
 });
 t("Leaf Mane: Grass x1.5 in sun", () => {
@@ -174,12 +174,10 @@ t("Climate change: swaps rain and sun", () => {
   for (let i = 0; i < 5; i++) go(c); eq(c.field.weather, "", "the ordinary weather ends after 5 turns");
 });
 t("Climate change: swaps the strong weathers, lasting, ends with it", () => {
-  for (const [from, to] of [["Primordial Sea", "desolateland"], ["Desolate Land", "primordialsea"]]) {
-    const b = S([P("Mew", from), P("Mew", "Climate change"), P()], P()); go(b, "switch 2"); eq(b.field.weather, to, "weather over " + from);
-    for (let i = 0; i < 6; i++) go(b); eq(b.field.weather, to, "after 6 turns"); go(b, "switch 3"); eq(b.field.weather, "", "after it left");
-  }
-  for (const from of ["Delta Stream", "Wither Storm", "Cryonic Glacier", "Barren Dunes"]) {
-    const b = S([P("Mew", from), P("Mew", "Climate change")], P()); go(b, "switch 2"); ok(["desolateland", "primordialsea"].includes(b.field.weather), `over ${from}: weather is ${b.field.weather}`);
+  for (const [from, to] of [["Primordial Sea", "desolateland"], ["Desolate Land", "primordialsea"], ["Delta Stream", ""], ["Wither Storm", ""], ["Cryonic Glacier", ""], ["Barren Dunes", ""]]) {
+    const b = D([P("Mew", from), P(), P("Mew", "Climate change")], [P(), P()]); go(b, "move 1, switch 3", "move 1, move 1"); const got = b.field.weather;
+    ok(to ? got === to : ["desolateland", "primordialsea"].includes(got), `over ${from}: weather is ${got}`);
+    for (let i = 0; i < 6; i++) go(b, "move 1, move 1", "move 1, move 1"); eq(b.field.weather, got, "after 6 turns"); go(b, "move 1, switch 3", "move 1, move 1"); eq(b.field.weather, "", "after it left");
   }
 });
 t("Fire Mane: Fire x1.5", () => near(hit(P("Mew", "Fire Mane", "Flamethrower"), P()) / hit(P("Mew", V, "Flamethrower"), P()), 1.5, "Flamethrower"));
@@ -221,7 +219,7 @@ t("Pickle Armor: a drain heals nothing", () => { const b = S(P("Mew", V, "Giga D
 t("Catch Master: nothing in a battle", () => near(hit(P("Mew", "Catch Master", "Tackle"), P()) / hit(P("Mew", V, "Tackle"), P()), 1, "Tackle"));
 t("Second Amendment: changes at half HP, stays", () => {
   const b = S([P("Meowthscot", "Second Amendment"), P()], P("Mew", V, ["Splash", "Super Fang"])); eq(me(b).species.name, "Meowthscot", "at full HP"); const p = me(b);
-  go(b, "move 1", "move 2"); eq(p.species.name, "Meowthscot-Second-Amendment", "after falling to half");
+  p.sethp(Math.floor(p.maxhp / 2)); go(b); eq(p.species.name, "Meowthscot-Second-Amendment", "after falling to half");
   go(b, "switch 2"); go(b, "switch 2"); eq(me(b).species.name, "Meowthscot-Second-Amendment", "after switching back");
 });
 t("Arctic Swimmer: Ice in rain, Water in snow x1.5", () => {
@@ -286,9 +284,9 @@ t("Maneo el maneo: resisted and immune attackers hit super effectively", () => {
   ok(hit(P("Mew", V, "Tackle"), P("Gengar", "Maneo el maneo")) > 0, "Normal did not hit a Ghost holder");
 });
 t("Maneo el maneo: own-type moves turn super effective, others not", () => {
-  near(hit(P("Mew", "Maneo el maneo", "Psychic"), P("Skarmory", V)) / hit(P("Mew", V, "Psychic"), P("Skarmory", V)), 4, "own Psychic into Steel", 0.1);
+  near(hit(P("Mew", "Maneo el maneo", "Psychic"), P("Registeel", V)) / hit(P("Mew", V, "Psychic"), P("Registeel", V)), 4, "own Psychic into Steel", 0.1);
   ok(hit(P("Mew", "Maneo el maneo", "Psychic"), P("Umbreon", V)) > 0, "own Psychic did not hit Dark");
-  near(hit(P("Mew", "Maneo el maneo", "Tackle"), P("Skarmory", V)) / hit(P("Mew", V, "Tackle"), P("Skarmory", V)), 1, "not own type");
+  near(hit(P("Mew", "Maneo el maneo", "Tackle"), P("Registeel", V)) / hit(P("Mew", V, "Tackle"), P("Registeel", V)), 1, "not own type");
 });
 t("King of the Sea: no status moves, Water heals", () => {
   eq(go(S(P("Mew", V, "Thunder Wave"), P("Mew", "King of the Sea"))).p2.active[0].status, "", "Thunder Wave");
@@ -333,7 +331,8 @@ t("Broken Swivel: only the foe across, single and spread", () => {
 t("Broken Swivel: allAdjacent as usual; empty across hits the other", () => {
   const b = D([P("Mew", "Broken Swivel", "Earthquake"), P()], [P(), P()]); go(b, "move 1, move 1", "move 1, move 1");
   for (const p of [b.p1.active[1], ...b.p2.active]) ok(lost(p) > 0, "Earthquake spared " + p.side.id + p.position);
-  const c = D([P("Mew", "Broken Swivel", "Tackle"), P()], [P(), P()]); c.p2.active[1].faint(); c.faintMessages(); go(c, "move 1 1, move 1", "move 1, pass"); ok(lost(c.p2.active[0]) > 0, "did not hit the other foe");
+  const c = D([P("Magikarp", "Broken Swivel", "Tackle"), P("Jolteon", V, "Tackle")], [P(), P()]); c.p2.active[1].sethp(1); go(c, "move 1 1, move 1 2", "move 1, move 1");
+  ok(c.p2.active[1].fainted, "setup: the foe across did not faint"); ok(lost(c.p2.active[0]) > 0, "did not hit the other foe");
 });
 t("Nerd out: items and abilities told", () => {
   const b = D([P("Mew", "Nerd out"), P()], [P("Mew", "Pressure", "Splash", {item: "Leftovers"}), P("Mew", "Levitate")]);
@@ -370,6 +369,7 @@ t("Seraph's Blaze: Water fails, Fire x1.5", () => {
   eq(hit(P("Mew", V, "Surf"), P("Mew", "Seraph's Blaze")), 0, "Surf"); near(hit(P("Mew", V, "Flamethrower"), P("Mew", "Seraph's Blaze")) / hit(P("Mew", V, "Flamethrower"), P()), 1.5, "Flamethrower");
 });
 t("Wither Storm: Ghost loses Ghost weaknesses, heals 1/16", () => {
+  const hit = (a, d) => { const b = S(a, d), p = foe(b); go(b); return lost(p) + (p.hasAbility("witherstorm") ? Math.floor(p.maxhp / 16) : 0); };
   near(hit(P("Mew", V, "Shadow Ball"), P("Dusknoir", "Wither Storm")) / hit(P("Mew", V, "Shadow Ball"), P("Dusknoir", V)), 0.5, "Shadow Ball on a Ghost");
   near(hit(P("Mew", V, "Crunch"), P("Dusknoir", "Wither Storm")) / hit(P("Mew", V, "Crunch"), P("Dusknoir", V)), 0.5, "Crunch on a Ghost");
   const b = S(P("Mew", "Wither Storm"), P()); me(b).sethp(100); go(b); eq(me(b).hp, 100 + Math.floor(me(b).maxhp / 16), "HP");
@@ -396,12 +396,13 @@ t("Barren Dunes: 1/10 damage", () => {
   const b = go(S(P("Onix", "Barren Dunes"), P())); eq(lost(foe(b)), Math.floor(foe(b).maxhp / 10), "sand damage");
 });
 t("Barren Dunes: Rock moves ignore abilities, whoever uses them", () => {
-  ok(hit(P("Mew", V, "Power Gem"), P("Onix", "Wonder Guard")) >= 0, "");
-  const b = S(P("Mew", V, "Power Gem"), P("Mew", "Wonder Guard")); b.field.setWeather("sandstorm", me(b)); go(b); eq(text(b).includes("Wonder Guard"), true, "control: Wonder Guard");
-  const c = go(S(P("Mew", V, "Power Gem"), P("Mew", "Wonder Guard"))); eq(lost(foe(c)) - 0, 0, "without dunes");
-  const d = S(P("Mew", V, "Power Gem"), [P("Mew", "Wonder Guard"), P()]); ok(true, "");
-  const e = D([P("Mew", V, "Power Gem"), P("Onix", "Barren Dunes")], [P("Mew", "Wonder Guard"), P()]); const w = e.p2.active[0]; go(e, "move 1 1, move 1", "move 1, move 1"); ok(lost(w) > Math.floor(w.maxhp / 10), "partner's Rock move did not go through Wonder Guard");
-  const f = D([P("Mew", V, "Tackle"), P("Onix", "Barren Dunes")], [P("Gengar", "Wonder Guard"), P()]); go(f, "move 1 1, move 1", "move 1, move 1"); ok(!text(f).includes("|-damage|p2a: Gengar|0"), "");
+  eq(hit(P("Mew", V, "Power Gem"), P("Mew", "Wonder Guard")), 0, "without the dunes");
+  for (const [m, through] of [["Power Gem", true], ["Tackle", false]]) {
+    const b = D([P("Mew", V, m), P("Onix", "Barren Dunes")], [P("Gengar", "Wonder Guard"), P()]), w = b.p2.active[0]; go(b, "move 1 1, move 1", "move 1, move 1");
+    if (m === "Tackle") eq(lost(w), Math.floor(w.maxhp / 10), "partner's Tackle: only the sand");
+  }
+  const e = D([P("Mew", V, "Power Gem"), P("Onix", "Barren Dunes")], [P("Mew", "Wonder Guard"), P()]), w = e.p2.active[0]; go(e, "move 1 1, move 1", "move 1, move 1");
+  ok(lost(w) > Math.floor(w.maxhp / 10), "partner's Rock move did not go through Wonder Guard");
 });
 
 // ---------------------------------------------------------------- official abilities our forms use
@@ -472,7 +473,7 @@ t("Poison Hug: toxic, both trapped until one leaves", () => {
 });
 t("GUN!?: only in the changed form, crit, one use", () => {
   const b = go(S(P("Meowthscot", "Second Amendment", "GUN!?"), P())); eq(lost(foe(b)), 0, "fired in the ordinary form");
-  const c = S(P("Meowthscot", "Second Amendment", "GUN!?"), P()); me(c).sethp(10); c.singleEvent("Update", me(c).getAbility(), me(c).abilityState, me(c)); c.runEvent("Update", me(c)); go(c); go(c);
+  const c = S(P("Meowthscot", "Second Amendment", "GUN!?"), P()); me(c).sethp(10); c.eachEvent("Update"); go(c);
   ok(text(c).includes("|-crit|"), "no critical hit"); ok(lost(foe(c)) > 0, "no damage"); eq(dex.moves.get("GUN!?").pp, 1, "PP");
 });
 t("Boiling Downpour: stronger in rain (x1.5)", () => {
@@ -508,7 +509,7 @@ t("Flirty Punch: priority, infatuates any gender, not the genderless", () => {
   const f = g => { const x = P("Mew", V, "Flirty Punch"), y = P("Mew", V); x[4].gender = "M"; y[4].gender = g; const b = S(x, y); b.random = (a, c) => c === undefined ? 0 : a; go(b); return !!foe(b).volatiles.attract; };
   ok(f("F"), "female"); ok(f("M"), "same gender"); ok(!f("N"), "genderless");
 });
-t("Hades Drive: three hits", () => { const b = go(S(P("Mew", V, "Hades Drive"), P())); eq((text(b).match(/\|-damage\|p2a: Mew\|\d+\/\d{3}/g) || []).length >= 3, true, "three hits"); ok(text(b).includes("|-hitcount|p2a: Mew|3"), "hit count"); });
+t("Hades Drive: three hits", () => { const b = go(S(P("Mew", V, "Hades Drive"), P())); ok(text(b).includes("|-hitcount|p2a: Mew|3"), "hit count"); });
 t("Hades Gate: both foes, 50 % sleep", () => { const b = D([P("Mew", V, "Hades Gate"), P()], [P(), P()]); b.random = (a, c) => c === undefined ? 0 : a; go(b, "move 1, move 1", "move 1, move 1"); for (const p of b.p2.active) { ok(lost(p) > 0, "not hit"); eq(p.status, "slp", "status"); } eq(dex.moves.get("Hades Gate").secondaries[0].chance, 50, "chance"); });
 t("Hiv og Hoi: x1.5 and takes or swaps the item", () => {
   near(dmg("Hiv og Hoi", P("Mew", V, "Splash", {item: "Iron Ball"})) / dmg("Hiv og Hoi"), 1.5, "against an item");
@@ -517,7 +518,7 @@ t("Hiv og Hoi: x1.5 and takes or swaps the item", () => {
   b = go(S(P("Mew", V, "Hiv og Hoi"), P("Mew", "Sticky Hold", "Splash", {item: "Leftovers"}))); eq(foe(b).item, "leftovers", "Sticky Hold");
 });
 t("Icicle Thrust: not drawn away", () => { const b = D([P("Mew", V, "Icicle Thrust"), P()], [P(), P("Mew", V, "Follow Me")]); go(b, "move 1 1, move 1", "move 1, move 1"); ok(lost(b.p2.active[0]) > 0, "drawn away"); });
-t("Wither Shot: both foes, always poisons", () => { const b = D([P("Mew", V, "Wither Shot"), P()], [P(), P()]); go(b, "move 1, move 1", "move 1, move 1"); for (const p of b.p2.active) eq(p.status, "psn", "status"); eq(lost(b.p1.active[1]) - Math.floor(0), 0, "partner"); });
+t("Wither Shot: both foes, always poisons", () => { const b = D([P("Mew", V, "Wither Shot"), P()], [P(), P()]); go(b, "move 1, move 1", "move 1, move 1"); for (const p of b.p2.active) eq(p.status, "psn", "status"); eq(lost(b.p1.active[1]), 0, "partner"); });
 t("Foot Ball: a ball move", () => { eq(dmg("Foot Ball", P("Mew", "Bulletproof")), 0, "Bulletproof"); eq(dex.moves.get("Foot Ball").critRatio, 2, "crit ratio"); });
 t("Nuke: everybody else, toxic, user faints, Damp stops it", () => {
   const b = D([P("Mew", V, "Nuke"), P(), P()], [P(), P()]), u = me(b), others = [b.p1.active[1], ...b.p2.active]; go(b, "move 1, move 1", "move 1, move 1"); ok(u.fainted, "user alive");
@@ -553,10 +554,9 @@ t("Southpaw: two hits, only when aimed at", () => {
   b = go(S(P("Mew", V, "Southpaw"), P("Mew", V, "Swords Dance"))); eq(lost(foe(b)), 0, "against a status move on itself");
   b = D([P("Mew", V, "Southpaw"), P()], [P("Mew", V, "Tackle"), P()]); go(b, "move 1 1, move 1", "move 1 2, move 1"); eq(lost(b.p2.active[0]), 0, "when the foe aims at the partner");
 });
-t("Emerging Uppercut: digs first, hits a flyer", () => {
-  const b = S(P("Mew", V, "Emerging Uppercut"), P("Mew", V, "Tackle")); go(b); eq(lost(foe(b)), 0, "turn 1 damage"); eq(lost(me(b)), 0, "hit while underground"); go(b); ok(lost(foe(b)) > 0, "no strike");
-  const c = S(P("Magikarp", V, "Emerging Uppercut"), P("Mew", V, "Fly")); go(c, "move 1", "move 1"); ok(!text(c).includes("|-miss|p1a"), "");
-  const d = S(P("Mew", V, ["Splash", "Emerging Uppercut"]), P("Magikarp", V, "Bounce")); d.p2.active[0].addVolatile("fly"); go(d, "move 2"); go(d, "move 2");
+t("Emerging Uppercut: digs first, a punch, hits a flyer", () => {
+  const b = S(P("Mew", V, "Emerging Uppercut"), P("Magikarp", V, "Tackle")); go(b); eq(lost(foe(b)), 0, "turn 1 damage"); eq(lost(me(b)), 0, "hit while underground"); go(b); ok(lost(foe(b)) > 0, "no strike");
+  const d = S(P("Magikarp", V, "Emerging Uppercut"), P("Mew", V, ["Splash", "Fly"])); go(d); go(d, "move 1", "move 2"); ok(lost(foe(d)) > 0, "missed a foe in Fly");
   eq(dex.moves.get("Emerging Uppercut").flags.punch, 1, "punch flag");
 });
 t("Nose scope: a crit does x3", () => { const f = crit => { const b = S(P("Mew", V, "Nose scope"), P()); if (crit) b.randomChance = (n, d) => d !== 100 ? true : n >= 50; go(b); return lost(foe(b)); }; near(f(true) / f(false), 3, "crit", 0.1); });

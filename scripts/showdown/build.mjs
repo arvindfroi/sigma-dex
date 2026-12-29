@@ -130,6 +130,8 @@ fs.mkdirSync(OUT, {recursive: true});
 fs.writeFileSync(path.join(HERE, "src/facts.mjs"), `// Which release this engine is built for: build.mjs writes this file (releases/${id}.json).\nexport default ${JSON.stringify({name: facts.name, drunkenRageConfuses: facts.drunkenRageConfuses})};\n`);
 const page = pageData(R, generated, facts);
 fs.writeFileSync(path.join(OUT, "data.json"), JSON.stringify(page));
+const {wordsFor} = await import("./words.mjs");
+fs.writeFileSync(path.join(OUT, "words.json"), JSON.stringify(wordsFor(R)));
 const {plugin} = await import("./bundle.mjs");
 const result = await build({entryPoints: [path.join(HERE, "src/engine.mjs")], outfile: path.join(OUT, "engine.js"), bundle: true, minify: true, format: "iife", target: "es2020", platform: "browser",
   legalComments: "none", banner: {js: "/* Pokemon Showdown's simulator (@pkmn/sim), MIT licence, Copyright (c) 2011-2026 Guangcong Luo and other contributors: LICENSE-showdown.txt */"},

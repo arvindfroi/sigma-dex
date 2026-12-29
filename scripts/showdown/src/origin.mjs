@@ -74,7 +74,7 @@ export const abilities = {
   toughclaws: inh({onBasePower(bp, attacker, defender, move) { if (move.category === "Physical") return this.chainModify([5325, 4096]); }}),
   quickfeet: inh({                                                      // Attack too, and a burn does nothing to it
     onModifyAtkPriority: 5,
-    onModifyAtk(atk, pokemon) { if (pokemon.status) return this.chainModify(1.5); },
+    onModifyAtk(atk, pokemon) { if (pokemon.status) return this.chainModify(pokemon.status === "brn" ? 3 : 1.5); },     // the x3 undoes the burn's half
     onDamage(damage, target, source, effect) { if (effect && effect.id === "brn") return false; },
   }),
   sniper: inh({onModifyCritRatio(ratio) { return ratio + 1; }}),

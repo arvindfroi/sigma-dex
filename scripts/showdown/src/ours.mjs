@@ -54,7 +54,7 @@ export const conditions = {
     onFieldResidual() { this.add("-weather", "WitherStorm", "[upkeep]"); this.eachEvent("Weather"); },
     onFieldEnd() { this.add("-weather", "none"); }},
   // Type beam: the target's matchups are upside down until it leaves
-  typeflip: {name: "Type beam", noCopy: true, onStart(pokemon) { this.add("-start", pokemon, "Type beam"); }},
+  typeflip: {name: "typeflip", noCopy: true, onStart(pokemon) { this.add("-start", pokemon, "Type beam"); }},
   // Malevolent Shrine: no way out and 1/8 a turn, until one of the two faints (its owner may switch out)
   malevolentshrine: {name: "MalevolentShrine", noCopy: true,
     onStart(pokemon, source) { this.effectState.owner = source; this.add("-start", pokemon, "MalevolentShrine", "[of] " + source); },
@@ -212,7 +212,7 @@ export const abilities = {
       for (const p of this.getAllActive()) p.m.frost = 3;
     },
     onAnySetWeather() { if (strongNow(this) && !this.strongComing) return false; },
-    onAnySwitchIn(pokemon) { if (strongNow(this) === "cryonicglacier" && !pokemon.m.glacierFroze) pokemon.m.frost = 3; },
+    onAnySwitchOut(pokemon) { if (!pokemon.m.glacierFroze) pokemon.m.frost = 0; },          // (an onAnySwitchIn here would keep the simulator from calling onStart)
     onResidualOrder: 1, onResidualSubOrder: 9,
     onResidual(holder) {                                                // everybody without the Ice type freezes after three turns
       if (strongNow(this) !== "cryonicglacier" || this.getAllActive().find(p => p.hasAbility("cryonicglacier")) !== holder) return;
@@ -230,8 +230,12 @@ export const abilities = {
         if (p.setStatus("frz", holder, this.dex.abilities.get("cryonicglacier"), true)) p.m.glacierFroze = true; else p.m.frost = 3;
       }
     },
-    onAnyWeatherChange() { if (strongNow(this) !== "cryonicglacier") for (const s of this.sides) s.pokemon.forEach(THAW); },
+    onWeatherChange() { if (strongNow(this) !== "cryonicglacier") for (const s of this.sides) s.pokemon.forEach(THAW); },
     onEnd(pokemon) { endStrong(this, pokemon, "cryonicglacier"); if (strongNow(this) !== "cryonicglacier") for (const s of this.sides) s.pokemon.forEach(THAW); }},
+  damp: {inherit: true, onAnyTryMove(target, source, effect) {
+    if (!["explosion", "mindblown", "mistyexplosion", "selfdestruct", "nuke"].includes(effect.id)) return;
+    this.attrLastMove("[still]"); this.add("cant", this.effectState.target, "ability: Damp", effect, "[of] " + target); return false;
+  }},
   feathercoat: {
     onSourceModifyAtkPriority: 6, onSourceModifyAtk(atk, attacker, defender, move) { if (move.type === "Ice") return this.chainModify(0.5); },
     onSourceModifySpAPriority: 5, onSourceModifySpA(atk, attacker, defender, move) { if (move.type === "Ice") return this.chainModify(0.5); },
@@ -430,7 +434,8 @@ export const moves = {
     return this.NOT_FAIL;
   }),
   sirostream: {onAfterMoveSecondarySelf(source) { source.side.addSideCondition("tailwind", source); }},
-  toxiclove: {onHit(target, source) { const love = target.addVolatile("attract", source), bad = target.trySetStatus("tox", source); return !!(love || bad); }},
+  toxiclove: {onTryImmunity(target, source) { return (target.gender === "M" && source.gender === "F") || (target.gender === "F" && source.gender === "M"); },     // fails whole, like Attract
+    onHit(target, source) { const love = target.addVolatile("attract", source), bad = target.trySetStatus("tox", source); return !!(love || bad); }},
   invertedbiteofheaven: {infiltrates: true, ignoreAbility: true},       // and scripts.ignoringItem / ignoringAbility
   flirtypunch: {},                                                      // conditions.attract knows it: any two genders
   hivoghoi: {
@@ -503,6 +508,8 @@ export function onTopOf(data) {
     this.add("-start", pokemon, "Attract");
   }})};
   moves.fly = {inherit: true, condition: upInTheAir};
+  const endure = data.Moves.endure.condition;                           // Inverted Bite of Heaven goes through it
+  moves.endure = {inherit: true, condition: Object.assign({}, endure, {onDamage(damage, target, source, effect) { if (!effect || effect.id !== "invertedbiteofheaven") return endure.onDamage.call(this, damage, target, source, effect); }})};
 }
 
 const CHART = {0: 0, 1: 1, 2: -1};                                      // Showdown's damageTaken -> stages of effectiveness

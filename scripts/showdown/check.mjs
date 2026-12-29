@@ -108,6 +108,7 @@ export function playBuilt(page, each = 2) {
     let out = tell({type: "start", format: f.id, seed: `sodium,${String(k + 1).padStart(32, "0")}`, ai: "p2", level: "hard", players: [{name: "You", team}, {name: "Computer"}]}), steps = 0, last = null;
     const mine = list => list.filter(m => m.type === "update" && m.side === "p1").pop();
     last = mine(out);
+    const lv = new Set((last && last.request ? last.request.side.pokemon : []).map(p => Number((p.details.match(/L(\d+)/) || [0, 100])[1]))); if (f.level && (lv.size !== 1 || !lv.has(f.level))) wrong.push(`${f.name}: level ${[...lv]}, not ${f.level}`);
     while (last && !last.ended && steps++ < 400) { out = tell({type: "choose", side: "p1", choice: "default"}); const next = mine(out); if (!next) { wrong.push(`${f.name}: no answer after "default": ${JSON.stringify(out).slice(0, 300)}`); break; } last = next; }
     if (!last || !last.ended) wrong.push(`${f.name}: battle ${k + 1} did not end`); else n++;
   }
