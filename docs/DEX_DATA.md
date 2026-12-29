@@ -1344,6 +1344,8 @@ Everything is kept in three places:
      again only if the backup holds it at the same size, and only on a night when every picture was downloaded. The
      tries get `pruned_at` and the studio stops listing them. Trainer tries and Pokemon without a set are never
      touched. These two are the only things the backup ever deletes, and it never deletes here.
+     **On ice since 2026-12-29:** run once by hand that day, then switched off (`PRUNE_UNCHOSEN` in `scripts/backup.py`)
+     until new drawings are made again.
    - `backup.log`: one line per night with the free space left; a line with PROBLEMS means something was not copied
      or that less than 3 GB is free. Below 1.5 GB free no new pictures are downloaded, so the disk never fills up.
 

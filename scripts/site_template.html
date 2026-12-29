@@ -3312,7 +3312,11 @@ async function dbRead(path) {
     if (page.length < 1000) return out;
   }
 }
+// Drawing from the website is off (29 Dec 2026, Arvind: nothing new is drawn through it now) and the worker on the drawing
+// PC is stopped. To turn it on again: set this to true and run D:\LocalAI\sigma-worker\start_worker.ps1 on that PC.
+const WEB_DRAWING = false, DRAWING_OFF = "Drawing from the website is switched off for now.";
 async function dbCall(name, args) {
+  if (!WEB_DRAWING && /^request_(tries|anim_preview|trainer(_(anim|back|map|throw|vs))?)$/.test(name)) throw new Error(DRAWING_OFF);
   let response;
   try {
     response = await fetch(DEX.web.url + "/rest/v1/rpc/" + name, {method: "POST", headers: {apikey: DEX.web.key, "Content-Type": "application/json"}, body: JSON.stringify(args)});
@@ -3333,7 +3337,7 @@ async function loadQueue() {
   return {jobs, worker: worker[0], online: worker[0] && Date.now() - new Date(worker[0].seen_at).getTime() < 90000};
 }
 function queueBox(q, speciesId) {
-  if (!q.jobs.length) return h("div", {class: "queue"}, q.online ? "The drawing PC is ready. Nothing is waiting." :
+  if (!q.jobs.length) return h("div", {class: "queue"}, !WEB_DRAWING ? DRAWING_OFF : q.online ? "The drawing PC is ready. Nothing is waiting." :
     h("span", {style: "color:var(--warn)"}, "The drawing PC is off right now. Requests wait in line until it is back."));
   const label = j => (j.species_id === speciesId ? nameOf(j.species_id) : "Another Pokemon") + (j.mode === "tries" ? " (" + j.count + " " + (j.stage === "art" ? "drawing" : j.stage) + (j.count > 1 ? "s" : "") + ")"
     : j.mode === "edit" ? " (a change)" : " (new sprite)") + (j.editor ? " - " + j.editor : "");
@@ -4568,7 +4572,7 @@ function spriteStudio(s, startStep) {
     try {
       await dbCall("pick_try", {p_try: t.id, p_picked: true, p_editor: me()});
       t.picked = true; t.picked_at = new Date().toISOString(); draw();
-      if (guided()) await goOn(t);
+      if (guided() && WEB_DRAWING) await goOn(t);   // drawing off: a pick starts nothing new
     } catch (err) { st.busyMsg = "THAT DID NOT WORK\n" + err.message; draw(); st.busyMsg = ""; }
   }
 
@@ -5834,7 +5838,7 @@ function wholeQueue(el) {
       h("td", {class: "sub"}, j.started_at && j.finished_at ? mmss((new Date(j.finished_at) - new Date(j.started_at)) / 1000) : "—")));
     el.replaceChildren(
       h("div", {class: "qhead"},
-        h("span", {class: "qpc " + (online ? "on" : "off")}, online ? (worker.state && worker.state !== "idle" ? "PC: " + worker.state : "PC: ready") : "PC is off - the line waits until it is back"),
+        h("span", {class: "qpc " + (online ? "on" : "off")}, online ? (worker.state && worker.state !== "idle" ? "PC: " + worker.state : "PC: ready") : !WEB_DRAWING ? DRAWING_OFF : "PC is off - the line waits until it is back"),
         h("span", {class: "sub"}, jobs.length ? (jobs.length - batchT.length) + " in line" + (batchT.length ? " + " + batchT.length + " batch" : "") + " · all done in ~" + mmss(total) : "Nothing in line."),
         h("span", {class: "grow"}), filterBtn("all", "Everyone"), filterBtn("mine", "★ Mine")),
       jobs.length ? (shown.length || (batchT.length && queueFilter === "all") ? h("div", {class: "scroll"}, h("table", {class: "qtable"},

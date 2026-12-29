@@ -398,6 +398,11 @@ Installed on 2026-10-02 on Arvind's Legion:
 | Start script and log | `D:\LocalAI\sigma-worker\run_worker.bat`, `worker.log` |
 | Starts at Windows login | shortcut `sigma-sprite-worker.bat` in the Startup folder (`shell:startup`) |
 
+**Off since 2026-12-29:** nothing new is drawn through the website. The worker is stopped and its Startup shortcut is
+removed, and the website refuses drawing requests (`WEB_DRAWING` in `scripts/site_template.html`). Drawing directly on
+the PC is not affected. To turn it on again, set `WEB_DRAWING` to `true` and run `start_worker.ps1` (it puts the
+shortcut back).
+
 The worker updates its copy of the repository by itself (`git pull`) and restarts when
 something changed, so whoever can push to the repository decides what runs on that PC.
 To stop it: delete the Startup shortcut and end the `python` process running

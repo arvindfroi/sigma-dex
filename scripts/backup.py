@@ -15,6 +15,7 @@ last run (state.json remembers what the last run saw). Three parts, none of whic
 Then the raws of unpicked studio tries that are safely here are removed from the website storage (prune_raws), and
 since 2026-11-23 also every file of a week-old try nobody chose of a Pokemon with a saved sprite set (prune_unchosen):
 the free plan holds 1.1 GB, so this backup is where those files live. Only that ever deletes, and only on the website.
+(prune_unchosen is on ice since 2026-12-29: PRUNE_UNCHOSEN below.)
 A summary of each run is appended to backup.log. Restoring: docs/DEX_DATA.md#backup.
 """
 import datetime
@@ -41,6 +42,8 @@ PICTURE = re.compile(r"^[A-Za-z0-9._-]+(/[A-Za-z0-9._-]+)+\.(png|webp|jpe?g|gif)
 PAGE = 1000
 WARN_FREE_GB = 3      # below this the log says PROBLEMS: the disk is nearly full
 STOP_FREE_GB = 1.5    # below this no new pictures are downloaded, so the backup never fills the disk
+# On ice since 2026-12-29 (run once by hand that day): nothing new is drawn. Set True when drawing starts again.
+PRUNE_UNCHOSEN = False
 
 
 def get(url, key, headers=None):
@@ -240,7 +243,7 @@ def main():
             lines.append(pruned)
     except Exception as error:
         problems.append("raws: %s" % error)
-    if not failed:                  # only when every picture the database points to is here
+    if PRUNE_UNCHOSEN and not failed:   # only when every picture the database points to is here
         try:
             lines.append(prune_unchosen(base, target))
         except Exception as error:
