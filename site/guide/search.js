@@ -1,5 +1,6 @@
 // The search of the whole website (2026-12-26, Arvind: "den search funksjonene de har på nettsiden deres er fin"): one button, one dialog, every page.
 // A page takes it with <script type="module" src=".../guide/search.js"></script>; it puts its button in the header. "/" or Ctrl/Cmd + K opens it.
+import "./name.js";                      // the name button beside it, so every page has both
 const here = new URL(".", import.meta.url).href, site = new URL("../", here).href;
 const el = (tag, attrs, ...kids) => { const e = document.createElement(tag); for (const [k, v] of Object.entries(attrs || {})) if (k.startsWith("on")) e.addEventListener(k.slice(2), v); else if (v != null) e.setAttribute(k, v); e.append(...kids.flat().filter(x => x != null)); return e; };
 export const plain = s => String(s).toLowerCase().replace(/ø/g, "o").replace(/æ/g, "ae").replace(/å/g, "a").normalize("NFKD").replace(/[\u0300-\u036f]/g, "").replace(/['’.]/g, "");

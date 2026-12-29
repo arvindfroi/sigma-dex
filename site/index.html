@@ -62,8 +62,6 @@ header { max-width: 1400px; margin: 0 auto; padding: 14px 16px 10px; display: fl
 header .titles { flex: 1 1 280px; min-width: 0; color: #ffffff; text-shadow: 2px 2px 0 rgba(40, 20, 80, .55); }
 h1 { margin: 0; font-size: 28px; line-height: 1.15; }
 header .sub { color: #fbefff; font-size: 15px; }
-.me { display: flex; align-items: center; gap: 8px; font-size: 14px; color: #ffffff; font-family: var(--display); text-shadow: 1px 1px 0 rgba(40, 20, 80, .6); }
-.me input { width: 170px; }
 .daynight { display: flex; gap: 0; }
 .daynight button { min-height: 0; padding: 4px 10px; font-size: 13px; border-width: 2px; border-bottom-width: 3px; }
 .daynight button[aria-pressed=true] { background: var(--gold); color: #2c2000; border-color: #8a6a10; }
@@ -377,6 +375,12 @@ button.chip[aria-pressed=true] { border-color: var(--gold); background: var(--so
 .ok { color: var(--good); }
 .scroll { overflow-x: auto; }
 .xclose { display: none; }
+/* the bar above a Pokemon's page: the one before, where you are, the one after */
+.stepbar { position: sticky; top: 0; z-index: 4; display: flex; justify-content: space-between; align-items: center; gap: 10px; margin: 0 9px 4px; padding: 4px; background: var(--panel); border: 3px solid var(--edge); }
+.stepbar button { flex: 0 1 270px; min-width: 0; display: flex; align-items: center; gap: 8px; padding: 1px 10px; min-height: 40px; font-family: var(--display); font-size: 16px; border-width: 2px; border-bottom-width: 4px; } .stepbar .next { justify-content: flex-end; }
+.stepbar button i { font-style: normal; color: var(--cursor); } .stepbar button img { width: 32px; height: 32px; object-fit: contain; image-rendering: pixelated; } .stepbar button span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.stepbar .at { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 2px 14px; font-family: var(--display); white-space: nowrap; } .stepbar .at b { font-weight: 400; font-size: 17px; } .stepbar .at small { font-size: 13px; color: var(--muted); }
+.stepbar kbd { font: inherit; color: #2c2840; background: #efe9f6; border-bottom: 2px solid #a99fc4; padding: 0 5px; margin-right: 2px; }
 
 /* sprite studio (inside the bottom screen, which then spans the width) */
 .step { display: flex; gap: 10px; align-items: baseline; margin: 18px 0 8px; }
@@ -521,8 +525,6 @@ canvas.pcbox { width: 360px; max-width: 100%; image-rendering: pixelated; border
   nav > button, nav summary { font-size: 14px; }
   header { padding: 12px 16px 8px; }
   h1 { font-size: 22px; }
-  .me { flex-basis: 100%; }
-  .me input { flex: 1; width: auto; }
   .grid { grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); }
   dialog { width: 100%; max-width: 100%; height: 100vh; height: 100dvh; max-height: 100vh; max-height: 100dvh; margin: 0; overscroll-behavior: contain; background: var(--bg) var(--dots); background-size: 16px 16px; }
   .screen { flex-basis: 100%; margin: 6px 4px; }
@@ -535,6 +537,7 @@ canvas.pcbox { width: 360px; max-width: 100%; image-rendering: pixelated; border
   .dlg { min-height: 0; font-size: 15px; }
   .namebar h3 { font-size: 22px; }
   .todo { columns: 1; }
+  .stepbar { margin: 0 4px 2px; gap: 6px; padding: 3px; } .stepbar button { flex: 1 1 0; padding: 1px 7px; gap: 5px; font-size: 14px; } .stepbar .at small { display: none; }
   .xclose { display: block; position: sticky; bottom: 14px; margin: 14px 4px -10px auto; min-width: 96px; z-index: 3; }
   .balance { min-width: 560px; }
   .badges { grid-template-columns: repeat(2, minmax(0, 1fr)); }
@@ -1489,10 +1492,10 @@ body.soon #home > .screen.bottom { flex: 1 1 100%; min-height: 0; } body.soon #p
 body.soon #home > .screen.top .dlg { flex: 1 1 auto; margin: 0; }
 body.soon #home > .screen.top .dlg::after { display: none; }
 @media (max-width: 640px) { body.soon #home > .screen.top { padding: 14px 10px; } .soonrow { flex-direction: column; align-items: stretch; gap: 14px; } .soonrow img { align-self: center; } }
-body.soon .me, body.soon #welcomebar { display: none; }
+body.soon #welcomebar { display: none; }
 .whererows { display: grid; gap: 0; } .whererows > div { display: flex; flex-wrap: wrap; gap: 0 12px; border-top: 2px dashed var(--line); padding: 5px 2px; } .whererows a { flex: 0 0 200px; text-decoration: none; } .whererows a:hover { text-decoration: underline; } .whererows span { flex: 1 1 200px; color: var(--muted); font-size: 15px; }
 /* a visitor reads the Pokedex; the group (?dex) also gets its tools */
-body.noname .me, body.visitor #lacks, body.visitor #show, body.visitor #sort option:is([value^="complete"], [value^="people"], [value^="claude"], [value^="changed"]) { display: none !important; }
+body.visitor #lacks, body.visitor #show, body.visitor #sort option:is([value^="complete"], [value^="people"], [value^="claude"], [value^="changed"]) { display: none !important; }
 @media (max-width: 760px) { body.visitor #nav { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; } body.visitor #nav > button { flex: none; } }   /* one row of tabs to swipe, as on the help pages */
 @media (max-width: 760px) { body.visitor #home[data-view="species"] > .screen.top { display: none; } }   /* phones hide its text; without the counters the frame is empty */
 </style>
@@ -1505,7 +1508,7 @@ body.noname .me, body.visitor #lacks, body.visitor #show, body.visitor #sort opt
   </div>
   <div class="daynight" id="daynight" role="group" aria-label="Day or night"></div>
   <div class="spoilwrap"><span class="spoillabel" aria-hidden="true">SPOILERS</span><div class="daynight" id="spoilers" role="group" aria-label="Spoilers: visible, names only or no spoilers"></div></div>
-  <label class="me">NAME <input id="me" maxlength="40" placeholder="Discord name (optional)" autocomplete="nickname"></label>
+  <input id="me" type="hidden">
 </header></div>
 <div id="welcomebar" hidden></div>
 <nav id="nav" aria-label="Pages"></nav>
@@ -1672,7 +1675,8 @@ function blurPic(src) {
 }
 // "Emil Something" -> "Emil": a name of two or more capitalised words is a full name; the site keeps only the first one.
 const shortName = n => { const s = String(n || "").trim(); return /^\p{Lu}[\p{L}'\u2019-]*(?:\s+\p{Lu}[\p{L}'\u2019-]*)+$/u.test(s) ? s.split(/\s+/)[0] : s; };
-const me = () => shortName(document.getElementById("me").value);   // optional: saving never needs a name (Arvind, 15 Nov 2026); only claiming a trainer asks for one
+const me = () => shortName(document.getElementById("me").value);   // the name button at the top (guide/name.js). Optional: saving never needs a name (Arvind, 15 Nov 2026); only claiming a trainer asks for one
+const setMe = n => { document.getElementById("me").value = shortName(n); if (window.sigmaName) window.sigmaName.set(n); else remember.set("editor", shortName(n)); };
 let bySlot, byId;
 function index() { bySlot = new Map(DEX.species.map(s => [s.data.dex, s])); byId = new Map(DEX.species.map(s => [s.id, s])); }
 
@@ -1750,7 +1754,6 @@ function learnPeople(extra) {
 // The same person under another name (Arvind, 2026-11-12): BUST is Magnus, johadelet is Johannes.
 const PERSON_ALIASES = {bust: "Magnus", johadelet: "Johannes"};
 const person = n => { const s = shortName(n), k = s.toLowerCase(); return personMap.get((PERSON_ALIASES[k] || "").toLowerCase()) || PERSON_ALIASES[k] || personMap.get(k) || s; };
-const people = () => [...new Set(personMap.values())].sort((a, b) => a.localeCompare(b));
 const designersOf = s => splitNames((s.data.credits || {}).designer).map(person);
 
 // What a Pokemon still needs before it can be put into the game (same rule as the game export).
@@ -1818,7 +1821,7 @@ function showDialog(...content) {
   dialog.scrollTop = 0;
 }
 function closeDialog() {
-  shown = null;
+  backToCard();
   document.getElementById("dialog").close();
   if (location.hash) history.replaceState(null, "", location.pathname + location.search);
 }
@@ -2040,7 +2043,7 @@ function openDetail(s, tab, step) {                  // step: the sprite studio 
   const d = s.data, tabs = DETAIL_TABS.filter(([id]) => (!["sprite", "shiny", "cry"].includes(id) || DEX.web.url) && (!s.form || FORM_TABS.includes(id)) && (DEX_EDIT || VISITOR_TABS.includes(id)));
   if (location.hash !== "#" + pageId(s)) history.replaceState(null, "", "#" + pageId(s));
   const top = monTop(s);
-  shown = {s, top};
+  shown = {s, top, tab};
   const studio = tab === "sprite" ? spriteStudio(s, step || null) : null;      // the sprite studio brings its own top screen (the set)
   const maker = tab === "shiny" ? shinyMaker(s) : tab === "cry" ? cryMaker(s) : null;   // so do the shiny and cry makers
   const pages = {info: s.form ? formInfoPage : infoPage, skills: skillsPage, moves: movesTab, pictures: s => picturesTab(s, null, top), more: moreTab};
@@ -2054,7 +2057,50 @@ function openDetail(s, tab, step) {                  // step: the sprite studio 
     formChips(s.form ? s.form.base : s, s.form ? s.form.index : null),
     DEX_EDIT && s.pending ? h("div", {class: "notice info", style: "margin:0 0 6px"}, "Saved" + (s.pending.editor ? " by " + s.pending.editor : "") + ". It is checked and stored within about 15 minutes.") : null,
     studio ? studio.bottom : maker ? maker.bottom : h("div", {class: "page"}, pages[tab](s, top)));
-  showDialog(h("div", {class: "ds" + (studio ? " studio" : "")}, studio ? studio.top : maker ? maker.top : top.el, bottom));
+  showDialog(stepBar(s, tab, tabs.length), h("div", {class: "ds" + (studio ? " studio" : "")}, studio ? studio.top : maker ? maker.top : top.el, bottom));
+}
+
+// From one Pokemon to the next without closing (29 December 2026, Arvind: "piler som lar oss gå frem og tilbake samt ... hotkeys"): in the order of the list behind the
+// page, with its filters and sorting. Arrow buttons, the arrow keys, a swipe on a phone; the numbers for the tabs, S the shiny. The drawing tabs keep their own keys and have no arrows.
+const STEP_TABS = [...VISITOR_TABS, "pictures"];
+let dexOrder = [];                                   // what the list shows now (render, renderList)
+function neighbours(s) {
+  const mon = s.form ? s.form.base : s, list = dexOrder.includes(mon) ? dexOrder : DEX.species.slice().sort((a, b) => a.data.dex - b.data.dex), i = list.indexOf(mon), n = list.length;
+  return i < 0 || n < 2 ? null : {at: i + 1, of: n, prev: list[(i + n - 1) % n], next: list[(i + 1) % n]};
+}
+function stepBar(s, tab, tabs) {
+  const n = STEP_TABS.includes(tab) ? neighbours(s) : null; if (!n) return null;
+  const go = way => { const o = n[way], ds = DEX.ds_sprites[o.id] || {}; h("img", {src: ds.front, alt: ""});      // fetched now, so it is there at once
+    const kids = [h("i", {"aria-hidden": "true"}, way === "prev" ? "\u25c0" : "\u25b6"), ds.icon ? h("img", {class: "px", src: ds.icon, alt: ""}) : null, h("span", {}, o.data.name)];
+    return h("button", {type: "button", class: way, "aria-label": (way === "prev" ? "Previous: " : "Next: ") + o.data.name, onclick: () => { stepTo(way); document.querySelector("#detail .stepbar ." + way)?.focus(); }}, way === "prev" ? kids : kids.reverse()); };
+  return h("div", {class: "stepbar"}, go("prev"), h("div", {class: "at"}, h("b", {}, n.at + " / " + n.of), h("small", {}, h("kbd", {}, "\u25c0"), h("kbd", {}, "\u25b6"), " next ", h("kbd", {}, "1"), "-", h("kbd", {}, String(tabs)), " tabs ", h("kbd", {}, "S"), " shiny ", h("kbd", {}, "Esc"), " close")), go("next"));
+}
+function stepTo(way) { const n = shown && neighbours(shown.s); if (n) openDetail(n[way], shown.tab); }
+// After closing: the card of the Pokemon you ended on, not the one you began with.
+function backToCard() {
+  const s = shown && (shown.s.form ? shown.s.form.base : shown.s); shown = null;
+  if (s && view === "species") requestAnimationFrame(() => { const card = document.querySelector('#grid [data-mon="' + s.id + '"]'); if (card) { card.scrollIntoView({block: "nearest"}); card.focus({preventScroll: true}); } });
+}
+function dexKeys(ev) {
+  const dialog = document.getElementById("dialog"), at = ev.target || {};
+  if (ev.defaultPrevented || ev.ctrlKey || ev.metaKey || ev.altKey || ev.shiftKey || /^(INPUT|TEXTAREA|SELECT)$/.test(at.tagName) || at.isContentEditable || document.querySelector("dialog[open]:not(#dialog)")) return;
+  const way = {ArrowLeft: "prev", ArrowRight: "next"}[ev.key];
+  if (dialog.open) {
+    if (!shown || !STEP_TABS.includes(shown.tab) || document.querySelector("#detail form")) return;
+    const button = /^[1-9]$/.test(ev.key) ? document.querySelectorAll('#detail .screen-tabs [role="tab"]')[ev.key - 1] : /^s$/i.test(ev.key) ? document.querySelector("#detail .shinytoggle:not(:disabled)") : null;
+    if (way) { ev.preventDefault(); stepTo(way); } else if (button) { ev.preventDefault(); button.click(); }
+    return;
+  }
+  if (view !== "species" || !at.dataset || !at.dataset.mon) return;      // in the list: from card to card, once one of them is chosen
+  const cards = [...document.querySelectorAll("#grid [data-mon]")], row = cards.filter(c => c.offsetTop === cards[0].offsetTop).length, step = {ArrowLeft: -1, ArrowRight: 1, ArrowUp: -row, ArrowDown: row}[ev.key];
+  if (!step) return; ev.preventDefault();
+  const to = cards[cards.indexOf(at) + step]; if (to) { to.focus({preventScroll: true}); to.scrollIntoView({block: "nearest"}); }
+}
+function dexSwipe(dialog) {
+  let from = null; const wide = el => { const box = el.closest(".scroll"); return box && box.scrollWidth > box.clientWidth + 2; };
+  dialog.addEventListener("touchstart", ev => { const t = ev.touches[0]; from = ev.touches.length === 1 && !ev.target.closest("input, select, textarea, canvas, form") && !wide(ev.target) && t.clientX > 24 && t.clientX < innerWidth - 24 ? {x: t.clientX, y: t.clientY, t: Date.now()} : null; }, {passive: true});
+  dialog.addEventListener("touchend", ev => { const t = ev.changedTouches[0], f = from; from = null; if (!f || !shown || !STEP_TABS.includes(shown.tab) || document.querySelector("#detail form")) return;
+    const dx = t.clientX - f.x, dy = t.clientY - f.y; if (Date.now() - f.t < 700 && Math.abs(dx) > 60 && Math.abs(dx) > 2.5 * Math.abs(dy)) stepTo(dx < 0 ? "next" : "prev"); }, {passive: true});
 }
 
 function infoPage(s, top) {
@@ -6732,7 +6778,7 @@ function renderCharacterPage(c) {
       const go = () => {
         const n = box.value.trim();
         if (!n) { note.textContent = "Write your Discord name, so the group knows who this trainer is."; box.focus(); return; }
-        document.getElementById("me").value = shortName(n); remember.set("editor", shortName(n));
+        setMe(n);
         claimNow(note);
       };
       box.addEventListener("keydown", ev => { if (ev.key === "Enter") go(); });
@@ -11358,6 +11404,7 @@ function doneBar(s) {
 function renderList(list) {
   const {key, dir} = listSort;
   list = list.slice().sort((a, b) => { const x = listValue(a, key), y = listValue(b, key); return (x > y ? 1 : x < y ? -1 : a.data.dex - b.data.dex) * dir; });
+  dexOrder = list;
   const head = h("tr", {}, h("th", {}, ""), listCols().map(([k, label]) => h("th", {class: STATS.some(([sk]) => sk === k) || ["bst", "complete"].includes(k) ? "num" : k === "changed" ? "when" : null,
     "aria-sort": key === k ? (dir > 0 ? "ascending" : "descending") : null, title: "Sort by " + label,
     onclick: () => { listSort = key === k ? {key: k, dir: -dir} : {key: k, dir: STATS.some(([sk]) => sk === k) || NEWEST_FIRST.includes(k) ? -1 : 1}; document.getElementById("sort").value = ""; render(); }},
@@ -11365,7 +11412,7 @@ function renderList(list) {
   const stat = v => h("td", {class: "num" + (v >= 0 && v < 50 ? " stat-lo" : v >= 110 ? " stat-hi" : "")}, v >= 0 ? String(v) : "\u2014");
   const rows = list.map(s => {
     const d = s.data, ab = d.abilities || {}, ds = DEX.ds_sprites[s.id], pic = ds && ds.icon ? {src: ds.icon, pixel: true} : portrait(s);
-    return h("tr", {class: "mon", tabindex: "0", onclick: () => openDetail(s), onkeydown: ev => ev.key === "Enter" && openDetail(s), onmouseenter: () => preview(s), onfocus: () => preview(s)},
+    return h("tr", {class: "mon", tabindex: "0", "data-mon": s.id, onclick: () => openDetail(s), onkeydown: ev => ev.key === "Enter" && openDetail(s), onmouseenter: () => preview(s), onfocus: () => preview(s)},
       h("td", {}, pic ? h("img", {class: "ico" + (pic.pixel ? " px" : ""), src: pic.src, alt: "", loading: "lazy"}) : ""),
       h("td", {class: "sub"}, pad(d.dex)),
       h("td", {class: "nm"}, d.name, (d.forms || []).length ? h("span", {class: "formnote"}, " +" + d.forms.length + (d.forms.length === 1 ? " form" : " forms")) : null, DEX_EDIT && s.pending ? h("span", {class: "pending"}, " edited") : null, DEX_EDIT && s.problems.length ? h("span", {class: "badge need", style: "margin-left:4px", title: "Has warnings"}, "!") : null),
@@ -11604,7 +11651,7 @@ function renderNav() {
     h("div", {class: "menu"}, MORE.filter(([id]) => (id !== "reorder" && id !== "lost" && id !== "sprites") || DEX.web.url).map(([id]) => h("button", {type: "button", onclick: go(id)}, label(id)))));
   document.getElementById("nav").replaceChildren(
     ...MAIN_TABS.filter(([id]) => (id !== "sprites" && id !== "chars") || DEX.web.url).map(([id, text, c]) => h("button", {type: "button", "data-c": c, "aria-pressed": String(view === id || (id === "chars" && view === "battles")), onclick: PAGES[id] ? () => { location.href = PAGES[id]; } : go(id)}, text)), ...(DEX_EDIT ? [more] : []));
-  document.body.classList.toggle("visitor", !DEX_EDIT); document.body.classList.toggle("noname", !DEX_EDIT && !CHARS_OPEN);
+  document.body.classList.toggle("visitor", !DEX_EDIT);
   document.getElementById("tools").style.display = ["species", "move", "ability", "lost"].includes(view) ? "" : "none";
   for (const id of ["type", "stage", "designer", "lacks", "sort"]) document.getElementById(id).style.display = view === "species" ? "" : "none";
   const lay = document.getElementById("layout");
@@ -11687,11 +11734,12 @@ function render() {
     const {key, dir} = listSort;
     matching.sort((a, b) => { const x = listValue(a, key), y = listValue(b, key); return (x > y ? 1 : x < y ? -1 : a.data.dex - b.data.dex) * dir; });
   }
+  dexOrder = matching;
   if (layout === "list" && matching.length) renderList(matching);
   for (const s of layout === "list" ? [] : matching) {
     const pic = portrait(s);
     const secret = NOSPOIL.names && s.id && !NOSPOIL.shown.has(s.id);
-    grid.append(h("button", {class: "card", onclick: secret ? () => { showSecret([s.id]); render(); } : () => openDetail(s), onmouseenter: () => preview(s), onfocus: () => preview(s)},
+    grid.append(h("button", {class: "card", "data-mon": s.id, onclick: secret ? () => { showSecret([s.id]); render(); } : () => openDetail(s), onmouseenter: () => preview(s), onfocus: () => preview(s)},
       h("div", {class: "pic"}, pic ? h("img", {class: pic.pixel ? "px" : null, src: pic.src, alt: "", loading: "lazy"}) : h("span", {class: "letter"}, (s.data.name || "?")[0])),
       h("div", {class: "num"}, "No." + pad(s.data.dex), DEX_EDIT && s.problems.length ? h("span", {class: "badge need", style: "margin-left:6px", title: "Has warnings"}, "!") : null),
       h("div", {class: "name"}, s.data.name), h("div", {class: "types"}, (s.data.types || []).map(typeChip)),
@@ -12531,9 +12579,7 @@ if (NOSPOIL.names) {
 const meBox = document.getElementById("me");
 meBox.value = shortName(remember.get("editor"));     // a full name saved before 20 Dec 2026 becomes the first name
 if (meBox.value !== String(remember.get("editor") || "").trim()) remember.set("editor", meBox.value);
-let meRedraw = null;
-meBox.addEventListener("input", () => { remember.set("editor", meBox.value.trim());
-  clearTimeout(meRedraw); meRedraw = setTimeout(drawWelcome, 500); });
+addEventListener("sigma-name", ev => { const n = person(ev.detail); meBox.value = n; if (n !== ev.detail) window.sigmaName.set(n); drawWelcome(); });      // from the name button; person() writes a known name the group's way
 DEX.species.forEach(derive); index();
 document.getElementById("type").append(...DEX.types.map(t => h("option", {value: t}, t)));
 refreshLists();
@@ -12547,14 +12593,11 @@ document.getElementById("sort").addEventListener("input", ev => {
 });
 learnPeople();
 document.getElementById("designer").append(...[...new Set(DEX.species.flatMap(designersOf))].sort((a, b) => a.localeCompare(b)).map(d => h("option", {value: d}, d)));
-// The name box suggests the group's names, so everyone writes theirs the same way; the browser remembers it.
-document.body.append(h("datalist", {id: "people"}, people().map(n => h("option", {value: n}))));
-meBox.setAttribute("list", "people");
-meBox.addEventListener("change", () => { const n = person(meBox.value); if (n && n !== meBox.value.trim()) { meBox.value = n; remember.set("editor", n); } });
 document.getElementById("lacks").append(h("option", {value: "*game"}, "Not playable in the game yet"), h("option", {value: "*sprite"}, "No sprite yet"), h("option", {value: "*unsure"}, "Claude is unsure about something"),
   ...DEX.checks.filter(([section]) => section !== "Art").map(([, label]) => h("option", {value: label}, "Missing " + label)));
 document.getElementById("dialog").addEventListener("click", ev => { if (ev.target.id === "dialog" && !document.querySelector("#detail form")) closeDialog(); });
-document.getElementById("dialog").addEventListener("cancel", () => { shown = null; if (location.hash) history.replaceState(null, "", location.pathname + location.search); });
+document.getElementById("dialog").addEventListener("cancel", () => { backToCard(); if (location.hash) history.replaceState(null, "", location.pathname + location.search); });
+document.addEventListener("keydown", dexKeys); dexSwipe(document.getElementById("dialog"));
 document.addEventListener("click", ev => { for (const d of document.querySelectorAll("nav details[open]")) if (!d.contains(ev.target)) d.open = false; });
 if (DEX_EDIT && takeSharedTeam()) view = "teams";
 if (DEX_OPEN && location.hash === "#pokedex") view = "species";      // the POKEDEX tab on site/play/

@@ -1406,6 +1406,6 @@ technical tool. It is written by hand (no build step), apart from the files belo
   fills in the rest with a straight line, dashed before the first save. An older save fills in the past and leaves the player's row as it is. At most 60 points a journey; the first and the
   last are kept. A point has no place and no date, and "Take me down" removes the whole journey.
 - **Public names only:** the page only knows public Pokemon and people; what the player has not met is a shadow. `build_data.py` stops on names that are not public.
-- **On the boards** goes, after the button is pressed: the name from the website's NAME field (or none), numbers and the hour of play they are from, medals, team and caught species. Never nicknames, places or dates.
+- **On the boards** goes, after the button is pressed: the name from the button at the top of the page (`site/guide/name.js`, or none), numbers and the hour of play they are from, medals, team and caught species. Never nicknames, places or dates.
 
 Tests: `scripts/lab/make_test_save.py DIR`, then `node scripts/lab/test.mjs DIR`. To see the boards with invented people: `scripts/lab/test_everybody.js` in the console.

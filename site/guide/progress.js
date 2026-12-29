@@ -1,5 +1,6 @@
 // What the player has done. Kept on this device; with a profile it also lies in the website's database (supabase/migrations/2026-12-28_guide_profiles.sql) and follows
 // the player from the phone to the computer. A profile is a name and a code of eight letters; who has the code has the progress, nothing else is asked for or stored.
+import {name as siteName, setName} from "./name.js";
 const API = {url: "https://hlkabnevaljtrbldgeqm.supabase.co", key: "sb_publishable_wCNbjGSHaUnR-Iur5Z86SA_RlJetVYW"}, LETTERS = "23456789ABCDEFGHJKLMNPQRSTUVWXYZ";
 const read = (k, d) => { try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch (e) { return d; } }, write = (k, v) => { try { v == null ? localStorage.removeItem(k) : localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} };
 const now = () => Math.round(Date.now() / 1000);
@@ -14,7 +15,6 @@ export function jot(k, v) { notes[k] = [v, now()]; write("sigma-guide-notes", no
 export const count = keys => keys.filter(is).length;
 // ---- the profile
 export const profile = () => me, status = () => state;
-const siteName = () => { try { return localStorage.getItem("sigma-editor") || ""; } catch (e) { return ""; } };
 export const suggest = () => me?.name || siteName();
 const mix = () => { const out = {}; for (const k of Object.keys(done)) out[k] = done[k]; return out; };
 async function ask(body) { const r = await fetch(API.url + "/rest/v1/rpc/guide_sync", {method: "POST", headers: {apikey: API.key, Authorization: "Bearer " + API.key, "Content-Type": "application/json"}, body: JSON.stringify(body)}); if (!r.ok) throw Error(String(r.status)); return r.json(); }
@@ -31,8 +31,9 @@ export async function sync() {
   catch (e) { state = "offline"; } busy = false; tell("state");
 }
 const later = () => { if (!me) return; clearTimeout(wait); wait = setTimeout(sync, 1800); };
-export async function make(name) { const r = crypto.getRandomValues(new Uint8Array(8)), code = [...r].map(b => LETTERS[b & 31]).join(""); name = String(name || "").trim().slice(0, 24); const x = await ask({p_code: code, p_name: name, p_done: mix(), p_notes: notes, p_new: true}); if (x === null) throw Error("taken"); me = {code, name}; write("sigma-guide-me", me); state = "saved"; tell("state"); return me; }
-export async function join(code) { code = clean(code); if (code.length !== 8) return false; const x = await ask({p_code: code, p_name: "", p_done: mix(), p_notes: notes, p_new: false}); if (x === null) return false; me = {code, name: x.name || ""}; write("sigma-guide-me", me); take(x); state = "saved"; tell("state"); return true; }
+export async function make(name) { const r = crypto.getRandomValues(new Uint8Array(8)), code = [...r].map(b => LETTERS[b & 31]).join(""); name = String(name || "").trim().slice(0, 24); const x = await ask({p_code: code, p_name: name, p_done: mix(), p_notes: notes, p_new: true}); if (x === null) throw Error("taken"); me = {code, name}; write("sigma-guide-me", me); if (!siteName()) setName(name); state = "saved"; tell("state"); return me; }
+export async function join(code) { code = clean(code); if (code.length !== 8) return false; const x = await ask({p_code: code, p_name: "", p_done: mix(), p_notes: notes, p_new: false}); if (x === null) return false; me = {code, name: x.name || ""}; write("sigma-guide-me", me); if (!siteName()) setName(me.name); take(x); state = "saved"; tell("state"); return true; }
 export function leave() { me = null; write("sigma-guide-me", null); state = ""; tell("state"); }
+addEventListener("sigma-name", () => tell("state"));      // the name button at the top
 addEventListener("storage", e => { if (e.key === "sigma-guide-done") { done = read(e.key, {}); tell("done"); } if (e.key === "sigma-guide-notes") { notes = read(e.key, {}); tell("notes"); } });
 document.addEventListener("visibilitychange", () => { if (document.visibilityState === "visible") sync(); }); setInterval(() => { if (document.visibilityState === "visible") sync(); }, 45000); if (me) setTimeout(sync, 300);

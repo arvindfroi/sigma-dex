@@ -4,6 +4,7 @@ import {analyse, called, fmt, hoursText, luck, natureOf, remark, since, sortOut,
 import {world, picture, DOORS} from './world.js';
 import {journey} from './journey.js';
 import {medal, tier} from './medals.js';
+import {name as myName, setName, tidy} from '../guide/name.js';      // who you are on the website: the button at the top
 
 // The boards: three functions in the website's database (supabase/migrations/2026-12-25_claude_lab.sql). Both values are public by design (data/config.yaml).
 let API = {url: 'https://hlkabnevaljtrbldgeqm.supabase.co', key: 'sb_publishable_wCNbjGSHaUnR-Iur5Z86SA_RlJetVYW'};
@@ -179,25 +180,23 @@ const BOARDS = [['money', 'The Richest', 'Money in the pocket'], ['points', 'The
   ['battles', 'Looking for Trouble', 'Trainer battles'], ['spent', 'The Big Spender', 'Money spent'], ['wild', 'Deepest in the Grass', 'Wild Pokémon met'], ['shiny', 'The Shiniest', 'Shiny Pokémon'], ['eggs', 'The Egg Farm', 'Eggs hatched'], ['fishAway', 'The Fish Are Winning', 'Fish that got away']];
 const value = (k, v) => k === 'minutes' ? `${fmt.n0(Math.floor(v / 60))} h` : k === 'pace' ? hoursText(-v) : fmt.n0(v), nth = n => n + (n % 100 > 10 && n % 100 < 14 ? 'th' : ['th', 'st', 'nd', 'rd'][n % 10] || 'th'), nameOf = x => x.who || `Subject ${x.n}`;
 const slotOf = id => Object.keys(data.mons).find(k => data.mons[k][0] === id), PUBLIC = ['leafing', 'torchbat', 'waffy'];
-const profile = () => { try { return localStorage.getItem('sigma-editor') || ''; } catch { return ''; } };                  // the NAME field of the website
-const firstName = n => { const s = n.trim(); return (/^\p{Lu}[\p{L}'’-]*(?:\s+\p{Lu}[\p{L}'’-]*)+$/u.test(s) ? s.split(/\s+/)[0] : s).slice(0, 20); };      // as on the website: "Emil Something" -> "Emil"
 // The same save gets the same id on every device, and nobody can guess it from the page. Two players can have the same one, so the database puts it together with the name: a row = a player and a save.
 async function journeyId(s = save) {
   const b = new Uint8Array(await crypto.subtle.digest('SHA-256', new TextEncoder().encode(`claudes-lab:${GAME}:${s.seal}`))), x = [...b.slice(0, 16)].map(v => v.toString(16).padStart(2, '0')).join('');
   return `${x.slice(0, 8)}-${x.slice(8, 12)}-8${x.slice(13, 16)}-a${x.slice(17, 20)}-${x.slice(20, 32)}`;
 }
-// who this save's owner is on the boards: the name it went up with from this device, or else the website's NAME
-const whoIs = id => { const joined = store.get('sigma-lab-share'); return (joined && joined.id === id ? joined.who : firstName(profile())) || null; };
+// who this save's owner is on the boards: the name it went up with from this device, or else the name at the top
+const whoIs = id => { const joined = store.get('sigma-lab-share'); return (joined && joined.id === id ? joined.who : myName()) || null; };
 async function share(who) {
   const c = save.counters || {}, r = result.numbers, idOf = k => data.mons[k][0], id = await journeyId(), joined = store.get('sigma-lab-share');
   await call('lab_share', {p: {id, who, ...(joined && joined.id === id ? {was: joined.who} : {}), game: GAME, minutes: r.minutes, badges: r.badges, champion: r.champion, points: r.points, money: Math.min(save.money, 9999999), spent: c.spent || 0, steps: r.steps, wild: r.wild, battles: r.battles, eggs: r.eggs, fishAway: r.fishAway, shiny: r.shiny, type: r.type, habits: result.type.habits,
     starter: r.starter ? idOf(r.starter) : null, team: r.team.map(idOf), caught: save.caught.map(idOf), medals: r.medals}});
-  store.set('sigma-lab-share', {id, who});
+  store.set('sigma-lab-share', {id, who}); if (who) setName(who);
 }
 async function loadEverybody(update) {
   API = globalThis.LAB_API || API;
   const id = save && !example ? await journeyId() : null, joined = store.get('sigma-lab-share');
-  if (update && joined && joined.id === id) await share(joined.who).catch(() => {});      // on the boards already: a newer save updates them by itself
+  if (update && joined && joined.id === id) await share(joined.who ? myName() || joined.who : '').catch(() => {});      // on the boards already: a newer save updates them by itself. Who chose no name there stays without
   try { const me = id || (joined && joined.id) || null; everybody = await call('lab_summary', {me, who: me && whoIs(me)}); } catch { return; }
   const e = everybody, box = $('everybody-here'); if (!e || !box) return;
   const kinds = new Map(), list = e.numbers || []; sortOut(list).forEach((x, i) => kinds.set(list[i].n, list[i].me && result && !example ? result.type.id : x.id)); const typeOf = x => kinds.get(x.n) || x.type;      // told again from everybody's newest numbers
@@ -210,8 +209,8 @@ async function loadEverybody(update) {
   // the button that puts you up there
   const note = h('p', {role: 'status', class: 'small'}, 'Goes up: your name, or none, your numbers and the hour of play they are from, medals, team and what you have caught. Stays with you: nicknames, places, dates and the save itself.');
   if (save && !example) {
-    const name = h('input', {id: 'who', maxlength: 20, placeholder: 'No name, just a number', autocomplete: 'nickname', value: joined && joined.id === id ? joined.who || '' : firstName(profile())}), press = async (ev, f) => { ev.target.disabled = true; try { await f(); room.burst(320, 100, 40); await loadEverybody(); } catch { ev.target.disabled = false; note.textContent = 'It did not get through. Try again in a moment.'; } };
-    kids.push(h('div', {class: 'join panel'}, h('div', {}, h('h3', {}, on ? 'You are on the boards' : 'Put yourself on the boards'), note), h('label', {}, 'Name', name), h('button', {class: on ? '' : 'big', onclick: ev => press(ev, () => share(firstName(name.value)))}, on ? 'CHANGE NAME' : 'COUNT ME IN'), on ? h('button', {class: 'quiet', onclick: ev => press(ev, async () => { await call('lab_remove', {gone: id, who: whoIs(id)}); store.set('sigma-lab-share', null); })}, 'Take me down') : null));
+    const name = h('input', {id: 'who', maxlength: 20, placeholder: 'No name, just a number', autocomplete: 'nickname', value: joined && joined.id === id ? joined.who || '' : myName()}), press = async (ev, f) => { ev.target.disabled = true; try { await f(); room.burst(320, 100, 40); await loadEverybody(); } catch { ev.target.disabled = false; note.textContent = 'It did not get through. Try again in a moment.'; } };
+    kids.push(h('div', {class: 'join panel'}, h('div', {}, h('h3', {}, on ? 'You are on the boards' : 'Put yourself on the boards'), note), h('label', {}, 'Name', name), h('button', {class: on ? '' : 'big', onclick: ev => press(ev, () => share(tidy(name.value)))}, on ? 'CHANGE NAME' : 'COUNT ME IN'), on ? h('button', {class: 'quiet', onclick: ev => press(ev, async () => { await call('lab_remove', {gone: id, who: whoIs(id)}); store.set('sigma-lab-share', null); })}, 'Take me down') : null));
   } else kids.push(h('div', {class: 'join panel'}, h('div', {}, h('h3', {}, e.players ? 'There is room for one more' : 'Nobody is up here yet'), h('p', {class: 'small'}, 'Give Claude your save, and you can put yourself on the boards.')), giveButton('GIVE HIM YOUR SAVE')));
 
   if (e.players) {
@@ -239,6 +238,11 @@ async function loadEverybody(update) {
   box.replaceChildren(section('everyone', 'Everybody', null, ...kids)); if (!$('signs').querySelector('[href="#everyone"]')) $('signs').append(h('a', {href: '#everyone'}, 'Everybody'));
   const here = box.querySelector('.stop.here'), road = box.querySelector('.road'); if (here && road) road.scrollLeft = here.offsetLeft - road.clientWidth / 2 + 30;
 }
+
+addEventListener('sigma-name', async ev => {                          // changed at the top of the page: the row on the boards gets the new name too
+  if (!everybody || busy) return; const joined = store.get('sigma-lab-share');
+  if (ev.detail && joined && joined.who && joined.who !== ev.detail && save && !example && joined.id === await journeyId()) await share(ev.detail).catch(() => {}); loadEverybody();
+});
 
 // ---- the door opens
 $('file').addEventListener('change', e => { const f = e.target.files[0]; e.target.value = ''; if (f) take(f); });
