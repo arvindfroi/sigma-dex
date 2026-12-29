@@ -37,6 +37,13 @@ for (const [ab, move] of [["Overgrow", "Energy Ball"], ["Blaze", "Flamethrower"]
   near(f(ab, half + 5) / f(V, half + 5), 1, ab + " above half HP");
 });
 t("base Swarm x0.75 on super effective", () => near(hit(P("Mew", V, "Ember"), P("Scizor", "Swarm")) / hit(P("Mew", V, "Ember"), P("Scizor", V)), 0.75, "Fire on Bug/Steel"));
+t("base Tough Claws x1.3 on every move", () => { for (const m of ["Tackle", "Surf", "Swift"]) near(hit(P("Mew", "Tough Claws", m), P()) / hit(P("Mew", V, m), P()), 1.3, m); });
+t("base Pressure: a foe's move costs 1 PP", () => eq(16 - me(go(S(P("Mew", V, "Air Slash"), P("Mew", "Pressure")))).moveSlots[0].pp % 100, 16 - (me(S(P("Mew", V, "Air Slash"), P())).moveSlots[0].pp - 1) % 100, "PP"));
+t("base Hidden Power 60", () => near(hit(P("Mew", V, "Hidden Power"), P("Snorlax", V)) / hit(P("Mew", V, "Dark Pulse"), P("Snorlax", V)), 0.75, "against Dark Pulse", 0.4));
+t("base Avalanche doubles after a hit", () => { const f = m => { const b = S(P("Snorlax", V, "Avalanche"), P("Mew", V, m)); const p = foe(b); go(b); return lost(p); }; near(f("Swift") / f("Splash"), 2, "hit first"); });
+t("base Petal Dance locks in", () => { const b = go(S(P("Mew", V, ["Petal Dance", "Splash"]), P("Snorlax", V))); ok(me(b).volatiles.lockedmove, "not locked in"); });
+t("base Corrosion: Steel stays immune to Poison moves", () => eq(hit(P("Mew", "Corrosion", "Sludge Bomb"), P("Registeel", V)), 0, "damage"));
+t("base Effect Spore 50 %", () => { const b = S(P("Mew", V, "Tackle"), P("Mew", "Effect Spore")); b.randomChance = (n, d) => n * 2 >= d; go(b); ok(["slp", "par", "psn"].includes(me(b).status), "no condition: " + me(b).status); });
 for (const ab of ["Limber", "Shell Armor"]) t("base " + ab + " Defense x1.25", () => near(hit(P("Mew", V, "Tackle"), P("Mew", ab)) / hit(P("Mew", V, "Tackle"), P()), 0.8, "physical damage taken"));
 t("base Marvel Scale Sp. Def and Defense", () => {
   for (const m of ["Swift", "Tackle"]) {

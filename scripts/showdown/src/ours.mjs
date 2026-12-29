@@ -514,12 +514,11 @@ export function onTopOf(data) {
 
 const CHART = {0: 0, 1: 1, 2: -1};                                      // Showdown's damageTaken -> stages of effectiveness
 export const pokemonScripts = {
-  /** One type of the target against a move: how many times doubled or halved, or "immune". Type beam, Maneo el maneo, Corrosion and the Wither Storm change it. */
+  /** One type of the target against a move: how many times doubled or halved, or "immune". Type beam, Maneo el maneo and the Wither Storm change it. */
   matchup(move, type) {
     const b = this.battle, code = b.dex.types.get(type).damageTaken[move.type];
     let r = code === 3 ? "immune" : CHART[code] || 0;
     const bad = v => v === "immune" || v < 0, user = b.activePokemon && b.activePokemon !== this ? b.activePokemon : null;
-    if (user && move.type === "Poison" && type === "Steel" && user.hasAbility("corrosion")) r = 1;
     if (this.hasAbility("maneoelmaneo") && !b.suppressingAbility(this)) { if (bad(r)) r = 1; }
     else if (user && user.hasAbility("maneoelmaneo") && user.hasType(move.type) && bad(r)) r = 1;
     if (this.volatiles["typeflip"]) r = r === 1 ? -1 : bad(r) ? 1 : r;

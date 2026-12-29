@@ -14,7 +14,6 @@ const HERE = import.meta.dirname, read = f => JSON.parse(fs.readFileSync(f, "utf
 
 const CODE = "the simulator does this in code, not in its table: the same effect", FIVE = "stat 91 in the record = all five stats";
 const MEANT = {                                                          // field: {move: why}
-  power: {hiddenpower: "measured in the game: it hits like 90"},
   accuracy: {clangoroussoul: "a move on the user itself never misses"},
   effects: {ancientpower: FIVE, noretreat: FIVE, clangoroussoul: FIVE, memento: CODE, secretpower: "paralyzes 30 %, as on a plain battlefield", shellsmash: CODE, partingshot: CODE, venomdrench: CODE,
     magneticflux: CODE, strengthsap: CODE, stuffcheeks: CODE, takeheart: CODE, dragoncheer: CODE, alluringvoice: "confuses only a target whose stats rose this turn", psychicnoise: CODE},

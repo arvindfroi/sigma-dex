@@ -4498,5 +4498,7836 @@
     "foeStatus": ""
    }
   ]
+ },
+ {
+  "name": "q1_just",
+  "say": "Justified hit by Bite: Attack +2",
+  "trials": 0,
+  "plan": [
+   0
+  ],
+  "pre": [],
+  "ours": {
+   "hp": 500,
+   "max": 500,
+   "stats": [
+    200,
+    200,
+    200,
+    200,
+    300
+   ],
+   "types": [
+    "Normal"
+   ],
+   "ability": "Run Away",
+   "item": "",
+   "moves": [
+    "Bite"
+   ]
+  },
+  "foe": {
+   "hp": 651,
+   "max": 651,
+   "stats": [
+    149,
+    182,
+    166,
+    166,
+    116
+   ],
+   "types": [
+    "Normal"
+   ],
+   "ability": "Justified",
+   "item": "",
+   "moves": [
+    "Splash"
+   ]
+  },
+  "start": {
+   "ours": 500,
+   "foe": 651
+  },
+  "turns": [
+   {
+    "ours": 500,
+    "foe": 600,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "2,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   }
+  ]
+ },
+ {
+  "name": "q2_tackle",
+  "say": "Tough Claws: Tackle x1.3",
+  "trials": 10,
+  "plan": [
+   0
+  ],
+  "pre": [],
+  "ours": {
+   "hp": 500,
+   "max": 500,
+   "stats": [
+    200,
+    200,
+    200,
+    200,
+    300
+   ],
+   "types": [
+    "Normal"
+   ],
+   "ability": "Tough Claws",
+   "item": "",
+   "moves": [
+    "Tackle"
+   ]
+  },
+  "foe": {
+   "hp": 651,
+   "max": 651,
+   "stats": [
+    149,
+    182,
+    166,
+    166,
+    116
+   ],
+   "types": [
+    "Normal"
+   ],
+   "ability": "Run Away",
+   "item": "",
+   "moves": [
+    "Splash"
+   ]
+  },
+  "start": {
+   "ours": 500,
+   "foe": 651
+  },
+  "turns": [
+   {
+    "ours": 500,
+    "foe": 584,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 582,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 581,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 579,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 578,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 588,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 587,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 585,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 584,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 582,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 581,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 579,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 579,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 576,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 588,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 587,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 584,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 584,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 581,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 581,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 578,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 578,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 587,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 587,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   }
+  ]
+ },
+ {
+  "name": "q2_rslide",
+  "say": "Tough Claws: Rock Slide x1.3, no contact needed",
+  "trials": 10,
+  "plan": [
+   0
+  ],
+  "pre": [],
+  "ours": {
+   "hp": 500,
+   "max": 500,
+   "stats": [
+    200,
+    200,
+    200,
+    200,
+    300
+   ],
+   "types": [
+    "Normal"
+   ],
+   "ability": "Tough Claws",
+   "item": "",
+   "moves": [
+    "Rock Slide"
+   ]
+  },
+  "foe": {
+   "hp": 651,
+   "max": 651,
+   "stats": [
+    149,
+    182,
+    166,
+    166,
+    116
+   ],
+   "types": [
+    "Normal"
+   ],
+   "ability": "Run Away",
+   "item": "",
+   "moves": [
+    "Splash"
+   ]
+  },
+  "start": {
+   "ours": 500,
+   "foe": 651
+  },
+  "turns": [
+   {
+    "ours": 500,
+    "foe": 568,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 567,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 565,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 562,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 561,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 573,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 572,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 570,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 569,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 566,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 565,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 563,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 562,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 559,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 573,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 651,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 569,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 568,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 565,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 564,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 561,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 560,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 572,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 571,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   }
+  ]
+ },
+ {
+  "name": "q2_quake",
+  "say": "Tough Claws: Earthquake x1.3",
+  "trials": 10,
+  "plan": [
+   0
+  ],
+  "pre": [],
+  "ours": {
+   "hp": 500,
+   "max": 500,
+   "stats": [
+    200,
+    200,
+    200,
+    200,
+    300
+   ],
+   "types": [
+    "Normal"
+   ],
+   "ability": "Tough Claws",
+   "item": "",
+   "moves": [
+    "Earthquake"
+   ]
+  },
+  "foe": {
+   "hp": 651,
+   "max": 651,
+   "stats": [
+    149,
+    182,
+    166,
+    166,
+    116
+   ],
+   "types": [
+    "Normal"
+   ],
+   "ability": "Run Away",
+   "item": "",
+   "moves": [
+    "Splash"
+   ]
+  },
+  "start": {
+   "ours": 500,
+   "foe": 651
+  },
+  "turns": [
+   {
+    "ours": 500,
+    "foe": 540,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 539,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 537,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 533,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 532,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 548,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 547,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 543,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 542,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 538,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 537,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 534,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 533,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 529,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 548,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 545,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 542,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 540,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 537,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 536,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 532,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 531,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 547,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 545,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   }
+  ]
+ },
+ {
+  "name": "q2_surf",
+  "say": "Tough Claws: Surf x1.3, a special move",
+  "trials": 10,
+  "plan": [
+   0
+  ],
+  "pre": [],
+  "ours": {
+   "hp": 500,
+   "max": 500,
+   "stats": [
+    200,
+    200,
+    200,
+    200,
+    300
+   ],
+   "types": [
+    "Normal"
+   ],
+   "ability": "Tough Claws",
+   "item": "",
+   "moves": [
+    "Surf"
+   ]
+  },
+  "foe": {
+   "hp": 651,
+   "max": 651,
+   "stats": [
+    149,
+    182,
+    166,
+    166,
+    116
+   ],
+   "types": [
+    "Normal"
+   ],
+   "ability": "Run Away",
+   "item": "",
+   "moves": [
+    "Splash"
+   ]
+  },
+  "start": {
+   "ours": 500,
+   "foe": 651
+  },
+  "turns": [
+   {
+    "ours": 500,
+    "foe": 542,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 541,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 539,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 535,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 534,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 549,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 548,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 545,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 543,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 540,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   }
+  ]
+ },
+ {
+  "name": "q3_ff_stage",
+  "say": "Flash Fire hit by Ember: Sp. Atk +1 each time",
+  "trials": 0,
+  "plan": [
+   0,
+   1
+  ],
+  "pre": [],
+  "ours": {
+   "hp": 500,
+   "max": 500,
+   "stats": [
+    200,
+    200,
+    200,
+    200,
+    300
+   ],
+   "types": [
+    "Normal"
+   ],
+   "ability": "Flash Fire",
+   "item": "",
+   "moves": [
+    "Splash",
+    "Splash"
+   ]
+  },
+  "foe": {
+   "hp": 651,
+   "max": 651,
+   "stats": [
+    149,
+    182,
+    166,
+    166,
+    116
+   ],
+   "types": [
+    "Normal"
+   ],
+   "ability": "Run Away",
+   "item": "",
+   "moves": [
+    "Ember"
+   ]
+  },
+  "start": {
+   "ours": 500,
+   "foe": 651
+  },
+  "turns": [
+   {
+    "ours": 500,
+    "foe": 651,
+    "oursStages": "0,0,1,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 651,
+    "oursStages": "0,0,2,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   }
+  ]
+ },
+ {
+  "name": "q4_wp",
+  "say": "Weakness Policy: Attack and Sp. Atk +4",
+  "trials": 0,
+  "plan": [
+   0
+  ],
+  "pre": [],
+  "ours": {
+   "hp": 500,
+   "max": 500,
+   "stats": [
+    200,
+    200,
+    200,
+    200,
+    300
+   ],
+   "types": [
+    "Normal"
+   ],
+   "ability": "Run Away",
+   "item": "",
+   "moves": [
+    "Aura Sphere"
+   ]
+  },
+  "foe": {
+   "hp": 651,
+   "max": 651,
+   "stats": [
+    149,
+    182,
+    166,
+    166,
+    116
+   ],
+   "types": [
+    "Normal"
+   ],
+   "ability": "Run Away",
+   "item": "Weakness Policy",
+   "moves": [
+    "Splash"
+   ]
+  },
+  "start": {
+   "ours": 500,
+   "foe": 651
+  },
+  "turns": [
+   {
+    "ours": 500,
+    "foe": 489,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "4,0,4,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   }
+  ]
+ },
+ {
+  "name": "q5_barmor",
+  "say": "Battle Armor: contact costs the attacker 1/8",
+  "trials": 20,
+  "plan": [
+   0
+  ],
+  "pre": [],
+  "ours": {
+   "hp": 500,
+   "max": 500,
+   "stats": [
+    200,
+    200,
+    200,
+    200,
+    300
+   ],
+   "types": [
+    "Normal"
+   ],
+   "ability": "Run Away",
+   "item": "",
+   "moves": [
+    "Tackle"
+   ]
+  },
+  "foe": {
+   "hp": 651,
+   "max": 651,
+   "stats": [
+    149,
+    182,
+    166,
+    166,
+    116
+   ],
+   "types": [
+    "Normal"
+   ],
+   "ability": "Battle Armor",
+   "item": "",
+   "moves": [
+    "Splash"
+   ]
+  },
+  "start": {
+   "ours": 500,
+   "foe": 651
+  },
+  "turns": [
+   {
+    "ours": 438,
+    "foe": 603,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 438,
+    "foe": 596,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 438,
+    "foe": 599,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 438,
+    "foe": 600,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 438,
+    "foe": 603,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 438,
+    "foe": 596,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 438,
+    "foe": 597,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 438,
+    "foe": 600,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 438,
+    "foe": 602,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 438,
+    "foe": 596,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 438,
+    "foe": 597,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 438,
+    "foe": 600,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 438,
+    "foe": 602,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 438,
+    "foe": 596,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 438,
+    "foe": 597,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 438,
+    "foe": 600,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 438,
+    "foe": 602,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 438,
+    "foe": 594,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 438,
+    "foe": 597,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 438,
+    "foe": 599,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   }
+  ]
+ },
+ {
+  "name": "q7_hp",
+  "say": "Hidden Power has power 60",
+  "trials": 10,
+  "plan": [
+   0
+  ],
+  "pre": [],
+  "ours": {
+   "hp": 500,
+   "max": 500,
+   "stats": [
+    200,
+    200,
+    200,
+    200,
+    300
+   ],
+   "types": [
+    "Normal"
+   ],
+   "ability": "Run Away",
+   "item": "",
+   "moves": [
+    "Hidden Power"
+   ]
+  },
+  "foe": {
+   "hp": 651,
+   "max": 651,
+   "stats": [
+    149,
+    182,
+    166,
+    166,
+    116
+   ],
+   "types": [
+    "Normal"
+   ],
+   "ability": "Run Away",
+   "item": "",
+   "moves": [
+    "Splash"
+   ]
+  },
+  "start": {
+   "ours": 500,
+   "foe": 651
+  },
+  "turns": [
+   {
+    "ours": 500,
+    "foe": 595,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 594,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 593,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 591,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 591,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 599,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 598,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 596,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 596,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 594,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   }
+  ]
+ },
+ {
+  "name": "q7_dp",
+  "say": "Dark Pulse, the measure for it",
+  "trials": 10,
+  "plan": [
+   0
+  ],
+  "pre": [],
+  "ours": {
+   "hp": 500,
+   "max": 500,
+   "stats": [
+    200,
+    200,
+    200,
+    200,
+    300
+   ],
+   "types": [
+    "Normal"
+   ],
+   "ability": "Run Away",
+   "item": "",
+   "moves": [
+    "Dark Pulse"
+   ]
+  },
+  "foe": {
+   "hp": 651,
+   "max": 651,
+   "stats": [
+    149,
+    182,
+    166,
+    166,
+    116
+   ],
+   "types": [
+    "Normal"
+   ],
+   "ability": "Run Away",
+   "item": "",
+   "moves": [
+    "Splash"
+   ]
+  },
+  "start": {
+   "ours": 500,
+   "foe": 651
+  },
+  "turns": [
+   {
+    "ours": 500,
+    "foe": 577,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 576,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 574,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 572,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 571,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 582,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 581,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 579,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 578,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 575,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   }
+  ]
+ },
+ {
+  "name": "q8_hit",
+  "say": "Avalanche after being hit: double",
+  "trials": 10,
+  "plan": [
+   0
+  ],
+  "pre": [],
+  "ours": {
+   "hp": 500,
+   "max": 500,
+   "stats": [
+    200,
+    200,
+    200,
+    200,
+    10
+   ],
+   "types": [
+    "Normal"
+   ],
+   "ability": "Run Away",
+   "item": "",
+   "moves": [
+    "Avalanche"
+   ]
+  },
+  "foe": {
+   "hp": 651,
+   "max": 651,
+   "stats": [
+    149,
+    182,
+    166,
+    166,
+    116
+   ],
+   "types": [
+    "Normal"
+   ],
+   "ability": "Run Away",
+   "item": "",
+   "moves": [
+    "Tackle"
+   ]
+  },
+  "start": {
+   "ours": 500,
+   "foe": 651
+  },
+  "turns": [
+   {
+    "ours": 464,
+    "foe": 527,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 464,
+    "foe": 528,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 463,
+    "foe": 530,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 461,
+    "foe": 528,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 461,
+    "foe": 530,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 467,
+    "foe": 532,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 466,
+    "foe": 532,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 464,
+    "foe": 511,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 464,
+    "foe": 651,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 463,
+    "foe": 513,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   }
+  ]
+ },
+ {
+  "name": "q8_nothit",
+  "say": "Avalanche without: 75",
+  "trials": 10,
+  "plan": [
+   0
+  ],
+  "pre": [],
+  "ours": {
+   "hp": 500,
+   "max": 500,
+   "stats": [
+    200,
+    200,
+    200,
+    200,
+    10
+   ],
+   "types": [
+    "Normal"
+   ],
+   "ability": "Run Away",
+   "item": "",
+   "moves": [
+    "Avalanche"
+   ]
+  },
+  "foe": {
+   "hp": 651,
+   "max": 651,
+   "stats": [
+    149,
+    182,
+    166,
+    166,
+    116
+   ],
+   "types": [
+    "Normal"
+   ],
+   "ability": "Run Away",
+   "item": "",
+   "moves": [
+    "Splash"
+   ]
+  },
+  "start": {
+   "ours": 500,
+   "foe": 651
+  },
+  "turns": [
+   {
+    "ours": 500,
+    "foe": 587,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 586,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 585,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 583,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 582,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 591,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 590,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 588,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 588,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 585,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   }
+  ]
+ },
+ {
+  "name": "q10_petal0",
+  "say": "Petal Dance locks in for 2 or 3 turns",
+  "trials": 0,
+  "plan": [
+   0,
+   1,
+   1,
+   1
+  ],
+  "pre": [],
+  "ours": {
+   "hp": 500,
+   "max": 500,
+   "stats": [
+    200,
+    200,
+    200,
+    200,
+    300
+   ],
+   "types": [
+    "Normal"
+   ],
+   "ability": "Run Away",
+   "item": "",
+   "moves": [
+    "Petal Dance",
+    "Splash"
+   ]
+  },
+  "foe": {
+   "hp": 651,
+   "max": 651,
+   "stats": [
+    149,
+    182,
+    166,
+    166,
+    116
+   ],
+   "types": [
+    "Normal"
+   ],
+   "ability": "Run Away",
+   "item": "",
+   "moves": [
+    "Splash"
+   ]
+  },
+  "start": {
+   "ours": 500,
+   "foe": 651
+  },
+  "turns": [
+   {
+    "ours": 500,
+    "foe": 450,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 450,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 467,
+    "foe": 450,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 467,
+    "foe": 450,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   }
+  ]
+ },
+ {
+  "name": "q10_petal1",
+  "say": "Petal Dance locks in, again",
+  "trials": 0,
+  "plan": [
+   0,
+   1,
+   1,
+   1
+  ],
+  "pre": [],
+  "ours": {
+   "hp": 500,
+   "max": 500,
+   "stats": [
+    200,
+    200,
+    200,
+    200,
+    300
+   ],
+   "types": [
+    "Normal"
+   ],
+   "ability": "Run Away",
+   "item": "",
+   "moves": [
+    "Petal Dance",
+    "Splash"
+   ]
+  },
+  "foe": {
+   "hp": 651,
+   "max": 651,
+   "stats": [
+    149,
+    182,
+    166,
+    166,
+    116
+   ],
+   "types": [
+    "Normal"
+   ],
+   "ability": "Run Away",
+   "item": "",
+   "moves": [
+    "Splash"
+   ]
+  },
+  "start": {
+   "ours": 500,
+   "foe": 651
+  },
+  "turns": [
+   {
+    "ours": 500,
+    "foe": 438,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 467,
+    "foe": 438,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 467,
+    "foe": 438,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 467,
+    "foe": 438,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   }
+  ]
+ },
+ {
+  "name": "q11_volt0",
+  "say": "Volt Tackle has no recoil",
+  "trials": 0,
+  "plan": [
+   0
+  ],
+  "pre": [],
+  "ours": {
+   "hp": 500,
+   "max": 500,
+   "stats": [
+    200,
+    200,
+    200,
+    200,
+    300
+   ],
+   "types": [
+    "Normal"
+   ],
+   "ability": "Run Away",
+   "item": "",
+   "moves": [
+    "Volt Tackle"
+   ]
+  },
+  "foe": {
+   "hp": 651,
+   "max": 651,
+   "stats": [
+    149,
+    182,
+    166,
+    166,
+    116
+   ],
+   "types": [
+    "Normal"
+   ],
+   "ability": "Run Away",
+   "item": "",
+   "moves": [
+    "Splash"
+   ]
+  },
+  "start": {
+   "ours": 500,
+   "foe": 651
+  },
+  "turns": [
+   {
+    "ours": 500,
+    "foe": 566,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   }
+  ]
+ },
+ {
+  "name": "q12_shell_phys",
+  "say": "Shell Armor: physical damage x0.8",
+  "trials": 10,
+  "plan": [
+   0
+  ],
+  "pre": [],
+  "ours": {
+   "hp": 500,
+   "max": 500,
+   "stats": [
+    200,
+    200,
+    200,
+    200,
+    300
+   ],
+   "types": [
+    "Normal"
+   ],
+   "ability": "Run Away",
+   "item": "",
+   "moves": [
+    "Tackle"
+   ]
+  },
+  "foe": {
+   "hp": 651,
+   "max": 651,
+   "stats": [
+    149,
+    182,
+    166,
+    166,
+    116
+   ],
+   "types": [
+    "Normal"
+   ],
+   "ability": "Shell Armor",
+   "item": "",
+   "moves": [
+    "Splash"
+   ]
+  },
+  "start": {
+   "ours": 500,
+   "foe": 651
+  },
+  "turns": [
+   {
+    "ours": 500,
+    "foe": 612,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 606,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 609,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 611,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 612,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 606,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 608,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 611,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 612,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 606,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   }
+  ]
+ },
+ {
+  "name": "q12_shell_spec",
+  "say": "Shell Armor: special damage as usual",
+  "trials": 10,
+  "plan": [
+   0
+  ],
+  "pre": [],
+  "ours": {
+   "hp": 500,
+   "max": 500,
+   "stats": [
+    200,
+    200,
+    200,
+    200,
+    300
+   ],
+   "types": [
+    "Normal"
+   ],
+   "ability": "Run Away",
+   "item": "",
+   "moves": [
+    "Swift"
+   ]
+  },
+  "foe": {
+   "hp": 651,
+   "max": 651,
+   "stats": [
+    149,
+    182,
+    166,
+    166,
+    116
+   ],
+   "types": [
+    "Normal"
+   ],
+   "ability": "Shell Armor",
+   "item": "",
+   "moves": [
+    "Splash"
+   ]
+  },
+  "start": {
+   "ours": 500,
+   "foe": 651
+  },
+  "turns": [
+   {
+    "ours": 500,
+    "foe": 558,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 563,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 569,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 572,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 561,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 566,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 570,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 561,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 564,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 569,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   }
+  ]
+ },
+ {
+  "name": "q12_limber_phys",
+  "say": "Limber: physical damage x0.8",
+  "trials": 10,
+  "plan": [
+   0
+  ],
+  "pre": [],
+  "ours": {
+   "hp": 500,
+   "max": 500,
+   "stats": [
+    200,
+    200,
+    200,
+    200,
+    300
+   ],
+   "types": [
+    "Normal"
+   ],
+   "ability": "Run Away",
+   "item": "",
+   "moves": [
+    "Tackle"
+   ]
+  },
+  "foe": {
+   "hp": 651,
+   "max": 651,
+   "stats": [
+    149,
+    182,
+    166,
+    166,
+    116
+   ],
+   "types": [
+    "Normal"
+   ],
+   "ability": "Limber",
+   "item": "",
+   "moves": [
+    "Splash"
+   ]
+  },
+  "start": {
+   "ours": 500,
+   "foe": 651
+  },
+  "turns": [
+   {
+    "ours": 500,
+    "foe": 609,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 609,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 608,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 606,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 606,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 612,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 612,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 611,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 611,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 609,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   }
+  ]
+ },
+ {
+  "name": "q13_lg_sun",
+  "say": "Leaf Guard in sun: Sp. Atk and Defense x1.5",
+  "trials": 10,
+  "plan": [
+   0
+  ],
+  "pre": [],
+  "ours": {
+   "hp": 500,
+   "max": 500,
+   "stats": [
+    200,
+    200,
+    200,
+    200,
+    300
+   ],
+   "types": [
+    "Normal"
+   ],
+   "ability": "Leaf Guard",
+   "item": "",
+   "moves": [
+    "Swift"
+   ]
+  },
+  "foe": {
+   "hp": 651,
+   "max": 651,
+   "stats": [
+    149,
+    182,
+    166,
+    166,
+    116
+   ],
+   "types": [
+    "Normal"
+   ],
+   "ability": "Drought",
+   "item": "",
+   "moves": [
+    "Tackle"
+   ]
+  },
+  "start": {
+   "ours": 500,
+   "foe": 651
+  },
+  "turns": [
+   {
+    "ours": 466,
+    "foe": 533,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 473,
+    "foe": 515,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 475,
+    "foe": 522,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 475,
+    "foe": 527,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 464,
+    "foe": 533,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 476,
+    "foe": 513,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 478,
+    "foe": 519,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 475,
+    "foe": 527,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 475,
+    "foe": 531,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 476,
+    "foe": 513,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   }
+  ]
+ },
+ {
+  "name": "q13_lg_sunS",
+  "say": "Leaf Guard in sun: Sp. Def as usual",
+  "trials": 10,
+  "plan": [
+   0
+  ],
+  "pre": [],
+  "ours": {
+   "hp": 500,
+   "max": 500,
+   "stats": [
+    200,
+    200,
+    200,
+    200,
+    300
+   ],
+   "types": [
+    "Normal"
+   ],
+   "ability": "Leaf Guard",
+   "item": "",
+   "moves": [
+    "Swift"
+   ]
+  },
+  "foe": {
+   "hp": 651,
+   "max": 651,
+   "stats": [
+    149,
+    182,
+    166,
+    166,
+    116
+   ],
+   "types": [
+    "Normal"
+   ],
+   "ability": "Drought",
+   "item": "",
+   "moves": [
+    "Swift"
+   ]
+  },
+  "start": {
+   "ours": 500,
+   "foe": 651
+  },
+  "turns": [
+   {
+    "ours": 442,
+    "foe": 533,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 446,
+    "foe": 515,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 440,
+    "foe": 522,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 446,
+    "foe": 527,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 442,
+    "foe": 533,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 404,
+    "foe": 513,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 442,
+    "foe": 519,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 436,
+    "foe": 527,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 442,
+    "foe": 531,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 446,
+    "foe": 513,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   }
+  ]
+ },
+ {
+  "name": "q14_ms_phys",
+  "say": "Marvel Scale with a condition: Defense x1.5",
+  "trials": 10,
+  "plan": [
+   0
+  ],
+  "pre": [],
+  "ours": {
+   "hp": 500,
+   "max": 500,
+   "stats": [
+    200,
+    200,
+    200,
+    200,
+    300
+   ],
+   "types": [
+    "Normal"
+   ],
+   "ability": "Marvel Scale",
+   "item": "",
+   "moves": [
+    "Splash"
+   ],
+   "status": "par"
+  },
+  "foe": {
+   "hp": 651,
+   "max": 651,
+   "stats": [
+    149,
+    182,
+    166,
+    166,
+    116
+   ],
+   "types": [
+    "Normal"
+   ],
+   "ability": "Run Away",
+   "item": "",
+   "moves": [
+    "Tackle"
+   ]
+  },
+  "start": {
+   "ours": 500,
+   "foe": 651
+  },
+  "turns": [
+   {
+    "ours": 476,
+    "foe": 651,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "par",
+    "foeStatus": ""
+   },
+   {
+    "ours": 478,
+    "foe": 651,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "par",
+    "foeStatus": ""
+   },
+   {
+    "ours": 476,
+    "foe": 651,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "par",
+    "foeStatus": ""
+   },
+   {
+    "ours": 478,
+    "foe": 651,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "par",
+    "foeStatus": ""
+   },
+   {
+    "ours": 476,
+    "foe": 651,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "par",
+    "foeStatus": ""
+   },
+   {
+    "ours": 460,
+    "foe": 651,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "par",
+    "foeStatus": ""
+   },
+   {
+    "ours": 476,
+    "foe": 651,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "par",
+    "foeStatus": ""
+   },
+   {
+    "ours": 473,
+    "foe": 651,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "par",
+    "foeStatus": ""
+   },
+   {
+    "ours": 476,
+    "foe": 651,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "par",
+    "foeStatus": ""
+   },
+   {
+    "ours": 478,
+    "foe": 651,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "par",
+    "foeStatus": ""
+   }
+  ]
+ },
+ {
+  "name": "q14_ms_spec",
+  "say": "Marvel Scale with a condition: Sp. Def x1.5",
+  "trials": 10,
+  "plan": [
+   0
+  ],
+  "pre": [],
+  "ours": {
+   "hp": 500,
+   "max": 500,
+   "stats": [
+    200,
+    200,
+    200,
+    200,
+    300
+   ],
+   "types": [
+    "Normal"
+   ],
+   "ability": "Marvel Scale",
+   "item": "",
+   "moves": [
+    "Splash"
+   ],
+   "status": "par"
+  },
+  "foe": {
+   "hp": 651,
+   "max": 651,
+   "stats": [
+    149,
+    182,
+    166,
+    166,
+    116
+   ],
+   "types": [
+    "Normal"
+   ],
+   "ability": "Run Away",
+   "item": "",
+   "moves": [
+    "Swift"
+   ]
+  },
+  "start": {
+   "ours": 500,
+   "foe": 651
+  },
+  "turns": [
+   {
+    "ours": 461,
+    "foe": 651,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "par",
+    "foeStatus": ""
+   },
+   {
+    "ours": 461,
+    "foe": 651,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "par",
+    "foeStatus": ""
+   },
+   {
+    "ours": 460,
+    "foe": 651,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "par",
+    "foeStatus": ""
+   },
+   {
+    "ours": 458,
+    "foe": 651,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "par",
+    "foeStatus": ""
+   },
+   {
+    "ours": 458,
+    "foe": 651,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "par",
+    "foeStatus": ""
+   },
+   {
+    "ours": 464,
+    "foe": 651,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "par",
+    "foeStatus": ""
+   },
+   {
+    "ours": 464,
+    "foe": 651,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "par",
+    "foeStatus": ""
+   },
+   {
+    "ours": 463,
+    "foe": 651,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "par",
+    "foeStatus": ""
+   },
+   {
+    "ours": 461,
+    "foe": 651,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "par",
+    "foeStatus": ""
+   },
+   {
+    "ours": 461,
+    "foe": 651,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "par",
+    "foeStatus": ""
+   }
+  ]
+ },
+ {
+  "name": "q16_mane_grass",
+  "say": "Leaf Mane in sun: Magical Leaf x1.5",
+  "trials": 10,
+  "plan": [
+   0
+  ],
+  "pre": [],
+  "ours": {
+   "hp": 500,
+   "max": 500,
+   "stats": [
+    200,
+    200,
+    200,
+    200,
+    300
+   ],
+   "types": [
+    "Normal"
+   ],
+   "ability": "Leaf Mane",
+   "item": "",
+   "moves": [
+    "Magical Leaf"
+   ]
+  },
+  "foe": {
+   "hp": 651,
+   "max": 651,
+   "stats": [
+    149,
+    182,
+    166,
+    166,
+    116
+   ],
+   "types": [
+    "Normal"
+   ],
+   "ability": "Drought",
+   "item": "",
+   "moves": [
+    "Splash"
+   ]
+  },
+  "start": {
+   "ours": 500,
+   "foe": 651
+  },
+  "turns": [
+   {
+    "ours": 500,
+    "foe": 572,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 560,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 565,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 568,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 572,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 559,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 563,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 568,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 571,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 559,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   }
+  ]
+ },
+ {
+  "name": "q16_mane_phys",
+  "say": "Leaf Mane in sun: Seed Bomb x1.5",
+  "trials": 10,
+  "plan": [
+   0
+  ],
+  "pre": [],
+  "ours": {
+   "hp": 500,
+   "max": 500,
+   "stats": [
+    200,
+    200,
+    200,
+    200,
+    300
+   ],
+   "types": [
+    "Normal"
+   ],
+   "ability": "Leaf Mane",
+   "item": "",
+   "moves": [
+    "Seed Bomb"
+   ]
+  },
+  "foe": {
+   "hp": 651,
+   "max": 651,
+   "stats": [
+    149,
+    182,
+    166,
+    166,
+    116
+   ],
+   "types": [
+    "Normal"
+   ],
+   "ability": "Drought",
+   "item": "",
+   "moves": [
+    "Splash"
+   ]
+  },
+  "start": {
+   "ours": 500,
+   "foe": 651
+  },
+  "turns": [
+   {
+    "ours": 500,
+    "foe": 550,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 548,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 546,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 543,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 542,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 556,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 555,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 552,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 551,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 547,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   }
+  ]
+ },
+ {
+  "name": "q20_sludge_cor",
+  "say": "Corrosion: Sludge Bomb does nothing to Steel",
+  "trials": 10,
+  "plan": [
+   0
+  ],
+  "pre": [],
+  "ours": {
+   "hp": 500,
+   "max": 500,
+   "stats": [
+    200,
+    200,
+    200,
+    200,
+    300
+   ],
+   "types": [
+    "Normal"
+   ],
+   "ability": "Corrosion",
+   "item": "",
+   "moves": [
+    "Sludge Bomb"
+   ]
+  },
+  "foe": {
+   "hp": 651,
+   "max": 651,
+   "stats": [
+    149,
+    182,
+    166,
+    166,
+    116
+   ],
+   "types": [
+    "Steel"
+   ],
+   "ability": "Run Away",
+   "item": "",
+   "moves": [
+    "Splash"
+   ]
+  },
+  "start": {
+   "ours": 500,
+   "foe": 651
+  },
+  "turns": [
+   {
+    "ours": 500,
+    "foe": 651,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 651,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 651,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 651,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 651,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 651,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 651,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 651,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 651,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 651,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   }
+  ]
+ },
+ {
+  "name": "q20_jab_cor",
+  "say": "Corrosion: Poison Jab does nothing to Steel",
+  "trials": 10,
+  "plan": [
+   0
+  ],
+  "pre": [],
+  "ours": {
+   "hp": 500,
+   "max": 500,
+   "stats": [
+    200,
+    200,
+    200,
+    200,
+    300
+   ],
+   "types": [
+    "Normal"
+   ],
+   "ability": "Corrosion",
+   "item": "",
+   "moves": [
+    "Poison Jab"
+   ]
+  },
+  "foe": {
+   "hp": 651,
+   "max": 651,
+   "stats": [
+    149,
+    182,
+    166,
+    166,
+    116
+   ],
+   "types": [
+    "Steel"
+   ],
+   "ability": "Run Away",
+   "item": "",
+   "moves": [
+    "Splash"
+   ]
+  },
+  "start": {
+   "ours": 500,
+   "foe": 651
+  },
+  "turns": [
+   {
+    "ours": 500,
+    "foe": 651,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 651,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 651,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 651,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 651,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 651,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 651,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 651,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 651,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 651,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   }
+  ]
+ },
+ {
+  "name": "q21_tele_terr",
+  "say": "Telepathy on Psychic Terrain: x1.3 on top",
+  "trials": 10,
+  "plan": [
+   0
+  ],
+  "pre": [],
+  "ours": {
+   "hp": 500,
+   "max": 500,
+   "stats": [
+    200,
+    200,
+    200,
+    200,
+    300
+   ],
+   "types": [
+    "Normal"
+   ],
+   "ability": "Telepathy",
+   "item": "",
+   "moves": [
+    "Psychic"
+   ]
+  },
+  "foe": {
+   "hp": 651,
+   "max": 651,
+   "stats": [
+    149,
+    182,
+    166,
+    166,
+    116
+   ],
+   "types": [
+    "Normal"
+   ],
+   "ability": "Psychic Surge",
+   "item": "",
+   "moves": [
+    "Splash"
+   ]
+  },
+  "start": {
+   "ours": 500,
+   "foe": 651
+  },
+  "turns": [
+   {
+    "ours": 500,
+    "foe": 510,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,-1,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 509,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,-1,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 506,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 501,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 500,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 520,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 518,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 514,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 512,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 507,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   }
+  ]
+ },
+ {
+  "name": "q23_wpulse_ml",
+  "say": "Mega Launcher: Water Pulse x1.5",
+  "trials": 10,
+  "plan": [
+   0
+  ],
+  "pre": [],
+  "ours": {
+   "hp": 500,
+   "max": 500,
+   "stats": [
+    200,
+    200,
+    200,
+    200,
+    300
+   ],
+   "types": [
+    "Normal"
+   ],
+   "ability": "Mega Launcher",
+   "item": "",
+   "moves": [
+    "Water Pulse"
+   ]
+  },
+  "foe": {
+   "hp": 651,
+   "max": 651,
+   "stats": [
+    149,
+    182,
+    166,
+    166,
+    116
+   ],
+   "types": [
+    "Normal"
+   ],
+   "ability": "Run Away",
+   "item": "",
+   "moves": [
+    "Splash"
+   ]
+  },
+  "start": {
+   "ours": 500,
+   "foe": 651
+  },
+  "turns": [
+   {
+    "ours": 500,
+    "foe": 567,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 566,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 564,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 561,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 560,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 572,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 572,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 569,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 568,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 565,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   }
+  ]
+ },
+ {
+  "name": "q23_terrain_ml",
+  "say": "Mega Launcher: not Terrain Pulse",
+  "trials": 10,
+  "plan": [
+   0
+  ],
+  "pre": [],
+  "ours": {
+   "hp": 500,
+   "max": 500,
+   "stats": [
+    200,
+    200,
+    200,
+    200,
+    300
+   ],
+   "types": [
+    "Normal"
+   ],
+   "ability": "Mega Launcher",
+   "item": "",
+   "moves": [
+    "Terrain Pulse"
+   ]
+  },
+  "foe": {
+   "hp": 651,
+   "max": 651,
+   "stats": [
+    149,
+    182,
+    166,
+    166,
+    116
+   ],
+   "types": [
+    "Normal"
+   ],
+   "ability": "Run Away",
+   "item": "",
+   "moves": [
+    "Splash"
+   ]
+  },
+  "start": {
+   "ours": 500,
+   "foe": 651
+  },
+  "turns": [
+   {
+    "ours": 500,
+    "foe": 581,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 581,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 579,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 576,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 576,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 585,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 585,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 582,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 582,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 579,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   }
+  ]
+ },
+ {
+  "name": "q23_flash_ml",
+  "say": "Mega Launcher: not Flash Cannon",
+  "trials": 10,
+  "plan": [
+   0
+  ],
+  "pre": [],
+  "ours": {
+   "hp": 500,
+   "max": 500,
+   "stats": [
+    200,
+    200,
+    200,
+    200,
+    300
+   ],
+   "types": [
+    "Normal"
+   ],
+   "ability": "Mega Launcher",
+   "item": "",
+   "moves": [
+    "Flash Cannon"
+   ]
+  },
+  "foe": {
+   "hp": 651,
+   "max": 651,
+   "stats": [
+    149,
+    182,
+    166,
+    166,
+    116
+   ],
+   "types": [
+    "Normal"
+   ],
+   "ability": "Run Away",
+   "item": "",
+   "moves": [
+    "Splash"
+   ]
+  },
+  "start": {
+   "ours": 500,
+   "foe": 651
+  },
+  "turns": [
+   {
+    "ours": 500,
+    "foe": 577,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,-1,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 576,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,-1,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 574,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 572,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 571,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 582,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 581,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 579,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 578,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 575,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   }
+  ]
+ },
+ {
+  "name": "q23_dpulse_ml",
+  "say": "Mega Launcher: Dark Pulse x1.5",
+  "trials": 10,
+  "plan": [
+   0
+  ],
+  "pre": [],
+  "ours": {
+   "hp": 500,
+   "max": 500,
+   "stats": [
+    200,
+    200,
+    200,
+    200,
+    300
+   ],
+   "types": [
+    "Normal"
+   ],
+   "ability": "Mega Launcher",
+   "item": "",
+   "moves": [
+    "Dark Pulse"
+   ]
+  },
+  "foe": {
+   "hp": 651,
+   "max": 651,
+   "stats": [
+    149,
+    182,
+    166,
+    166,
+    116
+   ],
+   "types": [
+    "Normal"
+   ],
+   "ability": "Run Away",
+   "item": "",
+   "moves": [
+    "Splash"
+   ]
+  },
+  "start": {
+   "ours": 500,
+   "foe": 651
+  },
+  "turns": [
+   {
+    "ours": 500,
+    "foe": 540,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 538,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 536,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 532,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 531,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 547,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 546,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 542,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 541,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 537,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   }
+  ]
+ },
+ {
+  "name": "q24_veil",
+  "say": "Water Veil heals 1/16 from the first turn",
+  "trials": 0,
+  "plan": [
+   0,
+   0,
+   0
+  ],
+  "pre": [],
+  "ours": {
+   "hp": 100,
+   "max": 500,
+   "stats": [
+    200,
+    200,
+    200,
+    200,
+    300
+   ],
+   "types": [
+    "Normal"
+   ],
+   "ability": "Water Veil",
+   "item": "",
+   "moves": [
+    "Splash"
+   ]
+  },
+  "foe": {
+   "hp": 651,
+   "max": 651,
+   "stats": [
+    149,
+    182,
+    166,
+    166,
+    116
+   ],
+   "types": [
+    "Normal"
+   ],
+   "ability": "Run Away",
+   "item": "",
+   "moves": [
+    "Splash"
+   ]
+  },
+  "start": {
+   "ours": 100,
+   "foe": 651
+  },
+  "turns": [
+   {
+    "ours": 131,
+    "foe": 651,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 162,
+    "foe": 651,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 193,
+    "foe": 651,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   }
+  ]
+ },
+ {
+  "name": "q24_bubble",
+  "say": "Water Bubble heals 1/16 from the first turn",
+  "trials": 0,
+  "plan": [
+   0,
+   0,
+   0
+  ],
+  "pre": [],
+  "ours": {
+   "hp": 100,
+   "max": 500,
+   "stats": [
+    200,
+    200,
+    200,
+    200,
+    300
+   ],
+   "types": [
+    "Normal"
+   ],
+   "ability": "Water Bubble",
+   "item": "",
+   "moves": [
+    "Splash"
+   ]
+  },
+  "foe": {
+   "hp": 651,
+   "max": 651,
+   "stats": [
+    149,
+    182,
+    166,
+    166,
+    116
+   ],
+   "types": [
+    "Normal"
+   ],
+   "ability": "Run Away",
+   "item": "",
+   "moves": [
+    "Splash"
+   ]
+  },
+  "start": {
+   "ours": 100,
+   "foe": 651
+  },
+  "turns": [
+   {
+    "ours": 131,
+    "foe": 651,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 162,
+    "foe": 651,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 193,
+    "foe": 651,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   }
+  ]
+ },
+ {
+  "name": "q25_swarm_se",
+  "say": "Swarm: super effective damage x0.75",
+  "trials": 10,
+  "plan": [
+   0
+  ],
+  "pre": [],
+  "ours": {
+   "hp": 500,
+   "max": 500,
+   "stats": [
+    200,
+    200,
+    200,
+    200,
+    300
+   ],
+   "types": [
+    "Normal"
+   ],
+   "ability": "Run Away",
+   "item": "",
+   "moves": [
+    "Aura Sphere"
+   ]
+  },
+  "foe": {
+   "hp": 651,
+   "max": 651,
+   "stats": [
+    149,
+    182,
+    166,
+    166,
+    116
+   ],
+   "types": [
+    "Normal"
+   ],
+   "ability": "Swarm",
+   "item": "",
+   "moves": [
+    "Splash"
+   ]
+  },
+  "start": {
+   "ours": 500,
+   "foe": 651
+  },
+  "turns": [
+   {
+    "ours": 500,
+    "foe": 548,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 531,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 537,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 542,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 548,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 530,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 536,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 542,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 545,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 530,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   }
+  ]
+ },
+ {
+  "name": "q25_swarm_ne",
+  "say": "Swarm: other damage as usual",
+  "trials": 10,
+  "plan": [
+   0
+  ],
+  "pre": [],
+  "ours": {
+   "hp": 500,
+   "max": 500,
+   "stats": [
+    200,
+    200,
+    200,
+    200,
+    300
+   ],
+   "types": [
+    "Normal"
+   ],
+   "ability": "Run Away",
+   "item": "",
+   "moves": [
+    "Swift"
+   ]
+  },
+  "foe": {
+   "hp": 651,
+   "max": 651,
+   "stats": [
+    149,
+    182,
+    166,
+    166,
+    116
+   ],
+   "types": [
+    "Normal"
+   ],
+   "ability": "Swarm",
+   "item": "",
+   "moves": [
+    "Splash"
+   ]
+  },
+  "start": {
+   "ours": 500,
+   "foe": 651
+  },
+  "turns": [
+   {
+    "ours": 500,
+    "foe": 573,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 561,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 566,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 569,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 573,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 560,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 564,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 569,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 572,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 560,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   }
+  ]
+ },
+ {
+  "name": "q26_full",
+  "say": "GUN!? fails without the changed form",
+  "trials": 0,
+  "plan": [
+   0
+  ],
+  "pre": [],
+  "ours": {
+   "hp": 500,
+   "max": 500,
+   "stats": [
+    200,
+    200,
+    200,
+    200,
+    300
+   ],
+   "types": [
+    "Normal"
+   ],
+   "ability": "Run Away",
+   "item": "",
+   "moves": [
+    "GUN!?"
+   ]
+  },
+  "foe": {
+   "hp": 651,
+   "max": 651,
+   "stats": [
+    149,
+    182,
+    166,
+    166,
+    116
+   ],
+   "types": [
+    "Fire"
+   ],
+   "ability": "Run Away",
+   "item": "",
+   "moves": [
+    "Splash"
+   ]
+  },
+  "start": {
+   "ours": 500,
+   "foe": 651
+  },
+  "turns": [
+   {
+    "ours": 500,
+    "foe": 651,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   }
+  ]
+ },
+ {
+  "name": "q27_sun",
+  "say": "Equinor in sun: two physical hits",
+  "trials": 0,
+  "plan": [
+   0
+  ],
+  "pre": [],
+  "ours": {
+   "hp": 500,
+   "max": 500,
+   "stats": [
+    200,
+    200,
+    200,
+    200,
+    300
+   ],
+   "types": [
+    "Normal"
+   ],
+   "ability": "Run Away",
+   "item": "",
+   "moves": [
+    "Equinor",
+    "Splash"
+   ]
+  },
+  "foe": {
+   "hp": 651,
+   "max": 651,
+   "stats": [
+    149,
+    182,
+    166,
+    166,
+    116
+   ],
+   "types": [
+    "Normal"
+   ],
+   "ability": "Drought",
+   "item": "",
+   "moves": [
+    "Splash"
+   ]
+  },
+  "start": {
+   "ours": 500,
+   "foe": 651
+  },
+  "turns": [
+   {
+    "ours": 500,
+    "foe": 501,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   }
+  ]
+ },
+ {
+  "name": "q27_rain",
+  "say": "Equinor in rain: three special hits",
+  "trials": 0,
+  "plan": [
+   0
+  ],
+  "pre": [],
+  "ours": {
+   "hp": 500,
+   "max": 500,
+   "stats": [
+    200,
+    200,
+    200,
+    200,
+    300
+   ],
+   "types": [
+    "Normal"
+   ],
+   "ability": "Run Away",
+   "item": "",
+   "moves": [
+    "Equinor",
+    "Splash"
+   ]
+  },
+  "foe": {
+   "hp": 651,
+   "max": 651,
+   "stats": [
+    149,
+    182,
+    166,
+    166,
+    116
+   ],
+   "types": [
+    "Normal"
+   ],
+   "ability": "Drizzle",
+   "item": "",
+   "moves": [
+    "Splash"
+   ]
+  },
+  "start": {
+   "ours": 500,
+   "foe": 651
+  },
+  "turns": [
+   {
+    "ours": 500,
+    "foe": 487,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   }
+  ]
+ },
+ {
+  "name": "q28_fury",
+  "say": "Fury Cutter: two hits, no growth",
+  "trials": 0,
+  "plan": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "pre": [],
+  "ours": {
+   "hp": 500,
+   "max": 500,
+   "stats": [
+    200,
+    200,
+    200,
+    200,
+    300
+   ],
+   "types": [
+    "Normal"
+   ],
+   "ability": "Run Away",
+   "item": "",
+   "moves": [
+    "Fury Cutter"
+   ]
+  },
+  "foe": {
+   "hp": 651,
+   "max": 651,
+   "stats": [
+    149,
+    182,
+    166,
+    166,
+    116
+   ],
+   "types": [
+    "Normal"
+   ],
+   "ability": "Run Away",
+   "item": "",
+   "moves": [
+    "Splash"
+   ]
+  },
+  "start": {
+   "ours": 500,
+   "foe": 651
+  },
+  "turns": [
+   {
+    "ours": 500,
+    "foe": 585,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 501,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 435,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 369,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   }
+  ]
+ },
+ {
+  "name": "q29_bouncy",
+  "say": "Bouncy Bubble heals all of the damage",
+  "trials": 10,
+  "plan": [
+   0
+  ],
+  "pre": [],
+  "ours": {
+   "hp": 100,
+   "max": 500,
+   "stats": [
+    200,
+    200,
+    200,
+    200,
+    300
+   ],
+   "types": [
+    "Normal"
+   ],
+   "ability": "Run Away",
+   "item": "",
+   "moves": [
+    "Bouncy Bubble"
+   ]
+  },
+  "foe": {
+   "hp": 651,
+   "max": 651,
+   "stats": [
+    149,
+    182,
+    166,
+    166,
+    116
+   ],
+   "types": [
+    "Normal"
+   ],
+   "ability": "Run Away",
+   "item": "",
+   "moves": [
+    "Splash"
+   ]
+  },
+  "start": {
+   "ours": 100,
+   "foe": 651
+  },
+  "turns": [
+   {
+    "ours": 156,
+    "foe": 595,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 157,
+    "foe": 594,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 158,
+    "foe": 593,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 160,
+    "foe": 591,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 160,
+    "foe": 591,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 152,
+    "foe": 599,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 153,
+    "foe": 598,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 155,
+    "foe": 596,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 155,
+    "foe": 596,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 157,
+    "foe": 594,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   }
+  ]
+ },
+ {
+  "name": "q30_uproar0",
+  "say": "Uproar lasts three turns",
+  "trials": 0,
+  "plan": [
+   0,
+   1,
+   1,
+   1,
+   1,
+   1
+  ],
+  "pre": [],
+  "ours": {
+   "hp": 500,
+   "max": 500,
+   "stats": [
+    200,
+    200,
+    200,
+    200,
+    300
+   ],
+   "types": [
+    "Normal"
+   ],
+   "ability": "Run Away",
+   "item": "",
+   "moves": [
+    "Uproar",
+    "Splash"
+   ]
+  },
+  "foe": {
+   "hp": 651,
+   "max": 651,
+   "stats": [
+    149,
+    182,
+    166,
+    166,
+    116
+   ],
+   "types": [
+    "Normal"
+   ],
+   "ability": "Run Away",
+   "item": "",
+   "moves": [
+    "Splash"
+   ]
+  },
+  "start": {
+   "ours": 500,
+   "foe": 651
+  },
+  "turns": [
+   {
+    "ours": 500,
+    "foe": 271,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 271,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 271,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 271,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 271,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 271,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   }
+  ]
+ },
+ {
+  "name": "q5_spore",
+  "say": "Effect Spore: poison, sleep or paralysis",
+  "trials": 100,
+  "plan": [
+   0
+  ],
+  "pre": [],
+  "ours": {
+   "hp": 500,
+   "max": 500,
+   "stats": [
+    200,
+    200,
+    200,
+    200,
+    300
+   ],
+   "types": [
+    "Normal"
+   ],
+   "ability": "Run Away",
+   "item": "",
+   "moves": [
+    "Tackle"
+   ]
+  },
+  "foe": {
+   "hp": 651,
+   "max": 651,
+   "stats": [
+    149,
+    182,
+    166,
+    166,
+    116
+   ],
+   "types": [
+    "Normal"
+   ],
+   "ability": "Effect Spore",
+   "item": "",
+   "moves": [
+    "Splash"
+   ]
+  },
+  "start": {
+   "ours": 500,
+   "foe": 651
+  },
+  "turns": [
+   {
+    "ours": 500,
+    "foe": 600,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 600,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 438,
+    "foe": 599,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "psn",
+    "foeStatus": ""
+   },
+   {
+    "ours": 438,
+    "foe": 597,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "psn",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 596,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 603,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "par",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 603,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 602,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "slp",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 600,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 599,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "par",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 599,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 597,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "slp",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 597,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "slp",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 594,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 438,
+    "foe": 603,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "psn",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 602,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "par",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 600,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "slp",
+    "foeStatus": ""
+   },
+   {
+    "ours": 438,
+    "foe": 600,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "psn",
+    "foeStatus": ""
+   },
+   {
+    "ours": 438,
+    "foe": 599,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "psn",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 597,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 596,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 596,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "slp",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 603,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "slp",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 602,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 602,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 600,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 599,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "slp",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 597,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 438,
+    "foe": 597,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "psn",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 596,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 594,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 602,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "par",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 602,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 438,
+    "foe": 600,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "psn",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 600,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "par",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 597,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 597,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "slp",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 596,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "slp",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 596,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 603,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 602,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "slp",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 602,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "slp",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 600,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 599,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 438,
+    "foe": 597,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "psn",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 597,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 594,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 603,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 602,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 602,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 600,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "par",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 600,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 597,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 597,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 596,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 603,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 603,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 602,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 600,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 438,
+    "foe": 599,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "psn",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 599,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "par",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 597,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 597,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "slp",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 594,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "slp",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 603,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 602,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 600,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 600,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "slp",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 599,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "slp",
+    "foeStatus": ""
+   },
+   {
+    "ours": 438,
+    "foe": 597,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "psn",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 596,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 596,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 603,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 602,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 600,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 600,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "par",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 599,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 599,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "slp",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 597,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "slp",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 596,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "par",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 594,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 602,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "slp",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 602,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "slp",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 600,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "slp",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 600,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 438,
+    "foe": 597,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "psn",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 597,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 596,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "slp",
+    "foeStatus": ""
+   },
+   {
+    "ours": 438,
+    "foe": 596,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "psn",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 603,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 602,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 600,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "par",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 600,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "slp",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 599,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 597,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 597,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 594,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "slp",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 603,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 602,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 602,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   }
+  ]
+ },
+ {
+  "name": "q9_silver",
+  "say": "Silver Wind raises nothing",
+  "trials": 110,
+  "plan": [
+   0
+  ],
+  "pre": [],
+  "ours": {
+   "hp": 500,
+   "max": 500,
+   "stats": [
+    200,
+    200,
+    200,
+    200,
+    300
+   ],
+   "types": [
+    "Normal"
+   ],
+   "ability": "Run Away",
+   "item": "",
+   "moves": [
+    "Silver Wind"
+   ]
+  },
+  "foe": {
+   "hp": 651,
+   "max": 651,
+   "stats": [
+    149,
+    182,
+    166,
+    166,
+    116
+   ],
+   "types": [
+    "Water"
+   ],
+   "ability": "Run Away",
+   "item": "",
+   "moves": [
+    "Splash"
+   ]
+  },
+  "start": {
+   "ours": 500,
+   "foe": 651
+  },
+  "turns": [
+   {
+    "ours": 500,
+    "foe": 595,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 594,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 593,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 591,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 591,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 599,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 598,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 596,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 596,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 594,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 593,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 592,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 591,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 589,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 599,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 598,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 596,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 595,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 593,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 593,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 591,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 590,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 598,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 598,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 596,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 596,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 594,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 593,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 592,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 590,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 589,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 598,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 597,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 595,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 594,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 593,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 592,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 591,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 590,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 598,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 597,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 596,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 594,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 594,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 592,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 591,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 589,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 599,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 597,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 597,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 595,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 594,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 593,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 591,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 591,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 599,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 598,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 596,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 596,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 594,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 593,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 591,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 591,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 589,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 599,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 597,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 596,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 595,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 593,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 593,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 591,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 590,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 598,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 598,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 596,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 596,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 594,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 593,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 591,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 590,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 589,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 598,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 597,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 595,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 594,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 593,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 592,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 591,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 590,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 598,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 598,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 596,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 594,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 594,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 592,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 591,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 589,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 599,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 597,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 596,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 595,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 594,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 593,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 592,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 590,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 599,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 598,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 596,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 596,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 594,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   }
+  ]
+ },
+ {
+  "name": "q9_ancient",
+  "say": "Ancient Power may raise all five stats",
+  "trials": 110,
+  "plan": [
+   0
+  ],
+  "pre": [],
+  "ours": {
+   "hp": 500,
+   "max": 500,
+   "stats": [
+    200,
+    200,
+    200,
+    200,
+    300
+   ],
+   "types": [
+    "Normal"
+   ],
+   "ability": "Run Away",
+   "item": "",
+   "moves": [
+    "Ancient Power"
+   ]
+  },
+  "foe": {
+   "hp": 651,
+   "max": 651,
+   "stats": [
+    149,
+    182,
+    166,
+    166,
+    116
+   ],
+   "types": [
+    "Water"
+   ],
+   "ability": "Run Away",
+   "item": "",
+   "moves": [
+    "Splash"
+   ]
+  },
+  "start": {
+   "ours": 500,
+   "foe": 651
+  },
+  "turns": [
+   {
+    "ours": 500,
+    "foe": 595,
+    "oursStages": "1,1,1,1,1",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 594,
+    "oursStages": "1,1,1,1,1",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 593,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 591,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 591,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 599,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 598,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 596,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 596,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 594,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 593,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 592,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 591,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 589,
+    "oursStages": "1,1,1,1,1",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 599,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 598,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 596,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 595,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 593,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 593,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 591,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 590,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 598,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 598,
+    "oursStages": "1,1,1,1,1",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 596,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 596,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 594,
+    "oursStages": "1,1,1,1,1",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 593,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 592,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 590,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 589,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 598,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 597,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 595,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 594,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 593,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 592,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 591,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 590,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 598,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 597,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 596,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 594,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 594,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 592,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 591,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 589,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 599,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 597,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 597,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 595,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 594,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 593,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 591,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 591,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 599,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 598,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 596,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 596,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 594,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 593,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 591,
+    "oursStages": "1,1,1,1,1",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 591,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 589,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 599,
+    "oursStages": "1,1,1,1,1",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 597,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 596,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 595,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 593,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 593,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 591,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 590,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 598,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 598,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 596,
+    "oursStages": "1,1,1,1,1",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 596,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 594,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 593,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 591,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 590,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 589,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 598,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 597,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 595,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 594,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 593,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 592,
+    "oursStages": "1,1,1,1,1",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 591,
+    "oursStages": "1,1,1,1,1",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 590,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 598,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 598,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 596,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 594,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 594,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 592,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 591,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 589,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 599,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 597,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 596,
+    "oursStages": "1,1,1,1,1",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 595,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 594,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 593,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 592,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 590,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 599,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 598,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 596,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 596,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 594,
+    "oursStages": "1,1,1,1,1",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   }
+  ]
  }
 ]

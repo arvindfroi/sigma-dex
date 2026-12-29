@@ -10,7 +10,7 @@ const CASES = JSON.parse(fs.readFileSync(path.join(import.meta.dirname, "game_tu
 function play(c, seed) {
   // two of ours stand in; everything that counts is written over: stats, HP, types, Ability
   const mk = (who, name) => [name, who.item, who.ability, who.moves, {gender: "M"}], b = battle([[mk(c.ours, "Slothku"), ["Leaflet", "", "Overgrow", ["Tackle"]]], [mk(c.foe, "Mooceon"), ["Waffy", "", "Torrent", ["Tackle"]]]], {plain: "singles", seed: `sodium,${seed.toString(16).padStart(32, "0")}`});
-  const set = (p, who) => { for (const [i, k] of KEYS.entries()) { p.storedStats[k] = who.stats[i]; p.baseStoredStats[k] = who.stats[i]; } p.maxhp = p.baseMaxhp = who.max; p.hp = who.hp; p.setType(who.types, true); p.speed = p.getActionSpeed(); };
+  const set = (p, who) => { for (const [i, k] of KEYS.entries()) { p.storedStats[k] = who.stats[i]; p.baseStoredStats[k] = who.stats[i]; } p.maxhp = p.baseMaxhp = who.max; p.hp = who.hp; p.setType(who.types, true); if (who.status) p.status = who.status; p.speed = p.getActionSpeed(); };
   const [me, foe] = [b.p1.active[0], b.p2.active[0]]; set(me, c.ours); set(foe, c.foe);
   for (const x of c.pre || []) b.makeChoices("move " + (x + 1), "move 1");
   if (c.from) { me.hp = c.from.ours; foe.hp = c.from.foe; }
@@ -18,8 +18,8 @@ function play(c, seed) {
   for (const x of c.plan) {
     if (b.ended || b.requestState !== "move") break;
     const list = b.p1.activeRequest.active[0].moves; b.makeChoices(list.length === 1 && c.ours.moves.length > 1 ? "default" : "move " + (x + 1), "move 1");
-    // a turn of rest has no command menu in the game, so what was read there comes after it
-    while (!b.ended && b.requestState === "move" && me.volatiles.mustrecharge) b.makeChoices("default", "move 1");
+    // a turn of rest, or of a move one is locked in to, has no command menu in the game: what was read comes after it
+    while (!b.ended && b.requestState === "move" && ["mustrecharge", "lockedmove", "uproar"].some(v => me.volatiles[v])) b.makeChoices("default", "move 1");
     out.push({ours: me.hp, foe: foe.hp, oursStages: KEYS.map(k => me.boosts[k]).join(), foeStages: KEYS.map(k => foe.boosts[k]).join(), oursStatus: me.status, foeStatus: foe.status, oursItem: me.item, foeItem: foe.item, was});
   }
   return out;
