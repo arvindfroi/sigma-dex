@@ -53,3 +53,6 @@ musikk_kit/
 
 # Sigma songs on the MUSIC tab: the zip goes to the music-v1 release (scripts/music/sigma_songs.py), never to git
 music_sigma/
+
+# The battle page: npm packages for scripts/showdown/ (npm ci there)
+scripts/showdown/node_modules/

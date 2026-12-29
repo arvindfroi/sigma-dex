@@ -1,0 +1,15 @@
+{
+  "name": "sigma-showdown",
+  "private": true,
+  "type": "module",
+  "description": "Builds site/showdown/ (battles in the browser) from a released version of the game. See docs/GUIDE.md, 'The battle page'.",
+  "scripts": {
+    "build": "node build.mjs",
+    "check": "node check.mjs",
+    "test": "node test/run.mjs"
+  },
+  "dependencies": {
+    "@pkmn/sim": "0.11.3",
+    "esbuild": "0.28.2"
+  }
+}

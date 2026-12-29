@@ -1,0 +1,9 @@
+{
+  "name": "Pokémon Glory 1.0",
+  "date": "25 December 2026",
+  "data": "sigma-origin/releases/site_guide_data/glory_1.0",
+  "drunkenRageConfuses": false,
+  "taught": {"leafaxer": ["Frenzy Plant"], "blazterra": ["Blast Burn"], "warrallier": ["Hydro Cannon"]},
+  "taught_why": "The tutor on the islands goes by the starter; the release's tables only say 'restricted'.",
+  "notes": ["Drunken Rage gives Attack +2 and never confuses in this version, though its text says so (measured in the game)."]
+}

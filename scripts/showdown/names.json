@@ -1,0 +1,17 @@
+{
+  "note": "The game shortens names to 12 letters. Short name in the release -> the name the public POKEDEX tab shows. A new move or ability that is missing here stops build.mjs.",
+  "moves": {
+    "GravrielCurs": "Gravirel’s Curse", "HeatLaserGaz": "Heat Laser Gaze", "BoilDownpour": "Boiling Downpour", "CosmicShield": "Cosmic Shield",
+    "InvertedBite": "Inverted Bite of Heaven", "IcicleThrust": "Icicle Thrust", "InfinityBeam": "Infinity beam", "Type Beam": "Type beam",
+    "Sun Kissed": "Sun kissed technique", "EmergUppcut": "Emerging Uppercut", "FrostfirSlsh": "Frostfire Slash", "StardustDriv": "Stardust drive",
+    "OperaticBlow": "Operatic blow", "Mt. Downpour": "Mountain Downpour", "Solar Decree": "Solar decree", "Herald": "Herald of the Apocalypse"
+  },
+  "abilities": {
+    "RadiatnEater": "Radiation Eater", "RocketScienc": "Rocket Science", "AuroraDancer": "Aurora Dancer", "StealthChopr": "Stealth Chopper",
+    "SlothCombat": "Sloth Combat", "EnticingLure": "Enticing Lure", "ClimateChnge": "Climate change", "SeaGhostEmpr": "Sea Ghost Emperor",
+    "PunchablFace": "Punchable Face", "HeavenlyPact": "Heavenly Pact", "2ndAmendment": "Second Amendment", "ArcticSwimmr": "Arctic Swimmer",
+    "MalevShrine": "MalevolentShrine", "BallKnowledg": "Ball Knowledge", "As One (Zap)": "As One (Zapitera)", "Maneo": "Maneo el maneo",
+    "KingOfTheSea": "King of the Sea", "Omnitoleranc": "Omnitolerance", "PsychicPuppe": "Psychic Puppeteer", "CryonicGlacr": "Cryonic Glacier",
+    "VoclVirtuoso": "Vocal Virtuoso", "SeraphsBlaze": "Seraph's Blaze", "BrokenSwivel": "Broken Swivel", "Nerd Out": "Nerd out"
+  }
+}
