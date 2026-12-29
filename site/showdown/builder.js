@@ -69,7 +69,8 @@ export function teamButton(o) {
 
 /** The whole builder in "box". o = {problems(format, team) -> Promise, random(format) -> Promise, fight(index)} */
 export function builder(box, o) {
-  let list = teams(), cur = null, slot = null, field = "", folder = "", find = "", undo = null, sort = null, text = "", ask = 0, mark = 0, hits = [], typed = null, still = false;
+  let list = teams(), cur = null, slot = null, field = "", folder = "", find = "", undo = null, sort = null, text = "", ask = 0, mark = 0, hits = [], typed = null, still = false, moved = false;
+  const hand = () => matchMedia("(pointer: coarse)").matches || innerWidth < 700;      // a phone: the fields are buttons, and one writes in the search field over the list
   const team = () => list[cur], save = () => saveTeams(list), F = () => format(team().format) || format("ou"), kind = () => F().type;
   const banned = (k, f = F()) => (f.out || []).some(l => D.tiers[l].includes(k)), few = (k, f = F()) => Object.keys(f.atMost || {}).some(l => D.tiers[l].includes(k));
   const draw = () => { closePop(); fill(box, text ? textView() : cur === null ? listView() : slot === null ? teamView() : setView()); if (cur !== null && !text) status(); };
@@ -121,10 +122,10 @@ export function builder(box, o) {
   const bars = (m, d) => KEYS.map((x, i) => { const v = stat(d.b[i], i, 100, m.ivs[x] === "" || m.ivs[x] === undefined ? 31 : +m.ivs[x], +m.evs[x] || 0, m.nature), n = NATURES[m.nature] || [];
     return h("span", {class: "sb"}, h("i", {}, SHORT[i]), h("span", {class: "sbar"}, h("em", {style: `width:${Math.min(100, v / (i ? 5 : 7.2))}%;--h:${Math.min(150, v / (i ? 3.4 : 4.6))}`})), h("small", {}, (+m.evs[x] || "") + (n[0] === i ? "+" : n[1] === i ? "−" : ""))); });
   function card(m, i, live) {
-    const k = m ? keyOf(m) : "", d = D.mons[k], t = team(), go = f => { if (!live || slot !== i) { slot = i; field = f; draw(); if (innerWidth < 700) box.querySelector(".results")?.scrollIntoView({block: "start"}); } else { field = f; typed = null; results(); } };
+    const k = m ? keyOf(m) : "", d = D.mons[k], t = team(), go = f => { if (!live || slot !== i) { slot = i; field = f; draw(); } else { field = f; typed = null; mark = 0; results(); } if (hand()) toList2(); };
     const inp = (f, value, name, bad) => { const e = h("input", {type: "text", value, "aria-label": name, "data-f": f, class: bad ? "wrong" : null, autocomplete: "off", spellcheck: "false", placeholder: f === "species" ? "Pokémon" : null});
-      if (!live) { e.readOnly = true; e.addEventListener("focus", () => go(f)); e.addEventListener("click", () => go(f)); return e; }
-      e.addEventListener("focus", () => { if (still) return; field = f; typed = null; mark = 0; e.select(); results(); }); e.addEventListener("input", () => { field = f; typed = e.value; mark = 0; results(); }); e.addEventListener("blur", () => { e.value = value; }); e.addEventListener("keydown", keys); return e; };
+      if (!live || hand()) { e.readOnly = true; if (!hand()) e.addEventListener("focus", () => go(f)); e.addEventListener("click", () => go(f)); return e; }
+      e.addEventListener("focus", () => { if (still) return; field = f; typed = null; moved = false; mark = 0; e.select(); results(); }); e.addEventListener("input", () => { field = f; typed = e.value; mark = 0; results(); }); e.addEventListener("blur", () => { e.value = value; }); e.addEventListener("keydown", keys); return e; };
     const block = (f, cls, name, ...kids) => h("button", {type: "button", class: "blk " + cls, "data-f": f, "aria-label": name, onclick: () => go(f)}, kids);
     const learn = d ? d.l.map(x => D.moveIds[x]) : [];
     const acts = [m && h("button", {type: "button", class: "lnk", disabled: t.mons.length > 5, onclick: () => { t.mons.splice(i + 1, 0, JSON.parse(JSON.stringify(m))); save(); if (live) slot = i + 1; draw(); }}, "Copy"), m && i ? h("button", {type: "button", class: "lnk", onclick: () => { [t.mons[i - 1], t.mons[i]] = [t.mons[i], t.mons[i - 1]]; if (live) slot = i - 1; save(); draw(); }}, live ? "Move left" : "Move up") : null,
@@ -139,20 +140,21 @@ export function builder(box, o) {
 
   // ---------------------------------------------------------------- one Pokemon: the card and the list that goes with the field
   function setView() {
-    const t = team(), m = t.mons[slot]; typed = null; mark = 0;
-    queueMicrotask(() => { const e = box.querySelector(`.set [data-f="${field}"]`); if (e && (matchMedia("(hover: hover)").matches || field === "species" && !m)) { still = true; e.focus({preventScroll: true}); still = false; if (e.select) e.select(); } results(); });
+    const t = team(), m = t.mons[slot]; typed = null; moved = false; mark = 0;
+    queueMicrotask(() => { const e = box.querySelector(`.set [data-f="${field}"]`); if (e && !hand()) { still = true; e.focus({preventScroll: true}); still = false; if (e.select) e.select(); } results(); });
     return h("div", {class: "tbone"}, h("div", {class: "teambar"}, h("button", {type: "button", onclick: () => { slot = null; draw(); }}, "◀ Team"), t.mons.map((x, i) => { const k = keyOf(x); return h("button", {type: "button", class: "tt", "aria-pressed": String(i === slot), title: k ? label(k) : x.species, onclick: () => { slot = i; if (field === "sets") field = "species"; draw(); }}, k ? pic(k) : h("span", {class: "nopic"}, "?"), h("small", {}, k ? label(k) : "?")); }),
       t.mons.length < 6 ? h("button", {type: "button", class: "tt", "aria-label": "Add a Pokémon", "aria-pressed": String(slot === t.mons.length), onclick: () => { slot = t.mons.length; field = "species"; draw(); }}, h("b", {}, "+")) : null),
-      card(m, slot, true), h("div", {class: "results"}), h("div", {class: "valid", "aria-live": "polite"}));
+      card(m, slot, true), hand() ? h("input", {type: "search", class: "seek", placeholder: "Search", "aria-label": "Search", autocomplete: "off", spellcheck: "false", oninput: e => { typed = e.target.value; mark = 0; results(); }, onkeydown: keys}) : null, h("div", {class: "results"}), h("div", {class: "valid", "aria-live": "polite"}));
   }
+  const toList2 = () => requestAnimationFrame(() => (box.querySelector(".seek:not([hidden])") || box.querySelector(".results"))?.scrollIntoView({block: "start", behavior: "smooth"}));
   const ORDER = ["species", "item", "ability", "move0", "move1", "move2", "move3", "stats"], next = f => { field = ORDER[Math.min(ORDER.length - 1, ORDER.indexOf(f) + 1)]; draw(); };
   function keys(e) {
-    if (e.key === "Enter") { e.preventDefault(); const r = hits[mark]; if (r) r.take(); }
-    if (e.key === "ArrowDown" || e.key === "ArrowUp") { e.preventDefault(); mark = Math.max(0, Math.min(hits.length - 1, mark + (e.key === "ArrowDown" ? 1 : -1))); const b = box.querySelectorAll(".results .res"); b.forEach((x, i) => x.classList.toggle("cur", i === mark)); b[mark]?.scrollIntoView({block: "nearest"}); }
+    if (e.key === "Enter") { e.preventDefault(); if (typed === null && !moved) { if (team().mons[slot]) next(field); return; } const r = hits[mark]; if (r) r.take(); }
+    if (e.key === "ArrowDown" || e.key === "ArrowUp") { e.preventDefault(); moved = true; mark = Math.max(0, Math.min(hits.length - 1, mark + (e.key === "ArrowDown" ? 1 : -1))); const b = box.querySelectorAll(".results .res"); b.forEach((x, i) => x.classList.toggle("cur", i === mark)); b[mark]?.scrollIntoView({block: "nearest"}); }
   }
   function results() {
     const el = box.querySelector(".results"); if (!el) return; box.querySelectorAll(".set [data-f]").forEach(x => x.classList.toggle("now", x.dataset.f === field));
-    const t = team(), m = t.mons[slot], k = m ? keyOf(m) : "", d = D.mons[k], q = (typed || "").toLowerCase().split(/\s+/).filter(Boolean); hits = [];
+    const t = team(), m = t.mons[slot], k = m ? keyOf(m) : "", d = D.mons[k], q = (typed || "").toLowerCase().split(/\s+/).filter(Boolean); hits = []; const seek = box.querySelector(".seek"); if (seek) { seek.hidden = ["stats", "details", "sets"].includes(field); if (typed === null) { seek.value = ""; seek.placeholder = "Search " + (/^move/.test(field) ? "moves" : {item: "items", ability: "Abilities"}[field] || "Pokémon, types, Abilities"); } }
     const fits = s => q.every(w => s.includes(w)), first = (a, b) => (b.startsWith(q.join(" ")) ? 1 : 0) - (a.startsWith(q.join(" ")) ? 1 : 0);
     const row = (cls, now, take, ...kids) => { const i = hits.length, b = h("button", {type: "button", class: `res ${cls}${i === mark && typed !== null ? " cur" : ""}${now ? " is" : ""}`, tabindex: "-1"}, kids); b.addEventListener("pointerdown", e => { if (e.pointerType === "mouse") e.preventDefault(); }); b.addEventListener("click", take); hits.push({take}); return b; };
     const cap = 160, cut = l => typed === null || q.length === 0 ? l : l.slice(0, cap), none = () => hits.length ? null : h("p", {class: "muted none"}, "Nothing found.");
@@ -188,7 +190,7 @@ export function builder(box, o) {
       ups[i] = h("span", {}, STATS[i][1]); return h("tr", {}, h("th", {}, ups[i]), h("td", {class: "num"}, String(d.b[i])), h("td", {class: "bb"}, h("em", {style: `width:${Math.min(100, d.b[i] / 1.8)}%;--h:${Math.min(150, d.b[i])}`})), h("td", {}, n), h("td", {class: "ev"}, r), h("td", {}, iv), h("td", {}, cells[i])); });
     const nat = h("select", {onchange: e => { m.nature = e.target.value; wish = [...NATURES[m.nature]]; show(); status(); }}, Object.entries(NATURES).map(([n, x]) => h("option", {value: n, selected: n === m.nature}, n + (x.length ? ` (+${SHORT[x[0]]}, −${SHORT[x[1]]})` : "")))), sets = suggested(keyOf(m), kind());
     queueMicrotask(show);
-    return [h("h4", {class: "rh"}, "EVs"), h("div", {class: "form"}, sets.length ? h("p", {}, "Often: ", sets.slice(0, 3).map(s => h("button", {type: "button", class: "small", onclick: () => { KEYS.forEach((x, i) => { m.evs[x] = s.evs[i]; m.ivs[x] = s.ivs[i]; }); m.nature = s.nature; save(); draw(); }}, s.evs.map((v, i) => v ? v + " " + SHORT[i] : "").filter(Boolean).join(" / ") + " " + s.nature))) : null,
+    return [h("h4", {class: "rh"}, "EVs"), h("div", {class: "form"}, sets.length ? h("div", {class: "line"}, "Often: ", sets.filter((s, i) => sets.findIndex(x => x.evs.join() === s.evs.join() && x.nature === s.nature) === i).slice(0, 3).map(s => h("button", {type: "button", class: "small", onclick: () => { KEYS.forEach((x, i) => { m.evs[x] = s.evs[i]; m.ivs[x] = s.ivs[i]; }); m.nature = s.nature; save(); draw(); }}, s.evs.map((v, i) => v ? v + " " + SHORT[i] : "").filter(Boolean).join(" / ") + " " + s.nature))) : null,
       h("table", {class: "stt"}, h("tr", {}, h("th"), h("th", {colspan: 2}, "Base"), h("th", {colspan: 2}, "EVs"), h("th", {}, "IVs"), h("th", {}, "Lv " + level)), rows), h("p", {}, "Remaining: ", left), h("label", {class: "line"}, "Nature: ", nat), h("p", {class: "muted"}, "You can also set the nature by typing + and - next to a stat."))];
   }
   draw();
