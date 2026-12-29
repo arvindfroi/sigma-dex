@@ -1,6 +1,6 @@
 // Single turns of the released game against the page's rules. game_turns.json holds what the game did: turns played in an
 // emulator with the released ROM (29 December 2026), our Pokemon and a foe with known stats, up to 14 times each. Here the
-// same turns are played 400 times by the mod; every result the game gave must be one the mod can give too (+-1 HP), with the
+// same turns are played up to 400 times by the mod; every result the game gave must be one the mod can give too (+-1 HP), with the
 // same stat stages, conditions, weather and faints. node test/game.mjs [-v]
 import fs from "node:fs";
 import path from "node:path";
@@ -24,9 +24,9 @@ function play(c, seed) {
   }
   return out;
 }
-let ok = 0; const bad = [];
-for (const c of CASES) {
-  const all = Array.from({length: 400}, (_, i) => play(c, i + 1)), notes = [];
+/** What the game showed that none of these plays shows. */
+function misses(c, all) {
+  const notes = [];
   c.turns.forEach((g, n) => {                                           // g = what the game showed: one turn, or one of its trials
     const t = c.trials ? 0 : n, can = all.map(a => a[t]).filter(Boolean), near = (x, y) => Math.abs(x - y) <= 1;
     // a later turn starts from another HP than the mod's: compare what the turn took, from a run that went the same way before
@@ -35,6 +35,12 @@ for (const c of CASES) {
     for (const side of ["ours", "foe"]) { const L = loss(can, side); if (!L.some(x => near(x, mine[side]))) notes.push(`turn ${n + 1}: ${side} lost ${mine[side]} in the game, ${Math.min(...L)} to ${Math.max(...L)} here`); }
     for (const k of ["oursStages", "foeStages", "oursStatus", "foeStatus"]) if (g[k] !== undefined && g[k.replace(/St.*/, "")] > 0 && !can.some(r => r[k] === g[k])) notes.push(`turn ${n + 1}: ${k} "${g[k]}" in the game, "${[...new Set(can.map(r => r[k]))].slice(0, 3).join('" or "')}" here`);
   });
+  return notes;
+}
+let ok = 0; const bad = [];
+for (const c of CASES) {
+  const all = []; let notes = [""];
+  while (notes.length && all.length < 400) { for (let i = 0; i < 40; i++) all.push(play(c, all.length + 1)); notes = misses(c, all); }      // no longer than it takes to find every result
   const L = all.map(a => a[0] && a[0].was[1] - a[0].foe).filter(x => x !== undefined), G = c.turns.filter((g, n) => c.trials || !n).map(g => c.start.foe - g.foe);
   if (verbose) console.log(`${notes.length ? "DIFFERS" : "same   "} ${c.name}: ${c.say} | foe lost ${Math.min(...G)}-${Math.max(...G)} in the game, ${Math.min(...L)}-${Math.max(...L)} here`);
   if (notes.length) bad.push(c.name + " (" + c.say + ")\n   " + [...new Set(notes)].slice(0, 4).join("\n   ")); else ok++;
