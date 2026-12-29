@@ -1,0 +1,228 @@
+[
+ {
+  "name": "soulslash",
+  "say": "Soul Slash heals half of the damage",
+  "trials": 0,
+  "plan": [
+   0
+  ],
+  "pre": [],
+  "ours": {
+   "hp": 250,
+   "max": 500,
+   "stats": [
+    200,
+    200,
+    200,
+    200,
+    300
+   ],
+   "types": [
+    "Normal"
+   ],
+   "ability": "Run Away",
+   "item": "",
+   "moves": [
+    "Soul Slash"
+   ]
+  },
+  "foe": {
+   "hp": 651,
+   "max": 651,
+   "stats": [
+    149,
+    182,
+    166,
+    166,
+    116
+   ],
+   "types": [
+    "Psychic"
+   ],
+   "ability": "Run Away",
+   "item": "",
+   "moves": [
+    "Splash"
+   ]
+  },
+  "start": {
+   "ours": 250,
+   "foe": 651
+  },
+  "turns": [
+   {
+    "ours": 335,
+    "foe": 481,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   }
+  ]
+ },
+ {
+  "name": "gravirel",
+  "say": "Gravirel's Curse is super effective on Dark",
+  "trials": 14,
+  "plan": [
+   0
+  ],
+  "pre": [],
+  "ours": {
+   "hp": 500,
+   "max": 500,
+   "stats": [
+    200,
+    200,
+    200,
+    200,
+    300
+   ],
+   "types": [
+    "Normal"
+   ],
+   "ability": "Run Away",
+   "item": "",
+   "moves": [
+    "Gravirel's Curse"
+   ]
+  },
+  "foe": {
+   "hp": 651,
+   "max": 651,
+   "stats": [
+    149,
+    182,
+    166,
+    166,
+    116
+   ],
+   "types": [
+    "Dark"
+   ],
+   "ability": "Run Away",
+   "item": "",
+   "moves": [
+    "Splash"
+   ]
+  },
+  "start": {
+   "ours": 500,
+   "foe": 651
+  },
+  "turns": [
+   {
+    "ours": 500,
+    "foe": 465,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 463,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 459,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 453,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 451,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 477,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 475,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 469,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 467,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 461,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 459,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 455,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 453,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   },
+   {
+    "ours": 500,
+    "foe": 445,
+    "oursStages": "0,0,0,0,0",
+    "foeStages": "0,0,0,0,0",
+    "oursStatus": "",
+    "foeStatus": ""
+   }
+  ]
+ }
+]

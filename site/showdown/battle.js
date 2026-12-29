@@ -85,7 +85,7 @@ export class Battle {
     const sayIt = () => { for (const w of words) this.tell(w, quiet); };
     const spot = !quiet && slot && this.spot(slot), wag = (el, cls) => { if (!el) return; el.classList.remove(cls); void el.offsetWidth; el.classList.add(cls); };
     switch (cmd) {
-      case "player": if (a[1]) this.names[a[0]] ||= a[1]; break;
+      case "player": if (a[1]) this.names[a[0]] = a[1]; break;
       case "teamsize": this.sides[a[0]].size = +a[1]; break;
       case "poke": this.sides[a[0]].mons.push({species: monId(a[1]), name: this.nameFrom(a[1]), details: a[1], hp: 100, max: 100, status: "", boosts: {}, vol: {}, seen: {}}); break;
       case "teampreview": this.preview = true; break;

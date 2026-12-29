@@ -1,0 +1,41 @@
+// Single turns of the released game against the page's rules. game_turns.json holds what the game did: turns played in an
+// emulator with the released ROM (29 December 2026), our Pokemon and a foe with known stats, up to 14 times each. Here the
+// same turns are played 400 times by the mod; every result the game gave must be one the mod can give too (+-1 HP), with the
+// same stat stages, conditions, weather and faints. node test/game.mjs [-v]
+import fs from "node:fs";
+import path from "node:path";
+import {battle, dex} from "./lib.mjs";
+const CASES = JSON.parse(fs.readFileSync(path.join(import.meta.dirname, "game_turns.json"), "utf8")), verbose = process.argv.includes("-v"), KEYS = ["atk", "def", "spa", "spd", "spe"];
+
+function play(c, seed) {
+  // two of ours stand in; everything that counts is written over: stats, HP, types, Ability
+  const mk = (who, name) => [name, who.item, who.ability, who.moves, {gender: "M"}], b = battle([[mk(c.ours, "Slothku"), ["Leaflet", "", "Overgrow", ["Tackle"]]], [mk(c.foe, "Mooceon"), ["Waffy", "", "Torrent", ["Tackle"]]]], {plain: "singles", seed: `sodium,${seed.toString(16).padStart(32, "0")}`});
+  const set = (p, who) => { for (const [i, k] of KEYS.entries()) { p.storedStats[k] = who.stats[i]; p.baseStoredStats[k] = who.stats[i]; } p.maxhp = p.baseMaxhp = who.max; p.hp = who.hp; p.setType(who.types, true); p.speed = p.getActionSpeed(); };
+  const [me, foe] = [b.p1.active[0], b.p2.active[0]]; set(me, c.ours); set(foe, c.foe);
+  for (const x of c.pre || []) b.makeChoices("move " + (x + 1), "move 1");
+  if (c.from) { me.hp = c.from.ours; foe.hp = c.from.foe; }
+  const was = [me.hp, foe.hp], out = [];
+  for (const x of c.plan) {
+    if (b.ended || b.requestState !== "move") break;
+    const list = b.p1.activeRequest.active[0].moves; b.makeChoices(list.length === 1 && c.ours.moves.length > 1 ? "default" : "move " + (x + 1), "move 1");
+    out.push({ours: me.hp, foe: foe.hp, oursStages: KEYS.map(k => me.boosts[k]).join(), foeStages: KEYS.map(k => foe.boosts[k]).join(), oursStatus: me.status, foeStatus: foe.status, oursItem: me.item, foeItem: foe.item, was});
+  }
+  return out;
+}
+let ok = 0; const bad = [];
+for (const c of CASES) {
+  const all = Array.from({length: 400}, (_, i) => play(c, i + 1)), notes = [];
+  c.turns.forEach((g, n) => {                                           // g = what the game showed: one turn, or one of its trials
+    const t = c.trials ? 0 : n, can = all.map(a => a[t]).filter(Boolean), near = (x, y) => Math.abs(x - y) <= 1;
+    // a later turn starts from another HP than the mod's: compare what the turn took, from a run that went the same way before
+    const loss = (list, side) => c.trials || t === 0 ? list.map(r => r.was[side === "ours" ? 0 : 1] - r[side]) : all.filter(a => a[t]).map(a => a[t - 1][side] - a[t][side]);
+    const mine = {ours: (c.trials || t === 0 ? c.start.ours : c.turns[n - 1].ours) - g.ours, foe: (c.trials || t === 0 ? c.start.foe : c.turns[n - 1].foe) - g.foe};
+    for (const side of ["ours", "foe"]) { const L = loss(can, side); if (!L.some(x => near(x, mine[side]))) notes.push(`turn ${n + 1}: ${side} lost ${mine[side]} in the game, ${Math.min(...L)} to ${Math.max(...L)} here`); }
+    for (const k of ["oursStages", "foeStages", "oursStatus", "foeStatus"]) if (g[k] !== undefined && !can.some(r => r[k] === g[k])) notes.push(`turn ${n + 1}: ${k} "${g[k]}" in the game, "${[...new Set(can.map(r => r[k]))].slice(0, 3).join('" or "')}" here`);
+  });
+  const L = all.map(a => a[0] && a[0].was[1] - a[0].foe).filter(x => x !== undefined), G = c.turns.filter((g, n) => c.trials || !n).map(g => c.start.foe - g.foe);
+  if (verbose) console.log(`${notes.length ? "DIFFERS" : "same   "} ${c.name}: ${c.say} | foe lost ${Math.min(...G)}-${Math.max(...G)} in the game, ${Math.min(...L)}-${Math.max(...L)} here`);
+  if (notes.length) bad.push(c.name + " (" + c.say + ")\n   " + [...new Set(notes)].slice(0, 4).join("\n   ")); else ok++;
+}
+console.log(`${ok} of ${CASES.length} cases are the same as in the game`);
+if (bad.length) { console.log(bad.join("\n")); process.exit(1); }

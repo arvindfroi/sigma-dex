@@ -1,5 +1,5 @@
 // The battle page: choose a format, a team and somebody to fight, then fight. The engine (engine.js) runs in a worker of its own.
-import { load, D, h, fill, id, label, store, raw, spoil, pic } from "./base.js";
+import { load, D, h, fill, id, label, store, raw, spoil, pic, NATURES } from "./base.js";
 import { loadWords } from "./words.js";
 import { Battle } from "./battle.js";
 import { builder, teams, toSet, exportTeam } from "./builder.js";
@@ -87,12 +87,15 @@ const STATE = {open: "", cut: "The line was cut. Trying again.", lost: "No conne
 const AWAY = "Your friend is away. The battle waits.", away = b => { const now = document.getElementById("banner"); if (b) banner(AWAY); else if (now && now.textContent === AWAY) banner(""); };
 const banner = text => { let b = document.getElementById("banner"); if (!text) { b && b.remove(); return; } if (!b) { b = h("p", {id: "banner", class: "notice", role: "status"}); main.prepend(b); } b.textContent = text; };
 function leave() { if (room) room.close(); room = null; banner(""); if (location.hash.startsWith("#room")) history.replaceState(null, "", location.pathname + location.search); lobby(); }
+// a team that came over the line: only the shape we know, before the engine looks at it
+const nums = (l, max, or) => [0, 1, 2, 3, 4, 5].map(i => { const n = Math.floor(Number((l || [])[i])); return n >= 0 && n <= max ? n : or; });
+const cleanTeam = t => t.slice(0, 6).filter(s => s && typeof s === "object").map(s => ({species: id(s.species), item: id(s.item), ability: String(s.ability || "").slice(0, 40), moves: (Array.isArray(s.moves) ? s.moves : []).slice(0, 4).map(id), nature: NATURES[s.nature] ? s.nature : "Serious", evs: nums(s.evs, 252, 0), ivs: nums(s.ivs, 31, 31), gender: s.gender === "M" || s.gender === "F" ? s.gender : "", level: 100}));
 function makeRoom(team) {
-  const code = newCode(), link = `${location.origin}${location.pathname}?showdown#room=${code}`, f = F(), mine = me() === "You" ? "Host" : me(), said = h("p", {role: "status"}, "Waiting for your friend."); let made = false;
+  const code = newCode(), link = `${location.origin}${location.pathname}?showdown#room=${code}`, f = F(), mine = me() === "You" ? "Host" : me(), said = h("p", {role: "status"}, "Waiting for your friend.");
   const share = h("button", {type: "button", class: "btn primary", onclick: () => { if (navigator.share && matchMedia("(pointer: coarse)").matches) navigator.share({title: "Battle me!", url: link}).catch(() => {}); else navigator.clipboard.writeText(link).then(() => { share.textContent = "COPIED"; }); }}, "COPY THE LINK");
   room = new Host({code, format: f.id, name: mine, version: D.v.name, on: {
     state: s => banner(STATE[s]), away,
-    friend: (n, t) => { if (!f.random && !Array.isArray(t)) return false; made = true; begin({format: f.id, players: [{name: mine, team}, {name: tidy(n) || "Friend", team: f.random ? null : t}]}); return true; },
+    friend: (n, t) => { if (!f.random && !Array.isArray(t)) return false; const theirs = tidy(n) || "Friend"; begin({format: f.id, players: [{name: mine, team}, {name: theirs === mine ? theirs + " 2" : theirs, team: f.random ? null : cleanTeam(t)}]}); return true; },
     choice: text => tell({type: "choose", side: "p2", choice: text}), undo: () => tell({type: "undo", side: "p2"}), giveup: () => tell({type: "forfeit", side: "p2"}), rematch: () => { banner("Your friend wants a rematch."); }}});
   frame("YOUR ROOM", "Send this link to a friend. The battle starts when your friend has a team.", h("div", {class: "roomcode"}, code), h("p", {class: "linkline"}, link), h("div", {class: "line"}, share, h("button", {type: "button", onclick: leave}, "CLOSE THE ROOM")), said, h("p", {class: "muted"}, `${f.name}. Keep this page open: your browser runs the battle. Nobody else gets in once your friend is here.`));
 }
