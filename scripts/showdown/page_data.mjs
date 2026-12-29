@@ -60,20 +60,19 @@ export function pageData(R, G, facts) {
   if (changed) console.log(`${changed} suggested sets had a move the release does not teach: another one of theirs took its place`);
   // ---- tiers: the page and the engine check teams with these
   const idOf = Object.fromEntries(Object.entries(mons).map(([id, m]) => [m.sid, id])), list = sids => sids.map(s => { if (!idOf[s]) problems.push("tiers.json: no Pokemon " + s); return idOf[s]; });
-  const restricted = list(tiers.restricted), ubers = [...restricted, ...list(tiers.ubers_too)];
+  const restricted = list(tiers.restricted), T0 = {restricted, ubers: [...restricted, ...list(tiers.ubers_too)], ag: list(tiers.ag || [])};
   // ---- Random Singles: everybody who does not evolve further and has a set; the level evens out strong and weak
-  // (not Withstar: it stands up again as a 255 HP storm, no level makes up for that)
-  const pool = Object.keys(mons).filter(id => !mons[id].bo && !mons[id].nfe && mons[id].sid !== "withstar" && sets.singles[id] && sets.singles[id].some(s => s[0].length === 4));
+  const pool = Object.keys(mons).filter(id => !mons[id].bo && !mons[id].nfe && !T0.ag.includes(id) && sets.singles[id] && sets.singles[id].some(s => s[0].length === 4));
   const random = pool.map(id => [id, levels.levels[id] || 80]);
   // ---- teams the computer brings: the best of the league's real teams that the format allows, not two alike
-  const teams = {}, D = {v: {name: facts.name}, mons, moves, moveIds: moveList, items, tiers: {restricted, ubers}, formats: FORMATS};
+  const teams = {}, D = {v: {name: facts.name}, mons, moves, moveIds: moveList, items, tiers: T0, formats: FORMATS};
   const L = read(path.join(ROOT, "site/league_sets.json")), Lsid = L.mons.map(([b, f]) => idOf[f || b]);
   for (const f of FORMATS) {
     if (f.random) continue;
     const T = L.teams[f.type], picked = [];
     for (const row of T.rows) {
       const who = row.slice(0, 6).map(i => Lsid[i]);
-      if (who.some(k => !k) || (f.out || []).some(l => who.some(k => (l === "ubers" ? ubers : restricted).includes(k))) || (f.atMost && who.filter(k => restricted.includes(k)).length > f.atMost.restricted)) continue;
+      if (who.some(k => !k) || (f.out || []).some(l => who.some(k => T0[l].includes(k))) || (f.atMost && who.filter(k => restricted.includes(k)).length > f.atMost.restricted)) continue;
       if (picked.some(p => p.filter(s => who.includes(s[0])).length > 3)) continue;
       const team = row.slice(6, 12).map(k => { const [mon, ab, it, a, b, c, d, nat, ev, iv] = T.sets[k], id = Lsid[mon], e = L.names.ev[ev], v = L.names.iv[iv];
         return [id, [a, b, c, d].map(x => at.get(toID(L.names.move[x]))), toID(L.names.item[it]), L.names.ability[ab], L.names.nature[nat], KEYS.map(x => e[x] || 0), KEYS.map(x => v[x] ?? 31), 1]; });
@@ -85,7 +84,13 @@ export function pageData(R, G, facts) {
     console.log(`${f.name}: ${picked.length} teams for the computer`);
   }
   problems.forEach(p => console.log(p));
-  return {teams, moveIds: moveList, v: {name: facts.name, date: facts.date, notes: facts.notes || []}, mons, moves, abilities, items, sets, tiers: {restricted, ubers, proposal: !!tiers.note}, random,
+  // a Pokemon whose id is older than its public name: its pictures go by the name, and the id is kept in letters shifted by 13 (base.js reads it)
+  const rot = s => s.replace(/[a-z]/g, c => String.fromCharCode((c.charCodeAt(0) - 84) % 26 + 97));
+  for (const [id, m] of Object.entries(mons)) if (id.startsWith("meowthscot")) {
+    if (m.p.startsWith("../art/")) { for (const v of ["front", "back", "icon"]) fs.copyFileSync(path.join(ROOT, "site/art", m.p.slice(7) + v + ".png"), path.join(ROOT, "site/showdown/img", "meowthscot-" + v + ".png")); m.p = "img/meowthscot-"; }
+    m.sx = rot(m.sid); delete m.sid;
+  }
+  return {teams, moveIds: moveList, v: {name: facts.name, date: facts.date, notes: facts.notes || []}, mons, moves, abilities, items, sets, tiers: {...T0, proposal: !!tiers.proposal}, random,
     formats: FORMATS.map(({rules, ...f}) => f)};
 }
 

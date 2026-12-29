@@ -28,7 +28,7 @@ Made 2026-12-26, after the launch: people need help while they play. To read onl
 
 ## The battle page (site/showdown/)
 
-Made 29 December 2026 (Arvind: "sett opp ... en showdown fane på nettsiden ... regelene den bruker skal alltid matche den nyeste offentlig versjonen av spillet. random singles, OU, Ubers, vgc (doubles), vgc (restrcited doubles(2 restricted mons))"). Battles in the browser with our Pokémon, against the computer or a friend. The tab waits behind `?showdown` until he has said yes to it (`?showdown=0` hides it again).
+Made 29 December 2026 (Arvind: "sett opp ... en showdown fane på nettsiden ... regelene den bruker skal alltid matche den nyeste offentlig versjonen av spillet. random singles, OU, Ubers, vgc (doubles), vgc (restrcited doubles(2 restricted mons))"). Battles in the browser with our Pokémon, against the computer or a friend. It went online the same day behind `?showdown` (`?showdown=0` hides it again); the tab becomes public when he has tried it and says so.
 
 **How it runs.** Pokémon Showdown's simulator (`@pkmn/sim`, MIT licence) runs inside the visitor's browser, in a Web Worker (`engine.js`), as a mod with our game's rules. No server and no database: the page reads built files. Showdown's own client is AGPL and its code is not used; the page is ours. The sentences of the battle are Showdown's (MIT).
 
@@ -45,7 +45,7 @@ Made 29 December 2026 (Arvind: "sett opp ... en showdown fane på nettsiden ... 
 - `release.mjs`: reads the release. Only what the public POKEDEX shows gets in; a row nobody public has is not copied, not even its name. `names.json`: the 12-letter names of the game -> the real ones.
 - `src/origin.mjs`: what the base game changed in official abilities and moves. `src/ours.mjs`: our own abilities, moves, weathers and forms. Numbers are never written there; they come from the release.
 - `src/teams.mjs`: what a format allows. `src/ai.mjs`: the computer player; of the other side it uses only what it has seen. `src/mod.mjs`: the formats.
-- `tiers.json`: restricted, and what else is out of OU. `random_levels.json`: the levels of Random Singles, found by `balance_random.mjs` (thousands of battles until nobody wins too much).
+- `tiers.json`: AG (in none of the formats: "Withstar er AG"), restricted, and what else is out of OU. Arvind said yes to the lists on 29 December 2026. `random_levels.json`: the levels of Random Singles, found by `balance_random.mjs` (thousands of battles until nobody wins too much).
 - Tests: `node test/rules.mjs` (every own ability and move, and the base game's changes), `node test/smoke.mjs 60` (random teams in all formats, looks for crashes), `node test/game.mjs` (82 cases, single turns, against what the released game did in an emulator: every result the game gave must be one the page can give).
 - The team builder uses the same saved teams as TEAMS (localStorage `sigma-teams`) and the same suggested sets (`site/league_sets.json`, `site/sets.json`), cut to what the release teaches.
 - `scripts/sim/mod/` is the older mod of the balance simulations (November 2026); the rules here are newer.

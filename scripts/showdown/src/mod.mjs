@@ -38,10 +38,10 @@ const COMMON = ["Species Clause", "Cancel Mod", "HP Percentage Mod", "Endless Ba
 /** The five formats. "bans" = lists of Pokemon (species ids) from the tier file; the page and the engine read the same object. */
 export const FORMATS = [
   {id: "random", name: "Random Singles", type: "singles", say: "Six random Pokémon each, with a set that works. Nothing to prepare.", random: true, level: 0, rules: COMMON},
-  {id: "ou", name: "OU", type: "singles", say: "6 vs 6, level 100. The strongest are out.", level: 100, rules: [...COMMON, "Team Preview", "Sleep Clause Mod"], out: ["ubers"], clauses: ["ohko", "evasion"]},
-  {id: "ubers", name: "Ubers", type: "singles", say: "6 vs 6, level 100. Everybody may play.", level: 100, rules: [...COMMON, "Team Preview", "Sleep Clause Mod"], clauses: ["ohko", "evasion"]},
-  {id: "vgc", name: "VGC", type: "doubles", say: "Double battle, level 50. Bring six, pick four. No restricted Pokémon.", level: 50, pick: 4, rules: [...COMMON, "Team Preview", "Item Clause = 1", "Picked Team Size = 4"], out: ["restricted"], clauses: ["item"]},
-  {id: "vgcr", name: "VGC Restricted", type: "doubles", say: "Double battle, level 50. Bring six, pick four. At most two restricted Pokémon.", level: 50, pick: 4, rules: [...COMMON, "Team Preview", "Item Clause = 1", "Picked Team Size = 4"], atMost: {restricted: 2}, clauses: ["item"]},
+  {id: "ou", name: "OU", type: "singles", say: "6 vs 6, level 100. The strongest are out.", level: 100, rules: [...COMMON, "Team Preview", "Sleep Clause Mod"], out: ["ubers", "ag"], clauses: ["ohko", "evasion"]},
+  {id: "ubers", name: "Ubers", type: "singles", say: "6 vs 6, level 100. Everybody but AG may play.", level: 100, rules: [...COMMON, "Team Preview", "Sleep Clause Mod"], out: ["ag"], clauses: ["ohko", "evasion"]},
+  {id: "vgc", name: "VGC", type: "doubles", say: "Double battle, level 50. Bring six, pick four. No restricted Pokémon.", level: 50, pick: 4, rules: [...COMMON, "Team Preview", "Item Clause = 1", "Picked Team Size = 4"], out: ["restricted", "ag"], clauses: ["item"]},
+  {id: "vgcr", name: "VGC Restricted", type: "doubles", say: "Double battle, level 50. Bring six, pick four. At most two restricted Pokémon.", level: 50, pick: 4, rules: [...COMMON, "Team Preview", "Item Clause = 1", "Picked Team Size = 4"], out: ["ag"], atMost: {restricted: 2}, clauses: ["item"]},
 ];
 /** The format as Showdown's battle wants it. */
 export function battleFormat(dex, id) {

@@ -14,7 +14,7 @@ export const raw = k => { try { return localStorage.getItem(k) || ""; } catch (e
 export let D = null;
 export async function load() {
   const r = await fetch("data.json"); if (!r.ok) throw Error("data.json " + r.status);
-  D = await r.json(); D.moveAt = new Map(D.moveIds.map((m, i) => [m, i])); D.sid = Object.fromEntries(Object.entries(D.mons).map(([k, m]) => [m.sid, k]));
+  D = await r.json(); for (const m of Object.values(D.mons)) if (m.sx) m.sid = m.sx.replace(/[a-z]/g, c => String.fromCharCode((c.charCodeAt(0) - 84) % 26 + 97)); D.moveAt = new Map(D.moveIds.map((m, i) => [m, i])); D.sid = Object.fromEntries(Object.entries(D.mons).map(([k, m]) => [m.sid, k]));
   return D;
 }
 export const move = m => D.moves[typeof m === "number" ? m : D.moveAt.get(id(m))];

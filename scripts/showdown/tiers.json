@@ -1,5 +1,6 @@
 {
-  "note": "PROPOSAL of 29 December 2026, waiting for Arvind's yes. sids = the ids of data/species (a form has its own). restricted: his rule of 19 December (the ones left out of the first league, except Mortbulk), plus Withstar, Draugaz and Quiboasis, which came later or were 'anything goes'. ubers = out of OU: the restricted ones and the ones below.",
-  "restricted": ["verrith", "tusksir", "thooji", "goatjo", "sukunomon", "entrigon", "tsunamo", "gravideity", "pegalaxy", "helldes", "ledrake", "felk", "moosus", "rockedeer", "endermon", "crepawmon", "viltector", "bergflabbser", "maagamad", "gravriel", "sabertann", "voraxia", "tenebravis", "solidedge", "everdark", "zyzzfu", "de-es-lite", "malenio", "sandrema", "javeljar", "withstar", "draugaz", "quiboasis"],
+  "note": "Arvind's yes of 29 December 2026. sids = the ids of data/species (a form has its own). ag = Anything Goes (his words: 'Withstar er AG'): in none of the formats here. restricted: his rule of 19 December (the ones left out of the first league, except Mortbulk), plus Draugaz and Quiboasis, which came later. ubers = out of OU: the restricted ones and the ones below. A new proposal gets \"proposal\": true, then the page says so.",
+  "ag": ["withstar"],
+  "restricted": ["verrith", "tusksir", "thooji", "goatjo", "sukunomon", "entrigon", "tsunamo", "gravideity", "pegalaxy", "helldes", "ledrake", "felk", "moosus", "rockedeer", "endermon", "crepawmon", "viltector", "bergflabbser", "maagamad", "gravriel", "sabertann", "voraxia", "tenebravis", "solidedge", "everdark", "zyzzfu", "de-es-lite", "malenio", "sandrema", "javeljar", "draugaz", "quiboasis"],
   "ubers_too": ["warrallier-form-mega-warrallier"]
 }
