@@ -33,7 +33,7 @@ the section you need.
 | Nuzlocke patch | [scripts/origin_custom/nuzlocke/README.md](scripts/origin_custom/nuzlocke/README.md) |
 | Hand-written GBA game code | [game/README.md](game/README.md) |
 | Claude's lab: the page that reads a save, medals, boards | [DEX_DATA.md › Claude's lab](docs/DEX_DATA.md#claudes-lab) |
-| The battle page (`?showdown`): Showdown's simulator with the released game's rules, building it for a new release | [GUIDE.md › The battle page](docs/GUIDE.md#the-battle-page-siteshowdown) |
+| The battle page (tab SHOWDOWN): Showdown's simulator with the released game's rules, building it for a new release | [GUIDE.md › The battle page](docs/GUIDE.md#the-battle-page-siteshowdown) |
 
 Each merged section starts with *(was `docs/OLD_NAME.md`)*, so an old name from a memory or a commit message can be
 found with a search.

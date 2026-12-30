@@ -28,7 +28,7 @@ Made 2026-12-26, after the launch: people need help while they play. To read onl
 
 ## The battle page (site/showdown/)
 
-Made 29 December 2026 (Arvind: "sett opp ... en showdown fane på nettsiden ... regelene den bruker skal alltid matche den nyeste offentlig versjonen av spillet. random singles, OU, Ubers, vgc (doubles), vgc (restrcited doubles(2 restricted mons))"). Battles in the browser with our Pokémon, against the computer or a friend. It went online the same day behind `?showdown` (`?showdown=0` hides it again); the tab becomes public when he has tried it and says so.
+Made 29 December 2026 (Arvind: "sett opp ... en showdown fane på nettsiden ... regelene den bruker skal alltid matche den nyeste offentlig versjonen av spillet. random singles, OU, Ubers, vgc (doubles), vgc (restrcited doubles(2 restricted mons))"). Battles in the browser with our Pokémon, against the computer or a friend. It went online the same day behind `?showdown`; on 30 December he said "legg den ut", and SHOWDOWN is a tab and a card on the front page for everybody.
 
 **How it runs.** Pokémon Showdown's simulator (`@pkmn/sim`, MIT licence) runs inside the visitor's browser, in a Web Worker (`engine.js`), as a mod with our game's rules. No server and no database: the page reads built files. Showdown's own client is AGPL and its code is not used; the page is ours. The sentences of the battle are Showdown's (MIT).
 

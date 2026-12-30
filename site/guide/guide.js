@@ -245,7 +245,7 @@ async function faq(at) {
 }
 
 // ---- top of the page
-const TABS = [["../", "HOME", ""], ["#walkthrough", "WALKTHROUGH", "pink"], ["#trainers", "TRAINERS", "blue"], ["../#pokedex", "POKEDEX", "sky"], ["#faq", "FAQ", ""], ["../lab/", "CLAUDE'S LAB", "blue"], ["../play/", "GET GLORY", "pink"]];
+const TABS = [["../", "HOME", ""], ["#walkthrough", "WALKTHROUGH", "pink"], ["#trainers", "TRAINERS", "blue"], ["../#pokedex", "POKEDEX", "sky"], ["../showdown/", "SHOWDOWN", "pink"], ["#faq", "FAQ", ""], ["../lab/", "CLAUDE'S LAB", "blue"], ["../play/", "GET GLORY", "pink"]];
 function bar(on) { const t = document.getElementById("tabs"); t.replaceChildren(...TABS.map(([to, text, c]) => h("a", {href: to, "data-c": c || null, "aria-current": text === on ? "page" : null}, text))); t.querySelector("[aria-current]")?.scrollIntoView({block: "nearest", inline: "center"}); }
 function switches() {
   let theme = "auto"; try { theme = localStorage.getItem("sigma-theme") || "auto"; } catch (e) {}

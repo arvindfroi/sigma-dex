@@ -1485,7 +1485,6 @@ body.soon #home > .screen.bottom { flex: 1 1 100%; min-height: 0; } body.soon #p
 .homego { font-family: var(--display); background: var(--pri); color: #fff; text-decoration: none; border: 3px solid var(--pri-edge); border-bottom-width: 5px; padding: 10px 16px; display: flex; align-items: center; }
 .homecards { display: grid; grid-template-columns: repeat(auto-fit, minmax(224px, 1fr)); gap: 10px; margin: 14px 0 4px; } .homecard { display: grid; grid-template-columns: 80px minmax(0, 1fr); grid-template-rows: 1fr 1fr; gap: 0 10px; padding: 8px 10px; border: 3px solid var(--line); background: var(--panel); color: var(--ink); text-decoration: none; }
 .homecard:hover, .homecard:focus-visible { border-color: var(--pri); background: var(--soft); } .homecard img { grid-row: 1 / 3; width: 80px; height: 80px; object-fit: contain; } .homecard b { font-family: var(--display); font-weight: 400; font-size: 19px; align-self: end; } .homecard span { font-size: 14px; line-height: 1.35; color: var(--muted); }
-@media (min-width: 1040px) { .homecard:last-child { grid-column: span 2; } }
 .homefaq h2 { margin: 18px 0 6px; } .homefaq ul { list-style: none; margin: 0 0 8px; padding: 0; } .homefaq li { border-top: 2px dashed var(--line); padding: 6px 2px; } .homefaq a { text-decoration: none; } .homefaq a:hover { text-decoration: underline; }
 .soonrow { display: flex; gap: 20px; align-items: center; }
 .soonrow img { width: 256px; height: 192px; flex: none; border: 3px solid #241c3c; box-shadow: 0 0 0 3px #c9c0dc; margin: 3px; }
@@ -11458,12 +11457,6 @@ const CHARS_OPEN = (() => {
   try { if (m) { if (m[1] === "0") localStorage.removeItem("sigma-trainers-open"); else localStorage.setItem("sigma-trainers-open", "1"); }
     return localStorage.getItem("sigma-trainers-open") === "1"; } catch (e) { return false; }
 })();
-// The battle page (site/showdown/, 29 December 2026) waits for Arvind's yes: ?showdown once shows its tab on that device, ?showdown=0 hides it.
-const SHOWDOWN_OPEN = (() => {
-  const m = location.search.match(/[?&]showdown(?:=([01]))?(?:&|$)/);
-  try { if (m) { if (m[1] === "0") localStorage.removeItem("sigma-showdown-open"); else localStorage.setItem("sigma-showdown-open", "1"); }
-    return localStorage.getItem("sigma-showdown-open") === "1"; } catch (e) { return false; }
-})();
 // The launch (Arvind 25.12.2026: "ja du kan legge den ut 10 min før men ha en countdown til 15:00"): 15:00 in Norway. Until then the front page and
 // site/play/ count down; at zero both open by themselves.
 const LAUNCH_AT = Date.UTC(2026, 11, 25, 14, 0, 0), launched = () => Date.now() >= LAUNCH_AT;
@@ -11478,8 +11471,9 @@ let view = FIRST_VIEW;
 // the lab is a page of its own (site/lab/), so its tab leaves this one.
 // 2026-12-26, Arvind: "folk kommer til å trenge hjelp med å spille spillet ... walkthrough trainers faq og pokedex ... vi burde kanskje også ha en slags
 // homepage". The front page is HOME again; WALKTHROUGH, TRAINERS and FAQ are pages of their own (site/guide/, to read only), like the lab and GET GLORY.
+// 2026-12-30, Arvind: "legg den ut": SHOWDOWN (site/showdown/, the battle page) is a tab for everybody.
 const PAGES = {walk: "guide/#walkthrough", people: "guide/#trainers", faq: "guide/#faq", lab: "lab/", play: "play/", showdown: "showdown/"};
-const MAIN_TABS = [["soon", "HOME", "purple"], ["walk", "WALKTHROUGH", "pink"], ["people", "TRAINERS", "blue"], ["species", "POKEDEX", "sky"], ["chars", "TRAINERS (GROUP)", "pink"], ["music", "MUSIC", "blue"], ["showdown", "SHOWDOWN", "pink"], ["faq", "FAQ", "purple"], ["lab", "CLAUDE'S LAB", "blue"], ["play", "GET GLORY", "pink"]].filter(([id]) => (DEX_OPEN || id !== "species") && (CHARS_OPEN || id !== "chars") && (MUSIC_OPEN || id !== "music") && (SHOWDOWN_OPEN || id !== "showdown"));
+const MAIN_TABS = [["soon", "HOME", "purple"], ["walk", "WALKTHROUGH", "pink"], ["people", "TRAINERS", "blue"], ["species", "POKEDEX", "sky"], ["chars", "TRAINERS (GROUP)", "pink"], ["music", "MUSIC", "blue"], ["showdown", "SHOWDOWN", "pink"], ["faq", "FAQ", "purple"], ["lab", "CLAUDE'S LAB", "blue"], ["play", "GET GLORY", "pink"]].filter(([id]) => (DEX_OPEN || id !== "species") && (CHARS_OPEN || id !== "chars") && (MUSIC_OPEN || id !== "music"));
 const MORE = [["teams", "Teams"], ["board", "Requests"], ["sprites", "Sprites"], ["progress", "Progress"], ["icons", "Icon picker"], ["lost", "Lost and found"], ["evo", "Evolution lines"], ["move", "New moves"], ["ability", "New abilities"], ["balance", "Balance"], ["reorder", "Change dex numbers"]];
 const WIDE_VIEWS = ["board", "progress", "teams", "chars", "battles", "reorder"];
 // What the top screen's dialog box says on each page.
@@ -11695,6 +11689,7 @@ function renderHome() {
       card("guide/#walkthrough", "WALKTHROUGH", "The whole story, chapter by chapter", face("guide/img/people/pinky-sunniva.png")),
       card("guide/#trainers", "TRAINERS", "Everybody you battle, and their teams", face("guide/img/people/casper.png")),
       card("#pokedex", "POKEDEX", "All " + DEX.species.length + " new Pokemon", h("img", {class: "px", src: (DEX.ds_sprites.sabertann || {}).front, alt: "", width: 80, height: 80})),
+      card("showdown/", "SHOWDOWN", "Battle a friend or the computer", h("img", {class: "px", src: (DEX.ds_sprites.torchbat || {}).front, alt: "", width: 80, height: 80})),
       card("guide/#places", "PLACES", "What lives where, and what lies there", face("guide/img/people/kevin-l.png")),
       card("guide/#items", "ITEMS", "Where to get every item and TM", face("guide/img/people/julenissen.png")),
       card("guide/#faq", "FAQ", "Quick answers when you are stuck", face("guide/img/people/sten-erik.png")),

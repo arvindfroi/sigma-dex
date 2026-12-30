@@ -7,9 +7,7 @@ import { Host, Guest, newCode, cleanCode } from "./room.js";
 import { name as myName, open as openName, tidy } from "../guide/name.js";
 
 const main = document.getElementById("main");
-// Not open yet: ?showdown once opens it on this device (as ?trainers and ?music do on the front page), ?showdown=0 closes it.
-const OPEN = (() => { const m = location.search.match(/[?&]showdown(?:=([01]))?(?:&|$)/); try { if (m) { if (m[1] === "0") localStorage.removeItem("sigma-showdown-open"); else localStorage.setItem("sigma-showdown-open", "1"); } return localStorage.getItem("sigma-showdown-open") === "1"; } catch (e) { return !!m && m[1] !== "0"; } })();
-const TABS = [["../", "HOME", ""], ["../guide/#walkthrough", "WALKTHROUGH", "pink"], ["../guide/#trainers", "TRAINERS", "blue"], ["../#pokedex", "POKEDEX", "sky"], ["./", "SHOWDOWN", "pink"], ["../guide/#faq", "FAQ", ""], ["../lab/", "CLAUDE'S LAB", "blue"], ["../play/", "GET GLORY", "pink"]].filter(t => OPEN || t[1] !== "SHOWDOWN");
+const TABS = [["../", "HOME", ""], ["../guide/#walkthrough", "WALKTHROUGH", "pink"], ["../guide/#trainers", "TRAINERS", "blue"], ["../#pokedex", "POKEDEX", "sky"], ["./", "SHOWDOWN", "pink"], ["../guide/#faq", "FAQ", ""], ["../lab/", "CLAUDE'S LAB", "blue"], ["../play/", "GET GLORY", "pink"]];
 function top() {
   const nav = document.getElementById("tabs"); fill(nav, ...TABS.map(([to, text, c]) => h("a", {href: to, "data-c": c || null, "aria-current": text === "SHOWDOWN" ? "page" : null}, text))); nav.querySelector("[aria-current]")?.scrollIntoView({block: "nearest", inline: "center"});
   const set = (k, v) => { try { v ? localStorage.setItem(k, v) : localStorage.removeItem(k); } catch (e) { /* private window */ } }, theme = raw("sigma-theme") || "auto";
@@ -109,7 +107,7 @@ const cleanTeam = t => t.slice(0, 6).filter(s => s && typeof s === "object").map
 let roomPage = null;                                                    // what the room's tab shows before the battle
 const inRoom = make => { roomPage = make; make(); };
 function makeRoom(team) {
-  const code = newCode(), link = `${location.origin}${location.pathname}?showdown#room=${code}`, f = F(), mine = me() === "You" ? "Host" : me(), my = myFace();
+  const code = newCode(), link = `${location.origin}${location.pathname}#room=${code}`, f = F(), mine = me() === "You" ? "Host" : me(), my = myFace();
   battle = null; room = new Host({code, format: f.id, name: mine, face: my, version: D.v.name, on: {
     state: s => banner(STATE[s]), away, chat: t => battle && battle.said("p2", t),
     friend: (n, t, x) => { if (!f.random && !Array.isArray(t)) return false; const theirs = tidy(n) || "Friend"; begin({format: f.id, players: [{name: mine, team, face: my}, {name: theirs === mine ? theirs + " 2" : theirs, team: f.random ? null : cleanTeam(t), face: cleanFace(x) || faceOf(theirs)}]}); return true; },
@@ -146,6 +144,5 @@ function route() {
   if (at === "#tiers") return tierPage(); if (at === "#teams") return teamRoom(); lobby();
 }
 top();
-if (!OPEN) fill(main, h("p", {class: "wait"}, "Not open yet. ", h("a", {href: "../"}, "Back to the front page.")));
-else Promise.all([load(), loadWords()]).then(() => { engine(); route(); addEventListener("hashchange", route); addEventListener("sigma-name", () => { if (here === "home" || here === "room" && !battle && room instanceof Guest) route(); }); }).catch(e => { console.error(e); fill(main, h("p", {class: "wait"}, "The page could not load its data. Check your connection and reload.")); });
+Promise.all([load(), loadWords()]).then(() => { engine(); route(); addEventListener("hashchange", route); addEventListener("sigma-name", () => { if (here === "home" || here === "room" && !battle && room instanceof Guest) route(); }); }).catch(e => { console.error(e); fill(main, h("p", {class: "wait"}, "The page could not load its data. Check your connection and reload.")); });
 addEventListener("beforeunload", e => { if (room instanceof Host && battle && !battle.ended) e.preventDefault(); });
