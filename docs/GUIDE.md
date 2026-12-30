@@ -21,6 +21,7 @@ Made 2026-12-26, after the launch: people need help while they play. To read onl
 
 **As a page to read** (`#read3`): `chapterList` = all chapters to the left (a drop-down on a phone), `book` = the page, `contents` = "on this page" to the right. `#missable` lists everything that closes for good.
 - A chapter: `main` = the road in short; the steps stand under the sign of their place, one sentence a line; `first` in a step = quests that close for good there (the red box); `q` = quests that open (the gold box). "What is here" and "Items along the way" come from `places.json`; items can be ticked off too.
+- `code` = the password box of `code.js` (the Persian statue in chapter 5, by weekday and hour): `1` on a small action, the number of the line on a quest. In the companion the tables of a step's story quests stand in the step itself; one is open when the step's text says table, password or answer.
 - A quest: `where`, `need`, `how`, `table`, `get`, `notes`, `miss`, `b` (battles), `more` (behind a tap).
 - "You play" (`sigma-guide-game`) puts the right name where the text says "Pinky or Sunniva (the one you do not play)".
 
