@@ -2,10 +2,10 @@
 
 Made 2026-12-26, after the launch: people need help while they play. To read only.
 
-- `site/guide/index.html`, `guide.js`, `guide.css`: one page with addresses: `#walkthrough`, `#ch5`, `#ch5/q-0070`, `#trainers`, `#who-casper`, `#t253`, `#places`, `#place-oslo`, `#items`, `#item-honey`, `#mon-leaflet`, `#move-...`, `#ability-...`, `#faq`.
+- `site/guide/index.html`, `guide.js`, `guide.css`: one page with addresses: `#walkthrough`, `#ch5`, `#ch5/q-0070`, `#trainers`, `#who-casper`, `#t253`, `#places`, `#place-oslo`, `#items`, `#item-honey`, `#mon-leaflet`, `#move-...`, `#ability-...`, `#faq`, `#quiz` (every quiz, riddle and password in one place, read from the quests' tables in `chapters.json`; the answers wait behind a tap when the SPOILERS switch is on).
 - `site/guide/search.js`, `search.css`: the search of the whole website. Every page loads it; the button sits in the header, "/" or Ctrl/Cmd + K opens it.
 - `site/guide/name.js`, `name.css`: who you are, the button to the right in every header (`search.js` brings it along, the lab takes it itself). A name and no password, kept as `sigma-editor` on the device; the boards in the lab, the walkthrough's profile and the group's saves use it. A new name = the same player renamed, LOG OUT = the next one is somebody else. The window hears `sigma-name` when it changes.
-- `site/guide/data/*.json`: read out of the finished Glory (trainers, places, items, moves, abilities, where every Pokemon lives), and the written pages (`chapters.json`, `faq.json`). They are made by a tool outside this repository that reads the game file; do not edit the numbers by hand. A wrong sentence in a chapter or an answer may be corrected in the JSON, but tell the one who keeps the tool, or the next build takes it back.
+- `site/guide/data/*.json`: read out of the finished Glory (trainers, places, items, moves, abilities, where every Pokemon lives), and the written pages (`chapters.json`, `faq.json`). They are made by a tool outside this repository that reads the game file; do not edit the numbers by hand. After a rebuild run `python3 scripts/guide/wild_pages.py "Pokemon Glory.nds" --write`: it reads the wild tables from the game's own map headers (the builder took two maps' tables from the base game). A wrong sentence in a chapter or an answer may be corrected in the JSON, but tell the one who keeps the tool, or the next build takes it back.
 - `site/guide/theme.css`: the colours and frames, copied from `scripts/site_template.html`. Copy them again when the template's `:root` blocks change.
 - The front page (HOME), the tabs and "Where to find it" on a Pokemon's page are in `scripts/site_template.html` (`renderHome`, `MAIN_TABS`, `whereBox`). So are the arrows and keys on a Pokemon's page (`stepBar`, `dexKeys`, `dexSwipe`): they follow the list behind it, with its filters and sorting.
 - The SPOILERS switch (localStorage `sigma-nospoil`) works here too: NAMES ONLY hides pictures, NONE also the names of our Pokemon. Story twists wait behind a tap: `"spoil": true` covers a step or quest, `"more"` an extra piece of it, and flagged rows in the data (a 4th value 1 in mons, `"s": 1` in trainers, a 5th value in a place's `s`, a 6th in search) are covered too; the search only finds those when the whole name is typed. Titles never tell.
@@ -26,6 +26,16 @@ Made 2026-12-26, after the launch: people need help while they play. To read onl
 - "You play" (`sigma-guide-game`) puts the right name where the text says "Pinky or Sunniva (the one you do not play)".
 
 **Where the words come from:** the quests were written anew from the version of the Origin HeartGold guide that its makers gave away as CC0 (their commit d229cf98, 17 October 2026), and every claim was checked against Glory's own scenes. Later versions of that guide are not free to copy: link to them.
+
+## Get the game and update it (site/play/)
+
+`app.js` is the set-up for a new player; `update.js` is "Already playing? Update": which app, the save (read in the browser with `lab/save.js`, never sent; name, Badges, time, team), the old game (an older Glory: a small patch; or HeartGold), and a numbered recipe for that app. Nothing the player has is changed: the new game and the copy of the save get a new name.
+
+**A new version**, from the finished game file (the version number must be on its title screen and in its banner):
+
+    python3 scripts/play/release.py NEW.nds --release 1.1 --date "5 January 2027" --heartgold "HeartGold (USA).nds" --old "1.0=Pokemon Glory.nds"
+
+It makes the patch from HeartGold and one from every older version, decodes each with xdelta3 and with the page's own patcher, and writes `patches/games.json`. Keep NEW.nds: the next release needs it as `--old`.
 
 ## The battle page (site/showdown/)
 

@@ -11,6 +11,7 @@ const mode = () => { try { return localStorage.getItem("sigma-nospoil") || ""; }
 async function load() {
   if (index) return index;
   const rows = await (await fetch(here + "data/search.json")).json();
+  rows.push(["faq", "Quiz answers", "Every quiz, riddle and password", "quiz", "quiz answer question riddle password code"]);      // a page made from the chapters, so the data builder does not know it
   return index = rows.map(([kind, title, sub, to, text, whole]) => ({kind, title, sub, to, text, whole, a: plain(title), b: plain(sub), c: plain(text)}));
 }
 const near = (a, b) => {                 // one letter wrong, missing, added or swapped

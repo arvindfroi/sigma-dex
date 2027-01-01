@@ -31,3 +31,16 @@ header, .site { max-width: 1100px; letter-spacing: .3px; } header { padding: 14p
 .turn { display: flex; justify-content: space-between; align-items: center; min-height: 44px; } .turn a { margin-left: auto; padding: 10px 4px; }
 .later { margin-top: 10px; font-size: 15px; color: var(--ink); } .later summary { font: 400 17px/1.4 var(--display); padding: 6px 0; } .later p { margin: 4px 0 0; }
 @media (max-width: 480px) { .setup { padding: 14px 10px 30px; } .screen h2 { font-size: 24px; } .covers { gap: 26px; } .cover span { font-size: 15px; } .extra { grid-template-columns: 72px 1fr auto; gap: 10px; padding: 10px; } .extra img { width: 72px; height: 92px; } .row { font-size: 17px; padding: 14px 12px; } .todo li { grid-template-columns: 32px 1fr; padding: 12px 8px; } .todo li::before { width: 30px; height: 30px; } }
+/* "Already playing? Update" (update.js) */
+.first { border: 4px solid var(--bad); background: var(--soft); padding: 12px 14px; margin-top: 12px; } .first > b { display: block; font: 400 25px/1.2 var(--display); color: var(--bad); margin-bottom: 6px; } .first p { margin: 6px 0 0; font-size: 17px; }
+.screen h3 { font: 400 20px/1.3 var(--display); margin: 20px 0 0; }
+.how-to { margin: 12px 0 18px; padding: 0; list-style: none; counter-reset: s; display: grid; gap: 8px; } .how-to li { counter-increment: s; display: grid; grid-template-columns: 30px 1fr; gap: 10px; align-items: start; } .how-to li::before { content: counter(s); width: 28px; height: 28px; display: grid; place-items: center; background: var(--pri); color: #fff; font: 400 17px/1 var(--display); }
+.where { margin: 0 0 14px; padding: 8px 14px; background: var(--soft); border-left: 6px solid var(--edge2); font-size: 15px; }
+.savecard { border: 3px solid var(--edge); background: var(--panel); padding: 10px 12px; margin-top: 12px; } .savecard h3 { font-size: 26px; margin: 0; } .savecard p { margin: 2px 0 8px; } .savecard p b { font-size: 20px; margin-left: 2px; }
+.savecard ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px; } .savecard li { display: flex; align-items: center; gap: 6px; background: var(--soft); padding: 4px 6px; min-height: 46px; line-height: 1.25; } .savecard li img { image-rendering: pixelated; flex: none; } .savecard li span { overflow-wrap: anywhere; } .savecard li small { display: block; color: var(--muted); }
+.ask { font: 400 22px/1.3 var(--display); margin: 14px 0 0; text-align: center; } .ask + .go { margin-top: 10px; }
+.quiet { font-size: 14px; border-width: 2px; border-bottom-width: 2px; color: var(--muted); }
+.see { margin: 18px 0 0; } .see figcaption { font: 400 17px/1.4 var(--display); } .see p { margin: 4px 0 0; font-size: 15px; } .see .frame { display: grid; grid-template-columns: 1fr auto; gap: 0 12px; max-width: 250px; margin-top: 6px; } .see .frame b { grid-column: 1 / -1; font: 400 20px/1.4 var(--display); } .see .frame span { font-family: var(--display); }
+.lost { border: 4px solid var(--warn); padding: 10px 14px; margin-top: 18px; } .lost > b { display: block; font: 400 23px/1.2 var(--display); } .lost p { margin: 8px 0 0; }
+.later ul { margin: 6px 0 0; padding-left: 1.2em; } .later li { margin: 4px 0; } .later .do { margin: 6px 0 0; }
+@media (max-width: 380px) { .savecard ul { grid-template-columns: minmax(0, 1fr); } }

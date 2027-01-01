@@ -96,7 +96,7 @@ async function walkthrough() {
   const [C, people] = await Promise.all([get("chapters"), get("people")]), last = store.get("sigma-guide-last", 0), P = Object.fromEntries(people.map(p => [p.k, p]));
   const card = c => { const k = keys(c), n = k.filter(x => Done.is(x)).length; return h("a", {href: "#ch" + c.n}, P[c.boss] && face(P[c.boss]) || h("span", {}), h("span", {class: "no"}, "CHAPTER " + c.n + (c.badge ? ", " + c.badge.toUpperCase() + " BADGE" : "")), h("b", {}, c.title), h("small", {}, c.goal), n ? h("div", {class: "bar", role: "img", "aria-label": n + " of " + k.length + " done"}, h("i", {style: "width:" + 100 * n / k.length + "%"})) : null); };
   book(C, null, {title: "Walkthrough", say: "The whole story, step by step, and everything on the side. A map shows where to go, a checklist what to do. Tap anybody to see their team.", who: h("img", {src: "img/people/pinky-sunniva.png", alt: "", class: nospoil ? "blur" : null})}, [
-    h("div", {class: "row"}, last ? h("a", {class: "btn primary", href: "#ch" + last}, "▶ CONTINUE CHAPTER " + last) : h("a", {class: "btn primary", href: "#ch1"}, "▶ START WITH CHAPTER 1"), h("a", {class: "btn", href: "#ch" + (last || 1) + "/me"}, "USE MY SAVE"), h("a", {class: "btn", href: "#missable"}, "WHAT CAN BE MISSED"), h("a", {class: "btn", href: "#faq"}, "I AM STUCK")),
+    h("div", {class: "row"}, last ? h("a", {class: "btn primary", href: "#ch" + last}, "▶ CONTINUE CHAPTER " + last) : h("a", {class: "btn primary", href: "#ch1"}, "▶ START WITH CHAPTER 1"), h("a", {class: "btn", href: "#ch" + (last || 1) + "/me"}, "USE MY SAVE"), h("a", {class: "btn", href: "#missable"}, "WHAT CAN BE MISSED"), h("a", {class: "btn", href: "#quiz"}, "QUIZ ANSWERS"), h("a", {class: "btn", href: "#faq"}, "I AM STUCK")),
     Object.entries(LEADER).map(([r, t]) => section(t, h("div", {class: "chs"}, C.filter(c => c.region === r).map(card))))]);
 }
 async function missable() {
@@ -241,7 +241,31 @@ async function ability(k) {
 async function faq(at) {
   const F = await get("faq"), link = to => /^q-/.test(to) ? null : /^ch\d/.test(to) ? to : to === "play" ? "../play/" : to.startsWith("place:") ? names.m.get(to.slice(6)) : null, C = await get("chapters").catch(() => []);
   const dest = to => { if (!to) return null; const c = /^q-/.test(to) && C.find(x => x.quests.some(q => q.id === to)), u = c ? "ch" + c.n + "/" + to : link(to); return u ? h("p", {}, h("a", {class: "btn", href: u.startsWith("..") ? u : "#" + u}, to === "play" ? "OPEN GET GLORY" : "SHOW ME HOW")) : null; };
-  page({title: "Questions", say: "Stuck? Look here first. Then try SEARCH at the top.", who: h("img", {src: "img/people/sten-erik.png", alt: "", class: nospoil ? "blur" : null}), colour: "sky"}, F.map(s => section(s.sec.toUpperCase(), s.items.map(x => { const id = slug(x.q), d = fold(x.q, "", () => h("div", {class: "qa in"}, h("p", {}, rich(x.a)), x.list?.length ? h("ul", {}, x.list.map(l => h("li", {}, rich(l)))) : null, x.table?.length ? h("div", {class: "scroll"}, h("table", {}, h("tr", {}, x.table[0].map(c => h("th", {}, c))), x.table.slice(1).map(r => h("tr", {}, r.map(c => h("td", {}, rich(c))))))) : null, dest(x.to)), id === at); d.id = id; return d; }))));
+  page({title: "Questions", say: "Stuck? Look here first. Then try SEARCH at the top.", who: h("img", {src: "img/people/sten-erik.png", alt: "", class: nospoil ? "blur" : null}), colour: "sky"}, h("div", {class: "row", style: "margin-bottom:8px"}, h("a", {class: "btn primary", href: "#quiz"}, "QUIZ ANSWERS AND PASSWORDS")), F.map(s => section(s.sec.toUpperCase(), s.items.map(x => { const id = slug(x.q), d = fold(x.q, "", () => h("div", {class: "qa in"}, h("p", {}, rich(x.a)), x.list?.length ? h("ul", {}, x.list.map(l => h("li", {}, rich(l)))) : null, x.table?.length ? h("div", {class: "scroll"}, h("table", {}, h("tr", {}, x.table[0].map(c => h("th", {}, c))), x.table.slice(1).map(r => h("tr", {}, r.map(c => h("td", {}, rich(c))))))) : null, dest(x.to)), id === at); d.id = id; return d; }))));
+  if (at) document.getElementById(at)?.scrollIntoView({block: "center"});
+}
+
+// ---- every quiz, riddle and password in one place. The answers are the tables of the quests in chapters.json; a quest whose answers
+// stand in its sentences instead has them here (read them again in the game for every new version).
+const QUIZ = ["q-0002", "q-0023", "q-0039", "q-0048", "q-0070", "q-0076", "q-0073", "q-0084", "q-0123", "q-0125", "q-0151", "q-0146", "q-0007", "q-0155", "q-0188", "q-0180", "q-0202", "q-0212",
+  "q-0235", "q-0262", "q-0266", "q-0280", "q-0284", "q-0133", "q-0309", "q-0315", "q-0322", "q-0323", "q-0335", "q-0346", "q-0067", "q-0352", "q-0166"];
+const ANSWERS = {
+  "q-0123": [["Riddle", "Answer"], ["The first", "Bathtub"], ["The second", "Someone’s toupee"], ["The third", "Gym"]],
+  "q-0155": [["Password for the north exit", "570819"]],
+  "q-0323": [["Password on the office PC", "1 4 2 4 6"]],
+  "q-0315": [["The Apeshii quiz, far north-west house", "Answer"], ["First", "3"], ["Second", "Metal Coat"], ["Third", "Gorambe"], ["Fourth", "20"], ["Fifth", "Gorilla Tactics"]],
+};
+const CUT = {"q-0309": 5};                                                      // the other rows of that table are prizes, not answers
+async function quiz(at) {
+  const C = await get("chapters"), Q = new Map(C.flatMap(c => c.quests.map(q => [q.id, [c, q]])));
+  const table = t => h("div", {class: "scroll"}, h("table", {}, h("tr", {}, t[0].map(x => h("th", {}, x))), t.slice(1).map(r => h("tr", {}, r.map(x => h("td", {}, String(x)))))));
+  const one = ([c, q]) => {
+    const t = ANSWERS[q.id] || (q.table && q.table.slice(0, CUT[q.id] || q.table.length)); if (!t) return null;
+    const body = () => [table(t), h("p", {}, h("a", {class: "btn", href: "#ch" + c.n + "/" + q.id}, "SHOW ME HOW"))];
+    const d = fold(q.t, q.p, () => h("div", {class: "qa in"}, q.spoil ? cover(TAP, body) : nospoil ? cover("Tap to see the answers.", body) : body()), q.id === at); d.id = q.id; d.classList.add("quiz"); return d;
+  };
+  page({title: "Quiz answers", say: "Every quiz, riddle and password, in the order you meet them." + (nospoil ? " The answers wait behind a tap." : ""), colour: "sky", crumbs: back("faq", "ALL QUESTIONS")},
+    C.map(c => [c, QUIZ.map(id => Q.get(id)).filter(x => x && x[0].n === c.n).map(one).filter(Boolean)]).filter(([, l]) => l.length).map(([c, l]) => section("CHAPTER " + c.n + ": " + c.title.toUpperCase(), l)));
   if (at) document.getElementById(at)?.scrollIntoView({block: "center"});
 }
 
@@ -260,7 +284,7 @@ async function beside(n, at) {
   const m = await import("./companion.js"); away = m.leaveCompanion;
   await m.companion(+n, at, {h, get, slug, typeChip, icon, monName, hid, cover, TAP, say, todo, how, blur: () => !!nospoil, mons: () => M, know: id => known.add(id), told: toldOf, me: id => { game.me = id; }});
 }
-const ROUTES = [[/^walkthrough$/, walkthrough, "WALKTHROUGH"], [/^missable$/, missable, "WALKTHROUGH"], [/^ch(\d+)(?:\/([\w-]+))?$/, beside, "WALKTHROUGH"], [/^read(\d+)(?:\/([\w-]+))?$/, (n, at) => chapter(+n, at), "WALKTHROUGH"], [/^map-(.+)$/, p => beside(store.get("sigma-guide-last", 0) || 1, "at-" + p), "WALKTHROUGH"], [/^find-(\d+)$/, i => beside(store.get("sigma-guide-last", 0) || 1, "t" + i), "WALKTHROUGH"], [/^sync-([0-9A-Za-z-]+)$/, async code => { let ok = false; try { ok = await Done.join(code); } catch (e) {} location.replace("#" + (ok ? "ch" + store.get("sigma-guide-last", 1) : "walkthrough")); }, "WALKTHROUGH"], [/^trainers$/, trainers, "TRAINERS"], [/^who-(.+)$/, person, "TRAINERS"], [/^t(\d+)$/, i => one(+i), "TRAINERS"], [/^places$/, places, "TRAINERS"], [/^place-(.+)$/, place, "TRAINERS"], [/^items$/, () => items(), "TRAINERS"], [/^item-(.+)$/, item, "TRAINERS"], [/^mon-(.+)$/, mon, "POKEDEX"], [/^move-(.+)$/, move, "POKEDEX"], [/^ability-(.+)$/, ability, "POKEDEX"], [/^faq(?:\/(.+))?$/, faq, "FAQ"]];
+const ROUTES = [[/^walkthrough$/, walkthrough, "WALKTHROUGH"], [/^missable$/, missable, "WALKTHROUGH"], [/^ch(\d+)(?:\/([\w-]+))?$/, beside, "WALKTHROUGH"], [/^read(\d+)(?:\/([\w-]+))?$/, (n, at) => chapter(+n, at), "WALKTHROUGH"], [/^map-(.+)$/, p => beside(store.get("sigma-guide-last", 0) || 1, "at-" + p), "WALKTHROUGH"], [/^find-(\d+)$/, i => beside(store.get("sigma-guide-last", 0) || 1, "t" + i), "WALKTHROUGH"], [/^sync-([0-9A-Za-z-]+)$/, async code => { let ok = false; try { ok = await Done.join(code); } catch (e) {} location.replace("#" + (ok ? "ch" + store.get("sigma-guide-last", 1) : "walkthrough")); }, "WALKTHROUGH"], [/^trainers$/, trainers, "TRAINERS"], [/^who-(.+)$/, person, "TRAINERS"], [/^t(\d+)$/, i => one(+i), "TRAINERS"], [/^places$/, places, "TRAINERS"], [/^place-(.+)$/, place, "TRAINERS"], [/^items$/, () => items(), "TRAINERS"], [/^item-(.+)$/, item, "TRAINERS"], [/^mon-(.+)$/, mon, "POKEDEX"], [/^move-(.+)$/, move, "POKEDEX"], [/^ability-(.+)$/, ability, "POKEDEX"], [/^faq(?:\/(.+))?$/, faq, "FAQ"], [/^quiz(?:\/([\w-]+))?$/, quiz, "FAQ"]];
 try { history.scrollRestoration = "manual"; } catch (e) {}
 let turn = 0, was = null, going = false; const kept = new Map();       // address -> how far down, what was open, which spoilers were tapped
 addEventListener("popstate", () => { going = true; }); addEventListener("click", ev => { if (ev.target.closest?.("a")) { going = false; keep(); } }, true);

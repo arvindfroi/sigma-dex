@@ -15,6 +15,7 @@ export const CACHE_BLOCKS = 32; // source blocks kept in wasm memory (32 x 4 MB 
  * @param {(bytes: Uint8Array) => void} io.onOutput  receives a copy of each decoded block, in order
  * @param {(patchBytesRead: number) => void} [io.onProgress]
  * @param {Uint8Array|ArrayBuffer} [io.wasmBinary]  give the wasm bytes directly (Node); browsers fetch it
+ * @param {number} [io.blockSize] and [io.blocks]  other read block size / cache size (the update patch from an older Glory jumps about: 1 MB x 128)
  * @returns {Promise<{ok: true} | {ok: false, code?: number, message: string}>}
  */
 export async function applyPatch(createModule, io) {
@@ -47,7 +48,7 @@ export async function applyPatch(createModule, io) {
 	};
 	module.reportError = (ptr) => { xdeltaMessage = module.UTF8ToString(ptr); };
 	try {
-		const code = module.callMain([String(BUFFER_SIZE), String(CACHE_BLOCKS), 'false']);
+		const code = module.callMain([String(io.blockSize || BUFFER_SIZE), String(io.blocks || CACHE_BLOCKS), 'false']);
 		if (code !== 0) return { ok: false, code, message: xdeltaMessage || stderr.join('\n') || 'xdelta3 error ' + code };
 		return { ok: true };
 	} catch (e) {

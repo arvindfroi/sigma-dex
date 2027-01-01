@@ -4,7 +4,7 @@
 //   {cmd: 'hash', file, preferCrc}                        -> {type: 'hashed', crc32, sha1, size, title, code, source?, entryName?}
 //     A .zip is unpacked here: its .nds (the one whose CRC32 is preferCrc, else the biggest) is hashed as it
 //     streams out and returned as `source`, a Blob to patch from. A plain .nds is hashed in place.
-//   {cmd: 'patch', source, patchUrl, patchSize, expectSha1} -> {type: 'done', blob, sha1, size, verified}
+//   {cmd: 'patch', source, patchUrl, patchSize, expectSha1, blockSize?, blocks?} -> {type: 'done', blob, sha1, size, verified}
 // Progress: {type: 'progress', phase: 'hash' | 'download' | 'patch', done, total}. Errors: {type: 'error', kind, message}.
 import createXdelta3Module from '../vendor/xdelta-wasm/xdelta3.js';
 import { applyPatch } from './xdelta-run.js';
@@ -47,7 +47,7 @@ async function hashZip(file, preferCrc) {
 	const nds = ndsEntries(all);
 	if (!nds.length) {
 		const kinds = all.filter((e) => !e.name.endsWith('/')).map((e) => e.name.split('/').pop()).slice(0, 5);
-		throw zipError(`This .zip has no .nds file inside${kinds.length ? ` (it holds ${kinds.join(', ')}${all.length > 5 ? ', …' : ''})` : ''}. Choose the .zip or .nds that holds your HeartGold game.`);
+		throw zipError(`This .zip has no .nds file inside${kinds.length ? ` (it holds ${kinds.join(', ')}${all.length > 5 ? ', …' : ''})` : ''}. Choose the .zip or .nds that holds your game.`);
 	}
 	const entry = nds.find((e) => e.crc32 === preferCrc) || nds.reduce((a, b) => (b.size > a.size ? b : a));
 	if (entry.size > 512 * 1024 * 1024) throw zipError('This .nds entry is larger than a Nintendo DS cartridge. Unzip it yourself and check the file.');
@@ -100,12 +100,14 @@ async function download(url, expectedSize) {
 	return new Blob(parts);
 }
 
-async function patch({ source, patchUrl, patchSize, expectSha1 }) {
+async function patch({ source, patchUrl, patchSize, expectSha1, blockSize, blocks }) {
 	const patchBlob = await download(patchUrl, patchSize);
 	const sha = new Sha1();
 	const parts = [];
 	let pending = [], pendingBytes = 0, size = 0;
 	const res = await applyPatch(createXdelta3Module, {
+		blockSize,
+		blocks,
 		readSource: (offset, n) => readBlob(source, offset, n),
 		readPatch: (offset, n) => readBlob(patchBlob, offset, n),
 		onProgress: (pos) => progress('patch', pos, patchBlob.size),
