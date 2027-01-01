@@ -6,6 +6,7 @@
     "Sun Kissed": "Sun kissed technique", "EmergUppcut": "Emerging Uppercut", "FrostfirSlsh": "Frostfire Slash", "StardustDriv": "Stardust drive",
     "OperaticBlow": "Operatic blow", "Mt. Downpour": "Mountain Downpour", "Solar Decree": "Solar decree", "Herald": "Herald of the Apocalypse"
   },
+  "items": {"RechargeHerb": "Recharge Herb"},
   "abilities": {
     "RadiatnEater": "Radiation Eater", "RocketScienc": "Rocket Science", "AuroraDancer": "Aurora Dancer", "StealthChopr": "Stealth Chopper",
     "SlothCombat": "Sloth Combat", "EnticingLure": "Enticing Lure", "ClimateChnge": "Climate change", "SeaGhostEmpr": "Sea Ghost Emperor",

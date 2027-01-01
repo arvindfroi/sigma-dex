@@ -5,7 +5,7 @@ import {Dex, Battle, PRNG, toID, extractChannelMessages} from "@pkmn/sim";
 import {sigmaDex, battleFormat, FORMATS} from "../src/mod.mjs";
 
 const HERE = import.meta.dirname, read = f => JSON.parse(fs.readFileSync(path.join(HERE, f), "utf8"));
-export const G = read("../src/generated.json"), facts = read("../releases/glory-1.0.json");
+export const G = read("../src/generated.json"), facts = read("../releases/glory-1.1.json");
 export const dex = sigmaDex(Dex, G, facts);
 export {Dex, toID, FORMATS, PRNG, extractChannelMessages};
 const formats = {};

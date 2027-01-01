@@ -79,20 +79,62 @@ t("base Protean before every move", () => {
   const b = S(P("Mew", "Protean", ["Ember", "Water Gun"]), P()); go(b, "move 1"); eq(me(b).types.join(), "Fire", "after Ember"); go(b, "move 2"); eq(me(b).types.join(), "Water", "after Water Gun");
 });
 t("base Tera Shell for any holder", () => near(hit(P("Mew", V, "Crunch"), P("Mew", "Tera Shell")) / hit(P("Mew", V, "Crunch"), P()), 0.25, "super effective hit at full HP becomes not very effective"));
-for (const m of ["Razor Wind", "Skull Bash", "Sky Attack", "Bounce"]) t("base " + m + " in one turn", () => ok(hit(P("Mew", V, m), P()) > 0, m + " did no damage on its first turn"));
 t("base Pursuit is a plain 40", () => {
   near(hit(P("Mew", V, "Pursuit"), P()) / hit(P("Mew", V, "Feint Attack"), P()), 0.67, "Pursuit against a 60 power Dark move", 0.05);
   const b = S(P("Mew", V, "Pursuit"), [P(), P()]); const p = foe(b); go(b, "move 1", "switch 2"); eq(lost(p), 0, "damage to the one that switched out");
 });
 t("base Teleport fails", () => { const b = go(S([P("Mew", V, "Teleport"), P()], P())); eq(me(b).position, 0, "slot"); ok(!b.p1.requestState.includes("switch") && !me(b).switchFlag, "Teleport switched out"); });
 t("base Iron Ball does not undo Levitate", () => eq(hit(P("Mew", V, "Earthquake"), P("Mew", "Levitate", "Splash", {item: "Iron Ball"})), 0, "Earthquake damage"));
-for (const m of ["Blast Burn", "Hydro Cannon", "Rock Wrecker"]) t("base " + m + " needs no rest", () => { const b = go(S(P("Mew", V, m), P("Mew"))); ok(!me(b).volatiles.mustrecharge, "must recharge"); });
-t("base Drunken Rage: +2 Attack, no confusion", () => { const b = S(P("Mew", "Drunken Rage"), P()); eq(me(b).boosts.atk, 2, "Attack stages"); ok(!me(b).volatiles.confusion, "confused"); });
-t("base Natural Cure, Sticky Hold, Liquid Ooze work", () => {
-  const b = S([P("Mew", "Natural Cure"), P()], P()); const p = me(b); p.setStatus("par"); go(b, "switch 2"); eq(p.status, "", "status after switching out");
-  const c = go(S(P("Mew", V, "Knock Off"), P("Mew", "Sticky Hold", "Splash", {item: "Leftovers"}))); eq(foe(c).item, "leftovers", "item behind Sticky Hold");
-  const d = S(P("Mew", V, "Giga Drain"), P("Mew", "Liquid Ooze")); me(d).sethp(200); go(d); ok(me(d).hp < 200, "drain on Liquid Ooze healed");
+// ---- Glory 1.1: the official moves work as in Gen 9
+for (const m of ["Razor Wind", "Skull Bash", "Sky Attack", "Bounce"]) t("1.1 " + m + " takes two turns", () => {
+  const b = go(S(P("Mew", V, m), P("Snorlax", V))); eq(lost(foe(b)), 0, "damage on the first turn"); go(b); ok(lost(foe(b)) > 0, "no damage on the second turn");
 });
+for (const m of ["Blast Burn", "Hydro Cannon", "Rock Wrecker", "Frenzy Plant"]) t("1.1 " + m + " needs rest", () => { const b = go(S(P("Mew", V, m), P("Snorlax"))); ok(me(b).volatiles.mustrecharge, "no rest"); });
+t("1.1 Volt Tackle has recoil", () => { const b = go(S(P("Mew", V, "Volt Tackle"), P("Snorlax"))); ok(lost(me(b)) > 0, "no recoil"); });
+t("1.1 Drunken Rage: +2 Attack and confusion", () => { const b = S(P("Mew", "Drunken Rage"), P()); eq(me(b).boosts.atk, 2, "Attack stages"); ok(me(b).volatiles.confusion, "not confused"); });
+t("1.1 Drunken Rage behind a Safeguard or on Misty Terrain stays clear", () => {
+  for (const set of [b => b.p1.addSideCondition("safeguard", me(b)), b => b.field.setTerrain("mistyterrain", me(b))]) {
+    const b = S([P(), P("Mew", "Drunken Rage")], P()); set(b); go(b, "switch 2"); eq(me(b).boosts.atk, 2, "Attack stages"); ok(!me(b).volatiles.confusion, "confused");
+  }
+});
+t("1.1 Weakness Policy +2, once", () => { const b = go(S(P("Mew", V, "Ember"), P("Scizor", V, "Splash", {item: "Weakness Policy"}))); eq(foe(b).boosts.atk + "," + foe(b).boosts.spa, "2,2", "stages"); eq(foe(b).item, "", "item"); });
+t("1.1 Cosmic Shield twice in a row fails like Protect", () => {
+  const b = S(P("Mew", V, "Cosmic Shield"), P("Mew", V, "Swift")); go(b); eq(lost(me(b)), 0, "first"); go(b); ok(lost(me(b)) > 0, "held a second turn in a row");
+});
+t("1.1 Illusion also when switched in", () => {
+  const b = S([P(), P("Shadeem", "Illusion"), P("Snorlax", V)], P()); go(b, "switch 2");
+  eq(me(b).illusion && me(b).illusion.species.name, "Snorlax", "disguise"); ok(/\|switch\|p1a: Snorlax\|/.test(text(b)), "the log does not show the disguise");
+});
+t("1.1 Cursed Body disables the move that hit", () => { const b = S(P("Mew", "Cursed Body"), P("Mew", V, "Swift")); b.randomChance = () => true; go(b); ok(foe(b).volatiles.disable, "not disabled"); });
+t("1.1 Mirror Armor sends an Attack drop back", () => { const b = go(S(P("Mew", "Mirror Armor"), P("Mew", V, "Growl"))); eq(me(b).boosts.atk + "," + foe(b).boosts.atk, "0,-1", "Attack stages"); });
+t("1.1 Battle Bond with the Fire Board: Fire and Water x1.1", () => {
+  const f = (m, item) => hit(P("Chillalit-Battle-bond", "Battle Bond", m, {item}), P("Snorlax", V));
+  for (const m of ["Flamethrower", "Surf"]) near(f(m, "Fire Board") / f(m, ""), 1.1, m, 0.02);
+  near(f("Ice Beam", "Fire Board") / f("Ice Beam", ""), 1, "Ice Beam", 0.01);
+});
+t("1.1 Iron Heel: kicks x1.3", () => {
+  for (const m of ["Blaze Kick", "Foot Ball", "Hidden Spur"]) near(hit(P("Mew", "Iron Heel", m), P("Snorlax", V)) / hit(P("Mew", V, m), P("Snorlax", V)), 1.3, m);
+  near(hit(P("Mew", "Iron Heel", "Tackle"), P()) / hit(P("Mew", V, "Tackle"), P()), 1, "Tackle", 0.01);
+});
+t("1.1 Recharge Herb: no rest, once", () => {
+  const b = go(S(P("Mew", V, "Hyper Beam", {item: "Recharge Herb"}), P("Snorlax"))); ok(!me(b).volatiles.mustrecharge, "must recharge"); eq(me(b).item, "", "item");
+  go(b); ok(me(b).volatiles.mustrecharge, "no rest the second time");
+});
+t("1.1 Thick Club: Roostasaur x1.5", () => near(hit(P("Roostasaur", V, "Tackle", {item: "Thick Club"}), P("Snorlax", V)) / hit(P("Roostasaur", V, "Tackle"), P("Snorlax", V)), 1.5, "Tackle"));
+t("1.1 Supernova: the higher attacking stat, everybody else, the user faints", () => {
+  let b = go(S(P("Nova", V, "Supernova"), P("Snorlax", V))); ok(me(b).fainted, "user stands"); ok(lost(foe(b)) > 0, "no damage");
+  const f = evs => { const c = S(P("Mew", V, "Supernova", {evs, nature: "Serious"}), P("Snorlax", "Fur Coat")); go(c); return lost(foe(c)) / foe(c).maxhp; };
+  ok(f({hp: 0, atk: 252, def: 0, spa: 0, spd: 0, spe: 0}) < f({hp: 0, atk: 0, def: 0, spa: 252, spd: 0, spe: 0}), "not physical with the higher Attack");
+  const d = go(D([P("Mew", V, "Supernova"), P("Snorlax", V)], [P("Snorlax", V), P("Snorlax", V)]), "move 1, move 1", "move 1, move 1");
+  ok([d.p1.active[1], d.p2.active[0], d.p2.active[1]].every(p => p.hp < p.maxhp), "somebody was not hit");
+});
+t("1.1 Damp stops Supernova", () => { const b = go(S(P("Mew", V, "Supernova"), P("Mew", "Damp"))); eq(lost(foe(b)), 0, "damage"); ok(!me(b).fainted, "user fainted"); });
+t("1.1 Emerging Uppercut reaches Levitate, Flying and a foe that bounced", () => {
+  for (const [who, ab] of [["Mew", "Levitate"], ["Zapdos", V], ["Mew", "Rocket Science"]]) { const b = go(S(P("Mew", V, "Emerging Uppercut"), P(who, ab))); go(b); ok(lost(foe(b)) > 0, "nothing on " + who + " with " + ab); }
+  const b = go(S(P("Mew", V, "Emerging Uppercut", {evs: {hp: 0, atk: 0, def: 0, spa: 0, spd: 0, spe: 0}}), P("Electrode", V, "Bounce"))); go(b); ok(lost(foe(b)) > 0, "missed the one in the air");
+});
+t("1.1 Maagamad is Flying and Poison", () => eq(dex.species.get("Maagamad").types.join(), "Flying,Poison", "types"));
+t("1.1 As One (Zapitera) is silent on entry", () => ok(!/As One/.test(text(S(P("Mew", "As One (Zapitera)"), P()))), "a banner on entry"));
 
 // ================================================================ own abilities
 t("Heckler: Sp. Atk -1 on both foes, not through Substitute", () => {

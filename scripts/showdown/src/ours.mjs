@@ -114,6 +114,8 @@ function deityPick(battle, pokemon) {
 
 // ---------------------------------------------------------------- abilities
 export const LEVITATES = ["levitate", "eelevate", "rocketscience", "auroradancer", "stealthchopper", "asonezapitera"];
+const KICKS = new Set(("doublekick megakick jumpkick rollingkick lowkick highjumpkick triplekick blazekick lowsweep tropkick pyroball tripleaxel thunderouskick " +
+  "axekick hiddenspur football").split(" "));                           // Iron Heel
 const SPINS = new Set(["icespinner", "rapidspin", "spinout", "gyroball", "drillrun", "rollout", "mortalspin", "drillpeck", "twister", "whirlpool", "firespin", "sandtomb",
   "leaftornado", "petaldance", "hyperdrill", "geargrind", "doubleironbash", "steelroller", "gearup", "shiftgear", "teeterdance", "horndrill", "tripleaxel", "iceball",
   "triplekick", "rollingkick", "collisioncourse", "aurawheel", "electrodrift", "steamroller", "darkestlariat", "brutalswing", "flamewheel", "sparklyswirl", "aeroblast",
@@ -184,7 +186,11 @@ export const abilities = {
   coldhearted: {
     onStart(pokemon) { if (isSnow(this.field)) this.boost({atk: 1}, pokemon); this.effectState.snow = isSnow(this.field); },
     onWeatherChange(pokemon) { const now = isSnow(this.field); if (now && !this.effectState.snow) this.boost({atk: 1}, pokemon); this.effectState.snow = now; }},
-  drunkenrage: {onStart(pokemon) { this.boost({atk: 2}, pokemon); if ((this.dex.data.Scripts.sigma || {}).drunkenRageConfuses) pokemon.addVolatile("confusion", pokemon); }},
+  drunkenrage: {onStart(pokemon) {                                      // Attack +2, then confused as by Swagger (a Safeguard stops that part)
+    this.boost({atk: 2}, pokemon);
+    if ((this.dex.data.Scripts.sigma || {}).drunkenRageConfuses && !pokemon.side.sideConditions["safeguard"]) pokemon.addVolatile("confusion", pokemon);
+  }},
+  ironheel: x([5325, 4096], move => KICKS.has(move.id)),
   betterlate: {...countTurns, onModifyPriority(priority) { if (this.effectState.turns >= 3) return priority + 2; }},
   enticinglure: {
     onDamagingHit(damage, target, source, move) { if (this.checkMoveMakesContact(move, source, target)) { if (!this.effectState.lured) this.add("-activate", target, "ability: Enticing Lure"); this.effectState.lured = true; } },
@@ -233,7 +239,7 @@ export const abilities = {
     onWeatherChange() { if (strongNow(this) !== "cryonicglacier") for (const s of this.sides) s.pokemon.forEach(THAW); },
     onEnd(pokemon) { endStrong(this, pokemon, "cryonicglacier"); if (strongNow(this) !== "cryonicglacier") for (const s of this.sides) s.pokemon.forEach(THAW); }},
   damp: {inherit: true, onAnyTryMove(target, source, effect) {
-    if (!["explosion", "mindblown", "mistyexplosion", "selfdestruct", "nuke"].includes(effect.id)) return;
+    if (!["explosion", "mindblown", "mistyexplosion", "selfdestruct", "nuke", "supernova"].includes(effect.id)) return;
     this.attrLastMove("[still]"); this.add("cant", this.effectState.target, "ability: Damp", effect, "[of] " + target); return false;
   }},
   feathercoat: {
@@ -327,6 +333,19 @@ function amend(battle, pokemon) {
 }
 function sing(battle, pokemon, move, state) { if (!state.sung && move.flags["sound"] && pokemon.hp && pokemon.boosts.spa < 6) { state.sung = true; battle.boost({spa: 1}, pokemon); } }
 
+// ---------------------------------------------------------------- items
+export const items = {
+  rechargeherb: {name: "Recharge Herb", num: -797, gen: 9, spritenum: 0,   // the turn of rest is skipped, once
+    onTryAddVolatile(status, pokemon) { if (status.id === "mustrecharge" && pokemon.useItem()) return null; }},
+  thickclub: {inherit: true, isNonstandard: null,                       // of ours only Roostasaur: x1.5
+    onModifyAtk(atk, pokemon) { if (pokemon.baseSpecies.baseSpecies === "Roostasaur") return this.chainModify(1.5); }},
+};
+export const itemTexts = {
+  rechargeherb: "Held: its user does not have to recharge, once a battle.",
+  thickclub: "If held by Roostasaur, its Attack is 1.5x.",
+};
+export const stoneTexts = {fireboard: " With Battle Bond, its Fire and Water moves have 1.1x power."};
+
 // ---------------------------------------------------------------- official abilities that change the form of one of ours
 const FORMS = {phantomb: "Phantomb-Unmasked", phantail: "Phantail-Unmasked"}, SHIELDS = {minimonk: "Minimonk-Shields-Down", aminimonk: "Aminimonk-Shields-Down"};
 const isMasked = p => !!FORMS[p.species.id] && !p.transformed;
@@ -359,6 +378,9 @@ Object.assign(abilities, {
       if (!effect || effect.effectType !== "Move" || source.species.id !== "chillalit" || source.transformed || !source.hp || !source.side.foePokemonLeft()) return;
       this.add("-activate", source, "ability: Battle Bond");
       source.formeChange("Chillalit-Battle-bond", this.effect, true, "H");
+    },
+    onBasePowerPriority: 19, onBasePower(bp, attacker, defender, move) {     // with the Fire Board it has the bond form already
+      if (attacker.item === "fireboard" && ["Fire", "Water"].includes(move.type)) return this.chainModify([4506, 4096]);
     }},
   stancechange: {inherit: true, onModifyMove(move, attacker) {          // starts in offence; King's Shield is the defence
     if (attacker.species.baseSpecies !== "Gravideity" || attacker.transformed || (move.category === "Status" && move.id !== "kingsshield")) return;
@@ -462,7 +484,11 @@ export const moves = {
     basePowerCallback(pokemon, target, move) { const t = this.field.terrainState; return this.field.isTerrain("electricterrain") ? Math.min(150, 50 + 15 * (t.duration || 0)) : move.basePower; },
     onAfterMoveSecondarySelf() { if (this.field.isTerrain("electricterrain")) this.field.clearTerrain(); }},
   southpaw: {onTry(source, target) { if (!target || !aimsAt(this, target, source)) return false; }},
-  emerginguppercut: twoTurns(underground),
+  emerginguppercut: Object.assign(twoTurns(underground), {             // reaches what floats or flies, like Thousand Arrows
+    ignoreImmunity: {Ground: true},
+    onEffectiveness(typeMod, target, type, move) { if (move.type === "Ground" && target && !target.runImmunity("Ground") && target.hasType("Flying")) return 0; }}),
+  supernova: {selfdestruct: "always",                                    // Explosion with the higher of Attack and Sp. Atk
+    onModifyMove(move, pokemon) { if (pokemon.getStat("atk", false, true) > pokemon.getStat("spa", false, true)) move.category = "Physical"; }},
   solardecree: Object.assign(twoTurns(upInTheAir), {onBasePower() { if (inSun(this.field)) return this.chainModify(1.5); }}),
   nosescope: {critModifier: 3},                                         // the usual x1.5, and twice that
   frostfireslash: {secondary: {chance: 30, onHit(target, source) { target.trySetStatus(this.randomChance(1, 2) ? "brn" : "frz", source); }}},
@@ -508,6 +534,7 @@ export function onTopOf(data) {
     this.add("-start", pokemon, "Attract");
   }})};
   moves.fly = {inherit: true, condition: upInTheAir};
+  moves.bounce = {inherit: true, condition: upInTheAir};
   const endure = data.Moves.endure.condition;                           // Inverted Bite of Heaven goes through it
   moves.endure = {inherit: true, condition: Object.assign({}, endure, {onDamage(damage, target, source, effect) { if (!effect || effect.id !== "invertedbiteofheaven") return endure.onDamage.call(this, damage, target, source, effect); }})};
 }
