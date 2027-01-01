@@ -5,6 +5,7 @@ import {toID} from "@pkmn/sim";
 const T = path.join(import.meta.dirname, "node_modules/@pkmn/sim/build/esm/data/text/");
 const [{DefaultText}, {MovesText}, {AbilitiesText}, {ItemsText}] = await Promise.all(["default", "moves", "abilities", "items"].map(f => import(T + f + ".mjs")));
 const OURS = {
+  rechargeherb: {end: "  {POKEMON}'s Recharge Herb means it won't need to recharge!"},
   witherstorm: {weatherName: "Wither Storm", start: "  A Wither Storm began to rage!", end: "  The Wither Storm has died down.", upkeep: "  (The Wither Storm rages on.)"},
   typebeam: {start: "  {POKEMON}'s type matchups were turned upside down!"},
   malevolentshrine: {start: "  A Malevolent Shrine opened! {POKEMON} cannot get out!", damage: "  {POKEMON} was cut by the shrine!"},

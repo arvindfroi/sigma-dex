@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Does the battle data equal the released game? node check.mjs [--id glory-1.0]
+// Does the battle data equal the released game? node check.mjs [--id glory-1.1]
 // It reads the release again by itself and holds what the page and the engine really use against it: every species, form and
 // learnset, every move the game has (type, kind, power, accuracy, PP, priority, targets, flags, hits, critical hits, drain,
 // added effects) and which items one can get. A difference that is meant (the two write the same rule in different ways) is
@@ -80,7 +80,7 @@ export function check(R, G, page, facts) {
   const items = read(path.join(R.dir, "items.json"));
   for (const [id, [name]] of Object.entries(page.items)) if (!items.filter(i => toID(i.name.replace(/’/g, "'")) === id).slice(-1).some(i => (i.sources || []).length || (i.wildHeld || []).length) && !(R.items[id] || {}).ours) wrong.push(`item ${name} cannot be got`);
   // ---- nothing the public dex does not show
-  const text = JSON.stringify(page) + JSON.stringify(G), pub = new Set((R.site.custom.move || []).concat(R.site.custom.ability || []).map(x => toID(x.name)));
+  const text = JSON.stringify(page) + JSON.stringify(G), pub = new Set((R.site.custom.move || []).concat(R.site.custom.ability || []).map(x => toID(x.name)).concat((facts.new?.moves || []).map(toID)));
   for (const m of moveRows) if (m.id > 920 && !ours.has(m.id) && ![965, 966].includes(m.id) && text.includes(`"${m.name}"`)) wrong.push("PRIVATE: a move nobody public has is in the data");
   for (const id of ours.values()) if (!pub.has(id)) wrong.push("PRIVATE: " + id + " is not on the website");
   for (const r of rows.values()) if (r.id > 493 && !Object.values(R.species).some(s => s.row === r.id) && r.name.length > 4 && !Dex.species.get(r.name).exists && !r.name.startsWith("#") && text.includes(`"${r.name}"`) && !page.mons[toID(r.name)]) wrong.push("PRIVATE: a species that is not public is in the data");
@@ -115,7 +115,7 @@ export function playBuilt(page, each = 2) {
 }
 
 if (process.argv[1] === import.meta.filename) {
-  const at = process.argv.indexOf("--id"), id = at > 0 ? process.argv[at + 1] : "glory-1.0", facts = read(path.join(HERE, "releases", id + ".json"));
+  const at = process.argv.indexOf("--id"), id = at > 0 ? process.argv[at + 1] : "glory-1.1", facts = read(path.join(HERE, "releases", id + ".json"));
   const R = readRelease(path.join(process.env.HOME, facts.data), facts);
   process.exit(check(R, read(path.join(HERE, "src/generated.json")), read(path.join(ROOT, "site/showdown/data.json")), facts) ? 0 : 1);
 }

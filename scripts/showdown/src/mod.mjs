@@ -18,7 +18,7 @@ export function sigmaDex(Dex, G, facts = {}) {
     Moves[id] = Object.assign({num: num--}, m, rules);
     if (m.self && rules.self) Moves[id].self = Object.assign({}, m.self, rules.self);
   }
-  for (const id of ["attract", "fly", "endure"]) Moves[id] = Object.assign({}, Moves[id], ours.moves[id]);
+  for (const id of ["attract", "fly", "bounce", "endure"]) Moves[id] = Object.assign({}, Moves[id], ours.moves[id]);
   for (const [id, a] of Object.entries(own(origin.abilities))) Abilities[id] = a;
   num = -1000;
   for (const [id, a] of Object.entries(ours.abilities)) {
@@ -26,7 +26,7 @@ export function sigmaDex(Dex, G, facts = {}) {
     else Abilities[id] = Object.assign({num: num--, name: G.abilityNames[id] || id, rating: 3, flags: G.unbreakable.includes(id) ? {} : {breakable: 1}}, a);
   }
   for (const id of ["firemane", "spicyspray", "eelevate"]) Abilities[id] ||= {inherit: true, isNonstandard: null};
-  Object.assign(Items, origin.items, G.stones);
+  Object.assign(Items, origin.items, ours.items, G.stones);
   return Dex.mod("sigma", {
     Scripts: Object.assign({gen: 9, inherit: "gen9", pokemon: ours.pokemonScripts, sigma: facts}, ours.scripts),
     Pokedex: JSON.parse(JSON.stringify(G.species)), FormatsData: Object.fromEntries(Object.keys(G.species).map(id => [id, {tier: "OU", doublesTier: "DOU"}])), Learnsets: {}, Moves, Abilities, Items, Conditions: Object.assign({}, ours.conditions),

@@ -4,6 +4,7 @@ import path from "node:path";
 import {Dex, toID} from "@pkmn/sim";
 import {ROOT} from "./release.mjs";
 import * as origin from "./src/origin.mjs";
+import * as ours from "./src/ours.mjs";
 import {FORMATS} from "./src/mod.mjs";
 import {validate} from "./src/teams.mjs";
 
@@ -37,12 +38,13 @@ export function pageData(R, G, facts) {
     const power = "basePower" in ch ? ch.basePower : m.basePower === null ? 0 : m.basePower;
     return [m.name, m.type, m.category === "Status" ? "-" : m.category[0], power, m.accuracy === true ? 0 : m.accuracy, m.pp, origin.moveTexts[id] || (m.ours ? oneLine(m.text) : oneLine(d.shortDesc || d.desc)), m.priority || 0, m.ours ? (G.ourMoves[id].target) : (ch.target || d.target)]; });
   const abilities = Object.fromEntries(Object.entries(R.abilities).map(([id, a]) => [id, [a.name, origin.abilityTexts[id] || (a.ours ? oneLine(a.text) : tidy(Dex.abilities.get(id).shortDesc || a.text))]]));
-  const items = Object.fromEntries(allowed.map(i => [toID(i.name), [i.name, i.ours ? `Held by ${R.bySid[i.species].name}: it battles as ${i.form} ${R.bySid[i.species].name}, from the first turn.` : origin.itemTexts[toID(i.name)] || oneLine(Dex.items.get(i.name).shortDesc || Dex.items.get(i.name).desc)]]));
+  const items = Object.fromEntries(allowed.map(i => [toID(i.name), [i.name, i.species ? `Held by ${R.bySid[i.species].name}: it battles as ${i.form} ${R.bySid[i.species].name}, from the first turn.${ours.stoneTexts[toID(i.name)] || ""}` : origin.itemTexts[toID(i.name)] || (i.ours ? ours.itemTexts[toID(i.name)] : "") || oneLine(Dex.items.get(i.name).shortDesc || Dex.items.get(i.name).desc)]]));
   // ---- sets: the league's where it has some, else the predictor's; only what the release allows
   const league = read(path.join(ROOT, "site/league_sets.json")).species, guess = read(path.join(ROOT, "site/sets.json")).species, sets = {singles: {}, doubles: {}};
   let changed = 0;
   for (const [id, m] of Object.entries(mons)) if (!m.bo) for (const kind of ["singles", "doubles"]) {
-    const baseSid = m.f ? mons[m.f].sid : m.sid, from = ((league[m.sid] || {})[kind] || {}).sets || ((guess[m.sid] || guess[baseSid] || {})[kind] || {}).sets || [], learn = new Set(R.learn[id]), out = [];
+    // facts.sets: sets written for this release, where the website's are made for the old types or old moves
+    const baseSid = m.f ? mons[m.f].sid : m.sid, from = (facts.sets || {})[m.sid]?.[kind]?.sets || ((league[m.sid] || {})[kind] || {}).sets || ((guess[m.sid] || guess[baseSid] || {})[kind] || {}).sets || [], learn = new Set(R.learn[id].filter(x => !(facts.avoid || []).includes(x))), out = [];
     for (const s of from) {
       const mv = [...new Set(s.moves.map(toID))].filter(x => learn.has(x));
       if (mv.length < Math.min(4, s.moves.length)) {                    // a move this release does not teach: the next most used one that it does
@@ -67,6 +69,18 @@ export function pageData(R, G, facts) {
   // ---- teams the computer brings: the best of the league's real teams that the format allows, not two alike
   const teams = {}, D = {v: {name: facts.name}, mons, moves, moveIds: moveList, items, tiers: T0, formats: FORMATS};
   const L = read(path.join(ROOT, "site/league_sets.json")), Lsid = L.mons.map(([b, f]) => idOf[f || b]);
+  // the league's teams were played before this release: a set of facts.sets takes the place of theirs, and a move in
+  // facts.avoid gives way to one from that Pokemon's own suggested set
+  const kindOf = f => f.type === "doubles" ? "doubles" : "singles";
+  function refit(team, kind) {
+    for (const s of team) {
+      const list = sets[kind][s[0]] || [];
+      if ((facts.sets || {})[mons[s[0]].sid]?.[kind]) { const o = list[0]; [s[1], s[2], s[3], s[4], s[5]] = [[...o[0]], o[1], o[2], o[3], o[4]]; }
+      s[1] = s[1].map(i => !(facts.avoid || []).includes(moveList[i]) ? i : list.flatMap(o => o[0]).find(x => !s[1].includes(x)));
+      if (s[1].some(x => x === undefined)) return null;
+    }
+    return team;
+  }
   for (const f of FORMATS) {
     if (f.random) continue;
     const T = L.teams[f.type], picked = [];
@@ -76,7 +90,7 @@ export function pageData(R, G, facts) {
       if (picked.some(p => p.filter(s => who.includes(s[0])).length > 3)) continue;
       const team = row.slice(6, 12).map(k => { const [mon, ab, it, a, b, c, d, nat, ev, iv] = T.sets[k], id = Lsid[mon], e = L.names.ev[ev], v = L.names.iv[iv];
         return [id, [a, b, c, d].map(x => at.get(toID(L.names.move[x]))), toID(L.names.item[it]), L.names.ability[ab], L.names.nature[nat], KEYS.map(x => e[x] || 0), KEYS.map(x => v[x] ?? 31), 1]; });
-      const fixed = fix(team, f, mons, itemIds, R);
+      const own = refit(team, kindOf(f)), fixed = own && fix(own, f, mons, itemIds, R);
       if (fixed && !validate(D, null, f.id, fixed.map(s => ({species: s[0], moves: s[1].map(i => moveList[i]), item: s[2], ability: s[3], nature: s[4], evs: s[5], ivs: s[6]}))).length) picked.push(fixed);
       if (picked.length === 40) break;
     }

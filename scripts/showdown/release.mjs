@@ -23,7 +23,7 @@ export function readSite() {
 }
 
 export function readRelease(dir, facts = {}) {
-  const names = read(path.join(HERE, "names.json")), site = readSite();
+  const names = read(path.join(HERE, "names.json")), site = readSite(), fresh = facts.new || {};
   const rows = read(path.join(dir, "species.json")), moveRows = read(path.join(dir, "moves.json"));
   const abilityRows = read(path.join(dir, "abilities.json")), itemRows = read(path.join(dir, "items.json"));
   const meta = read(path.join(dir, "meta.json"));
@@ -109,13 +109,15 @@ export function readRelease(dir, facts = {}) {
     const row = abilityRows.find(a => abilityName(a.id) === name);
     if (row) abilities[toID(name)] = {id: row.id, name, text: row.description && row.description.text, ours: !Dex.abilities.get(name).exists || !!names.abilities[row.name]};
   }
-  // an item counts when the game's engine knows it (Showdown has it too) and a player can get it
+  // an item counts when the game's engine knows it (Showdown has it too) and a player can get it; facts.new.items are
+  // items of our own that are no Mega Stone (their rules: src/ours.mjs)
   // Four names stand twice: an old slot renamed that the battle engine does not know, and the real one with the higher number
   const last = new Map(itemRows.map(i => [toID(i.name), i.id]));
   for (const i of itemRows) {
     const name = straight(i.name), sd = Dex.items.get(name);
     if (last.get(toID(i.name)) !== i.id || i.unavailableReason || !((i.sources || []).length || (i.wildHeld || []).length)) continue;
-    const ours = (site.our_items || []).find(x => x.name === name);
+    const ours = (site.our_items || []).find(x => x.name === name), own = names.items?.[i.name];
+    if (own && fresh.items?.includes(own)) { items[toID(own)] = {id: i.id, name: own, ours: true}; continue; }
     if (ours) items[toID(name)] = {id: i.id, name, ours: true, species: ours.species, form: ours.form};
     else if (sd.exists) items[sd.id] = {id: i.id, name: sd.name};
   }
@@ -123,9 +125,12 @@ export function readRelease(dir, facts = {}) {
     const i = itemRows.find(x => straight(x.name) === o.name);
     if (i) items[toID(o.name)] = {id: i.id, name: o.name, ours: true, species: o.species, form: o.form};
   }
+  // facts.new: names that came with this release and that the website does not list yet
   // names the game shortens must be in names.json: a name that is neither official nor on the website is an error
   const pub = kind => new Set((site.custom[kind] || []).map(x => toID(x.name)));
   const pubMoves = pub("move"), pubAbilities = pub("ability");
+  for (const n of fresh.moves || []) pubMoves.add(toID(n));
+  for (const n of fresh.abilities || []) pubAbilities.add(toID(n));
   for (const m of Object.values(moves)) if (m.ours && !pubMoves.has(toID(m.name))) problems.push(`NAME: move "${m.name}" (${m.id}) is neither official nor on the website: names.json`);
   for (const a of Object.values(abilities)) if (!Dex.abilities.get(a.name).exists && !pubAbilities.has(toID(a.name))) problems.push(`NAME: ability "${a.name}" (${a.id}) is neither official nor on the website: names.json`);
   return {dir, meta, site, species, bySid, learn, moves, abilities, items, moveRows, problems};

@@ -110,46 +110,27 @@ export const abilities = {
 };
 
 // ---------------------------------------------------------------- moves: what is more than a number
-// "again" = its added effects are made anew from the release (chance, status, stages), see build.mjs
-export const rebuilt = ["petaldance", "skullbash", "dizzypunch", "blastburn", "hydrocannon", "rockwrecker", "doomdesire", "aquatail", "dragonrush", "avalanche"];
-const noCharge = {onTryMove: undefined, condition: undefined};
+// "again" = its added effects are made anew from the release (chance, status, stages), see build.mjs. The official moves
+// have worked as in Gen 9 since Glory 1.1, so none needs it.
+export const rebuilt = [];
 export const moves = {
-  razorwind: {onTryMove: undefined},
-  skullbash: {onTryMove: undefined},
-  skyattack: {onTryMove: undefined},
-  bounce: noCharge,
-  petaldance: {self: {volatileStatus: "lockedmove"}},                    // locked in as before, and it may confuse the target too
-  doomdesire: {ignoreImmunity: false, isFutureMove: false, onTry: undefined, flags: {protect: 1, mirror: 1, metronome: 1}},     // strikes at once
-  furycutter: {basePowerCallback: null, condition: undefined},
-  blastburn: {self: null}, hydrocannon: {self: null}, rockwrecker: {self: null}, frenzyplant: {self: null},
-  volttackle: {recoil: null},
   pursuit: {basePowerCallback: null, beforeTurnCallback: null, onModifyMove: undefined, onTryHit: undefined, condition: undefined},     // a plain 40
   hiddenpower: {basePower: 60},                                         // always 60, its type from the IVs
   teleport: {selfSwitch: null, onTry: false},              // fails in a battle against somebody
   silverwind: {secondary: null, secondaries: null}, ominouswind: {secondary: null, secondaries: null},
 };
-export const items = {
-  weaknesspolicy: inh({boosts: {atk: 4, spa: 4}}),                      // goes off twice in this engine
-  // the sand of Barren Dunes, the ice of a glacier: ours.mjs
-};
+export const items = {};                                                // our own items and changed ones: ours.mjs
 
 // ---------------------------------------------------------------- items a player can get but that do nothing for our Pokemon
 // (tied to an official species, or only useful outside a battle)
-export const uselessItems = new Set(("adamantorb lustrousorb griseousorb souldew deepseatooth deepseascale metalpowder quickpowder thickclub leek luckypunch " +
+export const uselessItems = new Set(("adamantorb lustrousorb griseousorb souldew deepseatooth deepseascale metalpowder quickpowder leek luckypunch " +
   "redorb blueorb machobrace powerbracer powerbelt powerlens powerband poweranklet powerweight dragonscale protector electirizer magmarizer " +
   "razzberry blukberry wepearberry pinapberry pomegberry kelpsyberry qualotberry hondewberry grepaberry tamatoberry cornnberry nomelberry durinberry").split(" "));
 
 // ---------------------------------------------------------------- the words for what is different here (all else keeps Showdown's words)
 export const moveTexts = {
-  razorwind: "High critical hit ratio. Strikes at once. Slicing.", skullbash: "50% chance to raise the user's Defense by 1. Strikes at once.",
-  skyattack: "High critical hit ratio. 30% chance to make the target flinch. Strikes at once.", bounce: "30% chance to paralyze the target. Strikes at once.",
-  petaldance: "Lasts 2-3 turns and confuses the user afterwards. 30% chance to confuse the target.", doomdesire: "Strikes at once. Lowers the user's Sp. Atk by 2.",
-  furycutter: "Hits 2 times in one turn.", avalanche: "Hits both foes. 30% chance to make them flinch. Power doubles against one who hurt the user this turn.", blastburn: "10% chance to burn. No turn of rest.",
-  hydrocannon: "10% chance to lower the target's Speed by 1. No turn of rest.", frenzyplant: "User recovers 50% of the damage dealt. No turn of rest.", rockwrecker: "10% chance to make the target flinch. No turn of rest.",
-  volttackle: "10% chance to paralyze the target. No recoil.", bouncybubble: "User recovers 100% of the damage dealt.", pursuit: "A plain attack: nothing extra when the target switches out.",
-  hiddenpower: "Varies in type with the user's IVs.", teleport: "Fails in a battle against a Trainer.", dizzypunch: "30% chance to confuse the target.",
-  aquatail: "10% chance to lower the target's Defense by 1.", dragonrush: "10% chance to make the target flinch.", bonerush: "Hits 3 times in one turn.",
-  grasswhistle: "Causes both foes to fall asleep.", silverwind: "No additional effect.", ominouswind: "No additional effect.", darkvoid: "Fails: only Darkrai can use it.",
+  pursuit: "A plain attack: nothing extra when the target switches out.", hiddenpower: "Varies in type with the user's IVs.", teleport: "Fails in a battle against a Trainer.",
+  silverwind: "No additional effect.", ominouswind: "No additional effect.", darkvoid: "Fails: only Darkrai can use it.",
 };
 export const abilityTexts = {
   battlearmor: "Cannot be struck by a critical hit. Pokemon making contact lose 1/8 of their max HP.", limber: "Cannot be paralyzed. Defense is 1.25x.",
@@ -167,8 +148,8 @@ export const abilityTexts = {
   regenerator: "Restores 1/2 of its max HP when it switches out.", justified: "Attack is raised by 2 stages after it is damaged by a Dark-type move.",
   galewings: "Flying-type moves have their priority increased by 1.", megalauncher: "Water, Dark, Dragon and Origin Pulse and Aura Sphere have 1.5x power.",
   protean: "Changes its type to the type of every move it is about to use.", corrosion: "Can poison any type, also Poison and Steel.",
-  battlebond: "After a KO it takes its bond form, once per battle.", shieldsdown: "Above 1/2 HP it cannot be statused; at 1/2 or less its shields fall and it changes form.",
+  battlebond: "After a KO it takes its bond form, once per battle. With the Fire Board its Fire and Water moves have 1.1x power.", shieldsdown: "Above 1/2 HP it cannot be statused; at 1/2 or less its shields fall and it changes form.",
   disguise: "The first hit it takes is blocked, and it takes 1/8 HP damage instead.", stancechange: "Starts in offence. King's Shield turns it into its defence form, an attack back.",
   terashell: "At full HP, attacks against it are not very effective.",
 };
-export const itemTexts = {weaknesspolicy: "If holder is hit by a supereffective move, raises Attack, Sp. Atk by 4 stages. Single use."};
+export const itemTexts = {};
