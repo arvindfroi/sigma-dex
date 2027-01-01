@@ -1,36 +1,43 @@
 {
  "v": 1,
- "seed": 4078306443,
+ "seed": 3286530496,
  "layers": [
   {
    "dex": 478,
-   "semi": 1.16,
-   "gain": 1.0,
-   "at": 0.0,
+   "semi": -4,
+   "gain": 0.45,
+   "at": 0,
    "rev": false
   },
   {
-   "dex": 442,
-   "semi": 2.84,
-   "gain": 0.59,
-   "at": 0.08,
+   "dex": 361,
+   "semi": -3,
+   "gain": 0.7,
+   "at": 0.06,
+   "rev": true
+  },
+  {
+   "dex": 215,
+   "semi": 2,
+   "gain": 1,
+   "at": 0.42,
    "rev": false
   }
  ],
  "stretch": 1.0,
- "sweep": 0.0,
- "tone": 0.42,
- "drive": 0.0,
- "len": 1.6,
+ "sweep": 0,
+ "tone": 0,
+ "drive": 0.15,
+ "len": 0.95,
  "vib": null,
  "ring": null,
- "echo": null,
+ "echo": {
+  "ms": 90,
+  "gain": 0.2
+ },
  "reasons": [
-  "Starts from Froslass's cry: its footprint is Froslass's, also Ice",
-  "Higher by 1 step, it is taller than Froslass",
-  "Mixed with a quieter Spiritomb (same body plan, same egg group)",
-  "Its Ice side gives a brighter sound"
+  "Made from what the Pokémon is like (Pokémon Glory 1.1)."
  ],
  "by": "Claude (automatic cry)",
- "at": "2026-11-23T08:24:02.000Z"
+ "at": "2027-01-02T00:00:00.000Z"
 }

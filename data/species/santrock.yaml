@@ -95,7 +95,7 @@ learnset:
           Rock Tomb, Facade, Secret Power, Rest, Attract, Overheat, Endure, Will-O-Wisp,
           Shadow Claw, Rock Polish, Stone Edge, Stealth Rock, Captivate, Rock Slide,
           Sleep Talk, Natural Gift, Swagger, Substitute, Heavy Slam, Flame Charge, Bulldoze,
-          Strength, Rock Smash]
+          Strength, Rock Smash, Explosion]
   # moves a move tutor can teach it
   tutor: [Ancient Power, Body Slam, Earth Power, Endeavor, Fire Fang, Flare Blitz,
           Heat Wave, Iron Head, Power Gem, Dust Devil]

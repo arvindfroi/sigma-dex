@@ -1,19 +1,18 @@
 {
  "v": 1,
- "seed": 698043297,
  "layers": [
   {
-   "dex": 161,
-   "semi": 5.2,
+   "dex": 417,
+   "semi": 3,
    "gain": 1.0,
    "at": 0.0,
    "rev": false
   },
   {
-   "dex": 52,
-   "semi": 6.22,
-   "gain": 0.56,
-   "at": 0.03,
+   "dex": 161,
+   "semi": 4,
+   "gain": 0.8,
+   "at": 0.26,
    "rev": false
   }
  ],
@@ -21,15 +20,14 @@
  "sweep": 0.0,
  "tone": 0.0,
  "drive": 0.0,
- "len": 1.6,
+ "len": 0.5,
  "vib": null,
  "ring": null,
  "echo": null,
+ "seed": 1306384844,
  "reasons": [
-  "Starts from Sentret's cry: its footprint is Sentret's, same body plan, also Normal",
-  "Higher by 5 steps, it is smaller than Sentret",
-  "Mixed with a quieter Meowth (same body plan, also Normal)"
+  "Made from what the Pokémon is like (Pokémon Glory 1.1)."
  ],
  "by": "Claude (automatic cry)",
- "at": "2026-11-23T08:24:02.000Z"
+ "at": "2027-01-02T00:00:00.000Z"
 }

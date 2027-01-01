@@ -1,40 +1,40 @@
 {
  "v": 1,
- "seed": 1892955785,
+ "seed": 1280084628,
  "layers": [
   {
-   "dex": 133,
-   "semi": -2.93,
+   "dex": 261,
+   "semi": 0,
    "gain": 1,
    "at": 0,
    "rev": false
   },
   {
-   "dex": 431,
-   "semi": -4.94,
-   "gain": 0.45,
-   "at": 0.1,
+   "dex": 220,
+   "semi": 4,
+   "gain": 0.35,
+   "at": 0.02,
    "rev": false
   },
   {
-   "dex": 428,
-   "semi": -3.02,
-   "gain": 0.26,
-   "at": 0.01,
+   "dex": 261,
+   "semi": 2,
+   "gain": 1.0,
+   "at": 0.4,
    "rev": false
   }
  ],
- "stretch": 1.0166329302594204,
+ "stretch": 1.0,
  "sweep": 0,
- "tone": -0.24,
+ "tone": 0,
  "drive": 0,
- "len": 1.6,
+ "len": 0.85,
  "vib": null,
  "ring": null,
  "echo": null,
  "reasons": [
-  "Keeps the sound of Detepup's cry, 2 steps higher, because it is one stage earlier"
+  "Made from what the Pokémon is like (Pokémon Glory 1.1)."
  ],
  "by": "Claude (automatic cry)",
- "at": "2026-12-21T13:13:03.000Z"
+ "at": "2027-01-02T00:00:00.000Z"
 }

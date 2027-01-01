@@ -1,36 +1,33 @@
 {
  "v": 1,
- "seed": 66104712,
+ "seed": 1178173920,
  "layers": [
   {
    "dex": 403,
-   "semi": 1.91,
+   "semi": 3,
    "gain": 1.0,
    "at": 0.0,
    "rev": false
   },
   {
-   "dex": 152,
-   "semi": -0.23,
-   "gain": 0.5,
-   "at": 0.09,
+   "dex": 470,
+   "semi": 0,
+   "gain": 0.4,
+   "at": 0.05,
    "rev": false
   }
  ],
  "stretch": 1.0,
- "sweep": 0.0,
+ "sweep": -1.0,
  "tone": 0.0,
  "drive": 0.0,
- "len": 1.6,
+ "len": 0.6,
  "vib": null,
  "ring": null,
  "echo": null,
  "reasons": [
-  "Starts from Shinx's cry: its footprint is Shinx's, same body plan, same egg group",
-  "Higher by 2 steps, it is smaller than Shinx",
-  "Mixed with a quieter Chikorita (same body plan, also Grass)",
-  "Bent higher so it is its own cry, not Shinx's"
+  "Made from what the Pokémon is like (Pokémon Glory 1.1)."
  ],
  "by": "Claude (automatic cry)",
- "at": "2026-11-23T08:24:02.000Z"
+ "at": "2027-01-02T00:00:00.000Z"
 }

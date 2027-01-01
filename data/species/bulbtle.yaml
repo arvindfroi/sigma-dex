@@ -87,7 +87,7 @@ learnset:
           Thunderbolt, Thunder, Earthquake, Return, Dig, Double Team, Shock Wave, Sandstorm,
           Rock Tomb, Facade, Secret Power, Rest, Attract, Charge Beam, Endure, Flash,
           Thunder Wave, Stealth Rock, Captivate, Rock Slide, Sleep Talk, Natural Gift,
-          Swagger, Substitute, Bulldoze, Electroweb, Electric Terrain]
+          Swagger, Substitute, Bulldoze, Electroweb, Electric Terrain, Explosion]
   # moves a move tutor can teach it
   tutor: [Body Slam, Curse, Earth Power, Volt Switch]
   egg: [Mud Bomb, Stockpile, Sand Tomb] # only needed for the first stage of an evolution line
@@ -137,7 +137,7 @@ assets:
   front_anim:            # anim_front.png 64x128, two frames stacked
   back_sprite:           # back.png       64x64, same 16 colors as the front
   icon:                  # icon.png       32x64, two frames stacked
-  footprint: "hgss:387"
+  footprint: "hgss:387"  # footprint.png  16x16, black and white
   shiny_palette: "assets/shiny/bulbtle.json"
   cry: "assets/cries/bulbtle.json" # sound file
 

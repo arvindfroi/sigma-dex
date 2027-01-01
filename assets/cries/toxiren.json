@@ -1,45 +1,46 @@
 {
  "v": 1,
- "seed": 1967472048,
+ "seed": 378596045,
  "layers": [
   {
-   "dex": 70,
-   "semi": -2.46,
-   "gain": 1.0,
+   "dex": 36,
+   "semi": -8,
+   "gain": 0.8,
    "at": 0.0,
    "rev": false
   },
   {
-   "dex": 209,
-   "semi": 0.62,
-   "gain": 0.5,
-   "at": 0.07,
+   "dex": 316,
+   "semi": -7,
+   "gain": 0.8,
+   "at": 0.0,
    "rev": false
   },
   {
-   "dex": 73,
-   "semi": -3.79,
-   "gain": 0.27,
-   "at": 0.03,
+   "dex": 200,
+   "semi": -4,
+   "gain": 0.75,
+   "at": 0.3,
    "rev": false
   }
  ],
- "stretch": 1.048,
+ "stretch": 1.05,
  "sweep": 0.0,
- "tone": 0.43,
- "drive": 0.22,
- "len": 1.6,
+ "tone": 0.0,
+ "drive": 0.0,
+ "len": 1.15,
  "vib": {
-  "rate": 7.61,
-  "depth": 0.44
+  "rate": 5.5,
+  "depth": 0.55
  },
  "ring": null,
- "echo": null,
+ "echo": {
+  "ms": 120,
+  "gain": 0.25
+ },
  "reasons": [
-  "Keeps the sound of Nukfae's cry, 3 steps lower, because it is one stage further",
-  "Adds a low Tentacruel under it, because it is bigger",
-  "A rougher edge, it is bigger"
+  "Made from what the Pokémon is like (Pokémon Glory 1.1)."
  ],
  "by": "Claude (automatic cry)",
- "at": "2026-11-23T08:24:02.000Z"
+ "at": "2027-01-02T00:00:00.000Z"
 }

@@ -102,7 +102,7 @@ learnset:
           Rock Tomb, Aerial Ace, Facade, Secret Power, Rest, Attract, Endure, Giga Impact,
           Rock Polish, Stone Edge, Swords Dance, Stealth Rock, Rock Slide, Sleep Talk,
           Swagger, U-turn, Substitute, Flash Cannon, Heavy Slam, Bulldoze, Play Rough,
-          High Horsepower, Body Press, Strength, Rock Smash]
+          High Horsepower, Body Press, Strength, Rock Smash, Explosion]
   # moves a move tutor can teach it
   tutor: [Body Slam, Earth Power, Iron Head, Metal Claw, Endeavor, Bullet Punch]
   egg: []                # only needed for the first stage of an evolution line
@@ -153,7 +153,7 @@ assets:
   front_anim:            # anim_front.png 64x128, two frames stacked
   back_sprite:           # back.png       64x64, same 16 colors as the front
   icon:                  # icon.png       32x64, two frames stacked
-  footprint: "hgss:282"
+  footprint: "hgss:282"  # footprint.png  16x16, black and white
   shiny_palette: "assets/shiny/crystax.json"
   cry: "assets/cries/crystax.json" # sound file
 

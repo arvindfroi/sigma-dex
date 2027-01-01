@@ -1,36 +1,40 @@
 {
  "v": 1,
- "seed": 2635565976,
  "layers": [
   {
    "dex": 214,
-   "semi": -2.18,
+   "semi": -3,
    "gain": 1.0,
    "at": 0.0,
    "rev": false
   },
   {
-   "dex": 166,
-   "semi": -7.12,
-   "gain": 0.59,
-   "at": 0.06,
+   "dex": 297,
+   "semi": 0,
+   "gain": 0.8,
+   "at": 0.0,
+   "rev": false
+  },
+  {
+   "dex": 469,
+   "semi": -3,
+   "gain": 0.45,
+   "at": 0.27,
    "rev": false
   }
  ],
- "stretch": 0.87,
- "sweep": 2.2,
+ "stretch": 0.9,
+ "sweep": 2.0,
  "tone": 0.0,
  "drive": 0.0,
- "len": 0.72,
+ "len": 0.9,
  "vib": null,
  "ring": null,
  "echo": null,
+ "seed": 3423943323,
  "reasons": [
-  "Starts from Heracross's cry: its footprint is Heracross's, both types, same egg group",
-  "Lower by 2 steps, it is taller than Heracross",
-  "Mixed with a quieter Ledian (same body plan, also Bug)",
-  "Its Bug/Fighting side gives said quicker, cut short, a rising pitch"
+  "Made from what the Pokémon is like (Pokémon Glory 1.1)."
  ],
  "by": "Claude (automatic cry)",
- "at": "2026-11-23T08:24:02.000Z"
+ "at": "2027-01-02T00:00:00.000Z"
 }

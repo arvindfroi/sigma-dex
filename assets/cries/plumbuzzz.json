@@ -1,45 +1,40 @@
 {
  "v": 1,
- "seed": 537701148,
+ "seed": 413209052,
  "layers": [
   {
-   "dex": 165,
-   "semi": 3.81,
+   "dex": 316,
+   "semi": -1,
    "gain": 1,
    "at": 0,
    "rev": false
   },
   {
-   "dex": 265,
-   "semi": -0.43,
-   "gain": 0.56,
-   "at": 0.05,
+   "dex": 193,
+   "semi": -4,
+   "gain": 0.45,
+   "at": 0.02,
    "rev": false
   },
   {
-   "dex": 15,
-   "semi": -3.48,
-   "gain": 0.33,
-   "at": 0.04,
+   "dex": 287,
+   "semi": -6,
+   "gain": 0.8,
+   "at": 0.3,
    "rev": false
   }
  ],
- "stretch": 0.9479773819557391,
- "sweep": 2.39,
- "vib": {
-  "rate": 8.58,
-  "depth": 0.48
- },
+ "stretch": 1.0,
+ "sweep": -1,
+ "tone": 0,
+ "drive": 0,
+ "len": 0.95,
+ "vib": null,
  "ring": null,
  "echo": null,
- "tone": -0.16,
- "drive": 0,
- "len": 1.6,
  "reasons": [
-  "Keeps the sound of Duntoday's cry, 2 steps lower, because it is one stage further",
-  "Adds a low Beedrill under it, because it is bigger",
-  "Adds a wobble"
+  "Made from what the Pokémon is like (Pokémon Glory 1.1)."
  ],
  "by": "Claude (automatic cry)",
- "at": "2026-12-21T13:13:03.000Z"
+ "at": "2027-01-02T00:00:00.000Z"
 }

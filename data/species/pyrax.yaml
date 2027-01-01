@@ -84,7 +84,7 @@ learnset:
   # e.g. [Cut, Solar Beam] - only the game's TMs and HMs
   tm_hm: [Roar, Toxic, Hidden Power, Sunny Day, Taunt, Protect, Frustration, Solar Beam,
           Return, Fire Blast, Facade, Secret Power, Rest, Attract, Thief, Overheat, Endure,
-          Captivate, Sleep Talk, Swagger, Substitute, Rock Smash]
+          Captivate, Sleep Talk, Swagger, Substitute, Rock Smash, Explosion]
   tutor: [Heat Wave, Body Slam] # moves a move tutor can teach it
   egg: []                # only needed for the first stage of an evolution line
 

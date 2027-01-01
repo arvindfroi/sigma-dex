@@ -1,39 +1,36 @@
 {
  "v": 1,
- "seed": 1911220525,
+ "seed": 2095298129,
  "layers": [
   {
-   "dex": 81,
-   "semi": -5.83,
+   "dex": 233,
+   "semi": 3,
    "gain": 1.0,
    "at": 0.0,
    "rev": false
   },
   {
-   "dex": 180,
-   "semi": -10.58,
+   "dex": 396,
+   "semi": 3,
    "gain": 0.6,
-   "at": 0.06,
+   "at": 0.05,
    "rev": false
   }
  ],
  "stretch": 1.0,
  "sweep": 0.0,
- "tone": 0.61,
+ "tone": 0.0,
  "drive": 0.0,
- "len": 1.6,
+ "len": 0.65,
  "vib": null,
  "ring": {
-  "hz": 73.21,
-  "mix": 0.22
+  "hz": 120,
+  "mix": 0.2
  },
  "echo": null,
  "reasons": [
-  "Starts from Magnemite's cry: both types, same egg group",
-  "Lower by 6 steps, it is taller than Magnemite",
-  "Mixed with a quieter Flaaffy (same body plan, also Electric)",
-  "Its Steel/Electric side gives a metallic buzz, a brighter sound"
+  "Made from what the Pokémon is like (Pokémon Glory 1.1)."
  ],
  "by": "Claude (automatic cry)",
- "at": "2026-11-23T08:24:02.000Z"
+ "at": "2027-01-02T00:00:00.000Z"
 }

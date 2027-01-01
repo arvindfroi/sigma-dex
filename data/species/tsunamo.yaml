@@ -88,9 +88,10 @@ learnset:
     - {level: 55, move: Surf}
     - {level: 58, move: Origin Pulse}
     - {level: 60, move: Haze}
-    - {level: 62, move: Hyper Beam}
+    - {level: 62, move: Perish Song}
+    - {level: 64, move: Water Spout}
     - {level: 65, move: Blizzard}
-    - {level: 67, move: Perish Song}
+    - {level: 67, move: Hyper Beam}
     - {level: 70, move: Freezy Frost}
     - {level: 72, move: Hydro Pump}
   # e.g. [Cut, Solar Beam] - only the game's TMs and HMs
@@ -101,7 +102,7 @@ learnset:
           Sleep Talk, Natural Gift, Swagger, Substitute, Scald, Liquidation, Flip Turn,
           Surf, Whirlpool, Waterfall]
   # moves a move tutor can teach it
-  tutor: [Body Slam, Icicle Spear, Icy Wind]
+  tutor: [Body Slam, Icicle Spear, Icy Wind, Water Spout]
   egg: []                # only needed for the first stage of an evolution line
 
 # --- Where it is found ---

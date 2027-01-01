@@ -1,36 +1,40 @@
 {
  "v": 1,
- "seed": 3689051297,
  "layers": [
   {
-   "dex": 430,
-   "semi": -3.18,
+   "dex": 22,
+   "semi": 4,
    "gain": 1.0,
    "at": 0.0,
    "rev": false
   },
   {
-   "dex": 42,
-   "semi": -0.52,
-   "gain": 0.6,
+   "dex": 398,
+   "semi": -7,
+   "gain": 0.55,
    "at": 0.05,
+   "rev": false
+  },
+  {
+   "dex": 145,
+   "semi": -3,
+   "gain": 0.9,
+   "at": 0.45,
    "rev": false
   }
  ],
- "stretch": 1.0,
- "sweep": 3.28,
- "tone": -0.5,
- "drive": 0.0,
- "len": 1.6,
+ "stretch": 0.9,
+ "sweep": 0.0,
+ "tone": 0.15,
+ "drive": 0.25,
+ "len": 0.95,
  "vib": null,
  "ring": null,
  "echo": null,
+ "seed": 2087342532,
  "reasons": [
-  "Starts from Honchkrow's cry: its footprint is Honchkrow's, same body plan, both types",
-  "Lower by 3 steps, it is taller than Honchkrow",
-  "Mixed with a quieter Golbat (same body plan, also Flying)",
-  "Its Dark/Flying side gives a darker sound, a rising pitch"
+  "Made from what the Pokémon is like (Pokémon Glory 1.1)."
  ],
  "by": "Claude (automatic cry)",
- "at": "2026-11-23T08:24:02.000Z"
+ "at": "2027-01-02T00:00:00.000Z"
 }

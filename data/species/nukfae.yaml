@@ -88,7 +88,7 @@ learnset:
           Safeguard, Frustration, Return, Psychic, Double Team, Sludge Bomb, Facade,
           Secret Power, Rest, Attract, Thief, Energy Ball, Endure, Flash, Thunder Wave,
           Captivate, Sleep Talk, Natural Gift, Poison Jab, Swagger, Substitute, Venoshock,
-          Acid Spray, Draining Kiss, Baby-Doll Eyes]
+          Acid Spray, Draining Kiss, Baby-Doll Eyes, Explosion]
   # moves a move tutor can teach it
   tutor: [Charm, Dazzling Gleam, Endeavor, Heal Bell]
   # only needed for the first stage of an evolution line
@@ -136,7 +136,7 @@ assets:
   front_anim:            # anim_front.png 64x128, two frames stacked
   back_sprite:           # back.png       64x64, same 16 colors as the front
   icon:                  # icon.png       32x64, two frames stacked
-  footprint: "hgss:422"
+  footprint: "hgss:422"  # footprint.png  16x16, black and white
   shiny_palette: "assets/shiny/nukfae.json"
   cry: "assets/cries/nukfae.json" # sound file
 

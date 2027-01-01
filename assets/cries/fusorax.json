@@ -1,37 +1,40 @@
 {
  "v": 1,
- "seed": 1275771349,
+ "seed": 2258589775,
  "layers": [
   {
-   "dex": 328,
-   "semi": -3.29,
+   "dex": 6,
+   "semi": 1,
    "gain": 1,
    "at": 0,
    "rev": false
   },
   {
-   "dex": 5,
-   "semi": -0.68,
-   "gain": 0.51,
-   "at": 0.06,
+   "dex": 126,
+   "semi": 2,
+   "gain": 0.5,
+   "at": 0.1,
+   "rev": false
+  },
+  {
+   "dex": 462,
+   "semi": 2,
+   "gain": 0.3,
+   "at": 0.15,
    "rev": false
   }
  ],
- "stretch": 1.0993887124815955,
- "sweep": 0,
+ "stretch": 1.0,
+ "sweep": 1.5,
+ "tone": 0,
+ "drive": 0,
+ "len": 0.95,
  "vib": null,
  "ring": null,
- "echo": {
-  "ms": 128,
-  "gain": 0.3
- },
- "tone": -0.25,
- "drive": 0.44,
- "len": 1.6,
+ "echo": null,
  "reasons": [
-  "Keeps the sound of Pyrax's cry, 3 steps lower, because it is one stage further",
-  "Adds an echo"
+  "Made from what the Pokémon is like (Pokémon Glory 1.1)."
  ],
  "by": "Claude (automatic cry)",
- "at": "2026-12-21T13:13:03.000Z"
+ "at": "2027-01-02T00:00:00.000Z"
 }

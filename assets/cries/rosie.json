@@ -1,33 +1,33 @@
 {
  "v": 1,
- "seed": 187236125,
+ "seed": 4179964119,
  "layers": [
   {
    "dex": 36,
-   "semi": 2.51,
+   "semi": 4,
    "gain": 1,
    "at": 0,
    "rev": false
   },
   {
    "dex": 332,
-   "semi": -2.77,
+   "semi": 0,
    "gain": 0.45,
    "at": 0.03,
    "rev": false
   }
  ],
- "stretch": 0.9280585578130558,
+ "stretch": 1.0,
  "sweep": 1.41,
- "tone": 0.52,
+ "tone": 0.5,
  "drive": 0,
- "len": 1.6,
+ "len": 0.65,
  "vib": null,
  "ring": null,
  "echo": null,
  "reasons": [
-  "Keeps the sound of Rosievoir's cry, 3 steps higher, because it is one stage earlier"
+  "Made from what the Pokémon is like (Pokémon Glory 1.1)."
  ],
  "by": "Claude (automatic cry)",
- "at": "2026-12-21T13:13:03.000Z"
+ "at": "2027-01-02T00:00:00.000Z"
 }

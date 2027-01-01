@@ -1,35 +1,36 @@
 {
  "v": 1,
- "seed": 3616945614,
+ "seed": 1886214561,
  "layers": [
   {
-   "dex": 46,
-   "semi": -0.45,
+   "dex": 386,
+   "semi": 7,
    "gain": 1.0,
    "at": 0.0,
    "rev": false
   },
   {
-   "dex": 209,
-   "semi": 0.34,
-   "gain": 0.5,
-   "at": 0.12,
+   "dex": 358,
+   "semi": 2,
+   "gain": 0.4,
+   "at": 0.0,
    "rev": false
   }
  ],
  "stretch": 1.0,
  "sweep": 0.0,
- "tone": 0.3,
+ "tone": 0.0,
  "drive": 0.0,
- "len": 1.6,
- "vib": null,
+ "len": 0.5,
+ "vib": {
+  "rate": 11,
+  "depth": 0.5
+ },
  "ring": null,
  "echo": null,
  "reasons": [
-  "Starts from Paras's cry: its footprint is Paras's, a similar body plan",
-  "Mixed with a quieter Snubbull (also Fairy, same egg group)",
-  "Its Fairy side gives a brighter sound"
+  "Made from what the Pokémon is like (Pokémon Glory 1.1)."
  ],
  "by": "Claude (automatic cry)",
- "at": "2026-11-23T08:24:02.000Z"
+ "at": "2027-01-02T00:00:00.000Z"
 }

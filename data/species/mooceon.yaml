@@ -103,6 +103,7 @@ learnset:
     - {level: 40, move: Aqua Tail}
     - {level: 41, move: Surf}
     - {level: 50, move: Double-Edge}
+    - {level: 72, move: Water Spout}
   # e.g. [Cut, Solar Beam] - only the game's TMs and HMs
   tm_hm: [Water Pulse, Roar, Toxic, Hail, Hidden Power, Sunny Day, Ice Beam, Blizzard,
           Hyper Beam, Protect, Rain Dance, Frustration, Earthquake, Return, Dig,
@@ -112,7 +113,7 @@ learnset:
           Whirlpool, Rock Smash, Waterfall]
   # moves a move tutor can teach it
   tutor: [Aqua Tail, Body Slam, Curse, Endeavor, Hyper Voice, Icy Wind, Weather Ball,
-          Zen Headbutt, Heal Bell]
+          Zen Headbutt, Heal Bell, Water Spout]
   egg: []                # only needed for the first stage of an evolution line
 
 # --- Where it is found ---
@@ -160,7 +161,7 @@ assets:
   front_anim:            # anim_front.png 64x128, two frames stacked
   back_sprite:           # back.png       64x64, same 16 colors as the front
   icon:                  # icon.png       32x64, two frames stacked
-  footprint: "hgss:128"
+  footprint: "hgss:128"  # footprint.png  16x16, black and white
   shiny_palette: "assets/shiny/mooceon.json"
   cry: "assets/cries/mooceon.json" # sound file
 

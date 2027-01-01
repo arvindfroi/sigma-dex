@@ -1,43 +1,50 @@
 {
  "v": 1,
- "seed": 1125211780,
+ "seed": 3346715800,
  "layers": [
   {
-   "dex": 165,
-   "semi": 1.1,
+   "dex": 316,
+   "semi": -6,
    "gain": 1,
    "at": 0,
    "rev": false
   },
   {
-   "dex": 265,
-   "semi": -3.78,
-   "gain": 0.56,
-   "at": 0.05,
+   "dex": 193,
+   "semi": -7,
+   "gain": 0.45,
+   "at": 0.02,
    "rev": false
   },
   {
-   "dex": 15,
-   "semi": -6.35,
-   "gain": 0.33,
-   "at": 0.04,
+   "dex": 143,
+   "semi": 7,
+   "gain": 0.7,
+   "at": 0.74,
+   "rev": false
+  },
+  {
+   "dex": 143,
+   "semi": 7,
+   "gain": 0.7,
+   "at": 0.93,
    "rev": false
   }
  ],
- "stretch": 1.0232693510956783,
- "sweep": 2.39,
+ "stretch": 1.0,
+ "sweep": 0,
+ "tone": 0,
+ "drive": 0,
+ "len": 1.15,
  "vib": {
-  "rate": 8.58,
-  "depth": 0.48
+  "rate": 7,
+  "depth": 0.45
  },
  "ring": null,
  "echo": null,
- "tone": -0.36,
- "drive": 0,
- "len": 1.6,
  "reasons": [
-  "Keeps the sound of Plumbuzzz's cry, 3 steps lower, because it is one stage further"
+  "Made from what the Pokémon is like (Pokémon Glory 1.1)."
  ],
  "by": "Claude (automatic cry)",
- "at": "2026-12-21T13:13:03.000Z"
+ "at": "2027-01-02T00:00:00.000Z"
 }

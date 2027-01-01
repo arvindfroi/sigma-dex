@@ -1,42 +1,46 @@
 {
  "v": 1,
- "seed": 3426927764,
+ "seed": 505113922,
  "layers": [
   {
-   "dex": 150,
-   "semi": -2.22,
+   "dex": 278,
+   "semi": -5,
    "gain": 1.0,
    "at": 0.0,
    "rev": false
   },
   {
-   "dex": 484,
-   "semi": -0.99,
-   "gain": 0.6,
-   "at": 0.06,
+   "dex": 278,
+   "semi": -2,
+   "gain": 0.95,
+   "at": 0.5,
+   "rev": false
+  },
+  {
+   "dex": 212,
+   "semi": -4,
+   "gain": 0.55,
+   "at": 0.8,
    "rev": false
   }
  ],
- "stretch": 1.0,
- "sweep": 1.15,
+ "stretch": 0.75,
+ "sweep": 0.0,
  "tone": 0.0,
- "drive": 0.0,
- "len": 1.6,
+ "drive": 0.25,
+ "len": 1.5,
  "vib": {
-  "rate": 7.09,
-  "depth": 0.34
+  "rate": 8,
+  "depth": 0.3
  },
  "ring": null,
  "echo": {
-  "ms": 135.0,
-  "gain": 0.29
+  "ms": 100,
+  "gain": 0.16
  },
  "reasons": [
-  "Starts from Mewtwo's cry: same body plan, legendary too",
-  "Lower by 2 steps, it is smaller than Mewtwo",
-  "Mixed with a quieter Palkia (same body plan, legendary too)",
-  "Its Flying/Poison side and being legendary gives a rising pitch, a wobble in the voice, an echo"
+  "Made from what the Pokémon is like (Pokémon Glory 1.1)."
  ],
  "by": "Claude (automatic cry)",
- "at": "2026-11-23T08:24:02.000Z"
+ "at": "2027-01-02T00:00:00.000Z"
 }

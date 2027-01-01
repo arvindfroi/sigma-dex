@@ -95,7 +95,7 @@ learnset:
           Shadow Ball, Double Team, Sludge Bomb, Torment, Facade, Secret Power, Rest,
           Attract, Thief, Snatch, Energy Ball, Endure, Will-O-Wisp, Embargo, Payback,
           Giga Impact, Thunder Wave, Psych Up, Captivate, Dark Pulse, Sleep Talk,
-          Natural Gift, Swagger, Substitute, Trick Room, Foul Play]
+          Natural Gift, Swagger, Substitute, Trick Room, Foul Play, Explosion]
   # moves a move tutor can teach it
   tutor: [Curse, Nasty Plot, Poltergeist, Icy Wind]
   egg: []                # only needed for the first stage of an evolution line

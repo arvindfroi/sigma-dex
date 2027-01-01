@@ -33,7 +33,7 @@ base_stats:              # each 1-255
   speed: 30
 
 ev_yield: {defense: 2}   # EVs given when defeated, 1-3 points total, e.g. {speed: 1}
-catch_rate: 120           # 3 (legendary) to 255 (very easy)
+catch_rate: 120          # 3 (legendary) to 255 (very easy)
 base_exp: 147            # exp yield when defeated, e.g. 64
 growth_rate: medium_fast # erratic fast medium_fast medium_slow slow fluctuating
 base_friendship: 70      # 70 is the standard value
@@ -89,7 +89,7 @@ learnset:
           Rock Tomb, Facade, Secret Power, Rest, Attract, Thief, Endure, Giga Impact,
           Rock Polish, Stone Edge, Stealth Rock, Captivate, Rock Slide, Sleep Talk,
           Natural Gift, Poison Jab, Swagger, Substitute, Venoshock, Bulldoze,
-          High Horsepower, Body Press, Strength, Rock Smash]
+          High Horsepower, Body Press, Strength, Rock Smash, Explosion]
   # moves a move tutor can teach it
   tutor: [Body Slam, Earth Power, Fire Punch, Iron Head, Power Gem]
   egg: [Head Smash, Curse] # only needed for the first stage of an evolution line

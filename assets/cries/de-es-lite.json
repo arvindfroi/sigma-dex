@@ -1,39 +1,40 @@
 {
  "v": 1,
- "seed": 3646685136,
+ "seed": 1645550009,
  "layers": [
   {
-   "dex": 127,
-   "semi": -1.23,
+   "dex": 358,
+   "semi": -4,
    "gain": 1,
    "at": 0,
    "rev": false
   },
   {
-   "dex": 466,
-   "semi": -0.36,
-   "gain": 0.48,
-   "at": 0,
+   "dex": 358,
+   "semi": 3,
+   "gain": 0.9,
+   "at": 0.16,
+   "rev": false
+  },
+  {
+   "dex": 137,
+   "semi": 0,
+   "gain": 0.45,
+   "at": 0.05,
    "rev": false
   }
  ],
- "stretch": 1,
+ "stretch": 1.0,
  "sweep": 0,
- "vib": null,
- "ring": {
-  "hz": 98.09,
-  "mix": 0.18
- },
- "echo": null,
- "tone": 0.6,
+ "tone": 0,
  "drive": 0,
- "len": 1.6,
+ "len": 0.85,
+ "vib": null,
+ "ring": null,
+ "echo": null,
  "reasons": [
-  "Starts from Pinsir's cry: same body plan",
-  "Lower by 1 step, it is taller than Pinsir",
-  "Mixed with a quieter Electivire (a similar body plan, also Electric)",
-  "Its Electric side gives a metallic buzz, a brighter sound"
+  "Made from what the Pokémon is like (Pokémon Glory 1.1)."
  ],
  "by": "Claude (automatic cry)",
- "at": "2026-12-21T13:13:03.000Z"
+ "at": "2027-01-02T00:00:00.000Z"
 }

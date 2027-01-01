@@ -52,6 +52,9 @@ evolutions:
   - into: glac-p-e
     method: level
     level: 30
+  - into: glac-p-e
+    method: item
+    item: Ice Stone
 
 # --- Forms: other forms of this Pokemon (only what differs from the normal form) ---
 forms: []

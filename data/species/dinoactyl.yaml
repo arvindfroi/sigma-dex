@@ -77,19 +77,30 @@ learnset:
     - {level: 10, move: Focus Energy}
     - {level: 16, move: Bite}
     - {level: 20, move: Scary Face}
+    - {level: 23, move: Ancient Power}
+    - {level: 27, move: Bug Buzz}
     - {level: 30, move: Dragon Breath}
     - {level: 33, move: Dragon Claw}
     - {level: 36, move: Screech}
+    - {level: 38, move: Heat Wave}
+    - {level: 40, move: Roost}
+    - {level: 42, move: Flash Cannon}
     - {level: 43, move: Dragon Dance}
     - {level: 45, move: Earth Power}
+    - {level: 46, move: Calm Mind}
     - {level: 48, move: Dragon Pulse}
     - {level: 49, move: Outrage}
+    - {level: 52, move: Hurricane}
+    - {level: 58, move: Draco Meteor}
     - {level: 70, move: Dragon Rush}
   # e.g. [Cut, Solar Beam] - only the game's TMs and HMs
   tm_hm: [Toxic, Hidden Power, Sunny Day, Hyper Beam, Protect, Rain Dance, Frustration,
           Earthquake, Return, Dig, Sandstorm, Rock Tomb, Facade, Secret Power, Rest,
           Attract, Focus Blast, Endure, Giga Impact, Stone Edge, Stealth Rock, Rock Slide,
-          Sleep Talk, Swagger, Substitute, Bulldoze, High Horsepower, Scorching Sands, Fly]
+          Sleep Talk, Swagger, Substitute, Bulldoze, High Horsepower, Scorching Sands, Fly,
+          Roar, Flamethrower, Strength, Solar Beam, Double Team, Fire Blast, Steel Wing,
+          Iron Tail, Rock Smash, Aerial Ace, Calm Mind, Roost, U-turn, Flash Cannon,
+          Brutal Swing, Dual Wingbeat]
   tutor: []              # moves a move tutor can teach it
   egg: []                # only needed for the first stage of an evolution line
 

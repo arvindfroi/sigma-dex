@@ -1,36 +1,40 @@
 {
  "v": 1,
- "seed": 1109561189,
  "layers": [
   {
-   "dex": 357,
-   "semi": -2.91,
-   "gain": 1,
-   "at": 0,
+   "dex": 268,
+   "semi": -3,
+   "gain": 0.6,
+   "at": 0.0,
    "rev": false
   },
   {
-   "dex": 389,
-   "semi": -6.9,
-   "gain": 0.55,
+   "dex": 336,
+   "semi": -5,
+   "gain": 0.45,
    "at": 0.05,
+   "rev": false
+  },
+  {
+   "dex": 101,
+   "semi": -8,
+   "gain": 1.0,
+   "at": 0.72,
    "rev": false
   }
  ],
- "stretch": 1,
- "sweep": 0,
+ "stretch": 1.1,
+ "sweep": 3.0,
+ "tone": 0.0,
+ "drive": 0.0,
+ "len": 1.1,
  "vib": null,
  "ring": null,
  "echo": null,
- "tone": -0.31,
- "drive": 0,
- "len": 1.6,
+ "seed": 3856987197,
  "reasons": [
-  "Starts from Tropius's cry: same body plan, also Grass",
-  "Lower by 3 steps, it is taller than Tropius",
-  "Mixed with a quieter Torterra (same body plan, also Grass)",
-  "Its Normal/Grass side gives a darker sound"
+  "Made from what the Pokémon is like (Pokémon Glory 1.1)."
  ],
  "by": "Claude (automatic cry)",
- "at": "2026-12-21T13:13:03.000Z"
+ "at": "2027-01-02T00:00:00.000Z"
 }

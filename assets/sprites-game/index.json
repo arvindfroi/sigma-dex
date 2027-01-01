@@ -1,0 +1,2632 @@
+{
+ "abysspero": {
+  "sources": {
+   "front.png": "[ds-front] sprite #474",
+   "back.png": "[ds-back] sprite #474",
+   "follower.png": "[ds-follower] sprite #474",
+   "front2.png": "[ds-front2] sprite #832",
+   "back2.png": "[ds-back2] sprite #832",
+   "icon.png": "[ds-icon] sprite #1330"
+  },
+  "shiny_at": "2026-12-13T04:18:59.098Z"
+ },
+ "abyssys": {
+  "sources": {
+   "front.png": "[ds-front] sprite #136",
+   "back.png": "[ds-back] sprite #136",
+   "follower.png": "[ds-follower] sprite #136",
+   "back2.png": "[ds-back2] sprite #794",
+   "front2.png": "[ds-front2] sprite #794",
+   "icon.png": "[ds-icon] sprite #1256"
+  },
+  "shiny_at": "2026-11-23T17:05:52.779Z"
+ },
+ "alminimonk": {
+  "sources": {
+   "front.png": "[ds-front] sprite #393",
+   "back.png": "[ds-back] sprite #393",
+   "follower.png": "[ds-follower] sprite #393",
+   "back2.png": "[ds-back2] sprite #741",
+   "front2.png": "[ds-front2] sprite #741",
+   "icon.png": "[ds-icon] sprite #1293"
+  },
+  "shiny_at": "2026-11-23T17:07:12.074Z"
+ },
+ "alminimonk-form-shields-down": {
+  "sources": null,
+  "shiny_at": null
+ },
+ "alminimonk-utvikling": {
+  "sources": {
+   "front.png": "[ds-front] sprite #1076",
+   "back.png": "[ds-back] sprite #1076",
+   "icon.png": "[ds-icon] sprite #1076",
+   "back2.png": "[ds-back2] sprite #1076",
+   "front2.png": "[ds-front2] sprite #1129",
+   "follower.png": "[ds-follower] sprite #1195"
+  },
+  "shiny_at": "2026-12-13T04:33:13.926Z"
+ },
+ "alminimonk-utvikling-form-shields-down": {
+  "sources": null,
+  "shiny_at": null
+ },
+ "ambcoptr": {
+  "sources": {
+   "front.png": "[ds-front] sprite #90",
+   "back.png": "[ds-back] sprite #90",
+   "follower.png": "[ds-follower] sprite #90",
+   "back2.png": "[ds-back2] sprite #717",
+   "front2.png": "[ds-front2] sprite #717",
+   "icon.png": "[ds-icon] sprite #1280"
+  },
+  "shiny_at": "2026-11-21T03:24:55.366Z"
+ },
+ "ambuger": {
+  "sources": {
+   "follower.png": "[ds-follower] sprite #88",
+   "front.png": "[ds-front] sprite #102",
+   "back.png": "[ds-back] sprite #107",
+   "front2.png": "[ds-front2] sprite #712",
+   "back2.png": "[ds-back2] sprite #712",
+   "icon.png": "[ds-icon] sprite #1279"
+  },
+  "shiny_at": "2026-11-21T03:25:08.574Z"
+ },
+ "ampeel": {
+  "sources": {
+   "back.png": "[ds-back] sprite #200",
+   "follower.png": "[ds-follower] sprite #200",
+   "front.png": "[ds-front] sprite #200",
+   "front2.png": "[ds-front2] sprite #629",
+   "back2.png": "[ds-back2] sprite #629",
+   "icon.png": "[ds-icon] sprite #1236"
+  },
+  "shiny_at": "2026-11-16T21:19:34.598Z"
+ },
+ "anjane": {
+  "sources": {
+   "back.png": "[ds-back] sprite #173",
+   "follower.png": "[ds-follower] sprite #468",
+   "front.png": "[ds-front] sprite #468",
+   "front2.png": "[ds-front2] sprite #666",
+   "back2.png": "[ds-back2] sprite #666",
+   "icon.png": "[ds-icon] sprite #1254"
+  },
+  "shiny_at": null
+ },
+ "apeshit": {
+  "sources": {
+   "back.png": "[ds-back] sprite #380",
+   "follower.png": "[ds-follower] sprite #380",
+   "front.png": "[ds-front] sprite #408",
+   "front2.png": "[ds-front2] sprite #656",
+   "back2.png": "[ds-back2] sprite #656",
+   "icon.png": "[ds-icon] sprite #1251"
+  },
+  "shiny_at": "2026-11-17T14:02:27.962Z"
+ },
+ "aqualoom": {
+  "sources": {
+   "front.png": "[ds-front] sprite #430",
+   "back.png": "[ds-back] sprite #430",
+   "follower.png": "[ds-follower] sprite #507",
+   "back2.png": "[ds-back2] sprite #834",
+   "front2.png": "[ds-front2] sprite #1190",
+   "icon.png": "[ds-icon] sprite #1331"
+  },
+  "shiny_at": "2026-12-13T02:45:48.758Z"
+ },
+ "autuman": {
+  "sources": {
+   "front.png": "[ds-front] sprite #499",
+   "back.png": "[ds-back] sprite #499",
+   "follower.png": "[ds-follower] sprite #499",
+   "back2.png": "[ds-back2] sprite #761",
+   "front2.png": "[ds-front2] sprite #761",
+   "icon.png": "[ds-icon] sprite #1299"
+  },
+  "shiny_at": "2026-12-13T04:37:50.418Z"
+ },
+ "balleisk": {
+  "sources": {
+   "front.png": "[ds-front] sprite #79",
+   "back.png": "[ds-back] sprite #108",
+   "follower.png": "[ds-follower] sprite #108",
+   "front2.png": "[ds-front2] sprite #859",
+   "back2.png": "[ds-back2] sprite #859",
+   "icon.png": "[ds-icon] sprite #1348"
+  },
+  "shiny_at": "2026-11-21T03:16:50.129Z"
+ },
+ "basilikan": {
+  "sources": {
+   "front.png": "[ds-front] sprite #1471",
+   "back.png": "[ds-back] sprite #1471",
+   "follower.png": "[ds-follower] sprite #1471",
+   "front2.png": "[ds-front2] sprite #1471",
+   "back2.png": "[ds-back2] sprite #1471",
+   "icon.png": "[ds-icon] sprite #1500"
+  },
+  "shiny_at": "2026-12-17T20:17:56.344Z"
+ },
+ "beareter": {
+  "sources": {
+   "front.png": "[ds-front] sprite #1449",
+   "back.png": "[ds-back] sprite #1449",
+   "icon.png": "[ds-icon] sprite #1449",
+   "follower.png": "[ds-follower] sprite #1449",
+   "front2.png": "[ds-front2] sprite #1449",
+   "back2.png": "[ds-back2] sprite #1449"
+  },
+  "shiny_at": "2026-12-14T07:54:49.666Z"
+ },
+ "beatld": {
+  "sources": {
+   "back.png": "[ds-back] sprite #129",
+   "follower.png": "[ds-follower] sprite #129",
+   "front.png": "[ds-front] sprite #156",
+   "front2.png": "[ds-front2] sprite #636",
+   "back2.png": "[ds-back2] sprite #636",
+   "icon.png": "[ds-icon] sprite #1239"
+  },
+  "shiny_at": "2026-11-17T20:41:35.971Z"
+ },
+ "bergflabbser": {
+  "sources": {
+   "follower.png": "[ds-follower] sprite #377",
+   "back.png": "[ds-back] sprite #381",
+   "front2.png": "[ds-front2] sprite #554",
+   "back2.png": "[ds-back2] sprite #554",
+   "front.png": "[ds-front] sprite #1114",
+   "icon.png": "[ds-icon] sprite #1360"
+  },
+  "shiny_at": "2026-11-20T16:51:37.189Z"
+ },
+ "big-musi": {
+  "sources": {
+   "back.png": "[ds-back] sprite #1193",
+   "icon.png": "[ds-icon] sprite #1193",
+   "follower.png": "[ds-follower] sprite #1193",
+   "front2.png": "[ds-front2] sprite #1193",
+   "back2.png": "[ds-back2] sprite #1193",
+   "front.png": "[ds-front] sprite #1410"
+  },
+  "shiny_at": "2026-12-13T04:27:18.121Z"
+ },
+ "blazterra": {
+  "sources": {
+   "front.png": "[ds-front] sprite #290",
+   "follower.png": "[ds-follower] sprite #290",
+   "front2.png": "[ds-front2] sprite #565",
+   "icon.png": "[ds-icon] sprite #1203",
+   "back.png": "[ds-back] sprite #1568",
+   "back2.png": "[ds-back2] sprite #1568"
+  },
+  "shiny_at": "2026-11-23T16:59:50.224Z"
+ },
+ "blazterra-form-mega-monarkhan": {
+  "sources": null,
+  "shiny_at": "2026-11-30T04:44:12.117Z"
+ },
+ "blylem": {
+  "sources": {
+   "front.png": "[ds-front] sprite #495",
+   "follower.png": "[ds-follower] sprite #495",
+   "front2.png": "[ds-front2] sprite #690",
+   "back2.png": "[ds-back2] sprite #690",
+   "back.png": "[ds-back] sprite #1026",
+   "icon.png": "[ds-icon] sprite #1262"
+  },
+  "shiny_at": "2026-11-20T16:38:21.269Z"
+ },
+ "bolthook": {
+  "sources": {
+   "front.png": "[ds-front] sprite #91",
+   "back.png": "[ds-back] sprite #109",
+   "follower.png": "[ds-follower] sprite #109",
+   "front2.png": "[ds-front2] sprite #573",
+   "back2.png": "[ds-back2] sprite #575",
+   "icon.png": "[ds-icon] sprite #1207"
+  },
+  "shiny_at": "2026-11-20T05:06:34.621Z"
+ },
+ "brawleo": {
+  "sources": {
+   "follower.png": "[ds-follower] sprite #303",
+   "back.png": "[ds-back] sprite #303",
+   "icon.png": "[ds-icon] sprite #496",
+   "front.png": "[ds-front] sprite #559",
+   "front2.png": "[ds-front2] sprite #613",
+   "back2.png": "[ds-back2] sprite #1575"
+  },
+  "shiny_at": "2026-11-14T23:58:31.372Z"
+ },
+ "bugmight": {
+  "sources": {
+   "back.png": "[ds-back] sprite #501",
+   "follower.png": "[ds-follower] sprite #501",
+   "back2.png": "[ds-back2] sprite #744",
+   "front.png": "[ds-front] sprite #1112",
+   "front2.png": "[ds-front2] sprite #1112",
+   "icon.png": "[ds-icon] sprite #1300"
+  },
+  "shiny_at": "2026-12-13T04:32:24.198Z"
+ },
+ "bulbtle": {
+  "sources": {
+   "front.png": "[ds-front] sprite #322",
+   "back.png": "[ds-back] sprite #322",
+   "follower.png": "[ds-follower] sprite #322",
+   "front2.png": "[ds-front2] sprite #604",
+   "back2.png": "[ds-back2] sprite #604",
+   "icon.png": "[ds-icon] sprite #1221"
+  },
+  "shiny_at": "2026-11-20T16:37:29.862Z"
+ },
+ "bulbtoise": {
+  "sources": {
+   "follower.png": "[ds-follower] sprite #458",
+   "front.png": "[ds-front] sprite #458",
+   "back.png": "[ds-back] sprite #481",
+   "front2.png": "[ds-front2] sprite #608",
+   "back2.png": "[ds-back2] sprite #952",
+   "icon.png": "[ds-icon] sprite #1222"
+  },
+  "shiny_at": "2026-11-18T12:42:30.624Z"
+ },
+ "catbat": {
+  "sources": {
+   "front.png": "[ds-front] sprite #375",
+   "back.png": "[ds-back] sprite #375",
+   "follower.png": "[ds-follower] sprite #388",
+   "front2.png": "[ds-front2] sprite #947",
+   "back2.png": "[ds-back2] sprite #947",
+   "icon.png": "[ds-icon] sprite #1332"
+  },
+  "shiny_at": "2026-11-20T02:09:08.947Z"
+ },
+ "chebbi": {
+  "sources": {
+   "front.png": "[ds-front] sprite #459",
+   "back.png": "[ds-back] sprite #459",
+   "icon.png": "[ds-icon] sprite #459",
+   "follower.png": "[ds-follower] sprite #459",
+   "front2.png": "[ds-front2] sprite #1547",
+   "back2.png": "[ds-back2] sprite #1552"
+  },
+  "shiny_at": null
+ },
+ "chillalit": {
+  "sources": {
+   "back.png": "[ds-back] sprite #398",
+   "follower.png": "[ds-follower] sprite #398",
+   "front.png": "[ds-front] sprite #445",
+   "icon.png": "[ds-icon] sprite #445",
+   "front2.png": "[ds-front2] sprite #626",
+   "back2.png": "[ds-back2] sprite #626"
+  },
+  "shiny_at": "2026-11-23T16:56:59.024Z"
+ },
+ "chillalit-form-battle-bond": {
+  "sources": null,
+  "shiny_at": null
+ },
+ "chuchar": {
+  "sources": {
+   "front.png": "[ds-front] sprite #254",
+   "back.png": "[ds-back] sprite #254",
+   "follower.png": "[ds-follower] sprite #254",
+   "front2.png": "[ds-front2] sprite #696",
+   "back2.png": "[ds-back2] sprite #696",
+   "icon.png": "[ds-icon] sprite #1266"
+  },
+  "shiny_at": null
+ },
+ "cicadj": {
+  "sources": {
+   "icon.png": "[ds-icon] sprite #1535",
+   "follower.png": "[ds-follower] sprite #1538",
+   "back.png": "[ds-back] sprite #1544",
+   "back2.png": "[ds-back2] sprite #1544",
+   "front.png": "[ds-front] sprite #1544",
+   "front2.png": "[ds-front2] sprite #1544"
+  },
+  "shiny_at": "2026-12-21T03:25:57.937Z"
+ },
+ "ciggiti": {
+  "sources": {
+   "front.png": "[ds-front] sprite #178",
+   "back.png": "[ds-back] sprite #178",
+   "follower.png": "[ds-follower] sprite #178",
+   "front2.png": "[ds-front2] sprite #682",
+   "back2.png": "[ds-back2] sprite #682",
+   "icon.png": "[ds-icon] sprite #1265"
+  },
+  "shiny_at": null
+ },
+ "cindreon": {
+  "sources": {
+   "back.png": "[ds-back] sprite #259",
+   "follower.png": "[ds-follower] sprite #259",
+   "front.png": "[ds-front] sprite #332",
+   "front2.png": "[ds-front2] sprite #865",
+   "back2.png": "[ds-back2] sprite #865",
+   "icon.png": "[ds-icon] sprite #1352"
+  },
+  "shiny_at": null
+ },
+ "cloudgnome": {
+  "sources": {
+   "back.png": "[ds-back] sprite #341",
+   "follower.png": "[ds-follower] sprite #341",
+   "front.png": "[ds-front] sprite #477",
+   "back2.png": "[ds-back2] sprite #605",
+   "front2.png": "[ds-front2] sprite #1057",
+   "icon.png": "[ds-icon] sprite #1225"
+  },
+  "shiny_at": "2026-11-16T21:51:03.306Z"
+ },
+ "cloudjester": {
+  "sources": {
+   "follower.png": "[ds-follower] sprite #342",
+   "front.png": "[ds-front] sprite #342",
+   "back.png": "[ds-back] sprite #342",
+   "back2.png": "[ds-back2] sprite #607",
+   "front2.png": "[ds-front2] sprite #1161",
+   "icon.png": "[ds-icon] sprite #1226"
+  },
+  "shiny_at": "2026-11-16T22:04:10.619Z"
+ },
+ "clut": {
+  "sources": {
+   "front.png": "[ds-front] sprite #1378",
+   "back.png": "[ds-back] sprite #1378",
+   "icon.png": "[ds-icon] sprite #1378",
+   "follower.png": "[ds-follower] sprite #1378",
+   "front2.png": "[ds-front2] sprite #1378",
+   "back2.png": "[ds-back2] sprite #1378"
+  },
+  "shiny_at": "2026-12-14T12:42:27.947Z"
+ },
+ "clut-form-state-of-divinty": {
+  "sources": null,
+  "shiny_at": null
+ },
+ "coati": {
+  "sources": {
+   "front.png": "[ds-front] sprite #98",
+   "follower.png": "[ds-follower] sprite #98",
+   "back.png": "[ds-back] sprite #98",
+   "back2.png": "[ds-back2] sprite #586",
+   "front2.png": "[ds-front2] sprite #586",
+   "icon.png": "[ds-icon] sprite #1213"
+  },
+  "shiny_at": null
+ },
+ "cobrabat": {
+  "sources": {
+   "front.png": "[ds-front] sprite #372",
+   "back.png": "[ds-back] sprite #372",
+   "front2.png": "[ds-front2] sprite #838",
+   "back2.png": "[ds-back2] sprite #838",
+   "icon.png": "[ds-icon] sprite #1194",
+   "follower.png": "[ds-follower] sprite #1194"
+  },
+  "shiny_at": "2026-11-20T02:09:37.844Z"
+ },
+ "cowfin": {
+  "sources": {
+   "front.png": "[ds-front] sprite #92",
+   "back.png": "[ds-back] sprite #92",
+   "follower.png": "[ds-follower] sprite #111",
+   "front2.png": "[ds-front2] sprite #591",
+   "back2.png": "[ds-back2] sprite #591",
+   "icon.png": "[ds-icon] sprite #1215"
+  },
+  "shiny_at": null
+ },
+ "crabatoa": {
+  "sources": {
+   "icon.png": "[ds-icon] sprite #1432",
+   "back.png": "[ds-back] sprite #1433",
+   "front.png": "[ds-front] sprite #1438",
+   "back2.png": "[ds-back2] sprite #1438",
+   "front2.png": "[ds-front2] sprite #1445",
+   "follower.png": "[ds-follower] sprite #1446"
+  },
+  "shiny_at": "2026-12-14T09:12:01.104Z"
+ },
+ "crappy-meal": {
+  "sources": {
+   "back.png": "[ds-back] sprite #358",
+   "follower.png": "[ds-follower] sprite #358",
+   "front.png": "[ds-front] sprite #407",
+   "front2.png": "[ds-front2] sprite #632",
+   "back2.png": "[ds-back2] sprite #632",
+   "icon.png": "[ds-icon] sprite #1238"
+  },
+  "shiny_at": "2026-11-17T02:07:12.007Z"
+ },
+ "crepawmon": {
+  "sources": {
+   "front.png": "[ds-front] sprite #957",
+   "back.png": "[ds-back] sprite #957",
+   "icon.png": "[ds-icon] sprite #957",
+   "follower.png": "[ds-follower] sprite #957",
+   "front2.png": "[ds-front2] sprite #957",
+   "back2.png": "[ds-back2] sprite #957"
+  },
+  "shiny_at": "2026-11-26T01:51:01.360Z"
+ },
+ "croakble": {
+  "sources": {
+   "front.png": "[ds-front] sprite #1485",
+   "back.png": "[ds-back] sprite #1485",
+   "front2.png": "[ds-front2] sprite #1491",
+   "back2.png": "[ds-back2] sprite #1491",
+   "follower.png": "[ds-follower] sprite #1491",
+   "icon.png": "[ds-icon] sprite #1491"
+  },
+  "shiny_at": "2026-12-19T00:14:43.799Z"
+ },
+ "cryoblade": {
+  "sources": {
+   "front.png": "[ds-front] sprite #226",
+   "back.png": "[ds-back] sprite #226",
+   "follower.png": "[ds-follower] sprite #226",
+   "back2.png": "[ds-back2] sprite #675",
+   "front2.png": "[ds-front2] sprite #675",
+   "icon.png": "[ds-icon] sprite #1366"
+  },
+  "shiny_at": "2026-11-17T00:39:47.730Z"
+ },
+ "crystax": {
+  "sources": {
+   "front.png": "[ds-front] sprite #424",
+   "follower.png": "[ds-follower] sprite #424",
+   "back.png": "[ds-back] sprite #436",
+   "icon.png": "[ds-icon] sprite #436",
+   "front2.png": "[ds-front2] sprite #1008",
+   "back2.png": "[ds-back2] sprite #1008"
+  },
+  "shiny_at": "2026-11-19T15:00:09.144Z"
+ },
+ "crysteel": {
+  "sources": {
+   "front.png": "[ds-front] sprite #438",
+   "back.png": "[ds-back] sprite #438",
+   "follower.png": "[ds-follower] sprite #438",
+   "front2.png": "[ds-front2] sprite #830",
+   "back2.png": "[ds-back2] sprite #1179",
+   "icon.png": "[ds-icon] sprite #1328"
+  },
+  "shiny_at": "2026-11-18T03:07:58.203Z"
+ },
+ "custodix": {
+  "sources": {
+   "follower.png": "[ds-follower] sprite #260",
+   "front.png": "[ds-front] sprite #263",
+   "front2.png": "[ds-front2] sprite #883",
+   "icon.png": "[ds-icon] sprite #1353",
+   "back.png": "[ds-back] sprite #1570",
+   "back2.png": "[ds-back2] sprite #1570"
+  },
+  "shiny_at": null
+ },
+ "cyclex": {
+  "sources": {
+   "front.png": "[ds-front] sprite #1557",
+   "back.png": "[ds-back] sprite #1557",
+   "icon.png": "[ds-icon] sprite #1557",
+   "follower.png": "[ds-follower] sprite #1557",
+   "front2.png": "[ds-front2] sprite #1557",
+   "back2.png": "[ds-back2] sprite #1557"
+  },
+  "shiny_at": null
+ },
+ "dahrugula": {
+  "sources": {
+   "back.png": "[ds-back] sprite #112",
+   "follower.png": "[ds-follower] sprite #112",
+   "front.png": "[ds-front] sprite #489",
+   "back2.png": "[ds-back2] sprite #700",
+   "front2.png": "[ds-front2] sprite #700",
+   "icon.png": "[ds-icon] sprite #1272"
+  },
+  "shiny_at": null
+ },
+ "darkgonark": {
+  "sources": {
+   "front.png": "[ds-front] sprite #935",
+   "back.png": "[ds-back] sprite #935",
+   "icon.png": "[ds-icon] sprite #1068",
+   "follower.png": "[ds-follower] sprite #1068",
+   "front2.png": "[ds-front2] sprite #1068",
+   "back2.png": "[ds-back2] sprite #1068"
+  },
+  "shiny_at": null
+ },
+ "daytard": {
+  "sources": {
+   "front.png": "[ds-front] sprite #968",
+   "back.png": "[ds-back] sprite #968",
+   "icon.png": "[ds-icon] sprite #968",
+   "follower.png": "[ds-follower] sprite #968",
+   "front2.png": "[ds-front2] sprite #968",
+   "back2.png": "[ds-back2] sprite #968"
+  },
+  "shiny_at": null
+ },
+ "demetiscet": {
+  "sources": {
+   "front.png": "[ds-front] sprite #966",
+   "back.png": "[ds-back] sprite #966",
+   "icon.png": "[ds-icon] sprite #966",
+   "follower.png": "[ds-follower] sprite #966",
+   "front2.png": "[ds-front2] sprite #966",
+   "back2.png": "[ds-back2] sprite #966"
+  },
+  "shiny_at": null
+ },
+ "detecup": {
+  "sources": {
+   "back.png": "[ds-back] sprite #207",
+   "follower.png": "[ds-follower] sprite #207",
+   "front.png": "[ds-front] sprite #471",
+   "front2.png": "[ds-front2] sprite #688",
+   "back2.png": "[ds-back2] sprite #688",
+   "icon.png": "[ds-icon] sprite #1268"
+  },
+  "shiny_at": null
+ },
+ "devampry": {
+  "sources": {
+   "follower.png": "[ds-follower] sprite #308",
+   "front.png": "[ds-front] sprite #308",
+   "front2.png": "[ds-front2] sprite #949",
+   "icon.png": "[ds-icon] sprite #1234",
+   "back.png": "[ds-back] sprite #1529",
+   "back2.png": "[ds-back2] sprite #1529"
+  },
+  "shiny_at": "2026-11-14T21:14:41.779Z"
+ },
+ "diedo": {
+  "sources": {
+   "front.png": "[ds-front] sprite #222",
+   "back.png": "[ds-back] sprite #222",
+   "follower.png": "[ds-follower] sprite #222",
+   "back2.png": "[ds-back2] sprite #771",
+   "front2.png": "[ds-front2] sprite #771",
+   "icon.png": "[ds-icon] sprite #1311"
+  },
+  "shiny_at": "2026-11-22T06:39:22.611Z"
+ },
+ "dinoactyl": {
+  "sources": {
+   "front.png": "[ds-front] sprite #527",
+   "back.png": "[ds-back] sprite #527",
+   "follower.png": "[ds-follower] sprite #527",
+   "front2.png": "[ds-front2] sprite #860",
+   "back2.png": "[ds-back2] sprite #860",
+   "icon.png": "[ds-icon] sprite #1335"
+  },
+  "shiny_at": "2026-12-21T11:53:50.278Z"
+ },
+ "docuphant": {
+  "sources": {
+   "front.png": "[ds-front] sprite #133",
+   "back.png": "[ds-back] sprite #133",
+   "follower.png": "[ds-follower] sprite #133",
+   "front2.png": "[ds-front2] sprite #644",
+   "back2.png": "[ds-back2] sprite #644",
+   "icon.png": "[ds-icon] sprite #1243"
+  },
+  "shiny_at": null
+ },
+ "dompap-evo": {
+  "sources": {
+   "front2.png": "[ds-front2] sprite #1504",
+   "back.png": "[ds-back] sprite #1507",
+   "follower.png": "[ds-follower] sprite #1507",
+   "icon.png": "[ds-icon] sprite #1507",
+   "front.png": "[ds-front] sprite #1508",
+   "back2.png": "[ds-back2] sprite #1510"
+  },
+  "shiny_at": "2026-12-20T02:06:33.285Z"
+ },
+ "dragem": {
+  "sources": {
+   "front.png": "[ds-front] sprite #500",
+   "back.png": "[ds-back] sprite #500",
+   "icon.png": "[ds-icon] sprite #500",
+   "follower.png": "[ds-follower] sprite #500",
+   "front2.png": "[ds-front2] sprite #708",
+   "back2.png": "[ds-back2] sprite #708"
+  },
+  "shiny_at": "2026-11-23T17:06:38.086Z"
+ },
+ "dragem-form-jade": {
+  "sources": null,
+  "shiny_at": null
+ },
+ "draugaz": {
+  "sources": {
+   "front.png": "[ds-front] sprite #1496",
+   "back.png": "[ds-back] sprite #1496",
+   "icon.png": "[ds-icon] sprite #1496",
+   "follower.png": "[ds-follower] sprite #1496",
+   "front2.png": "[ds-front2] sprite #1496",
+   "back2.png": "[ds-back2] sprite #1496"
+  },
+  "shiny_at": "2026-12-20T13:58:44.618Z"
+ },
+ "dreadfang": {
+  "sources": {
+   "back.png": "[ds-back] sprite #356",
+   "follower.png": "[ds-follower] sprite #356",
+   "front.png": "[ds-front] sprite #356",
+   "front2.png": "[ds-front2] sprite #754",
+   "back2.png": "[ds-back2] sprite #754",
+   "icon.png": "[ds-icon] sprite #1304"
+  },
+  "shiny_at": "2026-11-17T00:35:59.021Z"
+ },
+ "dreadipede": {
+  "sources": {
+   "front.png": "[ds-front] sprite #361",
+   "back.png": "[ds-back] sprite #361",
+   "follower.png": "[ds-follower] sprite #361",
+   "front2.png": "[ds-front2] sprite #757",
+   "back2.png": "[ds-back2] sprite #757",
+   "icon.png": "[ds-icon] sprite #1303"
+  },
+  "shiny_at": null
+ },
+ "dumpap": {
+  "sources": {
+   "front.png": "[ds-front] sprite #1474",
+   "back.png": "[ds-back] sprite #1474",
+   "icon.png": "[ds-icon] sprite #1474",
+   "follower.png": "[ds-follower] sprite #1474",
+   "front2.png": "[ds-front2] sprite #1478",
+   "back2.png": "[ds-back2] sprite #1481"
+  },
+  "shiny_at": "2026-12-18T08:13:46.701Z"
+ },
+ "eiscue": {
+  "sources": {
+   "follower.png": "[ds-follower] sprite #453",
+   "back.png": "[ds-back] sprite #453",
+   "back2.png": "[ds-back2] sprite #614",
+   "front.png": "[ds-front] sprite #1156",
+   "icon.png": "[ds-icon] sprite #1156",
+   "front2.png": "[ds-front2] sprite #1156"
+  },
+  "shiny_at": null
+ },
+ "eiv": {
+  "sources": {
+   "front.png": "[ds-front] sprite #1126",
+   "back.png": "[ds-back] sprite #1126",
+   "follower.png": "[ds-follower] sprite #1126",
+   "front2.png": "[ds-front2] sprite #1126",
+   "back2.png": "[ds-back2] sprite #1126",
+   "icon.png": "[ds-icon] sprite #1127"
+  },
+  "shiny_at": null
+ },
+ "eivind": {
+  "sources": {
+   "front.png": "[ds-front] sprite #1380",
+   "back.png": "[ds-back] sprite #1380",
+   "icon.png": "[ds-icon] sprite #1380",
+   "follower.png": "[ds-follower] sprite #1380",
+   "front2.png": "[ds-front2] sprite #1380",
+   "back2.png": "[ds-back2] sprite #1380"
+  },
+  "shiny_at": "2026-12-11T04:25:35.164Z"
+ },
+ "endermon": {
+  "sources": {
+   "front.png": "[ds-front] sprite #969",
+   "back.png": "[ds-back] sprite #969",
+   "icon.png": "[ds-icon] sprite #969",
+   "follower.png": "[ds-follower] sprite #969",
+   "front2.png": "[ds-front2] sprite #969",
+   "back2.png": "[ds-back2] sprite #969"
+  },
+  "shiny_at": "2026-12-13T04:21:00.016Z"
+ },
+ "entrigon": {
+  "sources": {
+   "front.png": "[ds-front] sprite #390",
+   "back.png": "[ds-back] sprite #390",
+   "follower.png": "[ds-follower] sprite #390",
+   "front2.png": "[ds-front2] sprite #884",
+   "icon.png": "[ds-icon] sprite #1354",
+   "back2.png": "[ds-back2] sprite #1576"
+  },
+  "shiny_at": "2026-11-20T02:06:52.437Z"
+ },
+ "everdark": {
+  "sources": {
+   "back.png": "[ds-back] sprite #344",
+   "front.png": "[ds-front] sprite #359",
+   "follower.png": "[ds-follower] sprite #359",
+   "front2.png": "[ds-front2] sprite #769",
+   "back2.png": "[ds-back2] sprite #769",
+   "icon.png": "[ds-icon] sprite #1310"
+  },
+  "shiny_at": "2026-11-17T02:15:09.079Z"
+ },
+ "felk": {
+  "sources": {
+   "back.png": "[ds-back] sprite #397",
+   "follower.png": "[ds-follower] sprite #397",
+   "front.png": "[ds-front] sprite #515",
+   "front2.png": "[ds-front2] sprite #889",
+   "back2.png": "[ds-back2] sprite #889",
+   "icon.png": "[ds-icon] sprite #1356"
+  },
+  "shiny_at": "2026-11-17T20:39:49.807Z"
+ },
+ "fleinmuch": {
+  "sources": {
+   "front.png": "[ds-front] sprite #1368",
+   "back.png": "[ds-back] sprite #1368",
+   "icon.png": "[ds-icon] sprite #1368",
+   "follower.png": "[ds-follower] sprite #1368",
+   "front2.png": "[ds-front2] sprite #1368",
+   "back2.png": "[ds-back2] sprite #1368"
+  },
+  "shiny_at": null
+ },
+ "fleuroom": {
+  "sources": {
+   "follower.png": "[ds-follower] sprite #197",
+   "front.png": "[ds-front] sprite #253",
+   "back.png": "[ds-back] sprite #509",
+   "back2.png": "[ds-back2] sprite #638",
+   "front2.png": "[ds-front2] sprite #1164",
+   "icon.png": "[ds-icon] sprite #1240"
+  },
+  "shiny_at": "2026-11-16T22:39:37.976Z"
+ },
+ "fleuroom-utvikling": {
+  "sources": {
+   "front.png": "[ds-front] sprite #176",
+   "follower.png": "[ds-follower] sprite #176",
+   "back.png": "[ds-back] sprite #234",
+   "front2.png": "[ds-front2] sprite #640",
+   "back2.png": "[ds-back2] sprite #640",
+   "icon.png": "[ds-icon] sprite #1241"
+  },
+  "shiny_at": "2026-11-17T17:25:50.315Z"
+ },
+ "florantula": {
+  "sources": {
+   "front.png": "[ds-front] sprite #67",
+   "back.png": "[ds-back] sprite #67",
+   "follower.png": "[ds-follower] sprite #67",
+   "front2.png": "[ds-front2] sprite #580",
+   "back2.png": "[ds-back2] sprite #580",
+   "icon.png": "[ds-icon] sprite #1210"
+  },
+  "shiny_at": "2026-11-20T05:09:23.650Z"
+ },
+ "flurina": {
+  "sources": {
+   "front.png": "[ds-front] sprite #139",
+   "back.png": "[ds-back] sprite #139",
+   "follower.png": "[ds-follower] sprite #139",
+   "front2.png": "[ds-front2] sprite #699",
+   "back2.png": "[ds-back2] sprite #699",
+   "icon.png": "[ds-icon] sprite #1274"
+  },
+  "shiny_at": null
+ },
+ "franklin": {
+  "sources": {
+   "front.png": "[ds-front] sprite #1384",
+   "back.png": "[ds-back] sprite #1384",
+   "icon.png": "[ds-icon] sprite #1384",
+   "follower.png": "[ds-follower] sprite #1384",
+   "front2.png": "[ds-front2] sprite #1384",
+   "back2.png": "[ds-back2] sprite #1384"
+  },
+  "shiny_at": "2026-12-09T09:09:15.848Z"
+ },
+ "franklion": {
+  "sources": {
+   "front.png": "[ds-front] sprite #1385",
+   "back.png": "[ds-back] sprite #1385",
+   "icon.png": "[ds-icon] sprite #1385",
+   "follower.png": "[ds-follower] sprite #1385",
+   "front2.png": "[ds-front2] sprite #1385",
+   "back2.png": "[ds-back2] sprite #1385"
+  },
+  "shiny_at": "2026-12-09T10:58:19.934Z"
+ },
+ "freezrick": {
+  "sources": {
+   "front.png": "[ds-front] sprite #151",
+   "back.png": "[ds-back] sprite #151",
+   "follower.png": "[ds-follower] sprite #151",
+   "front2.png": "[ds-front2] sprite #603",
+   "back2.png": "[ds-back2] sprite #603",
+   "icon.png": "[ds-icon] sprite #1220"
+  },
+  "shiny_at": "2026-11-14T17:09:54.554Z"
+ },
+ "furamire": {
+  "sources": {
+   "follower.png": "[ds-follower] sprite #188",
+   "back.png": "[ds-back] sprite #235",
+   "front.png": "[ds-front] sprite #522",
+   "front2.png": "[ds-front2] sprite #693",
+   "back2.png": "[ds-back2] sprite #1166",
+   "icon.png": "[ds-icon] sprite #1264"
+  },
+  "shiny_at": "2026-11-18T03:21:36.161Z"
+ },
+ "fusorax": {
+  "sources": {
+   "front.png": "[ds-front] sprite #1484",
+   "back.png": "[ds-back] sprite #1484",
+   "icon.png": "[ds-icon] sprite #1484",
+   "follower.png": "[ds-follower] sprite #1484",
+   "front2.png": "[ds-front2] sprite #1484",
+   "back2.png": "[ds-back2] sprite #1484"
+  },
+  "shiny_at": null
+ },
+ "gaiafinn": {
+  "sources": {
+   "follower.png": "[ds-follower] sprite #316",
+   "front.png": "[ds-front] sprite #524",
+   "back.png": "[ds-back] sprite #524",
+   "back2.png": "[ds-back2] sprite #733",
+   "front2.png": "[ds-front2] sprite #733",
+   "icon.png": "[ds-icon] sprite #1284"
+  },
+  "shiny_at": "2026-11-15T00:14:11.222Z"
+ },
+ "galfrogtom": {
+  "sources": {
+   "front.png": "[ds-front] sprite #288",
+   "back.png": "[ds-back] sprite #288",
+   "follower.png": "[ds-follower] sprite #288",
+   "front2.png": "[ds-front2] sprite #601",
+   "back2.png": "[ds-back2] sprite #1033",
+   "icon.png": "[ds-icon] sprite #1224"
+  },
+  "shiny_at": "2026-11-14T17:37:00.609Z"
+ },
+ "gb-vance": {
+  "sources": {
+   "front.png": "[ds-front] sprite #972",
+   "back.png": "[ds-back] sprite #972",
+   "icon.png": "[ds-icon] sprite #972",
+   "follower.png": "[ds-follower] sprite #972",
+   "front2.png": "[ds-front2] sprite #972",
+   "back2.png": "[ds-back2] sprite #972"
+  },
+  "shiny_at": null
+ },
+ "ghortoise": {
+  "sources": {
+   "front.png": "[ds-front] sprite #1369",
+   "back.png": "[ds-back] sprite #1369",
+   "icon.png": "[ds-icon] sprite #1369",
+   "follower.png": "[ds-follower] sprite #1369",
+   "front2.png": "[ds-front2] sprite #1564",
+   "back2.png": "[ds-back2] sprite #1564"
+  },
+  "shiny_at": "2026-12-12T22:54:50.437Z"
+ },
+ "ghurtle": {
+  "sources": {
+   "front.png": "[ds-front] sprite #1370",
+   "back.png": "[ds-back] sprite #1370",
+   "icon.png": "[ds-icon] sprite #1370",
+   "follower.png": "[ds-follower] sprite #1370",
+   "front2.png": "[ds-front2] sprite #1563",
+   "back2.png": "[ds-back2] sprite #1563"
+  },
+  "shiny_at": "2026-12-12T22:57:09.264Z"
+ },
+ "ghurtling": {
+  "sources": {
+   "back.png": "[ds-back] sprite #1155",
+   "follower.png": "[ds-follower] sprite #1155",
+   "front2.png": "[ds-front2] sprite #1155",
+   "front.png": "[ds-front] sprite #1398",
+   "icon.png": "[ds-icon] sprite #1398",
+   "back2.png": "[ds-back2] sprite #1398"
+  },
+  "shiny_at": "2026-11-28T23:38:59.242Z"
+ },
+ "giga-circuit": {
+  "sources": {
+   "front.png": "[ds-front] sprite #347",
+   "back.png": "[ds-back] sprite #347",
+   "follower.png": "[ds-follower] sprite #347",
+   "front2.png": "[ds-front2] sprite #780",
+   "back2.png": "[ds-back2] sprite #780",
+   "icon.png": "[ds-icon] sprite #1315"
+  },
+  "shiny_at": "2026-11-26T03:30:26.779Z"
+ },
+ "glac-p-e": {
+  "sources": {
+   "front.png": "[ds-front] sprite #503",
+   "follower.png": "[ds-follower] sprite #503",
+   "front2.png": "[ds-front2] sprite #765",
+   "back.png": "[ds-back] sprite #1110",
+   "back2.png": "[ds-back2] sprite #1110",
+   "icon.png": "[ds-icon] sprite #1309"
+  },
+  "shiny_at": "2026-11-26T01:54:45.854Z"
+ },
+ "glac-pee-mindre-evo": {
+  "sources": {
+   "back.png": "[ds-back] sprite #1103",
+   "icon.png": "[ds-icon] sprite #1103",
+   "follower.png": "[ds-follower] sprite #1103",
+   "front2.png": "[ds-front2] sprite #1103",
+   "back2.png": "[ds-back2] sprite #1103",
+   "front.png": "[ds-front] sprite #1104"
+  },
+  "shiny_at": "2026-11-26T01:52:31.033Z"
+ },
+ "goatjo": {
+  "sources": {
+   "back.png": "[ds-back] sprite #473",
+   "icon.png": "[ds-icon] sprite #473",
+   "follower.png": "[ds-follower] sprite #473",
+   "front.png": "[ds-front] sprite #473",
+   "front2.png": "[ds-front2] sprite #685",
+   "back2.png": "[ds-back2] sprite #685"
+  },
+  "shiny_at": null
+ },
+ "gortiki": {
+  "sources": {
+   "front.png": "[ds-front] sprite #153",
+   "back.png": "[ds-back] sprite #153",
+   "follower.png": "[ds-follower] sprite #153",
+   "back2.png": "[ds-back2] sprite #625",
+   "front2.png": "[ds-front2] sprite #625",
+   "icon.png": "[ds-icon] sprite #1233"
+  },
+  "shiny_at": null
+ },
+ "gravideity": {
+  "sources": {
+   "front.png": "[ds-front] sprite #1375",
+   "back.png": "[ds-back] sprite #1375",
+   "front2.png": "[ds-front2] sprite #1375",
+   "back2.png": "[ds-back2] sprite #1375",
+   "icon.png": "[ds-icon] sprite #1373",
+   "follower.png": "[ds-follower] sprite #1373"
+  },
+  "shiny_at": null
+ },
+ "gravideity-form-stance-change-defence": {
+  "sources": null,
+  "shiny_at": null
+ },
+ "gravriel": {
+  "sources": {
+   "front.png": "[ds-front] sprite #376",
+   "back.png": "[ds-back] sprite #376",
+   "follower.png": "[ds-follower] sprite #376",
+   "front2.png": "[ds-front2] sprite #904",
+   "back2.png": "[ds-back2] sprite #904",
+   "icon.png": "[ds-icon] sprite #1361"
+  },
+  "shiny_at": "2026-11-20T16:52:44.055Z"
+ },
+ "greation": {
+  "sources": {
+   "front.png": "[ds-front] sprite #502",
+   "back.png": "[ds-back] sprite #502",
+   "follower.png": "[ds-follower] sprite #502",
+   "back2.png": "[ds-back2] sprite #874",
+   "front2.png": "[ds-front2] sprite #874",
+   "icon.png": "[ds-icon] sprite #1349"
+  },
+  "shiny_at": "2026-11-21T03:17:45.575Z"
+ },
+ "grincho": {
+  "sources": {
+   "front.png": "[ds-front] sprite #208",
+   "back.png": "[ds-back] sprite #208",
+   "follower.png": "[ds-follower] sprite #508",
+   "back2.png": "[ds-back2] sprite #764",
+   "front2.png": "[ds-front2] sprite #764",
+   "icon.png": "[ds-icon] sprite #1308"
+  },
+  "shiny_at": "2026-11-17T02:00:22.882Z"
+ },
+ "hairyen": {
+  "sources": {
+   "front.png": "[ds-front] sprite #379",
+   "back.png": "[ds-back] sprite #379",
+   "follower.png": "[ds-follower] sprite #379",
+   "back2.png": "[ds-back2] sprite #651",
+   "front2.png": "[ds-front2] sprite #651",
+   "icon.png": "[ds-icon] sprite #1247"
+  },
+  "shiny_at": "2026-11-23T17:01:23.886Z"
+ },
+ "harambe": {
+  "sources": {
+   "front.png": "[ds-front] sprite #462",
+   "back.png": "[ds-back] sprite #462",
+   "icon.png": "[ds-icon] sprite #462",
+   "follower.png": "[ds-follower] sprite #462",
+   "front2.png": "[ds-front2] sprite #664",
+   "back2.png": "[ds-back2] sprite #664"
+  },
+  "shiny_at": null
+ },
+ "harpie": {
+  "sources": {
+   "front.png": "[ds-front] sprite #255",
+   "back.png": "[ds-back] sprite #255",
+   "follower.png": "[ds-follower] sprite #255",
+   "front2.png": "[ds-front2] sprite #570",
+   "back2.png": "[ds-back2] sprite #570",
+   "icon.png": "[ds-icon] sprite #1205"
+  },
+  "shiny_at": null
+ },
+ "heatbat": {
+  "sources": {
+   "follower.png": "[ds-follower] sprite #476",
+   "back.png": "[ds-back] sprite #476",
+   "front.png": "[ds-front] sprite #476",
+   "front2.png": "[ds-front2] sprite #558",
+   "back2.png": "[ds-back2] sprite #563",
+   "icon.png": "[ds-icon] sprite #1202"
+  },
+  "shiny_at": "2026-11-23T17:00:06.130Z"
+ },
+ "helldes": {
+  "sources": {
+   "front.png": "[ds-front] sprite #1376",
+   "back.png": "[ds-back] sprite #1376",
+   "icon.png": "[ds-icon] sprite #1376",
+   "follower.png": "[ds-follower] sprite #1376",
+   "front2.png": "[ds-front2] sprite #1376",
+   "back2.png": "[ds-back2] sprite #1376"
+  },
+  "shiny_at": null
+ },
+ "hippore": {
+  "sources": {
+   "front.png": "[ds-front] sprite #131",
+   "back.png": "[ds-back] sprite #131",
+   "follower.png": "[ds-follower] sprite #131",
+   "front2.png": "[ds-front2] sprite #642",
+   "back2.png": "[ds-back2] sprite #642",
+   "icon.png": "[ds-icon] sprite #1242"
+  },
+  "shiny_at": null
+ },
+ "horaxander": {
+  "sources": {
+   "back.png": "[ds-back] sprite #409",
+   "follower.png": "[ds-follower] sprite #480",
+   "front.png": "[ds-front] sprite #539",
+   "front2.png": "[ds-front2] sprite #854",
+   "back2.png": "[ds-back2] sprite #1050",
+   "icon.png": "[ds-icon] sprite #1334"
+  },
+  "shiny_at": "2026-11-20T02:07:25.117Z"
+ },
+ "horaxigon": {
+  "sources": {
+   "front.png": "[ds-front] sprite #410",
+   "back.png": "[ds-back] sprite #410",
+   "follower.png": "[ds-follower] sprite #479",
+   "front2.png": "[ds-front2] sprite #853",
+   "back2.png": "[ds-back2] sprite #853",
+   "icon.png": "[ds-icon] sprite #1333"
+  },
+  "shiny_at": "2026-11-20T02:07:33.575Z"
+ },
+ "ibur": {
+  "sources": {
+   "back.png": "[ds-back] sprite #545",
+   "follower.png": "[ds-follower] sprite #545",
+   "front2.png": "[ds-front2] sprite #871",
+   "back2.png": "[ds-back2] sprite #871",
+   "front.png": "[ds-front] sprite #1122",
+   "icon.png": "[ds-icon] sprite #1340"
+  },
+  "shiny_at": null
+ },
+ "icy-freeze": {
+  "sources": {
+   "front.png": "[ds-front] sprite #152",
+   "back.png": "[ds-back] sprite #152",
+   "follower.png": "[ds-follower] sprite #152",
+   "front2.png": "[ds-front2] sprite #596",
+   "back2.png": "[ds-back2] sprite #596",
+   "icon.png": "[ds-icon] sprite #1219"
+  },
+  "shiny_at": "2026-11-14T17:10:20.149Z"
+ },
+ "iglomodo": {
+  "sources": {
+   "front.png": "[ds-front] sprite #494",
+   "back.png": "[ds-back] sprite #494",
+   "follower.png": "[ds-follower] sprite #494",
+   "front2.png": "[ds-front2] sprite #691",
+   "back2.png": "[ds-back2] sprite #691",
+   "icon.png": "[ds-icon] sprite #1263"
+  },
+  "shiny_at": "2026-11-18T16:48:49.020Z"
+ },
+ "iglomodo-mindre-utv": {
+  "sources": {
+   "back.png": "[ds-back] sprite #976",
+   "follower.png": "[ds-follower] sprite #976",
+   "front2.png": "[ds-front2] sprite #976",
+   "back2.png": "[ds-back2] sprite #976",
+   "icon.png": "[ds-icon] sprite #976",
+   "front.png": "[ds-front] sprite #1040"
+  },
+  "shiny_at": "2026-11-24T22:35:44.092Z"
+ },
+ "iron-wire": {
+  "sources": {
+   "back.png": "[ds-back] sprite #418",
+   "follower.png": "[ds-follower] sprite #418",
+   "front.png": "[ds-front] sprite #487",
+   "front2.png": "[ds-front2] sprite #814",
+   "back2.png": "[ds-back2] sprite #814",
+   "icon.png": "[ds-icon] sprite #1347"
+  },
+  "shiny_at": "2026-11-16T06:20:48.548Z"
+ },
+ "janenon": {
+  "sources": {
+   "front.png": "[ds-front] sprite #465",
+   "back.png": "[ds-back] sprite #465",
+   "follower.png": "[ds-follower] sprite #465",
+   "front2.png": "[ds-front2] sprite #683",
+   "back2.png": "[ds-back2] sprite #683",
+   "icon.png": "[ds-icon] sprite #1255"
+  },
+  "shiny_at": "2026-11-23T17:01:59.717Z"
+ },
+ "javeljar": {
+  "sources": {
+   "back.png": "[ds-back] sprite #1468",
+   "icon.png": "[ds-icon] sprite #1468",
+   "follower.png": "[ds-follower] sprite #1468",
+   "front.png": "[ds-front] sprite #1495",
+   "front2.png": "[ds-front2] sprite #1495",
+   "back2.png": "[ds-back2] sprite #1495"
+  },
+  "shiny_at": null
+ },
+ "jawbreaker": {
+  "sources": {
+   "back.png": "[ds-back] sprite #351",
+   "follower.png": "[ds-follower] sprite #351",
+   "front.png": "[ds-front] sprite #351",
+   "front2.png": "[ds-front2] sprite #748",
+   "back2.png": "[ds-back2] sprite #748",
+   "icon.png": "[ds-icon] sprite #1302"
+  },
+  "shiny_at": "2026-11-17T00:35:41.233Z"
+ },
+ "jawie": {
+  "sources": {
+   "back.png": "[ds-back] sprite #352",
+   "follower.png": "[ds-follower] sprite #352",
+   "front.png": "[ds-front] sprite #362",
+   "front2.png": "[ds-front2] sprite #746",
+   "back2.png": "[ds-back2] sprite #746",
+   "icon.png": "[ds-icon] sprite #1301"
+  },
+  "shiny_at": "2026-11-17T02:17:43.563Z"
+ },
+ "julius": {
+  "sources": {
+   "back.png": "[ds-back] sprite #166",
+   "follower.png": "[ds-follower] sprite #166",
+   "front.png": "[ds-front] sprite #167",
+   "front2.png": "[ds-front2] sprite #659",
+   "back2.png": "[ds-back2] sprite #659",
+   "icon.png": "[ds-icon] sprite #1252"
+  },
+  "shiny_at": "2026-11-17T20:18:03.006Z"
+ },
+ "kvartide": {
+  "sources": {
+   "back.png": "[ds-back] sprite #1382",
+   "icon.png": "[ds-icon] sprite #1382",
+   "follower.png": "[ds-follower] sprite #1382",
+   "front2.png": "[ds-front2] sprite #1382",
+   "back2.png": "[ds-back2] sprite #1382",
+   "front.png": "[ds-front] sprite #1511"
+  },
+  "shiny_at": "2026-12-10T21:06:29.564Z"
+ },
+ "lapper": {
+  "sources": {
+   "back.png": "[ds-back] sprite #326",
+   "follower.png": "[ds-follower] sprite #326",
+   "front.png": "[ds-front] sprite #326",
+   "back2.png": "[ds-back2] sprite #594",
+   "front2.png": "[ds-front2] sprite #948",
+   "icon.png": "[ds-icon] sprite #1217"
+  },
+  "shiny_at": "2026-11-29T23:45:51.646Z"
+ },
+ "leadling": {
+  "sources": {
+   "front.png": "[ds-front] sprite #71",
+   "back.png": "[ds-back] sprite #114",
+   "follower.png": "[ds-follower] sprite #114",
+   "front2.png": "[ds-front2] sprite #681",
+   "back2.png": "[ds-back2] sprite #681",
+   "icon.png": "[ds-icon] sprite #1260"
+  },
+  "shiny_at": "2026-11-20T16:37:56.605Z"
+ },
+ "leadling-utvikling": {
+  "sources": {
+   "back.png": "[ds-back] sprite #486",
+   "follower.png": "[ds-follower] sprite #486",
+   "front.png": "[ds-front] sprite #537",
+   "front2.png": "[ds-front2] sprite #673",
+   "back2.png": "[ds-back2] sprite #673",
+   "icon.png": "[ds-icon] sprite #1261"
+  },
+  "shiny_at": "2026-11-20T16:38:07.559Z"
+ },
+ "leafaxer": {
+  "sources": {
+   "follower.png": "[ds-follower] sprite #519",
+   "front2.png": "[ds-front2] sprite #557",
+   "back2.png": "[ds-back2] sprite #585",
+   "icon.png": "[ds-icon] sprite #1197",
+   "front.png": "[ds-front] sprite #1424",
+   "back.png": "[ds-back] sprite #1424"
+  },
+  "shiny_at": "2026-11-21T03:12:51.512Z"
+ },
+ "leafaxer-form-mega-leafaxer": {
+  "sources": null,
+  "shiny_at": null
+ },
+ "leafing": {
+  "sources": {
+   "follower.png": "[ds-follower] sprite #542",
+   "front.png": "[ds-front] sprite #542",
+   "back.png": "[ds-back] sprite #542",
+   "front2.png": "[ds-front2] sprite #555",
+   "back2.png": "[ds-back2] sprite #571",
+   "icon.png": "[ds-icon] sprite #1196"
+  },
+  "shiny_at": "2026-11-20T05:05:09.813Z"
+ },
+ "leafsteel": {
+  "sources": {
+   "front.png": "[ds-front] sprite #115",
+   "back.png": "[ds-back] sprite #115",
+   "follower.png": "[ds-follower] sprite #115",
+   "icon.png": "[ds-icon] sprite #541",
+   "front2.png": "[ds-front2] sprite #556",
+   "back2.png": "[ds-back2] sprite #578"
+  },
+  "shiny_at": "2026-11-14T22:54:18.050Z"
+ },
+ "ledrake": {
+  "sources": {
+   "front.png": "[ds-front] sprite #933",
+   "back.png": "[ds-back] sprite #933",
+   "icon.png": "[ds-icon] sprite #933",
+   "front2.png": "[ds-front2] sprite #933",
+   "follower.png": "[ds-follower] sprite #933",
+   "back2.png": "[ds-back2] sprite #933"
+  },
+  "shiny_at": "2026-11-24T07:25:32.971Z"
+ },
+ "leo": {
+  "sources": {
+   "front.png": "[ds-front] sprite #1121",
+   "follower.png": "[ds-follower] sprite #1121",
+   "front2.png": "[ds-front2] sprite #1121",
+   "back.png": "[ds-back] sprite #1151",
+   "back2.png": "[ds-back2] sprite #1151",
+   "icon.png": "[ds-icon] sprite #1344"
+  },
+  "shiny_at": "2026-12-15T21:12:15.697Z"
+ },
+ "leorime": {
+  "sources": {
+   "front.png": "[ds-front] sprite #1124",
+   "back.png": "[ds-back] sprite #1124",
+   "front2.png": "[ds-front2] sprite #1124",
+   "back2.png": "[ds-back2] sprite #1124",
+   "follower.png": "[ds-follower] sprite #1136",
+   "icon.png": "[ds-icon] sprite #1150"
+  },
+  "shiny_at": "2026-12-15T21:13:35.630Z"
+ },
+ "leothrax": {
+  "sources": {
+   "back.png": "[ds-back] sprite #1117",
+   "follower.png": "[ds-follower] sprite #1125",
+   "front2.png": "[ds-front2] sprite #1125",
+   "back2.png": "[ds-back2] sprite #1131",
+   "icon.png": "[ds-icon] sprite #1345",
+   "front.png": "[ds-front] sprite #1451"
+  },
+  "shiny_at": "2026-12-15T21:15:03.709Z"
+ },
+ "limulk": {
+  "sources": {
+   "front.png": "[ds-front] sprite #101",
+   "back.png": "[ds-back] sprite #101",
+   "follower.png": "[ds-follower] sprite #116",
+   "back2.png": "[ds-back2] sprite #728",
+   "front2.png": "[ds-front2] sprite #728",
+   "icon.png": "[ds-icon] sprite #1287"
+  },
+  "shiny_at": "2026-11-18T12:49:05.803Z"
+ },
+ "maagamad": {
+  "sources": {
+   "back.png": "[ds-back] sprite #245",
+   "follower.png": "[ds-follower] sprite #245",
+   "front.png": "[ds-front] sprite #248",
+   "front2.png": "[ds-front2] sprite #906",
+   "back2.png": "[ds-back2] sprite #906",
+   "icon.png": "[ds-icon] sprite #1359"
+  },
+  "shiny_at": "2026-11-24T15:04:27.493Z"
+ },
+ "malenio": {
+  "sources": {
+   "front.png": "[ds-front] sprite #1072",
+   "back.png": "[ds-back] sprite #1072",
+   "front2.png": "[ds-front2] sprite #1072",
+   "icon.png": "[ds-icon] sprite #1081",
+   "follower.png": "[ds-follower] sprite #1081",
+   "back2.png": "[ds-back2] sprite #1081"
+  },
+  "shiny_at": "2026-11-26T00:34:18.008Z"
+ },
+ "malenio-form-mega": {
+  "sources": null,
+  "shiny_at": "2026-11-26T02:43:16.932Z"
+ },
+ "mcskiirtle": {
+  "sources": {
+   "front.png": "[ds-front] sprite #491",
+   "follower.png": "[ds-follower] sprite #491",
+   "front2.png": "[ds-front2] sprite #706",
+   "back.png": "[ds-back] sprite #1159",
+   "back2.png": "[ds-back2] sprite #1159",
+   "icon.png": "[ds-icon] sprite #1278"
+  },
+  "shiny_at": "2026-11-21T03:26:20.337Z"
+ },
+ "meowthwo": {
+  "sources": {
+   "follower.png": "[ds-follower] sprite #323",
+   "front.png": "[ds-front] sprite #323",
+   "back.png": "[ds-back] sprite #323",
+   "front2.png": "[ds-front2] sprite #917",
+   "back2.png": "[ds-back2] sprite #917",
+   "icon.png": "[ds-icon] sprite #1365"
+  },
+  "shiny_at": "2026-11-21T03:20:48.957Z"
+ },
+ "mooceon": {
+  "sources": {
+   "follower.png": "[ds-follower] sprite #117",
+   "back.png": "[ds-back] sprite #247",
+   "front2.png": "[ds-front2] sprite #635",
+   "back2.png": "[ds-back2] sprite #635",
+   "front.png": "[ds-front] sprite #1028",
+   "icon.png": "[ds-icon] sprite #1216"
+  },
+  "shiny_at": "2026-11-18T12:50:08.453Z"
+ },
+ "moosus": {
+  "sources": {
+   "back.png": "[ds-back] sprite #155",
+   "front.png": "[ds-front] sprite #485",
+   "follower.png": "[ds-follower] sprite #485",
+   "back2.png": "[ds-back2] sprite #900",
+   "front2.png": "[ds-front2] sprite #900",
+   "icon.png": "[ds-icon] sprite #1357"
+  },
+  "shiny_at": "2026-11-21T03:22:13.129Z"
+ },
+ "mortbulk": {
+  "sources": {
+   "front.png": "[ds-front] sprite #383",
+   "back.png": "[ds-back] sprite #383",
+   "follower.png": "[ds-follower] sprite #383",
+   "front2.png": "[ds-front2] sprite #722",
+   "back2.png": "[ds-back2] sprite #722",
+   "icon.png": "[ds-icon] sprite #1288"
+  },
+  "shiny_at": "2026-12-13T04:27:11.639Z"
+ },
+ "mossodon": {
+  "sources": {
+   "icon.png": "[ds-icon] sprite #1440",
+   "back.png": "[ds-back] sprite #1443",
+   "follower.png": "[ds-follower] sprite #1463",
+   "front.png": "[ds-front] sprite #1464",
+   "front2.png": "[ds-front2] sprite #1464",
+   "back2.png": "[ds-back2] sprite #1464"
+  },
+  "shiny_at": "2026-12-14T22:16:12.184Z"
+ },
+ "motinky": {
+  "sources": {
+   "front.png": "[ds-front] sprite #77",
+   "follower.png": "[ds-follower] sprite #77",
+   "back.png": "[ds-back] sprite #118",
+   "front2.png": "[ds-front2] sprite #650",
+   "back2.png": "[ds-back2] sprite #650",
+   "icon.png": "[ds-icon] sprite #1232"
+  },
+  "shiny_at": null
+ },
+ "nebur": {
+  "sources": {
+   "back.png": "[ds-back] sprite #547",
+   "follower.png": "[ds-follower] sprite #547",
+   "front.png": "[ds-front] sprite #551",
+   "back2.png": "[ds-back2] sprite #873",
+   "front2.png": "[ds-front2] sprite #873",
+   "icon.png": "[ds-icon] sprite #1342"
+  },
+  "shiny_at": null
+ },
+ "nebur-form-unfused": {
+  "sources": null,
+  "shiny_at": null
+ },
+ "nuclobyl": {
+  "sources": {
+   "front.png": "[ds-front] sprite #224",
+   "follower.png": "[ds-follower] sprite #224",
+   "front2.png": "[ds-front2] sprite #658",
+   "back.png": "[ds-back] sprite #1152",
+   "back2.png": "[ds-back2] sprite #1152",
+   "icon.png": "[ds-icon] sprite #1250"
+  },
+  "shiny_at": "2026-11-17T20:19:06.991Z"
+ },
+ "nucloid": {
+  "sources": {
+   "front.png": "[ds-front] sprite #186",
+   "back.png": "[ds-back] sprite #186",
+   "follower.png": "[ds-follower] sprite #186",
+   "front2.png": "[ds-front2] sprite #660",
+   "back2.png": "[ds-back2] sprite #660",
+   "icon.png": "[ds-icon] sprite #1249"
+  },
+  "shiny_at": "2026-11-17T20:18:53.005Z"
+ },
+ "nukfae": {
+  "sources": {
+   "front.png": "[ds-front] sprite #449",
+   "icon.png": "[ds-icon] sprite #449",
+   "follower.png": "[ds-follower] sprite #449",
+   "back.png": "[ds-back] sprite #449",
+   "front2.png": "[ds-front2] sprite #667",
+   "back2.png": "[ds-back2] sprite #667"
+  },
+  "shiny_at": "2026-11-20T16:36:02.401Z"
+ },
+ "obsidog": {
+  "sources": {
+   "back.png": "[ds-back] sprite #147",
+   "follower.png": "[ds-follower] sprite #147",
+   "front.png": "[ds-front] sprite #170",
+   "front2.png": "[ds-front2] sprite #726",
+   "back2.png": "[ds-back2] sprite #726",
+   "icon.png": "[ds-icon] sprite #1285"
+  },
+  "shiny_at": "2026-11-20T16:49:22.753Z"
+ },
+ "obsidog-utvikling": {
+  "sources": {
+   "back.png": "[ds-back] sprite #1381",
+   "icon.png": "[ds-icon] sprite #1381",
+   "follower.png": "[ds-follower] sprite #1381",
+   "front.png": "[ds-front] sprite #1512",
+   "front2.png": "[ds-front2] sprite #1565",
+   "back2.png": "[ds-back2] sprite #1565"
+  },
+  "shiny_at": null
+ },
+ "octopearl": {
+  "sources": {
+   "follower.png": "[ds-follower] sprite #138",
+   "front.png": "[ds-front] sprite #543",
+   "back.png": "[ds-back] sprite #543",
+   "front2.png": "[ds-front2] sprite #669",
+   "back2.png": "[ds-back2] sprite #669",
+   "icon.png": "[ds-icon] sprite #1257"
+  },
+  "shiny_at": "2026-11-23T17:05:18.799Z"
+ },
+ "oraclaw": {
+  "sources": {
+   "front.png": "[ds-front] sprite #492",
+   "follower.png": "[ds-follower] sprite #492",
+   "front2.png": "[ds-front2] sprite #735",
+   "icon.png": "[ds-icon] sprite #1292",
+   "back.png": "[ds-back] sprite #1571",
+   "back2.png": "[ds-back2] sprite #1571"
+  },
+  "shiny_at": "2026-11-16T21:23:39.088Z"
+ },
+ "oraclet": {
+  "sources": {
+   "follower.png": "[ds-follower] sprite #172",
+   "front.png": "[ds-front] sprite #270",
+   "back.png": "[ds-back] sprite #270",
+   "back2.png": "[ds-back2] sprite #740",
+   "front2.png": "[ds-front2] sprite #740",
+   "icon.png": "[ds-icon] sprite #1291"
+  },
+  "shiny_at": "2026-11-16T21:24:12.409Z"
+ },
+ "panzerien": {
+  "sources": {
+   "front.png": "[ds-front] sprite #276",
+   "back.png": "[ds-back] sprite #276",
+   "follower.png": "[ds-follower] sprite #276",
+   "front2.png": "[ds-front2] sprite #716",
+   "back2.png": "[ds-back2] sprite #716",
+   "icon.png": "[ds-icon] sprite #1248"
+  },
+  "shiny_at": "2026-11-23T17:01:11.440Z"
+ },
+ "paradoxia": {
+  "sources": {
+   "front.png": "[ds-front] sprite #1409",
+   "icon.png": "[ds-icon] sprite #1436",
+   "front2.png": "[ds-front2] sprite #1436",
+   "follower.png": "[ds-follower] sprite #1453",
+   "back2.png": "[ds-back2] sprite #1467",
+   "back.png": "[ds-back] sprite #1467"
+  },
+  "shiny_at": "2026-12-14T11:16:00.230Z"
+ },
+ "parahaunt": {
+  "sources": {
+   "front.png": "[ds-front] sprite #215",
+   "back.png": "[ds-back] sprite #215",
+   "follower.png": "[ds-follower] sprite #215",
+   "front2.png": "[ds-front2] sprite #739",
+   "back2.png": "[ds-back2] sprite #739",
+   "icon.png": "[ds-icon] sprite #1267"
+  },
+  "shiny_at": null
+ },
+ "pegalaxy": {
+  "sources": {
+   "front.png": "[ds-front] sprite #961",
+   "back.png": "[ds-back] sprite #961",
+   "icon.png": "[ds-icon] sprite #961",
+   "follower.png": "[ds-follower] sprite #961",
+   "front2.png": "[ds-front2] sprite #961",
+   "back2.png": "[ds-back2] sprite #961"
+  },
+  "shiny_at": "2026-11-30T09:17:08.832Z"
+ },
+ "phantomb": {
+  "sources": {
+   "back.png": "[ds-back] sprite #177",
+   "follower.png": "[ds-follower] sprite #177",
+   "front.png": "[ds-front] sprite #266",
+   "front2.png": "[ds-front2] sprite #755",
+   "back2.png": "[ds-back2] sprite #755",
+   "icon.png": "[ds-icon] sprite #1289"
+  },
+  "shiny_at": "2026-11-17T00:39:09.364Z"
+ },
+ "phantomb-form-unmasked": {
+  "sources": null,
+  "shiny_at": null
+ },
+ "pipwi": {
+  "sources": {
+   "front.png": "[ds-front] sprite #148",
+   "back.png": "[ds-back] sprite #148",
+   "follower.png": "[ds-follower] sprite #148",
+   "front2.png": "[ds-front2] sprite #766",
+   "back2.png": "[ds-back2] sprite #766",
+   "icon.png": "[ds-icon] sprite #1211"
+  },
+  "shiny_at": "2026-11-14T17:36:08.938Z"
+ },
+ "pipwi-utv": {
+  "sources": {
+   "front.png": "[ds-front] sprite #328",
+   "back.png": "[ds-back] sprite #328",
+   "follower.png": "[ds-follower] sprite #328",
+   "front2.png": "[ds-front2] sprite #763",
+   "back2.png": "[ds-back2] sprite #763",
+   "icon.png": "[ds-icon] sprite #1212"
+  },
+  "shiny_at": "2026-11-20T16:45:07.477Z"
+ },
+ "plumbuzzz": {
+  "sources": {
+   "front.png": "[ds-front] sprite #964",
+   "back.png": "[ds-back] sprite #964",
+   "icon.png": "[ds-icon] sprite #964",
+   "follower.png": "[ds-follower] sprite #964",
+   "front2.png": "[ds-front2] sprite #964",
+   "back2.png": "[ds-back2] sprite #964"
+  },
+  "shiny_at": null
+ },
+ "primal-gem": {
+  "sources": {
+   "front.png": "[ds-front] sprite #1386",
+   "back.png": "[ds-back] sprite #1386",
+   "icon.png": "[ds-icon] sprite #1386",
+   "follower.png": "[ds-follower] sprite #1386",
+   "front2.png": "[ds-front2] sprite #1386",
+   "back2.png": "[ds-back2] sprite #1386"
+  },
+  "shiny_at": "2026-12-09T14:19:31.110Z"
+ },
+ "pyrax": {
+  "sources": {
+   "front.png": "[ds-front] sprite #1483",
+   "back.png": "[ds-back] sprite #1483",
+   "icon.png": "[ds-icon] sprite #1483",
+   "follower.png": "[ds-follower] sprite #1483",
+   "front2.png": "[ds-front2] sprite #1483",
+   "back2.png": "[ds-back2] sprite #1483"
+  },
+  "shiny_at": null
+ },
+ "quiboasis": {
+  "sources": {
+   "front.png": "[ds-front] sprite #1497",
+   "back.png": "[ds-back] sprite #1497",
+   "icon.png": "[ds-icon] sprite #1497",
+   "follower.png": "[ds-follower] sprite #1497",
+   "front2.png": "[ds-front2] sprite #1497",
+   "back2.png": "[ds-back2] sprite #1497"
+  },
+  "shiny_at": "2026-12-20T13:59:50.757Z"
+ },
+ "quimsy": {
+  "sources": {
+   "front.png": "[ds-front] sprite #183",
+   "back.png": "[ds-back] sprite #183",
+   "follower.png": "[ds-follower] sprite #183",
+   "front2.png": "[ds-front2] sprite #772",
+   "back2.png": "[ds-back2] sprite #772",
+   "icon.png": "[ds-icon] sprite #1275"
+  },
+  "shiny_at": "2026-11-17T02:02:32.819Z"
+ },
+ "racedent": {
+  "sources": {
+   "front.png": "[ds-front] sprite #962",
+   "back.png": "[ds-back] sprite #962",
+   "icon.png": "[ds-icon] sprite #962",
+   "follower.png": "[ds-follower] sprite #962",
+   "front2.png": "[ds-front2] sprite #962",
+   "back2.png": "[ds-back2] sprite #962"
+  },
+  "shiny_at": null
+ },
+ "ratpid": {
+  "sources": {
+   "front.png": "[ds-front] sprite #963",
+   "back.png": "[ds-back] sprite #963",
+   "follower.png": "[ds-follower] sprite #963",
+   "front2.png": "[ds-front2] sprite #963",
+   "back2.png": "[ds-back2] sprite #963",
+   "icon.png": "[ds-icon] sprite #1339"
+  },
+  "shiny_at": null
+ },
+ "razershell": {
+  "sources": {
+   "back.png": "[ds-back] sprite #1402",
+   "icon.png": "[ds-icon] sprite #1402",
+   "back2.png": "[ds-back2] sprite #1402",
+   "front2.png": "[ds-front2] sprite #1403",
+   "front.png": "[ds-front] sprite #1406",
+   "follower.png": "[ds-follower] sprite #1461"
+  },
+  "shiny_at": "2026-12-13T02:05:00.557Z"
+ },
+ "razox": {
+  "sources": {
+   "front.png": "[ds-front] sprite #134",
+   "back.png": "[ds-back] sprite #134",
+   "follower.png": "[ds-follower] sprite #134",
+   "front2.png": "[ds-front2] sprite #785",
+   "back2.png": "[ds-back2] sprite #785",
+   "icon.png": "[ds-icon] sprite #1244"
+  },
+  "shiny_at": "2026-11-17T20:41:22.821Z"
+ },
+ "rhamp": {
+  "sources": {
+   "back.png": "[ds-back] sprite #548",
+   "follower.png": "[ds-follower] sprite #548",
+   "back2.png": "[ds-back2] sprite #857",
+   "icon.png": "[ds-icon] sprite #1343",
+   "front.png": "[ds-front] sprite #1383",
+   "front2.png": "[ds-front2] sprite #1383"
+  },
+  "shiny_at": "2026-12-21T11:56:39.434Z"
+ },
+ "riftbloom": {
+  "sources": {
+   "back.png": "[ds-back] sprite #220",
+   "follower.png": "[ds-follower] sprite #220",
+   "front.png": "[ds-front] sprite #244",
+   "back2.png": "[ds-back2] sprite #812",
+   "front2.png": "[ds-front2] sprite #1173",
+   "icon.png": "[ds-icon] sprite #1313"
+  },
+  "shiny_at": "2026-11-18T03:20:36.344Z"
+ },
+ "riftlees": {
+  "sources": {
+   "front.png": "[ds-front] sprite #401",
+   "follower.png": "[ds-follower] sprite #401",
+   "back.png": "[ds-back] sprite #439",
+   "front2.png": "[ds-front2] sprite #819",
+   "back2.png": "[ds-back2] sprite #819",
+   "icon.png": "[ds-icon] sprite #1314"
+  },
+  "shiny_at": "2026-11-18T03:15:10.307Z"
+ },
+ "rockedeer": {
+  "sources": {
+   "follower.png": "[ds-follower] sprite #484",
+   "back.png": "[ds-back] sprite #484",
+   "front.png": "[ds-front] sprite #517",
+   "front2.png": "[ds-front2] sprite #894",
+   "back2.png": "[ds-back2] sprite #894",
+   "icon.png": "[ds-icon] sprite #1358"
+  },
+  "shiny_at": null
+ },
+ "roku": {
+  "sources": {
+   "back.png": "[ds-back] sprite #498",
+   "follower.png": "[ds-follower] sprite #498",
+   "front.png": "[ds-front] sprite #560",
+   "front2.png": "[ds-front2] sprite #799",
+   "back2.png": "[ds-back2] sprite #799",
+   "icon.png": "[ds-icon] sprite #1276"
+  },
+  "shiny_at": null
+ },
+ "roostasaur": {
+  "sources": {
+   "front.png": "[ds-front] sprite #463",
+   "back.png": "[ds-back] sprite #463",
+   "follower.png": "[ds-follower] sprite #463",
+   "front2.png": "[ds-front2] sprite #796",
+   "back2.png": "[ds-back2] sprite #796",
+   "icon.png": "[ds-icon] sprite #1259"
+  },
+  "shiny_at": null
+ },
+ "rosie": {
+  "sources": {
+   "front.png": "[ds-front] sprite #371",
+   "back.png": "[ds-back] sprite #371",
+   "follower.png": "[ds-follower] sprite #371",
+   "front2.png": "[ds-front2] sprite #816",
+   "back2.png": "[ds-back2] sprite #816",
+   "icon.png": "[ds-icon] sprite #1320"
+  },
+  "shiny_at": "2026-11-17T20:13:35.608Z"
+ },
+ "rosievoir": {
+  "sources": {
+   "front.png": "[ds-front] sprite #370",
+   "back.png": "[ds-back] sprite #370",
+   "follower.png": "[ds-follower] sprite #384",
+   "front2.png": "[ds-front2] sprite #817",
+   "back2.png": "[ds-back2] sprite #817",
+   "icon.png": "[ds-icon] sprite #1321"
+  },
+  "shiny_at": "2026-11-17T20:14:02.107Z"
+ },
+ "rot-fairy": {
+  "sources": null,
+  "shiny_at": null
+ },
+ "rot-fight": {
+  "sources": null,
+  "shiny_at": null
+ },
+ "rot-normal": {
+  "sources": null,
+  "shiny_at": null
+ },
+ "s-rotom": {
+  "sources": {
+   "front.png": "[ds-front] sprite #1153",
+   "back.png": "[ds-back] sprite #1153",
+   "icon.png": "[ds-icon] sprite #1153",
+   "follower.png": "[ds-follower] sprite #1153",
+   "front2.png": "[ds-front2] sprite #1153",
+   "back2.png": "[ds-back2] sprite #1153"
+  },
+  "shiny_at": null
+ },
+ "sabertann": {
+  "sources": {
+   "front.png": "[ds-front] sprite #126",
+   "back.png": "[ds-back] sprite #126",
+   "follower.png": "[ds-follower] sprite #126",
+   "back2.png": "[ds-back2] sprite #907",
+   "front2.png": "[ds-front2] sprite #929",
+   "icon.png": "[ds-icon] sprite #1362"
+  },
+  "shiny_at": "2026-11-24T15:02:20.051Z"
+ },
+ "sandrema": {
+  "sources": {
+   "front.png": "[ds-front] sprite #451",
+   "follower.png": "[ds-follower] sprite #451",
+   "front2.png": "[ds-front2] sprite #916",
+   "icon.png": "[ds-icon] sprite #1364",
+   "back.png": "[ds-back] sprite #1573",
+   "back2.png": "[ds-back2] sprite #1573"
+  },
+  "shiny_at": "2026-12-21T14:58:03.463Z"
+ },
+ "santrock": {
+  "sources": {
+   "back.png": "[ds-back] sprite #258",
+   "follower.png": "[ds-follower] sprite #258",
+   "front.png": "[ds-front] sprite #334",
+   "back2.png": "[ds-back2] sprite #881",
+   "front2.png": "[ds-front2] sprite #881",
+   "icon.png": "[ds-icon] sprite #1351"
+  },
+  "shiny_at": null
+ },
+ "saucerl": {
+  "sources": {
+   "front.png": "[ds-front] sprite #135",
+   "back.png": "[ds-back] sprite #135",
+   "icon.png": "[ds-icon] sprite #135",
+   "follower.png": "[ds-follower] sprite #135",
+   "front2.png": "[ds-front2] sprite #793",
+   "back2.png": "[ds-back2] sprite #793"
+  },
+  "shiny_at": "2026-11-23T17:05:37.892Z"
+ },
+ "seraphinnen": {
+  "sources": {
+   "follower.png": "[ds-follower] sprite #415",
+   "front.png": "[ds-front] sprite #415",
+   "back.png": "[ds-back] sprite #415",
+   "front2.png": "[ds-front2] sprite #811",
+   "back2.png": "[ds-back2] sprite #811",
+   "icon.png": "[ds-icon] sprite #1312"
+  },
+  "shiny_at": "2026-11-18T12:54:29.586Z"
+ },
+ "shadeem": {
+  "sources": {
+   "back.png": "[ds-back] sprite #195",
+   "follower.png": "[ds-follower] sprite #195",
+   "front.png": "[ds-front] sprite #242",
+   "back2.png": "[ds-back2] sprite #807",
+   "front2.png": "[ds-front2] sprite #1168",
+   "icon.png": "[ds-icon] sprite #1297"
+  },
+  "shiny_at": "2026-11-16T22:41:08.592Z"
+ },
+ "shadrove": {
+  "sources": {
+   "front.png": "[ds-front] sprite #256",
+   "back.png": "[ds-back] sprite #256",
+   "follower.png": "[ds-follower] sprite #256",
+   "front2.png": "[ds-front2] sprite #808",
+   "back2.png": "[ds-back2] sprite #1169",
+   "icon.png": "[ds-icon] sprite #1298"
+  },
+  "shiny_at": "2026-11-17T02:04:33.074Z"
+ },
+ "sigmanian-sudowoodo": {
+  "sources": {
+   "front.png": "[ds-front] sprite #55",
+   "back.png": "[ds-back] sprite #121",
+   "follower.png": "[ds-follower] sprite #121",
+   "front2.png": "[ds-front2] sprite #791",
+   "back2.png": "[ds-back2] sprite #791",
+   "icon.png": "[ds-icon] sprite #1218"
+  },
+  "shiny_at": null
+ },
+ "sigmauler": {
+  "sources": {
+   "front.png": "[ds-front] sprite #469",
+   "back.png": "[ds-back] sprite #469",
+   "front2.png": "[ds-front2] sprite #792",
+   "back2.png": "[ds-back2] sprite #792",
+   "icon.png": "[ds-icon] sprite #1230"
+  },
+  "shiny_at": "2026-12-06T09:23:05.114Z"
+ },
+ "sjef": {
+  "sources": {
+   "front.png": "[ds-front] sprite #225",
+   "back.png": "[ds-back] sprite #225",
+   "follower.png": "[ds-follower] sprite #225",
+   "front2.png": "[ds-front2] sprite #806",
+   "back2.png": "[ds-back2] sprite #806",
+   "icon.png": "[ds-icon] sprite #1290"
+  },
+  "shiny_at": "2026-11-17T00:32:32.115Z"
+ },
+ "sjef-form-unmasked": {
+  "sources": null,
+  "shiny_at": null
+ },
+ "skiirtle": {
+  "sources": {
+   "front.png": "[ds-front] sprite #140",
+   "back.png": "[ds-back] sprite #140",
+   "follower.png": "[ds-follower] sprite #140",
+   "front2.png": "[ds-front2] sprite #802",
+   "back2.png": "[ds-back2] sprite #802",
+   "icon.png": "[ds-icon] sprite #1277"
+  },
+  "shiny_at": "2026-11-21T03:27:11.412Z"
+ },
+ "slamquake": {
+  "sources": {
+   "front.png": "[ds-front] sprite #325",
+   "back.png": "[ds-back] sprite #325",
+   "follower.png": "[ds-follower] sprite #325",
+   "front2.png": "[ds-front2] sprite #805",
+   "back2.png": "[ds-back2] sprite #805",
+   "icon.png": "[ds-icon] sprite #1286"
+  },
+  "shiny_at": "2026-11-17T00:34:19.373Z"
+ },
+ "slothbaby": {
+  "sources": {
+   "front.png": "[ds-front] sprite #154",
+   "back.png": "[ds-back] sprite #154",
+   "follower.png": "[ds-follower] sprite #154",
+   "front2.png": "[ds-front2] sprite #800",
+   "back2.png": "[ds-back2] sprite #800",
+   "icon.png": "[ds-icon] sprite #1282"
+  },
+  "shiny_at": "2026-11-14T17:15:09.046Z"
+ },
+ "slothbaby-utviklet": {
+  "sources": {
+   "back.png": "[ds-back] sprite #285",
+   "follower.png": "[ds-follower] sprite #285",
+   "front.png": "[ds-front] sprite #488",
+   "back2.png": "[ds-back2] sprite #804",
+   "front2.png": "[ds-front2] sprite #991",
+   "icon.png": "[ds-icon] sprite #1283"
+  },
+  "shiny_at": "2026-11-14T21:20:12.723Z"
+ },
+ "smeatherace": {
+  "sources": {
+   "front.png": "[ds-front] sprite #447",
+   "follower.png": "[ds-follower] sprite #447",
+   "front2.png": "[ds-front2] sprite #572",
+   "icon.png": "[ds-icon] sprite #1206",
+   "back.png": "[ds-back] sprite #1574",
+   "back2.png": "[ds-back2] sprite #1574"
+  },
+  "shiny_at": null
+ },
+ "snownin": {
+  "sources": {
+   "front.png": "[ds-front] sprite #103",
+   "follower.png": "[ds-follower] sprite #103",
+   "back.png": "[ds-back] sprite #122",
+   "front2.png": "[ds-front2] sprite #797",
+   "back2.png": "[ds-back2] sprite #797",
+   "icon.png": "[ds-icon] sprite #1269"
+  },
+  "shiny_at": "2026-12-23T07:20:00.000Z"
+ },
+ "solidedge": {
+  "sources": {
+   "front.png": "[ds-front] sprite #309",
+   "back.png": "[ds-back] sprite #309",
+   "follower.png": "[ds-follower] sprite #345",
+   "front2.png": "[ds-front2] sprite #815",
+   "back2.png": "[ds-back2] sprite #815",
+   "icon.png": "[ds-icon] sprite #1319"
+  },
+  "shiny_at": "2026-11-17T00:33:21.895Z"
+ },
+ "staraxe": {
+  "sources": {
+   "back.png": "[ds-back] sprite #1482",
+   "icon.png": "[ds-icon] sprite #1482",
+   "follower.png": "[ds-follower] sprite #1482",
+   "front2.png": "[ds-front2] sprite #1482",
+   "back2.png": "[ds-back2] sprite #1482",
+   "front.png": "[ds-front] sprite #1533"
+  },
+  "shiny_at": null
+ },
+ "steinar": {
+  "sources": {
+   "back.png": "[ds-back] sprite #526",
+   "follower.png": "[ds-follower] sprite #526",
+   "front.png": "[ds-front] sprite #534",
+   "front2.png": "[ds-front2] sprite #877",
+   "back2.png": "[ds-back2] sprite #877",
+   "icon.png": "[ds-icon] sprite #1337"
+  },
+  "shiny_at": null
+ },
+ "steinarur": {
+  "sources": {
+   "front.png": "[ds-front] sprite #1367",
+   "back.png": "[ds-back] sprite #1367",
+   "icon.png": "[ds-icon] sprite #1367",
+   "follower.png": "[ds-follower] sprite #1367",
+   "front2.png": "[ds-front2] sprite #1367",
+   "back2.png": "[ds-back2] sprite #1367"
+  },
+  "shiny_at": null
+ },
+ "stonma": {
+  "sources": {
+   "front.png": "[ds-front] sprite #69",
+   "back.png": "[ds-back] sprite #123",
+   "follower.png": "[ds-follower] sprite #123",
+   "back2.png": "[ds-back2] sprite #801",
+   "front2.png": "[ds-front2] sprite #954",
+   "icon.png": "[ds-icon] sprite #1229"
+  },
+  "shiny_at": "2026-11-14T17:37:33.712Z"
+ },
+ "strawboo": {
+  "sources": {
+   "front.png": "[ds-front] sprite #182",
+   "back.png": "[ds-back] sprite #182",
+   "follower.png": "[ds-follower] sprite #182",
+   "front2.png": "[ds-front2] sprite #813",
+   "back2.png": "[ds-back2] sprite #813",
+   "icon.png": "[ds-icon] sprite #1316"
+  },
+  "shiny_at": "2026-11-15T03:47:24.548Z"
+ },
+ "subwaysurfer": {
+  "sources": {
+   "follower.png": "[ds-follower] sprite #355",
+   "front.png": "[ds-front] sprite #355",
+   "front2.png": "[ds-front2] sprite #809",
+   "icon.png": "[ds-icon] sprite #1306",
+   "back.png": "[ds-back] sprite #1569",
+   "back2.png": "[ds-back2] sprite #1569"
+  },
+  "shiny_at": "2026-11-17T02:16:17.887Z"
+ },
+ "subwocada": {
+  "sources": {
+   "front.png": "[ds-front] sprite #1520",
+   "front2.png": "[ds-front2] sprite #1521",
+   "back.png": "[ds-back] sprite #1522",
+   "follower.png": "[ds-follower] sprite #1522",
+   "back2.png": "[ds-back2] sprite #1526",
+   "icon.png": "[ds-icon] sprite #1526"
+  },
+  "shiny_at": "2026-12-21T03:27:10.139Z"
+ },
+ "sukunomon": {
+  "sources": {
+   "front.png": "[ds-front] sprite #1080",
+   "back.png": "[ds-back] sprite #1080",
+   "icon.png": "[ds-icon] sprite #1094",
+   "front2.png": "[ds-front2] sprite #1094",
+   "follower.png": "[ds-follower] sprite #1094",
+   "back2.png": "[ds-back2] sprite #1113"
+  },
+  "shiny_at": null
+ },
+ "surfer": {
+  "sources": {
+   "front.png": "[ds-front] sprite #175",
+   "back.png": "[ds-back] sprite #175",
+   "follower.png": "[ds-follower] sprite #175",
+   "front2.png": "[ds-front2] sprite #818",
+   "back2.png": "[ds-back2] sprite #818",
+   "icon.png": "[ds-icon] sprite #1305"
+  },
+  "shiny_at": "2026-11-17T00:36:20.556Z"
+ },
+ "tbur": {
+  "sources": {
+   "front.png": "[ds-front] sprite #546",
+   "back.png": "[ds-back] sprite #546",
+   "follower.png": "[ds-follower] sprite #546",
+   "front2.png": "[ds-front2] sprite #880",
+   "back2.png": "[ds-back2] sprite #880",
+   "icon.png": "[ds-icon] sprite #1341"
+  },
+  "shiny_at": null
+ },
+ "tenebravis": {
+  "sources": {
+   "icon.png": "[ds-icon] sprite #953",
+   "follower.png": "[ds-follower] sprite #953",
+   "front2.png": "[ds-front2] sprite #953",
+   "front.png": "[ds-front] sprite #953",
+   "back.png": "[ds-back] sprite #1572",
+   "back2.png": "[ds-back2] sprite #1572"
+  },
+  "shiny_at": "2026-11-24T22:33:41.143Z"
+ },
+ "thooji": {
+  "sources": {
+   "front.png": "[ds-front] sprite #970",
+   "back.png": "[ds-back] sprite #970",
+   "icon.png": "[ds-icon] sprite #970",
+   "follower.png": "[ds-follower] sprite #970",
+   "front2.png": "[ds-front2] sprite #970",
+   "back2.png": "[ds-back2] sprite #970"
+  },
+  "shiny_at": null
+ },
+ "tomaterdander": {
+  "sources": {
+   "back.png": "[ds-back] sprite #261",
+   "follower.png": "[ds-follower] sprite #261",
+   "front.png": "[ds-front] sprite #553",
+   "front2.png": "[ds-front2] sprite #839",
+   "back2.png": "[ds-back2] sprite #839",
+   "icon.png": "[ds-icon] sprite #1237"
+  },
+  "shiny_at": null
+ },
+ "torchbat": {
+  "sources": {
+   "front.png": "[ds-front] sprite #440",
+   "back.png": "[ds-back] sprite #440",
+   "follower.png": "[ds-follower] sprite #440",
+   "front2.png": "[ds-front2] sprite #574",
+   "back2.png": "[ds-back2] sprite #848",
+   "icon.png": "[ds-icon] sprite #1201"
+  },
+  "shiny_at": "2026-11-23T17:00:15.959Z"
+ },
+ "tortoplasm": {
+  "sources": {
+   "front.png": "[ds-front] sprite #141",
+   "back.png": "[ds-back] sprite #141",
+   "follower.png": "[ds-follower] sprite #141",
+   "front2.png": "[ds-front2] sprite #842",
+   "back2.png": "[ds-back2] sprite #842",
+   "icon.png": "[ds-icon] sprite #1281"
+  },
+  "shiny_at": "2026-11-21T03:23:29.920Z"
+ },
+ "tortoplasm-utviklet": {
+  "sources": {
+   "front.png": "[ds-front] sprite #538",
+   "back.png": "[ds-back] sprite #538",
+   "icon.png": "[ds-icon] sprite #538",
+   "follower.png": "[ds-follower] sprite #538",
+   "front2.png": "[ds-front2] sprite #850",
+   "back2.png": "[ds-back2] sprite #850"
+  },
+  "shiny_at": "2026-11-20T16:33:36.661Z"
+ },
+ "toxiren": {
+  "sources": {
+   "back.png": "[ds-back] sprite #478",
+   "follower.png": "[ds-follower] sprite #478",
+   "front2.png": "[ds-front2] sprite #841",
+   "back2.png": "[ds-back2] sprite #841",
+   "front.png": "[ds-front] sprite #950",
+   "icon.png": "[ds-icon] sprite #1228"
+  },
+  "shiny_at": "2026-11-20T16:36:23.675Z"
+ },
+ "tsunamo": {
+  "sources": {
+   "back.png": "[ds-back] sprite #399",
+   "front.png": "[ds-front] sprite #399",
+   "follower.png": "[ds-follower] sprite #435",
+   "back2.png": "[ds-back2] sprite #890",
+   "front2.png": "[ds-front2] sprite #890",
+   "icon.png": "[ds-icon] sprite #1355"
+  },
+  "shiny_at": "2026-11-20T02:06:18.391Z"
+ },
+ "tusksir": {
+  "sources": {
+   "back.png": "[ds-back] sprite #525",
+   "follower.png": "[ds-follower] sprite #525",
+   "front.png": "[ds-front] sprite #535",
+   "icon.png": "[ds-icon] sprite #1336",
+   "front2.png": "[ds-front2] sprite #1560",
+   "back2.png": "[ds-back2] sprite #1560"
+  },
+  "shiny_at": "2026-12-21T11:52:54.040Z"
+ },
+ "twemp": {
+  "sources": {
+   "front.png": "[ds-front] sprite #64",
+   "back.png": "[ds-back] sprite #64",
+   "follower.png": "[ds-follower] sprite #66",
+   "front2.png": "[ds-front2] sprite #840",
+   "back2.png": "[ds-back2] sprite #840",
+   "icon.png": "[ds-icon] sprite #1209"
+  },
+  "shiny_at": null
+ },
+ "ultragon": {
+  "sources": {
+   "back.png": "[ds-back] sprite #441",
+   "follower.png": "[ds-follower] sprite #441",
+   "back2.png": "[ds-back2] sprite #875",
+   "front2.png": "[ds-front2] sprite #875",
+   "front.png": "[ds-front] sprite #977",
+   "icon.png": "[ds-icon] sprite #1350"
+  },
+  "shiny_at": "2026-11-21T03:15:00.887Z"
+ },
+ "united": {
+  "sources": {
+   "front.png": "[ds-front] sprite #466",
+   "back.png": "[ds-back] sprite #466",
+   "follower.png": "[ds-follower] sprite #466",
+   "front2.png": "[ds-front2] sprite #844",
+   "back2.png": "[ds-back2] sprite #844",
+   "icon.png": "[ds-icon] sprite #1246"
+  },
+  "shiny_at": null
+ },
+ "vecrot": {
+  "sources": {
+   "icon.png": "[ds-icon] sprite #1473",
+   "follower.png": "[ds-follower] sprite #1477",
+   "front2.png": "[ds-front2] sprite #1477",
+   "front.png": "[ds-front] sprite #1493",
+   "back.png": "[ds-back] sprite #1493",
+   "back2.png": "[ds-back2] sprite #1494"
+  },
+  "shiny_at": null
+ },
+ "vendepiede": {
+  "sources": {
+   "front.png": "[ds-front] sprite #427",
+   "back.png": "[ds-back] sprite #427",
+   "follower.png": "[ds-follower] sprite #427",
+   "front2.png": "[ds-front2] sprite #878",
+   "back2.png": "[ds-back2] sprite #878",
+   "icon.png": "[ds-icon] sprite #1326"
+  },
+  "shiny_at": "2026-11-18T02:56:51.751Z"
+ },
+ "venofrib": {
+  "sources": {
+   "back.png": "[ds-back] sprite #425",
+   "follower.png": "[ds-follower] sprite #425",
+   "front.png": "[ds-front] sprite #429",
+   "front2.png": "[ds-front2] sprite #879",
+   "back2.png": "[ds-back2] sprite #879",
+   "icon.png": "[ds-icon] sprite #1325"
+  },
+  "shiny_at": "2026-12-03T18:35:16.808Z"
+ },
+ "venorax": {
+  "sources": {
+   "back.png": "[ds-back] sprite #437",
+   "follower.png": "[ds-follower] sprite #437",
+   "front.png": "[ds-front] sprite #457",
+   "front2.png": "[ds-front2] sprite #882",
+   "back2.png": "[ds-back2] sprite #882",
+   "icon.png": "[ds-icon] sprite #1327"
+  },
+  "shiny_at": "2026-12-03T18:35:34.600Z"
+ },
+ "verrith": {
+  "sources": {
+   "front.png": "[ds-front] sprite #238",
+   "back.png": "[ds-back] sprite #238",
+   "follower.png": "[ds-follower] sprite #238",
+   "front2.png": "[ds-front2] sprite #887",
+   "back2.png": "[ds-back2] sprite #887",
+   "icon.png": "[ds-icon] sprite #1270"
+  },
+  "shiny_at": "2026-11-15T02:28:31.250Z"
+ },
+ "viltector": {
+  "sources": {
+   "back.png": "[ds-back] sprite #958",
+   "icon.png": "[ds-icon] sprite #958",
+   "follower.png": "[ds-follower] sprite #958",
+   "front2.png": "[ds-front2] sprite #958",
+   "back2.png": "[ds-back2] sprite #958",
+   "front.png": "[ds-front] sprite #978"
+  },
+  "shiny_at": null
+ },
+ "vires": {
+  "sources": {
+   "back.png": "[ds-back] sprite #128",
+   "follower.png": "[ds-follower] sprite #128",
+   "front.png": "[ds-front] sprite #169",
+   "front2.png": "[ds-front2] sprite #891",
+   "back2.png": "[ds-back2] sprite #891",
+   "icon.png": "[ds-icon] sprite #1273"
+  },
+  "shiny_at": null
+ },
+ "viridub": {
+  "sources": {
+   "front.png": "[ds-front] sprite #75",
+   "back.png": "[ds-back] sprite #124",
+   "follower.png": "[ds-follower] sprite #124",
+   "front2.png": "[ds-front2] sprite #895",
+   "icon.png": "[ds-icon] sprite #1296",
+   "back2.png": "[ds-back2] sprite #1577"
+  },
+  "shiny_at": "2026-11-20T17:50:44.012Z"
+ },
+ "viridub-utvikling": {
+  "sources": {
+   "back.png": "[ds-back] sprite #1439",
+   "icon.png": "[ds-icon] sprite #1439",
+   "follower.png": "[ds-follower] sprite #1439",
+   "front.png": "[ds-front] sprite #1442",
+   "front2.png": "[ds-front2] sprite #1450",
+   "back2.png": "[ds-back2] sprite #1450"
+  },
+  "shiny_at": "2026-12-14T15:42:39.839Z"
+ },
+ "voraxia": {
+  "sources": {
+   "front.png": "[ds-front] sprite #335",
+   "back.png": "[ds-back] sprite #335",
+   "follower.png": "[ds-follower] sprite #335",
+   "front2.png": "[ds-front2] sprite #911",
+   "back2.png": "[ds-back2] sprite #911",
+   "icon.png": "[ds-icon] sprite #1363"
+  },
+  "shiny_at": "2026-11-18T03:21:06.527Z"
+ },
+ "waffy": {
+  "sources": {
+   "front.png": "[ds-front] sprite #80",
+   "follower.png": "[ds-follower] sprite #125",
+   "front2.png": "[ds-front2] sprite #568",
+   "back.png": "[ds-back] sprite #967",
+   "back2.png": "[ds-back2] sprite #967",
+   "icon.png": "[ds-icon] sprite #1198"
+  },
+  "shiny_at": "2026-11-22T14:02:15.559Z"
+ },
+ "warrallier": {
+  "sources": {
+   "back.png": "[ds-back] sprite #295",
+   "follower.png": "[ds-follower] sprite #470",
+   "back2.png": "[ds-back2] sprite #905",
+   "front2.png": "[ds-front2] sprite #1004",
+   "front.png": "[ds-front] sprite #1089",
+   "icon.png": "[ds-icon] sprite #1200"
+  },
+  "shiny_at": "2026-11-25T20:21:31.479Z"
+ },
+ "warrallier-form-mega-warrallier": {
+  "sources": null,
+  "shiny_at": "2026-11-26T00:54:54.508Z"
+ },
+ "wealther": {
+  "sources": {
+   "back.png": "[ds-back] sprite #417",
+   "follower.png": "[ds-follower] sprite #417",
+   "back2.png": "[ds-back2] sprite #908",
+   "front2.png": "[ds-front2] sprite #945",
+   "front.png": "[ds-front] sprite #1088",
+   "icon.png": "[ds-icon] sprite #1199"
+  },
+  "shiny_at": "2026-11-23T16:58:20.034Z"
+ },
+ "whaldrill": {
+  "sources": {
+   "front.png": "[ds-front] sprite #364",
+   "back.png": "[ds-back] sprite #364",
+   "follower.png": "[ds-follower] sprite #364",
+   "front2.png": "[ds-front2] sprite #912",
+   "back2.png": "[ds-back2] sprite #912",
+   "icon.png": "[ds-icon] sprite #1323"
+  },
+  "shiny_at": "2026-11-20T16:39:42.949Z"
+ },
+ "whaldrill0": {
+  "sources": {
+   "front.png": "[ds-front] sprite #514",
+   "follower.png": "[ds-follower] sprite #514",
+   "front2.png": "[ds-front2] sprite #788",
+   "back.png": "[ds-back] sprite #943",
+   "back2.png": "[ds-back2] sprite #1064",
+   "icon.png": "[ds-icon] sprite #1322"
+  },
+  "shiny_at": "2026-11-20T18:10:20.395Z"
+ },
+ "whaldrill3": {
+  "sources": {
+   "back.png": "[ds-back] sprite #272",
+   "follower.png": "[ds-follower] sprite #272",
+   "back2.png": "[ds-back2] sprite #920",
+   "front.png": "[ds-front] sprite #956",
+   "front2.png": "[ds-front2] sprite #1009",
+   "icon.png": "[ds-icon] sprite #1324"
+  },
+  "shiny_at": "2026-11-15T03:49:14.969Z"
+ },
+ "whyrmshade": {
+  "sources": {
+   "front.png": "[ds-front] sprite #505",
+   "follower.png": "[ds-follower] sprite #505",
+   "front2.png": "[ds-front2] sprite #829",
+   "back2.png": "[ds-back2] sprite #919",
+   "back.png": "[ds-back] sprite #1184",
+   "icon.png": "[ds-icon] sprite #1329"
+  },
+  "shiny_at": "2026-12-13T04:19:23.749Z"
+ },
+ "wild-claws": {
+  "sources": {
+   "back.png": "[ds-back] sprite #1389",
+   "icon.png": "[ds-icon] sprite #1389",
+   "follower.png": "[ds-follower] sprite #1389",
+   "front.png": "[ds-front] sprite #1389",
+   "back2.png": "[ds-back2] sprite #1393",
+   "front2.png": "[ds-front2] sprite #1397"
+  },
+  "shiny_at": "2026-12-10T21:06:04.631Z"
+ },
+ "wispole": {
+  "sources": {
+   "back.png": "[ds-back] sprite #144",
+   "follower.png": "[ds-follower] sprite #144",
+   "front.png": "[ds-front] sprite #536",
+   "front2.png": "[ds-front2] sprite #611",
+   "back2.png": "[ds-back2] sprite #924",
+   "icon.png": "[ds-icon] sprite #1223"
+  },
+  "shiny_at": "2026-11-20T16:46:14.010Z"
+ },
+ "withstar": {
+  "sources": {
+   "front.png": "[ds-front] sprite #1100",
+   "back.png": "[ds-back] sprite #1100",
+   "follower.png": "[ds-follower] sprite #1100",
+   "front2.png": "[ds-front2] sprite #1100",
+   "back2.png": "[ds-back2] sprite #1100",
+   "icon.png": "[ds-icon] sprite #1100"
+  },
+  "shiny_at": "2026-11-26T01:49:40.115Z"
+ },
+ "withstar-form-wither-storm": {
+  "sources": null,
+  "shiny_at": "2026-12-07T15:34:48.770Z"
+ },
+ "wreckingboo": {
+  "sources": {
+   "front.png": "[ds-front] sprite #510",
+   "back.png": "[ds-back] sprite #510",
+   "follower.png": "[ds-follower] sprite #510",
+   "front2.png": "[ds-front2] sprite #821",
+   "back2.png": "[ds-back2] sprite #926",
+   "icon.png": "[ds-icon] sprite #1317"
+  },
+  "shiny_at": null
+ },
+ "wreckingdrake": {
+  "sources": {
+   "front.png": "[ds-front] sprite #511",
+   "back.png": "[ds-back] sprite #511",
+   "follower.png": "[ds-follower] sprite #511",
+   "front2.png": "[ds-front2] sprite #781",
+   "back2.png": "[ds-back2] sprite #928",
+   "icon.png": "[ds-icon] sprite #1318"
+  },
+  "shiny_at": null
+ },
+ "wump": {
+  "sources": {
+   "back.png": "[ds-back] sprite #59",
+   "follower.png": "[ds-follower] sprite #59",
+   "back2.png": "[ds-back2] sprite #921",
+   "front.png": "[ds-front] sprite #1115",
+   "front2.png": "[ds-front2] sprite #1115",
+   "icon.png": "[ds-icon] sprite #1208"
+  },
+  "shiny_at": null
+ },
+ "yanklet": {
+  "sources": {
+   "back.png": "[ds-back] sprite #461",
+   "follower.png": "[ds-follower] sprite #461",
+   "front.png": "[ds-front] sprite #461",
+   "front2.png": "[ds-front2] sprite #661",
+   "back2.png": "[ds-back2] sprite #923",
+   "icon.png": "[ds-icon] sprite #1253"
+  },
+  "shiny_at": null
+ },
+ "zapana": {
+  "sources": {
+   "front.png": "[ds-front] sprite #187",
+   "back.png": "[ds-back] sprite #187",
+   "follower.png": "[ds-follower] sprite #187",
+   "front2.png": "[ds-front2] sprite #633",
+   "back2.png": "[ds-back2] sprite #922",
+   "icon.png": "[ds-icon] sprite #1235"
+  },
+  "shiny_at": "2026-11-16T21:28:51.386Z"
+ },
+ "zapitera": {
+  "sources": {
+   "back.png": "[ds-back] sprite #231",
+   "follower.png": "[ds-follower] sprite #231",
+   "front2.png": "[ds-front2] sprite #738",
+   "back2.png": "[ds-back2] sprite #925",
+   "front.png": "[ds-front] sprite #1006",
+   "icon.png": "[ds-icon] sprite #1295"
+  },
+  "shiny_at": "2026-11-17T03:53:45.726Z"
+ },
+ "zapitera-mindre-utv": {
+  "sources": {
+   "front.png": "[ds-front] sprite #179",
+   "back.png": "[ds-back] sprite #179",
+   "follower.png": "[ds-follower] sprite #179",
+   "front2.png": "[ds-front2] sprite #737",
+   "back2.png": "[ds-back2] sprite #927",
+   "icon.png": "[ds-icon] sprite #1294"
+  },
+  "shiny_at": null
+ },
+ "zyzzfu": {
+  "sources": {
+   "back.png": "[ds-back] sprite #348",
+   "follower.png": "[ds-follower] sprite #348",
+   "back2.png": "[ds-back2] sprite #930",
+   "front.png": "[ds-front] sprite #984",
+   "front2.png": "[ds-front2] sprite #984",
+   "icon.png": "[ds-icon] sprite #1307"
+  },
+  "shiny_at": "2026-11-17T00:34:07.776Z"
+ }
+}

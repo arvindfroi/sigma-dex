@@ -84,7 +84,7 @@ learnset:
           Double Team, Sludge Bomb, Facade, Secret Power, Rest, Attract, Thief, Endure,
           Payback, Thunder Wave, Gyro Ball, Stealth Rock, Captivate, Sleep Talk,
           Natural Gift, Poison Jab, Swagger, Substitute, Flash Cannon, Venoshock,
-          Heavy Slam, Acid Spray]
+          Heavy Slam, Acid Spray, Explosion]
   # moves a move tutor can teach it
   tutor: [Body Slam, Iron Head, Metal Claw]
   egg: [Haze, Curse]     # only needed for the first stage of an evolution line
@@ -131,7 +131,7 @@ assets:
   front_anim:            # anim_front.png 64x128, two frames stacked
   back_sprite:           # back.png       64x64, same 16 colors as the front
   icon:                  # icon.png       32x64, two frames stacked
-  footprint: "hgss:345"
+  footprint: "hgss:345"  # footprint.png  16x16, black and white
   shiny_palette: "assets/shiny/nucloid.json"
   cry: "assets/cries/nucloid.json" # sound file
 

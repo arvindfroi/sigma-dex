@@ -1,19 +1,18 @@
 {
  "v": 1,
- "seed": 4144407708,
  "layers": [
   {
    "dex": 307,
-   "semi": 2.73,
+   "semi": 0,
    "gain": 1.0,
    "at": 0.0,
    "rev": false
   },
   {
-   "dex": 280,
-   "semi": 0.78,
-   "gain": 0.55,
-   "at": 0.07,
+   "dex": 358,
+   "semi": -3,
+   "gain": 0.4,
+   "at": 0.1,
    "rev": false
   }
  ],
@@ -21,19 +20,17 @@
  "sweep": 0.0,
  "tone": 0.0,
  "drive": 0.0,
- "len": 1.6,
+ "len": 0.62,
  "vib": {
-  "rate": 5.55,
-  "depth": 0.48
+  "rate": 5,
+  "depth": 0.2
  },
  "ring": null,
  "echo": null,
+ "seed": 1061023736,
  "reasons": [
-  "Starts from Meditite's cry: its footprint is Meditite's, same body plan, also Psychic",
-  "Higher by 3 steps, it is smaller than Meditite",
-  "Mixed with a quieter Ralts (same body plan, also Psychic)",
-  "Its Psychic side gives a wobble in the voice"
+  "Made from what the Pokémon is like (Pokémon Glory 1.1)."
  ],
  "by": "Claude (automatic cry)",
- "at": "2026-11-23T08:24:02.000Z"
+ "at": "2027-01-02T00:00:00.000Z"
 }

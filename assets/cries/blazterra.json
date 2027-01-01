@@ -1,34 +1,43 @@
 {
  "v": 1,
- "seed": 3732012354,
+ "seed": 3838039604,
  "layers": [
   {
-   "dex": 4,
-   "semi": -6.05,
+   "dex": 41,
+   "semi": -7,
    "gain": 1.0,
    "at": 0.0,
    "rev": false
   },
   {
-   "dex": 83,
-   "semi": -4.73,
-   "gain": 0.59,
-   "at": 0.11,
+   "dex": 6,
+   "semi": -2,
+   "gain": 0.9,
+   "at": 0.1,
+   "rev": false
+  },
+  {
+   "dex": 126,
+   "semi": -4,
+   "gain": 0.4,
+   "at": 0.0,
    "rev": false
   }
  ],
- "stretch": 1.186,
- "sweep": 2.6,
- "tone": 0.01,
- "drive": 0.39,
- "len": 1.6,
+ "stretch": 0.82,
+ "sweep": 0.0,
+ "tone": 0.0,
+ "drive": 0.2,
+ "len": 1.1,
  "vib": null,
  "ring": null,
- "echo": null,
+ "echo": {
+  "ms": 120,
+  "gain": 0.2
+ },
  "reasons": [
-  "Keeps the sound of Princinder's cry, 3 steps lower, because it is one stage further",
-  "Without the wobble"
+  "Made from what the Pokémon is like (Pokémon Glory 1.1)."
  ],
  "by": "Claude (automatic cry)",
- "at": "2026-11-23T08:24:02.000Z"
+ "at": "2027-01-02T00:00:00.000Z"
 }

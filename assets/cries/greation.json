@@ -1,42 +1,40 @@
 {
  "v": 1,
- "seed": 1841002128,
  "layers": [
   {
    "dex": 371,
-   "semi": 0.51,
+   "semi": -4,
    "gain": 1.0,
    "at": 0.0,
    "rev": false
   },
   {
-   "dex": 443,
-   "semi": -3.38,
-   "gain": 0.61,
-   "at": 0.06,
+   "dex": 159,
+   "semi": -3,
+   "gain": 0.6,
+   "at": 0.05,
    "rev": false
   },
   {
-   "dex": 372,
-   "semi": -3.29,
-   "gain": 0.34,
-   "at": 0.01,
+   "dex": 105,
+   "semi": -7,
+   "gain": 0.9,
+   "at": 0.43,
    "rev": false
   }
  ],
- "stretch": 0.885,
+ "stretch": 1.0,
  "sweep": 0.0,
- "tone": -0.22,
- "drive": 0.46,
- "len": 1.6,
+ "tone": 0.0,
+ "drive": 0.0,
+ "len": 0.88,
  "vib": null,
  "ring": null,
  "echo": null,
+ "seed": 3550776206,
  "reasons": [
-  "Keeps the sound of Balleisk's cry, 2 steps lower, because it is one stage further",
-  "Adds a low Shelgon under it, because it is bigger",
-  "A rougher edge, it is bigger"
+  "Made from what the Pokémon is like (Pokémon Glory 1.1)."
  ],
  "by": "Claude (automatic cry)",
- "at": "2026-11-23T08:24:02.000Z"
+ "at": "2027-01-02T00:00:00.000Z"
 }

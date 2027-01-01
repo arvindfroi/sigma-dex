@@ -88,7 +88,7 @@ learnset:
           Double Team, Sludge Bomb, Sandstorm, Rock Tomb, Facade, Secret Power, Rest,
           Attract, Thief, Rock Polish, Stone Edge, Stealth Rock, Captivate, Rock Slide,
           Sleep Talk, Natural Gift, Poison Jab, Swagger, Substitute, Venoshock, Acid Spray,
-          Bulldoze, Meteor Beam, Rock Smash]
+          Bulldoze, Meteor Beam, Rock Smash, Explosion]
   # moves a move tutor can teach it
   tutor: [Ancient Power, Body Slam, Curse, Earth Power, Power Gem, Dust Devil]
   # only needed for the first stage of an evolution line
@@ -139,7 +139,7 @@ assets:
   front_anim:            # anim_front.png 64x128, two frames stacked
   back_sprite:           # back.png       64x64, same 16 colors as the front
   icon:                  # icon.png       32x64, two frames stacked
-  footprint: "hgss:304"
+  footprint: "hgss:304"  # footprint.png  16x16, black and white
   shiny_palette: "assets/shiny/leadling.json"
   cry: "assets/cries/leadling.json" # sound file
 

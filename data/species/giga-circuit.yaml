@@ -93,7 +93,7 @@ learnset:
           Thunderbolt, Thunder, Return, Double Team, Shock Wave, Flamethrower, Facade,
           Secret Power, Rest, Attract, Overheat, Focus Blast, Charge Beam, Endure,
           Giga Impact, Flash, Thunder Wave, Sleep Talk, Swagger, Substitute, Electroweb,
-          Eerie Impulse, Electric Terrain, Surf]
+          Eerie Impulse, Electric Terrain, Surf, Explosion]
   # moves a move tutor can teach it
   tutor: [Body Slam, Volt Switch, Nasty Plot, Dazzling Gleam]
   # only needed for the first stage of an evolution line
@@ -146,7 +146,7 @@ assets:
   front_anim:            # anim_front.png 64x128, two frames stacked
   back_sprite:           # back.png       64x64, same 16 colors as the front
   icon:                  # icon.png       32x64, two frames stacked
-  footprint: "hgss:125"
+  footprint: "hgss:125"  # footprint.png  16x16, black and white
   shiny_palette: "assets/shiny/giga-circuit.json"
   cry: "assets/cries/giga-circuit.json" # sound file
 

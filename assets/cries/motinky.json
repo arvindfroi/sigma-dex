@@ -1,33 +1,50 @@
 {
  "v": 1,
- "seed": 573183480,
+ "seed": 692726924,
  "layers": [
   {
-   "dex": 390,
-   "semi": -0.79,
+   "dex": 190,
+   "semi": 1,
    "gain": 1.0,
    "at": 0.0,
    "rev": false
   },
   {
-   "dex": 187,
-   "semi": -1.33,
-   "gain": 0.61,
-   "at": 0.02,
+   "dex": 190,
+   "semi": 4,
+   "gain": 0.8,
+   "at": 0.32,
+   "rev": false
+  },
+  {
+   "dex": 185,
+   "semi": 2,
+   "gain": 0.5,
+   "at": 0.0,
+   "rev": false
+  },
+  {
+   "dex": 324,
+   "semi": 2,
+   "gain": 0.25,
+   "at": 0.1,
    "rev": false
   }
  ],
- "stretch": 1.084,
+ "stretch": 1.0,
  "sweep": 0.0,
- "tone": 0.03,
+ "tone": 0.0,
  "drive": 0.0,
- "len": 1.6,
+ "len": 0.95,
  "vib": null,
  "ring": null,
- "echo": null,
+ "echo": {
+  "ms": 40,
+  "gain": 0.25
+ },
  "reasons": [
-  "Keeps the sound of Tinky's cry, 2 steps lower, because it is one stage further"
+  "Made from what the Pokémon is like (Pokémon Glory 1.1)."
  ],
  "by": "Claude (automatic cry)",
- "at": "2026-11-23T08:24:02.000Z"
+ "at": "2027-01-02T00:00:00.000Z"
 }

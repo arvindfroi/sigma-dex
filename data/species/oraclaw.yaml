@@ -91,6 +91,7 @@ learnset:
     - {level: 35, move: Air Slash}
     - {level: 36, move: Reflect}
     - {level: 38, move: Stored Power}
+    - {level: 39, move: Defog}
     - {level: 42, move: Wing Attack}
     - {level: 43, move: Calm Mind}
     - {level: 44, move: Psychic}
@@ -155,7 +156,7 @@ assets:
   front_anim:            # anim_front.png 64x128, two frames stacked
   back_sprite:           # back.png       64x64, same 16 colors as the front
   icon:                  # icon.png       32x64, two frames stacked
-  footprint: "hgss:397"
+  footprint: "hgss:397"  # footprint.png  16x16, black and white
   shiny_palette: "assets/shiny/oraclaw.json"
   cry: "assets/cries/oraclaw.json" # sound file
 

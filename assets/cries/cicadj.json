@@ -1,36 +1,46 @@
 {
  "v": 1,
- "seed": 1090453211,
+ "seed": 1743787636,
  "layers": [
   {
-   "dex": 451,
-   "semi": -4.03,
-   "gain": 1,
+   "dex": 291,
+   "semi": -5,
+   "gain": 0.7,
    "at": 0,
    "rev": false
   },
   {
-   "dex": 402,
-   "semi": -4.72,
-   "gain": 0.46,
-   "at": 0.04,
+   "dex": 294,
+   "semi": -6,
+   "gain": 1,
+   "at": 0.12,
    "rev": false
+  },
+  {
+   "dex": 294,
+   "semi": -2,
+   "gain": 0.6,
+   "at": 0.6,
+   "rev": true
   }
  ],
- "stretch": 0.8765079550964756,
+ "stretch": 1.0,
  "sweep": 0,
- "vib": null,
+ "tone": 0,
+ "drive": 0,
+ "len": 1.05,
+ "vib": {
+  "rate": 8,
+  "depth": 0.5
+ },
  "ring": {
-  "hz": 114.44,
-  "mix": 0.16
+  "hz": 50,
+  "mix": 0.15
  },
  "echo": null,
- "tone": 0.34,
- "drive": 0,
- "len": 1.6,
  "reasons": [
-  "Keeps the sound of Subwooca's cry, 3 steps lower, because it is one stage further"
+  "Made from what the Pokémon is like (Pokémon Glory 1.1)."
  ],
  "by": "Claude (automatic cry)",
- "at": "2026-12-21T13:13:03.000Z"
+ "at": "2027-01-02T00:00:00.000Z"
 }

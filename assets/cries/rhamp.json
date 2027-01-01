@@ -1,39 +1,43 @@
 {
  "v": 1,
- "seed": 150510439,
+ "seed": 1927372447,
  "layers": [
   {
-   "dex": 337,
-   "semi": -2.31,
+   "dex": 299,
+   "semi": -3,
    "gain": 1,
    "at": 0,
    "rev": false
   },
   {
-   "dex": 338,
-   "semi": -0.27,
-   "gain": 0.64,
-   "at": 0.05,
+   "dex": 125,
+   "semi": 0,
+   "gain": 0.5,
+   "at": 0.12,
+   "rev": false
+  },
+  {
+   "dex": 319,
+   "semi": 4,
+   "gain": 0.9,
+   "at": 0.28,
    "rev": false
   }
  ],
- "stretch": 1,
+ "stretch": 1.0,
  "sweep": 0,
- "vib": {
-  "rate": 4.63,
-  "depth": 0.18
- },
- "ring": null,
- "echo": null,
- "tone": -0.68,
+ "tone": 0,
  "drive": 0,
- "len": 1.6,
+ "len": 1.05,
+ "vib": null,
+ "ring": {
+  "hz": 55,
+  "mix": 0.2
+ },
+ "echo": null,
  "reasons": [
-  "Starts from Lunatone's cry: its footprint is Lunatone's, both types, same egg group",
-  "Lower by 2 steps, it is taller than Lunatone",
-  "Mixed with a quieter Solrock (both types, same egg group)",
-  "Its Psychic/Rock side gives a wobble in the voice, a darker sound"
+  "Made from what the Pokémon is like (Pokémon Glory 1.1)."
  ],
  "by": "Claude (automatic cry)",
- "at": "2026-12-21T13:13:03.000Z"
+ "at": "2027-01-02T00:00:00.000Z"
 }

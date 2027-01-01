@@ -1,44 +1,43 @@
 {
  "v": 1,
- "seed": 3422463695,
  "layers": [
   {
    "dex": 371,
-   "semi": -2.11,
+   "semi": -6,
    "gain": 1.0,
    "at": 0.0,
    "rev": false
   },
   {
-   "dex": 443,
-   "semi": -5.49,
-   "gain": 0.61,
-   "at": 0.06,
+   "dex": 330,
+   "semi": -3,
+   "gain": 0.7,
+   "at": 0.09,
    "rev": false
   },
   {
-   "dex": 372,
-   "semi": -5.76,
-   "gain": 0.34,
-   "at": 0.01,
+   "dex": 385,
+   "semi": -5,
+   "gain": 0.45,
+   "at": 0.52,
    "rev": false
   }
  ],
- "stretch": 0.945,
+ "stretch": 1.0,
  "sweep": 0.0,
- "tone": -0.33,
- "drive": 0.46,
- "len": 1.6,
+ "tone": 0.0,
+ "drive": 0.0,
+ "len": 1.02,
  "vib": null,
  "ring": null,
  "echo": {
-  "ms": 91.0,
-  "gain": 0.32
+  "ms": 80,
+  "gain": 0.2
  },
+ "seed": 1481174144,
  "reasons": [
-  "Keeps the sound of Greation's cry, 2 steps lower, because it is one stage further",
-  "Adds an echo"
+  "Made from what the Pokémon is like (Pokémon Glory 1.1)."
  ],
  "by": "Claude (automatic cry)",
- "at": "2026-11-23T08:24:02.000Z"
+ "at": "2027-01-02T00:00:00.000Z"
 }

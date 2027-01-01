@@ -83,6 +83,7 @@ learnset:
     - {level: 42, move: Crunch}
     - {level: 49, move: Earthquake}
     - {level: 54, move: Rest}
+    - {level: 57, move: Water Spout}
     - {level: 62, move: Rain Dance}
     - {level: 65, move: Muddy Water}
     - {level: 72, move: Wave Crash}
@@ -95,7 +96,7 @@ learnset:
           Heavy Slam, Scald, Bulldoze, High Horsepower, Liquidation, Body Press, Flip Turn,
           Surf, Strength, Whirlpool, Waterfall]
   # moves a move tutor can teach it
-  tutor: [Aqua Tail, Body Slam, Curse, Earth Power, Iron Head, Zen Headbutt]
+  tutor: [Aqua Tail, Body Slam, Curse, Earth Power, Iron Head, Zen Headbutt, Water Spout]
   egg: []                # only needed for the first stage of an evolution line
 
 # --- Where it is found ---
@@ -138,7 +139,7 @@ assets:
   front_anim: "assets/sprites/bergflabbser/anim_front.png"
   back_sprite: "assets/sprites/bergflabbser/back.png"
   icon: "assets/sprites/bergflabbser/icon.png"
-  footprint: "hgss:382"
+  footprint: "hgss:382"  # footprint.png  16x16, black and white
   shiny_palette: "assets/shiny/bergflabbser.json"
   cry: "assets/cries/bergflabbser.json" # sound file
 

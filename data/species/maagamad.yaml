@@ -6,7 +6,7 @@ credits:
   designer: Arvind       # who came up with it (Discord name)
   artist: Arvind         # who drew the concept art
 
-types: [Fighting, Poison] # 1 or 2 types, e.g. [Grass, Steel]
+types: [Flying, Poison]  # 1 or 2 types, e.g. [Grass, Steel]
 
 # --- Pokedex page ---
 category: Sandnes        # e.g. Seed  (shown in game as "Seed Pokemon"), max 12 characters
@@ -75,27 +75,34 @@ learnset:
     - {level: 1, move: Whirlwind}
     - {level: 1, move: Equinor}
     - {level: 10, move: Wing Attack}
+    - {level: 15, move: Acid Spray}
     - {level: 20, move: Cross Poison}
     - {level: 25, move: Tailwind}
     - {level: 29, move: Hone Claws}
     - {level: 30, move: Roost}
+    - {level: 33, move: Air Cutter}
     - {level: 35, move: Drill Peck}
     - {level: 35, move: Double Hit}
+    - {level: 38, move: Clear Smog}
     - {level: 40, move: Crunch}
     - {level: 45, move: Recover}
     - {level: 50, move: Sacred Sword}
     - {level: 54, move: Sky Attack}
+    - {level: 57, move: Acrobatics}
     - {level: 60, move: Fly}
+    - {level: 63, move: Hurricane}
     - {level: 66, move: Gunk Shot}
     - {level: 72, move: Brave Bird}
     - {level: 75, move: Poison Jab}
+    - {level: 78, move: Weather Ball}
+    - {level: 82, move: Dual Wingbeat}
     - {level: 88, move: Equinor}
   # e.g. [Cut, Solar Beam] - only the game's TMs and HMs
   tm_hm: [Toxic, Hidden Power, Sunny Day, Hyper Beam, Protect, Rain Dance, Frustration,
           Earthquake, Return, Double Team, Sludge Bomb, Sandstorm, Aerial Ace, Facade,
           Secret Power, Rest, Steel Wing, Roost, Endure, Giga Impact, Sleep Talk,
           Natural Gift, Poison Jab, Swagger, U-turn, Substitute, Venoshock, Acid Spray,
-          Dual Wingbeat, Fly, Surf]
+          Dual Wingbeat, Fly, Surf, Solar Beam, Thunder, Clear Smog]
   # moves a move tutor can teach it
   tutor: [Air Slash, Body Slam, Brave Bird, Heat Wave, Hurricane, Iron Head, Sky Attack,
           Zen Headbutt, Weather Ball, Night Slash]
@@ -142,7 +149,7 @@ assets:
   front_anim:            # anim_front.png 64x128, two frames stacked
   back_sprite:           # back.png       64x64, same 16 colors as the front
   icon:                  # icon.png       32x64, two frames stacked
-  footprint: "hgss:279"
+  footprint: "hgss:279"  # footprint.png  16x16, black and white
   shiny_palette: "assets/shiny/maagamad.json"
   cry: "assets/cries/maagamad.json" # sound file
 

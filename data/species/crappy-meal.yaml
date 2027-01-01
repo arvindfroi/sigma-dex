@@ -91,10 +91,12 @@ learnset:
     - {level: 33, move: Razor Leaf}
     - {level: 33, move: Pin Missile}
     - {level: 35, move: Toxic}
+    - {level: 38, move: Spikes}
     - {level: 40, move: Gunk Shot}
     - {level: 44, move: Leaf Blade}
     - {level: 48, move: Power Whip}
     - {level: 48, move: Belch}
+    - {level: 52, move: Baneful Bunker}
     - {level: 56, move: Spiky Shield}
   # e.g. [Cut, Solar Beam] - only the game's TMs and HMs
   tm_hm: [Toxic, Bullet Seed, Hidden Power, Sunny Day, Hyper Beam, Protect, Rain Dance,

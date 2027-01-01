@@ -1,35 +1,40 @@
 {
  "v": 1,
- "seed": 1487627136,
+ "seed": 2118010296,
  "layers": [
   {
-   "dex": 16,
-   "semi": 0.44,
-   "gain": 1.0,
-   "at": 0.0,
+   "dex": 163,
+   "semi": 3,
+   "gain": 1,
+   "at": 0,
    "rev": false
   },
   {
-   "dex": 276,
-   "semi": 0.59,
-   "gain": 0.47,
-   "at": 0.04,
+   "dex": 163,
+   "semi": 1,
+   "gain": 0.8,
+   "at": 0.24,
+   "rev": false
+  },
+  {
+   "dex": 358,
+   "semi": 2,
+   "gain": 0.3,
+   "at": 0.05,
    "rev": false
   }
  ],
  "stretch": 1.0,
- "sweep": 1.98,
- "tone": 0.0,
- "drive": 0.0,
- "len": 1.6,
+ "sweep": 0,
+ "tone": 0,
+ "drive": 0,
+ "len": 0.75,
  "vib": null,
  "ring": null,
  "echo": null,
  "reasons": [
-  "Starts from Pidgey's cry: same body plan, also Flying, same egg group",
-  "Mixed with a quieter Taillow (same body plan, also Flying)",
-  "Its Flying side gives a rising pitch"
+  "Made from what the Pokémon is like (Pokémon Glory 1.1)."
  ],
  "by": "Claude (automatic cry)",
- "at": "2026-11-23T08:24:02.000Z"
+ "at": "2027-01-02T00:00:00.000Z"
 }

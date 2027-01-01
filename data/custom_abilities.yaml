@@ -246,6 +246,12 @@ abilities:
   effect: On switch-in, raises an ally's Attack and Special Attack by one stage. If there is no ally,
     nothing happens.
   designer: Emil
+- id: iron-heel
+  name: Iron Heel
+  description: Powers up kicking moves.
+  effect: Kicking moves are 30 % stronger.
+  designer: Emil
+  implemented: true
 - id: king-of-the-sea
   name: King of the Sea
   description: Unaffected by other Pokémon's status moves. Water-type moves heal it

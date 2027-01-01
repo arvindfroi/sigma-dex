@@ -1,36 +1,33 @@
 {
  "v": 1,
- "seed": 1741668149,
+ "seed": 3229279608,
  "layers": [
   {
    "dex": 361,
-   "semi": -2.81,
-   "gain": 1,
-   "at": 0,
+   "semi": -7,
+   "gain": 1.0,
+   "at": 0.0,
    "rev": false
   },
   {
-   "dex": 120,
-   "semi": -7.41,
+   "dex": 363,
+   "semi": -6,
    "gain": 0.55,
-   "at": 0.01,
+   "at": 0.0,
    "rev": false
   }
  ],
- "stretch": 1,
- "sweep": 0,
+ "stretch": 0.72,
+ "sweep": -4.0,
+ "tone": -0.25,
+ "drive": 0.0,
+ "len": 1.0,
  "vib": null,
  "ring": null,
  "echo": null,
- "tone": 0.7,
- "drive": 0,
- "len": 1.6,
  "reasons": [
-  "Starts from Snorunt's cry: its footprint is Snorunt's, also Ice, same egg group",
-  "Lower by 3 steps, it is taller than Snorunt",
-  "Mixed with a quieter Staryu (same body plan)",
-  "Its Ice side gives a brighter sound"
+  "Made from what the Pokémon is like (Pokémon Glory 1.1)."
  ],
  "by": "Claude (automatic cry)",
- "at": "2026-12-21T13:13:03.000Z"
+ "at": "2027-01-02T00:00:00.000Z"
 }

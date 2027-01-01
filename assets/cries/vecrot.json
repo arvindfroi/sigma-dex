@@ -1,42 +1,43 @@
 {
  "v": 1,
- "seed": 730277806,
+ "seed": 4135621084,
  "layers": [
   {
-   "dex": 275,
-   "semi": 0.57,
-   "gain": 1,
-   "at": 0,
+   "dex": 460,
+   "semi": 1,
+   "gain": 1.0,
+   "at": 0.0,
    "rev": false
   },
   {
-   "dex": 465,
-   "semi": 0.7,
-   "gain": 0.48,
-   "at": 0.08,
+   "dex": 185,
+   "semi": -8,
+   "gain": 0.65,
+   "at": 0.15,
    "rev": false
+  },
+  {
+   "dex": 93,
+   "semi": 3,
+   "gain": 0.4,
+   "at": 0.0,
+   "rev": true
   }
  ],
- "stretch": 1,
- "sweep": 0,
+ "stretch": 0.85,
+ "sweep": 0.0,
+ "tone": 0.0,
+ "drive": 0.0,
+ "len": 1.1,
  "vib": {
-  "rate": 5.64,
-  "depth": 0.27
+  "rate": 3.5,
+  "depth": 0.25
  },
  "ring": null,
- "echo": {
-  "ms": 123,
-  "gain": 0.21
- },
- "tone": 0,
- "drive": 0,
- "len": 1.6,
+ "echo": null,
  "reasons": [
-  "Starts from Shiftry's cry: same body plan, also Grass, same egg group",
-  "Higher by 1 step, it is taller than Shiftry",
-  "Mixed with a quieter Tangrowth (same body plan, also Grass)",
-  "Its Grass/Ghost side gives an echo, a wobble in the voice"
+  "Made from what the Pokémon is like (Pokémon Glory 1.1)."
  ],
  "by": "Claude (automatic cry)",
- "at": "2026-12-21T13:13:03.000Z"
+ "at": "2027-01-02T00:00:00.000Z"
 }

@@ -82,7 +82,7 @@ learnset:
           Brick Break, Double Team, Sandstorm, Rock Tomb, Facade, Secret Power, Rest,
           Attract, Endure, Rock Polish, Stone Edge, Stealth Rock, Captivate, Rock Slide,
           Sleep Talk, Natural Gift, Swagger, Substitute, Heavy Slam, Bulldoze,
-          High Horsepower, Body Press, Strength, Rock Smash]
+          High Horsepower, Body Press, Strength, Rock Smash, Explosion]
   # moves a move tutor can teach it
   tutor: [Ancient Power, Body Slam, Curse, Earth Power, Iron Head, Power Gem, Zen Headbutt]
   # only needed for the first stage of an evolution line
@@ -133,7 +133,7 @@ assets:
   front_anim:            # anim_front.png 64x128, two frames stacked
   back_sprite:           # back.png       64x64, same 16 colors as the front
   icon:                  # icon.png       32x64, two frames stacked
-  footprint: "hgss:74"
+  footprint: "hgss:74"   # footprint.png  16x16, black and white
   shiny_palette: "assets/shiny/stonma.json"
   cry: "assets/cries/stonma.json" # sound file
 

@@ -33,7 +33,7 @@ base_stats:              # each 1-255
   speed: 80
 
 ev_yield: {hp: 1, attack: 1} # EVs given when defeated, 1-3 points total, e.g. {speed: 1}
-catch_rate: 3           # 3 (legendary) to 255 (very easy)
+catch_rate: 3            # 3 (legendary) to 255 (very easy)
 base_exp: 168            # exp yield when defeated, e.g. 64
 growth_rate: medium_fast # erratic fast medium_fast medium_slow slow fluctuating
 base_friendship: 70      # 70 is the standard value
@@ -92,7 +92,7 @@ learnset:
           Iron Tail, Thunderbolt, Thunder, Return, Dig, Double Team, Shock Wave, Facade,
           Secret Power, Rest, Attract, Charge Beam, Endure, Giga Impact, Flash,
           Thunder Wave, Sleep Talk, Swagger, Substitute, Electroweb, Eerie Impulse,
-          Electric Terrain, Play Rough]
+          Electric Terrain, Play Rough, Explosion]
   # moves a move tutor can teach it
   tutor: [Body Slam, Thunder Fang, Thunder Punch, Volt Switch]
   egg: [Fake Tears, Wish] # only needed for the first stage of an evolution line

@@ -1,37 +1,36 @@
 {
  "v": 1,
- "seed": 2021327030,
+ "seed": 4073866282,
  "layers": [
   {
    "dex": 167,
-   "semi": -1.49,
+   "semi": 0,
    "gain": 1.0,
    "at": 0.0,
    "rev": false
   },
   {
-   "dex": 46,
-   "semi": -5.67,
-   "gain": 0.61,
-   "at": 0.08,
+   "dex": 433,
+   "semi": 3,
+   "gain": 0.6,
+   "at": 0.1,
    "rev": false
   }
  ],
- "stretch": 0.88,
+ "stretch": 1.0,
  "sweep": 0.0,
- "tone": -0.23,
+ "tone": 0.0,
  "drive": 0.0,
- "len": 1.6,
- "vib": {
-  "rate": 8.27,
-  "depth": 0.47
- },
+ "len": 0.85,
+ "vib": null,
  "ring": null,
- "echo": null,
+ "echo": {
+  "ms": 80,
+  "gain": 0.25
+ },
  "reasons": [
-  "Keeps the sound of Wump's cry, 2 steps lower, because it is one stage further",
-  "Adds a wobble"
+  "Made from what the Pokémon is like (Pokémon Glory 1.1)."
  ],
  "by": "Claude (automatic cry)",
- "at": "2026-11-23T08:24:02.000Z"
+ "at": "2027-01-02T00:00:00.000Z"
 }

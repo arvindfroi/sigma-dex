@@ -96,7 +96,8 @@ learnset:
           Sandstorm, Rock Tomb, Facade, Secret Power, Rest, Skill Swap, Focus Blast, Endure,
           Giga Impact, Rock Polish, Flash, Stone Edge, Gyro Ball, Stealth Rock, Psych Up,
           Rock Slide, Sleep Talk, Swagger, Substitute, Flash Cannon, Trick Room, Psyshock,
-          Bulldoze, Draining Kiss, Play Rough, Mystical Fire, Meteor Beam, Scorching Sands]
+          Bulldoze, Draining Kiss, Play Rough, Mystical Fire, Meteor Beam, Scorching Sands,
+          Explosion]
   # moves a move tutor can teach it
   tutor: [Ancient Power, Body Slam, Charm, Dazzling Gleam, Earth Power, Endeavor, Heal Bell,
           Power Gem, Dust Devil]

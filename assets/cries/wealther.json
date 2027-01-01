@@ -1,27 +1,34 @@
 {
  "v": 1,
- "seed": 3487287559,
+ "seed": 2169192624,
  "layers": [
   {
    "own": true,
-   "semi": 0.72,
+   "semi": 1,
    "gain": 1.0,
    "at": 0.0,
+   "rev": false
+  },
+  {
+   "dex": 55,
+   "semi": 1,
+   "gain": 0.7,
+   "at": 0.1,
    "rev": false
   }
  ],
  "stretch": 0.8,
  "sweep": -0.5,
- "tone": -0.72,
+ "tone": -0.4,
  "drive": 0.0,
- "len": 1.6,
+ "len": 1.0,
  "vib": null,
  "ring": null,
  "echo": null,
+ "audio": "assets/cries/wealther.wav",
  "reasons": [
-  "Keeps the sound of Warrallier's cry, 2 steps higher, because it is one stage earlier"
+  "Made from what the Pokémon is like (Pokémon Glory 1.1)."
  ],
  "by": "Claude (automatic cry)",
- "at": "2026-11-23T08:24:02.000Z",
- "audio": "assets/cries/wealther.wav"
+ "at": "2027-01-02T00:00:00.000Z"
 }

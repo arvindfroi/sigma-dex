@@ -1,34 +1,40 @@
 {
  "v": 1,
- "seed": 3423094164,
+ "seed": 3561999083,
  "layers": [
   {
-   "dex": 438,
-   "semi": -3.76,
+   "dex": 104,
+   "semi": -9,
    "gain": 1.0,
    "at": 0.0,
    "rev": false
   },
   {
-   "dex": 32,
-   "semi": -5.03,
-   "gain": 0.58,
-   "at": 0.03,
+   "dex": 464,
+   "semi": -2,
+   "gain": 0.75,
+   "at": 0.05,
+   "rev": false
+  },
+  {
+   "dex": 110,
+   "semi": -4,
+   "gain": 0.5,
+   "at": 0.45,
    "rev": false
   }
  ],
- "stretch": 1.103,
+ "stretch": 0.85,
  "sweep": 0.0,
- "tone": -0.79,
- "drive": 0.1,
- "len": 1.6,
+ "tone": 0.0,
+ "drive": 0.25,
+ "len": 1.2,
  "vib": null,
  "ring": null,
  "echo": null,
  "reasons": [
-  "Keeps the sound of Leadleak's cry, 3 steps lower, because it is one stage further",
-  "Without the wobble"
+  "Made from what the Pokémon is like (Pokémon Glory 1.1)."
  ],
  "by": "Claude (automatic cry)",
- "at": "2026-11-23T08:24:02.000Z"
+ "at": "2027-01-02T00:00:00.000Z"
 }

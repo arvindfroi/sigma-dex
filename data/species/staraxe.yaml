@@ -85,9 +85,12 @@ learnset:
     - {level: 36, move: Take Down}
     - {level: 40, move: Dragon Pulse}
     - {level: 47, move: Fire Lash}
+    - {level: 50, move: Scorching Sands}
     - {level: 55, move: Inferno}
     - {level: 58, move: Flare Blitz}
+    - {level: 60, move: Supernova}
     - {level: 62, move: Draco Meteor}
+    - {level: 64, move: Eruption}
     - {level: 67, move: Dragon Energy}
   # e.g. [Cut, Solar Beam] - only the game's TMs and HMs
   tm_hm: [Focus Punch, Dragon Claw, Roar, Toxic, Hidden Power, Sunny Day, Taunt, Hyper Beam,
@@ -95,11 +98,11 @@ learnset:
           Brick Break, Flamethrower, Fire Blast, Rock Tomb, Facade, Secret Power, Rest,
           Attract, Thief, Overheat, Focus Blast, Endure, Will-O-Wisp, Giga Impact,
           Captivate, Rock Slide, Sleep Talk, Swagger, Substitute, Flame Charge, Bulldoze,
-          Mystical Fire, Cut, Strength, Rock Smash, Fly]
+          Mystical Fire, Cut, Strength, Rock Smash, Fly, Explosion, Scorching Sands]
   # moves a move tutor can teach it
   tutor: [Curse, Power-Up Punch, Thunder Punch, Outrage, Body Slam, Heat Wave, Draco Meteor,
           Fire Fang, Dragon Dance, Fire Punch, Draco Meteor, Flare Blitz, Outrage,
-          Dragon Dance]
+          Dragon Dance, Eruption]
   egg: []                # only needed for the first stage of an evolution line
 
 # --- Where it is found ---

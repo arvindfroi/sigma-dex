@@ -92,7 +92,8 @@ learnset:
   tm_hm: [Toxic, Hidden Power, Sunny Day, Hyper Beam, Protect, Rain Dance, Frustration,
           Return, Dig, Sludge Bomb, Sandstorm, Rock Tomb, Facade, Secret Power, Rest,
           Attract, Thief, Endure, Giga Impact, Stealth Rock, Captivate, Sleep Talk, Swagger,
-          Substitute, Venoshock, Bulldoze, Body Press, Meteor Beam, Strength, Rock Smash]
+          Substitute, Venoshock, Bulldoze, Body Press, Meteor Beam, Strength, Rock Smash,
+          Explosion]
   tutor: []              # moves a move tutor can teach it
   egg: []                # only needed for the first stage of an evolution line
 

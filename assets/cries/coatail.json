@@ -1,37 +1,40 @@
 {
  "v": 1,
- "seed": 2946565028,
  "layers": [
   {
-   "dex": 161,
-   "semi": 2.27,
+   "dex": 417,
+   "semi": -6,
    "gain": 1.0,
    "at": 0.0,
    "rev": false
   },
   {
-   "dex": 52,
-   "semi": 3.02,
-   "gain": 0.56,
-   "at": 0.03,
+   "dex": 264,
+   "semi": -2,
+   "gain": 0.8,
+   "at": 0.05,
+   "rev": false
+  },
+  {
+   "dex": 161,
+   "semi": -4,
+   "gain": 0.6,
+   "at": 0.3,
    "rev": false
   }
  ],
- "stretch": 1.058,
+ "stretch": 1.0,
  "sweep": 0.0,
- "tone": -0.25,
- "drive": 0.0,
- "len": 1.6,
+ "tone": 0.0,
+ "drive": 0.15,
+ "len": 0.85,
  "vib": null,
  "ring": null,
- "echo": {
-  "ms": 94.0,
-  "gain": 0.28
- },
+ "echo": null,
+ "seed": 665911605,
  "reasons": [
-  "Keeps the sound of Blutie's cry, 3 steps lower, because it is one stage further",
-  "Adds an echo"
+  "Made from what the Pokémon is like (Pokémon Glory 1.1)."
  ],
  "by": "Claude (automatic cry)",
- "at": "2026-11-23T08:24:02.000Z"
+ "at": "2027-01-02T00:00:00.000Z"
 }

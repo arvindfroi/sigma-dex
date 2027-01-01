@@ -102,6 +102,7 @@ learnset:
     - {level: 62, move: Double-Edge}
     - {level: 64, move: Fire Blast}
     - {level: 66, move: Power Gem}
+    - {level: 70, move: Eruption}
     - {level: 84, move: Overheat}
   # e.g. [Cut, Solar Beam] - only the game's TMs and HMs
   tm_hm: [Roar, Toxic, Hidden Power, Sunny Day, Hyper Beam, Light Screen, Protect,
@@ -111,10 +112,10 @@ learnset:
           Giga Impact, Rock Polish, Stone Edge, Stealth Rock, Captivate, Rock Slide,
           Sleep Talk, Natural Gift, Swagger, Substitute, Flash Cannon, Heavy Slam,
           Flame Charge, Bulldoze, Mystical Fire, High Horsepower, Body Press, Meteor Beam,
-          Scorching Sands, Strength, Rock Smash]
+          Scorching Sands, Strength, Rock Smash, Explosion]
   # moves a move tutor can teach it
   tutor: [Ancient Power, Body Slam, Earth Power, Fire Fang, Fire Punch, Flare Blitz,
-          Heat Wave, Iron Head, Power Gem, Curse, Endeavor, Dust Devil]
+          Heat Wave, Iron Head, Power Gem, Curse, Endeavor, Dust Devil, Eruption]
   egg: []                # only needed for the first stage of an evolution line
 
 # --- Where it is found ---

@@ -1,41 +1,40 @@
 {
  "v": 1,
- "seed": 372543828,
+ "seed": 1435920654,
  "layers": [
   {
-   "dex": 361,
-   "semi": 1.43,
+   "dex": 447,
+   "semi": 0,
    "gain": 1,
    "at": 0,
    "rev": false
   },
   {
-   "dex": 238,
-   "semi": 3.66,
-   "gain": 0.51,
-   "at": 0.02,
+   "dex": 215,
+   "semi": 3,
+   "gain": 0.6,
+   "at": 0.22,
    "rev": false
   },
   {
-   "dex": 475,
-   "semi": 0.04,
-   "gain": 0.26,
-   "at": 0.01,
+   "dex": 358,
+   "semi": 0,
+   "gain": 0.3,
+   "at": 0.3,
    "rev": false
   }
  ],
- "stretch": 0.9930518672408536,
+ "stretch": 1.0,
  "sweep": 0,
- "tone": 0.76,
+ "tone": 0,
  "drive": 0,
- "len": 1.6,
+ "len": 0.65,
  "vib": null,
  "ring": null,
  "echo": null,
  "reasons": [
-  "Keeps the sound of Glacépée's cry, 3 steps higher, because it is one stage earlier",
-  "Without the wobble"
+  "Made from what the Pokémon is like (Pokémon Glory 1.1)."
  ],
  "by": "Claude (automatic cry)",
- "at": "2026-12-21T13:13:03.000Z"
+ "at": "2027-01-02T00:00:00.000Z"
 }

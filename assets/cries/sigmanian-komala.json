@@ -1,35 +1,36 @@
 {
  "v": 1,
- "seed": 2509645698,
+ "seed": 953657475,
  "layers": [
   {
-   "dex": 216,
-   "semi": 1.93,
-   "gain": 1.0,
-   "at": 0.0,
+   "dex": 327,
+   "semi": 2,
+   "gain": 1,
+   "at": 0,
    "rev": false
   },
   {
-   "dex": 427,
-   "semi": 4.53,
-   "gain": 0.5,
-   "at": 0.04,
+   "dex": 316,
+   "semi": -1,
+   "gain": 0.7,
+   "at": 0.38,
    "rev": false
   }
  ],
- "stretch": 1.0,
- "sweep": 0.0,
- "tone": 0.0,
- "drive": 0.0,
- "len": 1.6,
- "vib": null,
+ "stretch": 1.15,
+ "sweep": -2.5,
+ "tone": 0,
+ "drive": 0,
+ "len": 0.8,
+ "vib": {
+  "rate": 3.5,
+  "depth": 0.7
+ },
  "ring": null,
  "echo": null,
  "reasons": [
-  "Starts from Teddiursa's cry: its footprint is Teddiursa's, a similar body plan, also Normal",
-  "Higher by 2 steps, it is smaller than Teddiursa",
-  "Mixed with a quieter Buneary (a similar body plan, also Normal)"
+  "Made from what the Pokémon is like (Pokémon Glory 1.1)."
  ],
  "by": "Claude (automatic cry)",
- "at": "2026-11-23T08:24:02.000Z"
+ "at": "2027-01-02T00:00:00.000Z"
 }

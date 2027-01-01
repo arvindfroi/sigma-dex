@@ -95,6 +95,7 @@ learnset:
     - {level: 47, move: Earth Power}
     - {level: 47, move: Rain Dance}
     - {level: 50, move: Wave Crash}
+    - {level: 52, move: Shore Up}
     - {level: 56, move: Hydro Pump}
   # e.g. [Cut, Solar Beam] - only the game's TMs and HMs
   tm_hm: [Water Pulse, Toxic, Hail, Hidden Power, Taunt, Ice Beam, Blizzard, Hyper Beam,
@@ -152,7 +153,7 @@ assets:
   front_anim:            # anim_front.png 64x128, two frames stacked
   back_sprite:           # back.png       64x64, same 16 colors as the front
   icon:                  # icon.png       32x64, two frames stacked
-  footprint: "hgss:38"
+  footprint: "hgss:38"   # footprint.png  16x16, black and white
   shiny_palette: "assets/shiny/subwaysurfer.json"
   cry: "assets/cries/subwaysurfer.json" # sound file
 

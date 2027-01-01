@@ -197,7 +197,8 @@ moves:
   pp: 10
   target: one opponent
   contact: true
-  effect: 'The three heads spin and strike one after the other: it hits three times in one turn. It is a spinning move, so Spinner boosts it.'
+  effect: 'The three heads spin and strike one after the other: it hits three times in one turn. It is
+    a spinning move, so Spinner boosts it.'
   similar_to: Surging Strikes
   designer: Arvind
 - id: hades-gate
@@ -231,6 +232,19 @@ moves:
   effect_chance: 10
   similar_to: Freeze-Dry
   designer: Emil
+- id: herald-of-the-apocalypse
+  name: Herald of the Apocalypse
+  type: Dark
+  category: status
+  accuracy: 100
+  pp: 10
+  target: one opponent
+  effect: Hands the user's own stat changes over to the target, always as drops. +3 Attack on the user
+    becomes -3 Attack on the target, and -3 becomes -3 too. The user's own stat changes are gone afterwards.
+    Fails if the user has none.
+  notes: 'Arvind 24 Dec 2026: "overfører sine statchanges til motstander (1) men det blir alltid negativt".
+    Type Dark, 100 accuracy and 10 PP are Claude''s choice.'
+  designer: Arvind
 - id: hidden-spur
   name: Hidden Spur
   type: Dark
@@ -553,6 +567,17 @@ moves:
   effect: Work like synthesis, but if full HP works like victory dance
   similar_to: Synthesis
   designer: Emil & Arvind
+- id: supernova
+  name: Supernova
+  type: Fire
+  category: special
+  power: 250
+  accuracy: 100
+  pp: 5
+  target: all others
+  effect: The user bursts like a star, hitting all others. It uses its best attack stat. The user faints.
+  designer: Emil
+  implemented: true
 - id: toxic-love
   name: Toxic Love
   type: Poison
@@ -589,16 +614,3 @@ moves:
   effect: The user launches a blackened skull that explodes on impact and rots the targets from within.
     It deals damage and always poisons the target when it hits.
   designer: Emil
-- id: herald-of-the-apocalypse
-  name: Herald of the Apocalypse
-  type: Dark
-  category: status
-  accuracy: 100
-  pp: 10
-  target: one opponent
-  effect: Hands the user's own stat changes over to the target, always as drops. +3 Attack on the user becomes
-    -3 Attack on the target, and -3 becomes -3 too. The user's own stat changes are gone afterwards. Fails
-    if the user has none.
-  notes: 'Arvind 24 Dec 2026: "overfører sine statchanges til motstander (1) men det blir alltid negativt".
-    Type Dark, 100 accuracy and 10 PP are Claude''s choice.'
-  designer: Arvind

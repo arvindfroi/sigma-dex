@@ -78,18 +78,24 @@ learnset:
     - {level: 13, move: Rock Throw}
     - {level: 15, move: Struggle Bug}
     - {level: 16, move: Bug Bite}
+    - {level: 18, move: Focus Energy}
     - {level: 20, move: Ancient Power}
+    - {level: 24, move: Bullet Seed}
+    - {level: 28, move: Lock-On}
     - {level: 35, move: Snipe Shot}
     - {level: 38, move: Bug Buzz}
     - {level: 40, move: Power Gem}
     - {level: 41, move: Iron Defense}
+    - {level: 44, move: Nasty Plot}
+    - {level: 47, move: Gunk Shot}
     - {level: 50, move: Sticky Web}
     - {level: 52, move: Dust Devil}
+    - {level: 56, move: Electro Shot}
   # e.g. [Cut, Solar Beam] - only the game's TMs and HMs
   tm_hm: [Toxic, Hidden Power, Hyper Beam, Protect, Frustration, Return, Sandstorm,
           Rock Tomb, Facade, Secret Power, Rest, Endure, Silver Wind, Giga Impact,
           Stone Edge, Stealth Rock, Captivate, Rock Slide, Sleep Talk, Swagger, Substitute,
-          Meteor Beam]
+          Meteor Beam, Bullet Seed]
   # moves a move tutor can teach it
   tutor: [Earth Power, Body Slam, Dust Devil]
   egg: []                # only needed for the first stage of an evolution line

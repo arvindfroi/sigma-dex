@@ -1,33 +1,40 @@
 {
  "v": 1,
- "seed": 3287978589,
+ "seed": 9930689,
  "layers": [
   {
    "dex": 451,
-   "semi": 2.19,
-   "gain": 1.0,
-   "at": 0.0,
+   "semi": -3,
+   "gain": 1,
+   "at": 0,
    "rev": false
   },
   {
-   "dex": 290,
-   "semi": -2.46,
-   "gain": 0.57,
-   "at": 0.06,
+   "dex": 336,
+   "semi": -2,
+   "gain": 0.5,
+   "at": 0.1,
+   "rev": false
+  },
+  {
+   "dex": 193,
+   "semi": -5,
+   "gain": 0.4,
+   "at": 0.05,
    "rev": false
   }
  ],
- "stretch": 0.911,
- "sweep": 1.98,
- "tone": 0.03,
- "drive": 0.0,
- "len": 1.6,
+ "stretch": 1.0,
+ "sweep": 0,
+ "tone": 0,
+ "drive": 0,
+ "len": 1.1,
  "vib": null,
  "ring": null,
  "echo": null,
  "reasons": [
-  "Keeps the sound of Dreadipede's cry, 2 steps lower, because it is one stage further"
+  "Made from what the Pokémon is like (Pokémon Glory 1.1)."
  ],
  "by": "Claude (automatic cry)",
- "at": "2026-11-23T08:24:02.000Z"
+ "at": "2027-01-02T00:00:00.000Z"
 }

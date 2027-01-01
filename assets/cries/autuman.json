@@ -1,36 +1,40 @@
 {
  "v": 1,
- "seed": 3700818156,
  "layers": [
   {
-   "dex": 275,
-   "semi": 2.09,
+   "dex": 57,
+   "semi": -2,
    "gain": 1.0,
    "at": 0.0,
    "rev": false
   },
   {
-   "dex": 454,
-   "semi": -0.43,
-   "gain": 0.49,
-   "at": 0.12,
+   "dex": 275,
+   "semi": -1,
+   "gain": 0.8,
+   "at": 0.05,
    "rev": false
+  },
+  {
+   "dex": 123,
+   "semi": -3,
+   "gain": 0.45,
+   "at": 0.27,
+   "rev": true
   }
  ],
- "stretch": 0.89,
- "sweep": 0.0,
+ "stretch": 0.9,
+ "sweep": -1.0,
  "tone": 0.0,
- "drive": 0.0,
- "len": 0.72,
+ "drive": 0.15,
+ "len": 0.77,
  "vib": null,
  "ring": null,
  "echo": null,
+ "seed": 756177974,
  "reasons": [
-  "Starts from Shiftry's cry: its footprint comes from Shiftry's line, same body plan, also Grass",
-  "Higher by 2 steps, it is taller than Shiftry",
-  "Mixed with a quieter Toxicroak (same body plan, also Fighting)",
-  "Its Grass/Fighting side gives said quicker, cut short"
+  "Made from what the Pokémon is like (Pokémon Glory 1.1)."
  ],
  "by": "Claude (automatic cry)",
- "at": "2026-11-23T08:24:02.000Z"
+ "at": "2027-01-02T00:00:00.000Z"
 }

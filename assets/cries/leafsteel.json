@@ -1,33 +1,40 @@
 {
  "v": 1,
- "seed": 2534765044,
+ "seed": 2139387225,
  "layers": [
   {
-   "dex": 1,
-   "semi": -3.83,
+   "dex": 387,
+   "semi": -5,
    "gain": 1.0,
    "at": 0.0,
    "rev": false
   },
   {
-   "dex": 387,
-   "semi": -8.07,
-   "gain": 0.55,
+   "dex": 153,
+   "semi": -4,
+   "gain": 0.7,
    "at": 0.1,
+   "rev": false
+  },
+  {
+   "dex": 141,
+   "semi": -1,
+   "gain": 0.35,
+   "at": 0.55,
    "rev": false
   }
  ],
- "stretch": 1.09,
+ "stretch": 1.0,
  "sweep": 0.0,
- "tone": -0.14,
+ "tone": -0.1,
  "drive": 0.0,
- "len": 1.6,
+ "len": 1.0,
  "vib": null,
  "ring": null,
  "echo": null,
  "reasons": [
-  "Keeps the sound of Leaflet's cry, 2 steps lower, because it is one stage further"
+  "Made from what the Pokémon is like (Pokémon Glory 1.1)."
  ],
  "by": "Claude (automatic cry)",
- "at": "2026-11-23T08:24:02.000Z"
+ "at": "2027-01-02T00:00:00.000Z"
 }

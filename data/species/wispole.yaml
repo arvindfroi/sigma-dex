@@ -52,6 +52,9 @@ evolutions:
   - into: croakble
     method: level
     level: 30
+  - into: croakble
+    method: item
+    item: Water Stone
 
 # --- Forms: other forms of this Pokemon (only what differs from the normal form) ---
 forms: []
@@ -135,7 +138,7 @@ assets:
   front_anim:            # anim_front.png 64x128, two frames stacked
   back_sprite:           # back.png       64x64, same 16 colors as the front
   icon:                  # icon.png       32x64, two frames stacked
-  footprint: "hgss:60"
+  footprint: "hgss:60"   # footprint.png  16x16, black and white
   shiny_palette: "assets/shiny/wispole.json"
   cry: "assets/cries/wispole.json" # sound file
 

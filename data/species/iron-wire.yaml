@@ -94,7 +94,8 @@ learnset:
   tm_hm: [Toxic, Hidden Power, Sunny Day, Hyper Beam, Light Screen, Protect, Rain Dance,
           Frustration, Solar Beam, Thunderbolt, Thunder, Return, Double Team, Reflect,
           Facade, Rest, Energy Ball, Fling, Charge Beam, Endure, Giga Impact, Thunder Wave,
-          Sleep Talk, Swagger, Substitute, Electroweb, Eerie Impulse, Electric Terrain, Flash]
+          Sleep Talk, Swagger, Substitute, Electroweb, Eerie Impulse, Electric Terrain,
+          Flash, Explosion]
   # moves a move tutor can teach it
   tutor: [Dazzling Gleam, Thunder Punch, Volt Switch, Heat Wave, Earth Power]
   egg: []                # only needed for the first stage of an evolution line
@@ -138,7 +139,7 @@ assets:
   front_anim:            # anim_front.png 64x128, two frames stacked
   back_sprite:           # back.png       64x64, same 16 colors as the front
   icon:                  # icon.png       32x64, two frames stacked
-  footprint: "hgss:70"
+  footprint: "hgss:70"   # footprint.png  16x16, black and white
   shiny_palette: "assets/shiny/iron-wire.json"
   cry: "assets/cries/iron-wire.json" # sound file
 

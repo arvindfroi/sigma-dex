@@ -1,39 +1,36 @@
 {
  "v": 1,
- "seed": 2046397783,
+ "seed": 1397598359,
  "layers": [
   {
-   "dex": 70,
-   "semi": 0.99,
+   "dex": 316,
+   "semi": 0,
    "gain": 1.0,
    "at": 0.0,
    "rev": false
   },
   {
-   "dex": 209,
-   "semi": 3.53,
-   "gain": 0.5,
-   "at": 0.07,
+   "dex": 35,
+   "semi": -5,
+   "gain": 0.7,
+   "at": 0.2,
    "rev": false
   }
  ],
  "stretch": 1.0,
  "sweep": 0.0,
- "tone": 0.33,
+ "tone": 0.0,
  "drive": 0.0,
- "len": 1.6,
+ "len": 0.7,
  "vib": {
-  "rate": 7.61,
-  "depth": 0.44
+  "rate": 9,
+  "depth": 0.6
  },
  "ring": null,
  "echo": null,
  "reasons": [
-  "Starts from Weepinbell's cry: same body plan, also Poison",
-  "Higher by 1 step, it is taller than Weepinbell",
-  "Mixed with a quieter Snubbull (also Fairy, same egg group)",
-  "Its Poison/Fairy side gives a wobble in the voice, a brighter sound"
+  "Made from what the Pokémon is like (Pokémon Glory 1.1)."
  ],
  "by": "Claude (automatic cry)",
- "at": "2026-11-23T08:24:02.000Z"
+ "at": "2027-01-02T00:00:00.000Z"
 }

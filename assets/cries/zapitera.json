@@ -1,40 +1,46 @@
 {
  "v": 1,
- "seed": 670945569,
+ "seed": 1737390375,
  "layers": [
   {
-   "dex": 81,
-   "semi": -8.91,
+   "dex": 233,
+   "semi": -4,
    "gain": 1.0,
    "at": 0.0,
    "rev": false
   },
   {
-   "dex": 180,
-   "semi": -12.0,
-   "gain": 0.6,
-   "at": 0.06,
+   "dex": 145,
+   "semi": 1,
+   "gain": 0.9,
+   "at": 0.3,
+   "rev": false
+  },
+  {
+   "dex": 137,
+   "semi": -7,
+   "gain": 0.45,
+   "at": 0.0,
    "rev": false
   }
  ],
- "stretch": 1.077,
+ "stretch": 0.87,
  "sweep": 0.0,
- "tone": 0.47,
+ "tone": 0.0,
  "drive": 0.0,
- "len": 1.6,
- "vib": {
-  "rate": 8.02,
-  "depth": 0.44
- },
+ "len": 1.1,
+ "vib": null,
  "ring": {
-  "hz": 73.21,
-  "mix": 0.22
+  "hz": 100,
+  "mix": 0.2
  },
- "echo": null,
+ "echo": {
+  "ms": 90,
+  "gain": 0.2
+ },
  "reasons": [
-  "Keeps the sound of Sparktera's cry, 3 steps lower, because it is one stage further",
-  "Adds a wobble"
+  "Made from what the Pokémon is like (Pokémon Glory 1.1)."
  ],
  "by": "Claude (automatic cry)",
- "at": "2026-11-23T08:24:02.000Z"
+ "at": "2027-01-02T00:00:00.000Z"
 }

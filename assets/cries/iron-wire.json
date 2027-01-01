@@ -1,39 +1,43 @@
 {
  "v": 1,
- "seed": 2897894943,
+ "seed": 533916166,
  "layers": [
   {
-   "dex": 311,
-   "semi": -2.76,
+   "dex": 69,
+   "semi": 2,
    "gain": 1.0,
    "at": 0.0,
    "rev": false
   },
   {
-   "dex": 312,
-   "semi": -7.4,
-   "gain": 0.62,
-   "at": 0.1,
+   "dex": 137,
+   "semi": -5,
+   "gain": 0.45,
+   "at": 0.25,
+   "rev": false
+  },
+  {
+   "dex": 81,
+   "semi": 4,
+   "gain": 0.5,
+   "at": 0.05,
    "rev": false
   }
  ],
  "stretch": 1.0,
  "sweep": 0.0,
- "tone": 0.58,
+ "tone": 0.0,
  "drive": 0.0,
- "len": 1.6,
+ "len": 1.05,
  "vib": null,
  "ring": {
-  "hz": 117.87,
-  "mix": 0.29
+  "hz": 115,
+  "mix": 0.35
  },
  "echo": null,
  "reasons": [
-  "Starts from Plusle's cry: a similar body plan, also Electric",
-  "Lower by 3 steps, it is taller than Plusle",
-  "Mixed with a quieter Minun (a similar body plan, also Electric)",
-  "Its Electric side gives a metallic buzz, a brighter sound"
+  "Made from what the Pokémon is like (Pokémon Glory 1.1)."
  ],
  "by": "Claude (automatic cry)",
- "at": "2026-11-23T08:24:02.000Z"
+ "at": "2027-01-02T00:00:00.000Z"
 }

@@ -1,44 +1,46 @@
 {
  "v": 1,
- "seed": 1555701273,
+ "seed": 570384908,
  "layers": [
   {
-   "dex": 220,
-   "semi": -7.66,
+   "dex": 86,
+   "semi": -10,
    "gain": 1.0,
    "at": 0.0,
    "rev": false
   },
   {
-   "dex": 363,
-   "semi": -6.54,
-   "gain": 0.62,
-   "at": 0.04,
+   "dex": 365,
+   "semi": -5,
+   "gain": 0.85,
+   "at": 0.2,
    "rev": false
   },
   {
-   "dex": 473,
-   "semi": -4.89,
-   "gain": 0.28,
-   "at": 0.04,
+   "dex": 464,
+   "semi": -4,
+   "gain": 0.45,
+   "at": 0.1,
    "rev": false
   }
  ],
- "stretch": 1.156,
+ "stretch": 0.78,
  "sweep": 0.0,
- "tone": -0.82,
+ "tone": 0.25,
  "drive": 0.0,
- "len": 1.6,
+ "len": 1.1,
  "vib": null,
- "ring": null,
+ "ring": {
+  "hz": 55,
+  "mix": 0.2
+ },
  "echo": {
-  "ms": 85.0,
-  "gain": 0.27
+  "ms": 110,
+  "gain": 0.2
  },
  "reasons": [
-  "Keeps the sound of Narburr's cry, 3 steps lower, because it is one stage further",
-  "Adds a low Mamoswine under it, because it is bigger"
+  "Made from what the Pokémon is like (Pokémon Glory 1.1)."
  ],
  "by": "Claude (automatic cry)",
- "at": "2026-11-23T08:24:02.000Z"
+ "at": "2027-01-02T00:00:00.000Z"
 }

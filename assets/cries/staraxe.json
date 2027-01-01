@@ -1,45 +1,40 @@
 {
  "v": 1,
- "seed": 1272596743,
+ "seed": 638626763,
  "layers": [
   {
-   "dex": 328,
-   "semi": -6.07,
+   "dex": 6,
+   "semi": -2,
    "gain": 1,
    "at": 0,
    "rev": false
   },
   {
-   "dex": 5,
-   "semi": -3.44,
-   "gain": 0.51,
-   "at": 0.06,
+   "dex": 149,
+   "semi": -3,
+   "gain": 0.65,
+   "at": 0.12,
    "rev": false
   },
   {
-   "dex": 6,
-   "semi": -4.32,
-   "gain": 0.27,
-   "at": 0.01,
+   "dex": 462,
+   "semi": 0,
+   "gain": 0.55,
+   "at": 0.35,
    "rev": false
   }
  ],
- "stretch": 1.1501031863486335,
- "sweep": 0,
+ "stretch": 1.0,
+ "sweep": 2,
+ "tone": 0.2,
+ "drive": 0.15,
+ "len": 1.2,
  "vib": null,
  "ring": null,
- "echo": {
-  "ms": 128,
-  "gain": 0.3
- },
- "tone": -0.57,
- "drive": 0.7,
- "len": 1.6,
+ "echo": null,
  "reasons": [
-  "Keeps the sound of Fusorax's cry, 3 steps lower, because it is one stage further",
-  "Adds a low Charizard under it, because it is bigger",
-  "A rougher edge, it is bigger"
+  "Made from what the Pokémon is like (Pokémon Glory 1.1)."
  ],
  "by": "Claude (automatic cry)",
- "at": "2026-12-21T13:13:03.000Z"
+ "at": "2027-01-02T00:00:00.000Z"
 }

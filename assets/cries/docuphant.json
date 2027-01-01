@@ -1,36 +1,40 @@
 {
  "v": 1,
- "seed": 226029201,
+ "seed": 3988771107,
  "layers": [
   {
-   "dex": 232,
-   "semi": 2.56,
-   "gain": 1.0,
-   "at": 0.0,
+   "dex": 231,
+   "semi": -4,
+   "gain": 1,
+   "at": 0,
    "rev": false
   },
   {
-   "dex": 221,
-   "semi": 3.39,
-   "gain": 0.52,
-   "at": 0.1,
+   "dex": 266,
+   "semi": 3,
+   "gain": 0.25,
+   "at": 0.3,
+   "rev": false
+  },
+  {
+   "dex": 143,
+   "semi": -2,
+   "gain": 0.6,
+   "at": 0.55,
    "rev": false
   }
  ],
  "stretch": 1.0,
- "sweep": 0.0,
- "tone": -0.44,
- "drive": 0.5,
- "len": 1.6,
+ "sweep": 0,
+ "tone": 0,
+ "drive": 0,
+ "len": 0.85,
  "vib": null,
  "ring": null,
  "echo": null,
  "reasons": [
-  "Starts from Donphan's cry: its footprint is Donphan's, same body plan, also Ground",
-  "Higher by 3 steps, it is smaller than Donphan",
-  "Mixed with a quieter Piloswine (same body plan, also Ground)",
-  "Its Ground/Dragon side gives a darker sound, a rough edge"
+  "Made from what the Pokémon is like (Pokémon Glory 1.1)."
  ],
  "by": "Claude (automatic cry)",
- "at": "2026-11-23T08:24:02.000Z"
+ "at": "2027-01-02T00:00:00.000Z"
 }

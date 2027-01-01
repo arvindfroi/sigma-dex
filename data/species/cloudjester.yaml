@@ -92,6 +92,7 @@ learnset:
     - {level: 36, move: Agility}
     - {level: 40, move: Dazzling Gleam}
     - {level: 42, move: Parting Shot}
+    - {level: 44, move: Cotton Guard}
     - {level: 46, move: Moonblast}
     - {level: 49, move: Thunderbolt}
     - {level: 52, move: Hurricane}

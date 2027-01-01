@@ -1,19 +1,25 @@
 {
  "v": 1,
- "seed": 1209080198,
  "layers": [
   {
-   "dex": 382,
-   "semi": -7.22,
+   "dex": 321,
+   "semi": -6,
    "gain": 1.0,
    "at": 0.0,
    "rev": false
   },
   {
-   "dex": 340,
-   "semi": -11.97,
-   "gain": 0.55,
-   "at": 0.03,
+   "dex": 389,
+   "semi": -7,
+   "gain": 0.6,
+   "at": 0.1,
+   "rev": false
+  },
+  {
+   "dex": 278,
+   "semi": -2,
+   "gain": 0.35,
+   "at": 0.75,
    "rev": false
   }
  ],
@@ -22,21 +28,16 @@
  "tone": 0.0,
  "drive": 0.0,
  "len": 1.6,
- "vib": {
-  "rate": 8.48,
-  "depth": 0.58
- },
+ "vib": null,
  "ring": null,
  "echo": {
-  "ms": 114.0,
-  "gain": 0.37
+  "ms": 140,
+  "gain": 0.2
  },
+ "seed": 1330685510,
  "reasons": [
-  "Starts from Kyogre's cry: its footprint is Kyogre's, same body plan, also Water",
-  "Lower by 7 steps, it is taller than Kyogre",
-  "Mixed with a quieter Whiscash (same body plan, both types)",
-  "Its Water/Ground side and being legendary gives a wobble in the voice, an echo, drawn out"
+  "Made from what the Pokémon is like (Pokémon Glory 1.1)."
  ],
  "by": "Claude (automatic cry)",
- "at": "2026-11-23T08:24:02.000Z"
+ "at": "2027-01-02T00:00:00.000Z"
 }

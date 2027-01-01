@@ -1,34 +1,39 @@
 {
  "v": 1,
- "seed": 2802142375,
  "layers": [
   {
    "dex": 294,
-   "semi": -5.4,
-   "gain": 1.0,
+   "semi": -6,
+   "gain": 0.9,
    "at": 0.0,
    "rev": false
   },
   {
-   "dex": 210,
-   "semi": -5.25,
-   "gain": 0.37,
-   "at": 0.0,
+   "dex": 488,
+   "semi": -7,
+   "gain": 0.75,
+   "at": 0.09,
    "rev": false
   }
  ],
- "stretch": 1.072,
- "sweep": -2.54,
- "tone": -0.25,
+ "stretch": 1.0,
+ "sweep": -1.0,
+ "tone": -0.2,
  "drive": 0.0,
- "len": 1.6,
- "vib": null,
+ "len": 1.0,
+ "vib": {
+  "rate": 4,
+  "depth": 0.25
+ },
  "ring": null,
- "echo": null,
+ "echo": {
+  "ms": 130,
+  "gain": 0.3
+ },
+ "seed": 3423200843,
  "reasons": [
-  "Keeps the sound of Julius's cry, 3 steps lower, because it is one stage further",
-  "Adds a low Granbull under it, because it is bigger"
+  "Made from what the Pokémon is like (Pokémon Glory 1.1)."
  ],
  "by": "Claude (automatic cry)",
- "at": "2026-11-23T08:24:02.000Z"
+ "at": "2027-01-02T00:00:00.000Z"
 }

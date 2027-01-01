@@ -1,39 +1,40 @@
 {
  "v": 1,
- "seed": 4166737666,
+ "seed": 58844001,
  "layers": [
   {
-   "dex": 243,
-   "semi": 0.92,
-   "gain": 1,
-   "at": 0,
+   "dex": 215,
+   "semi": -3,
+   "gain": 1.0,
+   "at": 0.0,
    "rev": false
   },
   {
-   "dex": 244,
-   "semi": 2.31,
-   "gain": 0.57,
-   "at": 0.02,
+   "dex": 123,
+   "semi": 1,
+   "gain": 0.65,
+   "at": 0.2,
    "rev": false
+  },
+  {
+   "dex": 336,
+   "semi": -4,
+   "gain": 0.3,
+   "at": 0.0,
+   "rev": true
   }
  ],
- "stretch": 1.22,
- "sweep": 0,
+ "stretch": 1.0,
+ "sweep": 0.0,
+ "tone": 0.0,
+ "drive": 0.0,
+ "len": 0.75,
  "vib": null,
  "ring": null,
- "echo": {
-  "ms": 122,
-  "gain": 0.29
- },
- "tone": 0,
- "drive": 0,
- "len": 0.81,
+ "echo": null,
  "reasons": [
-  "Starts from Raikou's cry: same body plan, legendary too",
-  "Higher by 1 step, it is smaller than Raikou",
-  "Mixed with a quieter Entei (same body plan, legendary too)",
-  "Its Fighting side and being legendary gives cut short, an echo, drawn out"
+  "Made from what the Pokémon is like (Pokémon Glory 1.1)."
  ],
  "by": "Claude (automatic cry)",
- "at": "2026-12-21T13:13:03.000Z"
+ "at": "2027-01-02T00:00:00.000Z"
 }

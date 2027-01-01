@@ -1,34 +1,46 @@
 {
  "v": 1,
- "seed": 1252763320,
  "layers": [
   {
-   "dex": 228,
-   "semi": -3.42,
+   "dex": 353,
+   "semi": -5,
    "gain": 1.0,
    "at": 0.0,
    "rev": false
   },
   {
-   "dex": 285,
-   "semi": -5.99,
-   "gain": 0.61,
-   "at": 0.12,
+   "dex": 429,
+   "semi": -4,
+   "gain": 0.8,
+   "at": 0.05,
+   "rev": false
+  },
+  {
+   "dex": 464,
+   "semi": 0,
+   "gain": 0.9,
+   "at": 0.57,
    "rev": false
   }
  ],
- "stretch": 1.054,
- "sweep": 0.51,
- "tone": 0.24,
+ "stretch": 1.0,
+ "sweep": 0.0,
+ "tone": 0.15,
  "drive": 0.0,
- "len": 1.6,
- "vib": null,
+ "len": 1.05,
+ "vib": {
+  "rate": 8,
+  "depth": 0.3
+ },
  "ring": null,
- "echo": null,
+ "echo": {
+  "ms": 90,
+  "gain": 0.25
+ },
+ "seed": 1373504298,
  "reasons": [
-  "Keeps the sound of Anjane's cry, 2 steps lower, because it is one stage further",
-  "Its pitch rises a little more"
+  "Made from what the Pokémon is like (Pokémon Glory 1.1)."
  ],
  "by": "Claude (automatic cry)",
- "at": "2026-11-23T08:24:02.000Z"
+ "at": "2027-01-02T00:00:00.000Z"
 }

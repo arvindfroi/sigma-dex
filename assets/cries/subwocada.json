@@ -1,39 +1,43 @@
 {
  "v": 1,
- "seed": 4191255396,
+ "seed": 2170155764,
  "layers": [
   {
-   "dex": 451,
-   "semi": -1.46,
-   "gain": 1,
+   "dex": 291,
+   "semi": 3,
+   "gain": 0.6,
    "at": 0,
    "rev": false
   },
   {
-   "dex": 402,
-   "semi": -2.25,
-   "gain": 0.46,
-   "at": 0.04,
+   "dex": 293,
+   "semi": 1,
+   "gain": 1,
+   "at": 0.05,
+   "rev": false
+  },
+  {
+   "dex": 293,
+   "semi": 1,
+   "gain": 0.7,
+   "at": 0.3,
    "rev": false
   }
  ],
- "stretch": 0.84,
+ "stretch": 1.0,
  "sweep": 0,
- "vib": null,
- "ring": {
-  "hz": 114.44,
-  "mix": 0.16
- },
- "echo": null,
- "tone": 0.59,
+ "tone": 0,
  "drive": 0,
- "len": 1.6,
+ "len": 0.7,
+ "vib": {
+  "rate": 11,
+  "depth": 0.5
+ },
+ "ring": null,
+ "echo": null,
  "reasons": [
-  "Starts from Skorupi's cry: same body plan, also Bug, same egg group",
-  "Lower by 1 step, it is taller than Skorupi",
-  "Mixed with a quieter Kricketune (its footprint comes from Kricketune's line, a similar body plan)",
-  "Its Bug/Electric side gives said quicker, a metallic buzz, a brighter sound"
+  "Made from what the Pokémon is like (Pokémon Glory 1.1)."
  ],
  "by": "Claude (automatic cry)",
- "at": "2026-12-21T13:13:03.000Z"
+ "at": "2027-01-02T00:00:00.000Z"
 }

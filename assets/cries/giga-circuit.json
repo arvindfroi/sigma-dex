@@ -1,39 +1,43 @@
 {
  "v": 1,
- "seed": 3739439971,
+ "seed": 2560572132,
  "layers": [
   {
-   "dex": 125,
-   "semi": -2.69,
-   "gain": 1.0,
-   "at": 0.0,
+   "dex": 325,
+   "semi": -2,
+   "gain": 1,
+   "at": 0,
    "rev": false
   },
   {
-   "dex": 181,
-   "semi": -2.42,
-   "gain": 0.53,
-   "at": 0.07,
+   "dex": 325,
+   "semi": 1,
+   "gain": 0.9,
+   "at": 0.28,
+   "rev": false
+  },
+  {
+   "dex": 81,
+   "semi": 3,
+   "gain": 0.45,
+   "at": 0.05,
    "rev": false
   }
  ],
  "stretch": 1.0,
- "sweep": 0.0,
- "tone": 0.44,
- "drive": 0.0,
- "len": 1.6,
- "vib": null,
- "ring": {
-  "hz": 52.37,
-  "mix": 0.26
+ "sweep": 0,
+ "tone": 0,
+ "drive": 0,
+ "len": 0.85,
+ "vib": {
+  "rate": 14,
+  "depth": 0.35
  },
+ "ring": null,
  "echo": null,
  "reasons": [
-  "Starts from Electabuzz's cry: its footprint is Electabuzz's, a similar body plan, also Electric",
-  "Lower by 3 steps, it is taller than Electabuzz",
-  "Mixed with a quieter Ampharos (a similar body plan, also Electric)",
-  "Its Electric side gives a metallic buzz, a brighter sound"
+  "Made from what the Pokémon is like (Pokémon Glory 1.1)."
  ],
  "by": "Claude (automatic cry)",
- "at": "2026-11-23T08:24:02.000Z"
+ "at": "2027-01-02T00:00:00.000Z"
 }

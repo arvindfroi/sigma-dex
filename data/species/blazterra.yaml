@@ -98,6 +98,7 @@ learnset:
     - {level: 54, move: Fire Blast}
     - {level: 58, move: Overheat}
     - {level: 62, move: Hurricane}
+    - {level: 64, move: Eruption}
     - {level: 67, move: Blast Burn}
   # e.g. [Cut, Solar Beam] - only the game's TMs and HMs
   tm_hm: [Dragon Claw, Roar, Toxic, Hidden Power, Sunny Day, Taunt, Hyper Beam, Protect,
@@ -109,7 +110,7 @@ learnset:
           Dual Wingbeat, Scorching Sands, Cut, Fly]
   # moves a move tutor can teach it
   tutor: [Air Slash, Blast Burn, Body Slam, Brave Bird, Fire Fang, Fire Punch, Flare Blitz,
-          Heat Wave, Hurricane, Sky Attack, Defog, Dragon Cheer, Outrage]
+          Heat Wave, Hurricane, Sky Attack, Defog, Dragon Cheer, Outrage, Eruption]
   egg: []                # only needed for the first stage of an evolution line
 
 # --- Where it is found ---
@@ -157,7 +158,7 @@ assets:
   front_anim:            # anim_front.png 64x128, two frames stacked
   back_sprite:           # back.png       64x64, same 16 colors as the front
   icon:                  # icon.png       32x64, two frames stacked
-  footprint: "hgss:6"
+  footprint: "hgss:6"    # footprint.png  16x16, black and white
   shiny_palette: "assets/shiny/blazterra.json"
   cry: "assets/cries/blazterra.json" # sound file
 

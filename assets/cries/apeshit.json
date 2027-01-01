@@ -1,27 +1,33 @@
 {
  "v": 1,
- "seed": 1887523589,
  "layers": [
   {
    "dex": 294,
-   "semi": 0.12,
+   "semi": 5,
    "gain": 1.0,
    "at": 0.0,
    "rev": false
+  },
+  {
+   "dex": 424,
+   "semi": 1,
+   "gain": 0.85,
+   "at": 0.06,
+   "rev": false
   }
  ],
- "stretch": 0.903,
- "sweep": -4.44,
- "tone": 0.23,
+ "stretch": 0.85,
+ "sweep": 0.0,
+ "tone": 0.15,
  "drive": 0.0,
- "len": 1.6,
+ "len": 0.6,
  "vib": null,
  "ring": null,
  "echo": null,
+ "seed": 910466546,
  "reasons": [
-  "Keeps the sound of Julius's cry, 3 steps higher, because it is one stage earlier",
-  "Its pitch falls a little more"
+  "Made from what the Pokémon is like (Pokémon Glory 1.1)."
  ],
  "by": "Claude (automatic cry)",
- "at": "2026-11-23T08:24:02.000Z"
+ "at": "2027-01-02T00:00:00.000Z"
 }

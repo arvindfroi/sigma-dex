@@ -1,39 +1,33 @@
 {
  "v": 1,
- "seed": 2968636967,
+ "seed": 2326531691,
  "layers": [
   {
-   "dex": 438,
-   "semi": 0.59,
+   "dex": 104,
+   "semi": 1,
    "gain": 1.0,
    "at": 0.0,
    "rev": false
   },
   {
-   "dex": 32,
-   "semi": -0.51,
-   "gain": 0.58,
-   "at": 0.03,
+   "dex": 74,
+   "semi": 2,
+   "gain": 0.45,
+   "at": 0.0,
    "rev": false
   }
  ],
- "stretch": 1.0,
+ "stretch": 0.75,
  "sweep": 0.0,
- "tone": -0.61,
+ "tone": -0.15,
  "drive": 0.0,
- "len": 1.6,
- "vib": {
-  "rate": 8.75,
-  "depth": 0.35
- },
+ "len": 0.65,
+ "vib": null,
  "ring": null,
  "echo": null,
  "reasons": [
-  "Starts from Bonsly's cry: same body plan, also Rock",
-  "Higher by 1 step, it is smaller than Bonsly",
-  "Mixed with a quieter Nidoran♂ (a similar body plan, also Poison)",
-  "Its Rock/Poison side gives a darker sound, a wobble in the voice"
+  "Made from what the Pokémon is like (Pokémon Glory 1.1)."
  ],
  "by": "Claude (automatic cry)",
- "at": "2026-11-23T08:24:02.000Z"
+ "at": "2027-01-02T00:00:00.000Z"
 }

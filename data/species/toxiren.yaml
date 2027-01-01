@@ -108,7 +108,7 @@ learnset:
           Reflect, Sludge Bomb, Facade, Rest, Attract, Thief, Focus Blast, Energy Ball,
           Endure, Giga Impact, Flash, Psych Up, Sleep Talk, Poison Jab, Swagger, Substitute,
           Trick Room, Psyshock, Venoshock, Clear Smog, Scald, Draining Kiss, Play Rough,
-          Mystical Fire, Baby-Doll Eyes]
+          Mystical Fire, Baby-Doll Eyes, Explosion]
   # moves a move tutor can teach it
   tutor: [Body Slam, Charm, Curse, Dazzling Gleam, Heal Bell, Hyper Voice, Endeavor,
           Toxic Spikes, Poison Gas]
@@ -153,7 +153,7 @@ assets:
   front_anim:            # anim_front.png 64x128, two frames stacked
   back_sprite:           # back.png       64x64, same 16 colors as the front
   icon:                  # icon.png       32x64, two frames stacked
-  footprint: "hgss:423"
+  footprint: "hgss:423"  # footprint.png  16x16, black and white
   shiny_palette: "assets/shiny/toxiren.json"
   cry: "assets/cries/toxiren.json" # sound file
 

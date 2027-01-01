@@ -1,39 +1,43 @@
 {
  "v": 1,
- "seed": 2569799383,
+ "seed": 4146124019,
  "layers": [
   {
-   "dex": 466,
-   "semi": 0.85,
+   "dex": 68,
+   "semi": -6,
    "gain": 1,
    "at": 0,
    "rev": false
   },
   {
-   "dex": 306,
-   "semi": 2.2,
-   "gain": 0.52,
-   "at": 0.01,
+   "dex": 336,
+   "semi": -2,
+   "gain": 0.45,
+   "at": 0.1,
+   "rev": false
+  },
+  {
+   "dex": 379,
+   "semi": -9,
+   "gain": 0.45,
+   "at": 0,
    "rev": false
   }
  ],
- "stretch": 1.25,
- "sweep": 0,
- "vib": null,
- "ring": {
-  "hz": 114.29,
-  "mix": 0.31
- },
- "echo": null,
+ "stretch": 1.0,
+ "sweep": -2.5,
  "tone": 0,
  "drive": 0,
- "len": 1.6,
+ "len": 1.35,
+ "vib": null,
+ "ring": null,
+ "echo": {
+  "ms": 90,
+  "gain": 0.2
+ },
  "reasons": [
-  "Starts from Electivire's cry: its footprint is Electivire's, a similar body plan",
-  "Higher by 1 step, it is taller than Electivire",
-  "Mixed with a quieter Aggron (a similar body plan, also Steel)",
-  "Its Steel side gives a metallic buzz, drawn out"
+  "Made from what the Pokémon is like (Pokémon Glory 1.1)."
  ],
  "by": "Claude (automatic cry)",
- "at": "2026-12-21T13:13:03.000Z"
+ "at": "2027-01-02T00:00:00.000Z"
 }

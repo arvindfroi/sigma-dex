@@ -58,6 +58,12 @@ evolutions: []
 
 # --- Forms: other forms of this Pokemon (only what differs from the normal form) ---
 forms: []
+# forms:
+#   - name: Winter form    # what the form is called
+#     changes: looks       # looks = only its pictures | battle = its type, stats or ability too
+#     how: It turns white when it snows.   # how and when it changes form
+#     types: [Ice]         # only if they differ
+#     look: It is white with ...           # what it looks like in this form
 
 # --- Moves ---
 learnset:
@@ -102,7 +108,7 @@ learnset:
           Attract, Thief, Endure, Will-O-Wisp, Shadow Claw, Giga Impact, Stone Edge,
           Stealth Rock, Captivate, Rock Slide, Sleep Talk, Natural Gift, Poison Jab,
           Swagger, Substitute, Venoshock, Acid Spray, Bulldoze, High Horsepower, Body Press,
-          Rock Climb]
+          Rock Climb, Explosion]
   # moves a move tutor can teach it
   tutor: [Body Slam, Curse, Poltergeist, Endeavor, Hyper Voice, Seed Bomb]
   egg: []                # only needed for the first stage of an evolution line
@@ -153,7 +159,7 @@ assets:
   front_anim:            # anim_front.png 64x128, two frames stacked
   back_sprite:           # back.png       64x64, same 16 colors as the front
   icon:                  # icon.png       32x64, two frames stacked
-  footprint: "hgss:389"
+  footprint: "hgss:389"  # footprint.png  16x16, black and white
   shiny_palette: "assets/shiny/ghortoise.json"
   cry: "assets/cries/ghortoise.json" # sound file
 

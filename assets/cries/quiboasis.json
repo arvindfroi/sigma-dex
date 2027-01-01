@@ -1,39 +1,43 @@
 {
  "v": 1,
- "seed": 552783601,
+ "seed": 219131184,
  "layers": [
   {
-   "dex": 484,
-   "semi": 1.26,
+   "dex": 450,
+   "semi": -3,
    "gain": 1,
    "at": 0,
    "rev": false
   },
   {
-   "dex": 150,
-   "semi": -0.34,
-   "gain": 0.46,
-   "at": 0.04,
+   "dex": 22,
+   "semi": 1,
+   "gain": 0.85,
+   "at": 0.12,
+   "rev": false
+  },
+  {
+   "dex": 330,
+   "semi": -5,
+   "gain": 0.45,
+   "at": 0.4,
    "rev": false
   }
  ],
- "stretch": 1.21,
+ "stretch": 1.0,
  "sweep": 0,
+ "tone": 0,
+ "drive": 0,
+ "len": 1.55,
  "vib": null,
  "ring": null,
  "echo": {
-  "ms": 62,
-  "gain": 0.32
+  "ms": 140,
+  "gain": 0.25
  },
- "tone": -0.63,
- "drive": 0,
- "len": 1.6,
  "reasons": [
-  "Starts from Palkia's cry: same body plan, also Dragon, legendary too",
-  "Higher by 1 step, it is smaller than Palkia",
-  "Mixed with a quieter Mewtwo (same body plan, legendary too)",
-  "Its Rock/Dragon side and being legendary gives a darker sound, an echo, drawn out"
+  "Made from what the Pokémon is like (Pokémon Glory 1.1)."
  ],
  "by": "Claude (automatic cry)",
- "at": "2026-12-21T13:13:03.000Z"
+ "at": "2027-01-02T00:00:00.000Z"
 }

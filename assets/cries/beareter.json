@@ -1,36 +1,40 @@
 {
  "v": 1,
- "seed": 2579903413,
  "layers": [
   {
-   "dex": 213,
-   "semi": -3.27,
-   "gain": 1,
-   "at": 0,
+   "dex": 446,
+   "semi": -2,
+   "gain": 1.0,
+   "at": 0.0,
    "rev": false
   },
   {
-   "dex": 416,
-   "semi": -7.35,
-   "gain": 0.63,
-   "at": 0.03,
+   "dex": 423,
+   "semi": -6,
+   "gain": 0.6,
+   "at": 0.05,
+   "rev": false
+  },
+  {
+   "dex": 224,
+   "semi": -4,
+   "gain": 0.7,
+   "at": 0.32,
    "rev": false
   }
  ],
- "stretch": 0.83,
- "sweep": 0,
+ "stretch": 0.9,
+ "sweep": 0.0,
+ "tone": -0.1,
+ "drive": 0.0,
+ "len": 0.85,
  "vib": null,
  "ring": null,
  "echo": null,
- "tone": -0.47,
- "drive": 0,
- "len": 1.6,
+ "seed": 2539207922,
  "reasons": [
-  "Starts from Shuckle's cry: its footprint is Shuckle's, a similar body plan, both types",
-  "Lower by 3 steps, it is taller than Shuckle",
-  "Mixed with a quieter Vespiquen (a similar body plan, also Bug)",
-  "Its Bug/Rock side gives said quicker, a darker sound"
+  "Made from what the Pokémon is like (Pokémon Glory 1.1)."
  ],
  "by": "Claude (automatic cry)",
- "at": "2026-12-21T13:13:03.000Z"
+ "at": "2027-01-02T00:00:00.000Z"
 }

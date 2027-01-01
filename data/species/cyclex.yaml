@@ -96,7 +96,7 @@ learnset:
           Sandstorm, Rock Tomb, Facade, Secret Power, Rest, Attract, Thief, Fling, Endure,
           Giga Impact, Stone Edge, Stealth Rock, Captivate, Rock Slide, Sleep Talk,
           Natural Gift, Poison Jab, Swagger, Substitute, Bulldoze, High Horsepower,
-          Body Press, Scorching Sands, Strength, Rock Smash]
+          Body Press, Scorching Sands, Strength, Rock Smash, Explosion]
   # moves a move tutor can teach it
   tutor: [Body Slam, Curse, Earth Power, Endeavor, Iron Head]
   egg: [Curse]           # only needed for the first stage of an evolution line

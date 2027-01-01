@@ -1,36 +1,40 @@
 {
  "v": 1,
- "seed": 4258835511,
+ "seed": 343696625,
  "layers": [
   {
-   "dex": 54,
-   "semi": -0.36,
+   "dex": 52,
+   "semi": -4,
    "gain": 1.0,
    "at": 0.0,
    "rev": false
   },
   {
-   "dex": 158,
-   "semi": -1.87,
-   "gain": 0.56,
-   "at": 0.11,
+   "dex": 418,
+   "semi": -3,
+   "gain": 0.75,
+   "at": 0.1,
    "rev": false
+  },
+  {
+   "dex": 419,
+   "semi": -2,
+   "gain": 0.35,
+   "at": 0.0,
+   "rev": true
   }
  ],
- "stretch": 1.09,
- "sweep": 0.0,
- "tone": -0.32,
+ "stretch": 1.0,
+ "sweep": 1.5,
+ "tone": 0.0,
  "drive": 0.0,
- "len": 1.6,
- "vib": {
-  "rate": 5.81,
-  "depth": 0.56
- },
+ "len": 1.0,
+ "vib": null,
  "ring": null,
  "echo": null,
  "reasons": [
-  "Keeps the sound of Aquat's cry, 3 steps lower, because it is one stage further"
+  "Made from what the Pokémon is like (Pokémon Glory 1.1)."
  ],
  "by": "Claude (automatic cry)",
- "at": "2026-11-23T08:24:02.000Z"
+ "at": "2027-01-02T00:00:00.000Z"
 }

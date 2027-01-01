@@ -1,41 +1,40 @@
 {
  "v": 1,
- "seed": 4039768523,
+ "seed": 291453391,
  "layers": [
   {
-   "dex": 133,
-   "semi": -4.81,
+   "dex": 261,
+   "semi": -10,
    "gain": 1.0,
    "at": 0.0,
    "rev": false
   },
   {
-   "dex": 399,
-   "semi": -3.41,
-   "gain": 0.51,
-   "at": 0.05,
+   "dex": 59,
+   "semi": 1,
+   "gain": 0.75,
+   "at": 0.0,
    "rev": false
   },
   {
-   "dex": 162,
-   "semi": -3.59,
-   "gain": 0.38,
-   "at": 0.01,
+   "dex": 107,
+   "semi": -5,
+   "gain": 0.55,
+   "at": 0.5,
    "rev": false
   }
  ],
- "stretch": 0.916,
+ "stretch": 0.85,
  "sweep": 0.0,
- "tone": 0.1,
- "drive": 0.0,
- "len": 0.76,
+ "tone": 0.0,
+ "drive": 0.15,
+ "len": 1.05,
  "vib": null,
  "ring": null,
  "echo": null,
  "reasons": [
-  "Keeps the sound of Lapper's cry, 2 steps lower, because it is one stage further",
-  "Adds a low Furret under it, because it is bigger"
+  "Made from what the Pokémon is like (Pokémon Glory 1.1)."
  ],
  "by": "Claude (automatic cry)",
- "at": "2026-11-23T08:24:02.000Z"
+ "at": "2027-01-02T00:00:00.000Z"
 }

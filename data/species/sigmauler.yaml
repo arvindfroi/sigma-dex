@@ -98,7 +98,7 @@ learnset:
           Rock Tomb, Facade, Rest, Attract, Focus Blast, Fling, Endure, Drain Punch,
           Giga Impact, Rock Polish, Stone Edge, Stealth Rock, Rock Slide, Sleep Talk,
           Swagger, Substitute, Heavy Slam, Low Sweep, Bulldoze, Body Press, Meteor Beam,
-          Strength, Rock Smash]
+          Strength, Rock Smash, Explosion]
   # moves a move tutor can teach it
   tutor: [Ancient Power, Body Slam, Close Combat, Counter, Curse, Earth Power, Endeavor,
           Ice Punch, Iron Head, Power Gem, Power-Up Punch, Thunder Punch, Zen Headbutt,
@@ -151,7 +151,7 @@ assets:
   front_anim:            # anim_front.png 64x128, two frames stacked
   back_sprite:           # back.png       64x64, same 16 colors as the front
   icon:                  # icon.png       32x64, two frames stacked
-  footprint: "hgss:76"
+  footprint: "hgss:76"   # footprint.png  16x16, black and white
   shiny_palette: "assets/shiny/sigmauler.json"
   cry: "assets/cries/sigmauler.json" # sound file
 

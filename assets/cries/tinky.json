@@ -1,19 +1,19 @@
 {
  "v": 1,
- "seed": 369510312,
+ "seed": 1640469573,
  "layers": [
   {
-   "dex": 390,
-   "semi": 1.02,
+   "dex": 190,
+   "semi": 5,
    "gain": 1.0,
    "at": 0.0,
    "rev": false
   },
   {
-   "dex": 187,
-   "semi": 0.48,
-   "gain": 0.61,
-   "at": 0.02,
+   "dex": 185,
+   "semi": 7,
+   "gain": 0.45,
+   "at": 0.0,
    "rev": false
   }
  ],
@@ -21,15 +21,16 @@
  "sweep": 0.0,
  "tone": 0.0,
  "drive": 0.0,
- "len": 1.6,
+ "len": 0.6,
  "vib": null,
  "ring": null,
- "echo": null,
+ "echo": {
+  "ms": 35,
+  "gain": 0.3
+ },
  "reasons": [
-  "Starts from Chimchar's cry: its footprint is Chimchar's, same body plan, same egg group",
-  "Higher by 1 step, it is smaller than Chimchar",
-  "Mixed with a quieter Hoppip (same body plan, also Grass)"
+  "Made from what the Pokémon is like (Pokémon Glory 1.1)."
  ],
  "by": "Claude (automatic cry)",
- "at": "2026-11-23T08:24:02.000Z"
+ "at": "2027-01-02T00:00:00.000Z"
 }

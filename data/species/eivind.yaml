@@ -21,7 +21,7 @@ body_color: green        # red blue yellow green black brown purple gray white p
 # --- Battle data ---
 abilities:
   primary: Ball Knowledge
-  secondary:             # optional
+  secondary: Iron Heel   # optional
   hidden: Skill Link     # optional
 
 base_stats:              # each 1-255
@@ -139,7 +139,7 @@ assets:
   front_anim:            # anim_front.png 64x128, two frames stacked
   back_sprite:           # back.png       64x64, same 16 colors as the front
   icon:                  # icon.png       32x64, two frames stacked
-  footprint: "hgss:107"
+  footprint: "hgss:107"  # footprint.png  16x16, black and white
   shiny_palette: "assets/shiny/eivind.json"
   cry: "assets/cries/eivind.json" # sound file
 

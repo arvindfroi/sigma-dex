@@ -1,44 +1,46 @@
 {
  "v": 1,
- "seed": 1279802952,
  "layers": [
   {
    "dex": 307,
-   "semi": 0.11,
-   "gain": 1,
-   "at": 0,
+   "semi": -7,
+   "gain": 1.0,
+   "at": 0.0,
    "rev": false
   },
   {
-   "dex": 280,
-   "semi": -1.84,
-   "gain": 0.55,
-   "at": 0.07,
+   "dex": 437,
+   "semi": -4,
+   "gain": 0.5,
+   "at": 0.03,
    "rev": false
   },
   {
-   "dex": 308,
-   "semi": -5.12,
-   "gain": 0.29,
-   "at": 0.02,
+   "dex": 358,
+   "semi": -6,
+   "gain": 0.35,
+   "at": 0.26,
    "rev": false
   }
  ],
- "stretch": 1.0895874278293922,
- "sweep": 0,
- "tone": -0.33,
- "drive": 0,
- "len": 1.6,
+ "stretch": 1.0,
+ "sweep": 0.0,
+ "tone": 0.0,
+ "drive": 0.0,
+ "len": 0.96,
  "vib": {
-  "rate": 5.55,
-  "depth": 0.48
+  "rate": 4.5,
+  "depth": 0.3
  },
  "ring": null,
- "echo": null,
+ "echo": {
+  "ms": 110,
+  "gain": 0.25
+ },
+ "seed": 1024401343,
  "reasons": [
-  "Keeps the sound of Minimonk's cry, 2 steps lower, because it is one stage further",
-  "Adds a low Medicham under it, because it is bigger"
+  "Made from what the Pokémon is like (Pokémon Glory 1.1)."
  ],
  "by": "Claude (automatic cry)",
- "at": "2026-12-21T13:13:03.000Z"
+ "at": "2027-01-02T00:00:00.000Z"
 }

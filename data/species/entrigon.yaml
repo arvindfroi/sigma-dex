@@ -102,7 +102,7 @@ learnset:
           Shock Wave, Flamethrower, Fire Blast, Facade, Secret Power, Rest, Attract,
           Overheat, Fling, Charge Beam, Endure, Will-O-Wisp, Giga Impact, Flash,
           Thunder Wave, Sleep Talk, Natural Gift, Swagger, U-turn, Substitute, Flame Charge,
-          Electroweb, Eerie Impulse, Electric Terrain, Nuzzle]
+          Electroweb, Eerie Impulse, Electric Terrain, Nuzzle, Explosion]
   # moves a move tutor can teach it
   tutor: [Body Slam, Fire Punch, Flare Blitz, Heat Wave, Thunder Punch, Volt Switch,
           Zen Headbutt, Supercell Slam]
@@ -155,7 +155,7 @@ assets:
   front_anim:            # anim_front.png 64x128, two frames stacked
   back_sprite:           # back.png       64x64, same 16 colors as the front
   icon:                  # icon.png       32x64, two frames stacked
-  footprint: "hgss:310"
+  footprint: "hgss:310"  # footprint.png  16x16, black and white
   shiny_palette: "assets/shiny/entrigon.json"
   cry: "assets/cries/entrigon.json" # sound file
 

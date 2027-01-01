@@ -102,7 +102,7 @@ learnset:
           Psych Up, Sleep Talk, Grass Knot, Swagger, Substitute, Trick Room, Psyshock,
           Draining Kiss, Misty Terrain, Play Rough]
   # moves a move tutor can teach it
-  tutor: [Charm, Dazzling Gleam, Endeavor, Heal Bell, Power Gem]
+  tutor: [Charm, Dazzling Gleam, Endeavor, Heal Bell, Power Gem, Lunar Dance]
   egg: []                # only needed for the first stage of an evolution line
 
 # --- Where it is found ---

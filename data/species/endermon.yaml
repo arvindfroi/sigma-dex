@@ -74,18 +74,25 @@ learnset:
     - {level: 1, move: Spite}
     - {level: 5, move: Taunt}
     - {level: 10, move: Snarl}
+    - {level: 12, move: Confusion}
     - {level: 15, move: Disable}
     - {level: 16, move: Bite}
     - {level: 20, move: Assurance}
     - {level: 20, move: Sucker Punch}
     - {level: 25, move: Teleport}
+    - {level: 28, move: Psycho Cut}
     - {level: 30, move: Zen Headbutt}
     - {level: 35, move: Crunch}
+    - {level: 38, move: Psyshock}
     - {level: 40, move: Throat Chop}
     - {level: 45, move: Knock Off}
     - {level: 45, move: Psychic}
+    - {level: 48, move: Expanding Force}
     - {level: 50, move: Night Slash}
+    - {level: 53, move: Psychic Fangs}
     - {level: 55, move: Phantom Force}
+    - {level: 57, move: Hyperspace Hole}
+    - {level: 59, move: Future Sight}
     - {level: 60, move: Foul Play}
     - {level: 65, move: Dragon Rush}
     - {level: 70, move: Jaw Lock}
@@ -97,7 +104,7 @@ learnset:
           Secret Power, Rest, Thief, Skill Swap, Focus Blast, Fling, Charge Beam, Endure,
           Drain Punch, Shadow Claw, Payback, Giga Impact, Thunder Wave, Psych Up,
           Dark Pulse, Rock Slide, Sleep Talk, Swagger, U-turn, Substitute, Trick Room,
-          Psyshock, Foul Play, Psychic Terrain, Expanding Force, Cut]
+          Psyshock, Foul Play, Psychic Terrain, Expanding Force, Cut, Psychic Fangs]
   # moves a move tutor can teach it
   tutor: [Body Slam, Snarl, Zen Headbutt, Future Sight, Close Combat, Teleport,
           Future Sight, Close Combat, Teleport]

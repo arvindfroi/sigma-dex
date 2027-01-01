@@ -86,6 +86,7 @@ learnset:
     - {level: 29, move: Toxic}
     - {level: 29, move: Poison Tail}
     - {level: 32, move: Poison Jab}
+    - {level: 37, move: Rapid Spin}
     - {level: 39, move: Crunch}
     - {level: 39, move: Slash}
     - {level: 39, move: Withdraw}
@@ -151,7 +152,7 @@ assets:
   front_anim:            # anim_front.png 64x128, two frames stacked
   back_sprite:           # back.png       64x64, same 16 colors as the front
   icon:                  # icon.png       32x64, two frames stacked
-  footprint: "hgss:160"
+  footprint: "hgss:160"  # footprint.png  16x16, black and white
   shiny_palette: "assets/shiny/iglomodo.json"
   cry: "assets/cries/iglomodo.json" # sound file
 

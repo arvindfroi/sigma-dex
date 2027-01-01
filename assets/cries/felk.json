@@ -1,39 +1,43 @@
 {
  "v": 1,
- "seed": 2890313945,
+ "seed": 1648222835,
  "layers": [
   {
-   "dex": 357,
-   "semi": -1.02,
-   "gain": 1.0,
-   "at": 0.0,
+   "dex": 234,
+   "semi": 4,
+   "gain": 0.75,
+   "at": 0,
    "rev": false
   },
   {
-   "dex": 243,
-   "semi": 1.74,
-   "gain": 0.55,
-   "at": 0.04,
+   "dex": 350,
+   "semi": -2,
+   "gain": 1.0,
+   "at": 0.1,
+   "rev": false
+  },
+  {
+   "dex": 358,
+   "semi": -2,
+   "gain": 0.35,
+   "at": 0.55,
    "rev": false
   }
  ],
- "stretch": 1.13,
- "sweep": 3.27,
- "tone": 0.0,
- "drive": 0.0,
- "len": 1.6,
+ "stretch": 1.0,
+ "sweep": 0,
+ "tone": 0,
+ "drive": 0,
+ "len": 1.35,
  "vib": null,
  "ring": null,
  "echo": {
-  "ms": 120.0,
-  "gain": 0.23
+  "ms": 120,
+  "gain": 0.22
  },
  "reasons": [
-  "Starts from Tropius's cry: same body plan, both types",
-  "Lower by 1 step, it is smaller than Tropius",
-  "Mixed with a quieter Raikou (same body plan, legendary too)",
-  "Its Grass/Flying side and being legendary gives a rising pitch, an echo, drawn out"
+  "Made from what the Pokémon is like (Pokémon Glory 1.1)."
  ],
  "by": "Claude (automatic cry)",
- "at": "2026-11-23T08:24:02.000Z"
+ "at": "2027-01-02T00:00:00.000Z"
 }

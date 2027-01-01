@@ -1,39 +1,43 @@
 {
  "v": 1,
- "seed": 2481605053,
  "layers": [
   {
-   "dex": 214,
-   "semi": 2.67,
+   "dex": 441,
+   "semi": -3,
    "gain": 1.0,
    "at": 0.0,
    "rev": false
   },
   {
-   "dex": 314,
-   "semi": -2.07,
-   "gain": 0.5,
+   "dex": 402,
+   "semi": -3,
+   "gain": 0.55,
    "at": 0.05,
+   "rev": false
+  },
+  {
+   "dex": 441,
+   "semi": -1,
+   "gain": 0.9,
+   "at": 0.38,
    "rev": false
   }
  ],
- "stretch": 0.82,
+ "stretch": 0.85,
  "sweep": 0.0,
  "tone": 0.0,
  "drive": 0.0,
- "len": 1.6,
+ "len": 0.85,
  "vib": {
-  "rate": 8.44,
-  "depth": 0.36
+  "rate": 6,
+  "depth": 0.25
  },
  "ring": null,
  "echo": null,
+ "seed": 4141426383,
  "reasons": [
-  "Starts from Heracross's cry: same body plan, also Bug, same egg group",
-  "Higher by 3 steps, it is smaller than Heracross",
-  "Mixed with a quieter Illumise (same body plan, also Bug)",
-  "Its Bug/Psychic side gives said quicker, a wobble in the voice"
+  "Made from what the Pokémon is like (Pokémon Glory 1.1)."
  ],
  "by": "Claude (automatic cry)",
- "at": "2026-11-23T08:24:02.000Z"
+ "at": "2027-01-02T00:00:00.000Z"
 }
