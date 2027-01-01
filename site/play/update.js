@@ -32,6 +32,15 @@ export function inspect(bytes, fileName, data) {
     },
   };
 }
+// A whole folder (Manic EMU's own, picked once): which of its games is a Glory we can update, and the save that belongs to it. Only names and sizes
+// are looked at here; the game is checked by its SHA-1 afterwards and the save by inspect(). Newest save first. A save alone is worth having too.
+export function findInFolder(files, olds) {
+  const base = f => f.name.replace(/\.[^.]+$/, "").toLowerCase(), sizes = new Set(olds.map(o => o.size)), newest = (a, b) => b.lastModified - a.lastModified;
+  const games = files.filter(f => /\.nds$/i.test(f.name) && sizes.has(f.size));
+  const saves = files.filter(f => /\.(srm|sav|dsv)$/i.test(f.name) && f.size >= RAW && f.size <= RAW + 512).sort(newest);
+  const pairs = games.map(game => ({game, save: saves.find(s => base(s) === base(game)) || null})).sort((a, b) => (b.save?.lastModified || 0) - (a.save?.lastModified || 0));
+  return pairs[0] || {game: null, save: saves.find(s => base(s).includes("glory")) || null};
+}
 export function handBack(bytes, fileName, footer, app, gameName) {
   const own = (/\.(sav|dsv|srm)$/i.exec(fileName) || [])[1]?.toLowerCase();
   if (app === "manic" || app === "delta") return {name: `${gameName}.${APPS[app].ext}`, bytes: bytes.slice(0, RAW)};
@@ -85,8 +94,8 @@ export function recipe(app, N, save) {
     manic: [
       ["game", "Save the new game", `Safari asks “Do you want to download?”. Tap <i>Download</i>.`, "game"],
       save && ["copy", "Save your save copy", `Tap <i>Download</i> again. It is called <i>${sav}</i>.`, "copy"],
-      ["add", "Put the game in Manic EMU", `Open <i>Files</i>, then <i>Downloads</i>. Tap <i>${nds}</i>. Manic EMU opens and shows ${G} beside your old game. If it offers to start it, say no.`, null],
-      save && ["import", "Give it your save", `Do not start it yet. <i>Hold your finger</i> on ${G} (the new one). Tap <i>Import Game Save</i> and pick <i>${sav}</i>. If it asks to replace, say yes.`, null],
+      ["add", "Tap the game in Files", `Open <i>Files</i>, then <i>Downloads</i>. Tap <i>${nds}</i>. Manic EMU opens and shows ${G} beside your old game. If it offers to start it, say no.`, null],
+      save && ["import", "Tap your save in Files", `Go back to <i>Files</i> and tap <i>${sav}</i>. Manic EMU gives it to the new game by itself. If it asks to replace, say yes.`, null],
       ["play", "Play", last, null]],
     delta: [
       ["game", "Save the new game", `Safari asks “Do you want to download?”. Tap <i>Download</i>.`, "game"],

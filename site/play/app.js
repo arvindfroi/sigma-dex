@@ -45,7 +45,9 @@ function allowed(step) {
 }
 const updatable = () => doc.games.filter(g => g.file && g.old?.length);
 const updating = () => location.hash === "#old";                                      // the update road's own file picker (not "Check a file")
-const newName = g => g.release ? `${g.name} ${g.release}` : g.name;                  // a new name: the old game and its save are left alone
+const newName = g => g.release ? `${g.name} v${g.release}` : g.name;                 // a new name: the old game and its save are left alone. Manic EMU looks up covers by this name and skips a "v1.1"
+const folders = () => me.app === "manic" && HERE === "iphone" && "webkitdirectory" in document.createElement("input");      // iOS 18.4 and newer
+let found = null;                                                               // the old game, when it came with the whole folder
 function update(step) {                                                         // -> the step the update road can show
   if (!me.update) { me.update = true; me.sent = {}; me.opened = {}; me.nosave = false; made = null; clean = null; U.forgetSave(); }
   if (!game?.old?.length) { game = updatable()[0] || null; me.game = game?.id; }
@@ -104,6 +106,7 @@ function check(file) {
   }, (m, p) => { if ($("bar")) $("bar").value = p; }, html => { wait(false); show(html); });
 }
 function fits() {
+  if (found && clean.old) { found = null; return make(); }
   const ok = clean.old ? say("ok", `This is your ${esc(game.name)} ${esc(clean.old.release || "")}`, "The right file. It stays as it is.") : say("ok", "Your HeartGold is right", clean.trimmed ? "The empty end was cut off. We filled it up again." : "Clean and complete.");
   show(ok + `<div class="go"><button type="button" class="primary" id="next">${updating() ? "MAKE " + esc(newName(game).toUpperCase()) : "CONTINUE"}</button></div>` + (updating() ? `<p class="note">Downloads ${mb(clean.old ? clean.old.patch_size : game.size)}.</p>` : ""));
   if ($("next")) { $("next").onclick = () => updating() ? make() : go(game && me.device ? "extras" : "game"); $("next").focus({preventScroll: true}); $("next").scrollIntoView({block: "nearest"}); }
@@ -224,20 +227,24 @@ const SCREENS = {
   },
   save() {
     const phone = me.app === "manic" || me.app === "delta";
-    $("screen").innerHTML = ask("Your save", "So we can check it and hand you a copy for the new game.") + `<ol class="how-to">` + U.getSave(me.app, `<i>${esc(game.name)}</i>`).map(t => `<li><span>${t}</span></li>`).join("") + `</ol>` +
+    const byHand = `<ol class="how-to">` + U.getSave(me.app, `<i>${esc(game.name)}</i>`).map(t => `<li><span>${t}</span></li>`).join("") + `</ol>` +
       (phone && HERE !== "iphone" ? `<p class="tip">Easiest: do all of this on your iPhone.</p>` : "") +
-      `<label class="drop" id="drop" for="sav"><b>Choose your save</b><span>.sav, .srm or .dsv</span><input id="sav" type="file" aria-describedby="note"></label>
-      <p class="note" id="note">It never leaves your device.</p><div id="out" role="status"></div>
-      <details class="later"><summary>I only used save states</summary><p>Open your <i>old</i> game, load your newest state there, then choose <i>SAVE</i> in the game's menu. Now you have a save.</p></details>
-      <details class="later"><summary>I cannot get the file out</summary><p>${me.app === "manic" ? "In <i>Files</i>: <i>On My iPhone</i>, <i>Manic EMU</i>, <i>3DS</i>, <i>sdmc</i>, <i>saves</i>, <i>nds</i>. The save has the game's name." : "Ask us. Do not delete anything."}</p></details>
-      <div class="go"><button type="button" class="quiet" id="none">SKIP: I HAVE NO SAVE</button></div>`;
+      `<label class="drop" id="drop" for="sav"><b>Choose your save</b><span>.sav, .srm or .dsv</span><input id="sav" type="file" aria-describedby="note"></label>`;
+    const later = `<details class="later"><summary>I only used save states</summary><p>Open your <i>old</i> game, load your newest state there, then choose <i>SAVE</i> in the game's menu. Now you have a save.</p></details>`;
+    const stuck = `<details class="later"><summary>I cannot get the file out</summary><p>${me.app === "manic" ? "In <i>Files</i>: <i>On My iPhone</i>, <i>Manic EMU</i>, <i>3DS</i>, <i>sdmc</i>, <i>saves</i>, <i>nds</i>. The save has the game's name." : "Ask us. Do not delete anything."}</p></details>`;
+    const note = `<p class="note" id="note">It never leaves your device.</p><div id="out" role="status"></div>`;
+    $("screen").innerHTML = (folders() ? ask("Show us your games", "We find your game and your save, and make the new ones.") + `<ol class="how-to"><li><span>Close the game. Tap <i>Choose the folder</i> here.</span></li><li><span>Tap <i>Browse</i> at the bottom, then <i>On My iPhone</i>.</span></li><li><span>Tap the folder <i>Manic EMU</i>, then <i>Open</i>.</span></li></ol>
+      <label class="drop" id="folder" for="dir"><b>Choose the folder</b><span>Manic EMU</span><input id="dir" type="file" webkitdirectory multiple aria-describedby="note"></label>${note}${later}<details class="later" id="hand"><summary>Choose the files one by one instead</summary>${byHand}</details>`
+      : ask("Your save", "So we can check it and hand you a copy for the new game.") + byHand + note + later + stuck) +
+      `<div class="go"><button type="button" class="quiet" id="none">SKIP: I HAVE NO SAVE</button></div>`;
+    if ($("dir")) $("dir").onchange = ev => { const list = [...ev.target.files]; ev.target.value = ""; if (list.length) folder(list); };
     hookSave();
     $("none").onclick = () => { me.nosave = true; U.forgetSave(); keep(); go("old"); };
     const s = U.keptSave(); if (s) card(s, true);
   },
   old() {
     $("screen").innerHTML = ask(`Your old ${esc(game.name)}`, "The .nds or .zip you play now. Your HeartGold (USA) works too.") + `<p class="where">${U.findGame(me.app, `<i>${esc(game.name)}</i>`)}</p>` + picker + `<p class="note" id="note">It never leaves your device. It is only read.</p>`;
-    hookPicker(); if (clean) fits();
+    hookPicker(); if (clean) fits(); else if (found) check(found);
   },
   done() {
     const s = me.nosave ? null : U.keptSave(), name = newName(game), N = esc(name), rows = U.recipe(me.app, N, s && {name: esc(s.name)});
@@ -270,6 +277,13 @@ function card(s, kept = false) {                                                
   $("yes").onclick = () => { me.nosave = false; U.keepSave(s); keep(); go("old"); };
   $("no").onclick = () => { U.forgetSave(); show(say("warn", "Then this is an old save", "Open your old game, choose <i>CONTINUE</i>, then <i>SAVE</i> in the menu. Close it and get the file again. Only used save states? Load your newest one in the <i>old</i> game first, then save.")); };
   if (!kept) $("yes").scrollIntoView({block: "nearest"});
+}
+function folder(list) {                                                         // the folder of the emulator: the newest save with its game
+  const f = U.findInFolder(list, game.old); found = f.game; clean = null;
+  const manic = list.some(x => /(^|\/)Datas\//.test(x.webkitRelativePath || "")), no = (title, text) => { found = null; $("hand").open = true; show(say("bad", title, text)); $("out").scrollIntoView({block: "nearest"}); };
+  if (f.save) return readFile(f.save);
+  if (f.game) return no("We found your game, but no save", "Open it, choose <i>SAVE</i> in the game's menu, close it, and choose the folder again.");
+  return no(manic ? `No ${esc(game.name)} in there` : "That is not Manic EMU's folder", manic ? "Is the game stored in iCloud, or did you change its name? Choose the files one by one below." : "Choose <i>Browse</i>, <i>On My iPhone</i>, <i>Manic EMU</i>, then <i>Open</i>.");
 }
 let facts = null;
 async function readFile(file) {
