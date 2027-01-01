@@ -79,7 +79,7 @@ What is still missing for each one: [TODO.md](TODO.md)
 | 68 | [Bulbtoise](data/species/bulbtoise.yaml) | Ground / Electric | Shell Armor, Earth Eater, Electric Surge (H) | 470 |  | 83% |
 | 69 | [Recyclex](data/species/cyclex.yaml) | Ground | Thermal Exchange, Earth Eater, Tangling Hair (H) | 455 |  | 83% |
 | 70 | [Terratyson](data/species/gaiafinn.yaml) | Ground / Fighting | Iron Fist, Sand Force, Sand Rush (H) | 528 |  | 83% |
-| 71 | [Wispole](data/species/wispole.yaml) | Water | Swift Swim, Water Veil, Water Bubble (H) | 230 | Galfrogtom (Thunder Stone), Croakble (Lv 30) | 83% |
+| 71 | [Wispole](data/species/wispole.yaml) | Water | Swift Swim, Water Veil, Water Bubble (H) | 230 | Galfrogtom (Thunder Stone), Croakble (Lv 30), Croakble (Water Stone) | 83% |
 | 72 | [Croakble](data/species/croakble.yaml) | Water | Swift Swim, Liquid Voice, Water Bubble (H) | 504 |  | 83% |
 | 73 | [Galfrogtom](data/species/galfrogtom.yaml) | Ghost / Electric | Cursed Body, Lightning Rod, Galvanize (H) | 504 |  | 83% |
 | 74 | [Zapana](data/species/zapana.yaml) | Water / Electric | Swift Swim, Static, Eelevate (H) | 287 | Ampeel (Lv 25) | 83% |
@@ -143,7 +143,7 @@ What is still missing for each one: [TODO.md](TODO.md)
 | 132 | [Minimonk](data/species/alminimonk.yaml) | Psychic | Shields Down | 300 | Aminimonk (Lv 32) | 83% |
 | 133 | [Aminimonk](data/species/alminimonk-utvikling.yaml) | Psychic / Fighting | Shields Down | 440 |  | 83% |
 | 134 | [Slothbaby](data/species/slothbaby.yaml) | Fire | Truant, Flame Body (H) | 420 | Slothku (Lv 40) | 83% |
-| 135 | [Slothku](data/species/slothbaby-utviklet.yaml) | Fire / Fighting | Sloth Combat, Flame Body (H) | 540 |  | 83% |
+| 135 | [Slothku](data/species/slothbaby-utviklet.yaml) | Fire / Fighting | Sloth Combat, Iron Heel, Flame Body (H) | 540 |  | 83% |
 | 136 | [Slamquake](data/species/slamquake.yaml) | Steel / Ground | Flash Fire, Steam Engine, Sand Force (H) | 500 |  | 83% |
 | 137 | [Dinoactyl](data/species/dinoactyl.yaml) | Dragon / Ground | Rough Skin, Compound Eyes | 515 |  | 83% |
 | 138 | [Dragem](data/species/dragem.yaml) | Dragon / Rock | Sand Stream, Rough Skin, Multiscale (H) | 515 |  | 83% |
@@ -165,7 +165,7 @@ What is still missing for each one: [TODO.md](TODO.md)
 | 154 | [Vendepiede](data/species/vendepiede.yaml) | Poison / Fire | Color Change, Spicy Spray, Protean (H) | 420 | Venorax (Lv 38) | 83% |
 | 155 | [Venorax](data/species/venorax.yaml) | Poison / Fire | Color Change, Spicy Spray, Protean (H) | 530 |  | 83% |
 | 156 | [Eivi](data/species/eiv.yaml) | Normal | Ball Fetch, Skill Link (H) | 350 | Eivdawg (Friendship) | 83% |
-| 157 | [Eivdawg](data/species/eivind.yaml) | Normal / Fighting | Ball Knowledge, Skill Link (H) | 525 |  | 83% |
+| 157 | [Eivdawg](data/species/eivind.yaml) | Normal / Fighting | Ball Knowledge, Iron Heel, Skill Link (H) | 525 |  | 83% |
 | 158 | [Rosie](data/species/rosie.yaml) | Grass / Psychic | Serene Grace, Trace | 330 | Rosievoir (Lv 40) | 83% |
 | 159 | [Rosievoir](data/species/rosievoir.yaml) | Grass / Psychic | Serene Grace, Trace | 505 |  | 83% |
 | 160 | [Quimsy](data/species/quimsy.yaml) | Normal / Psychic | Nerd out, Download (H) | 415 |  | 83% |
@@ -203,7 +203,7 @@ What is still missing for each one: [TODO.md](TODO.md)
 | 192 | [Ibur](data/species/ibur.yaml) | Ice | Sheer Force | 284 | Tbur (Lv 24) | 83% |
 | 193 | [Tbur](data/species/tbur.yaml) | Ice | Sheer Force | 348 | Nebur (Lv 47) | 83% |
 | 194 | [Nebur](data/species/nebur.yaml) | Ice / Electric | As One (Zapitera) | 580 |  | 83% |
-| 195 | [Charcadet](data/species/glac-pee-mindre-evo.yaml) | Ice | Snow Cloak, Weak Armor, Ice Body (H) | 255 | Glacépée (Lv 30) | 83% |
+| 195 | [Charcadet](data/species/glac-pee-mindre-evo.yaml) | Ice | Snow Cloak, Weak Armor, Ice Body (H) | 255 | Glacépée (Lv 30), Glacépée (Ice Stone) | 83% |
 | 196 | [Glacépée](data/species/glac-p-e.yaml) | Ice / Fighting | Long Reach, Weak Armor, Sniper (H) | 525 |  | 83% |
 | 197 | [Horaxigon](data/species/horaxigon.yaml) | Steel / Dragon | Bulletproof, Download, Sheer Force (H) | 340 | Horaxander (Lv 45) | 83% |
 | 198 | [Horaxander](data/species/horaxander.yaml) | Steel / Dragon | Bulletproof, Download, Sheer Force (H) | 540 |  | 83% |
@@ -235,7 +235,7 @@ What is still missing for each one: [TODO.md](TODO.md)
 | 224 | [Quiboasis](data/species/quiboasis.yaml) | Rock / Dragon | Barren Dunes | 690 |  | 83% |
 | 225 | [Bergflabb](data/species/bergflabbser.yaml) | Water / Ground | Primordial Sea | 690 |  | 97% |
 | 226 | [Javeljar](data/species/javeljar.yaml) | Fire / Flying | Seraph's Blaze | 690 |  | 83% |
-| 227 | [Maagamad](data/species/maagamad.yaml) | Fighting / Poison | Climate change, Technician (H) | 690 |  | 83% |
+| 227 | [Maagamad](data/species/maagamad.yaml) | Flying / Poison | Climate change, Technician (H) | 690 |  | 83% |
 | 228 | [Sabertann](data/species/sabertann.yaml) | Dark / Water | King of the Sea | 700 |  | 83% |
 | 229 | [Gravriel](data/species/gravriel.yaml) | Ghost / Grass | Sea Ghost Emperor | 700 |  | 83% |
 | 230 | [Crepawmon](data/species/crepawmon.yaml) | Normal / Grass | Lightning Rod | 680 |  | 83% |

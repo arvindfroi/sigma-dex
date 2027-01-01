@@ -1591,6 +1591,10 @@
             "move": "Hurricane"
           },
           {
+            "level": 64,
+            "move": "Eruption"
+          },
+          {
             "level": 67,
             "move": "Blast Burn"
           }
@@ -1656,7 +1660,8 @@
           "Sky Attack",
           "Defog",
           "Dragon Cheer",
-          "Outrage"
+          "Outrage",
+          "Eruption"
         ],
         "egg": []
       },
@@ -5185,6 +5190,10 @@
           {
             "level": 60,
             "move": "Root Storm"
+          },
+          {
+            "level": 64,
+            "move": "Strength Sap"
           }
         ],
         "tm_hm": [
@@ -7637,7 +7646,8 @@
           "High Horsepower",
           "Body Press",
           "Strength",
-          "Rock Smash"
+          "Rock Smash",
+          "Explosion"
         ],
         "tutor": [
           "Ancient Power",
@@ -7909,7 +7919,8 @@
           "Body Press",
           "Meteor Beam",
           "Strength",
-          "Rock Smash"
+          "Rock Smash",
+          "Explosion"
         ],
         "tutor": [
           "Ancient Power",
@@ -9602,6 +9613,10 @@
             "move": "Parting Shot"
           },
           {
+            "level": 44,
+            "move": "Cotton Guard"
+          },
+          {
             "level": 46,
             "move": "Moonblast"
           },
@@ -10619,6 +10634,10 @@
             "move": "Toxic"
           },
           {
+            "level": 38,
+            "move": "Spikes"
+          },
+          {
             "level": 40,
             "move": "Gunk Shot"
           },
@@ -10633,6 +10652,10 @@
           {
             "level": 48,
             "move": "Belch"
+          },
+          {
+            "level": 52,
+            "move": "Baneful Bunker"
           },
           {
             "level": 56,
@@ -11700,7 +11723,8 @@
           "Dazzling Gleam",
           "Endeavor",
           "Heal Bell",
-          "Power Gem"
+          "Power Gem",
+          "Lunar Dance"
         ],
         "egg": []
       },
@@ -14615,7 +14639,8 @@
           "Acid Spray",
           "Bulldoze",
           "Meteor Beam",
-          "Rock Smash"
+          "Rock Smash",
+          "Explosion"
         ],
         "tutor": [
           "Ancient Power",
@@ -14885,7 +14910,8 @@
           "Bulldoze",
           "Body Press",
           "Meteor Beam",
-          "Rock Smash"
+          "Rock Smash",
+          "Explosion"
         ],
         "tutor": [
           "Ancient Power",
@@ -15005,7 +15031,7 @@
       "ev_yield": {
         "sp_defense": 3
       },
-      "catch_rate": 45,
+      "catch_rate": 60,
       "base_exp": 236,
       "growth_rate": "medium_slow",
       "base_friendship": 70,
@@ -15022,6 +15048,10 @@
       "forms": [],
       "learnset": {
         "level_up": [
+          {
+            "level": 0,
+            "move": "Armor Cannon"
+          },
           {
             "level": 1,
             "move": "Stealth Rock"
@@ -15115,6 +15145,10 @@
             "move": "Toxic"
           },
           {
+            "level": 41,
+            "move": "Shadow Bone"
+          },
+          {
             "level": 42,
             "move": "Corrosive Gas"
           },
@@ -15135,12 +15169,20 @@
             "move": "Sludge Wave"
           },
           {
+            "level": 57,
+            "move": "Zap Cannon"
+          },
+          {
             "level": 58,
             "move": "Dust Devil"
           },
           {
             "level": 60,
             "move": "Meteor Beam"
+          },
+          {
+            "level": 61,
+            "move": "Destiny Bond"
           },
           {
             "level": 63,
@@ -15190,7 +15232,8 @@
           "Body Press",
           "Meteor Beam",
           "Strength",
-          "Rock Smash"
+          "Rock Smash",
+          "Explosion"
         ],
         "tutor": [
           "Ancient Power",
@@ -18192,7 +18235,8 @@
           "Substitute",
           "Bulldoze",
           "Electroweb",
-          "Electric Terrain"
+          "Electric Terrain",
+          "Explosion"
         ],
         "tutor": [
           "Body Slam",
@@ -18436,6 +18480,10 @@
             "move": "Thunder"
           },
           {
+            "level": 57,
+            "move": "Tail Glow"
+          },
+          {
             "level": 60,
             "move": "Rising Voltage"
           }
@@ -18483,7 +18531,8 @@
           "Electric Terrain",
           "High Horsepower",
           "Strength",
-          "Rock Smash"
+          "Rock Smash",
+          "Explosion"
         ],
         "tutor": [
           "Body Slam",
@@ -18736,7 +18785,8 @@
           "Body Press",
           "Scorching Sands",
           "Strength",
-          "Rock Smash"
+          "Rock Smash",
+          "Explosion"
         ],
         "tutor": [
           "Body Slam",
@@ -18933,6 +18983,10 @@
           {
             "level": 44,
             "move": "Dynamic Punch"
+          },
+          {
+            "level": 46,
+            "move": "Shore Up"
           },
           {
             "level": 48,
@@ -19153,6 +19207,11 @@
           "into": "croakble",
           "method": "level",
           "level": 30
+        },
+        {
+          "into": "croakble",
+          "method": "item",
+          "item": "Water Stone"
         }
       ],
       "forms": [],
@@ -21086,6 +21145,10 @@
             "move": "Aqua Tail"
           },
           {
+            "level": 54,
+            "move": "Tail Glow"
+          },
+          {
             "level": 63,
             "move": "Wave Crash"
           }
@@ -22077,6 +22140,10 @@
           {
             "level": 55,
             "move": "Nasty Plot"
+          },
+          {
+            "level": 60,
+            "move": "Poltergeist"
           },
           {
             "level": 66,
@@ -23193,7 +23260,8 @@
           "Flip Turn",
           "Surf",
           "Whirlpool",
-          "Waterfall"
+          "Waterfall",
+          "Explosion"
         ],
         "tutor": [
           "Body Slam",
@@ -23494,7 +23562,8 @@
           "Bulldoze",
           "High Horsepower",
           "Body Press",
-          "Rock Climb"
+          "Rock Climb",
+          "Explosion"
         ],
         "tutor": [
           "Body Slam",
@@ -24528,7 +24597,8 @@
           "Strength",
           "Whirlpool",
           "Rock Smash",
-          "Waterfall"
+          "Waterfall",
+          "Explosion"
         ],
         "tutor": [
           "Ancient Power",
@@ -26702,6 +26772,10 @@
             "move": "Wave Crash"
           },
           {
+            "level": 52,
+            "move": "Shore Up"
+          },
+          {
             "level": 56,
             "move": "Hydro Pump"
           }
@@ -28552,7 +28626,8 @@
           "Venoshock",
           "Acid Spray",
           "Draining Kiss",
-          "Baby-Doll Eyes"
+          "Baby-Doll Eyes",
+          "Explosion"
         ],
         "tutor": [
           "Charm",
@@ -28857,7 +28932,8 @@
           "Draining Kiss",
           "Play Rough",
           "Mystical Fire",
-          "Baby-Doll Eyes"
+          "Baby-Doll Eyes",
+          "Explosion"
         ],
         "tutor": [
           "Body Slam",
@@ -29080,7 +29156,8 @@
           "Flash Cannon",
           "Venoshock",
           "Heavy Slam",
-          "Acid Spray"
+          "Acid Spray",
+          "Explosion"
         ],
         "tutor": [
           "Body Slam",
@@ -29582,7 +29659,8 @@
           "Electroweb",
           "Eerie Impulse",
           "Electric Terrain",
-          "Surf"
+          "Surf",
+          "Explosion"
         ],
         "tutor": [
           "Body Slam",
@@ -29811,7 +29889,8 @@
           "Sleep Talk",
           "Swagger",
           "Substitute",
-          "Rock Smash"
+          "Rock Smash",
+          "Explosion"
         ],
         "tutor": [
           "Heat Wave",
@@ -30020,7 +30099,8 @@
           "Scorching Sands",
           "Strength",
           "Rock Smash",
-          "Fly"
+          "Fly",
+          "Explosion"
         ],
         "tutor": [
           "Heat Wave",
@@ -30199,6 +30279,10 @@
             "move": "Fire Lash"
           },
           {
+            "level": 50,
+            "move": "Scorching Sands"
+          },
+          {
             "level": 55,
             "move": "Inferno"
           },
@@ -30207,8 +30291,16 @@
             "move": "Flare Blitz"
           },
           {
+            "level": 60,
+            "move": "Supernova"
+          },
+          {
             "level": 62,
             "move": "Draco Meteor"
+          },
+          {
+            "level": 64,
+            "move": "Eruption"
           },
           {
             "level": 67,
@@ -30257,7 +30349,9 @@
           "Cut",
           "Strength",
           "Rock Smash",
-          "Fly"
+          "Fly",
+          "Explosion",
+          "Scorching Sands"
         ],
         "tutor": [
           "Curse",
@@ -30273,7 +30367,8 @@
           "Draco Meteor",
           "Flare Blitz",
           "Outrage",
-          "Dragon Dance"
+          "Dragon Dance",
+          "Eruption"
         ],
         "egg": []
       },
@@ -30678,6 +30773,10 @@
           {
             "level": 32,
             "move": "Poison Jab"
+          },
+          {
+            "level": 37,
+            "move": "Rapid Spin"
           },
           {
             "level": 39,
@@ -34638,7 +34737,8 @@
           "Substitute",
           "Flash Cannon",
           "Bulldoze",
-          "Rock Smash"
+          "Rock Smash",
+          "Explosion"
         ],
         "tutor": [
           "Body Slam",
@@ -34925,7 +35025,8 @@
           "High Horsepower",
           "Body Press",
           "Strength",
-          "Rock Smash"
+          "Rock Smash",
+          "Explosion"
         ],
         "tutor": [
           "Body Slam",
@@ -35872,7 +35973,7 @@
       "body_color": "red",
       "abilities": {
         "primary": "Sloth Combat",
-        "secondary": null,
+        "secondary": "Iron Heel",
         "hidden": "Flame Body"
       },
       "base_stats": {
@@ -36568,6 +36669,14 @@
             "move": "Scary Face"
           },
           {
+            "level": 23,
+            "move": "Ancient Power"
+          },
+          {
+            "level": 27,
+            "move": "Bug Buzz"
+          },
+          {
             "level": 30,
             "move": "Dragon Breath"
           },
@@ -36580,6 +36689,18 @@
             "move": "Screech"
           },
           {
+            "level": 38,
+            "move": "Heat Wave"
+          },
+          {
+            "level": 40,
+            "move": "Roost"
+          },
+          {
+            "level": 42,
+            "move": "Flash Cannon"
+          },
+          {
             "level": 43,
             "move": "Dragon Dance"
           },
@@ -36588,12 +36709,24 @@
             "move": "Earth Power"
           },
           {
+            "level": 46,
+            "move": "Calm Mind"
+          },
+          {
             "level": 48,
             "move": "Dragon Pulse"
           },
           {
             "level": 49,
             "move": "Outrage"
+          },
+          {
+            "level": 52,
+            "move": "Hurricane"
+          },
+          {
+            "level": 58,
+            "move": "Draco Meteor"
           },
           {
             "level": 70,
@@ -36629,7 +36762,23 @@
           "Bulldoze",
           "High Horsepower",
           "Scorching Sands",
-          "Fly"
+          "Fly",
+          "Roar",
+          "Flamethrower",
+          "Strength",
+          "Solar Beam",
+          "Double Team",
+          "Fire Blast",
+          "Steel Wing",
+          "Iron Tail",
+          "Rock Smash",
+          "Aerial Ace",
+          "Calm Mind",
+          "Roost",
+          "U-turn",
+          "Flash Cannon",
+          "Brutal Swing",
+          "Dual Wingbeat"
         ],
         "tutor": [],
         "egg": []
@@ -37616,8 +37765,20 @@
             "move": "Bug Bite"
           },
           {
+            "level": 18,
+            "move": "Focus Energy"
+          },
+          {
             "level": 20,
             "move": "Ancient Power"
+          },
+          {
+            "level": 24,
+            "move": "Bullet Seed"
+          },
+          {
+            "level": 28,
+            "move": "Lock-On"
           },
           {
             "level": 35,
@@ -37636,12 +37797,24 @@
             "move": "Iron Defense"
           },
           {
+            "level": 44,
+            "move": "Nasty Plot"
+          },
+          {
+            "level": 47,
+            "move": "Gunk Shot"
+          },
+          {
             "level": 50,
             "move": "Sticky Web"
           },
           {
             "level": 52,
             "move": "Dust Devil"
+          },
+          {
+            "level": 56,
+            "move": "Electro Shot"
           }
         ],
         "tm_hm": [
@@ -37666,7 +37839,8 @@
           "Sleep Talk",
           "Swagger",
           "Substitute",
-          "Meteor Beam"
+          "Meteor Beam",
+          "Bullet Seed"
         ],
         "tutor": [
           "Earth Power",
@@ -39129,6 +39303,10 @@
           {
             "level": 47,
             "move": "Relic Song"
+          },
+          {
+            "level": 49,
+            "move": "Cotton Guard"
           },
           {
             "level": 50,
@@ -41544,7 +41722,7 @@
       "body_color": "green",
       "abilities": {
         "primary": "Ball Knowledge",
-        "secondary": null,
+        "secondary": "Iron Heel",
         "hidden": "Skill Link"
       },
       "base_stats": {
@@ -44045,6 +44223,10 @@
             "move": "Stored Power"
           },
           {
+            "level": 39,
+            "move": "Defog"
+          },
+          {
             "level": 42,
             "move": "Wing Attack"
           },
@@ -44894,7 +45076,8 @@
           "Swagger",
           "Substitute",
           "Bulldoze",
-          "Rock Smash"
+          "Rock Smash",
+          "Explosion"
         ],
         "tutor": [
           "Ancient Power",
@@ -45108,6 +45291,10 @@
             "move": "Sandstorm"
           },
           {
+            "level": 47,
+            "move": "Shore Up"
+          },
+          {
             "level": 49,
             "move": "Shadow Ball"
           },
@@ -45161,7 +45348,8 @@
           "Bulldoze",
           "Body Press",
           "Meteor Beam",
-          "Rock Smash"
+          "Rock Smash",
+          "Explosion"
         ],
         "tutor": [
           "Ancient Power",
@@ -45711,7 +45899,8 @@
           "High Horsepower",
           "Body Press",
           "Strength",
-          "Rock Smash"
+          "Rock Smash",
+          "Explosion"
         ],
         "tutor": [
           "Body Slam",
@@ -45954,7 +46143,8 @@
           "Body Press",
           "Meteor Beam",
           "Strength",
-          "Rock Smash"
+          "Rock Smash",
+          "Explosion"
         ],
         "tutor": [],
         "egg": []
@@ -47763,7 +47953,8 @@
           "Body Press",
           "Meteor Beam",
           "Strength",
-          "Rock Smash"
+          "Rock Smash",
+          "Explosion"
         ],
         "tutor": [
           "Ancient Power",
@@ -48568,7 +48759,8 @@
           "Swagger",
           "Substitute",
           "Trick Room",
-          "Foul Play"
+          "Foul Play",
+          "Explosion"
         ],
         "tutor": [
           "Curse",
@@ -48818,7 +49010,8 @@
           "Swagger",
           "Substitute",
           "Trick Room",
-          "Foul Play"
+          "Foul Play",
+          "Explosion"
         ],
         "tutor": [
           "Charm",
@@ -49344,6 +49537,10 @@
           {
             "level": 50,
             "move": "Double-Edge"
+          },
+          {
+            "level": 72,
+            "move": "Water Spout"
           }
         ],
         "tm_hm": [
@@ -49398,7 +49595,8 @@
           "Icy Wind",
           "Weather Ball",
           "Zen Headbutt",
-          "Heal Bell"
+          "Heal Bell",
+          "Water Spout"
         ],
         "egg": []
       },
@@ -49519,7 +49717,7 @@
       "egg_cycles": 20,
       "held_items": {
         "common": null,
-        "rare": null
+        "rare": "Thick Club"
       },
       "evolutions": [],
       "forms": [],
@@ -51439,6 +51637,11 @@
           "into": "glac-p-e",
           "method": "level",
           "level": 30
+        },
+        {
+          "into": "glac-p-e",
+          "method": "item",
+          "item": "Ice Stone"
         }
       ],
       "forms": [],
@@ -54045,7 +54248,8 @@
           "Flame Charge",
           "Bulldoze",
           "Strength",
-          "Rock Smash"
+          "Rock Smash",
+          "Explosion"
         ],
         "tutor": [
           "Ancient Power",
@@ -54322,7 +54526,8 @@
           "Body Press",
           "Meteor Beam",
           "Strength",
-          "Rock Smash"
+          "Rock Smash",
+          "Explosion"
         ],
         "tutor": [
           "Ancient Power",
@@ -54579,6 +54784,10 @@
             "move": "Power Gem"
           },
           {
+            "level": 70,
+            "move": "Eruption"
+          },
+          {
             "level": 84,
             "move": "Overheat"
           }
@@ -54633,7 +54842,8 @@
           "Meteor Beam",
           "Scorching Sands",
           "Strength",
-          "Rock Smash"
+          "Rock Smash",
+          "Explosion"
         ],
         "tutor": [
           "Ancient Power",
@@ -54647,7 +54857,8 @@
           "Power Gem",
           "Curse",
           "Endeavor",
-          "Dust Devil"
+          "Dust Devil",
+          "Eruption"
         ],
         "egg": []
       },
@@ -54885,7 +55096,8 @@
           "Play Rough",
           "Mystical Fire",
           "Meteor Beam",
-          "Scorching Sands"
+          "Scorching Sands",
+          "Explosion"
         ],
         "tutor": [
           "Ancient Power",
@@ -55105,7 +55317,8 @@
           "Electroweb",
           "Eerie Impulse",
           "Electric Terrain",
-          "Flash"
+          "Flash",
+          "Explosion"
         ],
         "tutor": [
           "Dazzling Gleam",
@@ -55278,6 +55491,10 @@
           {
             "level": 42,
             "move": "Sucker Punch"
+          },
+          {
+            "level": 44,
+            "move": "Knock Off"
           },
           {
             "level": 45,
@@ -56984,6 +57201,10 @@
             "move": "Ice Hammer"
           },
           {
+            "level": 46,
+            "move": "Lunar Dance"
+          },
+          {
             "level": 48,
             "move": "Swords Dance"
           },
@@ -57074,7 +57295,8 @@
           "Zen Headbutt",
           "Avalanche",
           "Ice Shard",
-          "Ice Spinner"
+          "Ice Spinner",
+          "Lunar Dance"
         ],
         "egg": []
       },
@@ -58375,7 +58597,8 @@
           "Electroweb",
           "Eerie Impulse",
           "Electric Terrain",
-          "Nuzzle"
+          "Nuzzle",
+          "Explosion"
         ],
         "tutor": [
           "Body Slam",
@@ -58592,7 +58815,11 @@
           },
           {
             "level": 62,
-            "move": "Hyper Beam"
+            "move": "Perish Song"
+          },
+          {
+            "level": 64,
+            "move": "Water Spout"
           },
           {
             "level": 65,
@@ -58600,7 +58827,7 @@
           },
           {
             "level": 67,
-            "move": "Perish Song"
+            "move": "Hyper Beam"
           },
           {
             "level": 70,
@@ -58655,7 +58882,8 @@
         "tutor": [
           "Body Slam",
           "Icicle Spear",
-          "Icy Wind"
+          "Icy Wind",
+          "Water Spout"
         ],
         "egg": []
       },
@@ -59381,6 +59609,10 @@
             "move": "Rest"
           },
           {
+            "level": 57,
+            "move": "Water Spout"
+          },
+          {
             "level": 62,
             "move": "Rain Dance"
           },
@@ -59446,7 +59678,8 @@
           "Curse",
           "Earth Power",
           "Iron Head",
-          "Zen Headbutt"
+          "Zen Headbutt",
+          "Water Spout"
         ],
         "egg": []
       },
@@ -59632,6 +59865,10 @@
             "move": "Heat Wave"
           },
           {
+            "level": 66,
+            "move": "Eruption"
+          },
+          {
             "level": 70,
             "move": "Hurricane"
           },
@@ -59684,7 +59921,8 @@
           "Flare Blitz",
           "Brave Bird",
           "Flare Blitz",
-          "Body Slam"
+          "Body Slam",
+          "Eruption"
         ],
         "egg": []
       },
@@ -59754,7 +59992,7 @@
         "artist": "Arvind"
       },
       "types": [
-        "Fighting",
+        "Flying",
         "Poison"
       ],
       "category": "Sandnes",
@@ -59822,6 +60060,10 @@
             "move": "Wing Attack"
           },
           {
+            "level": 15,
+            "move": "Acid Spray"
+          },
+          {
             "level": 20,
             "move": "Cross Poison"
           },
@@ -59838,12 +60080,20 @@
             "move": "Roost"
           },
           {
+            "level": 33,
+            "move": "Air Cutter"
+          },
+          {
             "level": 35,
             "move": "Drill Peck"
           },
           {
             "level": 35,
             "move": "Double Hit"
+          },
+          {
+            "level": 38,
+            "move": "Clear Smog"
           },
           {
             "level": 40,
@@ -59862,8 +60112,16 @@
             "move": "Sky Attack"
           },
           {
+            "level": 57,
+            "move": "Acrobatics"
+          },
+          {
             "level": 60,
             "move": "Fly"
+          },
+          {
+            "level": 63,
+            "move": "Hurricane"
           },
           {
             "level": 66,
@@ -59876,6 +60134,14 @@
           {
             "level": 75,
             "move": "Poison Jab"
+          },
+          {
+            "level": 78,
+            "move": "Weather Ball"
+          },
+          {
+            "level": 82,
+            "move": "Dual Wingbeat"
           },
           {
             "level": 88,
@@ -59913,7 +60179,10 @@
           "Acid Spray",
           "Dual Wingbeat",
           "Fly",
-          "Surf"
+          "Surf",
+          "Solar Beam",
+          "Thunder",
+          "Clear Smog"
         ],
         "tutor": [
           "Air Slash",
@@ -61137,6 +61406,10 @@
             "move": "Snarl"
           },
           {
+            "level": 12,
+            "move": "Confusion"
+          },
+          {
             "level": 15,
             "move": "Disable"
           },
@@ -61157,12 +61430,20 @@
             "move": "Teleport"
           },
           {
+            "level": 28,
+            "move": "Psycho Cut"
+          },
+          {
             "level": 30,
             "move": "Zen Headbutt"
           },
           {
             "level": 35,
             "move": "Crunch"
+          },
+          {
+            "level": 38,
+            "move": "Psyshock"
           },
           {
             "level": 40,
@@ -61177,12 +61458,28 @@
             "move": "Psychic"
           },
           {
+            "level": 48,
+            "move": "Expanding Force"
+          },
+          {
             "level": 50,
             "move": "Night Slash"
           },
           {
+            "level": 53,
+            "move": "Psychic Fangs"
+          },
+          {
             "level": 55,
             "move": "Phantom Force"
+          },
+          {
+            "level": 57,
+            "move": "Hyperspace Hole"
+          },
+          {
+            "level": 59,
+            "move": "Future Sight"
           },
           {
             "level": 60,
@@ -61248,7 +61545,8 @@
           "Foul Play",
           "Psychic Terrain",
           "Expanding Force",
-          "Cut"
+          "Cut",
+          "Psychic Fangs"
         ],
         "tutor": [
           "Body Slam",
@@ -62073,7 +62371,8 @@
           "Electroweb",
           "Eerie Impulse",
           "Electric Terrain",
-          "Play Rough"
+          "Play Rough",
+          "Explosion"
         ],
         "tutor": [
           "Body Slam",
@@ -62311,7 +62610,8 @@
           "Electroweb",
           "Eerie Impulse",
           "Electric Terrain",
-          "Flash"
+          "Flash",
+          "Explosion"
         ],
         "tutor": [
           "Body Slam",
@@ -63064,6 +63364,10 @@
             "move": "Wish"
           },
           {
+            "level": 32,
+            "move": "Lunar Dance"
+          },
+          {
             "level": 35,
             "move": "Dazzling Gleam"
           },
@@ -63145,7 +63449,8 @@
           "Dazzling Gleam",
           "Earth Power",
           "Zen Headbutt",
-          "Heal Bell"
+          "Heal Bell",
+          "Lunar Dance"
         ],
         "egg": []
       },
