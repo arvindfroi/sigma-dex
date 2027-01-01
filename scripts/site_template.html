@@ -3433,8 +3433,9 @@ function walker(src, scale) {
   Promise.resolve(src).then(loadPicture).then(x => { im = x; }).catch(() => {});   // src: an address, or a promise of one (a shiny being coloured)
   walkers.add({canvas, draw() {
     if (!im) return;
-    const col = order[Math.floor(walkTick / 4) % order.length], row = walkTick % 2;
-    ctx.clearRect(0, 0, 32, 32); ctx.imageSmoothingEnabled = false; ctx.drawImage(im, col * 32, row * 32, 32, 32, 0, 0, 32, 32);
+    const col = order[Math.floor(walkTick / 4) % order.length], row = walkTick % 2, u = im.width / 4 || 32;   // 32, or 64 for a big one
+    if (canvas.width !== u) { canvas.width = canvas.height = u; canvas.style.width = canvas.style.height = u * Math.max(1, Math.round(32 * scale / u)) + "px"; }
+    ctx.clearRect(0, 0, u, u); ctx.imageSmoothingEnabled = false; ctx.drawImage(im, col * u, row * u, u, u, 0, 0, u, u);
   }});
   return canvas;
 }
@@ -3743,6 +3744,7 @@ const shinyKey = (sid, view) => { const src = (DEX.ds_sprites[sid] || {})[view],
 function shinyPicture(sid, view) {
   const ds = DEX.ds_sprites[sid] || {}, saved = DEX.shinies[sid], src = ds[view];
   if (!saved || !src) return Promise.resolve(null);
+  if (ds["shiny-" + view] && ds.shiny_at === (saved.at || "")) return Promise.resolve(ds["shiny-" + view]);   // the game's own shiny picture
   const key = shinyKey(sid, view);
   if (!SHINY_PICS.has(key)) SHINY_PICS.set(key, picturePixels(src).then(p => {
     const known = Object.assign({}, saved.map || {}, view === "follower" ? saved.follower || {} : {}), map = {};
@@ -12167,7 +12169,7 @@ const CREW = DEX_EDIT || CHARS_OPEN || MUSIC_OPEN;
 async function loadApprovedSprites() {
   if (!DEX.web.url) return;
   try {
-    const forms = DEX.species.flatMap(s => (s.data.forms || []).map(f => f.sid)).filter(id => id && /^[a-z0-9-]+$/.test(id) && !DEX.ds_sprites[id]);
+    const forms = DEX.species.flatMap(s => (s.data.forms || []).map(f => f.sid)).filter(id => id && /^[a-z0-9-]+$/.test(id) && !(DEX.ds_sprites[id] || {}).front);
     if (!CREW && !forms.length) return;
     const rows = await dbRead("sprite_candidates?status=eq.approved&gen=eq.4&select=species_id,front,back,icon,follower,front2,back2" + (CREW ? "" : "&species_id=in.(" + forms.join(",") + ")"));
     for (const r of rows) {

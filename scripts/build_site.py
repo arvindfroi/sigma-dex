@@ -76,6 +76,31 @@ def main():
                 shutil.copyfile(folder / (name + ".png"), target)
                 ds_sprites.setdefault(sid, {})[name] = "art/%s/ds-%s.png" % (sid, name)
 
+    # The game's own pictures, where a released game shows something else than the studio's drawing or the shiny colour table
+    # can say (assets/sprites-game/<sprite id>/<view>.png). index.json names the drawing and the shiny each set was made for:
+    # a newer approval or a newer shiny wins again.
+    game = ROOT / "assets" / "sprites-game"
+    index = json.loads((game / "index.json").read_text(encoding="utf-8")) if (game / "index.json").is_file() else {}
+    forms = {f["sid"] for _, _, data in species for f in data.get("forms") or [] if isinstance(f, dict) and f.get("sid")}
+    for sid, made in sorted(index.items()):
+        if sid not in ids and sid not in forms:
+            continue
+        facts = ROOT / "assets" / "sprites-ds" / sid / "sprite.json"
+        if made["sources"] is not None and not (facts.is_file() and json.loads(facts.read_text(encoding="utf-8")).get("sources") == made["sources"]):
+            continue
+        shiny = ROOT / "assets" / "shiny" / (sid + ".json")
+        same_shiny = made.get("shiny_at") is not None and shiny.is_file() and json.loads(shiny.read_text(encoding="utf-8")).get("at", "") == made["shiny_at"]
+        for source in sorted((game / sid).glob("*.png")):
+            name = source.stem
+            if name.startswith("shiny-") and not same_shiny:
+                continue
+            target = art_dir / sid / ("ds-%s.png" % name)
+            target.parent.mkdir(parents=True, exist_ok=True)
+            shutil.copyfile(source, target)
+            ds_sprites.setdefault(sid, {})[name] = "art/%s/ds-%s.png" % (sid, name)
+            if name.startswith("shiny-"):
+                ds_sprites[sid]["shiny_at"] = made["shiny_at"]
+
     prompts = yaml.safe_load((ROOT / "data" / "sprite_prompts.yaml").read_text(encoding="utf-8"))
     studio = {"style": " ".join(prompts["style"].split()),
               "looks": {sid: " ".join(entry["look"].split()) for sid, entry in (prompts.get("pokemon") or {}).items()}}
