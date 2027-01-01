@@ -1483,6 +1483,7 @@ body.soon #home > .screen.top { flex: 1 1 100%; position: relative; top: 0; min-
 body.soon #home > .screen.bottom { flex: 1 1 100%; min-height: 0; } body.soon #page { padding: 4px 6px 8px; } body.soon #grid { display: block; }
 .homesearch { display: flex; gap: 10px; flex-wrap: wrap; } .homesearch button { flex: 1 1 300px; text-align: left; font-family: var(--body); font-size: 17px; color: var(--muted); background: var(--field); border: 3px solid var(--edge2); padding: 11px 14px; } .homesearch button:hover { border-color: var(--pri); }
 .homego { font-family: var(--display); background: var(--pri); color: #fff; text-decoration: none; border: 3px solid var(--pri-edge); border-bottom-width: 5px; padding: 10px 16px; display: flex; align-items: center; }
+.homego[hidden] { display: none; }  .homebox > .homego { justify-content: center; text-align: center; }
 .homecards { display: grid; grid-template-columns: repeat(auto-fit, minmax(224px, 1fr)); gap: 10px; margin: 14px 0 4px; } .homecard { display: grid; grid-template-columns: 80px minmax(0, 1fr); grid-template-rows: 1fr 1fr; gap: 0 10px; padding: 8px 10px; border: 3px solid var(--line); background: var(--panel); color: var(--ink); text-decoration: none; }
 .homecard:hover, .homecard:focus-visible { border-color: var(--pri); background: var(--soft); } .homecard img { grid-row: 1 / 3; width: 80px; height: 80px; object-fit: contain; } .homecard b { font-family: var(--display); font-weight: 400; font-size: 19px; align-self: end; } .homecard span { font-size: 14px; line-height: 1.35; color: var(--muted); }
 .homefaq h2 { margin: 18px 0 6px; } .homefaq ul { list-style: none; margin: 0 0 8px; padding: 0; } .homefaq li { border-top: 2px dashed var(--line); padding: 6px 2px; } .homefaq a { text-decoration: none; } .homefaq a:hover { text-decoration: underline; }
@@ -11351,7 +11352,9 @@ function renderHome() {
   let last = 0; try { last = +localStorage.getItem("sigma-guide-last") || 0; } catch (e) {}
   const faq = h("div", {class: "homefaq"}), slug = q => q.toLowerCase().replace(/ø/g, "o").replace(/æ/g, "ae").replace(/å/g, "a").normalize("NFKD").replace(/[\u0300-\u036f]/g, "").replace(/['\u2019.]/g, "").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
   const drawFaq = F => faq.replaceChildren(h("h2", {}, "Stuck?"), h("ul", {}, (F[0] || {items: []}).items.slice(0, 5).map(x => h("li", {}, h("a", {href: "guide/#faq/" + slug(x.q)}, x.q)))), h("a", {href: "guide/#faq"}, "All questions"));
-  document.getElementById("grid").replaceChildren(h("div", {class: "homebox"},
+  const newver = h("a", {class: "homego", href: "play/#update", hidden: ""});          // shown once games.json has a version after 1.0
+  fetch("play/patches/games.json").then(r => r.json()).then(j => { const g = j.games.find(x => x.id === "glory"); if (g && g.release && g.release !== "1.0") { newver.textContent = "\u25b6 NEW VERSION " + g.release + ": UPDATE YOUR GAME"; newver.hidden = false; } }).catch(() => {});
+  document.getElementById("grid").replaceChildren(h("div", {class: "homebox"}, newver,
     h("div", {class: "homesearch"}, h("button", {type: "button", onclick: () => window.sigmaSearch && window.sigmaSearch()}, "Search a Pokemon, person, town, item or question"), last ? h("a", {class: "homego", href: "guide/#ch" + last}, "\u25b6 CHAPTER " + last) : null),
     h("div", {class: "homecards"},
       card("guide/#walkthrough", "WALKTHROUGH", "The whole story, chapter by chapter", face("guide/img/people/pinky-sunniva.png")),
@@ -11359,7 +11362,7 @@ function renderHome() {
       card("#pokedex", "POKEDEX", "All " + DEX.species.length + " new Pokemon", h("img", {class: "px", src: (DEX.ds_sprites.sabertann || {}).front, alt: "", width: 80, height: 80})),
       card("showdown/", "SHOWDOWN", "Battle a friend or the computer", h("img", {class: "px", src: (DEX.ds_sprites.torchbat || {}).front, alt: "", width: 80, height: 80})),
       card("guide/#places", "PLACES", "What lives where, and what lies there", face("guide/img/people/kevin-l.png")),
-      card("guide/#items", "ITEMS", "Where to get every item and TM", face("guide/img/people/julenissen.png")),
+      card("guide/#items", "ITEMS", "Where to get every item and TM", face("guide/img/people/santa-claus.png")),
       card("guide/#faq", "FAQ", "Quick answers when you are stuck", face("guide/img/people/sten-erik.png")),
       card("lab/", "CLAUDE'S LAB", "Give Claude your save and see what he says", face("guide/img/people/claude.png"))), faq));
   document.querySelector('.homecard[href="#pokedex"]').addEventListener("click", ev => { ev.preventDefault(); view = "species"; history.replaceState(null, "", "#pokedex"); render(); window.scrollTo(0, 0); });
