@@ -37,13 +37,16 @@ function misses(c, all) {
   });
   return notes;
 }
-let ok = 0; const bad = [];
-for (const c of CASES) {
+// measured in 1.0; these turns are different on purpose since 1.1 (rules.mjs tests the new rule)
+const SINCE_1_1 = {spinner_wheel: "Flame Wheel 80 -> 60", q4_wp: "Weakness Policy +2", q8_hit: "Avalanche 75 -> 60", q8_nothit: "Avalanche 75 -> 60", q10_petal0: "Petal Dance 100 -> 120",
+  q11_volt0: "Volt Tackle: power and recoil", q28_fury: "Fury Cutter grows", q29_bouncy: "Bouncy Bubble heals half"};
+let ok = 0; const bad = [], played = CASES.filter(c => !SINCE_1_1[c.name]);
+for (const c of played) {
   const all = []; let notes = [""];
   while (notes.length && all.length < 400) { for (let i = 0; i < 40; i++) all.push(play(c, all.length + 1)); notes = misses(c, all); }      // no longer than it takes to find every result
   const L = all.map(a => a[0] && a[0].was[1] - a[0].foe).filter(x => x !== undefined), G = c.turns.filter((g, n) => c.trials || !n).map(g => c.start.foe - g.foe);
   if (verbose) console.log(`${notes.length ? "DIFFERS" : "same   "} ${c.name}: ${c.say} | foe lost ${Math.min(...G)}-${Math.max(...G)} in the game, ${Math.min(...L)}-${Math.max(...L)} here`);
   if (notes.length) bad.push(c.name + " (" + c.say + ")\n   " + [...new Set(notes)].slice(0, 4).join("\n   ")); else ok++;
 }
-console.log(`${ok} of ${CASES.length} cases are the same as in the game`);
+console.log(`${ok} of ${played.length} cases are the same as in the game (${CASES.length - played.length} of ${CASES.length} changed in 1.1)`);
 if (bad.length) { console.log(bad.join("\n")); process.exit(1); }
