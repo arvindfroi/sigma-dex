@@ -8,14 +8,25 @@
   {
    "id": "glory",
    "name": "Pokemon Glory",
-   "version": "25 December 2026",
-   "file": "Pokemon_Glory.xdelta",
-   "size": 46845486,
-   "patch_sha1": "0310a28a432cc62fe6b211ec0eb40458421f4735",
-   "patched_sha1": "bde2b4102634aa21a31734cd8ea6043192d5e922",
-   "patched_crc32": "B90B7E3B",
-   "patched_size": 286029160,
-   "old": []
+   "version": "1.1, 2 January 2027",
+   "file": "Pokemon_Glory_1.1.xdelta",
+   "size": 36708497,
+   "patch_sha1": "5891b53cac6c34d8d3cc2daccb30b03c86b1fcb5",
+   "patched_sha1": "80300dee1f303fb29c8d9127f3dfe0e1eeb767c3",
+   "patched_crc32": "AA11B1E7",
+   "patched_size": 284945448,
+   "old": [
+    {
+     "release": "1.0",
+     "version": "25 December 2026",
+     "sha1": "bde2b4102634aa21a31734cd8ea6043192d5e922",
+     "size": 286029160,
+     "file": "Pokemon_Glory_1.0_to_1.1.xdelta",
+     "patch_size": 2457845,
+     "patch_sha1": "4063fc129698fad2cc3243b3f7a9f5afac03ac9f"
+    }
+   ],
+   "release": "1.1"
   },
   {
    "id": "grave",
