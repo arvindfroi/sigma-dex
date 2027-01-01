@@ -11,8 +11,8 @@ story:
 - {id: badge-1, t: It Is Raining Again, d: Win the Cascade Badge in Bergen., p: 3, pic: drop, need: {badge: 1}}
 - {id: badge-2, t: Shock in the Suburbs, d: Win the Thunder Badge in Sandnes., p: 3, pic: bolt, need: {badge: 2}}
 - {id: tunnel, t: Light in the Dark, d: Finish the story in the Mines of Moria., p: 3, pic: lamp, hidden: true, need: {anyflag: [1153], or_badge: 3}}
-- {id: badge-3, t: Weather over Stord, d: Win the Rainbow Badge in Stord., p: 5, pic: leaf, need: {badge: 3}}
-- {id: badge-5, t: Black Gold, d: Win the Soul Badge in Stavanger., p: 5, pic: moon, need: {badge: 5}}
+- {id: badge-3, t: Weather over Stavanger, d: Win the Rainbow Badge in Stavanger., p: 5, pic: leaf, need: {badge: 3}}
+- {id: badge-5, t: Black Gold, d: Win the Soul Badge in Poland., p: 5, pic: moon, need: {badge: 5}}
 - {id: badge-6, t: Package Holiday, d: Win the Volcano Badge in Málaga., p: 5, pic: flame, need: {badge: 6}}
 - {id: city-free, t: Open for Business, d: Finish the story of Oslo., p: 10, pic: house, hidden: true, need: {flag: 1166}}
 - {id: badge-4, t: Capital Gains, d: Win the Marsh Badge in Oslo., p: 5, pic: eye, need: {badge: 4}}

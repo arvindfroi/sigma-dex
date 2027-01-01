@@ -175,7 +175,7 @@ async function call(fn, body = {}) {
   if (!r.ok) throw new Error(String(r.status)); const t = await r.text(); return t ? JSON.parse(t) : null;
 }
 // The road through the sixteen Gyms, in the order of the story
-const ROAD = ['Kristiansand', 'Bergen', 'Sandnes', 'Stord', 'Stavanger', 'Málaga', 'Oslo', 'Knarvik', 'Drammen', 'Askøy', 'Bærum', 'Bømlo', 'Harøy', 'Reykjavik', 'Kirkenes', 'Conrad Mohrs Veg'];
+const ROAD = ['Kristiansand', 'Bergen', 'Sandnes', 'Stavanger', 'Poland', 'Málaga', 'Oslo', 'Knarvik', 'Drammen', 'Askøy', 'Bærum', 'Bømlo', 'Harøy', 'Reykjavik', 'Kirkenes', 'Conrad Mohrs Veg'];
 const BOARDS = [['money', 'The Richest', 'Money in the pocket'], ['points', 'The Most Decorated', 'Medal points'], ['caught', 'The Fullest Shelf', 'Species caught'], ['pace', 'The Fastest', 'Time per badge, from three badges on'], ['minutes', 'No Sleep', 'Time played'], ['steps', 'The Longest Walk', 'Steps'],
   ['battles', 'Looking for Trouble', 'Trainer battles'], ['spent', 'The Big Spender', 'Money spent'], ['wild', 'Deepest in the Grass', 'Wild Pokémon met'], ['shiny', 'The Shiniest', 'Shiny Pokémon'], ['eggs', 'The Egg Farm', 'Eggs hatched'], ['fishAway', 'The Fish Are Winning', 'Fish that got away']];
 const value = (k, v) => k === 'minutes' ? `${fmt.n0(Math.floor(v / 60))} h` : k === 'pace' ? hoursText(-v) : fmt.n0(v), nth = n => n + (n % 100 > 10 && n % 100 < 14 ? 'th' : ['th', 'st', 'nd', 'rd'][n % 10] || 'th'), nameOf = x => x.who || `Subject ${x.n}`;
