@@ -39,7 +39,9 @@ Made 29 December 2026 (Arvind: "sett opp ... en showdown fane på nettsiden ... 
 
 1. Export the released game's data (first step of "The website's help pages" in the private folder: species, moves, abilities, items as JSON).
 2. Copy `scripts/showdown/releases/glory-1.0.json` to the new version (name, date, folder, what was wrong in that very version).
-3. `cd scripts/showdown && npm ci && node build.mjs --id glory-1.1`
+3. `cd scripts/showdown && npm ci && node build.mjs --id glory-1.1 --date "<day of release>"`
+
+A release file may also say: `new` (moves, abilities and items of our own that the website does not list yet), `sets` (suggested sets written for this release, where the website's are for old types or moves) and `avoid` (moves the suggested sets no longer take). The rules in `src/` are those of the newest release only.
 
 `build.mjs` reads the release, writes `src/generated.json` (engine), `site/showdown/data.json` (page), `words.json` and `engine.js`, and ends with `check.mjs`: every species, form and learnset, every move and item is held against the release again, and the built engine plays all five formats to the end. It stops when a new move, ability or form has no rule yet, and says where to write it. Never build from unreleased data.
 
