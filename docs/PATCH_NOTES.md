@@ -17,6 +17,7 @@ Your save goes on from every older version. You do not need to start again.
 - Demetiscet learns Quiver Dance at Lv 44, Plumbuzzz at Lv 46 and Duntoday at Lv 50.
 - When a Trainer is about to send in the next Pokémon, its name stays on the screen while you choose whether to switch.
 - CANCEL lights up when you press it, like every other button. The cursor now stands evenly around every button in battle. On FIGHT it sat too low, and on SHIFT it sat around the wrong part of the screen.
+- Four Trainers held an item that did nothing for their Pokémon and now hold a useful one or none: Fisherman Bo, Lady Danica, Veteran Dee and Roughneck Eli.
 - The title screen and the game's name in your emulator's list now show 1.1.2.
 
 ## 1.1.1 (2 January 2027)
