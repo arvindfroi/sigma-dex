@@ -39552,6 +39552,10 @@
           {
             "level": 46,
             "move": "Double-Edge"
+          },
+          {
+            "level": 50,
+            "move": "Quiver Dance"
           }
         ],
         "tm_hm": [
@@ -39752,6 +39756,10 @@
           {
             "level": 42,
             "move": "First Impression"
+          },
+          {
+            "level": 46,
+            "move": "Quiver Dance"
           }
         ],
         "tm_hm": [
@@ -39960,6 +39968,10 @@
           {
             "level": 41,
             "move": "Bug Buzz"
+          },
+          {
+            "level": 44,
+            "move": "Quiver Dance"
           },
           {
             "level": 47,
@@ -50306,6 +50318,14 @@
             "move": "Double-Edge"
           },
           {
+            "level": 50,
+            "move": "Close Combat"
+          },
+          {
+            "level": 53,
+            "move": "Iron Mane"
+          },
+          {
             "level": 55,
             "move": "Last Resort"
           },
@@ -51453,6 +51473,10 @@
           {
             "level": 49,
             "move": "Discharge"
+          },
+          {
+            "level": 50,
+            "move": "Freeze Shock"
           },
           {
             "level": 51,

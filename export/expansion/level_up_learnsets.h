@@ -3117,6 +3117,7 @@ static const struct LevelUpMove sDuntodayLevelUpLearnset[] = {
     LEVEL_UP_MOVE(44, MOVE_LEECH_LIFE),
     LEVEL_UP_MOVE(45, MOVE_BUG_BUZZ),
     LEVEL_UP_MOVE(46, MOVE_DOUBLE_EDGE),
+    LEVEL_UP_MOVE(50, MOVE_QUIVER_DANCE),
     LEVEL_UP_END
 };
 
@@ -3136,6 +3137,7 @@ static const struct LevelUpMove sPlumbuzzzLevelUpLearnset[] = {
     LEVEL_UP_MOVE(32, MOVE_BUG_BUZZ),
     LEVEL_UP_MOVE(36, MOVE_X_SCISSOR),
     LEVEL_UP_MOVE(42, MOVE_FIRST_IMPRESSION),
+    LEVEL_UP_MOVE(46, MOVE_QUIVER_DANCE),
     LEVEL_UP_END
 };
 
@@ -3155,6 +3157,7 @@ static const struct LevelUpMove sDemetiscetLevelUpLearnset[] = {
     LEVEL_UP_MOVE(37, MOVE_FLAIL),
     LEVEL_UP_MOVE(40, MOVE_X_SCISSOR),
     LEVEL_UP_MOVE(41, MOVE_BUG_BUZZ),
+    LEVEL_UP_MOVE(44, MOVE_QUIVER_DANCE),
     LEVEL_UP_MOVE(47, MOVE_DOUBLE_EDGE),
     LEVEL_UP_END
 };
@@ -3900,6 +3903,8 @@ static const struct LevelUpMove sFranklionLevelUpLearnset[] = {
     LEVEL_UP_MOVE(44, MOVE_CHARM),
     LEVEL_UP_MOVE(45, MOVE_CRUNCH),
     LEVEL_UP_MOVE(47, MOVE_DOUBLE_EDGE),
+    LEVEL_UP_MOVE(50, MOVE_CLOSE_COMBAT),
+    LEVEL_UP_MOVE(53, MOVE_IRON_MANE),
     LEVEL_UP_MOVE(55, MOVE_LAST_RESORT),
     LEVEL_UP_END
 };
