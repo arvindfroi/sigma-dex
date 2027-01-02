@@ -17,6 +17,10 @@ Your save goes on from every older version. You do not need to start again.
 - Demetiscet learns Quiver Dance at Lv 44, Plumbuzzz at Lv 46 and Duntoday at Lv 50.
 - When a Trainer is about to send in the next Pokémon, its name stays on the screen while you choose whether to switch.
 - CANCEL lights up when you press it, like every other button. The cursor now stands evenly around every button in battle. On FIGHT it sat too low, and on SHIFT it sat around the wrong part of the screen.
+- East and West Sigmania now have their own wild Pokémon. Before, 64% of what you met in the grass of the West also lived in the East. Now it is 28%. The West has its own bat (Chebbi), rat (Racedent) and bird (Diedo), and its own Pokémon in the woods and mountains. Headbutt trees follow along. Levels and encounter rates are the same.
+- Duntoday and its evolutions now live in the East and can be caught before the first Gym: in Valgeskogen, and on Routes 1, 2 and 22. Subwooca has moved to the West.
+- Team Rocket's bosses bring a new team when you meet them again in chapters 22 to 25. They used to come back with exactly the same one. 28 new teams, same levels.
+- Giovanni's Nova in the last Double Battle holds Leftovers. Its Assault Vest blocked three of its four moves.
 - Four Trainers held an item that did nothing for their Pokémon and now hold a useful one or none: Fisherman Bo, Lady Danica, Veteran Dee and Roughneck Eli.
 - The title screen and the game's name in your emulator's list now show 1.1.2.
 
