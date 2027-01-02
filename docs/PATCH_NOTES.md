@@ -8,7 +8,7 @@ Your save goes on from every older version. You do not need to start again.
 - Jet Punch no longer shows a dark block and a blue square.
 - Fire Pledge and Throat Chop show all of their effects again. Upper Hand, Freeze Shock and Bestow had the same fault.
 - Shell Trap no longer stops the game when it goes off. Only Metronome can call it.
-- New party icons for Javeljar, Heatbat, Motinky, Draugaz, Anjane, Helldes, Mega Leafaxer and Jade Dragem.
+- New party icons for Javeljar, Draugaz, Anjane, Mega Leafaxer and Jade Dragem.
 - The radio's top 3 in Knarvik is read to the end. It stopped after two lines in 1.1.1.
 - The Recharge Herb shows its whole description in the Bag, and three descriptions of moves fit their window.
 - The title screen and the game's name in your emulator's list now show 1.1.2.

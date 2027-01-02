@@ -10,10 +10,10 @@
    "name": "Pokemon Glory",
    "version": "1.1.2, 2 January 2027",
    "file": "Pokemon_Glory_1.1.2.xdelta",
-   "size": 36714472,
-   "patch_sha1": "da310d3c1ec851f4cf8407f0049404473a16a3fd",
-   "patched_sha1": "a6c3af30b4c94d9bbed5d7d5f1befa4fd536d859",
-   "patched_crc32": "E206E2FF",
+   "size": 36714449,
+   "patch_sha1": "ad56896c4995f6884589e4685fa812b830f661ca",
+   "patched_sha1": "bab2396790fa3fbd0d7ccb7641fa1682d92e486c",
+   "patched_crc32": "FED98E5E",
    "patched_size": 284952104,
    "old": [
     {
@@ -22,8 +22,8 @@
      "sha1": "24a2e9e7557c1af8027518ad0b91a4b74f8f364e",
      "size": 284952104,
      "file": "Pokemon_Glory_1.1.1_to_1.1.2.xdelta",
-     "patch_size": 8957,
-     "patch_sha1": "d745d90e7814b4bd1280304417206cffd3e37d2b"
+     "patch_size": 7962,
+     "patch_sha1": "2d20cf56454ddff184906f45feb59a7fead0dcfc"
     },
     {
      "release": "1.1",
@@ -31,8 +31,8 @@
      "sha1": "80300dee1f303fb29c8d9127f3dfe0e1eeb767c3",
      "size": 284945448,
      "file": "Pokemon_Glory_1.1_to_1.1.2.xdelta",
-     "patch_size": 46934,
-     "patch_sha1": "23ac9977636da6f08213cee0467edd6be512d2da"
+     "patch_size": 45913,
+     "patch_sha1": "7bf829a14d99a6006f6d4832e0c7ef4bffb32f65"
     },
     {
      "release": "1.0",
@@ -40,8 +40,8 @@
      "sha1": "bde2b4102634aa21a31734cd8ea6043192d5e922",
      "size": 286029160,
      "file": "Pokemon_Glory_1.0_to_1.1.2.xdelta",
-     "patch_size": 2468995,
-     "patch_sha1": "1eed19c876eef6d9242e0ab03d7c526df90052d1"
+     "patch_size": 2467968,
+     "patch_sha1": "d6b09360699a4f040365cbc97bdadc113dfd881d"
     }
    ],
    "release": "1.1.2",
