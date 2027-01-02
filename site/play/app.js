@@ -2,7 +2,7 @@
 // One question at a time; each step is a #hash, so the phone's own Back works.
 // The heavy work (checksums, zip, xdelta) is in patch-tool/worker.js, from the website of the English translation of Origin HeartGold
 // (Apache License 2.0); changed there: a trimmed HeartGold is filled up again. Everything stays in the browser.
-import * as U from "./update.js?v=8";
+import * as U from "./update.js?v=9";
 const $ = id => document.getElementById(id);
 const esc = s => String(s).replace(/[&<>"']/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"})[c]);
 const mb = n => (n / 1e6).toFixed(n < 1e7 ? 1 : 0) + " MB";
@@ -15,6 +15,7 @@ const HERE = /iPhone|iPod/.test(UA) || IPAD ? "iphone" : /Android/.test(UA) ? "a
 const DEVICES = {
   iphone: {name: "iPhone or iPad", app: "Manic EMU", about: "Free on the App Store.", store: "OPEN THE APP STORE", link: "https://apps.apple.com/app/id6743335790"},
   android: {name: "Android", app: "melonDS", about: "Free. On its official page, take the file that ends in .apk.", store: "OPEN THE DOWNLOAD PAGE", link: "https://github.com/rafaelvcaetano/melonDS-android/releases/latest"},
+  ds: {name: "3DS or DS", app: "TWiLight Menu++", about: "Free. It needs a 3DS or DSi that can run homebrew; its guide shows how. On a DS you need a flashcard.", store: "OPEN ITS GUIDE", link: "https://wiki.ds-homebrew.com/twilightmenu/"},
   computer: {name: "Computer", app: "melonDS", about: "Free, for Windows, Mac and Linux.", store: "OPEN THE DOWNLOAD PAGE", link: "https://melonds.kuribo64.net/downloads.php"},
 };
 const EXTRAS = {glory: {
@@ -155,10 +156,11 @@ function hookPicker() {
   drop.addEventListener("dragleave", () => { if (--depth <= 0) { depth = 0; drop.classList.remove("over"); } });
   drop.addEventListener("drop", e => { e.preventDefault(); e.stopPropagation(); depth = 0; drop.classList.remove("over"); const f = e.dataTransfer?.files?.[0]; if (f) check(f); });
 }
+const SAFE = `<p class="safe"><b>Your save is safe.</b> We only make copies. Nothing you have is changed or deleted.</p>`;
 const SCREENS = {
   game() {
     const news = updatable().length > 0, again = `<div class="go"><button type="button" id="other" class="${news ? "primary" : ""}">ALREADY PLAYING? UPDATE</button></div>`;      // when there is a new version, that is what most people come for
-    $("screen").innerHTML = ask("Choose your game") + (news ? again : "") + `<div class="covers">` + doc.games.map(g => `<button type="button" class="cover" data-id="${esc(g.id)}" ${g.file ? "" : "disabled"} aria-label="${esc(g.name)}${g.file ? "" : ", coming soon"}"><img src="img/cover_${esc(g.id)}.webp?v=3" width="560" height="620" alt=""><span>${g.file ? "GET " + esc(g.name.split(" ").pop().toUpperCase()) + (g.release ? " " + esc(g.release) : "") : "COMING SOON"}</span></button>`).join("") + `</div>` + (news ? "" : again);
+    $("screen").innerHTML = ask("Choose your game") + (news && updatable()[0].news ? `<div class="first"><b>${esc(updatable()[0].news.title)}</b><p>${esc(updatable()[0].news.text)}</p></div>` : "") + (news ? again : "") + `<div class="covers">` + doc.games.map(g => `<button type="button" class="cover" data-id="${esc(g.id)}" ${g.file ? "" : "disabled"} aria-label="${esc(g.name)}${g.file ? "" : ", coming soon"}"><img src="img/cover_${esc(g.id)}.webp?v=3" width="560" height="620" alt=""><span>${g.file ? "GET " + esc(g.name.split(" ").pop().toUpperCase()) + (g.release ? " " + esc(g.release) : "") : "COMING SOON"}</span></button>`).join("") + `</div>` + (news ? "" : again);
     $("other").onclick = () => { me.update = false; go("update"); };
     for (const b of $("screen").querySelectorAll(".cover:not([disabled])")) b.onclick = () => {
       me.update = false;
@@ -173,9 +175,9 @@ const SCREENS = {
     for (const b of $("screen").querySelectorAll(".row")) b.onclick = () => { me.device = b.dataset.id; keep(); go("emulator"); };
   },
   emulator() {
-    const d = DEVICES[me.device];
+    const d = DEVICES[me.device], sd = me.device === "ds";
     $("screen").innerHTML = ask(`Get ${d.app}`, d.about) + `<div class="go"><a class="save" href="${d.link}" target="_blank" rel="noopener">${d.store}</a><button type="button" id="next">I HAVE IT</button></div>` +
-      (me.device !== HERE && me.device !== "computer" ? `<p class="tip">Easiest: open this page on your ${me.device === "iphone" ? "iPhone" : "Android device"} and do it all there.</p>` : HERE === "iphone" ? `<p class="tip">Did you come from Discord or another app? Open this page in Safari first.</p>` : "");
+      (sd ? `<p class="tip">Do the rest on a computer, with the SD card in it.</p>` : me.device !== HERE && me.device !== "computer" ? `<p class="tip">Easiest: open this page on your ${me.device === "iphone" ? "iPhone" : "Android device"} and do it all there.</p>` : HERE === "iphone" ? `<p class="tip">Did you come from Discord or another app? Open this page in Safari first.</p>` : "");
     $("next").onclick = () => go("heartgold");
   },
   heartgold() {
@@ -206,13 +208,13 @@ const SCREENS = {
       if (wants("skin")) todo.push(["skin", "Put on the skin", `Same way: save it, then tap it in <i>Files</i>. Choose <i>View</i>, and tap the ${last} skin under <i>Portrait</i> and <i>Landscape</i>.`, extra("skin") + files("skin")]);
       if (wants("cover")) todo.push(["cover", "Set the cover", there ? "Choose <i>Save Image</i>. In Manic EMU, hold the game, tap <i>Edit Cover</i>, then <i>Cover</i> and <i>Photos</i>." : "In Manic EMU, hold the game, tap <i>Edit Cover</i>, then <i>Cover</i>, and choose the picture.", extra("cover")]);
     } else {
-      todo.push(["game", me.device === "android" ? "Put the game in your DS folder" : "Save the game", me.device === "android" ? "Save it, then move it to the folder with your DS games. melonDS asks for that folder the first time." : "In melonDS, choose <i>File</i>, then <i>Open ROM</i>.", got]);
+      todo.push(["game", me.device === "android" ? "Put the game in your DS folder" : me.device === "ds" ? "Put the game on the SD card" : "Save the game", me.device === "android" ? "Save it, then move it to the folder with your DS games. melonDS asks for that folder the first time." : me.device === "ds" ? "Save it, then copy it to the folder <i>roms/nds</i> on the SD card. Start it from TWiLight Menu++. Turn cheats off." : "In melonDS, choose <i>File</i>, then <i>Open ROM</i>.", got]);
       if (wants("art")) todo.push(["art", "Add the art", `Unzip it where your front end keeps <i>downloaded_media</i>. The game must be called <i>${G}.nds</i>, or the pictures will not find it.`, extra("art")]);
     }
     const next = todo.findIndex(([k]) => !done(k));
     $("screen").innerHTML = ask(next < 0 ? `Have fun in ${G}` : `${G} is ready`, next < 0 ? "That was everything." : (game.release ? `The newest version, ${esc(game.release)}. ` : "") + (made ? "Every byte is checked." : "")) + `<ol class="todo">` +
       todo.map(([k, title, text, button], i) => `<li class="${done(k) ? "done" : i === next ? "now" : ""}"><b>${title}</b><p>${text}</p><div class="do">${button}</div></li>`).join("") + `</ol>
-      ${me.device === "computer" ? `<p class="tip"><b>Your progress is its own file:</b> <i>${G}.sav</i>, beside the game, made the first time you save. Keep the two together, and copy it somewhere safe now and then.</p>` : ""}<p class="tip">Save with <i>SAVE</i> in the game's own menu. Save states do not work in a new version. Keep your HeartGold file.</p>
+      ${me.device === "ds" ? `<p class="tip"><b>Your progress is its own file:</b> <i>${G}.sav</i>, in the folder <i>saves</i> beside the game (on a flashcard: right beside it). It belongs to the game with the same name. Copy it to your computer now and then.</p>` : ""}${me.device === "computer" ? `<p class="tip"><b>Your progress is its own file:</b> <i>${G}.sav</i>, beside the game, made the first time you save. Keep the two together, and copy it somewhere safe now and then.</p>` : ""}<p class="tip">Save with <i>SAVE</i> in the game's own menu. Save states do not work in a new version. Keep your HeartGold file.</p>
       ${phone ? `<details class="later"><summary>Did another app open?</summary><p>In Manic EMU, tap <i>Import</i>, then <i>Files</i>, and choose the game there.</p></details>` : ""}
       <details class="later"><summary>When a new version comes</summary><p>The game cannot update itself. Come back here and choose <i>Already playing? Update</i>: it takes a minute and your save goes with you.</p></details>`;
     for (const b of $("screen").querySelectorAll("[data-give]")) b.onclick = () => give(b.dataset.give, b.dataset.give === "game" ? made : ready[b.dataset.give]);
@@ -224,10 +226,10 @@ const SCREENS = {
   // ---- the update road ---------------------------------------------------------------------------------------------------------------------
   update() {
     if (!game) { $("screen").innerHTML = ask("No new version yet", "What you made on this page is the newest. Come back when we say there is a new one."); return; }
-    $("screen").innerHTML = ask(`Update to ${esc(newName(game))}`) +
+    $("screen").innerHTML = ask(`Update to ${esc(newName(game))}`) + SAFE +
       `<div class="first"><b>First: save inside the game</b><p>Open your old game and choose <i>SAVE</i> in its menu. Wait until it says it has saved.</p><p><b>Never load an old save state in the new version.</b> It freezes.</p></div>` +
       `<h3>Which app do you play in?</h3><div class="rows">` + Object.entries(U.APPS).map(([k, d]) => `<button type="button" class="row ${k === me.app ? "here" : ""}" data-id="${k}">${d.name}<small>${d.about.toUpperCase()}</small></button>`).join("") + `</div>` +
-      `<p class="tip">Your old game and your save stay as they are.</p>` + (HERE === "iphone" ? `<p class="tip">Did you come from Discord or another app? Open this page in Safari first.</p>` : "");
+      (HERE === "iphone" ? `<p class="tip">Did you come from Discord or another app? Open this page in Safari first.</p>` : "");
     for (const b of $("screen").querySelectorAll(".row")) b.onclick = () => { if (me.app !== b.dataset.id) { me.app = b.dataset.id; me.sent = {}; U.forgetSave(); made = null; } keep(); go("save"); };
   },
   save() {
@@ -240,7 +242,7 @@ const SCREENS = {
     const note = `<p class="note" id="note">It never leaves your device.</p><div id="out" role="status"></div>`;
     $("screen").innerHTML = (folders() ? ask("Show us your games", "We find your game and your save, and make the new ones.") + `<ol class="how-to"><li><span>Close the game. Tap <i>Choose the folder</i> here.</span></li><li><span>Tap <i>Browse</i> at the bottom, then <i>On My iPhone</i>.</span></li><li><span>Tap the folder <i>Manic EMU</i>, then <i>Open</i>.</span></li></ol>
       <label class="drop" id="folder" for="dir"><b>Choose the folder</b><span>Manic EMU</span><input id="dir" type="file" webkitdirectory multiple aria-describedby="note"></label>${note}${later}<details class="later" id="hand"><summary>Choose the files one by one instead</summary>${byHand}</details>`
-      : ask("Your save", "So we can check it and hand you a copy for the new game.") + byHand + note + later + stuck) +
+      : ask("Your save", "So we can check it and hand you a copy for the new game.") + SAFE + byHand + note + later + stuck) +
       `<div class="go"><button type="button" class="quiet" id="none">SKIP: I HAVE NO SAVE</button></div>`;
     if ($("dir")) $("dir").onchange = ev => { const list = [...ev.target.files]; ev.target.value = ""; if (list.length) folder(list); };
     hookSave();
@@ -257,7 +259,7 @@ const SCREENS = {
       : k === "check" ? `<label class="save pick" for="two">CHOOSE BOTH FILES<input id="two" type="file" multiple></label><div id="placed" role="status">${me.sent.check ? say("ok", "Everything is right", "The same folder, the same name, and it is your save.") : ""}</div>` : k === "game" ? (made ? `<button type="button" class="${me.sent.game ? "open" : "save"}" data-give="game">SAVE THE GAME</button>` : `<button type="button" class="open" id="again">MAKE IT AGAIN</button>`) : `<button type="button" class="${me.sent.copy ? "open" : "save"}" data-give="copy">SAVE MY SAVE</button>`;
     const order = rows.map(r => r[3]).filter(Boolean), isDone = k => k === "folder" ? me.sent.folder : me.sent[k], next = order.find(k => !isDone(k)) || "", waits = k => k === "game" && order.indexOf("copy") === 0 && !me.sent.copy;      // the save before the game where it is easily forgotten
     const see = s ? `<figure class="see"><figcaption>This is what you should see</figcaption>${game.release ? `<p>The title screen says <i>Council of the Sigma ${esc(game.release)}</i> in the corner. Then:</p>` : ""}<div class="frame"><b>CONTINUE</b><span>PLAYER</span><span>${esc(s.view.name)}</span><span>TIME</span><span>${U.playTime(s.view.minutes)}</span><span>BADGES</span><span>${s.view.badges}</span></div></figure>` : "";
-    $("screen").innerHTML = ask(`${N} is ready`, "Do these in order. Your old game stays as it is.") + `<ol class="todo">` +
+    $("screen").innerHTML = ask(`${N} is ready`, "Do these in order.") + SAFE + `<ol class="todo">` +
       rows.map(([k, title, text, give]) => `<li class="${give && isDone(give) ? "done" : k === next ? "now" : ""}"><b>${title}</b><p>${text}</p>${give ? `<div class="do">${button(give)}</div>` : ""}</li>`).join("") + `</ol>` + see +
       (s ? `<div class="lost"><b>No CONTINUE?</b><p>Your save is safe. <b>Do not choose NEW GAME and do not save.</b> Close the game.</p><p>${U.noContinue(me.app, N, s && {name: esc(s.name)})}</p><p>Still not there? Play your old game as before and tell us.</p></div>` : "") +
       `<details class="later"><summary>After the update</summary><ul><li>Always choose <i>CONTINUE</i> and save with <i>SAVE</i> in the game.</li><li>New people appear when you leave a place and come back.</li><li>If a place in Ulriken stands empty, walk out and in again.</li><li>Cheats? Turn them off.</li><li>Keep the old game until you have saved once in the new one. Then you may delete it.</li></ul></details>` +

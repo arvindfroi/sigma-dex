@@ -45,3 +45,5 @@ header, .site { max-width: 1100px; letter-spacing: .3px; } header { padding: 14p
 .later ul { margin: 6px 0 0; padding-left: 1.2em; } .later li { margin: 4px 0; } .later .do { margin: 6px 0 0; }
 @media (max-width: 380px) { .savecard ul { grid-template-columns: minmax(0, 1fr); } }
 .pick { position: relative; cursor: pointer; } .pick input { position: absolute; inset: 0; width: 100%; opacity: 0; cursor: pointer; font-size: 16px; } #placed { flex-basis: 100%; }
+
+.safe { margin: 0 0 14px; padding: 10px 14px; border-left: 4px solid #3fae6a; background: rgba(63, 174, 106, .12); }

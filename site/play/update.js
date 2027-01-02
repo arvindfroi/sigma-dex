@@ -9,6 +9,7 @@ export const APPS = {
   manic: {name: "Manic EMU", about: "iPhone", ext: "sav"},
   delta: {name: "Delta", about: "iPhone, iPad", ext: "dsv"},
   computer: {name: "Computer", about: "melonDS"},
+  ds: {name: "3DS or DS", about: "TWiLight Menu++, flashcard"},
   other: {name: "Another app", about: "Android, handheld"},
 };
 
@@ -72,6 +73,10 @@ export function getSave(app, G) {
     computer: [`Open your old game. Choose <i>SAVE</i> in the game's menu. Close the emulator.`,
       `Find the game on your computer. melonDS keeps your save <i>right beside it</i>, with the same name: <i>.nds</i> is the game, <i>.sav</i> is your save.`,
       `Choose <i>both</i> here: click one, hold <i>Ctrl</i> (<i>⌘</i> on a Mac) and click the other. Or drag them in.`],
+    ds: [`Open your old game on the console. Choose <i>SAVE</i> in the game's menu. Turn the console off.`,
+      `Put the SD card in this computer and find the folder with your old game, often <i>roms/nds</i>.`,
+      `Your save is in the folder <i>saves</i> there, with the game's name, ending in <i>.sav</i>. On a flashcard it lies right beside the game.`,
+      `Click <i>Choose your save</i> and pick that file.`],
     other: [`Open your old game. Choose <i>SAVE</i> in the game's menu. Close the app.`,
       `Find the save: a file with the game's name ending in <i>.sav</i>, <i>.srm</i> or <i>.dsv</i>, next to the game, or in a <i>saves</i> or <i>backup</i> folder.`,
       `Tap <i>Choose your save</i> and pick that file.`],
@@ -82,6 +87,7 @@ export function findGame(app, G) {
     manic: `Look in <i>Files</i>, in <i>Downloads</i> or <i>Recents</i>. Not there? Open <i>On My iPhone</i>, <i>Manic EMU</i>, <i>Datas</i>.`,
     delta: `In Delta, hold your finger on ${G}, tap <i>Share</i>, then <i>Save to Files</i>. Then pick that file here.`,
     computer: `It is where you open it from in melonDS, often <i>Downloads</i> or your games folder.`,
+    ds: `It is on the SD card, often in <i>roms/nds</i>.`,
     other: `It is in the folder your app reads your DS games from.`,
   }[app];
 }
@@ -110,6 +116,11 @@ export function recipe(app, N, save, folder) {
       ["game", "Then: save the new game", save ? `It is called <i>${nds}</i>.` : `Put it where you keep your games.`, "game"],
       save && ["check", "Check that they lie together", save.name.endsWith(".dsv") ? `DeSmuME: put <i>${sav}</i> in the <i>Battery</i> folder, then choose both files here.` : `Put both in the <i>same folder</i>. Then choose both here, and we look if everything is right.`, "check"],
       ["play", "Play", `In ${save?.name.endsWith(".dsv") ? "DeSmuME" : "melonDS"} choose <i>File</i>, <i>Open ROM</i>, and pick <i>${nds}</i>: ${goOn}. <i>Never load an old save state.</i>`, null]],
+    ds: [
+      save && ["copy", "First: save your save copy", `It is called <i>${sav}</i>. Copy it to the SD card, into the folder <i>saves</i> where your old save is (flashcard: beside the games). <i>Do not change its name.</i>`, "copy"],
+      ["game", "Then: save the new game", `It is called <i>${nds}</i>. Copy it to the SD card, into the folder with your old game. Keep the old one. ${save ? "Game and save must have <i>the same name</i>, or it starts from the beginning." : ""}`, "game"],
+      ["off", "Turn cheats off", `And leave the new game's own settings in TWiLight Menu++ on <i>Default</i>.`, null],
+      ["play", "Play", last, null]],
     other: [
       ["game", "Save the new game", `Move it to the folder with your old game. Keep the old one.`, "game"],
       save && ["copy", "Save your save copy", `Put <i>${sav}</i> where the old save is. Its name must match the game's.`, "copy"],
@@ -147,6 +158,7 @@ export function noContinue(app, N, save) {
     manic: `Hold your finger on <i>${N}</i>, tap <i>Import Game Save</i> and pick ${sav} again. Then open the game again.`,
     delta: `Hold your finger on <i>${N}</i>, tap <i>Manage Save File</i>, <i>Import Save File</i>, and pick ${sav} again. Then open the game again.`,
     computer: `The two files must have <i>exactly</i> the same name, in the same folder. A file called <i>${N} (1)</i> does not count: rename it.`,
+    ds: `The save must lie in the folder <i>saves</i> beside the game (flashcard: right beside it) and have <i>exactly</i> the game's name: <i>${N}.nds</i> and <i>${N}.sav</i>.`,
     other: `The save must have the same name as the game and lie where your app looks for saves. Put it there again.`,
   }[app];
 }

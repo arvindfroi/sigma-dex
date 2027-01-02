@@ -8,25 +8,38 @@
   {
    "id": "glory",
    "name": "Pokemon Glory",
-   "version": "1.1, 2 January 2027",
-   "file": "Pokemon_Glory_1.1.xdelta",
-   "size": 36708497,
-   "patch_sha1": "5891b53cac6c34d8d3cc2daccb30b03c86b1fcb5",
-   "patched_sha1": "80300dee1f303fb29c8d9127f3dfe0e1eeb767c3",
-   "patched_crc32": "AA11B1E7",
-   "patched_size": 284945448,
+   "version": "1.1.1, 2 January 2027",
+   "file": "Pokemon_Glory_1.1.1.xdelta",
+   "size": 36714089,
+   "patch_sha1": "ed7cb0b890f2fac4c785db5899786e0c6fd5f2df",
+   "patched_sha1": "a15db4411bf4ca02b2ec0eeaa9b917fd4362488f",
+   "patched_crc32": "CDCEAD49",
+   "patched_size": 284952104,
    "old": [
+    {
+     "release": "1.1",
+     "version": "1.1, 2 January 2027",
+     "sha1": "80300dee1f303fb29c8d9127f3dfe0e1eeb767c3",
+     "size": 284945448,
+     "file": "Pokemon_Glory_1.1_to_1.1.1.xdelta",
+     "patch_size": 26721,
+     "patch_sha1": "7c4080d28c94811a2e50df7dd696ad0cad79723c"
+    },
     {
      "release": "1.0",
      "version": "25 December 2026",
      "sha1": "bde2b4102634aa21a31734cd8ea6043192d5e922",
      "size": 286029160,
-     "file": "Pokemon_Glory_1.0_to_1.1.xdelta",
-     "patch_size": 2457845,
-     "patch_sha1": "4063fc129698fad2cc3243b3f7a9f5afac03ac9f"
+     "file": "Pokemon_Glory_1.0_to_1.1.1.xdelta",
+     "patch_size": 2460720,
+     "patch_sha1": "c90b16fcc8418dea86825f7e77f683eda9231be5"
     }
    ],
-   "release": "1.1"
+   "release": "1.1.1",
+   "news": {
+    "title": "Please update to 1.1.1",
+    "text": "Version 1.1 stops on a black screen after every battle beside a partner. 1.1.1 mends it. Your save comes with you."
+   }
   },
   {
    "id": "grave",
