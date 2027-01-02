@@ -2,7 +2,7 @@
 
 Your save goes on from every older version. You do not need to start again.
 
-## 1.1.2 (2 January 2027)
+## 1.1.2 (3 January 2027)
 
 - Nine attacks used up a little of the battle's memory every time, until the game stopped: Liquidation, Flip Turn, Jet Punch, Lunge, Zing Zap, Psychic Fangs, Parting Shot, Sky Attack and EmprorFlight. Liquidation was the worst: 1.1 stopped after four in one battle, 1.1.1 after eleven. They can now be used as often as you like.
 - Jet Punch no longer shows a dark block and a blue square.

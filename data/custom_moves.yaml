@@ -348,6 +348,19 @@ moves:
   notes: The point is that nothing on the oppentes side can negate any damage. It can still miss if accuracy
     is lowered
   designer: Arvind
+- id: iron-mane
+  name: Iron Mane
+  type: Steel
+  category: physical
+  power: 120
+  accuracy: 100
+  pp: 10
+  target: one opponent
+  contact: true
+  implemented: true
+  effect: On the first turn the user's mane turns to steel, which raises its Defense and Sp. Def but lowers
+    its Speed, each by one stage. It strikes on the next turn. A Power Herb lets it strike at once.
+  designer: Arvind
 - id: mountain-downpour
   name: Mountain Downpour
   type: Ground

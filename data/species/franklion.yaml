@@ -93,6 +93,8 @@ learnset:
     - {level: 44, move: Charm}
     - {level: 45, move: Crunch}
     - {level: 47, move: Double-Edge}
+    - {level: 50, move: Close Combat}
+    - {level: 53, move: Iron Mane}
     - {level: 55, move: Last Resort}
     - {level: 60, move: Pixie Rush}
   # e.g. [Cut, Solar Beam] - only the game's TMs and HMs

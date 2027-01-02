@@ -81,6 +81,7 @@ learnset:
     - {level: 32, move: Bug Buzz}
     - {level: 36, move: X-Scissor}
     - {level: 42, move: First Impression}
+    - {level: 46, move: Quiver Dance}
   # e.g. [Cut, Solar Beam] - only the game's TMs and HMs
   tm_hm: [Toxic, Hidden Power, Sunny Day, Protect, Rain Dance, Giga Drain, Frustration,
           Solar Beam, Return, Brick Break, Aerial Ace, Facade, Secret Power, Attract, Thief,

@@ -84,6 +84,7 @@ learnset:
     - {level: 37, move: Flail}
     - {level: 40, move: X-Scissor}
     - {level: 41, move: Bug Buzz}
+    - {level: 44, move: Quiver Dance}
     - {level: 47, move: Double-Edge}
   # e.g. [Cut, Solar Beam] - only the game's TMs and HMs
   tm_hm: [Sludge Bomb, Substitute, Endure, Rest, Sleep Talk, Facade, Protect, Swagger,
