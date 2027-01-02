@@ -1,0 +1,141 @@
+{
+ "name": "Pokémon Glory 1.1.2",
+ "date": "3 January 2027",
+ "data": "sigma-origin/verk/sverm/showdown11/data",
+ "drunkenRageConfuses": true,
+ "taught": {
+  "leafaxer": [
+   "Frenzy Plant"
+  ],
+  "blazterra": [
+   "Blast Burn"
+  ],
+  "warrallier": [
+   "Hydro Cannon"
+  ]
+ },
+ "taught_why": "The tutor on the islands goes by the starter; the release's tables only say 'restricted'.",
+ "new": {
+  "moves": [
+   "Iron Mane",
+   "Supernova"
+  ],
+  "abilities": [
+   "Iron Heel"
+  ],
+  "items": [
+   "Recharge Herb"
+  ]
+ },
+ "notes": [],
+ "avoid": [
+  "razorwind",
+  "skullbash",
+  "skyattack",
+  "bounce",
+  "blastburn",
+  "hydrocannon",
+  "frenzyplant",
+  "rockwrecker",
+  "furycutter"
+ ],
+ "avoid_why": "In 1.1 these take two turns, cost a turn of rest or lost their second hit: the website's sets were made for 1.0.",
+ "sets": {
+  "maagamad": {
+   "singles": {
+    "sets": [
+     {
+      "moves": [
+       "Brave Bird",
+       "Gunk Shot",
+       "Earthquake",
+       "U-turn"
+      ],
+      "item": "Choice Band",
+      "ability": "Climate change",
+      "nature": "Jolly",
+      "evs": {
+       "attack": 252,
+       "speed": 252,
+       "hp": 4
+      },
+      "chance": 0.4
+     },
+     {
+      "moves": [
+       "Dual Wingbeat",
+       "Gunk Shot",
+       "Earthquake",
+       "Roost"
+      ],
+      "item": "Life Orb",
+      "ability": "Technician",
+      "nature": "Jolly",
+      "evs": {
+       "attack": 252,
+       "speed": 252,
+       "hp": 4
+      },
+      "chance": 0.35
+     },
+     {
+      "moves": [
+       "Brave Bird",
+       "Gunk Shot",
+       "Earthquake",
+       "Roost"
+      ],
+      "item": "Leftovers",
+      "ability": "Climate change",
+      "nature": "Adamant",
+      "evs": {
+       "hp": 252,
+       "attack": 252,
+       "speed": 4
+      },
+      "chance": 0.25
+     }
+    ]
+   },
+   "doubles": {
+    "sets": [
+     {
+      "moves": [
+       "Brave Bird",
+       "Gunk Shot",
+       "Tailwind",
+       "Protect"
+      ],
+      "item": "Life Orb",
+      "ability": "Climate change",
+      "nature": "Jolly",
+      "evs": {
+       "attack": 252,
+       "speed": 252,
+       "hp": 4
+      },
+      "chance": 0.5
+     },
+     {
+      "moves": [
+       "Dual Wingbeat",
+       "Gunk Shot",
+       "Tailwind",
+       "Protect"
+      ],
+      "item": "Sitrus Berry",
+      "ability": "Technician",
+      "nature": "Adamant",
+      "evs": {
+       "hp": 252,
+       "attack": 252,
+       "speed": 4
+      },
+      "chance": 0.5
+     }
+    ]
+   }
+  }
+ },
+ "sets_why": "Maagamad became Flying/Poison in 1.1; the website's sets are for Fighting/Poison."
+}

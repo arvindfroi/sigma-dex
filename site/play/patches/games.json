@@ -8,13 +8,13 @@
   {
    "id": "glory",
    "name": "Pokemon Glory",
-   "version": "1.1.2, 2 January 2027",
+   "version": "1.1.2, 3 January 2027",
    "file": "Pokemon_Glory_1.1.2.xdelta",
-   "size": 36714449,
-   "patch_sha1": "ad56896c4995f6884589e4685fa812b830f661ca",
-   "patched_sha1": "bab2396790fa3fbd0d7ccb7641fa1682d92e486c",
-   "patched_crc32": "FED98E5E",
-   "patched_size": 284952104,
+   "size": 36718578,
+   "patch_sha1": "2caf7ef6f6d008cbe96a8dc120b9316bcf409b5f",
+   "patched_sha1": "11dece657271984cd49d9f9a1f210e506d97267e",
+   "patched_crc32": "66606A71",
+   "patched_size": 284959784,
    "old": [
     {
      "release": "1.1.1",
@@ -22,8 +22,8 @@
      "sha1": "24a2e9e7557c1af8027518ad0b91a4b74f8f364e",
      "size": 284952104,
      "file": "Pokemon_Glory_1.1.1_to_1.1.2.xdelta",
-     "patch_size": 7962,
-     "patch_sha1": "2d20cf56454ddff184906f45feb59a7fead0dcfc"
+     "patch_size": 67697,
+     "patch_sha1": "12afc4f4c75761091b83ffba5b51034ab3fb196f"
     },
     {
      "release": "1.1",
@@ -31,8 +31,8 @@
      "sha1": "80300dee1f303fb29c8d9127f3dfe0e1eeb767c3",
      "size": 284945448,
      "file": "Pokemon_Glory_1.1_to_1.1.2.xdelta",
-     "patch_size": 45913,
-     "patch_sha1": "7bf829a14d99a6006f6d4832e0c7ef4bffb32f65"
+     "patch_size": 87184,
+     "patch_sha1": "602582ef9432f700c15cd929467b4bd6b428a433"
     },
     {
      "release": "1.0",
@@ -40,14 +40,14 @@
      "sha1": "bde2b4102634aa21a31734cd8ea6043192d5e922",
      "size": 286029160,
      "file": "Pokemon_Glory_1.0_to_1.1.2.xdelta",
-     "patch_size": 2467968,
-     "patch_sha1": "d6b09360699a4f040365cbc97bdadc113dfd881d"
+     "patch_size": 2478754,
+     "patch_sha1": "ee59b3efd39c352847406b9ab06e0d650cd7cf46"
     }
    ],
    "release": "1.1.2",
    "news": {
     "title": "Please update to 1.1.2",
-    "text": "Version 1.1 stops in battles beside a partner, and long battles can stop both 1.1 and 1.1.1. 1.1.2 mends it. Your save comes with you."
+    "text": "1.1.2 fixes battles that stop."
    }
   },
   {

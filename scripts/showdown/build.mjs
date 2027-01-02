@@ -18,7 +18,7 @@ import {FORMATS} from "./src/mod.mjs";
 
 const HERE = import.meta.dirname, OUT = path.join(ROOT, "site/showdown");
 const arg = (name, or) => { const i = process.argv.indexOf("--" + name); return i > 0 ? process.argv[i + 1] : or; };
-const id = arg("id", "glory-1.1"), facts = JSON.parse(fs.readFileSync(path.join(HERE, "releases", id + ".json"), "utf8"));
+const id = arg("id", "glory-1.1.2"), facts = JSON.parse(fs.readFileSync(path.join(HERE, "releases", id + ".json"), "utf8"));
 facts.date = arg("date", facts.date);
 const dir = arg("release", path.join(process.env.HOME, facts.data));
 const R = readRelease(dir, facts), errors = R.problems.filter(p => !p.startsWith("note:"));

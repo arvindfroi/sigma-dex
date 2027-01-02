@@ -5,13 +5,27 @@ import {readSave} from "../lab/save.js";
 
 export const STEPS = ["update", "save", "old", "done"];
 const RAW = 0x80000, KEEP = "sigma-update-save", DSV_END = "|-DESMUME SAVE-|";
-export const APPS = {
-  manic: {name: "Manic EMU", about: "iPhone", ext: "sav"},
-  delta: {name: "Delta", about: "iPhone, iPad", ext: "dsv"},
-  computer: {name: "Computer", about: "melonDS"},
-  ds: {name: "3DS or DS", about: "TWiLight Menu++, flashcard"},
-  other: {name: "Another app", about: "Android, handheld"},
+export const APPS = {                                                           // on = the device it is played on: those come first
+  manic: {name: "Manic EMU", about: "iPhone", ext: "sav", on: ["iphone"]},
+  delta: {name: "Delta", about: "iPhone, iPad", ext: "dsv", on: ["iphone"]},
+  computer: {name: "On this computer", about: "melonDS", on: ["computer"]},
+  ds: {name: "3DS or DS", about: "SD card", on: ["computer"]},
+  other: {name: "Android or a handheld", about: "melonDS, DraStic", on: ["android"]},
 };
+// one folder, and the page finds the rest
+export const getFolder = {
+  manic: [`Open your game and choose <i>SAVE</i> in its menu. Then close the game.`, `Tap <i>Choose the folder</i> here. Tap <i>Browse</i>, then <i>On My iPhone</i>.`, `Tap the folder <i>Manic EMU</i>, then <i>Open</i>.`],
+  computer: [`Open your game and choose <i>SAVE</i> in its menu. Then close melonDS.`, `Click the button and choose the folder your game is in. The browser asks if we may save there: say yes.`],
+};
+export async function filesIn(dir, deep = 1) {                                   // the files of a folder and of the folders right inside it
+  const list = [];
+  for await (const e of dir.values()) {
+    if (list.length > 2000) break;
+    if (e.kind === "file") { if (/\.(nds|sav|srm|dsv)$/i.test(e.name)) try { list.push(await e.getFile()); } catch { } }
+    else if (deep && e.name !== "backup" && !e.name.startsWith(".")) try { list.push(...await filesIn(e, deep - 1)); } catch { }
+  }
+  return list;
+}
 
 // ---- the save -------------------------------------------------------------------------------------------------------------------------------
 // The file that goes back is the player's own bytes. Only for the two iPhone apps is a DeSmuME tail cut off (they want the plain 512 KB).
@@ -91,7 +105,7 @@ export function findGame(app, G) {
     other: `It is in the folder your app reads your DS games from.`,
   }[app];
 }
-// rows: [key, title, text, file to save or null]
+// rows: [key, title, text, file to save or null]. folder: "" = two downloads, "choose" = the browser can write in a folder, "auto" = the one chosen at the start
 export function recipe(app, N, save, folder) {
   const nds = `${N}.nds`, sav = save?.name, G = `<i>${N}</i>`;
   const goOn = save ? `choose <i>CONTINUE</i>` : `it starts from the beginning. Have a save after all? Go back to <i>Your save</i> first`;
@@ -100,8 +114,8 @@ export function recipe(app, N, save, folder) {
     manic: [
       ["game", "Save the new game", `Safari asks “Do you want to download?”. Tap <i>Download</i>.`, "game"],
       save && ["copy", "Save your save copy", `Tap <i>Download</i> again. It is called <i>${sav}</i>.`, "copy"],
-      ["add", "Tap the game in Files", `Open <i>Files</i>, then <i>Downloads</i>. Tap <i>${nds}</i>. Manic EMU opens and shows ${G} beside your old game. If it offers to start it, say no.`, null],
-      save && ["import", "Tap your save in Files", `Go back to <i>Files</i> and tap <i>${sav}</i>. Manic EMU gives it to the new game by itself. If it asks to replace, say yes.`, null],
+      ["add", "Tap the game in Files", `Tap <i>${nds}</i> under <i>Recents</i>, and Manic EMU opens with it. If it offers to start the game, say no. Then come back here.`, null],
+      save && ["import", "Tap your save in Files", `Tap <i>${sav}</i>. Manic EMU gives it to the new game by itself. If it asks to replace, say yes.`, null],
       ["play", "Play", last, null]],
     delta: [
       ["game", "Save the new game", `Safari asks “Do you want to download?”. Tap <i>Download</i>.`, "game"],
@@ -110,8 +124,8 @@ export function recipe(app, N, save, folder) {
       save && ["import", "Give it your save", `Do not start it yet. <i>Hold your finger</i> on ${G} (the new one). Tap <i>Manage Save File</i>, then <i>Import Save File</i>, and pick <i>${sav}</i>.`, null],
       ["play", "Play", last, null]],
     computer: folder ? [
-      ["folder", save ? "Put the game and your save in a folder" : "Put the game in a folder", `Choose a folder, or make a new one called <i>Pokemon Glory</i>. ${save ? "We put both in it, side by side, and check them." : "We put it there and check it."} Not <i>Downloads</i> or <i>Documents</i> itself: the browser says no to those.`, "folder"],
-      ["play", "Play", `In melonDS choose <i>File</i>, <i>Open ROM</i>, and pick <i>${nds}</i> <i>in that folder</i>: ${goOn}. <i>Never load an old save state.</i>`, null]] : [
+      folder === "auto" ? ["folder", "We put it in your folder", ``, "folder"] : ["folder", save ? "Put the game and your save in a folder" : "Put the game in a folder", `Choose a folder, or make a new one called <i>Pokemon Glory</i>. ${save ? "We put both in it, side by side, and check them." : "We put it there and check it."} Not <i>Downloads</i> or <i>Documents</i> itself: the browser says no to those.`, "folder"],
+      ["play", "Play", `In melonDS choose <i>File</i>, <i>Open ROM</i>, and pick <i>${nds}</i> in that folder. On the title screen, press a button: ${goOn}. <i>Never load an old save state.</i>`, null]] : [
       save && ["copy", "First: save your save copy", `It is called <i>${sav}</i>. Without it the new game starts from the beginning.`, "copy"],
       ["game", "Then: save the new game", save ? `It is called <i>${nds}</i>.` : `Put it where you keep your games.`, "game"],
       save && ["check", "Check that they lie together", save.name.endsWith(".dsv") ? `DeSmuME: put <i>${sav}</i> in the <i>Battery</i> folder, then choose both files here.` : `Put both in the <i>same folder</i>. Then choose both here, and we look if everything is right.`, "check"],

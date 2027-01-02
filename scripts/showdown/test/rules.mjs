@@ -277,6 +277,12 @@ t("Arctic Swimmer: Ice in rain, Water in snow x1.5", () => {
     near(f("Arctic Swimmer") / f(V), x, m + " in " + w);
   }
 });
+t("1.1.2 Iron Mane: +1 Def, +1 Sp. Def, -1 Speed, and the blow on the second turn; at once with a Power Herb; a White Herb gives the Speed back", () => {
+  const b = go(S(P("Mew", V, "Iron Mane"), P())), B = () => me(b).boosts; eq(lost(foe(b)), 0, "struck too early"); eq(B().def, 1, "Def"); eq(B().spd, 1, "Sp. Def"); eq(B().spe, -1, "Speed");
+  go(b); ok(lost(foe(b)) > 0, "no blow on the second turn"); eq(B().def, 1, "Def raised twice");
+  const c = go(S(P("Mew", V, "Iron Mane", {item: "Power Herb"}), P())); ok(lost(foe(c)) > 0, "Power Herb"); eq(me(c).item, "", "Power Herb stays");
+  const d = go(S(P("Mew", V, "Iron Mane", {item: "White Herb"}), P())); eq(me(d).boosts.spe, 0, "White Herb"); eq(me(d).boosts.def, 1, "White Herb took Def");
+});
 t("Spinner: spinning moves x1.5", () => {
   for (const m of ["Gyro Ball", "Flame Wheel", "Hades Drive"]) near(hit(P("Mew", "Spinner", m), P()) / hit(P("Mew", V, m), P()), 1.5, m, 0.06);
   near(hit(P("Mew", "Spinner", "Tackle"), P()) / hit(P("Mew", V, "Tackle"), P()), 1, "Tackle");

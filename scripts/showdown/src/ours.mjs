@@ -429,6 +429,15 @@ function aimsAt(battle, foe, user) {                                    // South
 const superOn = type => ({onEffectiveness(typeMod, target, t) { if (t === type) return 1; }});
 
 export const moves = {
+  ironmane: {                                                           // like Meteor Beam: the mane first, the blow on the next turn
+    onTryMove(attacker, defender, move) {
+      if (attacker.removeVolatile(move.id)) return;
+      this.add("-prepare", attacker, move.name);
+      this.boost({def: 1, spd: 1, spe: -1}, attacker, attacker, move);
+      if (!this.runEvent("ChargeMove", attacker, defender, move)) return;
+      attacker.addVolatile("twoturnmove", defender);
+      return null;
+    }},
   gravirelscurse: superOn("Dark"),
   heatlasergaze: superOn("Steel"),
   iceegg: {                                                             // on a partner it heals half, like Pollen Puff

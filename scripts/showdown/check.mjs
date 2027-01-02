@@ -115,7 +115,7 @@ export function playBuilt(page, each = 2) {
 }
 
 if (process.argv[1] === import.meta.filename) {
-  const at = process.argv.indexOf("--id"), id = at > 0 ? process.argv[at + 1] : "glory-1.1", facts = read(path.join(HERE, "releases", id + ".json"));
+  const at = process.argv.indexOf("--id"), id = at > 0 ? process.argv[at + 1] : "glory-1.1.2", facts = read(path.join(HERE, "releases", id + ".json"));
   const R = readRelease(path.join(process.env.HOME, facts.data), facts);
   process.exit(check(R, read(path.join(HERE, "src/generated.json")), read(path.join(ROOT, "site/showdown/data.json")), facts) ? 0 : 1);
 }

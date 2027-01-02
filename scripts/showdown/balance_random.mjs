@@ -11,7 +11,7 @@ const HERE = import.meta.dirname, read = f => JSON.parse(fs.readFileSync(path.jo
 
 if (!isMainThread) {
   const {sigmaDex, battleFormat, FORMATS} = await import("./src/mod.mjs"), {decide} = await import("./src/ai.mjs"), {randomTeam} = await import("./src/teams.mjs");
-  const D = read("../../site/showdown/data.json"), dex = sigmaDex(Dex, read("src/generated.json"), read("releases/glory-1.1.json")), f = battleFormat(dex, "random"), F = FORMATS[0];
+  const D = read("../../site/showdown/data.json"), dex = sigmaDex(Dex, read("src/generated.json"), read("releases/glory-1.1.2.json")), f = battleFormat(dex, "random"), F = FORMATS[0];
   const st = (l, or) => Object.fromEntries(["hp", "atk", "def", "spa", "spd", "spe"].map((k, i) => [k, l?.[i] ?? or]));
   const full = s => { const sp = dex.species.get(s.species); return {name: sp.baseSpecies, species: sp.name, item: s.item, ability: s.ability, moves: s.moves, nature: s.nature, gender: sp.gender || "", evs: st(s.evs, 0), ivs: st(s.ivs, 31), level: s.level}; };
   parentPort.on("message", ({levels, from, n}) => {
