@@ -11,6 +11,10 @@ Your save goes on from every older version. You do not need to start again.
 - New party icons for Javeljar, Draugaz, Anjane, Mega Leafaxer and Jade Dragem.
 - The radio's top 3 in Knarvik is read to the end. It stopped after two lines in 1.1.1.
 - The Recharge Herb shows its whole description in the Bag, and three descriptions of moves fit their window.
+- Franklion learns Close Combat at Lv 50. With a White Herb it mends its own Defense, and Unburden then doubles its Speed.
+- Demetiscet learns Quiver Dance at Lv 44, Plumbuzzz at Lv 46 and Duntoday at Lv 50.
+- When a Trainer is about to send in the next Pokémon, its name stays on the screen while you choose whether to switch.
+- CANCEL lights up when you press it, like every other button. The cursor on CANCEL and SHIFT now fits the button, and only the button itself can be tapped.
 - The title screen and the game's name in your emulator's list now show 1.1.2.
 
 ## 1.1.1 (2 January 2027)
