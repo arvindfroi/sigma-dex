@@ -1,6 +1,17 @@
 # Pokémon Glory: patch notes
 
-Your save goes on from 1.0 to 1.1 and to 1.1.1. You do not need to start again.
+Your save goes on from every older version. You do not need to start again.
+
+## 1.1.2 (2 January 2027)
+
+- Nine attacks used up a little of the battle's memory every time, until the game stopped: Liquidation, Flip Turn, Jet Punch, Lunge, Zing Zap, Psychic Fangs, Parting Shot, Sky Attack and EmprorFlight. Liquidation was the worst: 1.1 stopped after four in one battle, 1.1.1 after eleven. They can now be used as often as you like.
+- Jet Punch no longer shows a dark block and a blue square.
+- Fire Pledge and Throat Chop show all of their effects again. Upper Hand, Freeze Shock and Bestow had the same fault.
+- Shell Trap no longer stops the game when it goes off. Only Metronome can call it.
+- New party icons for Javeljar, Heatbat, Motinky, Draugaz, Anjane, Helldes, Mega Leafaxer and Jade Dragem.
+- The radio's top 3 in Knarvik is read to the end. It stopped after two lines in 1.1.1.
+- The Recharge Herb shows its whole description in the Bag, and three descriptions of moves fit their window.
+- The title screen and the game's name in your emulator's list now show 1.1.2.
 
 ## 1.1.1 (2 January 2027)
 
@@ -271,6 +282,7 @@ Shinies and cries
 
 ## Spoilers
 
+- Wither Storm has a party icon of its own (1.1.2).
 - The Elite Four in your League run: you must now pick two Single and two Double Battles. The last two rooms may choose for you.
 - Ruben's first Gym battle in Sandnes is now a Double Battle.
 - Gym Leader rematches are now at level 90, with their ace at 92.

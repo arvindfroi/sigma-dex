@@ -20,7 +20,8 @@ for line in (R / 'docs/PATCH_NOTES.md').read_text().splitlines():
         close(2); ver = line[3:]; spoil = ver.lower().startswith('spoiler')
         out.append('<section class="frame ver"><h2>%s</h2>' % esc(ver))
         if spoil: out.append('<details class="later"><summary>Show what gives the story away</summary><ul>'); sec = 'x'
-        elif ver.startswith('1.1.1'): out.append('<details class="later" open><summary>Everything in 1.1.1</summary><ul>'); sec = 'x'
+        elif re.match(r'1\.1\.\d', ver):                                   # a small version: one fold, open when it is the newest
+            out.append('<details class="later"%s><summary>Everything in %s</summary><ul>' % (' open' if sum('class="frame ver"' in x for x in out) == 1 else '', ver.split()[0])); sec = 'x'
     elif line.startswith('### '): close(3); sec = line[4:]; out.append('<details class="later"><summary>%s</summary><ul>' % esc(sec))
     elif line.startswith('- '): out.append('<li>%s</li>' % esc(line[2:]))
     elif ver is None: lead = line
