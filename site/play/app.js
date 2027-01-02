@@ -18,8 +18,8 @@ const DEVICES = {
   computer: {name: "Computer", app: "melonDS", about: "This program plays the game. It is free, for Windows, Mac and Linux.", here: "ON THIS COMPUTER", store: "OPEN THE DOWNLOAD PAGE", link: "https://melonds.kuribo64.net/downloads.php"},
 };
 const EXTRAS = {glory: {
+  art3: {on: ["iphone"], file: "Pokemon Glory cover.jpg", more: ["Pokemon Glory icon.jpg", "Pokemon Glory banner.jpg"], type: "image/jpeg", img: "img/box_glory.webp", name: "Cover, icon and banner", text: "For the game in your library."},      // the three pictures Manic EMU has a place for; it guesses a cover by the file name and may find nothing or nonsense
   skin: {on: ["iphone"], file: "Pokemon Glory.deltaskin", type: "application/octet-stream", img: "img/skin_glory.webp", name: "Controller skin", text: "For iPhones without a home button. In Glory’s colours."},
-  cover: {on: ["iphone"], file: "Pokemon Glory cover.jpg", type: "image/jpeg", img: "img/cover_glory.webp", name: "Cover", text: "For the game in your library."},
   art: {on: ["android", "computer"], file: "Pokemon Glory art.zip", type: "application/zip", img: "img/cover_glory.webp", name: "Art folder", text: "Cover, logo, icon and background for Cocoon and ES-DE."},
 }};
 const extras = () => Object.entries(EXTRAS[game?.id] || {}).filter(([k, x]) => x.on.includes(me.device) && !(k === "skin" && IPAD));          // offered after the game, as something one may want
@@ -34,6 +34,7 @@ const go = step => { if (location.hash === "#" + step) draw(); else location.has
 const finished = () => made || (game && me.sent.game === game.patched_sha1);     // the browser may forget the page while the player is in the app
 function allowed(step) {
   if (step === "check") return step;
+  if (step === "pictures") { if (!game) game = doc.games.find(g => g.file) || null; return game ? step : "game"; }
   if (U.STEPS.includes(step)) return update(step);
   if (!STEPS.includes(step) || !game) return "game";
   if (step !== "game" && me.update) return update("update");
@@ -129,19 +130,21 @@ function make() {
 
 // ---- giving the files to the player ------------------------------------------------------------------------------------------------------------
 // iPhone, tried in Safari 26.5: the share sheet of a web page does not offer apps that open files, so the game and the skin are downloaded and opened
-// from Files, where one tap starts the emulator. The cover does go through the share sheet: Save Image puts it in Photos.
-const share = (key, f) => key === "cover" && HERE === "iphone" && !!navigator.canShare?.({files: [f]});
-function fetchExtras() {                                                        // fetched before the tap: the phone only accepts a share right after it
-  for (const [k, x] of extras()) if (!(k in ready)) {
+// from Files, where one tap starts the emulator. The pictures do go through the share sheet, all at once: Save Images puts them in Photos.
+const share = (key, list) => key === "art3" && HERE === "iphone" && !!navigator.canShare?.({files: list});
+function fetchExtras(list = extras()) {                                                        // fetched before the tap: the phone only accepts a share right after it
+  for (const [k, x] of list) if (!(k in ready)) {
     ready[k] = undefined;                                                       // on its way; null = could not be fetched
-    fetch("extras/" + encodeURIComponent(x.file)).then(r => { if (!r.ok) throw 0; return r.blob(); }).then(b => { ready[k] = new File([b], x.file, {type: x.type}); }, () => { ready[k] = null; })
-      .then(() => { if (location.hash === "#play" && !busy) draw(true); });
+    Promise.all([x.file, ...(x.more || [])].map(f => fetch("extras/" + encodeURIComponent(f)).then(r => { if (!r.ok) throw 0; return r.blob(); }).then(b => new File([b], f, {type: x.type})))).then(l => { ready[k] = l; }, () => { ready[k] = null; })
+      .then(() => { if (["#play", "#done", "#pictures"].includes(location.hash) && !busy) for (const b of $("screen").querySelectorAll(`[data-give="${k}"]`)) b.disabled = !ready[k]; });
   }
 }
 async function give(key, f) {
-  if (share(key, f)) { try { await navigator.share({files: [f]}); } catch (e) { if (e.name === "AbortError") return; save(f); } } else save(f);
+  const list = Array.isArray(f) ? f : [f];
+  if (share(key, list)) { try { await navigator.share({files: list}); } catch (e) { if (e.name === "AbortError") return; list.forEach(save); } } else list.forEach(save);
+  if (key in EXTRAS[game.id]) return;                                           // a picture or a skin is no step of the list
   me.sent[key] = key === "game" ? game.patched_sha1 : 1; keep();
-  const b = HERE === "iphone" && key !== "cover" && $("screen").querySelector(`[data-give="${key}"]`);      // Safari needs a few seconds before it asks: stay on this step until then
+  const b = HERE === "iphone" && $("screen").querySelector(`[data-give="${key}"]`);      // Safari needs a few seconds before it asks: stay on this step until then
   if (b) { b.textContent = "WAIT, THEN TAP DOWNLOAD"; b.disabled = true; }
   setTimeout(() => { if (["#play", "#done"].includes(location.hash) && !busy) draw(true); }, b ? (key === "game" ? 7000 : 2000) : 0);
 }
@@ -154,6 +157,12 @@ const FILES = "shareddocuments://", next_ = k => `<button type="button" class="s
 function stepList(rows) {
   const now = rows.findIndex(r => !r.done);
   return `<ol class="todo">` + rows.map((r, i) => `<li class="${r.done ? "done" : i === now ? "now" : ""}"><details ${i === now ? "open" : ""}><summary>${r.title}</summary>${r.text ? `<p>${r.text}</p>` : ""}${r.button ? `<div class="do">${r.button}</div>` : ""}</details></li>`).join("") + `</ol>`;
+}
+function pretty(list, app) {                                                     // pictures and skin, after the game: nice to have
+  const last = esc(game.name.split(" ").pop()), pics = HERE === "iphone" ? "Choose <i>Save 3 Images</i>." : "Send them to your iPhone.", how = {
+    art3: app === "delta" ? pics + " In Delta, hold the game, tap <i>Change Artwork</i>, then <i>Choose from Photo Library</i>, and take the cover." : pics + " In Manic EMU, hold the game and tap <i>Edit Cover</i>. Tap the small camera on each of the three, then <i>Photos</i>.",
+    skin: `Save it, then tap it in <i>Files</i>, <i>Downloads</i>. Choose <i>View</i>, and tap the ${last} skin under <i>Portrait</i> and <i>Landscape</i>.`, art: `Unzip it where your front end keeps <i>downloaded_media</i>. The game must be called <i>${esc(game.name)}.nds</i>.`};
+  return !list.length ? "" : `<details class="later"><summary>The right pictures${list.some(([k]) => k === "skin") ? " and skin" : ""}</summary>${list.map(([k, x]) => `<div class="extra"><img src="${x.img}" alt=""><span><b>${x.name}</b><span>${how[k]}</span></span><button type="button" class="open" data-give="${k}" ${ready[k] ? "" : "disabled"} aria-label="Save: ${x.name}">${x.more ? "SAVE THE PICTURES" : "SAVE IT"}</button></div>`).join("")}</details>`;
 }
 function hookSteps() { for (const a of $("screen").querySelectorAll("[data-next]")) a.onclick = () => { me.opened[a.dataset.next] = 1; keep(); setTimeout(() => draw(true), a.href ? 500 : 0); }; }
 const picker = `<label class="drop" id="drop" for="rom"><b>Choose the file</b><span>.nds or .zip</span><input id="rom" type="file" accept=".nds,.zip,application/zip,application/octet-stream" aria-describedby="note"></label>
@@ -197,6 +206,12 @@ const SCREENS = {
     $("screen").innerHTML = ask("Choose your HeartGold", "The USA version, from your own cartridge: a file that ends in .nds or .zip.") + picker + `<p class="note" id="note">It never leaves your device. The game is made right here.</p>` + (updatable().some(g => g.id === game.id) ? `<p class="tip">Already playing? <a href="#update">UPDATE</a> instead: it keeps your save.</p>` : "");
     hookPicker(); if (clean) fits();
   },
+  pictures() {                                                                  // for those who have the game and see a wrong cover, or none
+    const all = Object.entries(EXTRAS[game.id] || {}).filter(([k]) => HERE === "iphone" ? k === "art3" || (k === "skin" && !IPAD) : true);
+    $("screen").innerHTML = ask("The right pictures", "Your emulator guesses the cover from the file's name. These are the real ones.") + pretty(all, "manic").replace("<details ", "<details open ");
+    for (const b of $("screen").querySelectorAll("[data-give]")) b.onclick = () => give(b.dataset.give, ready[b.dataset.give]);
+    fetchExtras(all);
+  },
   check() {
     $("screen").innerHTML = ask("Check a file", "Clean HeartGold? Newest version? Damaged? Find out.") + picker + `<p class="note" id="note">It never leaves your device.</p>`; hookPicker();
   },
@@ -206,11 +221,9 @@ const SCREENS = {
     todo.push({k: "game", title: "Save the game", button: got, done: me.sent.game, text: there ? "Safari asks “Do you want to download?”. Tap <i>Download</i>." : phone ? "Then send it to your iPhone with AirDrop or iCloud Drive." : me.device === "computer" ? "Put it where you want to keep it. Your progress is saved beside it." : me.device === "android" ? "Then move it to the folder with your DS games. melonDS asks for that folder the first time." : "Then copy it to the folder <i>roms/nds</i> on the SD card."});
     if (there) todo.push({k: "add", title: "Tap it in Files", text: `Tap <i>Browse</i>, then <i>Downloads</i>. Tap ${N}, and Manic EMU opens with it.`, button: files_("add"), done: me.opened.add});
     todo.push({k: "play", title: "Play", text: phone ? (there ? `Tap ${G} in Manic EMU's list.` : `On the iPhone, tap ${N} in <i>Files</i>. Manic EMU opens with it.`) : me.device === "computer" ? `In melonDS choose <i>File</i>, then <i>Open ROM</i>, and pick ${N}.` : me.device === "android" ? `Tap ${G} in melonDS.` : `Start ${G} from TWiLight Menu++. Keep cheats off.`});
-    const extra = k => ready[k] === null ? `<a class="open" href="extras/${encodeURIComponent(EXTRAS[game.id][k].file)}" download>SAVE IT</a>` : `<button type="button" class="open" data-give="${k}" ${ready[k] ? "" : "disabled"} aria-label="Save: ${EXTRAS[game.id][k].name}">SAVE IT</button>`;
-    const how = {skin: `Save it, then tap it in <i>Files</i>. Choose <i>View</i>, and tap the ${last} skin under <i>Portrait</i> and <i>Landscape</i>.`, cover: there ? "Choose <i>Save Image</i>. In Manic EMU, hold the game, tap <i>Edit Cover</i>, then <i>Cover</i> and <i>Photos</i>." : "In Manic EMU, hold the game, tap <i>Edit Cover</i>, then <i>Cover</i>, and choose the picture.", art: `Unzip it where your front end keeps <i>downloaded_media</i>. The game must be called ${N}.`}, list = extras();
     $("screen").innerHTML = ask(`${G} is ready`, made ? "We checked it: nothing is missing." : "") + stepList(todo) + `
       <p class="tip"><b>To keep your progress,</b> choose <i>SAVE</i> in the game's own menu.</p>` +
-      (list.length ? `<details class="later"><summary>Want it prettier? ${list.map(([, x]) => x.name).join(" and ")}</summary>${list.map(([k, x]) => `<div class="extra"><img src="${x.img}" alt=""><span><b>${x.name}</b><span>${how[k]}</span></span>${extra(k)}</div>`).join("")}</details>` : "") +
+      pretty(extras(), me.device === "iphone" ? "manic" : "") +
       `<details class="later"><summary>Help</summary><ul>${phone ? "<li><b>Another app opened?</b> In Manic EMU, tap <i>Import</i>, then <i>Files</i>, and choose the game there.</li>" : ""}<li><b>A new version comes?</b> Come back here and choose <i>ALREADY PLAYING? UPDATE</i>. Your save goes with you.</li><li><b>Your save file</b> is called <i>${G}.sav</i>${me.device === "ds" ? " and lies in the folder <i>saves</i> beside the game (flashcard: right beside it)" : me.device === "computer" ? " and lies beside the game. Keep the two together" : ""}. Copy it somewhere safe now and then.</li></ul></details>`;
     for (const b of $("screen").querySelectorAll("[data-give]")) b.onclick = () => give(b.dataset.give, b.dataset.give === "game" ? made : ready[b.dataset.give]);
     hookSteps();
@@ -255,11 +268,14 @@ const SCREENS = {
     const see = s ? `<figure class="see"><figcaption>This is what you should see</figcaption>${game.release ? `<p>The title screen says <i>Council of the Sigma ${esc(game.release)}</i> in the corner. Then:</p>` : ""}<div class="frame"><b>CONTINUE</b><span>PLAYER</span><span>${esc(s.view.name)}</span><span>TIME</span><span>${U.playTime(s.view.minutes)}</span><span>BADGES</span><span>${s.view.badges}</span></div></figure>` : "";
     const there = me.app === "manic" && HERE === "iphone", play = see +
       (s ? `<details class="later lost"><summary>I do not see CONTINUE</summary><p>Your save is safe. <b>Do not choose NEW GAME and do not save.</b> Close the game.</p><p>${U.noContinue(me.app, N, s && {name: esc(s.name)})}</p><p>Still not there? Play your old game as before and tell us.</p></details>` : "") + `<div class="do"><button type="button" class="save" id="works">IT WORKS: I SEE MY GAME</button></div>`;
+    me.device = me.app === "manic" || me.app === "delta" ? "iphone" : me.app === "other" ? "android" : me.app === "ds" ? "ds" : "computer";      // for extras()
     $("screen").innerHTML = ask(`${N} is ready`) + stepList(rows.map(([k, title, text, give]) => ({k, title, text, done: give ? isDone(give) : me.opened[k], button: give ? button(give) : k === "play" ? play : there ? files_(k) : next_(k)}))) +
+      (me.device === "iphone" ? pretty(extras().filter(([k]) => k !== "skin" || me.app === "manic"), me.app) : "") +
       `<details class="later"><summary>Help</summary><ul><li><b>The old game:</b> keep it until you have saved once in the new one. Then you may delete it.</li><li><b>Cheats:</b> turn them off.</li><li><b>Somebody is missing?</b> New people appear when you leave a place and come back.</li></ul>` +
-      (me.app === "manic" || me.app === "delta" ? `<p>The cover${me.app === "manic" ? " and the skin" : ""} once more:</p><div class="do">${Object.entries(EXTRAS[game.id] || {}).filter(([k, x]) => k === "cover" || (k === "skin" && me.app === "manic" && !IPAD)).map(([k, x]) => `<a class="open" href="extras/${encodeURIComponent(x.file)}" download>${x.name.toUpperCase()}</a>`).join("")}</div>` : "") + `</details>`;
+"" + `</details>`;
     hookSteps();
-    for (const b of $("screen").querySelectorAll("[data-give]")) b.onclick = () => give(b.dataset.give, b.dataset.give === "game" ? made : new File([s.bytes], s.name, {type: "application/octet-stream"}));
+    for (const b of $("screen").querySelectorAll("[data-give]")) b.onclick = () => give(b.dataset.give, b.dataset.give === "game" ? made : b.dataset.give === "copy" ? new File([s.bytes], s.name, {type: "application/octet-stream"}) : ready[b.dataset.give]);
+    fetchExtras();
     for (const b of $("screen").querySelectorAll('[data-give="game"]')) b.disabled = waits("game");
     if ($("place")) $("place").onclick = async () => {
       let dir; try { dir = await showDirectoryPicker({mode: "readwrite", id: "glory"}); } catch (e) { if (e.name !== "AbortError") $("placed").innerHTML = say("bad", "The browser said no", esc(e.message)); return; }
@@ -336,7 +352,7 @@ function draw(still = false) {
   const want = location.hash.slice(1) || "game", step = allowed(want), list = steps(), at = list.indexOf(step);
   if (step !== want) history.replaceState(null, "", "#" + step);
   $("path").hidden = at < 0; $("path").innerHTML = list.map((s, i) => `<li class="${i < at ? "done" : i === at ? "now" : ""}" ${i === at ? 'aria-current="step"' : ""} aria-label="${s}"></li>`).join("");
-  $("back").hidden = step === "game"; $("to-check").hidden = step === "check" || me.update;
+  $("back").hidden = step === "game"; $("to-check").hidden = step === "check" || me.update; $("to-pictures").hidden = !["game", "check"].includes(step);
   $("screen").classList.remove("asking", "checking"); SCREENS[step]();
   if (still !== true) { scrollTo(0, 0); $("screen").querySelector("h2").focus({preventScroll: true}); }
 }
