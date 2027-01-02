@@ -156,7 +156,7 @@ function hookPicker() {
 const SCREENS = {
   game() {
     const news = updatable().length > 0, again = `<div class="go"><button type="button" id="other" class="${news ? "primary" : ""}">ALREADY PLAYING? UPDATE</button></div>`;      // when there is a new version, that is what most people come for
-    $("screen").innerHTML = ask("Choose your game") + (news ? again : "") + `<div class="covers">` + doc.games.map(g => `<button type="button" class="cover" data-id="${esc(g.id)}" ${g.file ? "" : "disabled"} aria-label="${esc(g.name)}${g.file ? "" : ", coming soon"}"><img src="img/cover_${esc(g.id)}.webp?v=3" width="560" height="620" alt=""><span>${g.file ? "GET " + esc(g.name.split(" ").pop().toUpperCase()) : "COMING SOON"}</span></button>`).join("") + `</div>` + (news ? "" : again);
+    $("screen").innerHTML = ask("Choose your game") + (news ? again : "") + `<div class="covers">` + doc.games.map(g => `<button type="button" class="cover" data-id="${esc(g.id)}" ${g.file ? "" : "disabled"} aria-label="${esc(g.name)}${g.file ? "" : ", coming soon"}"><img src="img/cover_${esc(g.id)}.webp?v=3" width="560" height="620" alt=""><span>${g.file ? "GET " + esc(g.name.split(" ").pop().toUpperCase()) + (g.release ? " " + esc(g.release) : "") : "COMING SOON"}</span></button>`).join("") + `</div>` + (news ? "" : again);
     $("other").onclick = () => { me.update = false; go("update"); };
     for (const b of $("screen").querySelectorAll(".cover:not([disabled])")) b.onclick = () => {
       me.update = false;
@@ -205,7 +205,7 @@ const SCREENS = {
       if (wants("art")) todo.push(["art", "Add the art", `Unzip it where your front end keeps <i>downloaded_media</i>. The game must be called <i>${G}.nds</i>, or the pictures will not find it.`, extra("art")]);
     }
     const next = todo.findIndex(([k]) => !done(k));
-    $("screen").innerHTML = ask(next < 0 ? `Have fun in ${G}` : `${G} is ready`, next < 0 ? "That was everything." : made ? "Every byte is checked." : "") + `<ol class="todo">` +
+    $("screen").innerHTML = ask(next < 0 ? `Have fun in ${G}` : `${G} is ready`, next < 0 ? "That was everything." : (game.release ? `The newest version, ${esc(game.release)}. ` : "") + (made ? "Every byte is checked." : "")) + `<ol class="todo">` +
       todo.map(([k, title, text, button], i) => `<li class="${done(k) ? "done" : i === next ? "now" : ""}"><b>${title}</b><p>${text}</p><div class="do">${button}</div></li>`).join("") + `</ol>
       <p class="tip">Save with <i>SAVE</i> in the game's own menu. Save states do not work in a new version. Keep your HeartGold file.</p>
       ${phone ? `<details class="later"><summary>Did another app open?</summary><p>In Manic EMU, tap <i>Import</i>, then <i>Files</i>, and choose the game there.</p></details>` : ""}
