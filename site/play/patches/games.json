@@ -8,37 +8,46 @@
   {
    "id": "glory",
    "name": "Pokemon Glory",
-   "version": "1.1.1, 2 January 2027",
-   "file": "Pokemon_Glory_1.1.1.xdelta",
-   "size": 36714158,
-   "patch_sha1": "a680d5ac2fb6c496ed76191ae82f770731fc6105",
-   "patched_sha1": "24a2e9e7557c1af8027518ad0b91a4b74f8f364e",
-   "patched_crc32": "079C0222",
+   "version": "1.1.2, 2 January 2027",
+   "file": "Pokemon_Glory_1.1.2.xdelta",
+   "size": 36714472,
+   "patch_sha1": "da310d3c1ec851f4cf8407f0049404473a16a3fd",
+   "patched_sha1": "a6c3af30b4c94d9bbed5d7d5f1befa4fd536d859",
+   "patched_crc32": "E206E2FF",
    "patched_size": 284952104,
    "old": [
+    {
+     "release": "1.1.1",
+     "version": "1.1.1, 2 January 2027",
+     "sha1": "24a2e9e7557c1af8027518ad0b91a4b74f8f364e",
+     "size": 284952104,
+     "file": "Pokemon_Glory_1.1.1_to_1.1.2.xdelta",
+     "patch_size": 8957,
+     "patch_sha1": "d745d90e7814b4bd1280304417206cffd3e37d2b"
+    },
     {
      "release": "1.1",
      "version": "1.1, 2 January 2027",
      "sha1": "80300dee1f303fb29c8d9127f3dfe0e1eeb767c3",
      "size": 284945448,
-     "file": "Pokemon_Glory_1.1_to_1.1.1.xdelta",
-     "patch_size": 40164,
-     "patch_sha1": "dfbbb461944d8f3c7ec2dc3c8f38d79616151bcf"
+     "file": "Pokemon_Glory_1.1_to_1.1.2.xdelta",
+     "patch_size": 46934,
+     "patch_sha1": "23ac9977636da6f08213cee0467edd6be512d2da"
     },
     {
      "release": "1.0",
      "version": "25 December 2026",
      "sha1": "bde2b4102634aa21a31734cd8ea6043192d5e922",
      "size": 286029160,
-     "file": "Pokemon_Glory_1.0_to_1.1.1.xdelta",
-     "patch_size": 2466439,
-     "patch_sha1": "a8589eb42570ceb2817fcdbe74527962f9dedac1"
+     "file": "Pokemon_Glory_1.0_to_1.1.2.xdelta",
+     "patch_size": 2468995,
+     "patch_sha1": "1eed19c876eef6d9242e0ab03d7c526df90052d1"
     }
    ],
-   "release": "1.1.1",
+   "release": "1.1.2",
    "news": {
-    "title": "Please update to 1.1.1",
-    "text": "Version 1.1 stops in battles beside a partner, some at the start and all of them at the end. 1.1.1 mends it. Your save comes with you."
+    "title": "Please update to 1.1.2",
+    "text": "Version 1.1 stops in battles beside a partner, and long battles can stop both 1.1 and 1.1.1. 1.1.2 mends it. Your save comes with you."
    }
   },
   {
