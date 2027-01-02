@@ -20,7 +20,8 @@ Your save goes on from every older version. You do not need to start again.
 - East and West Sigmania now feel like two regions, because how often you meet each Pokémon differs. The West has its own common bat (Chebbi), rat (Racedent) and bird (Diedo), and its own Pokémon in the woods and mountains. Most Headbutt trees in the West follow along.
 - More variety before your first Hall of Fame. Pokémon that are common in the West, such as Diedo, Crysteel and Rosie, can be found in the East as rare guests, and the most common ones step back a little. Poland, the Mines of Moria and the routes between them changed the most. A player who meets twelve wild Pokémon in every area now sees about 62 families instead of 53.
 - Duntoday can be caught before the first Gym: in Valgeskogen, and on Routes 1, 2 and 22. Subwooca is still in Valgeskogen.
-- Levels and encounter rates of the grass itself are the same as before.
+- A prehistoric floor in the ice: The North Pole B3F now has its own Pokémon. Ambuger, Tortoplasm and Rhamp, which you could only get from Fossils, can be caught there, together with Dinoactyl, Balleisk, Globzar, Whyrmshade and Snownin. Wild Pokémon also appear as often there as in most other caves. After your last Hall of Fame, the Fossil Pokémon and Dinoactyl are still there. An idea from Emil.
+- Everywhere else, levels and encounter rates are the same as before.
 - Team Rocket's bosses bring a new team when you meet them again in chapters 22 to 25. They used to come back with exactly the same one. 28 new teams, same levels.
 - Giovanni's Nova in the last Double Battle holds Leftovers. Its Assault Vest blocked three of its four moves.
 - Four Trainers held an item that did nothing for their Pokémon and now hold a useful one or none: Fisherman Bo, Lady Danica, Veteran Dee and Roughneck Eli.
