@@ -11,6 +11,7 @@ Your save goes on from 1.0 to 1.1 and to 1.1.1. You do not need to start again.
 - The page for a new move now has CANCEL in the same lettering as the other buttons.
 - The level panel of a Pokémon on the bench now has the same colours as the other panels.
 - The text box keeps its dark frame when the ground is covered by a terrain (Grassy, Electric, Misty or Psychic). It turned grey.
+- Psychic Noise no longer stops the game when battle scenes are on. Octopearl and some others can know it. Searing Shot had the same fault.
 - Battles in the Monkey Forest take place among trees, not on a pier.
 - The Recyclex you can trade for in Rogfast now knows Bulldoze, as its owner says. It had Thunder Fang instead.
 - The Shell Bell in the shop on Bali costs $5000, as the menu says. Only $200 was taken.
