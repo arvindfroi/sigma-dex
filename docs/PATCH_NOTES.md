@@ -10,6 +10,11 @@ Your save goes on from 1.0 to 1.1 and to 1.1.1. You do not need to start again.
 - On the battle menus each button now lights up on its own, and the black rim around the buttons stays black.
 - The page for a new move now has CANCEL in the same lettering as the other buttons.
 - The level panel of a Pokémon on the bench now has the same colours as the other panels.
+- The text box keeps its dark frame when the ground is covered by a terrain (Grassy, Electric, Misty or Psychic). It turned grey.
+- Battles in the Monkey Forest take place among trees, not on a pier.
+- The Recyclex you can trade for in Rogfast now knows Bulldoze, as its owner says. It had Thunder Fang instead.
+- The Shell Bell in the shop on Bali costs $5000, as the menu says. Only $200 was taken.
+- 29 lines that pointed the wrong way or told something untrue have been corrected. Among them: Dyreparken is in Poland and not by Reykjavik, the Earth Badge is for Waterfall, Mom lives in Ganddal, Goku is the first of the Elite Four, and Beverley knows that Giovanni is at League HQ.
 - The title screen and the game's name in your emulator's list now show 1.1.1.
 - Not solved: on one New 3DS XL the game stopped in the very first battle. If that happens to you, hold L as the battle starts and tell us if it helped.
 
