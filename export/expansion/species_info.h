@@ -2523,7 +2523,7 @@
         .baseSpAttack = 115,
         .baseSpDefense = 150,
         .types = MON_TYPES(TYPE_ROCK, TYPE_POISON),
-        .catchRate = 45,
+        .catchRate = 60,
         .expYield = 236,
         .evYield_SpDefense = 3,
         .genderRatio = PERCENT_FEMALE(50),
@@ -3229,7 +3229,8 @@
         .teachableLearnset = sWispoleTeachableLearnset,
         .eggMoveLearnset = sWispoleEggMoveLearnset,
         .evolutions = EVOLUTION({EVO_ITEM, ITEM_THUNDER_STONE, SPECIES_GALFROGTOM},
-                                {EVO_LEVEL, 30, SPECIES_CROAKBLE}),
+                                {EVO_LEVEL, 30, SPECIES_CROAKBLE},
+                                {EVO_ITEM, ITEM_WATER_STONE, SPECIES_CROAKBLE}),
         FOOTPRINT(QuestionMark)
     },
 
@@ -7532,6 +7533,7 @@
         .catchRate = 45,
         .expYield = 175,
         .evYield_Attack = 2,
+        .itemRare = ITEM_THICK_CLUB,
         .genderRatio = PERCENT_FEMALE(50),
         .eggCycles = 20,
         .friendship = STANDARD_FRIENDSHIP,
@@ -7924,7 +7926,8 @@
         .levelUpLearnset = sCharcadetLevelUpLearnset,
         .teachableLearnset = sCharcadetTeachableLearnset,
         .eggMoveLearnset = sCharcadetEggMoveLearnset,
-        .evolutions = EVOLUTION({EVO_LEVEL, 30, SPECIES_GLAC_P_E}),
+        .evolutions = EVOLUTION({EVO_LEVEL, 30, SPECIES_GLAC_P_E},
+                                {EVO_ITEM, ITEM_ICE_STONE, SPECIES_GLAC_P_E}),
         FOOTPRINT(QuestionMark)
     },
 
