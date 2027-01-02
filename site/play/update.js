@@ -114,8 +114,8 @@ export function recipe(app, N, save, folder) {
     manic: [
       ["game", "Save the new game", `Safari asks “Do you want to download?”. Tap <i>Download</i>.`, "game"],
       save && ["copy", "Save your save copy", `Tap <i>Download</i> again. It is called <i>${sav}</i>.`, "copy"],
-      ["add", "Tap the game in Files", `Tap <i>${nds}</i> under <i>Recents</i>, and Manic EMU opens with it. If it offers to start the game, say no. Then come back here.`, null],
-      save && ["import", "Tap your save in Files", `Tap <i>${sav}</i>. Manic EMU gives it to the new game by itself. If it asks to replace, say yes.`, null],
+      ["add", "Tap the game in Files", `Tap <i>Browse</i>, then <i>Downloads</i>. Tap <i>${nds}</i>, and Manic EMU opens with it. If it offers to start the game, say no. Then come back here.`, null],
+      save && ["import", "Tap your save in Files", `In <i>Downloads</i> again, tap <i>${sav}</i>. Manic EMU gives it to the new game by itself. If it asks to replace, say yes.`, null],
       ["play", "Play", last, null]],
     delta: [
       ["game", "Save the new game", `Safari asks “Do you want to download?”. Tap <i>Download</i>.`, "game"],

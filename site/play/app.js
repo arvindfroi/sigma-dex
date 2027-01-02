@@ -2,7 +2,7 @@
 // One thing to do on each screen, for people who have never done this (Arvind, 3 January 2027); everything else waits under "help". Each step is a #hash, so the phone's own Back works.
 // The heavy work (checksums, zip, xdelta) is in patch-tool/worker.js, from the website of the English translation of Origin HeartGold
 // (Apache License 2.0); changed there: a trimmed HeartGold is filled up again. Everything stays in the browser.
-import * as U from "./update.js?v=10";
+import * as U from "./update.js?v=11";
 const $ = id => document.getElementById(id);
 const esc = s => String(s).replace(/[&<>"']/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"})[c]);
 const mb = n => (n / 1e6).toFixed(n < 1e7 ? 1 : 0) + " MB";
@@ -204,7 +204,7 @@ const SCREENS = {
     const phone = me.device === "iphone", there = phone && HERE === "iphone", G = esc(game.name), last = G.split(" ").pop(), todo = [], N = `<i>${G}.nds</i>`;
     const got = made ? `<button type="button" class="${me.sent.game ? "open" : "save"}" data-give="game">SAVE THE GAME</button>` : `<button type="button" class="open" id="again">MAKE IT AGAIN</button>`;
     todo.push({k: "game", title: "Save the game", button: got, done: me.sent.game, text: there ? "Safari asks “Do you want to download?”. Tap <i>Download</i>." : phone ? "Then send it to your iPhone with AirDrop or iCloud Drive." : me.device === "computer" ? "Put it where you want to keep it. Your progress is saved beside it." : me.device === "android" ? "Then move it to the folder with your DS games. melonDS asks for that folder the first time." : "Then copy it to the folder <i>roms/nds</i> on the SD card."});
-    if (there) todo.push({k: "add", title: "Tap it in Files", text: `Look under <i>Recents</i> or in <i>Downloads</i>. Tap ${N}, and Manic EMU opens with it.`, button: files_("add"), done: me.opened.add});
+    if (there) todo.push({k: "add", title: "Tap it in Files", text: `Tap <i>Browse</i>, then <i>Downloads</i>. Tap ${N}, and Manic EMU opens with it.`, button: files_("add"), done: me.opened.add});
     todo.push({k: "play", title: "Play", text: phone ? (there ? `Tap ${G} in Manic EMU's list.` : `On the iPhone, tap ${N} in <i>Files</i>. Manic EMU opens with it.`) : me.device === "computer" ? `In melonDS choose <i>File</i>, then <i>Open ROM</i>, and pick ${N}.` : me.device === "android" ? `Tap ${G} in melonDS.` : `Start ${G} from TWiLight Menu++. Keep cheats off.`});
     const extra = k => ready[k] === null ? `<a class="open" href="extras/${encodeURIComponent(EXTRAS[game.id][k].file)}" download>SAVE IT</a>` : `<button type="button" class="open" data-give="${k}" ${ready[k] ? "" : "disabled"} aria-label="Save: ${EXTRAS[game.id][k].name}">SAVE IT</button>`;
     const how = {skin: `Save it, then tap it in <i>Files</i>. Choose <i>View</i>, and tap the ${last} skin under <i>Portrait</i> and <i>Landscape</i>.`, cover: there ? "Choose <i>Save Image</i>. In Manic EMU, hold the game, tap <i>Edit Cover</i>, then <i>Cover</i> and <i>Photos</i>." : "In Manic EMU, hold the game, tap <i>Edit Cover</i>, then <i>Cover</i>, and choose the picture.", art: `Unzip it where your front end keeps <i>downloaded_media</i>. The game must be called ${N}.`}, list = extras();
