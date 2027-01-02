@@ -70,8 +70,8 @@ export function getSave(app, G) {
       `<i>Hold your finger</i> on ${G}. Tap <i>Manage Save File</i>, then <i>Export Save File</i>.`,
       `Choose a place in <i>Files</i>, then <i>Save</i>.`, `Come back here. Tap <i>Choose your save</i> and pick that file.`],
     computer: [`Open your old game. Choose <i>SAVE</i> in the game's menu. Close the emulator.`,
-      `melonDS keeps the save <i>next to the game</i>, with the same name: <i>${G}.sav</i>. DeSmuME keeps <i>.dsv</i> in its <i>Battery</i> folder.`,
-      `Tap <i>Choose your save</i> and pick that file.`],
+      `Find the game on your computer. melonDS keeps your save <i>right beside it</i>, with the same name: <i>.nds</i> is the game, <i>.sav</i> is your save.`,
+      `Choose <i>both</i> here: click one, hold <i>Ctrl</i> (<i>⌘</i> on a Mac) and click the other. Or drag them in.`],
     other: [`Open your old game. Choose <i>SAVE</i> in the game's menu. Close the app.`,
       `Find the save: a file with the game's name ending in <i>.sav</i>, <i>.srm</i> or <i>.dsv</i>, next to the game, or in a <i>saves</i> or <i>backup</i> folder.`,
       `Tap <i>Choose your save</i> and pick that file.`],
@@ -86,7 +86,7 @@ export function findGame(app, G) {
   }[app];
 }
 // rows: [key, title, text, file to save or null]
-export function recipe(app, N, save) {
+export function recipe(app, N, save, folder) {
   const nds = `${N}.nds`, sav = save?.name, G = `<i>${N}</i>`;
   const goOn = save ? `choose <i>CONTINUE</i>` : `it starts from the beginning. Have a save after all? Go back to <i>Your save</i> first`;
   const last = `Start ${G}. On the title screen, press a button: ${goOn}. <i>Never load an old save state.</i>`;
@@ -103,9 +103,12 @@ export function recipe(app, N, save) {
       ["add", "Put the game in Delta", `In Delta, tap <i>+</i>, then <i>Files</i>. Pick <i>${nds}</i> in <i>Downloads</i>. It shows beside your old game.`, null],
       save && ["import", "Give it your save", `Do not start it yet. <i>Hold your finger</i> on ${G} (the new one). Tap <i>Manage Save File</i>, then <i>Import Save File</i>, and pick <i>${sav}</i>.`, null],
       ["play", "Play", last, null]],
-    computer: [
-      ["game", "Save the new game", `Put it in the <i>same folder</i> as your old game. Keep the old one.`, "game"],
-      save && ["copy", "Save your save copy", save.name.endsWith(".dsv") ? `DeSmuME: put it in the <i>Battery</i> folder.` : `Put it <i>next to the new game</i>. Both names must match: <i>${nds}</i> and <i>${sav}</i>.`, "copy"],
+    computer: folder ? [
+      ["folder", save ? "Put the game and your save in a folder" : "Put the game in a folder", `Choose a folder, or make a new one called <i>Pokemon Glory</i>. ${save ? "We put both in it, side by side, and check them." : "We put it there and check it."} Not <i>Downloads</i> or <i>Documents</i> itself: the browser says no to those.`, "folder"],
+      ["play", "Play", `In melonDS choose <i>File</i>, <i>Open ROM</i>, and pick <i>${nds}</i> <i>in that folder</i>: ${goOn}. <i>Never load an old save state.</i>`, null]] : [
+      save && ["copy", "First: save your save copy", `It is called <i>${sav}</i>. Without it the new game starts from the beginning.`, "copy"],
+      ["game", "Then: save the new game", save ? `It is called <i>${nds}</i>.` : `Put it where you keep your games.`, "game"],
+      save && ["check", "Check that they lie together", save.name.endsWith(".dsv") ? `DeSmuME: put <i>${sav}</i> in the <i>Battery</i> folder, then choose both files here.` : `Put both in the <i>same folder</i>. Then choose both here, and we look if everything is right.`, "check"],
       ["play", "Play", `In ${save?.name.endsWith(".dsv") ? "DeSmuME" : "melonDS"} choose <i>File</i>, <i>Open ROM</i>, and pick <i>${nds}</i>: ${goOn}. <i>Never load an old save state.</i>`, null]],
     other: [
       ["game", "Save the new game", `Move it to the folder with your old game. Keep the old one.`, "game"],
@@ -114,6 +117,29 @@ export function recipe(app, N, save) {
       ["play", "Play", last, null]],
   }[app];
   return rows.filter(Boolean);
+}
+// Both files as they lie on the player's computer: same name, right sizes, and the save is the very one we made. -> "" when all is well
+export async function together(files, N, save, size) {
+  const game = files.find(f => /\.nds$/i.test(f.name)), sav = files.find(f => /\.(sav|dsv)$/i.test(f.name)), cut = f => f.name.replace(/\.[^.]+$/, "");
+  if (!game || !sav) return `Choose <i>two</i> files: the game (<i>.nds</i>) and the save (<i>${save.name.slice(-4)}</i>). ${game ? "The save is missing." : sav ? "The game is missing." : ""}`;
+  if (game.size !== size) return `<i>${game.name}</i> is not the whole new game. Save it once more.`;
+  if (cut(game) !== cut(sav)) return `The names are different: <i>${cut(game)}</i> and <i>${cut(sav)}</i>. Rename one so that they are the same.`;
+  const b = new Uint8Array(await sav.arrayBuffer());
+  return b.length === save.bytes.length && b.every((v, i) => v === save.bytes[i]) ? "" : `<i>${sav.name}</i> is another save than the one you showed us. Save your copy once more.`;
+}
+// Chrome and Edge on a computer: put the files into a folder the player picks, and read them back. A save that lies there already is never written over.
+export async function intoFolder(dir, game, save) {
+  const old = async name => { try { return await (await dir.getFileHandle(name)).getFile(); } catch (e) { if (e.name === "NotFoundError") return null; throw e; } };
+  const put = async (where, name, data) => { const h = await where.getFileHandle(name, {create: true}), w = await h.createWritable(); await w.write(data); await w.close(); return h.getFile(); };
+  const same = async (f, bytes) => f.size === bytes.length && new Uint8Array(await f.arrayBuffer()).every((v, i) => v === bytes[i]);
+  if (save) {
+    const there = await old(save.name);
+    if (there && !await same(there, save.bytes)) return {ok: false, text: `There is already a save called <i>${save.name}</i> in that folder. We do not touch it. Choose another folder.`};
+    if (!there && !await same(await put(dir, save.name, new Blob([save.bytes])), save.bytes)) return {ok: false, text: "Your save could not be written there. Choose another folder."};
+    await put(await dir.getDirectoryHandle("backup", {create: true}), save.name.replace(/(\.[^.]+)$/, " from before the update$1"), new Blob([save.bytes]));
+  }
+  const g = await put(dir, game.name, game);
+  return g.size === game.size ? {ok: true, file: g} : {ok: false, text: "The game could not be written there. Is the disk full?"};
 }
 export function noContinue(app, N, save) {
   const sav = save ? `<i>${save.name}</i>` : "your save copy";

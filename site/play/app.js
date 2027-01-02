@@ -2,7 +2,7 @@
 // One question at a time; each step is a #hash, so the phone's own Back works.
 // The heavy work (checksums, zip, xdelta) is in patch-tool/worker.js, from the website of the English translation of Origin HeartGold
 // (Apache License 2.0); changed there: a trimmed HeartGold is filled up again. Everything stays in the browser.
-import * as U from "./update.js";
+import * as U from "./update.js?v=8";
 const $ = id => document.getElementById(id);
 const esc = s => String(s).replace(/[&<>"']/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"})[c]);
 const mb = n => (n / 1e6).toFixed(n < 1e7 ? 1 : 0) + " MB";
@@ -45,7 +45,9 @@ function allowed(step) {
 }
 const updatable = () => doc.games.filter(g => g.file && g.old?.length);
 const updating = () => location.hash === "#old";                                      // the update road's own file picker (not "Check a file")
+const canFolder = () => HERE === "computer" && typeof showDirectoryPicker === "function";        // Chrome and Edge: we put the files in place ourselves
 const newName = g => g.release ? `${g.name} v${g.release}` : g.name;                 // a new name: the old game and its save are left alone. Manic EMU looks up covers by this name and skips a "v1.1"
+const both = () => me.app === "computer";                                       // the game and its save lie side by side there: take them together
 const folders = () => me.app === "manic" && HERE === "iphone" && "webkitdirectory" in document.createElement("input");      // iOS 18.4 and newer
 let found = null;                                                               // the old game, when it came with the whole folder
 function update(step) {                                                         // -> the step the update road can show
@@ -160,7 +162,10 @@ const SCREENS = {
     $("other").onclick = () => { me.update = false; go("update"); };
     for (const b of $("screen").querySelectorAll(".cover:not([disabled])")) b.onclick = () => {
       me.update = false;
-      const g = doc.games.find(x => x.id === b.dataset.id); if (g !== game) { made = null; ready = {}; } game = g; me.game = g.id; keep(); go("device");
+      const g = doc.games.find(x => x.id === b.dataset.id); if (g !== game) { made = null; ready = {}; } game = g; me.game = g.id; keep();
+      if (!g.old?.length) return go("device");
+      $("screen").innerHTML = ask(`Have you played ${esc(g.name)} before?`, "Then your save must come with you. We help you with that.") + `<div class="go"><button type="button" class="primary" id="been">YES: UPDATE AND KEEP MY SAVE</button><button type="button" id="new">NO, I AM NEW</button></div>`;
+      $("been").onclick = () => go("update"); $("new").onclick = () => go("device"); scrollTo(0, 0); $("screen").querySelector("h2").focus({preventScroll: true});
     };
   },
   device() {
@@ -207,7 +212,7 @@ const SCREENS = {
     const next = todo.findIndex(([k]) => !done(k));
     $("screen").innerHTML = ask(next < 0 ? `Have fun in ${G}` : `${G} is ready`, next < 0 ? "That was everything." : (game.release ? `The newest version, ${esc(game.release)}. ` : "") + (made ? "Every byte is checked." : "")) + `<ol class="todo">` +
       todo.map(([k, title, text, button], i) => `<li class="${done(k) ? "done" : i === next ? "now" : ""}"><b>${title}</b><p>${text}</p><div class="do">${button}</div></li>`).join("") + `</ol>
-      <p class="tip">Save with <i>SAVE</i> in the game's own menu. Save states do not work in a new version. Keep your HeartGold file.</p>
+      ${me.device === "computer" ? `<p class="tip"><b>Your progress is its own file:</b> <i>${G}.sav</i>, beside the game, made the first time you save. Keep the two together, and copy it somewhere safe now and then.</p>` : ""}<p class="tip">Save with <i>SAVE</i> in the game's own menu. Save states do not work in a new version. Keep your HeartGold file.</p>
       ${phone ? `<details class="later"><summary>Did another app open?</summary><p>In Manic EMU, tap <i>Import</i>, then <i>Files</i>, and choose the game there.</p></details>` : ""}
       <details class="later"><summary>When a new version comes</summary><p>The game cannot update itself. Come back here and choose <i>Already playing? Update</i>: it takes a minute and your save goes with you.</p></details>`;
     for (const b of $("screen").querySelectorAll("[data-give]")) b.onclick = () => give(b.dataset.give, b.dataset.give === "game" ? made : ready[b.dataset.give]);
@@ -229,9 +234,9 @@ const SCREENS = {
     const phone = me.app === "manic" || me.app === "delta";
     const byHand = `<ol class="how-to">` + U.getSave(me.app, `<i>${esc(game.name)}</i>`).map(t => `<li><span>${t}</span></li>`).join("") + `</ol>` +
       (phone && HERE !== "iphone" ? `<p class="tip">Easiest: do all of this on your iPhone.</p>` : "") +
-      `<label class="drop" id="drop" for="sav"><b>Choose your save</b><span>.sav, .srm or .dsv</span><input id="sav" type="file" aria-describedby="note"></label>`;
+      `<label class="drop" id="drop" for="sav"><b>${both() ? "Choose the game and your save" : "Choose your save"}</b><span>${both() ? ".nds and .sav, both at once" : ".sav, .srm or .dsv"}</span><input id="sav" type="file" ${both() ? "multiple" : ""} aria-describedby="note"></label>`;
     const later = `<details class="later"><summary>I only used save states</summary><p>Open your <i>old</i> game, load your newest state there, then choose <i>SAVE</i> in the game's menu. Now you have a save.</p></details>`;
-    const stuck = `<details class="later"><summary>I cannot get the file out</summary><p>${me.app === "manic" ? "In <i>Files</i>: <i>On My iPhone</i>, <i>Manic EMU</i>, <i>3DS</i>, <i>sdmc</i>, <i>saves</i>, <i>nds</i>. The save has the game's name." : "Ask us. Do not delete anything."}</p></details>`;
+    const stuck = `<details class="later"><summary>I cannot get the file out</summary><p>${me.app === "manic" ? "In <i>Files</i>: <i>On My iPhone</i>, <i>Manic EMU</i>, <i>3DS</i>, <i>sdmc</i>, <i>saves</i>, <i>nds</i>. The save has the game's name." : both() ? "No <i>.sav</i> beside the game? In melonDS, <i>Config</i>, <i>Path settings</i> shows where the saves go. DeSmuME keeps a <i>.dsv</i> in its <i>Battery</i> folder. Do not delete anything, and ask us." : "Ask us. Do not delete anything."}</p></details>`;
     const note = `<p class="note" id="note">It never leaves your device.</p><div id="out" role="status"></div>`;
     $("screen").innerHTML = (folders() ? ask("Show us your games", "We find your game and your save, and make the new ones.") + `<ol class="how-to"><li><span>Close the game. Tap <i>Choose the folder</i> here.</span></li><li><span>Tap <i>Browse</i> at the bottom, then <i>On My iPhone</i>.</span></li><li><span>Tap the folder <i>Manic EMU</i>, then <i>Open</i>.</span></li></ol>
       <label class="drop" id="folder" for="dir"><b>Choose the folder</b><span>Manic EMU</span><input id="dir" type="file" webkitdirectory multiple aria-describedby="note"></label>${note}${later}<details class="later" id="hand"><summary>Choose the files one by one instead</summary>${byHand}</details>`
@@ -247,17 +252,29 @@ const SCREENS = {
     hookPicker(); if (clean) fits(); else if (found) check(found);
   },
   done() {
-    const s = me.nosave ? null : U.keptSave(), name = newName(game), N = esc(name), rows = U.recipe(me.app, N, s && {name: esc(s.name)});
-    const button = k => k === "game" ? (made ? `<button type="button" class="${me.sent.game ? "open" : "save"}" data-give="game">SAVE THE GAME</button>` : `<button type="button" class="open" id="again">MAKE IT AGAIN</button>`) : `<button type="button" class="${me.sent.copy ? "open" : "save"}" data-give="copy">SAVE MY SAVE</button>`;
-    const next = !me.sent.game ? "game" : s && !me.sent.copy ? "copy" : "";
+    const s = me.nosave ? null : U.keptSave(), name = newName(game), N = esc(name), rows = U.recipe(me.app, N, s && {name: esc(s.name)}, canFolder() && !s?.name.endsWith(".dsv"));
+    const button = k => k === "folder" ? (made ? `<button type="button" class="${me.sent.game ? "open" : "save"}" id="place">CHOOSE THE FOLDER</button><div id="placed" role="status">${me.sent.folder ? say("ok", s ? "The game and your save are in place" : "The game is in place", `In the folder <i>${esc(me.sent.folder)}</i>. Checked.${s ? " A spare copy of your save is in <i>backup</i>." : ""}`) : ""}</div>` : `<button type="button" class="open" id="again">MAKE IT AGAIN</button>`)
+      : k === "check" ? `<label class="save pick" for="two">CHOOSE BOTH FILES<input id="two" type="file" multiple></label><div id="placed" role="status">${me.sent.check ? say("ok", "Everything is right", "The same folder, the same name, and it is your save.") : ""}</div>` : k === "game" ? (made ? `<button type="button" class="${me.sent.game ? "open" : "save"}" data-give="game">SAVE THE GAME</button>` : `<button type="button" class="open" id="again">MAKE IT AGAIN</button>`) : `<button type="button" class="${me.sent.copy ? "open" : "save"}" data-give="copy">SAVE MY SAVE</button>`;
+    const order = rows.map(r => r[3]).filter(Boolean), isDone = k => k === "folder" ? me.sent.folder : me.sent[k], next = order.find(k => !isDone(k)) || "", waits = k => k === "game" && order.indexOf("copy") === 0 && !me.sent.copy;      // the save before the game where it is easily forgotten
     const see = s ? `<figure class="see"><figcaption>This is what you should see</figcaption>${game.release ? `<p>The title screen says <i>Council of the Sigma ${esc(game.release)}</i> in the corner. Then:</p>` : ""}<div class="frame"><b>CONTINUE</b><span>PLAYER</span><span>${esc(s.view.name)}</span><span>TIME</span><span>${U.playTime(s.view.minutes)}</span><span>BADGES</span><span>${s.view.badges}</span></div></figure>` : "";
     $("screen").innerHTML = ask(`${N} is ready`, "Do these in order. Your old game stays as it is.") + `<ol class="todo">` +
-      rows.map(([k, title, text, give]) => `<li class="${give && me.sent[give] ? "done" : k === next ? "now" : ""}"><b>${title}</b><p>${text}</p>${give ? `<div class="do">${button(give)}</div>` : ""}</li>`).join("") + `</ol>` + see +
+      rows.map(([k, title, text, give]) => `<li class="${give && isDone(give) ? "done" : k === next ? "now" : ""}"><b>${title}</b><p>${text}</p>${give ? `<div class="do">${button(give)}</div>` : ""}</li>`).join("") + `</ol>` + see +
       (s ? `<div class="lost"><b>No CONTINUE?</b><p>Your save is safe. <b>Do not choose NEW GAME and do not save.</b> Close the game.</p><p>${U.noContinue(me.app, N, s && {name: esc(s.name)})}</p><p>Still not there? Play your old game as before and tell us.</p></div>` : "") +
       `<details class="later"><summary>After the update</summary><ul><li>Always choose <i>CONTINUE</i> and save with <i>SAVE</i> in the game.</li><li>New people appear when you leave a place and come back.</li><li>If a place in Ulriken stands empty, walk out and in again.</li><li>Cheats? Turn them off.</li><li>Keep the old game until you have saved once in the new one. Then you may delete it.</li></ul></details>` +
       (me.app === "manic" || me.app === "delta" ? `<details class="later"><summary>Cover${me.app === "manic" ? " and skin" : ""} again?</summary><div class="do">${Object.entries(EXTRAS[game.id] || {}).filter(([k, x]) => k === "cover" || (k === "skin" && me.app === "manic" && !IPAD)).map(([k, x]) => `<a class="open" href="extras/${encodeURIComponent(x.file)}" download>${x.name.toUpperCase()}</a>`).join("")}</div></details>` : "") +
       `<div class="go"><button type="button" class="${next ? "" : "primary"}" id="works">IT WORKS: I SEE MY GAME</button></div>`;
     for (const b of $("screen").querySelectorAll("[data-give]")) b.onclick = () => give(b.dataset.give, b.dataset.give === "game" ? made : new File([s.bytes], s.name, {type: "application/octet-stream"}));
+    for (const b of $("screen").querySelectorAll('[data-give="game"]')) b.disabled = waits("game");
+    if ($("place")) $("place").onclick = async () => {
+      let dir; try { dir = await showDirectoryPicker({mode: "readwrite", id: "glory"}); } catch (e) { if (e.name !== "AbortError") $("placed").innerHTML = say("bad", "The browser said no", esc(e.message)); return; }
+      $("place").disabled = true; $("placed").innerHTML = `<p class="note">Writing 285 MB. Wait here.</p>`;
+      const no = text => { $("placed").innerHTML = say("bad", "Not finished", text); $("place").disabled = false; };
+      try {
+        const r = await U.intoFolder(dir, made, s); if (!r.ok) return no(r.text);
+        start({cmd: "hash", file: r.file, wantSha1: game.patched_sha1}, m => { if (m.sha1 !== game.patched_sha1) return no("The game did not arrive whole. Try again, or choose another folder."); me.sent.game = game.patched_sha1; me.sent.copy = 1; me.sent.folder = dir.name; keep(); draw(true); }, () => { }, html => { $("placed").innerHTML = html; $("place").disabled = false; });
+      } catch (e) { no(e.name === "NotAllowedError" ? "The browser needs your yes to write there. Choose the folder again and say yes." : esc(e.message)); }
+    };
+    if ($("two")) $("two").onchange = async ev => { const list = [...ev.target.files]; ev.target.value = ""; if (!list.length) return; const wrong = await U.together(list, name, s, game.patched_size); me.sent.check = wrong ? 0 : 1; keep(); if (wrong) $("placed").innerHTML = say("bad", "Not yet", wrong); else draw(true); };
     if ($("again")) $("again").onclick = () => { me.sent = {}; keep(); go("old"); };
     $("works").onclick = () => {
       U.forgetSave(); me.update = false; me.sent = {}; made = null; clean = null; keep();
@@ -280,6 +297,12 @@ function card(s, kept = false) {                                                
 }
 function folder(list) {                                                         // the folder of the emulator: the newest save with its game
   const f = U.findInFolder(list, game.old); found = f.game; clean = null;
+  if (!$("hand")) {                                                             // both files chosen on a computer
+    if (f.save) return readFile(f.save);
+    found = null; const nds = list.find(x => /\.nds$/i.test(x.name)), sav = list.find(x => /\.(sav|srm|dsv)$/i.test(x.name));
+    if (sav) return readFile(sav);                                              // it says itself what is wrong with it
+    show(say("bad", nds ? "That is the game alone" : "No save among these", nds ? "Your save lies beside it, with the same name and <i>.sav</i>. Choose both at once." : "Choose the game (<i>.nds</i>) and your save (<i>.sav</i>).")); $("out").scrollIntoView({block: "nearest"}); return;
+  }
   const manic = list.some(x => /(^|\/)Datas\//.test(x.webkitRelativePath || "")), no = (title, text) => { found = null; $("hand").open = true; show(say("bad", title, text)); $("out").scrollIntoView({block: "nearest"}); };
   if (f.save) return readFile(f.save);
   if (f.game) return no("We found your game, but no save", "Open it, choose <i>SAVE</i> in the game's menu, close it, and choose the folder again.");
@@ -300,10 +323,11 @@ async function readFile(file) {
 }
 function hookSave() {
   const drop = $("drop");
-  $("sav").addEventListener("change", ev => { const f = ev.target.files[0]; if (f) readFile(f); ev.target.value = ""; });
+  const take = list => { if (both() && list.length) folder(list); else if (list[0]) readFile(list[0]); };
+  $("sav").addEventListener("change", ev => { const list = [...ev.target.files]; ev.target.value = ""; take(list); });
   drop.addEventListener("dragover", e => { e.preventDefault(); drop.classList.add("over"); });
   drop.addEventListener("dragleave", () => drop.classList.remove("over"));
-  drop.addEventListener("drop", e => { e.preventDefault(); e.stopPropagation(); drop.classList.remove("over"); const f = e.dataTransfer?.files?.[0]; if (f) readFile(f); });
+  drop.addEventListener("drop", e => { e.preventDefault(); e.stopPropagation(); drop.classList.remove("over"); take([...(e.dataTransfer?.files || [])]); });
 }
 function tick() {                                                               // MAKE opens at the launch, by itself
   const b = $("make"); if (!b) return;
